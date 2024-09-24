@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20659
-- when: 2024-09-24T01:25:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20660
+- when: 2024-09-24T03:30:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: perf
-- message: Parallelize analytics snapshot workers after incident review
-- checksum: c089c3f330f988f6d129ad308c4f228402dc4c85ed2be28d578f8555ce8be2b1
+- message: perf: Parallelize analytics snapshot workers with better error codes
+- checksum: 8b1ce13df362d6ffa6f1e58840da44e67e846595784172df515be9b081f4b984
