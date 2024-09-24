@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20664
-- when: 2024-09-24T09:03:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20665
+- when: 2024-09-24T10:38:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation after incident review
-- checksum: edb10e47a7f9daa0ad536b6d44c022db62cd4033df81bfd1d9d7f2d701913aff
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: 6e7b9a0570e7039cef8fa47cad8422503b326aca5548b986e5473cbe964e97bf
