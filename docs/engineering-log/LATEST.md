@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20663
-- when: 2024-09-24T06:34:08Z
+- commit_index: 20664
+- when: 2024-09-24T09:03:54Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release with better error codes
-- checksum: ec889760c7f9e5b7277b1fccb528f40b416a9140cbb76197fdab7a3529eac633
+- kind: security
+- message: security: Harden service-to-service mTLS documentation after incident review
+- checksum: edb10e47a7f9daa0ad536b6d44c022db62cd4033df81bfd1d9d7f2d701913aff
