@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20673
-- when: 2024-09-24T15:00:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20674
+- when: 2024-09-24T15:11:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: 9aa5f8de206ddf80d23bf86382d7029d6c4d683a5f13c773c8f34d1aa5f1feea
+- message: feat: Add revenue analytics aggregation jobs
+- checksum: 541bdea24fe0562263d206cd719e77b7d1cc5c73769411f337029caba0621133
