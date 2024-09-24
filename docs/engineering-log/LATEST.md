@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20683
-- when: 2024-09-24T19:23:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20684
+- when: 2024-09-24T23:37:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services for multi-tenant path
-- checksum: 98f3f34615f22d3bec96ff2016faf8d64776474cdfd1ac5cb81bb49991f5765d
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: 4cb4b4352c73df0cde90ffd226e8f3d762b58154ffb0b10c3877c096776d392c
