@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20697
-- when: 2024-09-25T15:41:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20698
+- when: 2024-09-25T16:11:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels with better error codes
-- checksum: 385c489170fd9918b00e93b450c478237ca6c1537e62986b45bce6450c2188ff
+- kind: perf
+- message: Optimize vector similarity search filters by org for multi-tenant path
+- checksum: 95794414b1a3fd9a7b5681bee98bbebeb43d4cfab1706703e6d02490061cc451
