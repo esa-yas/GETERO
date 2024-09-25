@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20687 / 37897
+Progress: 20688 / 37897
 
-- `2024-09-23T18:30:23Z` — **Grace Osei**: Add company knowledge assistant chat API (#3648)
 - `2024-09-23T19:09:08Z` — **Sofia Park**: Fix k8s probe path mismatch for AI service behind feature flag
 - `2024-09-23T19:13:51Z` — **Diego Alvarez**: Fix AI JWT forwarding tenant claim
 - `2024-09-23T19:45:08Z` — **Sofia Park**: security: Add allowlist for outbound AI tool calls
@@ -44,3 +43,4 @@ Progress: 20687 / 37897
 - `2024-09-25T05:20:56Z` — **Leo Petrov**: Expand e2e coverage for AI assistant UI
 - `2024-09-25T06:08:15Z` — **Leo Petrov**: docs: Publish analytics metric catalog after incident review
 - `2024-09-25T06:23:11Z` — **Riley Brooks**: Fix Grafana dashboard JSON invalid panel (#3687)
+- `2024-09-25T08:57:46Z` — **Sofia Park**: Add RAG document ingest pipeline
