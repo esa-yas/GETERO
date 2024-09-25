@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20711
-- when: 2024-09-25T19:56:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20712
+- when: 2024-09-25T20:35:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints (#3711)
-- checksum: 37a8b90399fc3a722a9c09a7f7500de98e6c9b5f5a13080dd574bc608957de7a
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: 89e73b8d2e503dd0108e4b9d33b6e35748118927c47d9c979e9f3605a8ea2e22
