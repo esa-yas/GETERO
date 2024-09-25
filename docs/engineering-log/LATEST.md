@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20707
-- when: 2024-09-25T18:04:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20708
+- when: 2024-09-25T18:29:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder with better error codes
-- checksum: 1c162d4571ed4f6d0159db7bc994384f1ee98c7a50187c6964ab6d18ac5e4909
+- kind: security
+- message: security: Isolate vector namespaces per organization across packages
+- checksum: c9b3ec9c152919ff5b84029568cb11e2bd5e8f8daf4ad3b380c73b289137bf2c
