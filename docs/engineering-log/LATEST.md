@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20704
-- when: 2024-09-25T17:17:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20705
+- when: 2024-09-25T17:24:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model behind feature flag
-- checksum: a31fd216aa94b502030d5e245f28864bae3d42b067592343158a0bfb0a45542f
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes across packages
+- checksum: 964494315f198266f9e5399b3b7449109c56237a991d5536c19d249ed0b66e94
