@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20690
-- when: 2024-09-25T10:16:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20691
+- when: 2024-09-25T11:05:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules for multi-tenant path
-- checksum: 17efdc67a77704914d5d1f6d004b0596d0fbf66af49c205127cdcade6e2763ae
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service across packages
+- checksum: 1024844ce1d49d1c0b5d3ba89beb73baa72cee3edb880078ee08478649a70e5f
