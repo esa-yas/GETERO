@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20702
-- when: 2024-09-25T16:57:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20703
+- when: 2024-09-25T17:10:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots (#3702)
-- checksum: 237fe1ed89d4cdb4f3c2b08470d50f62fc55d90d6d29ac7cb625e077cd2bde77
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: f8436e3e2d3453314c21ff4af0be3759d0575d39ed0f44c0b32bdabeb9bdde88
