@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20694 / 37897
+Progress: 20695 / 37897
 
-- `2024-09-23T20:46:59Z` — **Marcus Webb**: security: Isolate vector namespaces per organization
 - `2024-09-23T22:23:44Z` — **Theo Martin**: feat: Add LangGraph assistant state machine
 - `2024-09-23T23:09:55Z` — **Sofia Park**: feat: Add RAG document ingest pipeline across packages
 - `2024-09-23T23:10:36Z` — **Noah Okonkwo**: Add Prometheus metrics exposition
@@ -44,3 +43,4 @@ Progress: 20694 / 37897
 - `2024-09-25T11:17:30Z` — **Grace Osei**: feat: Add Redis cache layer for analytics snapshots
 - `2024-09-25T11:22:35Z` — **Kai Nakamura**: Fix RAG retriever empty corpus fallback
 - `2024-09-25T12:03:23Z` — **Kai Nakamura**: feat: Add Prometheus metrics exposition for multi-tenant path
+- `2024-09-25T14:00:35Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations in API gateway
