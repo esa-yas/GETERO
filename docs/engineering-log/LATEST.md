@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20703
-- when: 2024-09-25T17:10:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20704
+- when: 2024-09-25T17:17:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: f8436e3e2d3453314c21ff4af0be3759d0575d39ed0f44c0b32bdabeb9bdde88
+- kind: docs
+- message: Document AI microservice threat model behind feature flag
+- checksum: a31fd216aa94b502030d5e245f28864bae3d42b067592343158a0bfb0a45542f
