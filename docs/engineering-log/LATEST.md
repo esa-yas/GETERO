@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20710
-- when: 2024-09-25T19:10:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20711
+- when: 2024-09-25T19:56:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding with better error codes
-- checksum: 9046812f4e5dee1fadf17fee9ea25dc96fc8681c547d86312a6f1e7e96a4ba41
+- kind: feat
+- message: feat: Add project analytics burndown endpoints (#3711)
+- checksum: 37a8b90399fc3a722a9c09a7f7500de98e6c9b5f5a13080dd574bc608957de7a
