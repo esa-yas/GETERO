@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20717
-- when: 2024-09-26T07:01:57Z
+- commit_index: 20718
+- when: 2024-09-26T07:11:00Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests behind feature flag
-- checksum: db259da047def2244163b822d710e3f46502ee7760aefad41d7cd27ce85f4429
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: b42df5015ef2cc469bec15a5d161efc14e9cc410c8fe49acf39df993ab45015f

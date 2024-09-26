@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20717 / 37897
+Progress: 20718 / 37897
 
-- `2024-09-24T15:52:16Z` — **Amira Hassan**: Add load test fixtures for KPI endpoints across packages
 - `2024-09-24T18:03:10Z` — **Sofia Park**: Refactor authentication service architecture
 - `2024-09-24T18:18:04Z` — **Priya Nair**: test: Add AI health and rag unit tests
 - `2024-09-24T18:33:43Z` — **Theo Martin**: fix: Fix RAG retriever empty corpus fallback behind feature flag
@@ -44,3 +43,4 @@ Progress: 20717 / 37897
 - `2024-09-26T06:07:09Z` — **Priya Nair**: feat: Add employee analytics retention metrics
 - `2024-09-26T06:56:31Z` — **Hannah Lind**: Split analytics compute from presentation APIs in API gateway
 - `2024-09-26T07:01:57Z` — **Kai Nakamura**: test: Add workflow runner failure-path tests behind feature flag
+- `2024-09-26T07:11:00Z` — **Kai Nakamura**: docs: Document Kubernetes capacity planning after incident review
