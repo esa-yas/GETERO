@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20718
-- when: 2024-09-26T07:11:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20719
+- when: 2024-09-26T07:30:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning after incident review
-- checksum: b42df5015ef2cc469bec15a5d161efc14e9cc410c8fe49acf39df993ab45015f
+- kind: fix
+- message: fix: Fix embedding batch size overflow for multi-tenant path
+- checksum: 7e79011a20ea79458d22541aa4980f602da221599995fea8519e2eedb820a3e6
