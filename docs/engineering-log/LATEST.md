@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20714
-- when: 2024-09-26T04:06:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20715
+- when: 2024-09-26T06:07:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning with better error codes
-- checksum: ee1aab46b96b7d8d4c592a37ac785426f5d153673048ab3329d89621be4895fe
+- kind: feat
+- message: feat: Add employee analytics retention metrics
+- checksum: e12a6069c9f3d96b0abcb65eb02fb04fea4e75cf2e2aed4886cfb865a92330d9
