@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20722
-- when: 2024-09-26T10:59:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20723
+- when: 2024-09-26T11:24:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline for multi-tenant path
-- checksum: 0ffc8dba78f0cdcc1c6745400df5de0d543ae901126ff808c54d1dcbf1f9dfb8
+- kind: security
+- message: Enforce SSO session policy scaffolding
+- checksum: 1511b20171929367a61fc33691697e5a467c4e02d6873ae02583a825d83ec59a
