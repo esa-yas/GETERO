@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20716
-- when: 2024-09-26T06:56:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20717
+- when: 2024-09-26T07:01:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs in API gateway
-- checksum: 79d0bf3fda8167b6b72e32fb50a7c657effe88e700e84785095f77b71ace486f
+- kind: test
+- message: test: Add workflow runner failure-path tests behind feature flag
+- checksum: db259da047def2244163b822d710e3f46502ee7760aefad41d7cd27ce85f4429
