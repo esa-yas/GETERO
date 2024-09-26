@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20720
-- when: 2024-09-26T07:51:35Z
+- commit_index: 20721
+- when: 2024-09-26T10:51:33Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org across packages
-- checksum: 7f67c4781fc18eaa4f458760497987fc86e470ed51d0359efdc1b6270b88be9b
+- kind: fix
+- message: fix: Fix workflow run stuck in running state across packages
+- checksum: 6c91f96bdbe8ebb307e06ab814134791c58cdc6f94fa1e482f09d62d3ffd961d
