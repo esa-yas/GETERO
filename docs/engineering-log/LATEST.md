@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20743
-- when: 2024-09-27T11:54:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20744
+- when: 2024-09-27T12:03:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder across packages
-- checksum: 8455f9b1bc72bec6f8cb578f68498d5e82b241492d548ced9706a6f5ab5ec8ba
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 1e4ff875b0dda3e24631712a51c5e4a75a8cd8374fe861d959ddef2ea902fe4e
