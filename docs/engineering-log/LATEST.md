@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20754
-- when: 2024-09-27T15:44:51Z
+- commit_index: 20755
+- when: 2024-09-27T16:22:20Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: b9ce44e9a2a6658f92d1f8070b5700f5fcaf6aef7106c1bdda62eac94b41b514
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules across packages
+- checksum: 08395ece7d445c86bcda8a5692a8952ecd01f9ba3566fed9f4243d81ba141a00
