@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20750
-- when: 2024-09-27T13:47:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20751
+- when: 2024-09-27T14:01:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests (#3750)
-- checksum: 24c7c384ce9b311d4e556599b245fd5d210edbabd97ed40691f6d1d555ab3ec5
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: a56e0fc87e6d71fd7c47eb4326ad801bac14370d0453e561ec6ebfbccf0e35d2
