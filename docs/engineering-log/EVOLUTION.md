@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20755 / 37897
+Progress: 20756 / 37897
 
-- `2024-09-26T06:56:31Z` — **Hannah Lind**: Split analytics compute from presentation APIs in API gateway
 - `2024-09-26T07:01:57Z` — **Kai Nakamura**: test: Add workflow runner failure-path tests behind feature flag
 - `2024-09-26T07:11:00Z` — **Kai Nakamura**: docs: Document Kubernetes capacity planning after incident review
 - `2024-09-26T07:30:25Z` — **Leo Petrov**: fix: Fix embedding batch size overflow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 20755 / 37897
 - `2024-09-27T15:01:15Z` — **Jonah Blake**: feat: Add distributed tracing hooks for multi-tenant path
 - `2024-09-27T15:44:51Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies
 - `2024-09-27T16:22:20Z` — **Hannah Lind**: refactor: Extract AI client gateway from API modules across packages
+- `2024-09-27T16:41:47Z` — **Sofia Park**: perf: Optimize vector similarity search filters by org
