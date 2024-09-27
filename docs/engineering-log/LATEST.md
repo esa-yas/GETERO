@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20745
-- when: 2024-09-27T12:11:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20746
+- when: 2024-09-27T12:46:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: bb57fdf96c2c818b19a384bf1b0a7181a826570f4494d5318f9e66ba58b0652b
+- kind: security
+- message: Harden service-to-service mTLS documentation in API gateway
+- checksum: ab362d511621d4a09cbd6a858aa4ee91c5981df5272b04095d49332dca2ae615
