@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20765
-- when: 2024-09-28T14:42:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20766
+- when: 2024-09-28T15:21:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: b132835cb6d6a4f625b1595db7f36e8a50db11384b260c450ec21114e2cb084f
+- kind: test
+- message: Expand e2e coverage for AI assistant UI across packages
+- checksum: 4eb7d586defb2a45b281e45eb62fea523ebcab75a459a337c2146c42332495c9
