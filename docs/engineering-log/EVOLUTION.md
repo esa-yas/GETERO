@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20768 / 37897
+Progress: 20769 / 37897
 
-- `2024-09-26T18:26:20Z` — **Amira Hassan**: docs: Document Kubernetes capacity planning behind feature flag
 - `2024-09-26T19:53:01Z` — **Amira Hassan**: Reduce AI cold-start with model warm pool notes
 - `2024-09-26T20:08:02Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack after incident review
 - `2024-09-26T20:29:29Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs across packages
@@ -44,3 +43,4 @@ Progress: 20768 / 37897
 - `2024-09-28T15:21:40Z` — **Riley Brooks**: Expand e2e coverage for AI assistant UI across packages
 - `2024-09-28T15:23:58Z` — **Sofia Park**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-09-28T16:00:07Z` — **Diego Alvarez**: Add natural language analytics query agent behind feature flag
+- `2024-09-28T19:08:49Z` — **Hannah Lind**: Add RAG document ingest pipeline

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20768
-- when: 2024-09-28T16:00:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20769
+- when: 2024-09-28T19:08:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add natural language analytics query agent behind feature flag
-- checksum: c8ff7fd646245441e7c820960e91a028a51f0626f2b6e1b709d0d4205190a237
+- message: Add RAG document ingest pipeline
+- checksum: 27a12448637dccfdb567f74ca669cee9e1c00fb2ae3ce0005c7c79dd10352156
