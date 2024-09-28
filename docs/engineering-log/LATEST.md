@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20762
-- when: 2024-09-28T09:46:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20763
+- when: 2024-09-28T11:11:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add LangGraph assistant state machine
-- checksum: 99c499bc89c966e3f81cf29ed36b7dc51339f33eab3332c62c58afa2c7ee1845
+- message: Add RAG document ingest pipeline with better error codes
+- checksum: 72f3d7916a4f68bc313af16e3b62f7c9d7b49d63cd86f9bd0008c200407a2780
