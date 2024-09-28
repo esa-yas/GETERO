@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20764
-- when: 2024-09-28T12:41:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20765
+- when: 2024-09-28T14:42:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow behind feature flag
-- checksum: ee587b49b6d12176dbbc57581e62e2a1b74ee7b9573bef925f14d7f25249e623
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: b132835cb6d6a4f625b1595db7f36e8a50db11384b260c450ec21114e2cb084f
