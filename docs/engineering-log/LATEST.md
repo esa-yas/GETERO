@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20763
-- when: 2024-09-28T11:11:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20764
+- when: 2024-09-28T12:41:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline with better error codes
-- checksum: 72f3d7916a4f68bc313af16e3b62f7c9d7b49d63cd86f9bd0008c200407a2780
+- kind: fix
+- message: fix: Fix embedding batch size overflow behind feature flag
+- checksum: ee587b49b6d12176dbbc57581e62e2a1b74ee7b9573bef925f14d7f25249e623
