@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20769
-- when: 2024-09-28T19:08:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20770
+- when: 2024-09-29T01:20:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline
-- checksum: 27a12448637dccfdb567f74ca669cee9e1c00fb2ae3ce0005c7c79dd10352156
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 817791657bab412153d350524fc7bcd0033238ed9ac7135578052b8a8061c088
