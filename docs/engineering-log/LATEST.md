@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20770
-- when: 2024-09-29T01:20:41Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20771
+- when: 2024-09-29T02:20:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: 817791657bab412153d350524fc7bcd0033238ed9ac7135578052b8a8061c088
+- kind: feat
+- message: feat: Add distributed tracing hooks across packages
+- checksum: 0db58eedabc99fa9b7b58f6c306f61f1c85169efcddeacd67b5ea43464eab494
