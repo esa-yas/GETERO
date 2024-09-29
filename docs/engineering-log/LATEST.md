@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20773
-- when: 2024-09-29T11:05:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20774
+- when: 2024-09-29T11:38:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine
-- checksum: 601703047b0204600a37c20f5986b9efcc09ec97d01832399a17f52c67914afc
+- kind: security
+- message: security: Redact PII from AI prompt logging
+- checksum: 2473b62c5b0341d134eb8dbdb417faadea40f3cff5d4f5f99cdafb778aee9f25
