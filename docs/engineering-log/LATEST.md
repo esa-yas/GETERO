@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20771
-- when: 2024-09-29T02:20:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20772
+- when: 2024-09-29T08:39:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks across packages
-- checksum: 0db58eedabc99fa9b7b58f6c306f61f1c85169efcddeacd67b5ea43464eab494
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges (#3772)
+- checksum: cc9ae91538bc0d69e4818ee79b55b4a50cdeea409b9e833bde5f4b411916638d
