@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20772
-- when: 2024-09-29T08:39:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20773
+- when: 2024-09-29T11:05:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges (#3772)
-- checksum: cc9ae91538bc0d69e4818ee79b55b4a50cdeea409b9e833bde5f4b411916638d
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: 601703047b0204600a37c20f5986b9efcc09ec97d01832399a17f52c67914afc
