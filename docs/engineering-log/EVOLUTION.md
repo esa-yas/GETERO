@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20774 / 37897
+Progress: 20775 / 37897
 
-- `2024-09-26T22:31:29Z` — **Ava Chen**: feat: Add vector store abstraction for knowledge docs after incident review
 - `2024-09-27T06:52:49Z` — **Ava Chen**: refactor: Split analytics compute from presentation APIs after incident review
 - `2024-09-27T07:33:00Z` — **Grace Osei**: Harden service-to-service mTLS documentation after incident review
 - `2024-09-27T08:16:53Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow with better error codes
@@ -44,3 +43,4 @@ Progress: 20774 / 37897
 - `2024-09-29T08:39:37Z` — **Kai Nakamura**: fix: Fix analytics timezone bucket edges (#3772)
 - `2024-09-29T11:05:25Z` — **Theo Martin**: feat: Add LangGraph assistant state machine
 - `2024-09-29T11:38:27Z` — **Kai Nakamura**: security: Redact PII from AI prompt logging
+- `2024-09-29T13:26:36Z` — **Noah Okonkwo**: perf: Optimize vector similarity search filters by org
