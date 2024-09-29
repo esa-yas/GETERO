@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20775
-- when: 2024-09-29T13:26:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20776
+- when: 2024-09-29T18:03:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: cdab0bad33af58f61ba0758c3f9c26768b3ff99819665f9e801a592e85abbf29
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI behind feature flag
+- checksum: e1eaca5384ea5a5599b48d5797e4a4345042e8b0a2ac8e3523b705a2a90c1d0c
