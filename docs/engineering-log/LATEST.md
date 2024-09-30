@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20793
-- when: 2024-09-30T12:34:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20794
+- when: 2024-09-30T12:53:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: d906e0867b6e1a5661da904e606ba90dcc501aeb32784f60a77dc68f0135c077
+- kind: feat
+- message: feat: Add custom saved report builder
+- checksum: 536289fbc67c2edfccb2fca42a38c8a8771247c5a6c921ba581a333e420ca54e
