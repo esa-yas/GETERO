@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20789
-- when: 2024-09-30T10:49:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20790
+- when: 2024-09-30T11:17:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes behind feature flag
-- checksum: 71ee6746a583d20808d136b89573ca38fc98273c2d653bcd46607f041fa26789
+- kind: docs
+- message: docs: Document Kubernetes capacity planning (#3790)
+- checksum: eab1613d7960d418fa228f7641a72ca4f35f62c0e72775505953f487db90973c
