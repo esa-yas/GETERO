@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20783 / 37897
+Progress: 20784 / 37897
 
-- `2024-09-27T12:03:15Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim
 - `2024-09-27T12:11:05Z` — **Marcus Webb**: refactor: Modularize LangChain tool registrations
 - `2024-09-27T12:46:56Z` — **Sofia Park**: Harden service-to-service mTLS documentation in API gateway
 - `2024-09-27T13:14:20Z` — **Leo Petrov**: Add Prometheus metrics exposition with better error codes
@@ -44,3 +43,4 @@ Progress: 20783 / 37897
 - `2024-09-30T06:23:53Z` — **Leo Petrov**: test: Add load test fixtures for KPI endpoints
 - `2024-09-30T06:52:31Z` — **Elena Rossi**: perf: Tune Postgres work_mem for report queries
 - `2024-09-30T06:58:03Z` — **Noah Okonkwo**: Add natural language analytics query agent in API gateway
+- `2024-09-30T07:15:03Z` — **Theo Martin**: docs: Update ADR for vector database choice

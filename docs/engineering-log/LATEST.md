@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20783
-- when: 2024-09-30T06:58:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20784
+- when: 2024-09-30T07:15:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent in API gateway
-- checksum: 0318162c0666bc214e723c3b640c798af6f13b1e6c02d60f687b96a4594b8b4b
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 5cfd3c6a29589fb216554a1b428e1dd1e4364a77874db9a393bec5edf6db8e5d
