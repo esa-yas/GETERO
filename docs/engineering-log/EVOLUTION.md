@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20797 / 37897
+Progress: 20798 / 37897
 
-- `2024-09-27T22:24:47Z` — **Noah Okonkwo**: perf: Tune Postgres work_mem for report queries
 - `2024-09-28T01:23:39Z` — **Amira Hassan**: security: Redact PII from AI prompt logging after incident review
 - `2024-09-28T02:20:34Z` — **Leo Petrov**: feat: Add analytics dashboards and widgets schema
 - `2024-09-28T07:59:38Z` — **Diego Alvarez**: test: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 20797 / 37897
 - `2024-09-30T14:56:24Z` — **Noah Okonkwo**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2024-09-30T16:34:34Z` — **Jonah Blake**: Document AI microservice threat model across packages
 - `2024-09-30T16:37:28Z` — **Leo Petrov**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- `2024-09-30T16:39:38Z` — **Theo Martin**: Update ADR for vector database choice (#3798)
