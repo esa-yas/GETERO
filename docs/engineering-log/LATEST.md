@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20800
-- when: 2024-09-30T17:19:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20801
+- when: 2024-09-30T18:35:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add learning analytics completion funnels for multi-tenant path
-- checksum: 9a1b55c756eeed734f67c514ca82b0c1bc4fcb583c74d8811827b959557dcb84
+- message: feat: Add employee analytics retention metrics across packages
+- checksum: a2f35ba9c4aaf6c7bd162a7a705bb507a2d3c62274cef8df0891510f815a1cb8

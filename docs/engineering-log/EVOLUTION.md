@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20800 / 37897
+Progress: 20801 / 37897
 
-- `2024-09-28T07:59:38Z` — **Diego Alvarez**: test: Expand e2e coverage for AI assistant UI
 - `2024-09-28T09:46:56Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine
 - `2024-09-28T11:11:47Z` — **Hannah Lind**: Add RAG document ingest pipeline with better error codes
 - `2024-09-28T12:41:41Z` — **Priya Nair**: fix: Fix embedding batch size overflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 20800 / 37897
 - `2024-09-30T16:39:38Z` — **Theo Martin**: Update ADR for vector database choice (#3798)
 - `2024-09-30T16:57:15Z` — **Sofia Park**: Tune Postgres work_mem for report queries in API gateway
 - `2024-09-30T17:19:11Z` — **Sofia Park**: Add learning analytics completion funnels for multi-tenant path
+- `2024-09-30T18:35:25Z` — **Hannah Lind**: feat: Add employee analytics retention metrics across packages
