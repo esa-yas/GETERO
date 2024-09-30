@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20795
-- when: 2024-09-30T14:56:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20796
+- when: 2024-09-30T16:34:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
-- checksum: 7f7aacbbd356752fdec11399725efe2907641076e6d2d8eab98e171b6cb21bfc
+- kind: docs
+- message: Document AI microservice threat model across packages
+- checksum: 24fe340774d978292e001bdb8b0882dd3015562fa6b75ff8c1f263213cd7b52d
