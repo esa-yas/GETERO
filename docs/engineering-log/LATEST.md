@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20785
-- when: 2024-09-30T07:19:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20786
+- when: 2024-09-30T08:26:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 0677e0ae7df8be65ba60753f35e72c738e81184b2d9a4db51e74b2f5da63d21d
+- kind: feat
+- message: feat: Add RAG document ingest pipeline for multi-tenant path
+- checksum: b288d6fa616b284c547179766c5ee8e7ba52af774f4c0db0696999558380debc
