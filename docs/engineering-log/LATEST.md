@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20784
-- when: 2024-09-30T07:15:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20785
+- when: 2024-09-30T07:19:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: 5cfd3c6a29589fb216554a1b428e1dd1e4364a77874db9a393bec5edf6db8e5d
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 0677e0ae7df8be65ba60753f35e72c738e81184b2d9a4db51e74b2f5da63d21d
