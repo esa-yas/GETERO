@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20798
-- when: 2024-09-30T16:39:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20799
+- when: 2024-09-30T16:57:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice (#3798)
-- checksum: 74d9162199e4d411e7d7db33eb37d37e021a19fa97d779b04bad4f1608ab242e
+- kind: perf
+- message: Tune Postgres work_mem for report queries in API gateway
+- checksum: a50b131b2c2ca7d82dbf77c3063afac53c4556a498d3bd868eb63805634beda0
