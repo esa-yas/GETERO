@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20780
-- when: 2024-09-30T05:25:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20781
+- when: 2024-09-30T06:23:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 875ec882327842cca2d2afbd8135ee4e2795d71d47cfa5cbae47eb9da79861dd
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: e667ae8e4502e1402ef259f72cada131f682af0dabab9c5c97a6dd279a84818d
