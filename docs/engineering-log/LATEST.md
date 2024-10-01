@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20806
-- when: 2024-10-01T04:15:16Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20807
+- when: 2024-10-01T05:43:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: c88d1f82c2c8e2e5b3182567c49083203d34d33390a054f90fac5beb731bad2f
+- kind: chore
+- message: chore: Update CI to build AI docker image in API gateway
+- checksum: 054d0ecb0b4e9928bb2ced393cb416a439684eb46470ea5a2216a35b0a9b56c3
