@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20811
-- when: 2024-10-01T10:00:05Z
+- commit_index: 20812
+- when: 2024-10-01T10:39:28Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes behind feature flag
-- checksum: 3ad340750679797336721e5c1cfc212b65486eda8ef0cdbc572aeb76a615a27d
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 538854c4a767f70bedca534453f2bc2eaf91e49c1790c6d7f20b5d08e32e48be

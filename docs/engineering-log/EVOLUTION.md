@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20811 / 37897
+Progress: 20812 / 37897
 
-- `2024-09-29T08:39:37Z` — **Kai Nakamura**: fix: Fix analytics timezone bucket edges (#3772)
 - `2024-09-29T11:05:25Z` — **Theo Martin**: feat: Add LangGraph assistant state machine
 - `2024-09-29T11:38:27Z` — **Kai Nakamura**: security: Redact PII from AI prompt logging
 - `2024-09-29T13:26:36Z` — **Noah Okonkwo**: perf: Optimize vector similarity search filters by org
@@ -44,3 +43,4 @@ Progress: 20811 / 37897
 - `2024-10-01T08:22:43Z` — **Grace Osei**: chore: Bump Next.js to patched security release with better error codes
 - `2024-10-01T09:36:50Z` — **Grace Osei**: fix: Fix analytics timezone bucket edges (#3810)
 - `2024-10-01T10:00:05Z` — **Grace Osei**: chore: Pin Python dependency hashes in lockfile notes behind feature flag
+- `2024-10-01T10:39:28Z` — **Grace Osei**: docs: Add runbook for RAG reindex operations
