@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20829 / 37897
+Progress: 20830 / 37897
 
-- `2024-09-30T11:17:03Z` — **Diego Alvarez**: docs: Document Kubernetes capacity planning (#3790)
 - `2024-09-30T11:58:47Z` — **Ava Chen**: refactor: Split analytics compute from presentation APIs
 - `2024-09-30T12:10:32Z` — **Ava Chen**: Pin Python dependency hashes in lockfile notes
 - `2024-09-30T12:34:45Z` — **Jonah Blake**: Bump Next.js to patched security release
@@ -44,3 +43,4 @@ Progress: 20829 / 37897
 - `2024-10-01T19:27:46Z` — **Ava Chen**: Simplify vector metadata schema mapping
 - `2024-10-01T19:32:36Z` — **Jonah Blake**: Expand e2e coverage for AI assistant UI (#3828)
 - `2024-10-01T19:54:56Z` — **Riley Brooks**: fix: Fix workflow run stuck in running state
+- `2024-10-01T20:53:30Z` — **Hannah Lind**: perf: Optimize vector similarity search filters by org for multi-tenant path
