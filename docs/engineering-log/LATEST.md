@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20830
-- when: 2024-10-01T20:53:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20831
+- when: 2024-10-01T22:34:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org for multi-tenant path
-- checksum: 24827964311977cc18818a08336da3a2d65b6ac6a6ec5e6594aebb50f81d6292
+- kind: fix
+- message: Fix analytics timezone bucket edges in API gateway
+- checksum: 249154f50befc98f0e63778c59aae288f940c5d37f88e1a1e886597993a82e95
