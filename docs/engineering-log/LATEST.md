@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20816
-- when: 2024-10-01T12:43:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20817
+- when: 2024-10-01T13:09:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service with better error codes
-- checksum: f00be904129180006744fe5a2c6d37c6e4574c4ebc8c7814a496a5bea6dfbcdc
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 03ed8ebcc67f50613af0532cb4236fd930c8293dd307130e7386b78904d74486
