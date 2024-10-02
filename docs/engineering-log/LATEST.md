@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20842
-- when: 2024-10-02T09:08:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20843
+- when: 2024-10-02T10:24:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging with better error codes
-- checksum: 7c5f648d173350c16f8af13e6a945baff1f9ad0bf3e6ce8b7629d7e1f56dbdc6
+- kind: fix
+- message: Fix workflow run stuck in running state in API gateway
+- checksum: 5a52a52b5ae957ec0cc91da30fcccacbd5e8d1a5df69d4be648b47fafaad6178
