@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20836
-- when: 2024-10-02T04:58:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20837
+- when: 2024-10-02T07:19:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: 85c6706ffe761d6129449fa82c3984ee6979e17fb84df2d7805ee4271bf4814e
+- kind: security
+- message: security: Isolate vector namespaces per organization across packages
+- checksum: a6b31f28785e2c7098956bd002b13915a379ffa78b30c30762f1d5796fb9494a
