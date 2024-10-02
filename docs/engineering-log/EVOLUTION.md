@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20851 / 37897
+Progress: 20852 / 37897
 
-- `2024-10-01T10:39:28Z` — **Grace Osei**: docs: Add runbook for RAG reindex operations
 - `2024-10-01T10:55:49Z` — **Leo Petrov**: test: Expand e2e coverage for AI assistant UI behind feature flag
 - `2024-10-01T11:42:08Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs for multi-tenant path
 - `2024-10-01T12:39:39Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI behind feature flag
@@ -44,3 +43,4 @@ Progress: 20851 / 37897
 - `2024-10-02T17:51:24Z` — **Hannah Lind**: Optimize vector similarity search filters by org
 - `2024-10-02T18:16:27Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2024-10-02T18:49:23Z` — **Noah Okonkwo**: perf: Tune Postgres work_mem for report queries across packages
+- `2024-10-02T20:28:18Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim with better error codes
