@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20844
-- when: 2024-10-02T12:02:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20845
+- when: 2024-10-02T12:45:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image with better error codes
-- checksum: 8e82d8bad87a46859fe997eb484c85bf75f21bc19b9038e4128e5986fa2611fd
+- kind: docs
+- message: docs: Update ADR for vector database choice behind feature flag
+- checksum: dd7ccf68147be80ac01502df93fa0988ffbc708cfc5a7a1af8c76392a23da055

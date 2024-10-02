@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20844 / 37897
+Progress: 20845 / 37897
 
-- `2024-09-30T22:31:22Z` — **Kai Nakamura**: refactor: Refactor authentication service architecture for multi-tenant path
 - `2024-10-01T04:15:16Z` — **Kai Nakamura**: Fix RAG retriever empty corpus fallback
 - `2024-10-01T05:43:04Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image in API gateway
 - `2024-10-01T07:26:13Z` — **Leo Petrov**: feat: Add distributed tracing hooks
@@ -44,3 +43,4 @@ Progress: 20844 / 37897
 - `2024-10-02T09:08:58Z` — **Riley Brooks**: Redact PII from AI prompt logging with better error codes
 - `2024-10-02T10:24:29Z` — **Diego Alvarez**: Fix workflow run stuck in running state in API gateway
 - `2024-10-02T12:02:20Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image with better error codes
+- `2024-10-02T12:45:20Z` — **Amira Hassan**: docs: Update ADR for vector database choice behind feature flag
