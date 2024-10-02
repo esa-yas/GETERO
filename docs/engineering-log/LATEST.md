@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20855
-- when: 2024-10-02T22:31:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20856
+- when: 2024-10-02T22:36:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org after incident review
-- checksum: c400352d29f7c8d4cddb2c62f29dcbb86f5ea820c9dd7f3bc3d363de76cd7926
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: 5ed5fa825d68cd1997d523a77f9d0aa883bd2fa60b6501346eab897553581f13
