@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20835 / 37897
+Progress: 20836 / 37897
 
-- `2024-09-30T16:34:34Z` — **Jonah Blake**: Document AI microservice threat model across packages
 - `2024-09-30T16:37:28Z` — **Leo Petrov**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2024-09-30T16:39:38Z` — **Theo Martin**: Update ADR for vector database choice (#3798)
 - `2024-09-30T16:57:15Z` — **Sofia Park**: Tune Postgres work_mem for report queries in API gateway
@@ -44,3 +43,4 @@ Progress: 20835 / 37897
 - `2024-10-02T01:45:22Z` — **Amira Hassan**: fix: Fix workflow run stuck in running state for multi-tenant path
 - `2024-10-02T03:30:53Z` — **Sofia Park**: chore: Align compose healthchecks across services behind feature flag
 - `2024-10-02T04:27:50Z` — **Jonah Blake**: Reduce AI cold-start with model warm pool notes with better error codes
+- `2024-10-02T04:58:44Z` — **Grace Osei**: docs: Update ADR for vector database choice after incident review
