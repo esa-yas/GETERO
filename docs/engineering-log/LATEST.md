@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20869
-- when: 2024-10-03T11:12:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 20870
+- when: 2024-10-03T11:41:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice after incident review
-- checksum: 527aaecf879b94e16452715cbe9d82cb08dac036eb7f3ffaeaf2b00f5d23c8a6
+- kind: test
+- message: Add workflow runner failure-path tests across packages
+- checksum: d6d67270a467eb54118e61592ac5361b5ebc362d7e6e8a9ec7c8c8c180862942
