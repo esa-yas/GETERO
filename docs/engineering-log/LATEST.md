@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20889
-- when: 2024-10-03T18:52:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20890
+- when: 2024-10-03T19:57:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture for multi-tenant path
-- checksum: fd445dcc6e4c096bebb6cc15ee31106ce9e75077af8dac57beb8e87f1e455bbe
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: 504c70767451c0d3b5eb1812ef96c2a448548f01989876b1ec3389d8647369d9

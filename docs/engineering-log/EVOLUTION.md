@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20889 / 37897
+Progress: 20890 / 37897
 
-- `2024-10-02T18:16:27Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2024-10-02T18:49:23Z` — **Noah Okonkwo**: perf: Tune Postgres work_mem for report queries across packages
 - `2024-10-02T20:28:18Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim with better error codes
 - `2024-10-02T20:42:18Z` — **Diego Alvarez**: fix: Fix k8s probe path mismatch for AI service across packages
@@ -44,3 +43,4 @@ Progress: 20889 / 37897
 - `2024-10-03T18:31:30Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API behind feature flag
 - `2024-10-03T18:33:42Z` — **Diego Alvarez**: Add Redis cache layer for analytics snapshots
 - `2024-10-03T18:52:30Z` — **Elena Rossi**: refactor: Refactor authentication service architecture for multi-tenant path
+- `2024-10-03T19:57:39Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
