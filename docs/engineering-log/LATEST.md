@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20868
-- when: 2024-10-03T10:25:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20869
+- when: 2024-10-03T11:12:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack
-- checksum: d3ee2a28cc5818e2fb573f739fbf1610bdda66b03d75fe63f0d4bfe7a6f137b9
+- kind: docs
+- message: Update ADR for vector database choice after incident review
+- checksum: 527aaecf879b94e16452715cbe9d82cb08dac036eb7f3ffaeaf2b00f5d23c8a6
