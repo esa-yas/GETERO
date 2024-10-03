@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20862
-- when: 2024-10-03T07:26:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20863
+- when: 2024-10-03T07:31:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges after incident review
-- checksum: 121e2466640f8eeb3b3bbc3ef7d636bbde6b18db5129a6fa084b5e1f74043da7
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries (#3863)
+- checksum: badc22fc71ca0f7bf6d33cf6b9d0b2f6069cfa131177bedb4dd53bfffb17ab63
