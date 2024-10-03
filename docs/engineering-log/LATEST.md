@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20870
-- when: 2024-10-03T11:41:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20871
+- when: 2024-10-03T12:11:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests across packages
-- checksum: d6d67270a467eb54118e61592ac5361b5ebc362d7e6e8a9ec7c8c8c180862942
+- kind: refactor
+- message: Simplify vector metadata schema mapping behind feature flag
+- checksum: d997e9693264fcc0b2445aa645d15c2a0fb3fd7e4368dbaee3e57e557001e86f
