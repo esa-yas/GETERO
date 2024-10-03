@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20867
-- when: 2024-10-03T08:46:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20868
+- when: 2024-10-03T10:25:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image after incident review
-- checksum: b5085461e9a3fdc2df19a76f2e34a5ce1217b65e47756d5063925f6c1215b9fe
+- kind: feat
+- message: Add chroma vector service to compose stack
+- checksum: d3ee2a28cc5818e2fb573f739fbf1610bdda66b03d75fe63f0d4bfe7a6f137b9
