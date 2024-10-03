@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20884
-- when: 2024-10-03T17:57:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20885
+- when: 2024-10-03T18:12:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs behind feature flag
-- checksum: 233164c1ab039d70ad0ab1709d24ea0034331a1ea3d0fbfdf55a8821ef7def4b
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: b428a769a3f5eb627acd0e5c75ee4431c582ddc7143f95369b863764177d7903
