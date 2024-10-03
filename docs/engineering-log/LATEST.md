@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20883
-- when: 2024-10-03T17:54:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20884
+- when: 2024-10-03T17:57:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests for multi-tenant path
-- checksum: b6298511fcfd2ecf22c8b1d0c5fabd0ad487213afcc58f1989171a6ed2ee4cc3
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs behind feature flag
+- checksum: 233164c1ab039d70ad0ab1709d24ea0034331a1ea3d0fbfdf55a8821ef7def4b
