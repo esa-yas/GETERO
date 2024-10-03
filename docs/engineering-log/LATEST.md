@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20876
-- when: 2024-10-03T13:48:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 20877
+- when: 2024-10-03T14:27:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: ec8a8f04336d94c85d3f15ac5867ce97340a80201304883476e010401e0936f5
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: abb9acbf859db363c089d1e19c2221362971d796e03e982f7929a5aa4525256f
