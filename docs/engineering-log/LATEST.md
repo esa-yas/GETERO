@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20871
-- when: 2024-10-03T12:11:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20872
+- when: 2024-10-03T12:29:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping behind feature flag
-- checksum: d997e9693264fcc0b2445aa645d15c2a0fb3fd7e4368dbaee3e57e557001e86f
+- kind: docs
+- message: docs: Publish analytics metric catalog (#3872)
+- checksum: ca37e1b157e252e3ab9df667ee42c7f0e76bd8c3765e385ac1f7f82d85ab8cc6
