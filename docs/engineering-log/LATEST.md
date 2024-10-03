@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20892
-- when: 2024-10-03T20:10:31Z
+- commit_index: 20893
+- when: 2024-10-03T20:16:16Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add meeting summary generation workflow
-- checksum: 53e45a271bc733d9dcb914a94091c99a06901ee6f86f4684245aa6bde02a2a6f
+- message: feat: Add Kubernetes deployment manifests with better error codes
+- checksum: a6dde72ea098ad3be0ac991749827bf2d199419e4b3ce3d59807a7756ed4ef43
