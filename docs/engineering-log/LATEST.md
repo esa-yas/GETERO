@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20895
-- when: 2024-10-04T01:40:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20896
+- when: 2024-10-04T02:37:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels with better error codes
-- checksum: 2faa65296ef90f5bc356416b0755788f26379e0b8c88f69a9ec8b8e00820c3a5
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: e50afa14e1b9c276c4ff9d01ae759f45536fa7dfd6f5566213b5a7667751db23
