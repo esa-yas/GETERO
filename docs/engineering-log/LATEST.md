@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20909
-- when: 2024-10-04T11:25:41Z
+- commit_index: 20910
+- when: 2024-10-04T11:49:14Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow with better error codes
-- checksum: 29f3d5b95a153fdb912893f7bdba2cb248083eb6991d5b450fcbea2ab885ee47
+- kind: fix
+- message: fix: Fix workflow run stuck in running state for multi-tenant path
+- checksum: 63c72fc6bab44ac184072dd6255bb724ee9b0f26b3f6d25dbf7dd2582b6149f8
