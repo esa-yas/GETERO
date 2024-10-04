@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20923
-- when: 2024-10-04T18:02:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20924
+- when: 2024-10-04T18:15:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons
-- checksum: 5f53b79a5060faf0f1f8af47e3608945a9c620f1446f81847d57c1cb39a9e518
+- kind: fix
+- message: fix: Fix workflow run stuck in running state after incident review
+- checksum: 77f25f48f46f340f977b5928bde03e5bfdcbaf37f26e68bd99983f96493896d5
