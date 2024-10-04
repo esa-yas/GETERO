@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20901
-- when: 2024-10-04T08:10:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20902
+- when: 2024-10-04T08:28:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint for multi-tenant path
-- checksum: 4cae58335914a5611b5235c61faf2a42ce75cb6d4541bcdb1ed07e4642e47d42
+- kind: perf
+- message: Tune Postgres work_mem for report queries (#3902)
+- checksum: fa4924103b6f1a8b6e20e11ab41023796e064481aed8a8d2a3ac41ba3f12b033
