@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20927
-- when: 2024-10-04T19:55:36Z
+- commit_index: 20928
+- when: 2024-10-04T19:56:05Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: c7c541ae0880aa0c64d7515476f7adcaf262cacaf87dc7b72219c5c7f004e830
+- kind: refactor
+- message: Refactor authentication service architecture after incident review
+- checksum: 47b507807482a643007e4437722341a5c9b60a446112707aa51c173a1310b8ab
