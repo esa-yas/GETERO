@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20906
-- when: 2024-10-04T10:22:36Z
+- commit_index: 20907
+- when: 2024-10-04T10:42:35Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 35a36d0e85cbc73ca2b2b5be1ea5995aabc6c6cc89ab5c84cfe57b7485a7bd1c
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 9cb6a3dbef778989861a8c9b7270659d036f529597b458de8efed75714f2a516
