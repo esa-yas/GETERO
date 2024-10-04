@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20918
-- when: 2024-10-04T14:52:38Z
+- commit_index: 20919
+- when: 2024-10-04T15:00:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations across packages
-- checksum: b687572a2155d0afd808b4776e3bd711af7742919353b88a008b346538b6819f
+- kind: fix
+- message: Fix embedding batch size overflow (#3919)
+- checksum: a70e6d55b32be146197673345a42d73a8618f661c3214f4b9bdabfd2a0172c77
