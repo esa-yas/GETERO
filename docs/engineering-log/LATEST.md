@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20921
-- when: 2024-10-04T17:09:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20922
+- when: 2024-10-04T17:09:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: chore
-- message: Align compose healthchecks across services (#3921)
-- checksum: ff35ef4e4c063876253037ca19cc958c5a68c6fdb67847d106df149f5ec96a01
+- message: Bump Next.js to patched security release behind feature flag
+- checksum: 48431cda01326f5d15c124d6fda4b5470df2d1a04c978371c1c02a83800db023
