@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20902
-- when: 2024-10-04T08:28:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20903
+- when: 2024-10-04T08:47:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries (#3902)
-- checksum: fa4924103b6f1a8b6e20e11ab41023796e064481aed8a8d2a3ac41ba3f12b033
+- kind: security
+- message: Add allowlist for outbound AI tool calls after incident review
+- checksum: 24b9b589c5e5d0c5a4ec43ae905a3910b24339692cbb0bf9ce59043e2eae7c70
