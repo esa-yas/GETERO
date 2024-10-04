@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20924
-- when: 2024-10-04T18:15:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20925
+- when: 2024-10-04T19:34:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state after incident review
-- checksum: 77f25f48f46f340f977b5928bde03e5bfdcbaf37f26e68bd99983f96493896d5
+- kind: feat
+- message: Add analytics dashboards and widgets schema
+- checksum: f463ad2af3022dbf9d1ea7a04740539f4689d61f2c35b0dcdd53b9761e50292c
