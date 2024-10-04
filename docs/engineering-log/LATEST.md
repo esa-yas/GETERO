@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20920
-- when: 2024-10-04T17:07:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20921
+- when: 2024-10-04T17:09:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes after incident review
-- checksum: de1efecdd8ccd5996a5ba7212585359e11ad51b14f3e35b70aa7a32641f8c476
+- message: Align compose healthchecks across services (#3921)
+- checksum: ff35ef4e4c063876253037ca19cc958c5a68c6fdb67847d106df149f5ec96a01
