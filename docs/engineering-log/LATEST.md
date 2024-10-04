@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20894
-- when: 2024-10-03T21:21:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20895
+- when: 2024-10-04T01:40:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: Add project analytics burndown endpoints (#3894)
-- checksum: ca168f5076984efc2fec5ff0a4ac6bfdfc6b38919b07560eeb596bf2237061b4
+- message: feat: Add learning analytics completion funnels with better error codes
+- checksum: 2faa65296ef90f5bc356416b0755788f26379e0b8c88f69a9ec8b8e00820c3a5
