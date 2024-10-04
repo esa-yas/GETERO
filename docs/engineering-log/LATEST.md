@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20926
-- when: 2024-10-04T19:50:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20927
+- when: 2024-10-04T19:55:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
-- checksum: 475713f2801c3ae15df19d77aba66a5b4557ae47153f50b2650491940801275a
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: c7c541ae0880aa0c64d7515476f7adcaf262cacaf87dc7b72219c5c7f004e830
