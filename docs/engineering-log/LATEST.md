@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20930
-- when: 2024-10-04T23:33:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20931
+- when: 2024-10-05T04:41:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations (#3930)
-- checksum: b5f4f23da4846222d14ff759fdce8a0514d4c2aa15a9ceeafeaf51b9b6a2ef70
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: 2c7c268928fc5165067bbcf3a1ddd41813d51d66e588d659c806c3eaf6eaad70
