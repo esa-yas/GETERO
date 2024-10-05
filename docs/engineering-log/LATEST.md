@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20933
-- when: 2024-10-05T07:03:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 20934
+- when: 2024-10-05T08:02:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests (#3933)
-- checksum: 955a8abf8f0c96d8bcd3720a391b4141fd6a85f81757afb73adabd7c318e4fea
+- kind: security
+- message: security: Harden service-to-service mTLS documentation across packages
+- checksum: 20bc29f15af12e37488bbe7d7e4cabdc59d4971c9ddae4cf1540f782be982e7f
