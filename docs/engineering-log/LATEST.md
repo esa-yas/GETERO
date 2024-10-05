@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20932
-- when: 2024-10-05T07:00:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20933
+- when: 2024-10-05T07:03:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests for multi-tenant path
-- checksum: 6b15313d8c695d3d627e9942a609978123540d7204f70e74a3e56851c49256f6
+- kind: test
+- message: test: Add workflow runner failure-path tests (#3933)
+- checksum: 955a8abf8f0c96d8bcd3720a391b4141fd6a85f81757afb73adabd7c318e4fea
