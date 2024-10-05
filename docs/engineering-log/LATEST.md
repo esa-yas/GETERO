@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20935
-- when: 2024-10-05T08:20:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 20936
+- when: 2024-10-05T08:26:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls in API gateway
-- checksum: f4bf91c95c6782f74828712922bc9f9a3d427ed1929ce7b3e807d6d40cbe36d8
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations in API gateway
+- checksum: ccfec34f5aa41cb94f215eb85ccf8701eb625c4aa416d1344c5225da0667a896
