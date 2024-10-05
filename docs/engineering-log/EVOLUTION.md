@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20941 / 37897
+Progress: 20942 / 37897
 
-- `2024-10-04T08:28:05Z` — **Hannah Lind**: Tune Postgres work_mem for report queries (#3902)
 - `2024-10-04T08:47:24Z` — **Marcus Webb**: Add allowlist for outbound AI tool calls after incident review
 - `2024-10-04T09:26:35Z` — **Marcus Webb**: Document AI microservice threat model
 - `2024-10-04T09:57:30Z` — **Marcus Webb**: Modularize LangChain tool registrations
@@ -44,3 +43,4 @@ Progress: 20941 / 37897
 - `2024-10-05T12:54:20Z` — **Marcus Webb**: refactor: Refactor authentication service architecture with better error codes
 - `2024-10-05T13:37:37Z` — **Amira Hassan**: refactor: Refactor authentication service architecture
 - `2024-10-05T22:42:24Z` — **Amira Hassan**: Optimize vector similarity search filters by org
+- `2024-10-05T23:53:18Z` — **Riley Brooks**: Update CI to build AI docker image (#3942)
