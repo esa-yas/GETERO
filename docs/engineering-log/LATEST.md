@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20931
-- when: 2024-10-05T04:41:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 20932
+- when: 2024-10-05T07:00:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: Add meeting summary generation workflow
-- checksum: 2c7c268928fc5165067bbcf3a1ddd41813d51d66e588d659c806c3eaf6eaad70
+- message: Add Kubernetes deployment manifests for multi-tenant path
+- checksum: 6b15313d8c695d3d627e9942a609978123540d7204f70e74a3e56851c49256f6
