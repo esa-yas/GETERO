@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20942 / 37897
+Progress: 20943 / 37897
 
-- `2024-10-04T08:47:24Z` — **Marcus Webb**: Add allowlist for outbound AI tool calls after incident review
 - `2024-10-04T09:26:35Z` — **Marcus Webb**: Document AI microservice threat model
 - `2024-10-04T09:57:30Z` — **Marcus Webb**: Modularize LangChain tool registrations
 - `2024-10-04T10:22:36Z` — **Amira Hassan**: test: Add workflow runner failure-path tests
@@ -44,3 +43,4 @@ Progress: 20942 / 37897
 - `2024-10-05T13:37:37Z` — **Amira Hassan**: refactor: Refactor authentication service architecture
 - `2024-10-05T22:42:24Z` — **Amira Hassan**: Optimize vector similarity search filters by org
 - `2024-10-05T23:53:18Z` — **Riley Brooks**: Update CI to build AI docker image (#3942)
+- `2024-10-06T04:39:38Z` — **Grace Osei**: fix: Fix k8s probe path mismatch for AI service
