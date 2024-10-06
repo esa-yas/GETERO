@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20950
-- when: 2024-10-06T19:05:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20951
+- when: 2024-10-06T19:30:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs after incident review
-- checksum: fce7535f4ff2c1a47d9ef94f69ebdfaa2c15905717a1cc80d96b2780b2ecdd27
+- kind: feat
+- message: Add distributed tracing hooks
+- checksum: e48746cf3448ed07f0f8fc14e942b3d08a3b46fb89a02738362321cd88e7b366
