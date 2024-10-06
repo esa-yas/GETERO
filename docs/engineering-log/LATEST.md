@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20951
-- when: 2024-10-06T19:30:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 20952
+- when: 2024-10-06T22:04:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks
-- checksum: e48746cf3448ed07f0f8fc14e942b3d08a3b46fb89a02738362321cd88e7b366
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: ed985e2201917a5524126192c8d231ae4a57bc7ff370e955a23c6208b9cb6371
