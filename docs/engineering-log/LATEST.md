@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20972
-- when: 2024-10-07T16:27:01Z
+- commit_index: 20973
+- when: 2024-10-07T17:12:49Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization in API gateway
-- checksum: 1c2c9485a05e33da9f876bea5132120653bbb897517aff10f2684e1465bcc464
+- kind: feat
+- message: feat: Add AI-generated executive report endpoint behind feature flag
+- checksum: e6f0d9a67c2f32d1a405615eb70d780f5bb3e9be60488b3c9b0401a204e0a16d
