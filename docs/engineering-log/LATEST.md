@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20959
-- when: 2024-10-07T08:53:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 20960
+- when: 2024-10-07T09:37:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers in API gateway
-- checksum: d1fa1347a973a9683e9d438f10b74a0809108477919a5d28218bb236fb414358
+- kind: refactor
+- message: Split analytics compute from presentation APIs behind feature flag
+- checksum: 2cd52d1c8bfae4910c530aa73c15ed9317b51b5032b6b4962f8f42aefb049ce0
