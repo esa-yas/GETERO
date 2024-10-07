@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20955
-- when: 2024-10-07T04:24:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20956
+- when: 2024-10-07T04:26:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold
-- checksum: 6e893369c50ac9565b31d29ad177b85463af0f34d06010e58a23cdf8211668f5
+- kind: security
+- message: security: Redact PII from AI prompt logging
+- checksum: 2be22a6169a43b6cebdb3bd9f1c1e67ffc18def40f03e1c24317de1f87e0ef82
