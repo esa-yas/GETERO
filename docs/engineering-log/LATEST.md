@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20956
-- when: 2024-10-07T04:26:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20957
+- when: 2024-10-07T05:23:46Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging
-- checksum: 2be22a6169a43b6cebdb3bd9f1c1e67ffc18def40f03e1c24317de1f87e0ef82
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback after incident review
+- checksum: 5bbef834c4c43423ab63a8a687cdfde87327432131be5890430b88cd039697aa
