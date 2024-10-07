@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20977
-- when: 2024-10-07T19:31:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 20978
+- when: 2024-10-07T19:32:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: a610485cf9962df1a0a4c04a3ab186dac851e7e7260973e4bda84d75892c1204
+- kind: fix
+- message: Fix embedding batch size overflow for multi-tenant path
+- checksum: 3d035d056e152a52cf27deb1fc650c82ef62ebfd0597f402f6b645f8eec76884
