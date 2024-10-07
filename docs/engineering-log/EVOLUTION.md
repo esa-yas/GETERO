@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20957 / 37897
+Progress: 20958 / 37897
 
-- `2024-10-04T14:52:38Z` — **Riley Brooks**: refactor: Modularize LangChain tool registrations across packages
 - `2024-10-04T15:00:40Z` — **Riley Brooks**: Fix embedding batch size overflow (#3919)
 - `2024-10-04T17:07:02Z` — **Sofia Park**: chore: Pin Python dependency hashes in lockfile notes after incident review
 - `2024-10-04T17:09:02Z` — **Ava Chen**: Align compose healthchecks across services (#3921)
@@ -44,3 +43,4 @@ Progress: 20957 / 37897
 - `2024-10-07T04:24:08Z` — **Theo Martin**: Introduce AI microservice FastAPI scaffold
 - `2024-10-07T04:26:28Z` — **Noah Okonkwo**: security: Redact PII from AI prompt logging
 - `2024-10-07T05:23:46Z` — **Grace Osei**: Fix RAG retriever empty corpus fallback after incident review
+- `2024-10-07T06:30:29Z` — **Grace Osei**: Add allowlist for outbound AI tool calls

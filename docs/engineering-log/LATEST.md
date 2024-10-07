@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20957
-- when: 2024-10-07T05:23:46Z
+- commit_index: 20958
+- when: 2024-10-07T06:30:29Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback after incident review
-- checksum: 5bbef834c4c43423ab63a8a687cdfde87327432131be5890430b88cd039697aa
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 54ee868fe61c7554b5c00589abe8b2ec4f2e1b94846156f07bc2dfdd2978b9b1
