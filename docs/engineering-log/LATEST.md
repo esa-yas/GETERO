@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20998
-- when: 2024-10-08T19:03:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 20999
+- when: 2024-10-08T19:18:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: a1ae633da398d76b0111d859e07f7e2763b5072b365185a287d89c594a88b3e8
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: d24eb9a6f9e3d117cef6738e75163ac7c392e4210e25536d916dbc442162d900
