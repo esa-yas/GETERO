@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20992
-- when: 2024-10-08T15:39:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 20993
+- when: 2024-10-08T15:43:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image in API gateway
-- checksum: 4e1a9bda817478fb23e6dca968ceb403e06d754d3c354ef0687a8240662f0fb7
+- kind: docs
+- message: Document Kubernetes capacity planning for multi-tenant path
+- checksum: f722e3b27fd3065d493ff6c85ce962226e1e5fee67fa3c0b52166f290f3144bd
