@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20987
-- when: 2024-10-08T10:34:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 20988
+- when: 2024-10-08T11:49:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: f7424e4375cbe705d45689a7221df66391a03e4094188f942ce892c965d41554
+- kind: perf
+- message: Parallelize analytics snapshot workers across packages
+- checksum: 6f14c168bba7b68acfc08fe0f3a34302c8975908a1eb317399b6101fe9706194
