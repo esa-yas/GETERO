@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20990
-- when: 2024-10-08T13:12:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 20991
+- when: 2024-10-08T14:53:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI for multi-tenant path
-- checksum: 029e7dde404a097b6be880e473555b91a075bedf8d5a701fbbcdc05f9755d589
+- kind: feat
+- message: Add Kubernetes deployment manifests with better error codes
+- checksum: 1fa7b14c98490ca444e971d521e7ea6b105bb68aee82abb824b360cf32ce74ce
