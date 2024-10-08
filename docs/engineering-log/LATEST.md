@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20988
-- when: 2024-10-08T11:49:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 20989
+- when: 2024-10-08T12:54:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers across packages
-- checksum: 6f14c168bba7b68acfc08fe0f3a34302c8975908a1eb317399b6101fe9706194
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback across packages
+- checksum: f9eb0913283b6b4a2e1854a6172eb2d6e7d43699730fd353cc736882fd39911f

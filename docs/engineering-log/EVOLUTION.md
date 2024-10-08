@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20988 / 37897
+Progress: 20989 / 37897
 
-- `2024-10-06T19:04:07Z` — **Leo Petrov**: test: Add workflow runner failure-path tests across packages
 - `2024-10-06T19:05:29Z` — **Riley Brooks**: refactor: Split analytics compute from presentation APIs after incident review
 - `2024-10-06T19:30:37Z` — **Ava Chen**: Add distributed tracing hooks
 - `2024-10-06T22:04:05Z` — **Sofia Park**: Fix Redis cache stampede on KPI endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 20988 / 37897
 - `2024-10-08T10:12:39Z` — **Theo Martin**: Optimize vector similarity search filters by org behind feature flag
 - `2024-10-08T10:34:25Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service
 - `2024-10-08T11:49:44Z` — **Elena Rossi**: Parallelize analytics snapshot workers across packages
+- `2024-10-08T12:54:44Z` — **Marcus Webb**: Fix RAG retriever empty corpus fallback across packages
