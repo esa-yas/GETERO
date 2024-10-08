@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20999
-- when: 2024-10-08T19:18:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21000
+- when: 2024-10-08T19:28:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: d24eb9a6f9e3d117cef6738e75163ac7c392e4210e25536d916dbc442162d900
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
+- checksum: 0847b4d547c77b79fe4bce2e7ffb55d04c850bd860ce1a3d0a1428a967834127
