@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20979
-- when: 2024-10-07T19:58:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 20980
+- when: 2024-10-08T02:06:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping
-- checksum: 5faa304054ce415c0fd1a834a495b81e752b87cc2a0b1a933352a0b30023857b
+- kind: fix
+- message: Fix workflow run stuck in running state behind feature flag
+- checksum: d7f8b813e060c064f6fe70d7266b6df4ccc29905a96f5593af5f0da2c8191a8c
