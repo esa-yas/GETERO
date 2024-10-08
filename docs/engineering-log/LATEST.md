@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21005
-- when: 2024-10-08T20:29:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21006
+- when: 2024-10-08T21:25:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 061e3784bda87ebaedb92028526748a5c112064e66d6ff386e2fb89a6da1cd72
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 082e479fadfa2c0cfec274f203020a7c95a77153ce54003f00c007c07e38b15e
