@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21000
-- when: 2024-10-08T19:28:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21001
+- when: 2024-10-08T19:42:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: 0847b4d547c77b79fe4bce2e7ffb55d04c850bd860ce1a3d0a1428a967834127
+- kind: docs
+- message: docs: Document AI microservice threat model across packages
+- checksum: 3c753f2624990a5a2658dace78a8adfd64ef09a182f7c608dd23719da0934d5d
