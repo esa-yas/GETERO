@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 20980
-- when: 2024-10-08T02:06:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 20981
+- when: 2024-10-08T07:31:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix workflow run stuck in running state behind feature flag
-- checksum: d7f8b813e060c064f6fe70d7266b6df4ccc29905a96f5593af5f0da2c8191a8c
+- message: fix: Fix AI JWT forwarding tenant claim (#3981)
+- checksum: 1f30973a3633de6dbd7c8a1a2fc268f46fb4af73f298249242062d9d52dd286e

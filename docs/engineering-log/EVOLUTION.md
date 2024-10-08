@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20980 / 37897
+Progress: 20981 / 37897
 
-- `2024-10-05T22:42:24Z` — **Amira Hassan**: Optimize vector similarity search filters by org
 - `2024-10-05T23:53:18Z` — **Riley Brooks**: Update CI to build AI docker image (#3942)
 - `2024-10-06T04:39:38Z` — **Grace Osei**: fix: Fix k8s probe path mismatch for AI service
 - `2024-10-06T10:58:31Z` — **Jonah Blake**: Pin Python dependency hashes in lockfile notes
@@ -44,3 +43,4 @@ Progress: 20980 / 37897
 - `2024-10-07T19:32:26Z` — **Ava Chen**: Fix embedding batch size overflow for multi-tenant path
 - `2024-10-07T19:58:08Z` — **Hannah Lind**: Simplify vector metadata schema mapping
 - `2024-10-08T02:06:01Z` — **Noah Okonkwo**: Fix workflow run stuck in running state behind feature flag
+- `2024-10-08T07:31:06Z` — **Theo Martin**: fix: Fix AI JWT forwarding tenant claim (#3981)
