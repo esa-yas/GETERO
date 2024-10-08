@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20991 / 37897
+Progress: 20992 / 37897
 
-- `2024-10-06T22:04:05Z` — **Sofia Park**: Fix Redis cache stampede on KPI endpoints in API gateway
 - `2024-10-07T01:28:51Z` — **Marcus Webb**: test: Add AI health and rag unit tests
 - `2024-10-07T02:42:16Z` — **Marcus Webb**: Align compose healthchecks across services
 - `2024-10-07T04:24:08Z` — **Theo Martin**: Introduce AI microservice FastAPI scaffold
@@ -44,3 +43,4 @@ Progress: 20991 / 37897
 - `2024-10-08T12:54:44Z` — **Marcus Webb**: Fix RAG retriever empty corpus fallback across packages
 - `2024-10-08T13:12:08Z` — **Sofia Park**: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2024-10-08T14:53:15Z` — **Leo Petrov**: Add Kubernetes deployment manifests with better error codes
+- `2024-10-08T15:39:13Z` — **Leo Petrov**: chore: Update CI to build AI docker image in API gateway
