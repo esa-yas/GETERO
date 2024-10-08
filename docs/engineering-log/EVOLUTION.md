@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 20986 / 37897
+Progress: 20987 / 37897
 
-- `2024-10-06T17:27:21Z` — **Amira Hassan**: feat: Add employee analytics retention metrics across packages
 - `2024-10-06T18:38:01Z` — **Sofia Park**: feat: Add AI-generated executive report endpoint behind feature flag
 - `2024-10-06T19:04:07Z` — **Leo Petrov**: test: Add workflow runner failure-path tests across packages
 - `2024-10-06T19:05:29Z` — **Riley Brooks**: refactor: Split analytics compute from presentation APIs after incident review
@@ -44,3 +43,4 @@ Progress: 20986 / 37897
 - `2024-10-08T09:04:37Z` — **Priya Nair**: Introduce AI microservice FastAPI scaffold in API gateway
 - `2024-10-08T09:55:45Z` — **Grace Osei**: fix: Fix RAG retriever empty corpus fallback after incident review
 - `2024-10-08T10:12:39Z` — **Theo Martin**: Optimize vector similarity search filters by org behind feature flag
+- `2024-10-08T10:34:25Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service
