@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21003
-- when: 2024-10-08T19:52:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21004
+- when: 2024-10-08T19:56:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs after incident review
-- checksum: 3e6bd81b8eb10389843b93012ee98dec13d5098551ad90b751079753d532874c
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks for multi-tenant path
+- checksum: fe5abc12f4334624f5a9f7b725eb7b1d8c7e6cc211df52af35a56e68a5155398
