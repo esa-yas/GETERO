@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21019
-- when: 2024-10-09T12:29:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21020
+- when: 2024-10-09T12:42:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries (#4019)
-- checksum: c100e9f6ef8543355c87aca79dabba67bf4b8f502ea5f720928afe6208d81b82
+- kind: feat
+- message: feat: Add learning analytics completion funnels with better error codes
+- checksum: 636aae4024eeb5429512e9602a4aa67aebb759a5c53c3a565c16658a2c891c68
