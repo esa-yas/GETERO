@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21010
-- when: 2024-10-09T07:21:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21011
+- when: 2024-10-09T07:33:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests (#4010)
-- checksum: 8f8c3fec343fafb1d1f22a2d5cc6ddb8636ba4ae665f1f9877454ce1af39874c
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: 8ee8c4f5ad79dc4cfd33452fc58e35e8f2fb152e0680d8f225c39f52764d6f4a
