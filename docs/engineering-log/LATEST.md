@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21036
-- when: 2024-10-09T19:22:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21037
+- when: 2024-10-09T20:49:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: 1161e5d20552a4e676d682cf74431ce277afd50ed46f6dedf95b5bd89a2b40b2
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim across packages
+- checksum: 70ccb1f4c93705df2efaec58fdee5836f9d11ce958ce689feb28949645ea41a6
