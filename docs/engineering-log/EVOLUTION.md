@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21008 / 37897
+Progress: 21009 / 37897
 
-- `2024-10-07T14:48:06Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
 - `2024-10-07T15:09:29Z` — **Priya Nair**: Add automated workflow definition model
 - `2024-10-07T15:33:10Z` — **Sofia Park**: Harden service-to-service mTLS documentation after incident review
 - `2024-10-07T16:27:01Z` — **Elena Rossi**: Isolate vector namespaces per organization in API gateway
@@ -44,3 +43,4 @@ Progress: 21008 / 37897
 - `2024-10-08T21:25:06Z` — **Priya Nair**: refactor: Refactor authentication service architecture
 - `2024-10-09T00:03:59Z` — **Noah Okonkwo**: feat: Add chroma vector service to compose stack behind feature flag
 - `2024-10-09T05:07:00Z` — **Noah Okonkwo**: Modularize LangChain tool registrations
+- `2024-10-09T05:38:36Z` — **Hannah Lind**: feat: Add read-replica routing guidance in docs across packages
