@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21017 / 37897
+Progress: 21018 / 37897
 
-- `2024-10-07T19:32:26Z` — **Ava Chen**: Fix embedding batch size overflow for multi-tenant path
 - `2024-10-07T19:58:08Z` — **Hannah Lind**: Simplify vector metadata schema mapping
 - `2024-10-08T02:06:01Z` — **Noah Okonkwo**: Fix workflow run stuck in running state behind feature flag
 - `2024-10-08T07:31:06Z` — **Theo Martin**: fix: Fix AI JWT forwarding tenant claim (#3981)
@@ -44,3 +43,4 @@ Progress: 21017 / 37897
 - `2024-10-09T09:38:27Z` — **Marcus Webb**: chore: Align compose healthchecks across services across packages
 - `2024-10-09T10:08:24Z` — **Riley Brooks**: Add read-replica routing guidance in docs
 - `2024-10-09T11:23:55Z` — **Marcus Webb**: Split analytics compute from presentation APIs (#4017)
+- `2024-10-09T11:39:19Z` — **Ava Chen**: fix: Fix RAG retriever empty corpus fallback
