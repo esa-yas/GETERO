@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21026
-- when: 2024-10-09T14:35:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21027
+- when: 2024-10-09T14:41:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix workflow run stuck in running state with better error codes
-- checksum: 0a93a9914c8837702414178d1cd3b26ef7f3f444c4e0164dd39e6a927d299e2b
+- message: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 72952200e8a8db8fb6c0d2ff56d3ef3d1f2884143c16806c159395a73fbc9de6
