@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21024 / 37897
+Progress: 21025 / 37897
 
-- `2024-10-08T09:55:45Z` — **Grace Osei**: fix: Fix RAG retriever empty corpus fallback after incident review
 - `2024-10-08T10:12:39Z` — **Theo Martin**: Optimize vector similarity search filters by org behind feature flag
 - `2024-10-08T10:34:25Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service
 - `2024-10-08T11:49:44Z` — **Elena Rossi**: Parallelize analytics snapshot workers across packages
@@ -44,3 +43,4 @@ Progress: 21024 / 37897
 - `2024-10-09T13:05:29Z` — **Diego Alvarez**: Bump Next.js to patched security release
 - `2024-10-09T13:35:00Z` — **Kai Nakamura**: test: Add AI health and rag unit tests
 - `2024-10-09T13:58:29Z` — **Sofia Park**: test: Add analytics aggregation integration tests for multi-tenant path
+- `2024-10-09T14:33:25Z` — **Sofia Park**: fix: Fix AI JWT forwarding tenant claim (#4025)

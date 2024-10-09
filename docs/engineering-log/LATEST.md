@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21024
-- when: 2024-10-09T13:58:29Z
+- commit_index: 21025
+- when: 2024-10-09T14:33:25Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests for multi-tenant path
-- checksum: f46db48c7cd49e98ca1e2e8e1af875e0d2180a0c5da4076c2da671dfa2333e90
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim (#4025)
+- checksum: f780273a6a2c74d7f97dc5a3a82f4a78e793f8e3c817d3c01a1622b452a16689
