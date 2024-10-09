@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21020
-- when: 2024-10-09T12:42:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21021
+- when: 2024-10-09T12:59:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels with better error codes
-- checksum: 636aae4024eeb5429512e9602a4aa67aebb759a5c53c3a565c16658a2c891c68
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: 0af78e4c55729c4cc6eac12514af9f446b5f33670858eecc4f4baa812f72fc5a
