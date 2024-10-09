@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21032
-- when: 2024-10-09T17:41:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21033
+- when: 2024-10-09T18:04:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs behind feature flag
-- checksum: 425b56425508af8c6c0bf0ad1a0a04b9decb99d807943a064f7d0b6c7f50f590
+- message: feat: Introduce AI microservice FastAPI scaffold after incident review
+- checksum: 9c7d12ba8ce0641526ec783b1aef87e486eff4fd48275060f60cda6435e830cc
