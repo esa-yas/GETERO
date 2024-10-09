@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21009
-- when: 2024-10-09T05:38:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21010
+- when: 2024-10-09T07:21:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs across packages
-- checksum: c06e93000c976abaa3b14acb33ec7b7c27a174d83c3b7465279339b1a6bf50a7
+- kind: test
+- message: test: Add analytics aggregation integration tests (#4010)
+- checksum: 8f8c3fec343fafb1d1f22a2d5cc6ddb8636ba4ae665f1f9877454ce1af39874c
