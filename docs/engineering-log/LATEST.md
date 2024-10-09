@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21016
-- when: 2024-10-09T10:08:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21017
+- when: 2024-10-09T11:23:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs
-- checksum: ac2b5269dc44b2fedfdd575cf0464640783319ac0003f2ceeb0bb965471bf17a
+- kind: refactor
+- message: Split analytics compute from presentation APIs (#4017)
+- checksum: 10ce9c961b9eedb713ebef9b593396826c06b2d118c8e475694158944480d92b
