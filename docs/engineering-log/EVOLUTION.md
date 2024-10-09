@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21011 / 37897
+Progress: 21012 / 37897
 
-- `2024-10-07T16:27:01Z` — **Elena Rossi**: Isolate vector namespaces per organization in API gateway
 - `2024-10-07T17:12:49Z` — **Elena Rossi**: feat: Add AI-generated executive report endpoint behind feature flag
 - `2024-10-07T17:34:46Z` — **Noah Okonkwo**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2024-10-07T18:08:46Z` — **Grace Osei**: security: Enforce SSO session policy scaffolding after incident review
@@ -44,3 +43,4 @@ Progress: 21011 / 37897
 - `2024-10-09T05:38:36Z` — **Hannah Lind**: feat: Add read-replica routing guidance in docs across packages
 - `2024-10-09T07:21:28Z` — **Theo Martin**: test: Add analytics aggregation integration tests (#4010)
 - `2024-10-09T07:33:35Z` — **Amira Hassan**: chore: Pin Python dependency hashes in lockfile notes after incident review
+- `2024-10-09T08:11:08Z` — **Amira Hassan**: Add read-replica routing guidance in docs for multi-tenant path
