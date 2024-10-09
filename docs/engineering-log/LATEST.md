@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21034
-- when: 2024-10-09T18:50:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21035
+- when: 2024-10-09T19:07:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation in API gateway
-- checksum: b71ef74f7e59e90ab31f13bbbf536020a5b72ae17eab7219855765bc2365a19e
+- kind: feat
+- message: feat: Add custom saved report builder behind feature flag
+- checksum: 7625219134a4f17b7a6ff367048ee6c2d98c392bc60bbed536916988abc0255b
