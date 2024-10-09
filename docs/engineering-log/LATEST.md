@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21037
-- when: 2024-10-09T20:49:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21038
+- when: 2024-10-09T23:06:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim across packages
-- checksum: 70ccb1f4c93705df2efaec58fdee5836f9d11ce958ce689feb28949645ea41a6
+- kind: perf
+- message: Parallelize analytics snapshot workers
+- checksum: 6b295bbbc408e2b161915fbd095db9b761d3eac1ecc146bd54a8e80a33e6e4ee
