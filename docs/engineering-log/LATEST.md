@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21031
-- when: 2024-10-09T17:26:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21032
+- when: 2024-10-09T17:41:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests after incident review
-- checksum: 5b2b625bdca745ea861b3baa2ddd92dd4701bc4ba5fcff47c4762058c510623d
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 425b56425508af8c6c0bf0ad1a0a04b9decb99d807943a064f7d0b6c7f50f590
