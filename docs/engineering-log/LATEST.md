@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21027
-- when: 2024-10-09T14:41:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21028
+- when: 2024-10-09T16:09:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: 72952200e8a8db8fb6c0d2ff56d3ef3d1f2884143c16806c159395a73fbc9de6
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs across packages
+- checksum: 111e2f84f4ceaa061ae83b9c1e95a73bc8df0b0d96dcdbe49617c59280ed0e95
