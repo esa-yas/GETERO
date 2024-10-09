@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21035
-- when: 2024-10-09T19:07:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21036
+- when: 2024-10-09T19:22:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder behind feature flag
-- checksum: 7625219134a4f17b7a6ff367048ee6c2d98c392bc60bbed536916988abc0255b
+- message: feat: Add distributed tracing hooks
+- checksum: 1161e5d20552a4e676d682cf74431ce277afd50ed46f6dedf95b5bd89a2b40b2
