@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21012
-- when: 2024-10-09T08:11:08Z
+- commit_index: 21013
+- when: 2024-10-09T08:14:28Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs for multi-tenant path
-- checksum: be7e75564ae3c77b4cfc3cad40606bfa43cc14a202384fe8d63a9bb5c57efc86
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: 99ae489a4083a3d0d6a31e886b27d61e77bbbf0bc2fca89c9be3e6c98357c959
