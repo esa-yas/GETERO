@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21018
-- when: 2024-10-09T11:39:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21019
+- when: 2024-10-09T12:29:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: 64e8f6f8267e2661f37c605689c36f2a49d2e3f4920328fe80ea1aff621d47f7
+- kind: perf
+- message: Tune Postgres work_mem for report queries (#4019)
+- checksum: c100e9f6ef8543355c87aca79dabba67bf4b8f502ea5f720928afe6208d81b82
