@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21040
-- when: 2024-10-10T04:25:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21041
+- when: 2024-10-10T06:38:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 8e0304472cf566fbad6d61622616071f9ba2c482c67922b7eb36a67d1db8ad3d
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: 80b0286e8c51649c168189380f158c7c975ee1f88a7b2ca6a85bc005781c87dd
