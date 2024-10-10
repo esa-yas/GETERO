@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21064 / 37897
+Progress: 21065 / 37897
 
-- `2024-10-09T14:33:25Z` — **Sofia Park**: fix: Fix AI JWT forwarding tenant claim (#4025)
 - `2024-10-09T14:35:45Z` — **Riley Brooks**: Fix workflow run stuck in running state with better error codes
 - `2024-10-09T14:41:31Z` — **Diego Alvarez**: Fix Redis cache stampede on KPI endpoints across packages
 - `2024-10-09T16:09:09Z` — **Grace Osei**: feat: Add read-replica routing guidance in docs across packages
@@ -44,3 +43,4 @@ Progress: 21064 / 37897
 - `2024-10-10T18:29:57Z` — **Kai Nakamura**: Cache embedding results for duplicate chunks
 - `2024-10-10T18:58:40Z` — **Leo Petrov**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2024-10-10T20:05:06Z` — **Hannah Lind**: Document Kubernetes capacity planning in API gateway
+- `2024-10-10T20:51:46Z` — **Hannah Lind**: Harden service-to-service mTLS documentation in API gateway
