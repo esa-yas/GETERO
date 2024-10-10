@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21053 / 37897
+Progress: 21054 / 37897
 
-- `2024-10-09T08:37:15Z` — **Leo Petrov**: Add custom saved report builder for multi-tenant path
 - `2024-10-09T09:38:27Z` — **Marcus Webb**: chore: Align compose healthchecks across services across packages
 - `2024-10-09T10:08:24Z` — **Riley Brooks**: Add read-replica routing guidance in docs
 - `2024-10-09T11:23:55Z` — **Marcus Webb**: Split analytics compute from presentation APIs (#4017)
@@ -44,3 +43,4 @@ Progress: 21053 / 37897
 - `2024-10-10T13:11:53Z` — **Jonah Blake**: perf: Optimize vector similarity search filters by org in API gateway
 - `2024-10-10T13:50:55Z` — **Jonah Blake**: perf: Optimize vector similarity search filters by org with better error codes
 - `2024-10-10T14:04:50Z` — **Priya Nair**: Fix workflow run stuck in running state
+- `2024-10-10T14:45:15Z` — **Hannah Lind**: feat: Add chroma vector service to compose stack behind feature flag
