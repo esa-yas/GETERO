@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21038
-- when: 2024-10-09T23:06:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21039
+- when: 2024-10-10T02:24:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 6b295bbbc408e2b161915fbd095db9b761d3eac1ecc146bd54a8e80a33e6e4ee
+- kind: test
+- message: Add analytics aggregation integration tests behind feature flag
+- checksum: b83c86a4a79aa3e9cef916699d8a92e25139292f437f04ab457815fb1afa0dcd
