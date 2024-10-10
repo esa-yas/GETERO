@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21054
-- when: 2024-10-10T14:45:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21055
+- when: 2024-10-10T14:51:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add chroma vector service to compose stack behind feature flag
-- checksum: 46533b5264d76deb478be4c00bc029de85b81ba45b63b2a470a277fd4272f1fc
+- message: feat: Add distributed tracing hooks (#4055)
+- checksum: 3362dbcd0932c0d43cad19107805c7fb9ef88387eb1c28951972e9fa0f70a3ca
