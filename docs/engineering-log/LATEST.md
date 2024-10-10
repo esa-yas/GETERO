@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21055
-- when: 2024-10-10T14:51:17Z
+- commit_index: 21056
+- when: 2024-10-10T15:07:08Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks (#4055)
-- checksum: 3362dbcd0932c0d43cad19107805c7fb9ef88387eb1c28951972e9fa0f70a3ca
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel across packages
+- checksum: a546083dc5ab2375e458ae1779f6c86096d7abb15bd7cf8cdcce15111dd2d062
