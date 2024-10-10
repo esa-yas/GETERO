@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21067
-- when: 2024-10-10T23:31:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21068
+- when: 2024-10-10T23:41:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes (#4067)
-- checksum: 5eae35f908fee8db4440b1bdbb5b8d2f6c5633a4616d4501fab77986e531e9c3
+- kind: feat
+- message: Add read-replica routing guidance in docs
+- checksum: ad2c059cf2c7672f6c42340a5bbf587e7f05eecccb1937534876b6b8500426a6
