@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21041
-- when: 2024-10-10T06:38:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21042
+- when: 2024-10-10T07:15:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping
-- checksum: 80b0286e8c51649c168189380f158c7c975ee1f88a7b2ca6a85bc005781c87dd
+- kind: feat
+- message: feat: Add employee analytics retention metrics behind feature flag
+- checksum: 2584ce1c1680f7d86ca0ce61d5dc8f588684e460a48a80ca80a45c2cbbc3604e
