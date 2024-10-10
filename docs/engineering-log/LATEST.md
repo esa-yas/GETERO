@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21050
-- when: 2024-10-10T13:03:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21051
+- when: 2024-10-10T13:11:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 24c60da2bda3b366135627f8deb01b4aa1b7010dc43bf45e244be866335dcbb3
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org in API gateway
+- checksum: 7a760b31f669c6a786a52f466c9031240a26aa1bc04a64b0a33bb5e9ac5cd6a4
