@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21062
-- when: 2024-10-10T18:29:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21063
+- when: 2024-10-10T18:58:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 60169baf69d082fbe56269902506db1516f68112aad2fb02808f6f00fdb0ba7c
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- checksum: 2aed502df9b8c091a9aeb73d90041d6a0b36a2f1d05c9ec0e7824a04c91e5d36
