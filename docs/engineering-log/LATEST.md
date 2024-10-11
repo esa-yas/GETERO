@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21077
-- when: 2024-10-11T11:41:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21078
+- when: 2024-10-11T11:51:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 80ec9194c31d84678531ee55f7be3bf87cdcd0180f8b04eaa6dbf90804a70fe5
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: c90e783617f533d4b2ac8b1d048581a03decf0e78fc8c9909ffb0403b09d3d51
