@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21083
-- when: 2024-10-11T13:02:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21084
+- when: 2024-10-11T13:46:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service after incident review
-- checksum: 8f94c4b9e05dd4cfad61443d5a0499950238077137127964f85e5685dfbc83fe
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 4bbce7ca45f8d52a11ea749d51e6bf560cdd786ee965f9dfe39fa1a7c5574208
