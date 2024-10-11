@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21069
-- when: 2024-10-11T01:59:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21070
+- when: 2024-10-11T05:43:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 178ad726188f8e0ae97a7017bd8691d2e5b9c1505a50c7cadd3bc7079ba4f3be
+- kind: fix
+- message: fix: Fix workflow run stuck in running state across packages
+- checksum: af46b793b201b85a3a281ead0f355e8bbfce0ec2aba1ad1953e153346b7ec30b
