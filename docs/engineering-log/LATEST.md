@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21085
-- when: 2024-10-11T14:43:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21086
+- when: 2024-10-11T14:52:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning across packages
-- checksum: 6d4d1687b4515b20557c719870b1e637f89c635a95ee3ffa63cf036e31cf3559
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs across packages
+- checksum: ee08a6004a4bf76115a7eea77f47dd1505bb501b42eee42f2e19a3ad0a027df1
