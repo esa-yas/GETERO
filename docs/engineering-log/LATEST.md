@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21084
-- when: 2024-10-11T13:46:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21085
+- when: 2024-10-11T14:43:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 4bbce7ca45f8d52a11ea749d51e6bf560cdd786ee965f9dfe39fa1a7c5574208
+- kind: docs
+- message: docs: Document Kubernetes capacity planning across packages
+- checksum: 6d4d1687b4515b20557c719870b1e637f89c635a95ee3ffa63cf036e31cf3559
