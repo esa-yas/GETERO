@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21091
-- when: 2024-10-11T19:49:49Z
+- commit_index: 21092
+- when: 2024-10-11T20:00:25Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics in API gateway
-- checksum: 559120eedb52d14946bb3b121d75f1511c114a185b5bb88468f17781ef3d470f
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: 20ec77b679ea6323186c4a23aa3bee84cf0e3d61dceca3dffeb68c340c7593ce
