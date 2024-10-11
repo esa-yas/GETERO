@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21093
-- when: 2024-10-11T20:03:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21094
+- when: 2024-10-11T20:20:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks behind feature flag
-- checksum: e54e807ec7644a5b924653b570c20f2bea28f9165e950e455e461fab1df9c0d7
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim in API gateway
+- checksum: b8d554e33b5df738d0611cfc2c6c95288572b9844decb15f01541c38bc8e933c
