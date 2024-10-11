@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21078
-- when: 2024-10-11T11:51:55Z
+- commit_index: 21079
+- when: 2024-10-11T12:11:03Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: c90e783617f533d4b2ac8b1d048581a03decf0e78fc8c9909ffb0403b09d3d51
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: cc581d6d302a260d38f2a31c0898c9475ab5ecd5dc6b35884728b14796858840
