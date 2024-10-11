@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21089
-- when: 2024-10-11T18:17:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21090
+- when: 2024-10-11T18:30:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder
-- checksum: ca774f7a80e3453757a40ecc686421057e4650f494098612666183b3d02df5e0
+- kind: security
+- message: Enforce SSO session policy scaffolding in API gateway
+- checksum: a0e55a86e4f90e694ec5740229390d2df1b141c7460b4b281be3ac59802298c0
