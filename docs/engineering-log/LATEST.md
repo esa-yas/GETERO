@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21073
-- when: 2024-10-11T08:01:37Z
+- commit_index: 21074
+- when: 2024-10-11T09:55:53Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim (#4073)
-- checksum: ece7d973c07c88cbca2e349288c87a77ab314598209487386c979b4c0a242ff2
+- kind: refactor
+- message: Refactor authentication service architecture across packages
+- checksum: da2c8e79fb1632531d62481977ee29f573da361df2654c25846051a37df7dbd5
