@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21097
-- when: 2024-10-11T23:35:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21098
+- when: 2024-10-12T02:34:43Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests after incident review
-- checksum: 46b944d147fe3eefde1fc0b72e8dfb8d114cf46492a6018096a557ec24756495
+- kind: refactor
+- message: refactor: Refactor authentication service architecture for multi-tenant path
+- checksum: 59092800e207de7110f99b1ea274ab717708918fa6e67c79a97f061c3134ceb2
