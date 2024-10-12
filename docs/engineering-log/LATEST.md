@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21099
-- when: 2024-10-12T08:10:29Z
+- commit_index: 21100
+- when: 2024-10-12T08:59:24Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: 911c245b0977641e043579dc593c23b013798f50a37f3bd0ea9b0887210fe923
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: a72794c755a247f8a6d6b9e9b5f99e8efa7f8eb26c19d76c9d28cf9b422685e3
