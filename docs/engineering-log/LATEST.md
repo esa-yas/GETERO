@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21100
-- when: 2024-10-12T08:59:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21101
+- when: 2024-10-12T10:51:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: a72794c755a247f8a6d6b9e9b5f99e8efa7f8eb26c19d76c9d28cf9b422685e3
+- kind: security
+- message: Enforce SSO session policy scaffolding across packages
+- checksum: ca2124541926892dc4470a5c9b3dbc329b26ef9dcc4c1956f62a825499fbff99
