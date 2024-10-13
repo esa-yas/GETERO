@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21111
-- when: 2024-10-13T13:07:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21112
+- when: 2024-10-13T13:40:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules
-- checksum: 6d9cc228938e3759408f1d7779a8e91ebbd0fad1b5c9189e7c302c2653200cfe
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- checksum: 04776c8d4bdf194f4d4c08fcffd81eeb40dc9dd98ae842550dc03df1650bd224
