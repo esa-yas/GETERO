@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21109
-- when: 2024-10-13T08:43:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21110
+- when: 2024-10-13T12:09:35Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image in API gateway
-- checksum: 042ec8b6f2edd8303c33772bfcecb1b8eea6b53c2154231a79553db67c896ece
+- kind: security
+- message: Harden service-to-service mTLS documentation
+- checksum: 77e37c951ecbb39442a28120c23eb69b2c2c72b1a48d8e0bdf4b6883d3d193d1
