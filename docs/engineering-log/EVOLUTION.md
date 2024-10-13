@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21112 / 37897
+Progress: 21113 / 37897
 
-- `2024-10-11T08:01:37Z` — **Priya Nair**: Fix AI JWT forwarding tenant claim (#4073)
 - `2024-10-11T09:55:53Z` — **Priya Nair**: Refactor authentication service architecture across packages
 - `2024-10-11T10:39:22Z` — **Theo Martin**: Extract AI client gateway from API modules
 - `2024-10-11T11:19:23Z` — **Theo Martin**: Update ADR for vector database choice with better error codes
@@ -44,3 +43,4 @@ Progress: 21112 / 37897
 - `2024-10-13T12:09:35Z` — **Leo Petrov**: Harden service-to-service mTLS documentation
 - `2024-10-13T13:07:11Z` — **Noah Okonkwo**: Extract AI client gateway from API modules
 - `2024-10-13T13:40:05Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- `2024-10-13T15:32:38Z` — **Priya Nair**: docs: Document Kubernetes capacity planning after incident review

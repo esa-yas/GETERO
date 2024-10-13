@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21112
-- when: 2024-10-13T13:40:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21113
+- when: 2024-10-13T15:32:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: 04776c8d4bdf194f4d4c08fcffd81eeb40dc9dd98ae842550dc03df1650bd224
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: 7ae6304141c93dc5657e08c7b40ce5f0e8fcaf228e6a53e1939412d6790babe6
