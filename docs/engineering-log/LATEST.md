@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21106
-- when: 2024-10-12T21:51:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21107
+- when: 2024-10-13T07:39:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add analytics aggregation integration tests across packages
-- checksum: 247f88ff9d66cb457858d2314ad5bd0a187ba4ba08ac1f2b6523ad07f3817cdb
+- message: test: Add analytics aggregation integration tests for multi-tenant path
+- checksum: 8c1dcb11a3c877e753f3fdb6cae956d5dc2867812808a26bd25d55afe4b3fbed
