@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21129
-- when: 2024-10-14T10:35:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21130
+- when: 2024-10-14T11:22:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers behind feature flag
-- checksum: d0169cdcc4032c70e7789d8c9913028962b08033a8d956a0afdab9ffd9beda46
+- kind: feat
+- message: Add chroma vector service to compose stack with better error codes
+- checksum: 0b394ac43b4ba7b2fce42bba8660ae665da4cfa39f38b13b050a2612cd6e0c0d
