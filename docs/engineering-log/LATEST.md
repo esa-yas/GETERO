@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21149
-- when: 2024-10-14T16:40:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21150
+- when: 2024-10-14T16:49:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 9a51f72541a69da3ff50fa00e01e3d07d3867df6ccaf6d263ed58fa439aeea2c
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 5ad2c9802d34fef732612001d313d130fa091063219d609c4abc60013deb378d
