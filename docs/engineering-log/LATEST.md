@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21146
-- when: 2024-10-14T15:47:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21147
+- when: 2024-10-14T16:25:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model with better error codes
-- checksum: 0bd9067837cc7ac1951981c68c9cd68b79e495c4701d95f5fb5d9d89baaa4830
+- kind: refactor
+- message: Refactor authentication service architecture behind feature flag
+- checksum: 347d4660a467190479793f5d814bc2210404fe3b3304280ddcce9b051befe40a
