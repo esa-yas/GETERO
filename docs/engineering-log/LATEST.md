@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21141
-- when: 2024-10-14T14:36:28Z
+- commit_index: 21142
+- when: 2024-10-14T14:36:46Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI with better error codes
-- checksum: c5a446c5145e002eac82f1f5c20e2cee459616ce4e404365e8c2863d4fb98947
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: cb6ebfde7c30b9e5ae7a1772ead3cd3f809a8c31c24e198e38a3e9dd1de4ea38
