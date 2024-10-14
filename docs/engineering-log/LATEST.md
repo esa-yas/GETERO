@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21127
-- when: 2024-10-14T07:59:25Z
+- commit_index: 21128
+- when: 2024-10-14T08:23:31Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model with better error codes
-- checksum: abaf1b7f976cc8c532da9e76ce00cfe67684c68768c376c618be455a4a90bba7
+- kind: fix
+- message: Fix embedding batch size overflow (#4128)
+- checksum: 10f59eb160b500fc7e96e5a9409aa64832aa070470b9f438d6cd27c37fe0b910
