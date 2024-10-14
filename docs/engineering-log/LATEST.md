@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21125
-- when: 2024-10-14T07:35:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21126
+- when: 2024-10-14T07:40:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning for multi-tenant path
-- checksum: ae48769992653890ad8d2ab0fd764b35fe213c211fb981bd1dcd604df8074985
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: d53b4d645609b0f2ae1870fbf8f7eff8653f7bbc2c7c7bf758e7dc11ca6af189
