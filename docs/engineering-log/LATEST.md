@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21155
-- when: 2024-10-14T19:06:59Z
+- commit_index: 21156
+- when: 2024-10-14T20:15:21Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org in API gateway
-- checksum: 70863e4dad4ecb319629798ec588669799d379279dd5c0fc11342f957fe0be45
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema across packages
+- checksum: 4c2df2755ec18c701ce039c584aff1a9f7ba9e6ce328aeecde0647883cc357e4
