@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21119
-- when: 2024-10-14T01:28:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21120
+- when: 2024-10-14T02:30:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests for multi-tenant path
-- checksum: ddbac7446b207a7a1efaab31f34f197ef3b623d82b612cb38de57e9ef23f4acd
+- kind: fix
+- message: fix: Fix embedding batch size overflow behind feature flag
+- checksum: 9018f05245c224ca75d2f13a24a7dabded324367584ce6647c16b3c47f8da91f
