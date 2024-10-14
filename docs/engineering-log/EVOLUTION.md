@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21148 / 37897
+Progress: 21149 / 37897
 
-- `2024-10-13T08:43:08Z` — **Marcus Webb**: chore: Update CI to build AI docker image in API gateway
 - `2024-10-13T12:09:35Z` — **Leo Petrov**: Harden service-to-service mTLS documentation
 - `2024-10-13T13:07:11Z` — **Noah Okonkwo**: Extract AI client gateway from API modules
 - `2024-10-13T13:40:05Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 21148 / 37897
 - `2024-10-14T15:47:03Z` — **Hannah Lind**: Add automated workflow definition model with better error codes
 - `2024-10-14T16:25:22Z` — **Priya Nair**: Refactor authentication service architecture behind feature flag
 - `2024-10-14T16:35:35Z` — **Kai Nakamura**: Add company knowledge assistant chat API
+- `2024-10-14T16:40:06Z` — **Marcus Webb**: feat: Add read-replica routing guidance in docs
