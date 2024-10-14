@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21131
-- when: 2024-10-14T11:58:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21132
+- when: 2024-10-14T12:00:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 3b56bd945ab656c51c7f79ef21f48b2cf77918888f1b2c31f985e05c1fe283fc
+- kind: feat
+- message: Add Kubernetes deployment manifests
+- checksum: 5dbec69f12abf48264d602a8e07662a4233b351feefaff6061a191e110ab4dc0

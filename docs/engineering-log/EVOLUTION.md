@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21131 / 37897
+Progress: 21132 / 37897
 
-- `2024-10-11T20:00:25Z` — **Riley Brooks**: Extract AI client gateway from API modules
 - `2024-10-11T20:03:35Z` — **Amira Hassan**: feat: Add distributed tracing hooks behind feature flag
 - `2024-10-11T20:20:19Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim in API gateway
 - `2024-10-11T20:21:34Z` — **Ava Chen**: Add LangGraph assistant state machine behind feature flag
@@ -44,3 +43,4 @@ Progress: 21131 / 37897
 - `2024-10-14T10:35:06Z` — **Diego Alvarez**: perf: Parallelize analytics snapshot workers behind feature flag
 - `2024-10-14T11:22:16Z` — **Jonah Blake**: Add chroma vector service to compose stack with better error codes
 - `2024-10-14T11:58:18Z` — **Jonah Blake**: Fix embedding batch size overflow
+- `2024-10-14T12:00:45Z` — **Grace Osei**: Add Kubernetes deployment manifests
