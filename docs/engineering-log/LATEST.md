@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21138
-- when: 2024-10-14T14:06:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21139
+- when: 2024-10-14T14:06:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder
-- checksum: 962736341f093757620a9e725145d7386b35089397da64f49a2658d1cc3f6e66
+- kind: security
+- message: Redact PII from AI prompt logging
+- checksum: 35a5b361e3548787f0f0a318c8379f1c0956f62bdaca02a3a5329ae24b23c4d1
