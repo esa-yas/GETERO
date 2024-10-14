@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21122
-- when: 2024-10-14T04:45:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21123
+- when: 2024-10-14T05:23:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks in API gateway
-- checksum: 75eba08f3cdecd2c18e5a3e1025978e580817addbf8837680e95040d29cc1011
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org behind feature flag
+- checksum: 2c1b822936c1ad2e98e0f00d6656c4abdf7b901b6b32fa98ec56dd05ba44a5ac
