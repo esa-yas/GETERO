@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21181
-- when: 2024-10-15T20:31:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21182
+- when: 2024-10-15T20:33:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: 8f06d8f142448fc3c053ea633200a19e32cd9eedac3f9e3be57ffbaa0a912f5a
+- kind: perf
+- message: Parallelize analytics snapshot workers across packages
+- checksum: da20d45ebbe6a3e2a4daeaae1d6424ad6f426b8f103b339672ac1d695cb21a1a
