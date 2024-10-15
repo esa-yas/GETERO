@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21162
-- when: 2024-10-15T07:04:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21163
+- when: 2024-10-15T08:52:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API after incident review
-- checksum: 339fb27d75ff94a52dae16304652ac5e13c2b806e154bdfbd3c2166cdf2b23c0
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback after incident review
+- checksum: 380614f3e6fb73424dbc9e36ed75adb17d78e9822ef11d9f19a6495b378b5c54
