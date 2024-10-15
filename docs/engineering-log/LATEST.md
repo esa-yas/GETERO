@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21183
-- when: 2024-10-15T21:12:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21184
+- when: 2024-10-15T21:19:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model for multi-tenant path
-- checksum: e98d2cacd553a6f99d8105bb6065e549dace44ef11a063272b5614f23aa0c579
+- kind: security
+- message: Harden service-to-service mTLS documentation (#4184)
+- checksum: ad3d4ac8d92bb2f668f73071cf90cecb961a9582024c606b62b2751201aa729a
