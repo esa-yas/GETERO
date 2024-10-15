@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21169 / 37897
+Progress: 21170 / 37897
 
-- `2024-10-14T11:22:16Z` — **Jonah Blake**: Add chroma vector service to compose stack with better error codes
 - `2024-10-14T11:58:18Z` — **Jonah Blake**: Fix embedding batch size overflow
 - `2024-10-14T12:00:45Z` — **Grace Osei**: Add Kubernetes deployment manifests
 - `2024-10-14T12:11:58Z` — **Diego Alvarez**: Add project analytics burndown endpoints
@@ -44,3 +43,4 @@ Progress: 21169 / 37897
 - `2024-10-15T10:28:17Z` — **Sofia Park**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2024-10-15T11:27:19Z` — **Noah Okonkwo**: Optimize vector similarity search filters by org for multi-tenant path
 - `2024-10-15T11:43:03Z` — **Diego Alvarez**: Add Redis cache layer for analytics snapshots for multi-tenant path
+- `2024-10-15T11:51:25Z` — **Grace Osei**: fix: Fix embedding batch size overflow after incident review
