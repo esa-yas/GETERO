@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21180
-- when: 2024-10-15T20:08:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21181
+- when: 2024-10-15T20:31:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: a1fea06a39243dee73eec15d3988dbe1cadaf8e17eaeb8018727287b31231915
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: 8f06d8f142448fc3c053ea633200a19e32cd9eedac3f9e3be57ffbaa0a912f5a
