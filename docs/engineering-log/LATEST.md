@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21173
-- when: 2024-10-15T12:35:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21174
+- when: 2024-10-15T13:49:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes across packages
-- checksum: d80b862e781417a4c22aab942b08e390a19b815d3e3b97ccc72d7c6bee0f5efb
+- kind: security
+- message: Isolate vector namespaces per organization in API gateway
+- checksum: 2f8125db159f18f3e4f55617d1d7783b35b79df664e9d038ee1e0d581bdecf27
