@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21167 / 37897
+Progress: 21168 / 37897
 
-- `2024-10-14T08:23:31Z` — **Marcus Webb**: Fix embedding batch size overflow (#4128)
 - `2024-10-14T10:35:06Z` — **Diego Alvarez**: perf: Parallelize analytics snapshot workers behind feature flag
 - `2024-10-14T11:22:16Z` — **Jonah Blake**: Add chroma vector service to compose stack with better error codes
 - `2024-10-14T11:58:18Z` — **Jonah Blake**: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 21167 / 37897
 - `2024-10-15T10:00:28Z` — **Jonah Blake**: test: Add analytics aggregation integration tests for multi-tenant path
 - `2024-10-15T10:13:29Z` — **Theo Martin**: feat: Add revenue analytics aggregation jobs
 - `2024-10-15T10:28:17Z` — **Sofia Park**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- `2024-10-15T11:27:19Z` — **Noah Okonkwo**: Optimize vector similarity search filters by org for multi-tenant path
