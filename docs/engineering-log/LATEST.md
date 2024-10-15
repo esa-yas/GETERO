@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21182
-- when: 2024-10-15T20:33:27Z
+- commit_index: 21183
+- when: 2024-10-15T21:12:31Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers across packages
-- checksum: da20d45ebbe6a3e2a4daeaae1d6424ad6f426b8f103b339672ac1d695cb21a1a
+- kind: docs
+- message: docs: Document AI microservice threat model for multi-tenant path
+- checksum: e98d2cacd553a6f99d8105bb6065e549dace44ef11a063272b5614f23aa0c579
