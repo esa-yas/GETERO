@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21216 / 37897
+Progress: 21217 / 37897
 
-- `2024-10-15T16:53:41Z` — **Marcus Webb**: Simplify vector metadata schema mapping behind feature flag
 - `2024-10-15T16:54:00Z` — **Jonah Blake**: test: Add load test fixtures for KPI endpoints behind feature flag
 - `2024-10-15T18:45:32Z` — **Noah Okonkwo**: Fix workflow run stuck in running state for multi-tenant path
 - `2024-10-15T20:08:59Z` — **Hannah Lind**: perf: Cache embedding results for duplicate chunks
@@ -44,3 +43,4 @@ Progress: 21216 / 37897
 - `2024-10-16T16:46:59Z` — **Elena Rossi**: Update ADR for vector database choice with better error codes
 - `2024-10-16T17:27:09Z` — **Elena Rossi**: fix: Fix workflow run stuck in running state across packages
 - `2024-10-16T19:16:06Z` — **Elena Rossi**: chore: Pin Python dependency hashes in lockfile notes behind feature flag
+- `2024-10-16T19:46:02Z` — **Noah Okonkwo**: Add project analytics burndown endpoints with better error codes

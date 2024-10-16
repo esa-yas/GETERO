@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21216
-- when: 2024-10-16T19:16:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21217
+- when: 2024-10-16T19:46:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes behind feature flag
-- checksum: 65772b0ba2d4eebf1fded29eca1060b2e4ada6704bf0b98a0e700351cc5c67f3
+- kind: feat
+- message: Add project analytics burndown endpoints with better error codes
+- checksum: 2b296c9957a7b30c024f8bd932c50e827b191d3d772e4b7cc18d3b81ade1acc2
