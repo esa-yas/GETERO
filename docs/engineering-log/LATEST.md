@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21192
-- when: 2024-10-16T08:34:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21193
+- when: 2024-10-16T09:11:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 7e13030b92ea6b0d77526ca366996c7c3782b607315550491fbe4bc1c1eb49b2
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: d34589ef5791607ef6d689e5d25d4aab1605058fbecfad2f9d883678034f8c6c
