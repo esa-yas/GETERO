@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21187
-- when: 2024-10-16T00:17:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21188
+- when: 2024-10-16T05:01:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix embedding batch size overflow after incident review
-- checksum: e4f3ba295003c51e390164e5a75bed8a4538bb01e646583398bef50aabe97766
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: a419cf31d7b7ca1e3a0afbb3b6fd3ceaaac1978bedef339b8df3c16c6baaebd5
