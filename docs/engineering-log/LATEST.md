@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21205
-- when: 2024-10-16T12:51:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21206
+- when: 2024-10-16T13:21:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 8ee69d81718001a7d1c9d918ae4d15840f8f63b756b5178c0c098ddae7d9c1a4
+- kind: feat
+- message: Add Prometheus metrics exposition
+- checksum: b1aecda3aa898e36c48369aab2e42e4869ff62003e6f79dd6abd0d33c81d9a34
