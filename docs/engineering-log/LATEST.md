@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21209
-- when: 2024-10-16T15:13:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21210
+- when: 2024-10-16T15:33:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: 244b0b9c3c9b8c46ab3242c1e53ba67cfecee8f2d1ed48a2a7154e66e4de5d44
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks (#4210)
+- checksum: 16ac3ed8dee64f0fe11dec6529f8426435c2f2aebe9a417e707b8f0d8d02b0c8
