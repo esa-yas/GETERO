@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21210
-- when: 2024-10-16T15:33:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21211
+- when: 2024-10-16T15:37:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks (#4210)
-- checksum: 16ac3ed8dee64f0fe11dec6529f8426435c2f2aebe9a417e707b8f0d8d02b0c8
+- kind: refactor
+- message: Extract AI client gateway from API modules in API gateway
+- checksum: 2d3788c278c1ea4eade6e2f5e5f47e33b32fb76d0f048da55f9fdda138909bdb
