@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21214
-- when: 2024-10-16T16:46:59Z
+- commit_index: 21215
+- when: 2024-10-16T17:27:09Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice with better error codes
-- checksum: 89534a17fb1ef6ff36b1d77696c3599fc08f5a0b84a49e25f6ecc6f1281e92ab
+- kind: fix
+- message: fix: Fix workflow run stuck in running state across packages
+- checksum: 839f018c97992fcac549c08f3ded83add0323ab3ac2a94c16f31a020cb068ba9
