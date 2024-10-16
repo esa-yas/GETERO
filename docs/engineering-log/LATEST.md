@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21195
-- when: 2024-10-16T09:38:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21196
+- when: 2024-10-16T10:13:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries with better error codes
-- checksum: 26615f4f07821eb28cc8cfbccd0902fba655ee05cbe1d7249455a78fde27d6a5
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: a94a159ab3e8a7e029be7062661fc39fde8b72f5d5d16f7b6b34e740223de0d7
