@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21213
-- when: 2024-10-16T16:19:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21214
+- when: 2024-10-16T16:46:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Publish analytics metric catalog across packages
-- checksum: ec4ef99ca1b4911672cf7bf4ca1c5dc8c4c2b96dc6304c03788d8b9c47cb1c7e
+- message: Update ADR for vector database choice with better error codes
+- checksum: 89534a17fb1ef6ff36b1d77696c3599fc08f5a0b84a49e25f6ecc6f1281e92ab
