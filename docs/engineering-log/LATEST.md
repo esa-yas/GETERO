@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21217
-- when: 2024-10-16T19:46:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21218
+- when: 2024-10-16T20:24:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add project analytics burndown endpoints with better error codes
-- checksum: 2b296c9957a7b30c024f8bd932c50e827b191d3d772e4b7cc18d3b81ade1acc2
+- message: feat: Add custom saved report builder in API gateway
+- checksum: af66ce7513b6902e4c85dde745c8bf3f642d5afa4fa7e176432394912d8f2aad
