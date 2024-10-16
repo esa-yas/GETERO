@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21207
-- when: 2024-10-16T14:40:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21208
+- when: 2024-10-16T14:58:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 5efea290bb4dcb24475e6d66c5cf2aa74d4a2831a3f9a22d16e6d0a2743a1918
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: a3b6eaa66e3064f3c005d484fd67ba9421048be36526b87c8d7df451c335fe65
