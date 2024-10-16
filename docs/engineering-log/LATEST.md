@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21188
-- when: 2024-10-16T05:01:55Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21189
+- when: 2024-10-16T07:58:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: a419cf31d7b7ca1e3a0afbb3b6fd3ceaaac1978bedef339b8df3c16c6baaebd5
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons
+- checksum: b1bd68f711e76e3a997912f9508d3b1d3983bfae1e6b2b0680311f11b102cb0e
