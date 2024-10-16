@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21198
-- when: 2024-10-16T10:42:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21199
+- when: 2024-10-16T10:57:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: 47eac502610c7cdfc6ab0e41959fe9c5c4ce78834e7c66a39532f392ef12bf16
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 6743326ad36d3ab567645245b554916960b195c0c2ad15f52759fc9b08a39c58
