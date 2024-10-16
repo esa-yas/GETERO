@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21200
-- when: 2024-10-16T11:18:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21201
+- when: 2024-10-16T12:01:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping with better error codes
-- checksum: 8d5fc3c473ee3a5286d611d72a4eddff97011e02dd014d95cab60eb24604690f
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: 41b98738e3ba26faeb919d1166db3b2f7528872de9a438e6a8b2c8d4787f86d8
