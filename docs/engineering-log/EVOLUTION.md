@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21197 / 37897
+Progress: 21198 / 37897
 
-- `2024-10-15T02:18:39Z` — **Ava Chen**: security: Harden service-to-service mTLS documentation
 - `2024-10-15T02:21:23Z` — **Sofia Park**: Fix analytics timezone bucket edges across packages
 - `2024-10-15T05:05:34Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2024-10-15T06:21:21Z` — **Theo Martin**: feat: Add read-replica routing guidance in docs
@@ -44,3 +43,4 @@ Progress: 21197 / 37897
 - `2024-10-16T09:38:25Z` — **Amira Hassan**: perf: Tune Postgres work_mem for report queries with better error codes
 - `2024-10-16T10:13:50Z` — **Theo Martin**: Split analytics compute from presentation APIs
 - `2024-10-16T10:14:07Z` — **Riley Brooks**: Fix Grafana dashboard JSON invalid panel with better error codes
+- `2024-10-16T10:42:56Z` — **Riley Brooks**: Add allowlist for outbound AI tool calls
