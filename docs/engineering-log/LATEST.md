@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21215
-- when: 2024-10-16T17:27:09Z
+- commit_index: 21216
+- when: 2024-10-16T19:16:06Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state across packages
-- checksum: 839f018c97992fcac549c08f3ded83add0323ab3ac2a94c16f31a020cb068ba9
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes behind feature flag
+- checksum: 65772b0ba2d4eebf1fded29eca1060b2e4ada6704bf0b98a0e700351cc5c67f3
