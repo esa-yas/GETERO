@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21193
-- when: 2024-10-16T09:11:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21194
+- when: 2024-10-16T09:32:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: d34589ef5791607ef6d689e5d25d4aab1605058fbecfad2f9d883678034f8c6c
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 2d99f832fbcd43e6d1fedc8594870d66e60e16ea3298d1f995375bf0600c160b
