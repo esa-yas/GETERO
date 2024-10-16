@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21201
-- when: 2024-10-16T12:01:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21202
+- when: 2024-10-16T12:08:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: 41b98738e3ba26faeb919d1166db3b2f7528872de9a438e6a8b2c8d4787f86d8
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests after incident review
+- checksum: d9dd2be644d490317eb450fbb8fa7f09d6bf2b8e30c406790670fbdd1ddbaaf1
