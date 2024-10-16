@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21199
-- when: 2024-10-16T10:57:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21200
+- when: 2024-10-16T11:18:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback in API gateway
-- checksum: 6743326ad36d3ab567645245b554916960b195c0c2ad15f52759fc9b08a39c58
+- kind: refactor
+- message: Simplify vector metadata schema mapping with better error codes
+- checksum: 8d5fc3c473ee3a5286d611d72a4eddff97011e02dd014d95cab60eb24604690f
