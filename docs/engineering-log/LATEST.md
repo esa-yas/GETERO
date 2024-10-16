@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21194
-- when: 2024-10-16T09:32:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21195
+- when: 2024-10-16T09:38:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 2d99f832fbcd43e6d1fedc8594870d66e60e16ea3298d1f995375bf0600c160b
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries with better error codes
+- checksum: 26615f4f07821eb28cc8cfbccd0902fba655ee05cbe1d7249455a78fde27d6a5
