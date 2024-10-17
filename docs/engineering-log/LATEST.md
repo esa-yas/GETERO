@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21241
-- when: 2024-10-17T16:26:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21242
+- when: 2024-10-17T16:28:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model
-- checksum: fb03bb77a7eb8f946842fdaac356d1cdde4c0fff69dc986c166e3bac66344e04
+- kind: docs
+- message: docs: Update ADR for vector database choice after incident review
+- checksum: 87b75f2f923529048ba0c9298af2c1319245647b553b55004e1cb3618987ad1e

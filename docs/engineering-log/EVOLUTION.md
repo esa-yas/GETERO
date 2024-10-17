@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21241 / 37897
+Progress: 21242 / 37897
 
-- `2024-10-16T12:08:01Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests after incident review
 - `2024-10-16T12:19:47Z` — **Sofia Park**: chore: Pin Python dependency hashes in lockfile notes in API gateway
 - `2024-10-16T12:35:08Z` — **Noah Okonkwo**: fix: Fix k8s probe path mismatch for AI service
 - `2024-10-16T12:51:45Z` — **Priya Nair**: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 21241 / 37897
 - `2024-10-17T15:37:03Z` — **Jonah Blake**: refactor: Extract AI client gateway from API modules for multi-tenant path
 - `2024-10-17T15:48:06Z` — **Amira Hassan**: Fix embedding batch size overflow behind feature flag
 - `2024-10-17T16:26:16Z` — **Riley Brooks**: feat: Add automated workflow definition model
+- `2024-10-17T16:28:50Z` — **Jonah Blake**: docs: Update ADR for vector database choice after incident review
