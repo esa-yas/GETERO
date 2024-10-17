@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21222 / 37897
+Progress: 21223 / 37897
 
-- `2024-10-15T21:12:31Z` — **Marcus Webb**: docs: Document AI microservice threat model for multi-tenant path
 - `2024-10-15T21:19:32Z` — **Jonah Blake**: Harden service-to-service mTLS documentation (#4184)
 - `2024-10-15T23:24:53Z` — **Jonah Blake**: docs: Document AI microservice threat model (#4185)
 - `2024-10-15T23:45:17Z` — **Jonah Blake**: docs: Publish analytics metric catalog for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 21222 / 37897
 - `2024-10-16T21:52:52Z` — **Diego Alvarez**: fix: Fix Redis cache stampede on KPI endpoints
 - `2024-10-16T23:39:05Z` — **Diego Alvarez**: docs: Document AI microservice threat model
 - `2024-10-17T00:36:49Z` — **Theo Martin**: perf: Tune Postgres work_mem for report queries
+- `2024-10-17T00:40:54Z` — **Amira Hassan**: feat: Add read-replica routing guidance in docs across packages
