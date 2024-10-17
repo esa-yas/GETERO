@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21249
-- when: 2024-10-17T19:21:03Z
+- commit_index: 21250
+- when: 2024-10-17T19:31:24Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints (#4249)
-- checksum: 291910e19098827678fcd18e76e6919533ec3ac3c4bbfc478b1913c32900490c
+- kind: chore
+- message: chore: Update CI to build AI docker image (#4250)
+- checksum: 8b377feb960b4ef4b491fa0908b1b89c2e9639c190dbc324e5172068393d7af9
