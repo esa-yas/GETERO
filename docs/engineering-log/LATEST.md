@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21229
-- when: 2024-10-17T09:33:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21230
+- when: 2024-10-17T10:12:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: 24a2c328c7a8a715429779f9c141721cce0dbaf97d76636382d9ca5c8acbcc72
+- kind: feat
+- message: feat: Add company knowledge assistant chat API
+- checksum: f6bb4201fc26cfd9eccb43f2de6981ebbbc5aa2da2abe0514bf7142fa420a93b
