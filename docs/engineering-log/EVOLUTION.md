@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21233 / 37897
+Progress: 21234 / 37897
 
-- `2024-10-16T09:32:43Z` — **Ava Chen**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-10-16T09:38:25Z` — **Amira Hassan**: perf: Tune Postgres work_mem for report queries with better error codes
 - `2024-10-16T10:13:50Z` — **Theo Martin**: Split analytics compute from presentation APIs
 - `2024-10-16T10:14:07Z` — **Riley Brooks**: Fix Grafana dashboard JSON invalid panel with better error codes
@@ -44,3 +43,4 @@ Progress: 21233 / 37897
 - `2024-10-17T10:25:03Z` — **Kai Nakamura**: test: Add load test fixtures for KPI endpoints in API gateway
 - `2024-10-17T10:43:16Z` — **Marcus Webb**: fix: Fix AI JWT forwarding tenant claim in API gateway
 - `2024-10-17T11:17:28Z` — **Marcus Webb**: Add Prometheus metrics exposition after incident review
+- `2024-10-17T11:29:24Z` — **Leo Petrov**: Upgrade LangChain and FastAPI dependencies behind feature flag
