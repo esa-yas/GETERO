@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21252 / 37897
+Progress: 21253 / 37897
 
-- `2024-10-16T16:19:32Z` — **Diego Alvarez**: docs: Publish analytics metric catalog across packages
 - `2024-10-16T16:46:59Z` — **Elena Rossi**: Update ADR for vector database choice with better error codes
 - `2024-10-16T17:27:09Z` — **Elena Rossi**: fix: Fix workflow run stuck in running state across packages
 - `2024-10-16T19:16:06Z` — **Elena Rossi**: chore: Pin Python dependency hashes in lockfile notes behind feature flag
@@ -44,3 +43,4 @@ Progress: 21252 / 37897
 - `2024-10-17T19:31:24Z` — **Kai Nakamura**: chore: Update CI to build AI docker image (#4250)
 - `2024-10-17T20:11:50Z` — **Diego Alvarez**: chore: Align compose healthchecks across services
 - `2024-10-17T20:53:05Z` — **Kai Nakamura**: Add runbook for RAG reindex operations (#4252)
+- `2024-10-17T21:13:17Z` — **Elena Rossi**: docs: Update ADR for vector database choice behind feature flag
