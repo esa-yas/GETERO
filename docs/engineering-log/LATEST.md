@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21230
-- when: 2024-10-17T10:12:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21231
+- when: 2024-10-17T10:25:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API
-- checksum: f6bb4201fc26cfd9eccb43f2de6981ebbbc5aa2da2abe0514bf7142fa420a93b
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints in API gateway
+- checksum: a4c4a4874c3df55b53be1ec013bc5650c737cc5b6e702c27c5e5c7fae8ff6912
