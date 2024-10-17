@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21234
-- when: 2024-10-17T11:29:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21235
+- when: 2024-10-17T12:48:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: 3081fcba4ea0f3c0c4f96c70f86f09bd84e785461f1c0b4f1cc8a0118e8a7dc4
+- kind: feat
+- message: Add company knowledge assistant chat API across packages
+- checksum: ee1c2b754c021286d14e654eea12f07ef47f7a6d66dce9598597f701e51bc911
