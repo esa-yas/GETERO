@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21250
-- when: 2024-10-17T19:31:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21251
+- when: 2024-10-17T20:11:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Update CI to build AI docker image (#4250)
-- checksum: 8b377feb960b4ef4b491fa0908b1b89c2e9639c190dbc324e5172068393d7af9
+- message: chore: Align compose healthchecks across services
+- checksum: 84eabe8ba58bb1465472e42c5d4c26e5af7e9741c35464eaa828a8c997c13486
