@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21232
-- when: 2024-10-17T10:43:16Z
+- commit_index: 21233
+- when: 2024-10-17T11:17:28Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim in API gateway
-- checksum: 66bf126fafce93ebf45e97ef8086a366b91c8931ef8b73cf9f028552c009344b
+- kind: feat
+- message: Add Prometheus metrics exposition after incident review
+- checksum: b4d9211622610f68fbfb37c19b72d3e8fe0b3a241177b6ba7e60bd2c1b032dcd
