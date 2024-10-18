@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21270
-- when: 2024-10-18T13:37:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21271
+- when: 2024-10-18T14:40:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel across packages
-- checksum: ea432240f4fdf69b49ffbe54e933a4299fdef8220b1e28dce13fe69d84cc53fe
+- kind: feat
+- message: Add meeting summary generation workflow for multi-tenant path
+- checksum: 755b42396e9c7ea5e5a239f148ea8ea24dcf185676996752e126a3a0fc28cce2
