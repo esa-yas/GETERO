@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21254
-- when: 2024-10-17T21:45:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21255
+- when: 2024-10-18T01:41:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation with better error codes
-- checksum: 841167d4c976bce6b6376c134e631eacbda98fcf9c6cdab6edd12a85ba1f509e
+- kind: chore
+- message: Update CI to build AI docker image with better error codes
+- checksum: e4e4aff92a4ffc25f8edb4a97ea43af32bf16bb52b068a92e1f8b16f1160db88
