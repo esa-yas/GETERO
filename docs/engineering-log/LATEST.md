@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21257
-- when: 2024-10-18T04:08:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21258
+- when: 2024-10-18T04:13:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 8138d99484edd7a8e0e8f1fe0ff0f547c497497b28d51a494d42bf92fa2777eb
+- kind: security
+- message: Harden service-to-service mTLS documentation after incident review
+- checksum: a226fa1f288d4bcd73a644b8fc0a6ef447b100d7bbb2850f66a42c055f6fa1b8
