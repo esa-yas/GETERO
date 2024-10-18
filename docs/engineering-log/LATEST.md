@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21261
-- when: 2024-10-18T07:35:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21262
+- when: 2024-10-18T08:15:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: b3390d9fe5a6f6771c874a870a38015d9d4e9a0773086c99038a034787113f00
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations in API gateway
+- checksum: a4961c40c6895cec1e3c1ad9d2ff679ea8f30826eaf56a8da3bf6a7cf5bdff7c
