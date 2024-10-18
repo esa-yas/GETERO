@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21273 / 37897
+Progress: 21274 / 37897
 
-- `2024-10-17T11:29:24Z` — **Leo Petrov**: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2024-10-17T12:48:01Z` — **Noah Okonkwo**: Add company knowledge assistant chat API across packages
 - `2024-10-17T12:55:31Z` — **Theo Martin**: security: Isolate vector namespaces per organization
 - `2024-10-17T13:09:39Z` — **Amira Hassan**: Add AI health and rag unit tests
@@ -44,3 +43,4 @@ Progress: 21273 / 37897
 - `2024-10-18T14:40:43Z` — **Amira Hassan**: Add meeting summary generation workflow for multi-tenant path
 - `2024-10-18T14:53:30Z` — **Theo Martin**: Fix RAG retriever empty corpus fallback after incident review
 - `2024-10-18T15:06:30Z` — **Kai Nakamura**: docs: Publish analytics metric catalog
+- `2024-10-18T16:28:31Z` — **Kai Nakamura**: Update ADR for vector database choice after incident review
