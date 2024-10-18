@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21260 / 37897
+Progress: 21261 / 37897
 
-- `2024-10-16T23:39:05Z` — **Diego Alvarez**: docs: Document AI microservice threat model
 - `2024-10-17T00:36:49Z` — **Theo Martin**: perf: Tune Postgres work_mem for report queries
 - `2024-10-17T00:40:54Z` — **Amira Hassan**: feat: Add read-replica routing guidance in docs across packages
 - `2024-10-17T03:00:21Z` — **Amira Hassan**: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 21260 / 37897
 - `2024-10-18T04:13:14Z` — **Noah Okonkwo**: Harden service-to-service mTLS documentation after incident review
 - `2024-10-18T04:25:07Z` — **Leo Petrov**: Pin Python dependency hashes in lockfile notes (#4259)
 - `2024-10-18T07:16:22Z` — **Leo Petrov**: Redact PII from AI prompt logging
+- `2024-10-18T07:35:12Z` — **Amira Hassan**: docs: Update ADR for vector database choice
