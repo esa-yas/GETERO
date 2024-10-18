@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21275 / 37897
+Progress: 21276 / 37897
 
-- `2024-10-17T12:55:31Z` — **Theo Martin**: security: Isolate vector namespaces per organization
 - `2024-10-17T13:09:39Z` — **Amira Hassan**: Add AI health and rag unit tests
 - `2024-10-17T14:19:16Z` — **Jonah Blake**: Fix k8s probe path mismatch for AI service across packages
 - `2024-10-17T15:37:03Z` — **Jonah Blake**: refactor: Extract AI client gateway from API modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 21275 / 37897
 - `2024-10-18T15:06:30Z` — **Kai Nakamura**: docs: Publish analytics metric catalog
 - `2024-10-18T16:28:31Z` — **Kai Nakamura**: Update ADR for vector database choice after incident review
 - `2024-10-18T17:39:38Z` — **Diego Alvarez**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- `2024-10-18T18:05:21Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim in API gateway
