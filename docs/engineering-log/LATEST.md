@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21279
-- when: 2024-10-18T19:34:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21280
+- when: 2024-10-18T20:39:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations (#4279)
-- checksum: b13215b3cb3c1d4d8667afdd0831f941bb242579835cec17ff4ed33577120478
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: c0949a8c3ccbae326b60eda5cfc5acc583537c4716599dca083f3b366ef9ade6
