@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21268
-- when: 2024-10-18T12:40:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21269
+- when: 2024-10-18T12:53:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: e5060e18056079d608136528d49e204acde299cea0c792805faa0b40f314cf90
+- kind: chore
+- message: Update CI to build AI docker image behind feature flag
+- checksum: 6ef4c42a99a24d4a30a3db1da63d74df58bcf8c741d0f7644525ab787d9457eb
