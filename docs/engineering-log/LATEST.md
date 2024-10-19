@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21287
-- when: 2024-10-19T13:33:30Z
+- commit_index: 21288
+- when: 2024-10-19T19:58:08Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add chroma vector service to compose stack in API gateway
-- checksum: 527096a12d38fcb4ff9c7a9ed86e654d0741ab11426dd4c1bb5af5f70bbac9b4
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: 0f0e2cf217b459e49cbfbee026ad507c1cd9ee7f76b3018370667b3bb858037b
