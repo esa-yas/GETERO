@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21285
-- when: 2024-10-19T07:29:24Z
+- commit_index: 21286
+- when: 2024-10-19T09:50:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release after incident review
-- checksum: 5e05cd490e1899f31219fb3dd47408ae9a996b6b1ac569b6759d071d60c16cdb
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: ed40edfac7cf3de7843b4ff2ece372f81ed7addcc4add0e8be4cb433f218d2e3
