@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21288
-- when: 2024-10-19T19:58:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21289
+- when: 2024-10-19T20:44:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: 0f0e2cf217b459e49cbfbee026ad507c1cd9ee7f76b3018370667b3bb858037b
+- message: feat: Add meeting summary generation workflow (#4289)
+- checksum: 48bf4fb5134cb736926b41b13269657329c8127d0d4f9ed39d3bfdaa8bdf2494
