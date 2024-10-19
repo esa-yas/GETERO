@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21284
-- when: 2024-10-19T07:24:16Z
+- commit_index: 21285
+- when: 2024-10-19T07:29:24Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints behind feature flag
-- checksum: 6c3f6e881d7d11b42e6142d6bb745461d2b750951322a69750553427eef4198c
+- kind: chore
+- message: Bump Next.js to patched security release after incident review
+- checksum: 5e05cd490e1899f31219fb3dd47408ae9a996b6b1ac569b6759d071d60c16cdb
