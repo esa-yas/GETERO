@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21292
-- when: 2024-10-20T05:08:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21293
+- when: 2024-10-20T09:10:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 9573043b5f0241af4b6585c7563efb68c832668d2c47f783529044afcf9782aa
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service across packages
+- checksum: ffad32a1b0f18c591d5b2e7fe2f218306a62feb3e49ee9a3aa3edc18f2c49ce3
