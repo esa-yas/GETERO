@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21297
-- when: 2024-10-20T15:04:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21298
+- when: 2024-10-20T20:13:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder across packages
-- checksum: a936e8d43b497dbb5314f6b67e708847e13c487b2771e3b5e3a0cfc6b4823216
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel (#4298)
+- checksum: 00a797d0200e5d9efd3bc58c6aaec7bdcd2bf11961f1a2c1fda68e23e56d2dad
