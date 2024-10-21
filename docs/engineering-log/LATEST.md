@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21300
-- when: 2024-10-20T23:13:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21301
+- when: 2024-10-21T00:23:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel in API gateway
-- checksum: af57ee331c6d1d406ada11c14132dff588394ae30097f914db2079fe7f4db6dc
+- kind: security
+- message: security: Redact PII from AI prompt logging across packages
+- checksum: da0acbbee3dd047c27cbb7d4c1efce784da3e2a87c69a6342e86f8e43377ad8d
