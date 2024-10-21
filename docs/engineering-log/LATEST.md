@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21318
-- when: 2024-10-21T13:53:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21319
+- when: 2024-10-21T13:57:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: 8ad8ad86742c6c79c344d316194b05ef5eb103b30907b6b3bfe605f4ac9065eb
+- kind: test
+- message: test: Add workflow runner failure-path tests behind feature flag
+- checksum: 607b5e06e3a621c754ee0b5ad4898a28b911d30ad01f9443440f282e50d32d03
