@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21325
-- when: 2024-10-21T17:52:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21326
+- when: 2024-10-21T18:11:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: 52daae13ed29e5024e0c5ac6f2405674c89604361f2520b439530c9401cab91c
+- message: Add chroma vector service to compose stack in API gateway
+- checksum: 126ca943b4bece7a707b66acd23fb3d929f6209b458e7f8a1baef435f58dce39
