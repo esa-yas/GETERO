@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21326
-- when: 2024-10-21T18:11:12Z
+- commit_index: 21327
+- when: 2024-10-21T18:26:10Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack in API gateway
-- checksum: 126ca943b4bece7a707b66acd23fb3d929f6209b458e7f8a1baef435f58dce39
+- kind: docs
+- message: Update ADR for vector database choice with better error codes
+- checksum: a9ad91d433765e15fc63268e615f1d9c2649049381253bc2c995e0a97e3ebb2a
