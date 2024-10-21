@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21307
-- when: 2024-10-21T05:20:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21308
+- when: 2024-10-21T07:42:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations (#4307)
-- checksum: db34ff6a8b4d675639536dcf75a22543bcb1171293758fc04883e227153c6371
+- kind: feat
+- message: feat: Add custom saved report builder in API gateway
+- checksum: b0862868fc9ac1f358c2c1b0ec10a2d99fbcac59e3470f5c07112770302fd8e6
