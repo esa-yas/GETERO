@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21360
-- when: 2024-10-22T20:44:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21361
+- when: 2024-10-22T22:22:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots across packages
-- checksum: 9520977168d41d69e198eb1b325da8108c8ac36e9187aadff358f71b2a5937a4
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim (#4361)
+- checksum: bce6073c16dc5479b3f0b77e39ebab37c08bd8de2ddffe0ff3a0a666cc32f38a
