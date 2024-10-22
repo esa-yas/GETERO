@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21357
-- when: 2024-10-22T17:58:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21358
+- when: 2024-10-22T18:20:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI for multi-tenant path
-- checksum: 6a98f5bf258d8d8ab55101c6b5d5160537ae7ddd448cd32c2d341c0dce51e514
+- kind: chore
+- message: Bump Next.js to patched security release for multi-tenant path
+- checksum: d20feb2c524ce165e1efb1bdcbf046a00a3fa963be1e5d25ca7f6e39a1dc3103
