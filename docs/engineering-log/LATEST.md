@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21350
-- when: 2024-10-22T13:56:44Z
+- commit_index: 21351
+- when: 2024-10-22T15:15:33Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold
-- checksum: 1926132b286c7a091972a00ec7c27da177f4597e40b04fc82ec9ddcdf0746d2e
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: eb875f613ac7d2a1bfafe040875ff732e025cbce9f93c01df502ecbdb1a26243
