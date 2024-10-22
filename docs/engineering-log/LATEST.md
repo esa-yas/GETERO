@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21355
-- when: 2024-10-22T17:14:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21356
+- when: 2024-10-22T17:22:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state for multi-tenant path
-- checksum: 0b178f37695803cabb36722797d6176d8e0ccad41cd730c7a212fd3cdd3e22ff
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs for multi-tenant path
+- checksum: 92ca80e89fb88ae8133441ee260ab50d2036725f6b7c10735cda084a301d7e01
