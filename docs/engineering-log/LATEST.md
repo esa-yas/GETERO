@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21342
-- when: 2024-10-22T09:23:20Z
+- commit_index: 21343
+- when: 2024-10-22T10:49:25Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: Add employee analytics retention metrics
-- checksum: 27bd5d3c6b38fa28c683e923c9bd75d01c9904804b6f5e899ba83b26ce251c5e
+- message: feat: Add project analytics burndown endpoints (#4343)
+- checksum: 930160364f09f5507f693b6a309f06d197986f46d1b4959de96aa347e1ec69f3
