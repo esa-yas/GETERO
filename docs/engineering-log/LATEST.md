@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21335
-- when: 2024-10-22T03:34:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21336
+- when: 2024-10-22T04:11:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent
-- checksum: 51410422171fd97748463fe6cef512a1efc32c2e4f441c4077eda0b068ae2fc0
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: a98443a41cc8d527d9a2d23afe2732acc679e06b61489872c938a3845aea5198
