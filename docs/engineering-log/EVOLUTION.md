@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21352 / 37897
+Progress: 21353 / 37897
 
-- `2024-10-21T11:15:17Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies
 - `2024-10-21T11:33:44Z` — **Elena Rossi**: feat: Add AI tutoring agent for LMS lessons
 - `2024-10-21T11:44:38Z` — **Marcus Webb**: Fix k8s probe path mismatch for AI service behind feature flag
 - `2024-10-21T11:52:50Z` — **Grace Osei**: feat: Add AI-generated executive report endpoint
@@ -44,3 +43,4 @@ Progress: 21352 / 37897
 - `2024-10-22T13:56:44Z` — **Hannah Lind**: feat: Introduce AI microservice FastAPI scaffold
 - `2024-10-22T15:15:33Z` — **Hannah Lind**: chore: Bump Next.js to patched security release
 - `2024-10-22T16:24:40Z` — **Kai Nakamura**: fix: Fix Grafana dashboard JSON invalid panel
+- `2024-10-22T16:26:31Z` — **Theo Martin**: feat: Add chroma vector service to compose stack with better error codes
