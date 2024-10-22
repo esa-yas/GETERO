@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21336
-- when: 2024-10-22T04:11:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21337
+- when: 2024-10-22T05:55:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: chore
 - message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: a98443a41cc8d527d9a2d23afe2732acc679e06b61489872c938a3845aea5198
+- checksum: 6ffa3460f45602b25769f15441760238f456efef0af4cdd2fe6b46df751ce97f
