@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21374
-- when: 2024-10-23T09:54:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21375
+- when: 2024-10-23T10:01:39Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs in API gateway
-- checksum: 317a62cc4a077b3d253d4b91e50db6924d23cb936011314361252fde512a9bc5
+- kind: fix
+- message: fix: Fix embedding batch size overflow across packages
+- checksum: 17b7d5ce0b6162136a86bc83867edae0bd2a4d1c8e6ebf8929b21ad95106ef09
