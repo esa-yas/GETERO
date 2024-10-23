@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21380
-- when: 2024-10-23T15:38:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21381
+- when: 2024-10-23T15:54:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline after incident review
-- checksum: 8a9ec2bde7a2758438c74fd3d1ead6a948122fc549211b6da4fda6dba91b4b18
+- kind: security
+- message: Isolate vector namespaces per organization behind feature flag
+- checksum: bec6d911f390ca492171e8e044e31b37ac59a487095b2d67d9ee211fc4188bd0
