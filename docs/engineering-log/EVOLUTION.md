@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21385 / 37897
+Progress: 21386 / 37897
 
-- `2024-10-22T11:55:14Z` — **Diego Alvarez**: Tune Postgres work_mem for report queries in API gateway
 - `2024-10-22T12:46:07Z` — **Jonah Blake**: chore: Upgrade LangChain and FastAPI dependencies
 - `2024-10-22T13:10:01Z` — **Noah Okonkwo**: feat: Add Prometheus metrics exposition
 - `2024-10-22T13:41:06Z` — **Amira Hassan**: Fix analytics timezone bucket edges (#4349)
@@ -44,3 +43,4 @@ Progress: 21385 / 37897
 - `2024-10-23T16:25:54Z` — **Kai Nakamura**: Publish analytics metric catalog
 - `2024-10-23T16:48:53Z` — **Grace Osei**: Add custom saved report builder
 - `2024-10-23T17:40:01Z` — **Diego Alvarez**: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
+- `2024-10-23T18:25:29Z` — **Diego Alvarez**: Upgrade LangChain and FastAPI dependencies for multi-tenant path
