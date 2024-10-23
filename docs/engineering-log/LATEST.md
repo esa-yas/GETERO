@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21387
-- when: 2024-10-23T18:56:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21388
+- when: 2024-10-23T19:44:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges for multi-tenant path
-- checksum: df1bfb2948b1f55cf6a3de2fe17b88a954e93b7121c02f6c341a8b4041927f41
+- kind: test
+- message: Add analytics aggregation integration tests (#4388)
+- checksum: 8b76b31a8268e2f7cdc9cc61bdcc3824d6dfa1cd3b3866dd16f0d65111496895
