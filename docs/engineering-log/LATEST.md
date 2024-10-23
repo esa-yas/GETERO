@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21384
-- when: 2024-10-23T16:48:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21385
+- when: 2024-10-23T17:40:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder
-- checksum: 22952add802b4fa70dafb98e486bc73c9f33f483691b19b4d21598702cb6cd8d
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
+- checksum: 41372f5d6b8af5c2f68e82cb326d5a75dd10703abc93fc55f92c0885be70d212
