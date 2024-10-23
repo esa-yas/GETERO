@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21388
-- when: 2024-10-23T19:44:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21389
+- when: 2024-10-23T21:32:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests (#4388)
-- checksum: 8b76b31a8268e2f7cdc9cc61bdcc3824d6dfa1cd3b3866dd16f0d65111496895
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org across packages
+- checksum: 8a56bc1c917f3bc24ac1637c763156c0ed559f5a1ec853c7631f065121500619
