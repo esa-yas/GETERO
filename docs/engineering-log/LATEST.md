@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21363
-- when: 2024-10-23T01:44:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21364
+- when: 2024-10-23T01:51:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: 14d1519cc3323fde4933bd764feb49d5197d63fb1a8f1aa7c0187fe3c091b094
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: eb138f38f9f75dc41f7a944d6f220c9131c2939c1d423fedbc029a924b9f98df
