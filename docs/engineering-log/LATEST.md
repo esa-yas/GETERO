@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21372
-- when: 2024-10-23T09:49:38Z
+- commit_index: 21373
+- when: 2024-10-23T09:50:01Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks across packages
-- checksum: eb07986399655e21e60938b702382b0036382fe551dd4cc1cd255dc9a2e112d7
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: d9d3e725ec70fa4ccca503eeeeaee58539d14f978ce2da33afe00235bb386e81
