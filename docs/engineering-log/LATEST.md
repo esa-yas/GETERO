@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21410
-- when: 2024-10-24T15:14:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21411
+- when: 2024-10-24T15:24:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: eb029be4ace8f0aeda4ee4f2a0f41c9d11e72d6d5f2bb064da1670455222e3f3
+- kind: docs
+- message: docs: Publish analytics metric catalog
+- checksum: a30ab9a27f8b38021f18fffc70227234b5190ab2ea3675d6b3f34abd7db98d48
