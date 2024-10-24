@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21413
-- when: 2024-10-24T15:52:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21414
+- when: 2024-10-24T16:47:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations across packages
-- checksum: 1d52c882f5aae8326b0b63b404829bc053a193bea0c832a7bb460e88ea9e0f83
+- kind: perf
+- message: Cache embedding results for duplicate chunks after incident review
+- checksum: 6b531aec27ab78e250d02602155f9763ba4174968a5163a9c8ee76874da0f54f
