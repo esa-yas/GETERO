@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21400
-- when: 2024-10-24T11:14:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21401
+- when: 2024-10-24T11:51:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks (#4400)
-- checksum: 859dbfa1c70b9d27dabf2e1eb1a4a2f290de402b29c897fa24c6e6e79c7577c9
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs (#4401)
+- checksum: 5e0fe27023ad913442d369f4fb0751ab3ee2a0904afd4644dba37cbf334380e2
