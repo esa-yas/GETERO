@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21409
-- when: 2024-10-24T15:08:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21410
+- when: 2024-10-24T15:14:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation (#4409)
-- checksum: d621e1ada4882076eff998dc5696942553376c7d4d37f88c4d7a4051a2410dfe
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: eb029be4ace8f0aeda4ee4f2a0f41c9d11e72d6d5f2bb064da1670455222e3f3
