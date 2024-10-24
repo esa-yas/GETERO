@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21417 / 37897
+Progress: 21418 / 37897
 
-- `2024-10-23T14:34:03Z` — **Theo Martin**: feat: Add vector store abstraction for knowledge docs
 - `2024-10-23T14:48:10Z` — **Amira Hassan**: test: Add workflow runner failure-path tests behind feature flag
 - `2024-10-23T15:38:12Z` — **Noah Okonkwo**: Add RAG document ingest pipeline after incident review
 - `2024-10-23T15:54:28Z` — **Diego Alvarez**: Isolate vector namespaces per organization behind feature flag
@@ -44,3 +43,4 @@ Progress: 21417 / 37897
 - `2024-10-24T16:54:48Z` — **Amira Hassan**: Fix RAG retriever empty corpus fallback
 - `2024-10-24T17:48:57Z` — **Riley Brooks**: Document AI microservice threat model behind feature flag
 - `2024-10-24T18:21:13Z` — **Jonah Blake**: perf: Optimize vector similarity search filters by org (#4417)
+- `2024-10-24T18:57:50Z` — **Jonah Blake**: refactor: Refactor authentication service architecture
