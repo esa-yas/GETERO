@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21399
-- when: 2024-10-24T10:56:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21400
+- when: 2024-10-24T11:14:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services (#4399)
-- checksum: 9f7337d04fb0bf22284e3c8058b0009ef17d38a066d5ad5a395f58ae168d1c5a
+- kind: perf
+- message: Cache embedding results for duplicate chunks (#4400)
+- checksum: 859dbfa1c70b9d27dabf2e1eb1a4a2f290de402b29c897fa24c6e6e79c7577c9
