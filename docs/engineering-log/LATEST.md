@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21415
-- when: 2024-10-24T16:54:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21416
+- when: 2024-10-24T17:48:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: 97b26a8ea9befb4cc61744c7977d2586cb43e819ef2e5f24e035f6d609745cee
+- kind: docs
+- message: Document AI microservice threat model behind feature flag
+- checksum: 88038404750b42d3745de95dbc8906591ab1c5a40bc0d2f5d79df1ff5a6826ea
