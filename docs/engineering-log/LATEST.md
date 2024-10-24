@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21426
-- when: 2024-10-24T22:04:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21427
+- when: 2024-10-24T23:41:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning for multi-tenant path
-- checksum: 77db1b754ff18671f69efabc1464d08aeaf7f21d3e854271273510f219cdc547
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim after incident review
+- checksum: 59bde40e7206ebbb838e1f0c8bbcc5a25629feb643238a720eb0f97e70823f45
