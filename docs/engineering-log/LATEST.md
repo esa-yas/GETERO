@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21412
-- when: 2024-10-24T15:42:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21413
+- when: 2024-10-24T15:52:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 58ba08b0d678ae20ef02f05a4653599d97778a29313211c7a1ecc3ababafefad
+- kind: docs
+- message: Add runbook for RAG reindex operations across packages
+- checksum: 1d52c882f5aae8326b0b63b404829bc053a193bea0c832a7bb460e88ea9e0f83
