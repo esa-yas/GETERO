@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21393 / 37897
+Progress: 21394 / 37897
 
-- `2024-10-22T16:49:40Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API
 - `2024-10-22T17:14:39Z` — **Theo Martin**: fix: Fix workflow run stuck in running state for multi-tenant path
 - `2024-10-22T17:22:21Z` — **Grace Osei**: feat: Add read-replica routing guidance in docs for multi-tenant path
 - `2024-10-22T17:58:14Z` — **Diego Alvarez**: Expand e2e coverage for AI assistant UI for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 21393 / 37897
 - `2024-10-24T04:31:16Z` — **Diego Alvarez**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2024-10-24T06:00:04Z` — **Diego Alvarez**: test: Expand e2e coverage for AI assistant UI
 - `2024-10-24T07:53:53Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback
+- `2024-10-24T08:06:10Z` — **Ava Chen**: docs: Update ADR for vector database choice across packages
