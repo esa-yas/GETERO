@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21411
-- when: 2024-10-24T15:24:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21412
+- when: 2024-10-24T15:42:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: a30ab9a27f8b38021f18fffc70227234b5190ab2ea3675d6b3f34abd7db98d48
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 58ba08b0d678ae20ef02f05a4653599d97778a29313211c7a1ecc3ababafefad
