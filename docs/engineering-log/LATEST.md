@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21395
-- when: 2024-10-24T08:34:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21396
+- when: 2024-10-24T09:36:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model for multi-tenant path
-- checksum: 7d2a2b1925f0e67c754c4e083f05f6cdc204d61dbf8dcce1dbbcb8b07616b81d
+- kind: test
+- message: test: Add workflow runner failure-path tests behind feature flag
+- checksum: 5256b5a135b71544a33cb9fc30a9cd99c59e522dcdc1f64fb579e393bbc8da5d
