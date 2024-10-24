@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21419
-- when: 2024-10-24T18:58:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21420
+- when: 2024-10-24T19:00:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: a165e7a5d8e763244c024b2f6e18b5aa55638a6b63e454f71da8ff43de449308
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 81e6d2acb685bdfc35cd9c4fc153004b0bdf02a312a22e1a1bbc2a1bb1827b81
