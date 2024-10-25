@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21448
-- when: 2024-10-25T19:34:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21449
+- when: 2024-10-25T19:50:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: 31dd93f8254ad80a7acfa86aaec27244e846241e66c83dae8604bc37f5cc893d
+- kind: refactor
+- message: Split analytics compute from presentation APIs (#4449)
+- checksum: dfd6e759e83708cd4edc3be7d72dfe08fc148ad34b6b429f2c8815d409ceb7ad
