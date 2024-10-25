@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21444
-- when: 2024-10-25T15:43:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21445
+- when: 2024-10-25T16:32:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: b3546bc2ae620d9ba82ce1b6a40e2d36a4b3b851704c8aa8817cf4a65f6d2997
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: 6719108d9fac92cfaa289c14811f0204655535829b8715f54078b27f2cafee65
