@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21429 / 37897
+Progress: 21430 / 37897
 
-- `2024-10-23T21:51:46Z` — **Amira Hassan**: perf: Reduce AI cold-start with model warm pool notes with better error codes
 - `2024-10-24T04:31:16Z` — **Diego Alvarez**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2024-10-24T06:00:04Z` — **Diego Alvarez**: test: Expand e2e coverage for AI assistant UI
 - `2024-10-24T07:53:53Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback
@@ -44,3 +43,4 @@ Progress: 21429 / 37897
 - `2024-10-24T23:41:26Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim after incident review
 - `2024-10-25T02:21:05Z` — **Leo Petrov**: Isolate vector namespaces per organization
 - `2024-10-25T03:16:41Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI for multi-tenant path
+- `2024-10-25T07:02:25Z` — **Leo Petrov**: Add allowlist for outbound AI tool calls
