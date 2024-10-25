@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21442
-- when: 2024-10-25T14:30:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21443
+- when: 2024-10-25T15:21:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization
-- checksum: 737e9cd2370e14afca81213d8804f21d971c71ac7faa5af57c0aad8ff8f95a47
+- kind: refactor
+- message: Modularize LangChain tool registrations behind feature flag
+- checksum: 1ce426200989d2cbfca022a0bb8eb1a6df0923ccd2671f7a848f446d239004f1
