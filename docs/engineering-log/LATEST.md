@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21427
-- when: 2024-10-24T23:41:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21428
+- when: 2024-10-25T02:21:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim after incident review
-- checksum: 59bde40e7206ebbb838e1f0c8bbcc5a25629feb643238a720eb0f97e70823f45
+- kind: security
+- message: Isolate vector namespaces per organization
+- checksum: 6e0b924584e9931432f4e6bc7eaab29668604be39d732a6f61730c8c8d47754d
