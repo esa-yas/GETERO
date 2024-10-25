@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21439
-- when: 2024-10-25T11:17:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21440
+- when: 2024-10-25T11:41:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 05f15b4a5275c0b042de2aadd46c8017e1a9a7ce50e5a10b287df5eb1f48132f
+- kind: docs
+- message: Document AI microservice threat model with better error codes
+- checksum: 5d4c20c5f08952b6db5b856908db193da5af6a00ba5da0319335090e8cd29d68
