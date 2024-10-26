@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21456
-- when: 2024-10-26T13:32:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21457
+- when: 2024-10-26T14:59:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release (#4456)
-- checksum: b573420786a8281b2e45211157f67004befdb5f7fa675efea87c74f5ed39f23b
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: 84a8cb7b036a0bc0648f5c502feabc52e70f533d53fe2713361316d675f21d57
