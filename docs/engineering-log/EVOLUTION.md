@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21466 / 37897
+Progress: 21467 / 37897
 
-- `2024-10-24T23:41:26Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim after incident review
 - `2024-10-25T02:21:05Z` — **Leo Petrov**: Isolate vector namespaces per organization
 - `2024-10-25T03:16:41Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2024-10-25T07:02:25Z` — **Leo Petrov**: Add allowlist for outbound AI tool calls
@@ -44,3 +43,4 @@ Progress: 21466 / 37897
 - `2024-10-27T10:39:09Z` — **Riley Brooks**: feat: Add distributed tracing hooks across packages
 - `2024-10-27T10:53:06Z` — **Leo Petrov**: Introduce AI microservice FastAPI scaffold
 - `2024-10-27T12:50:42Z` — **Leo Petrov**: Enforce SSO session policy scaffolding
+- `2024-10-27T13:09:28Z` — **Jonah Blake**: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
