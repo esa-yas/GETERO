@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21471
-- when: 2024-10-27T16:41:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21472
+- when: 2024-10-27T17:13:39Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: Add revenue analytics aggregation jobs behind feature flag
-- checksum: 82890ee36885fa1cc53c5983f4cafdcfdb78a527106dabbc8c8e9bb1f35f821c
+- message: Add distributed tracing hooks with better error codes
+- checksum: 03a259510d3795648893131affab5dc64ff585c550471d3f16e91b75a79dbdd4
