@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21459 / 37897
+Progress: 21460 / 37897
 
-- `2024-10-24T19:00:56Z` — **Leo Petrov**: Fix AI JWT forwarding tenant claim
 - `2024-10-24T19:28:28Z` — **Amira Hassan**: Update CI to build AI docker image
 - `2024-10-24T19:51:29Z` — **Noah Okonkwo**: feat: Add RAG document ingest pipeline
 - `2024-10-24T19:54:57Z` — **Noah Okonkwo**: Refactor authentication service architecture
@@ -44,3 +43,4 @@ Progress: 21459 / 37897
 - `2024-10-26T14:59:24Z` — **Hannah Lind**: fix: Fix Grafana dashboard JSON invalid panel with better error codes
 - `2024-10-26T17:34:31Z` — **Sofia Park**: test: Add workflow runner failure-path tests after incident review
 - `2024-10-27T01:15:25Z` — **Kai Nakamura**: feat: Introduce AI microservice FastAPI scaffold in API gateway
+- `2024-10-27T06:47:29Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine (#4460)
