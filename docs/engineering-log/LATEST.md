@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21470
-- when: 2024-10-27T16:01:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21471
+- when: 2024-10-27T16:41:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks with better error codes
-- checksum: a40b7cfe05514d58dac87e8fdc48865994a5d3b8a8c13c25e66e1a2be38ae2c1
+- kind: feat
+- message: Add revenue analytics aggregation jobs behind feature flag
+- checksum: 82890ee36885fa1cc53c5983f4cafdcfdb78a527106dabbc8c8e9bb1f35f821c
