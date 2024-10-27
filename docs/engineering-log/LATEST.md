@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21468
-- when: 2024-10-27T13:52:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21469
+- when: 2024-10-27T15:34:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: 219915401e136abd3b854d9f1ec0fd0f468c96301cc8e3955b5ad018a82380b6
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: 3bfb091f96245a73683348ebf34531aecdc4c7c6ac7b8d0d1f4944df2d22fd70
