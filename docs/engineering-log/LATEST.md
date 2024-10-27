@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21461
-- when: 2024-10-27T07:34:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21462
+- when: 2024-10-27T08:08:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding (#4461)
-- checksum: 6eea4386f0a3f08e4425a8be5f3670d1008a19370eb72ca7e9d8847f694bb1ff
+- kind: feat
+- message: Add RAG document ingest pipeline in API gateway
+- checksum: 489ccc7aa0fd63f854f48694987548bf5479b3601363201f2d11ca7c87f1bfc4
