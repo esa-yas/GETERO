@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21496
-- when: 2024-10-28T15:40:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21497
+- when: 2024-10-28T16:39:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org behind feature flag
-- checksum: 706b06e3cc9c3a40261968bac2308fc3ee1bc558808957c551936cfb564652cb
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping (#4497)
+- checksum: 7ff6700fed9d1f7dd7a261054246ad8903a5c24f9cd75d6ff0ba1fd64ef96890
