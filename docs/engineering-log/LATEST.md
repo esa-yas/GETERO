@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21487
-- when: 2024-10-28T11:41:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21488
+- when: 2024-10-28T11:51:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs behind feature flag
-- checksum: a5148a35297298447bd79e99e0cc9b73f2706f9f617bbd1ce4bbd159bb9b154e
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes
+- checksum: 0e9985878d48980970f2dc93a12a346e14082d3a261050a39bfaf4543d98ef53
