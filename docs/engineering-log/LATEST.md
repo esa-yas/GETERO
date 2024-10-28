@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21491
-- when: 2024-10-28T13:09:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21492
+- when: 2024-10-28T13:11:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs
-- checksum: b7f82b2c0fee8ba5ed5a92c93621b29a2bd1e7c56f2d9cb880035cf27b02d523
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: af28de137403bc0c996884286baa4aadaa4049360b1cecb0a5d766adcfab1282
