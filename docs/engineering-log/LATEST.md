@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21484
-- when: 2024-10-28T10:06:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21485
+- when: 2024-10-28T10:56:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: b776cecf873add19cee00fd5794fb359753c0e1fb15053165c18fb3c9c0b6918
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: be7129ab8b2b338fb2dea5285b8d8c09c73f20d211a81be2f8f83d6a09953193
