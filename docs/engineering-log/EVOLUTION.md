@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21501 / 37897
+Progress: 21502 / 37897
 
-- `2024-10-27T08:08:16Z` — **Riley Brooks**: Add RAG document ingest pipeline in API gateway
 - `2024-10-27T08:52:39Z` — **Jonah Blake**: chore: Align compose healthchecks across services (#4463)
 - `2024-10-27T10:39:09Z` — **Riley Brooks**: feat: Add distributed tracing hooks across packages
 - `2024-10-27T10:53:06Z` — **Leo Petrov**: Introduce AI microservice FastAPI scaffold
@@ -44,3 +43,4 @@ Progress: 21501 / 37897
 - `2024-10-28T17:05:16Z` — **Amira Hassan**: fix: Fix AI JWT forwarding tenant claim
 - `2024-10-28T18:50:13Z` — **Grace Osei**: refactor: Refactor authentication service architecture across packages
 - `2024-10-28T19:03:24Z` — **Elena Rossi**: test: Add AI health and rag unit tests behind feature flag
+- `2024-10-28T19:28:27Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning
