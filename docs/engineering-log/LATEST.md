@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21499
-- when: 2024-10-28T17:05:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21500
+- when: 2024-10-28T18:50:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: dbfa5e487da2b8489926bce0966b98550344a43a3da59dcd3e68781767d1f516
+- kind: refactor
+- message: refactor: Refactor authentication service architecture across packages
+- checksum: dd084d20dbb5e119ff24db9ae2f10755d3f37e07617e550aa0dd7bcdc20e851b
