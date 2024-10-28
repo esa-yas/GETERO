@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21497
-- when: 2024-10-28T16:39:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21498
+- when: 2024-10-28T16:44:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping (#4497)
-- checksum: 7ff6700fed9d1f7dd7a261054246ad8903a5c24f9cd75d6ff0ba1fd64ef96890
+- message: Split analytics compute from presentation APIs behind feature flag
+- checksum: f329f96cba210bcb827aed7fbcaeb923e58660a63776d84fa2d1fbc4a25e794e
