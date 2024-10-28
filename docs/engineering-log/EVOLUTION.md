@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21498 / 37897
+Progress: 21499 / 37897
 
-- `2024-10-27T01:15:25Z` — **Kai Nakamura**: feat: Introduce AI microservice FastAPI scaffold in API gateway
 - `2024-10-27T06:47:29Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine (#4460)
 - `2024-10-27T07:34:38Z` — **Sofia Park**: Enforce SSO session policy scaffolding (#4461)
 - `2024-10-27T08:08:16Z` — **Riley Brooks**: Add RAG document ingest pipeline in API gateway
@@ -44,3 +43,4 @@ Progress: 21498 / 37897
 - `2024-10-28T15:40:33Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org behind feature flag
 - `2024-10-28T16:39:56Z` — **Amira Hassan**: refactor: Simplify vector metadata schema mapping (#4497)
 - `2024-10-28T16:44:14Z` — **Noah Okonkwo**: Split analytics compute from presentation APIs behind feature flag
+- `2024-10-28T17:05:16Z` — **Amira Hassan**: fix: Fix AI JWT forwarding tenant claim

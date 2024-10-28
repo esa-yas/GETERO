@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21498
-- when: 2024-10-28T16:44:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21499
+- when: 2024-10-28T17:05:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs behind feature flag
-- checksum: f329f96cba210bcb827aed7fbcaeb923e58660a63776d84fa2d1fbc4a25e794e
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: dbfa5e487da2b8489926bce0966b98550344a43a3da59dcd3e68781767d1f516
