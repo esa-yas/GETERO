@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21488
-- when: 2024-10-28T11:51:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21489
+- when: 2024-10-28T12:09:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 0e9985878d48980970f2dc93a12a346e14082d3a261050a39bfaf4543d98ef53
+- kind: chore
+- message: chore: Bump Next.js to patched security release in API gateway
+- checksum: 560008c169bf542e07d2349bb8f4c319a703837d70f19bd27283be9fdd79b4c0
