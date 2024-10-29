@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21511
-- when: 2024-10-29T07:51:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21512
+- when: 2024-10-29T08:45:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations
-- checksum: d930b023d2cab057bd6b6305a020cdea9c16d20372f53ddcb5916c587eba3117
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: 55d874fe63d60b3ed0d30971256d129d4ca35329c56853a685dcdae90fc99e5c
