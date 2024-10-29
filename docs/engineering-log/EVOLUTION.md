@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21535 / 37897
+Progress: 21536 / 37897
 
-- `2024-10-28T15:40:33Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org behind feature flag
 - `2024-10-28T16:39:56Z` — **Amira Hassan**: refactor: Simplify vector metadata schema mapping (#4497)
 - `2024-10-28T16:44:14Z` — **Noah Okonkwo**: Split analytics compute from presentation APIs behind feature flag
 - `2024-10-28T17:05:16Z` — **Amira Hassan**: fix: Fix AI JWT forwarding tenant claim
@@ -44,3 +43,4 @@ Progress: 21535 / 37897
 - `2024-10-29T16:30:21Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs for multi-tenant path
 - `2024-10-29T16:38:13Z` — **Theo Martin**: Extract AI client gateway from API modules after incident review
 - `2024-10-29T17:24:18Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies
+- `2024-10-29T18:37:04Z` — **Marcus Webb**: Document AI microservice threat model
