@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21538
-- when: 2024-10-29T19:57:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21539
+- when: 2024-10-29T19:59:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 4e38c671a4178f1351844507b696a5da076e4419cae512aea654c3e896952d63
+- kind: security
+- message: Enforce SSO session policy scaffolding in API gateway
+- checksum: 527c8434a6a3f71c7da6ac2388000f3c20c4b55c0a2263001db958216e7e7b60
