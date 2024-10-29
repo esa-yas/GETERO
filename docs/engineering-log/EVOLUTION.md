@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21537 / 37897
+Progress: 21538 / 37897
 
-- `2024-10-28T16:44:14Z` — **Noah Okonkwo**: Split analytics compute from presentation APIs behind feature flag
 - `2024-10-28T17:05:16Z` — **Amira Hassan**: fix: Fix AI JWT forwarding tenant claim
 - `2024-10-28T18:50:13Z` — **Grace Osei**: refactor: Refactor authentication service architecture across packages
 - `2024-10-28T19:03:24Z` — **Elena Rossi**: test: Add AI health and rag unit tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 21537 / 37897
 - `2024-10-29T17:24:18Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies
 - `2024-10-29T18:37:04Z` — **Marcus Webb**: Document AI microservice threat model
 - `2024-10-29T19:32:33Z` — **Marcus Webb**: Add AI health and rag unit tests
+- `2024-10-29T19:57:59Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning

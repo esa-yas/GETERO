@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21537
-- when: 2024-10-29T19:32:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21538
+- when: 2024-10-29T19:57:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: cabd18d137ec118dee5fb08a7adc9f6a3afe4d72fb4e1f6dc469e94daed0ad5a
+- kind: docs
+- message: docs: Document Kubernetes capacity planning
+- checksum: 4e38c671a4178f1351844507b696a5da076e4419cae512aea654c3e896952d63
