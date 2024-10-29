@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21520
-- when: 2024-10-29T11:45:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21521
+- when: 2024-10-29T12:08:50Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
-- checksum: eaa0b2e26149d62d39b2a55b5b7d8a9f5ac0e69b9631a488cb74646c67125544
+- message: fix: Fix k8s probe path mismatch for AI service (#4521)
+- checksum: 5a2c3a2ac3de65f9c00b72c29a53e869f60d701a563bbe451e4491fa20953750
