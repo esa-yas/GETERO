@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21523
-- when: 2024-10-29T12:29:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21524
+- when: 2024-10-29T13:18:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: a2ff6d0d1b3f662be1d028d55fdbfbde69d4c40a4fb56e572866afd825215d30
+- kind: feat
+- message: Add vector store abstraction for knowledge docs
+- checksum: a9e23c8fbb1de44569612d829ee5834394836a6b871a107b7ab20e8b395e30d1
