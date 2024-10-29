@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21533
-- when: 2024-10-29T16:30:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21534
+- when: 2024-10-29T16:38:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Split analytics compute from presentation APIs for multi-tenant path
-- checksum: d746eba87f1e35a24e702e4f51b03a4fcd0a16de5c0334bbbc1d29216e08dfde
+- message: Extract AI client gateway from API modules after incident review
+- checksum: 277155093fab7aa18adc260f19de86aee919606fb4b7c36da748206432f79827
