@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21529
-- when: 2024-10-29T15:33:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21530
+- when: 2024-10-29T15:59:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: db08c885226dc59b70e06306ee75b11dd497a3a9136599159e9a25ec6a625e56
+- message: Fix embedding batch size overflow for multi-tenant path
+- checksum: a9b3f56351b2e5dd806a1feee1df5ee353f94481d3d4bbd9496d7c71682489d6
