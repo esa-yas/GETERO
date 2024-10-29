@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21513
-- when: 2024-10-29T09:03:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21514
+- when: 2024-10-29T09:38:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture with better error codes
-- checksum: 8a79c676116f3d1d50ed4cc9438895b65a45624ea4c2200f05ecbd59c516167f
+- kind: feat
+- message: Add Kubernetes deployment manifests behind feature flag
+- checksum: a9c1042b4702db4c8e3d7cfd2f0fc1edcfec348a91d9824e0e1e70ab305b20b7
