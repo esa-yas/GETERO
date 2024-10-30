@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21555
-- when: 2024-10-30T13:15:40Z
+- commit_index: 21556
+- when: 2024-10-30T13:23:16Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 0826c70be29bd9e1ea183e89c47a469f9d3308ea0a92d0260d8ffa2b6863db2d
+- kind: chore
+- message: chore: Bump Next.js to patched security release in API gateway
+- checksum: b004751c06f6ad06dd6d864ad87916b4065c3665dc05b9916caecfb8a4001b12
