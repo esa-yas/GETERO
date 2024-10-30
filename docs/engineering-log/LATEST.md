@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21553
-- when: 2024-10-30T13:05:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21554
+- when: 2024-10-30T13:12:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks (#4553)
-- checksum: 664401ccfbfb2892f8f3fb7e2d6db9a1ef013be5113c796a8acfc7ab90234183
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: a486fe41234cf5865030f44efd18a1909e9de7c5d010167fe32b3cf815604bd4
