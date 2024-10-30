@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21549
-- when: 2024-10-30T11:08:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21550
+- when: 2024-10-30T11:32:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint in API gateway
-- checksum: 4ba409c85556fb68bd98cc6fb405a6c9f139ecc287f229d0a26480cc4e0fce0b
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping behind feature flag
+- checksum: e7ac3445c316e8f55f77ec6bb12efe3662d9765c39efabdd87124cd88ae30467
