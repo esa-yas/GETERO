@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21543
-- when: 2024-10-30T06:14:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21544
+- when: 2024-10-30T08:26:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: fb9918715c861a301db404358ad318213d4ccec154f0104d6cf382ba2c259606
+- message: docs: Document Kubernetes capacity planning with better error codes
+- checksum: e2ba1a56e2c3a3b29918cc1f889a0dda8d0798936e0753c854f415aa189f2f86
