@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21573
-- when: 2024-10-30T19:19:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21574
+- when: 2024-10-30T19:22:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests behind feature flag
-- checksum: 6c0d0cc72f024e1f5d9d35bd0ce36a99f9e87724c43f774c8a46293a84b6dad7
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: c5f563307c79576b003b70a0b611e032e1bbbbb8fdfb471d7f2d5d4a79fb986f

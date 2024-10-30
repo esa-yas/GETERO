@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21573 / 37897
+Progress: 21574 / 37897
 
-- `2024-10-29T16:38:13Z` — **Theo Martin**: Extract AI client gateway from API modules after incident review
 - `2024-10-29T17:24:18Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies
 - `2024-10-29T18:37:04Z` — **Marcus Webb**: Document AI microservice threat model
 - `2024-10-29T19:32:33Z` — **Marcus Webb**: Add AI health and rag unit tests
@@ -44,3 +43,4 @@ Progress: 21573 / 37897
 - `2024-10-30T19:09:22Z` — **Sofia Park**: perf: Optimize vector similarity search filters by org behind feature flag
 - `2024-10-30T19:12:26Z` — **Theo Martin**: Isolate vector namespaces per organization for multi-tenant path
 - `2024-10-30T19:19:05Z` — **Grace Osei**: Add workflow runner failure-path tests behind feature flag
+- `2024-10-30T19:22:02Z` — **Diego Alvarez**: security: Add allowlist for outbound AI tool calls behind feature flag
