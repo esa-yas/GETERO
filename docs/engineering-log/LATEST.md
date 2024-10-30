@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21550
-- when: 2024-10-30T11:32:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21551
+- when: 2024-10-30T12:02:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping behind feature flag
-- checksum: e7ac3445c316e8f55f77ec6bb12efe3662d9765c39efabdd87124cd88ae30467
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints (#4551)
+- checksum: 5c6df0b5cbb7cc56660741d6e7e601ba848b5df752c5b49edbfb509a6833180c
