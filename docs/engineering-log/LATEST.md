@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21559
-- when: 2024-10-30T14:54:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21560
+- when: 2024-10-30T15:13:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests (#4559)
-- checksum: c9577a1f942773dd7b0745af57a1f48e552420363c5992db1e1e6e36a0365789
+- kind: docs
+- message: Update ADR for vector database choice across packages
+- checksum: 6cca4b3fae93a06170238fd99b77ac3963fa219f39a6cec3d50268877def9e5e
