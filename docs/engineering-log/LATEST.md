@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21554
-- when: 2024-10-30T13:12:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21555
+- when: 2024-10-30T13:15:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: a486fe41234cf5865030f44efd18a1909e9de7c5d010167fe32b3cf815604bd4
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 0826c70be29bd9e1ea183e89c47a469f9d3308ea0a92d0260d8ffa2b6863db2d
