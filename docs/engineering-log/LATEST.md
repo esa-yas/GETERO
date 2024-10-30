@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21552
-- when: 2024-10-30T12:57:28Z
+- commit_index: 21553
+- when: 2024-10-30T13:05:51Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots with better error codes
-- checksum: 0c087d516991d667179a4ab73deacb15bb6d414126b4b23ef85d990f32d217cf
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks (#4553)
+- checksum: 664401ccfbfb2892f8f3fb7e2d6db9a1ef013be5113c796a8acfc7ab90234183
