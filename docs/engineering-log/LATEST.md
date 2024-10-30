@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21541
-- when: 2024-10-30T02:45:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21542
+- when: 2024-10-30T04:26:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping for multi-tenant path
-- checksum: 3811e5b0f7661965e9f742a9e5527419038a31955911e901a61a697c39c60f77
+- kind: feat
+- message: Add read-replica routing guidance in docs behind feature flag
+- checksum: 5dacc29c8e6eb8f9034a40f0fee92a0d14bab07c982453ae8d8ba871c2d3db38
