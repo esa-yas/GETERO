@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21595
-- when: 2024-10-31T18:21:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21596
+- when: 2024-10-31T18:43:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service (#4595)
-- checksum: b03645f65337338234a0d1193ebc923494e558ff40f70d10faa6e7202fb60a8a
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: d426456d0d3f795c5a744bf09abc3b9f04e26157685797238baa8f40adad56d2
