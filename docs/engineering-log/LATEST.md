@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21602
-- when: 2024-10-31T20:11:06Z
+- commit_index: 21603
+- when: 2024-10-31T20:51:18Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs across packages
-- checksum: 5d68d7bef1e08b5369d7614229fd958ce23add48ccc5f2e9ac3c4e4ac6726fcb
+- kind: feat
+- message: feat: Add distributed tracing hooks
+- checksum: 8e6ab5b901df00c8d53016dbef7ee79cb75f5ecfc1d6d34552b88e2f58fa28b8
