@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21597 / 37897
+Progress: 21598 / 37897
 
-- `2024-10-30T13:50:10Z` — **Elena Rossi**: Add AI health and rag unit tests
 - `2024-10-30T14:54:57Z` — **Ava Chen**: Add workflow runner failure-path tests (#4559)
 - `2024-10-30T15:13:03Z` — **Riley Brooks**: Update ADR for vector database choice across packages
 - `2024-10-30T16:02:44Z` — **Elena Rossi**: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 21597 / 37897
 - `2024-10-31T18:21:47Z` — **Ava Chen**: fix: Fix k8s probe path mismatch for AI service (#4595)
 - `2024-10-31T18:43:50Z` — **Sofia Park**: feat: Add Prometheus metrics exposition
 - `2024-10-31T18:45:28Z` — **Sofia Park**: test: Expand e2e coverage for AI assistant UI
+- `2024-10-31T18:53:18Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations with better error codes
