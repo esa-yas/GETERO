@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21603
-- when: 2024-10-31T20:51:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21604
+- when: 2024-10-31T20:54:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: 8e6ab5b901df00c8d53016dbef7ee79cb75f5ecfc1d6d34552b88e2f58fa28b8
+- kind: chore
+- message: chore: Update CI to build AI docker image across packages
+- checksum: 31c102d7ca5655074d224b291cd469e651ac67e279b976ecb6b78a034038472b
