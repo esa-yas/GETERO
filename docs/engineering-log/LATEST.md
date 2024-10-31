@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21591
-- when: 2024-10-31T12:56:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21592
+- when: 2024-10-31T15:49:56Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 5f6347ba41c5dddb5ca27ea4da02273a67f448dd98df857055c5260328e3d6dd
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: 626a1c0c79a46185225e27f9cee5a872d24b5f8b3e2b87cccbe37a4caf7d8d7c
