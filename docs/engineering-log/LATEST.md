@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21593
-- when: 2024-10-31T15:58:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21594
+- when: 2024-10-31T17:14:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls with better error codes
-- checksum: b4929aa7dae6ce9cbd0f447600b9522834b388011e460b1f6535d6569cc323e0
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: 53aeede28af6a2f5fea3368a63f1946ce75208b353c3f52193d837781b7968ce
