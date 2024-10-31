@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21605
-- when: 2024-10-31T22:36:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21606
+- when: 2024-10-31T23:00:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges in API gateway
-- checksum: 886999b890833422ce07c4c6832c0891045d3b2182d5937f1b36f99256490251
+- kind: docs
+- message: docs: Publish analytics metric catalog across packages
+- checksum: f90590dd90d686588b1cc9e019162379ef7a391db11953f4b0d211fb23a8d265
