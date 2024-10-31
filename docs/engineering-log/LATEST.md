@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21582
-- when: 2024-10-31T07:11:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21583
+- when: 2024-10-31T07:53:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: f9f76e09d806f44ec234b6314961752812a4a860c522e731e28353ded28dd5f3
+- kind: perf
+- message: Tune Postgres work_mem for report queries for multi-tenant path
+- checksum: 6671d36e6e1e98143b6a74072242d52a301cddd7d142db7188229a0342093f30
