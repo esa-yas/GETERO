@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21598
-- when: 2024-10-31T18:53:18Z
+- commit_index: 21599
+- when: 2024-10-31T19:20:15Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations with better error codes
-- checksum: e00838739563253707e2b192b6d0711d1db29566eb3b2e2828eb63bf94a03faf
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 86ef2602d6e2b8463a9b121e944c36baaf641d922e68e056afe86864e3dcf381
