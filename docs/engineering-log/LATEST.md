@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21584
-- when: 2024-10-31T07:55:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21585
+- when: 2024-10-31T08:15:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 7af4090c696eb6403cd92ff7c1ebfbb0a87b4e074b2f3054ff4b272909f4e3fc
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: 2994854ca4f341f4bcbc8f17ea4571fd134351359d8257ae661caf974b793ea7
