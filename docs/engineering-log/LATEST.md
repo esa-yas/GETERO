@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21618
-- when: 2024-11-01T11:46:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21619
+- when: 2024-11-01T12:06:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints with better error codes
-- checksum: 964be81d20be385a742f262e9c769a40aa2f252aaf980b112f000422f439ba36
+- kind: security
+- message: Add allowlist for outbound AI tool calls (#4619)
+- checksum: c7bc9469653863226d66dc0bea105a0c19fecd8c849c010f4808af37b5e82db7
