@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21632
-- when: 2024-11-01T20:24:18Z
+- commit_index: 21633
+- when: 2024-11-01T20:27:08Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services behind feature flag
-- checksum: 0773e035f2ff156597242e6a3fb68c5ba048aadcd1bb39cc624da7431baa2227
+- kind: feat
+- message: feat: Add LangGraph assistant state machine behind feature flag
+- checksum: 8b3152e18cf61bcf484046572a72c38d84eb483406a45a1dbdea241e70ec1414
