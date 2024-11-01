@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21617
-- when: 2024-11-01T11:36:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21618
+- when: 2024-11-01T11:46:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: 4537cc376681f746983b5045ad4fbf3414bf560bcb1759180c8d7a0aaf9e0fbd
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints with better error codes
+- checksum: 964be81d20be385a742f262e9c769a40aa2f252aaf980b112f000422f439ba36
