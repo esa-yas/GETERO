@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21620
-- when: 2024-11-01T12:22:22Z
+- commit_index: 21621
+- when: 2024-11-01T12:41:16Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules across packages
-- checksum: 0d982e9eed551b71c55c17ca24d98fd0d986675b6d2fb074c7fd736682ebc1b1
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: fd80c8b320953ef9f84fca58e93ea5ad689657deb61b7265c016775e0d632b6a
