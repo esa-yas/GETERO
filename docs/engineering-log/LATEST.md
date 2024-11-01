@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21626
-- when: 2024-11-01T16:28:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21627
+- when: 2024-11-01T16:55:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons across packages
-- checksum: 4b6a095b7170aac7b4adb9b5a9ae2c3d657d06c2c8dda37ea0d41cfd85a5cfdc
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: 7982cc71f00a3122e407d026c36c8e8b7173372ca0c3a2d760746d621f0ab96f
