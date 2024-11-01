@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21627
-- when: 2024-11-01T16:55:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21628
+- when: 2024-11-01T17:08:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: 7982cc71f00a3122e407d026c36c8e8b7173372ca0c3a2d760746d621f0ab96f
+- kind: refactor
+- message: Simplify vector metadata schema mapping after incident review
+- checksum: 0c32228496b61352b6dd2c7f23dd9e02c79d3b189c35018bb7912150a5d60f83
