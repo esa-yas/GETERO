@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21621
-- when: 2024-11-01T12:41:16Z
+- commit_index: 21622
+- when: 2024-11-01T12:57:21Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
-- checksum: fd80c8b320953ef9f84fca58e93ea5ad689657deb61b7265c016775e0d632b6a
+- kind: docs
+- message: docs: Document AI microservice threat model in API gateway
+- checksum: 3e1bd8cf89b258eb97f82f3cdf6927facebae9aa91de67bf8ed8cf8b74666117
