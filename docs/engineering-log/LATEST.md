@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21612
-- when: 2024-11-01T09:28:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21613
+- when: 2024-11-01T10:23:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state (#4612)
-- checksum: 92477f20d3de47ef7adfe421ea126c05fd727d151592fb111e13e0d942cb87bc
+- kind: feat
+- message: Add RAG document ingest pipeline
+- checksum: 7cdd4e462226669966dd47cc6f97648783792cb5ecea43ef9912e562b5c5a9ba
