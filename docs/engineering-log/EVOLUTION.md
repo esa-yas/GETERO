@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21622 / 37897
+Progress: 21623 / 37897
 
-- `2024-10-31T07:53:25Z` — **Jonah Blake**: Tune Postgres work_mem for report queries for multi-tenant path
 - `2024-10-31T07:55:08Z` — **Sofia Park**: Add analytics aggregation integration tests
 - `2024-10-31T08:15:00Z` — **Noah Okonkwo**: fix: Fix analytics timezone bucket edges
 - `2024-10-31T08:41:10Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries behind feature flag
@@ -44,3 +43,4 @@ Progress: 21622 / 37897
 - `2024-11-01T12:22:22Z` — **Amira Hassan**: refactor: Extract AI client gateway from API modules across packages
 - `2024-11-01T12:41:16Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2024-11-01T12:57:21Z` — **Amira Hassan**: docs: Document AI microservice threat model in API gateway
+- `2024-11-01T14:02:04Z` — **Kai Nakamura**: Optimize vector similarity search filters by org
