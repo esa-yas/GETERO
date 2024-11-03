@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21651
-- when: 2024-11-03T13:57:27Z
+- commit_index: 21652
+- when: 2024-11-03T14:54:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules with better error codes
-- checksum: ff8d9263864e7b72cccc208830c5eda1215c9b0bbd57de179ef3156bb5f23a8a
+- kind: docs
+- message: docs: Document AI microservice threat model
+- checksum: 8884c852989c2ee2b59da51a33588126d1c54c7ef78971798fbb21c2669b8cc1
