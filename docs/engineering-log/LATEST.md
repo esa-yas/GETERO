@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21668
-- when: 2024-11-04T15:14:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21669
+- when: 2024-11-04T15:51:15Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: c954c20cde946db4904eaf55d4a0eec352262eedfcaeac3e988479519b68c6e0
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 52301f910b293a93162c4310c9150e1745ae9506dbff8881f5f44f93bfa771a4
