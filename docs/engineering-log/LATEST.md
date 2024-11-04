@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21658
-- when: 2024-11-04T07:03:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21659
+- when: 2024-11-04T07:16:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim after incident review
-- checksum: 51cb4868b55515d95ecb6a14de2e40c6983c5dad1564a77c7d4fae1e8a62d693
+- kind: docs
+- message: Add runbook for RAG reindex operations across packages
+- checksum: 16d52af3787fb7961c1d27d5b13ecf05de83aab27d75f6d0abe4021905acd626
