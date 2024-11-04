@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21656 / 37897
+Progress: 21657 / 37897
 
-- `2024-11-01T11:36:21Z` — **Priya Nair**: Add company knowledge assistant chat API
 - `2024-11-01T11:46:10Z` — **Marcus Webb**: test: Add load test fixtures for KPI endpoints with better error codes
 - `2024-11-01T12:06:04Z` — **Jonah Blake**: Add allowlist for outbound AI tool calls (#4619)
 - `2024-11-01T12:22:22Z` — **Amira Hassan**: refactor: Extract AI client gateway from API modules across packages
@@ -44,3 +43,4 @@ Progress: 21656 / 37897
 - `2024-11-03T19:26:16Z` — **Ava Chen**: Isolate vector namespaces per organization
 - `2024-11-04T04:27:59Z` — **Noah Okonkwo**: Pin Python dependency hashes in lockfile notes with better error codes
 - `2024-11-04T06:20:12Z` — **Amira Hassan**: Refactor authentication service architecture
+- `2024-11-04T06:56:28Z` — **Sofia Park**: Add allowlist for outbound AI tool calls behind feature flag
