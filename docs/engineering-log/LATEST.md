@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21657
-- when: 2024-11-04T06:56:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21658
+- when: 2024-11-04T07:03:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls behind feature flag
-- checksum: 8a7e980bd1e492980eb3943cd3dd039e89d4c9b071ff7f29f3bfdc55ecd0a9d2
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim after incident review
+- checksum: 51cb4868b55515d95ecb6a14de2e40c6983c5dad1564a77c7d4fae1e8a62d693
