@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21662
-- when: 2024-11-04T08:58:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21663
+- when: 2024-11-04T09:01:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding after incident review
-- checksum: a51e38c9b2389427bc8e305b9405231f5d0c8333f9b5a035c8e36c3f4cc88fdc
+- kind: fix
+- message: fix: Fix embedding batch size overflow in API gateway
+- checksum: f7d8e56dba2b6e80828074513aa281140e464235a7396bf5a4a59414ca8e0310

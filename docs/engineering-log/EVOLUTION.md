@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21662 / 37897
+Progress: 21663 / 37897
 
-- `2024-11-01T14:02:04Z` — **Kai Nakamura**: Optimize vector similarity search filters by org
 - `2024-11-01T14:56:35Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image across packages
 - `2024-11-01T16:23:09Z` — **Amira Hassan**: Add chroma vector service to compose stack
 - `2024-11-01T16:28:52Z` — **Leo Petrov**: Add AI tutoring agent for LMS lessons across packages
@@ -44,3 +43,4 @@ Progress: 21662 / 37897
 - `2024-11-04T08:09:13Z` — **Sofia Park**: test: Add AI health and rag unit tests after incident review
 - `2024-11-04T08:54:31Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges behind feature flag
 - `2024-11-04T08:58:45Z` — **Grace Osei**: security: Enforce SSO session policy scaffolding after incident review
+- `2024-11-04T09:01:19Z` — **Marcus Webb**: fix: Fix embedding batch size overflow in API gateway
