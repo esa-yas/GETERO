@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21674
-- when: 2024-11-04T19:05:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21675
+- when: 2024-11-04T19:16:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: Add RAG document ingest pipeline for multi-tenant path
-- checksum: 402de83645ccfe78e4fe8b73d24a41d1df9339b3371a822b77cbb994528f59ad
+- message: feat: Add Redis cache layer for analytics snapshots after incident review
+- checksum: 0669f6ecf59b0ce746dc792dd5db857a217c23c4f6b39e4f073e6b070b576c34
