@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21682
-- when: 2024-11-05T02:39:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21683
+- when: 2024-11-05T04:50:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service across packages
-- checksum: f8c79a519dad027ea043a6e186977341e849f50e940f0bebefda7a5d80c9de6e
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: b161ae83f37097c4aa94ade095e1b1b96055cae7a72d4d2314ee861a27afb8d5
