@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21709
-- when: 2024-11-05T18:51:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21710
+- when: 2024-11-05T20:37:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: dcf5253555f58d7937a7e76138918acd6b5243d58974fd383c72f7d2c6a00a32
+- kind: security
+- message: Add allowlist for outbound AI tool calls in API gateway
+- checksum: 9e5355567ab163f686912e7d7dd5e95790099795849324e047ab4abb79b56c2f
