@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21687
-- when: 2024-11-05T08:20:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21688
+- when: 2024-11-05T08:23:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: Add Prometheus metrics exposition
-- checksum: a1da001569a41d60cd24a9df0abc3ceb6114bd3c216dd001c263b3e7a50ce289
+- message: feat: Add company knowledge assistant chat API (#4688)
+- checksum: 6814205adb9c1f58bc01086f72e3fabdc8aebbca0eadd65071a697234f27d34e
