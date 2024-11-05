@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21684 / 37897
+Progress: 21685 / 37897
 
-- `2024-11-02T20:49:57Z` — **Riley Brooks**: docs: Update ADR for vector database choice (#4645)
 - `2024-11-03T03:19:23Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints in API gateway
 - `2024-11-03T05:43:53Z` — **Leo Petrov**: Pin Python dependency hashes in lockfile notes across packages
 - `2024-11-03T07:25:36Z` — **Diego Alvarez**: Expand e2e coverage for AI assistant UI (#4648)
@@ -44,3 +43,4 @@ Progress: 21684 / 37897
 - `2024-11-05T02:39:30Z` — **Priya Nair**: Fix k8s probe path mismatch for AI service across packages
 - `2024-11-05T04:50:35Z` — **Diego Alvarez**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-11-05T06:11:13Z` — **Diego Alvarez**: Add AI-generated executive report endpoint with better error codes
+- `2024-11-05T06:35:39Z` — **Marcus Webb**: Simplify vector metadata schema mapping with better error codes
