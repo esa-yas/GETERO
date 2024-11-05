@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21678
-- when: 2024-11-04T20:44:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21679
+- when: 2024-11-05T01:06:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests for multi-tenant path
-- checksum: 99146f3ad46f1f9ccb8afe8cd0d087c7f8c0f16ef79f8435605a81a37168c565
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 0f1f779ae6f6543d8599cdca366af4c5d9f3c649cfe8024ab51c42e299411021
