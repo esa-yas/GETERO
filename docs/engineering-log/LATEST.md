@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21697
-- when: 2024-11-05T13:03:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21698
+- when: 2024-11-05T13:20:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model
-- checksum: 192cc14d649a38f6f264597a90737c9e6fbe728610bb0031c760af21778ae8d4
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org with better error codes
+- checksum: 2bf38787f6431366757ee87dbaa4f74897e9c9676068bd6935edca613545db11
