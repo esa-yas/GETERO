@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21689
-- when: 2024-11-05T09:36:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21690
+- when: 2024-11-05T10:28:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: fb8233d2868f0f76682a423f8a5a7412e4b6bca2beedb3da05fbc25795c46f3b
+- kind: test
+- message: test: Add analytics aggregation integration tests (#4690)
+- checksum: 79ea580605f7a0606488aea9139c68ffa67c88bf3d056964110cdeffd2743fca
