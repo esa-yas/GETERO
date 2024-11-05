@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21708
-- when: 2024-11-05T18:46:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21709
+- when: 2024-11-05T18:51:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels
-- checksum: fe66bfaaa83b1ccadf0920fee189f53bbcb9f4f33b76174eabb02670234f17c8
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: dcf5253555f58d7937a7e76138918acd6b5243d58974fd383c72f7d2c6a00a32
