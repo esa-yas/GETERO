@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21681
-- when: 2024-11-05T02:00:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21682
+- when: 2024-11-05T02:39:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API in API gateway
-- checksum: ed358411fbe9a165eca57c565a217fd50a4491821260afe5b51641c32a6d66c4
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service across packages
+- checksum: f8c79a519dad027ea043a6e186977341e849f50e940f0bebefda7a5d80c9de6e
