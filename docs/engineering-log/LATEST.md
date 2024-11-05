@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21688
-- when: 2024-11-05T08:23:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21689
+- when: 2024-11-05T09:36:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API (#4688)
-- checksum: 6814205adb9c1f58bc01086f72e3fabdc8aebbca0eadd65071a697234f27d34e
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: fb8233d2868f0f76682a423f8a5a7412e4b6bca2beedb3da05fbc25795c46f3b
