@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21713
-- when: 2024-11-06T06:18:24Z
+- commit_index: 21714
+- when: 2024-11-06T06:40:28Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture (#4713)
-- checksum: d037f73f03cf8cb523e73ee528229b08310136954db3696c927ca2634ba32bd3
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: 4caf72a0d036a9f02de58017596769a113f37e22576814192adbbbf13019d1c9
