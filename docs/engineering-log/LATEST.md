@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21721
-- when: 2024-11-06T12:21:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21722
+- when: 2024-11-06T12:33:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs after incident review
-- checksum: 05f0c5ba0d714381252fa4e6a4f4f434ca9b9e8456af1431e77ce4b85c4d2f53
+- message: feat: Add distributed tracing hooks
+- checksum: e2af3f1a70d285d2c5314ba0626e306c3e3ad27fc04b94fab490e2b090c46d31
