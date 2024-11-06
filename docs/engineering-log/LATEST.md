@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21710
-- when: 2024-11-05T20:37:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21711
+- when: 2024-11-06T04:39:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: security
-- message: Add allowlist for outbound AI tool calls in API gateway
-- checksum: 9e5355567ab163f686912e7d7dd5e95790099795849324e047ab4abb79b56c2f
+- message: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: e339f4557d0db32680f8ce0b0154037c00832138bbc45b959add0718158a8b72
