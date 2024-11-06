@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21716 / 37897
+Progress: 21717 / 37897
 
-- `2024-11-04T20:37:45Z` — **Sofia Park**: feat: Add chroma vector service to compose stack in API gateway
 - `2024-11-04T20:44:52Z` — **Theo Martin**: test: Add AI health and rag unit tests for multi-tenant path
 - `2024-11-05T01:06:19Z` — **Elena Rossi**: refactor: Extract AI client gateway from API modules
 - `2024-11-05T01:31:37Z` — **Elena Rossi**: perf: Tune Postgres work_mem for report queries after incident review
@@ -44,3 +43,4 @@ Progress: 21716 / 37897
 - `2024-11-06T06:40:28Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow
 - `2024-11-06T08:01:36Z` — **Leo Petrov**: Simplify vector metadata schema mapping
 - `2024-11-06T08:19:07Z` — **Leo Petrov**: Add automated workflow definition model in API gateway
+- `2024-11-06T08:39:39Z` — **Marcus Webb**: feat: Add Kubernetes deployment manifests
