@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21733
-- when: 2024-11-06T20:29:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21734
+- when: 2024-11-06T21:18:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: bac03235500828bf193613e3979ca7b01401aa1808e19c99a66a83f7f1618314
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#4734)
+- checksum: 2c31c39b57bbddf3f8ef3ebe8b218f9967bbfdf369a53cb87d3fb18204d0ac23
