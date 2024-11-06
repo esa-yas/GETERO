@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21720 / 37897
+Progress: 21721 / 37897
 
-- `2024-11-05T02:00:51Z` — **Elena Rossi**: feat: Add company knowledge assistant chat API in API gateway
 - `2024-11-05T02:39:30Z` — **Priya Nair**: Fix k8s probe path mismatch for AI service across packages
 - `2024-11-05T04:50:35Z` — **Diego Alvarez**: fix: Fix Grafana dashboard JSON invalid panel
 - `2024-11-05T06:11:13Z` — **Diego Alvarez**: Add AI-generated executive report endpoint with better error codes
@@ -44,3 +43,4 @@ Progress: 21720 / 37897
 - `2024-11-06T10:45:21Z` — **Ava Chen**: Fix k8s probe path mismatch for AI service behind feature flag
 - `2024-11-06T11:18:20Z` — **Kai Nakamura**: Redact PII from AI prompt logging
 - `2024-11-06T11:40:11Z` — **Grace Osei**: security: Isolate vector namespaces per organization behind feature flag
+- `2024-11-06T12:21:13Z` — **Hannah Lind**: feat: Add read-replica routing guidance in docs after incident review
