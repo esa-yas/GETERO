@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21725
-- when: 2024-11-06T13:57:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21726
+- when: 2024-11-06T15:38:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: c5e41bcd464540876a32faada85e5bdf9e74129f5f9e29fa21be2f61aad24052
+- kind: docs
+- message: docs: Document AI microservice threat model
+- checksum: f3c973d1159780382c1dbb1389ad1ad02301c13d86fc174cf9abed1755a21bd3
