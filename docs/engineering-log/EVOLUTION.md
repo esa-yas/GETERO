@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21726 / 37897
+Progress: 21727 / 37897
 
-- `2024-11-05T08:20:36Z` — **Riley Brooks**: Add Prometheus metrics exposition
 - `2024-11-05T08:23:24Z` — **Amira Hassan**: feat: Add company knowledge assistant chat API (#4688)
 - `2024-11-05T09:36:05Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies
 - `2024-11-05T10:28:46Z` — **Noah Okonkwo**: test: Add analytics aggregation integration tests (#4690)
@@ -44,3 +43,4 @@ Progress: 21726 / 37897
 - `2024-11-06T13:40:05Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2024-11-06T13:57:51Z` — **Kai Nakamura**: test: Add analytics aggregation integration tests
 - `2024-11-06T15:38:26Z` — **Amira Hassan**: docs: Document AI microservice threat model
+- `2024-11-06T16:16:32Z` — **Riley Brooks**: security: Add allowlist for outbound AI tool calls in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21726
-- when: 2024-11-06T15:38:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21727
+- when: 2024-11-06T16:16:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: f3c973d1159780382c1dbb1389ad1ad02301c13d86fc174cf9abed1755a21bd3
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls in API gateway
+- checksum: 17aeb88bad3fbd3c59e0366ff71c23d593c9018e637a4431f7d969508795d7ad
