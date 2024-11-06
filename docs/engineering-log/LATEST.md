@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21714
-- when: 2024-11-06T06:40:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21715
+- when: 2024-11-06T08:01:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: 4caf72a0d036a9f02de58017596769a113f37e22576814192adbbbf13019d1c9
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: 08aa7d667a05f74907e75d0efb40166ce1936e15d71c72c73d1067041490eac5
