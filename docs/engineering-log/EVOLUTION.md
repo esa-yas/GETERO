@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21749 / 37897
+Progress: 21750 / 37897
 
-- `2024-11-05T20:37:45Z` — **Jonah Blake**: Add allowlist for outbound AI tool calls in API gateway
 - `2024-11-06T04:39:42Z` — **Ava Chen**: Add allowlist for outbound AI tool calls behind feature flag
 - `2024-11-06T04:54:56Z` — **Priya Nair**: Enforce SSO session policy scaffolding with better error codes
 - `2024-11-06T06:18:24Z` — **Diego Alvarez**: Refactor authentication service architecture (#4713)
@@ -44,3 +43,4 @@ Progress: 21749 / 37897
 - `2024-11-07T11:59:48Z` — **Hannah Lind**: Fix workflow run stuck in running state across packages
 - `2024-11-07T12:09:38Z` — **Kai Nakamura**: Align compose healthchecks across services in API gateway
 - `2024-11-07T12:39:39Z` — **Hannah Lind**: Tune Postgres work_mem for report queries behind feature flag
+- `2024-11-07T12:58:19Z` — **Leo Petrov**: feat: Add LangGraph assistant state machine

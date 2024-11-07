@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21749
-- when: 2024-11-07T12:39:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21750
+- when: 2024-11-07T12:58:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries behind feature flag
-- checksum: 61ecfc4e363f5acb1cfbce9dc8bd7d9781d8b4cb8f7e3d99ba94dc3a12b60636
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: dfb9fec7d0fef3b631448225cd406623c3712efb3eb225557eaadef14e398f44
