@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21741
-- when: 2024-11-07T07:57:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21742
+- when: 2024-11-07T09:34:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
 - message: feat: Add read-replica routing guidance in docs
-- checksum: 4e4c2abb2d61671b9d7351712282ae200e0d2453d52e6190cbc45e47dc477577
+- checksum: 13a7ddd51b4c403e79fccf15cba5486eab897360560d19e513dac2041b41c0d0
