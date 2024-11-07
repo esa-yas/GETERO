@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21740
-- when: 2024-11-07T07:38:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21741
+- when: 2024-11-07T07:57:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: Add employee analytics retention metrics with better error codes
-- checksum: 3380f17119766d3461b341db36615f7407fd889d0b32fa961caeb5baa1205b34
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 4e4c2abb2d61671b9d7351712282ae200e0d2453d52e6190cbc45e47dc477577

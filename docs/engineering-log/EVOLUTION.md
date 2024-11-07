@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21740 / 37897
+Progress: 21741 / 37897
 
-- `2024-11-05T14:36:46Z` — **Grace Osei**: docs: Document AI microservice threat model after incident review
 - `2024-11-05T15:24:12Z` — **Priya Nair**: feat: Add LangGraph assistant state machine
 - `2024-11-05T15:32:00Z` — **Ava Chen**: feat: Add custom saved report builder (#4703)
 - `2024-11-05T17:54:27Z` — **Noah Okonkwo**: refactor: Refactor authentication service architecture
@@ -44,3 +43,4 @@ Progress: 21740 / 37897
 - `2024-11-07T03:56:02Z` — **Elena Rossi**: chore: Align compose healthchecks across services behind feature flag
 - `2024-11-07T06:42:15Z` — **Grace Osei**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2024-11-07T07:38:35Z` — **Jonah Blake**: Add employee analytics retention metrics with better error codes
+- `2024-11-07T07:57:06Z` — **Riley Brooks**: feat: Add read-replica routing guidance in docs
