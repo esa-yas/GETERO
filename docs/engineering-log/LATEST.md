@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21760
-- when: 2024-11-07T18:11:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21761
+- when: 2024-11-07T18:21:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel (#4760)
-- checksum: da856f867b8ed6fb49ea782caa5bf27a2b2a96c898c1b171e0568ed8aef68fa0
+- kind: feat
+- message: Introduce AI microservice FastAPI scaffold
+- checksum: c284b01f1a846ca1564a0f94e7cbd7d3962b79abe8a5cdc4a3d3703d9de089e9
