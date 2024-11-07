@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21742
-- when: 2024-11-07T09:34:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21743
+- when: 2024-11-07T09:59:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 13a7ddd51b4c403e79fccf15cba5486eab897360560d19e513dac2041b41c0d0
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel in API gateway
+- checksum: 122cd37b5fa4f93f0d6c92290c15895dabff5e9dc4b7508ad4096ddfcb469b2c
