@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21746
-- when: 2024-11-07T11:33:46Z
+- commit_index: 21747
+- when: 2024-11-07T11:59:48Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix embedding batch size overflow after incident review
-- checksum: 485e9ab62135b77d78f14a4081280e3870b7c7dd5906d40ccc522b3a19a2a781
+- message: Fix workflow run stuck in running state across packages
+- checksum: 0a1717623e898b18af28406ce024e6d299e3a4cd90bb6dc4f8befc4f5aaefeab

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21746 / 37897
+Progress: 21747 / 37897
 
-- `2024-11-05T18:42:55Z` — **Theo Martin**: Extract AI client gateway from API modules
 - `2024-11-05T18:46:32Z` — **Theo Martin**: Add learning analytics completion funnels
 - `2024-11-05T18:51:31Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service
 - `2024-11-05T20:37:45Z` — **Jonah Blake**: Add allowlist for outbound AI tool calls in API gateway
@@ -44,3 +43,4 @@ Progress: 21746 / 37897
 - `2024-11-07T10:34:24Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
 - `2024-11-07T11:10:52Z` — **Elena Rossi**: Add runbook for RAG reindex operations (#4745)
 - `2024-11-07T11:33:46Z` — **Hannah Lind**: Fix embedding batch size overflow after incident review
+- `2024-11-07T11:59:48Z` — **Hannah Lind**: Fix workflow run stuck in running state across packages
