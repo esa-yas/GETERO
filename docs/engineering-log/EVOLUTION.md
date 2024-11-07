@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21745 / 37897
+Progress: 21746 / 37897
 
-- `2024-11-05T18:22:37Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2024-11-05T18:42:55Z` — **Theo Martin**: Extract AI client gateway from API modules
 - `2024-11-05T18:46:32Z` — **Theo Martin**: Add learning analytics completion funnels
 - `2024-11-05T18:51:31Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service
@@ -44,3 +43,4 @@ Progress: 21745 / 37897
 - `2024-11-07T09:59:11Z` — **Diego Alvarez**: Fix Grafana dashboard JSON invalid panel in API gateway
 - `2024-11-07T10:34:24Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
 - `2024-11-07T11:10:52Z` — **Elena Rossi**: Add runbook for RAG reindex operations (#4745)
+- `2024-11-07T11:33:46Z` — **Hannah Lind**: Fix embedding batch size overflow after incident review
