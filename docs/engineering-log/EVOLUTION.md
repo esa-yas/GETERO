@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21737 / 37897
+Progress: 21738 / 37897
 
-- `2024-11-05T13:20:40Z` — **Grace Osei**: perf: Optimize vector similarity search filters by org with better error codes
 - `2024-11-05T13:30:13Z` — **Grace Osei**: feat: Add RAG document ingest pipeline in API gateway
 - `2024-11-05T13:45:31Z` — **Jonah Blake**: docs: Update ADR for vector database choice
 - `2024-11-05T14:36:46Z` — **Grace Osei**: docs: Document AI microservice threat model after incident review
@@ -44,3 +43,4 @@ Progress: 21737 / 37897
 - `2024-11-06T22:26:08Z` — **Leo Petrov**: Fix analytics timezone bucket edges
 - `2024-11-06T23:08:31Z` — **Leo Petrov**: Add chroma vector service to compose stack in API gateway
 - `2024-11-06T23:50:11Z` — **Leo Petrov**: Add project analytics burndown endpoints after incident review
+- `2024-11-07T03:56:02Z` — **Elena Rossi**: chore: Align compose healthchecks across services behind feature flag

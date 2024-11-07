@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21737
-- when: 2024-11-06T23:50:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21738
+- when: 2024-11-07T03:56:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints after incident review
-- checksum: f9cb95876f44937a8678552e4454bab1c4a327893ae13639626c1b3761368620
+- kind: chore
+- message: chore: Align compose healthchecks across services behind feature flag
+- checksum: 15045a86cbaa8f3e7b35f3d74b45f43929a2077b75fa5862ff0b905716523df4
