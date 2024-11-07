@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21761
-- when: 2024-11-07T18:21:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21762
+- when: 2024-11-07T18:32:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: Introduce AI microservice FastAPI scaffold
-- checksum: c284b01f1a846ca1564a0f94e7cbd7d3962b79abe8a5cdc4a3d3703d9de089e9
+- message: feat: Add project analytics burndown endpoints behind feature flag
+- checksum: 9653a1ba0118a1b396b2fc9e0086c593ae33e97f5213cff563c764195b4dc48f
