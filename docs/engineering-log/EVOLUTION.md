@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21751 / 37897
+Progress: 21752 / 37897
 
-- `2024-11-06T04:54:56Z` — **Priya Nair**: Enforce SSO session policy scaffolding with better error codes
 - `2024-11-06T06:18:24Z` — **Diego Alvarez**: Refactor authentication service architecture (#4713)
 - `2024-11-06T06:40:28Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow
 - `2024-11-06T08:01:36Z` — **Leo Petrov**: Simplify vector metadata schema mapping
@@ -44,3 +43,4 @@ Progress: 21751 / 37897
 - `2024-11-07T12:39:39Z` — **Hannah Lind**: Tune Postgres work_mem for report queries behind feature flag
 - `2024-11-07T12:58:19Z` — **Leo Petrov**: feat: Add LangGraph assistant state machine
 - `2024-11-07T13:51:36Z` — **Marcus Webb**: fix: Fix analytics timezone bucket edges with better error codes
+- `2024-11-07T13:52:28Z` — **Marcus Webb**: Add project analytics burndown endpoints across packages
