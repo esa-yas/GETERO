@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21747
-- when: 2024-11-07T11:59:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21748
+- when: 2024-11-07T12:09:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state across packages
-- checksum: 0a1717623e898b18af28406ce024e6d299e3a4cd90bb6dc4f8befc4f5aaefeab
+- kind: chore
+- message: Align compose healthchecks across services in API gateway
+- checksum: c9f80afc6bc8bf4d0cb62448fef0f73d86b0bf59e7796b8b41f84d19dbf33b6d
