@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21756
-- when: 2024-11-07T15:14:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21757
+- when: 2024-11-07T16:12:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder
-- checksum: 7a5ddc60203b6223b27a3d4696d85f0bd92f3fcc51b06aa3dbe0151c356a078d
+- kind: refactor
+- message: Refactor authentication service architecture with better error codes
+- checksum: 702dcc854a1309fbb67f0dfd7559af5c800615fed9ea4a108ae263a866034263
