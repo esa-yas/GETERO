@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21754
-- when: 2024-11-07T14:17:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21755
+- when: 2024-11-07T14:41:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: f9002ac2b71f1afa39485713ee6710f7e686f33bf463a2e93c7867205d3a763d
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons (#4755)
+- checksum: c586fa1660415958abeaae340b7ecb3c36d5e725cbc2a11403616b2cd1caa70f
