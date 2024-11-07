@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21757
-- when: 2024-11-07T16:12:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21758
+- when: 2024-11-07T16:58:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture with better error codes
-- checksum: 702dcc854a1309fbb67f0dfd7559af5c800615fed9ea4a108ae263a866034263
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: e5c4e79d06472676feecd04445943621d9170456d08ec0995ba32c52caa0a21e
