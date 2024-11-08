@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21778 / 37897
+Progress: 21779 / 37897
 
-- `2024-11-07T06:42:15Z` — **Grace Osei**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2024-11-07T07:38:35Z` — **Jonah Blake**: Add employee analytics retention metrics with better error codes
 - `2024-11-07T07:57:06Z` — **Riley Brooks**: feat: Add read-replica routing guidance in docs
 - `2024-11-07T09:34:40Z` — **Jonah Blake**: feat: Add read-replica routing guidance in docs
@@ -44,3 +43,4 @@ Progress: 21778 / 37897
 - `2024-11-08T10:51:31Z` — **Theo Martin**: feat: Add project analytics burndown endpoints
 - `2024-11-08T11:08:47Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations
 - `2024-11-08T11:32:10Z` — **Elena Rossi**: Upgrade LangChain and FastAPI dependencies
+- `2024-11-08T11:46:02Z` — **Sofia Park**: Add allowlist for outbound AI tool calls
