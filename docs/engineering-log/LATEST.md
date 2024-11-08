@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21780
-- when: 2024-11-08T12:04:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21781
+- when: 2024-11-08T12:22:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service (#4780)
-- checksum: 11eeb08fd884c5c85cfec546f54f80286526056714c153c728935381532c0fb2
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: a59ef4395216fa7a914a45cbc3429eba26d5c713b37f05ee48a62dd60e268c12
