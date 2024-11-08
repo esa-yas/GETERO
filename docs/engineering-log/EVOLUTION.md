@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21783 / 37897
+Progress: 21784 / 37897
 
-- `2024-11-07T10:34:24Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
 - `2024-11-07T11:10:52Z` — **Elena Rossi**: Add runbook for RAG reindex operations (#4745)
 - `2024-11-07T11:33:46Z` — **Hannah Lind**: Fix embedding batch size overflow after incident review
 - `2024-11-07T11:59:48Z` — **Hannah Lind**: Fix workflow run stuck in running state across packages
@@ -44,3 +43,4 @@ Progress: 21783 / 37897
 - `2024-11-08T12:22:22Z` — **Amira Hassan**: feat: Add analytics dashboards and widgets schema
 - `2024-11-08T12:25:40Z` — **Theo Martin**: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2024-11-08T13:26:41Z` — **Elena Rossi**: Add workflow runner failure-path tests
+- `2024-11-08T13:27:14Z` — **Theo Martin**: perf: Tune Postgres work_mem for report queries behind feature flag
