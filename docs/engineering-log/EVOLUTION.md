@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21769 / 37897
+Progress: 21770 / 37897
 
-- `2024-11-06T18:30:03Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service with better error codes
 - `2024-11-06T18:39:46Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations (#4731)
 - `2024-11-06T18:46:53Z` — **Theo Martin**: perf: Reduce AI cold-start with model warm pool notes
 - `2024-11-06T20:29:34Z` — **Kai Nakamura**: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 21769 / 37897
 - `2024-11-08T00:11:47Z` — **Amira Hassan**: Add project analytics burndown endpoints
 - `2024-11-08T07:29:58Z` — **Riley Brooks**: fix: Fix k8s probe path mismatch for AI service (#4768)
 - `2024-11-08T07:43:14Z` — **Elena Rossi**: refactor: Modularize LangChain tool registrations with better error codes
+- `2024-11-08T07:59:52Z` — **Theo Martin**: Simplify vector metadata schema mapping with better error codes
