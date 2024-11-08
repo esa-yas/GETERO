@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21792 / 37897
+Progress: 21793 / 37897
 
-- `2024-11-07T14:02:56Z` — **Amira Hassan**: chore: Update CI to build AI docker image
 - `2024-11-07T14:17:39Z` — **Amira Hassan**: test: Add AI health and rag unit tests
 - `2024-11-07T14:41:41Z` — **Priya Nair**: Add AI tutoring agent for LMS lessons (#4755)
 - `2024-11-07T15:14:09Z` — **Amira Hassan**: feat: Add custom saved report builder
@@ -44,3 +43,4 @@ Progress: 21792 / 37897
 - `2024-11-08T17:40:09Z` — **Priya Nair**: feat: Add read-replica routing guidance in docs after incident review
 - `2024-11-08T17:48:48Z` — **Hannah Lind**: feat: Add company knowledge assistant chat API after incident review
 - `2024-11-08T18:57:04Z` — **Diego Alvarez**: feat: Add employee analytics retention metrics after incident review
+- `2024-11-08T20:22:18Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs behind feature flag
