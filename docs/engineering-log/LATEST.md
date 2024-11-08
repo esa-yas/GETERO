@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21790
-- when: 2024-11-08T17:40:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21791
+- when: 2024-11-08T17:48:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs after incident review
-- checksum: 567f02273f5bc155fd416b3bb6e57667a7375de4313253a8f43489a1dba9e243
+- message: feat: Add company knowledge assistant chat API after incident review
+- checksum: 23fbcd6a54b852797cd863ee9176b4b9fb3280a18fb8df65fa9ea151b26459cd
