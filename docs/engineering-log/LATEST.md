@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21767
-- when: 2024-11-08T00:11:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21768
+- when: 2024-11-08T07:29:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints
-- checksum: 990cfd42a218b5f1299de591aa7b02f17e710d43bb766d68d99a893157818fd2
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service (#4768)
+- checksum: 2c117a92d34385a2ac525a5bfc3c39accc90904f90231348943e6bd2132e92e9
