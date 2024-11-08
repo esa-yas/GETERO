@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21784
-- when: 2024-11-08T13:27:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21785
+- when: 2024-11-08T13:38:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries behind feature flag
-- checksum: 27116fd0c822075abedb8be0ede2337af784319f17e1c5675ba995bd116b97c7
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules with better error codes
+- checksum: 32518dec5615f2a78d6b1c7753267f0a3b84f1d9ce294f5d0613478234af0380
