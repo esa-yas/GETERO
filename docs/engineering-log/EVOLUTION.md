@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21766 / 37897
+Progress: 21767 / 37897
 
-- `2024-11-06T16:16:32Z` — **Riley Brooks**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2024-11-06T16:33:12Z` — **Ava Chen**: Add meeting summary generation workflow
 - `2024-11-06T17:24:25Z` — **Sofia Park**: feat: Add employee analytics retention metrics
 - `2024-11-06T18:30:03Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service with better error codes
@@ -44,3 +43,4 @@ Progress: 21766 / 37897
 - `2024-11-07T19:37:16Z` — **Diego Alvarez**: feat: Add AI tutoring agent for LMS lessons
 - `2024-11-07T19:56:04Z` — **Amira Hassan**: Enforce SSO session policy scaffolding across packages
 - `2024-11-07T20:14:52Z` — **Diego Alvarez**: docs: Update ADR for vector database choice with better error codes
+- `2024-11-08T00:11:47Z` — **Amira Hassan**: Add project analytics burndown endpoints

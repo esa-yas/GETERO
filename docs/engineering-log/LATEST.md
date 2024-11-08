@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21766
-- when: 2024-11-07T20:14:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21767
+- when: 2024-11-08T00:11:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice with better error codes
-- checksum: b208f633106bf0c7b5f93b70bee5c143976e1f1edda0180126579176e06bc55d
+- kind: feat
+- message: Add project analytics burndown endpoints
+- checksum: 990cfd42a218b5f1299de591aa7b02f17e710d43bb766d68d99a893157818fd2
