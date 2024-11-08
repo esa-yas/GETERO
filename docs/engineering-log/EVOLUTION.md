@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21789 / 37897
+Progress: 21790 / 37897
 
-- `2024-11-07T12:58:19Z` — **Leo Petrov**: feat: Add LangGraph assistant state machine
 - `2024-11-07T13:51:36Z` — **Marcus Webb**: fix: Fix analytics timezone bucket edges with better error codes
 - `2024-11-07T13:52:28Z` — **Marcus Webb**: Add project analytics burndown endpoints across packages
 - `2024-11-07T14:02:56Z` — **Amira Hassan**: chore: Update CI to build AI docker image
@@ -44,3 +43,4 @@ Progress: 21789 / 37897
 - `2024-11-08T15:32:51Z` — **Marcus Webb**: fix: Fix embedding batch size overflow
 - `2024-11-08T15:34:19Z` — **Ava Chen**: Bump Next.js to patched security release
 - `2024-11-08T16:31:15Z` — **Priya Nair**: Expand e2e coverage for AI assistant UI
+- `2024-11-08T17:40:09Z` — **Priya Nair**: feat: Add read-replica routing guidance in docs after incident review
