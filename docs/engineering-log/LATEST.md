@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21779
-- when: 2024-11-08T11:46:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21780
+- when: 2024-11-08T12:04:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: 6131a2ef8b519a60ad811f80ba30268d8a001d4de0e8fee882285bdd34d4169c
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service (#4780)
+- checksum: 11eeb08fd884c5c85cfec546f54f80286526056714c153c728935381532c0fb2
