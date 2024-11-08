@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21768
-- when: 2024-11-08T07:29:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21769
+- when: 2024-11-08T07:43:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service (#4768)
-- checksum: 2c117a92d34385a2ac525a5bfc3c39accc90904f90231348943e6bd2132e92e9
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations with better error codes
+- checksum: 498c66464a6c8c7ba80fbd8407204f5c7241835ca118a44a8711a3ea1fe27a15
