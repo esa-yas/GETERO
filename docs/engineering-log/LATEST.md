@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21796
-- when: 2024-11-09T01:01:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21797
+- when: 2024-11-09T04:52:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks for multi-tenant path
-- checksum: dae3a9c2c6217eb190a16c4844b0ae361279e5c89a8e96f0a0101ebbaf5222b6
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 4df6a3ba52d144dbb5ca5ab75dc203c9630eaf1e35ff2b597dca40ea93876cde
