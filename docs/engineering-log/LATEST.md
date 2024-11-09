@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21797
-- when: 2024-11-09T04:52:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21798
+- when: 2024-11-09T05:30:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: 4df6a3ba52d144dbb5ca5ab75dc203c9630eaf1e35ff2b597dca40ea93876cde
+- kind: feat
+- message: Add vector store abstraction for knowledge docs with better error codes
+- checksum: b34df895626d6f81799c807a861101a86e0352929860626f141c7ec1acec2c60
