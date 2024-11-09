@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21798
-- when: 2024-11-09T05:30:33Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21799
+- when: 2024-11-09T07:33:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs with better error codes
-- checksum: b34df895626d6f81799c807a861101a86e0352929860626f141c7ec1acec2c60
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: 8a60f36ce1f69f688134d0413638b0ee41a51c46eb1b9a1087b263ec7c6135f5
