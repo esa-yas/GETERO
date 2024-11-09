@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21805
-- when: 2024-11-09T22:11:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21806
+- when: 2024-11-09T22:44:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 52929230754f181f9df3b7fb3f7d21655e65e105af7a4b81fcbe8472434f185e
+- kind: feat
+- message: feat: Add Prometheus metrics exposition behind feature flag
+- checksum: 60edaf3b53b62d208c06ff42b589b096b5f5189d105c00777b89a56239cbad67
