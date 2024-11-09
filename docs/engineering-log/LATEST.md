@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21795
-- when: 2024-11-08T21:06:47Z
+- commit_index: 21796
+- when: 2024-11-09T01:01:50Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine (#4795)
-- checksum: 8953261a8bb29599189763f527b5482bb278aec403217eecb7a52b244556e994
+- message: feat: Add distributed tracing hooks for multi-tenant path
+- checksum: dae3a9c2c6217eb190a16c4844b0ae361279e5c89a8e96f0a0101ebbaf5222b6
