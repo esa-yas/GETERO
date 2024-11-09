@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21804 / 37897
+Progress: 21805 / 37897
 
-- `2024-11-07T19:56:04Z` — **Amira Hassan**: Enforce SSO session policy scaffolding across packages
 - `2024-11-07T20:14:52Z` — **Diego Alvarez**: docs: Update ADR for vector database choice with better error codes
 - `2024-11-08T00:11:47Z` — **Amira Hassan**: Add project analytics burndown endpoints
 - `2024-11-08T07:29:58Z` — **Riley Brooks**: fix: Fix k8s probe path mismatch for AI service (#4768)
@@ -44,3 +43,4 @@ Progress: 21804 / 37897
 - `2024-11-09T16:21:05Z` — **Ava Chen**: Add analytics aggregation integration tests across packages
 - `2024-11-09T18:04:22Z` — **Kai Nakamura**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2024-11-09T21:26:07Z` — **Marcus Webb**: Add employee analytics retention metrics
+- `2024-11-09T22:11:07Z` — **Priya Nair**: Fix AI JWT forwarding tenant claim

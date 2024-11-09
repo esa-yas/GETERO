@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21804
-- when: 2024-11-09T21:26:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21805
+- when: 2024-11-09T22:11:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics
-- checksum: 816486858d356f4377b84e903d02f2b4fd21c47a67a1de576bc34e2af2da7a8f
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 52929230754f181f9df3b7fb3f7d21655e65e105af7a4b81fcbe8472434f185e
