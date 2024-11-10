@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21807
-- when: 2024-11-10T10:52:15Z
+- commit_index: 21808
+- when: 2024-11-10T11:21:35Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations after incident review
-- checksum: 08860e89dcd72ad62f02a225a230e43ff69c68dcd70f73a5cc810631cb9df317
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: fd46f4202b712047a780e892efd3b3e4a61d221d04c414efc17b6d3eed298339
