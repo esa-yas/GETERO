@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21814
-- when: 2024-11-10T17:26:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21815
+- when: 2024-11-10T22:22:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 4f0f8043878c4061ed74a455dff4854d5aac9b6069f79cfcd6365b91c396df23
+- kind: refactor
+- message: Simplify vector metadata schema mapping with better error codes
+- checksum: 66c22e3a9ef0def85adc821030767efda756df3237e4fcbbeb38cea6b8362e86
