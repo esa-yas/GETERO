@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21839
-- when: 2024-11-11T16:43:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21840
+- when: 2024-11-11T17:09:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state (#4839)
-- checksum: 3b17c40cfc51089af2fb1b1a2ea36372925db40e3464855c57b17a8a7571501f
+- kind: feat
+- message: feat: Add Prometheus metrics exposition for multi-tenant path
+- checksum: 52268bdba58d6ccb77f6db4e60c160db3ca362148d9f225c8a754e8fb6b0456c
