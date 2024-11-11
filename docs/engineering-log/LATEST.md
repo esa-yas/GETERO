@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21817
-- when: 2024-11-11T01:33:23Z
+- commit_index: 21818
+- when: 2024-11-11T05:19:20Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels for multi-tenant path
-- checksum: 1231c62e84066491a35ef934e963dc1e6edecea152c1e49483a12aba9e6048af
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges across packages
+- checksum: b95a2296d2bdd38c0caf8a5e5b6751199e9bfa001925b156a2c72d54abf49f69
