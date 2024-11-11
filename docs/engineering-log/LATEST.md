@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21830
-- when: 2024-11-11T11:52:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21831
+- when: 2024-11-11T12:45:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack
-- checksum: bbf5e4c4bf870213c4b0ddc884647956ab3282d2932b44449fa06347e439d5b4
+- kind: refactor
+- message: refactor: Refactor authentication service architecture with better error codes
+- checksum: f29afc51cf16816711f93c37930cb172333ebaf170c5697baab042467bfa24a8
