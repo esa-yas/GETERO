@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21844 / 37897
+Progress: 21845 / 37897
 
-- `2024-11-09T22:11:07Z` — **Priya Nair**: Fix AI JWT forwarding tenant claim
 - `2024-11-09T22:44:04Z` — **Jonah Blake**: feat: Add Prometheus metrics exposition behind feature flag
 - `2024-11-10T10:52:15Z` — **Sofia Park**: docs: Add runbook for RAG reindex operations after incident review
 - `2024-11-10T11:21:35Z` — **Sofia Park**: perf: Cache embedding results for duplicate chunks
@@ -44,3 +43,4 @@ Progress: 21844 / 37897
 - `2024-11-11T18:03:21Z` — **Theo Martin**: perf: Tune Postgres work_mem for report queries
 - `2024-11-11T18:23:05Z` — **Priya Nair**: feat: Add Prometheus metrics exposition
 - `2024-11-11T19:10:03Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
+- `2024-11-11T19:12:31Z` — **Hannah Lind**: perf: Optimize vector similarity search filters by org in API gateway
