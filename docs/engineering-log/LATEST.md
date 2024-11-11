@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21841
-- when: 2024-11-11T17:45:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21842
+- when: 2024-11-11T18:03:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots
-- checksum: bece7f94670f63f85ec507abbe1cc6b44e7a118f1b81096ae0eb47b8df48d00c
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: fb5f619a4545a73fe4ff3d85d208cf7caca3063ae40b145b594817cab2f94fde
