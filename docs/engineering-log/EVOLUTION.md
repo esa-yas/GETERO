@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21848 / 37897
+Progress: 21849 / 37897
 
-- `2024-11-10T11:47:37Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim (#4809)
 - `2024-11-10T12:04:37Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI
 - `2024-11-10T12:50:11Z` — **Ava Chen**: Split analytics compute from presentation APIs across packages
 - `2024-11-10T13:51:52Z` — **Priya Nair**: Bump Next.js to patched security release
@@ -44,3 +43,4 @@ Progress: 21848 / 37897
 - `2024-11-11T19:38:15Z` — **Diego Alvarez**: feat: Add Kubernetes deployment manifests across packages
 - `2024-11-11T19:43:34Z` — **Marcus Webb**: Add AI-generated executive report endpoint after incident review
 - `2024-11-11T20:51:49Z` — **Kai Nakamura**: Fix embedding batch size overflow after incident review
+- `2024-11-11T21:29:10Z` — **Riley Brooks**: docs: Publish analytics metric catalog across packages
