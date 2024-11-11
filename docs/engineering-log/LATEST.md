@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21816
-- when: 2024-11-11T00:05:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21817
+- when: 2024-11-11T01:33:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 5d881def002b7a5322046fe8eb67d1297885dcda16dc42b085d42624a438ca73
+- kind: feat
+- message: Add learning analytics completion funnels for multi-tenant path
+- checksum: 1231c62e84066491a35ef934e963dc1e6edecea152c1e49483a12aba9e6048af
