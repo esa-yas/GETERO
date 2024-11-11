@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21850
-- when: 2024-11-11T21:33:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21851
+- when: 2024-11-11T22:30:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding (#4850)
-- checksum: 2d77718775690a8416b35961d561295fdb59ded99cecac400ba1bd79ff4325d2
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons
+- checksum: 7ffcabf0a9d6572ab19c02e09b664777b4b594159b50b350f08c7fdb862da0e4
