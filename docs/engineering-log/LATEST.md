@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21851
-- when: 2024-11-11T22:30:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21852
+- when: 2024-11-11T23:17:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: 7ffcabf0a9d6572ab19c02e09b664777b4b594159b50b350f08c7fdb862da0e4
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 9c4dee04ae6397cf5c5320d9ef5de78495bec92231dca78754713ec5cb3d194d
