@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21825
-- when: 2024-11-11T08:36:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21826
+- when: 2024-11-11T09:31:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: security
-- message: Isolate vector namespaces per organization
-- checksum: 3e24913c2f0ff5fcbaf1402052203b2c2d5130b96d288d869c954bedce151d86
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: 572cb11da4f49100975a2a4e369a9926472a0ff4c009a558bdb147a84a1c2716
