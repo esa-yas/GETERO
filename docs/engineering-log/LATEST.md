@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21847
-- when: 2024-11-11T19:43:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21848
+- when: 2024-11-11T20:51:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint after incident review
-- checksum: 412b948d612bb85698facfce5496db4afd214ee5f1fb2b487946d0457118ecce
+- kind: fix
+- message: Fix embedding batch size overflow after incident review
+- checksum: 93984f51d7cbd3b6dbd8b50733c252a54afc4ce0e2337d27590fcf6756a8e287
