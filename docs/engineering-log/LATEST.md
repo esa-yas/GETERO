@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21824
-- when: 2024-11-11T08:24:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21825
+- when: 2024-11-11T08:36:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: 1f55f6c5c2f8e0c718a51a200d1ababf9067b3f3cff0be01a677dab3fd90f370
+- kind: security
+- message: Isolate vector namespaces per organization
+- checksum: 3e24913c2f0ff5fcbaf1402052203b2c2d5130b96d288d869c954bedce151d86
