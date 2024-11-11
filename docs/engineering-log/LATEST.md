@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21820
-- when: 2024-11-11T07:07:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21821
+- when: 2024-11-11T07:36:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: d00b5bf685e72346c307ab9a4535bb1ad41ce6f0ab44ece9752866a7697d6742
+- kind: test
+- message: Add AI health and rag unit tests after incident review
+- checksum: 79ddc19d762fa23e6fc997dd2ecbe969dec2277525f6c7f5f40f46b349bd5481
