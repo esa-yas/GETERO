@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21838
-- when: 2024-11-11T16:12:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21839
+- when: 2024-11-11T16:43:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: f79f071adab6a940370ab759ac858fe0f38c31389d5fcaa22611c63ddff131a4
+- kind: fix
+- message: fix: Fix workflow run stuck in running state (#4839)
+- checksum: 3b17c40cfc51089af2fb1b1a2ea36372925db40e3464855c57b17a8a7571501f
