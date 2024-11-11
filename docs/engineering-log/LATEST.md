@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21823
-- when: 2024-11-11T07:57:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21824
+- when: 2024-11-11T08:24:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers for multi-tenant path
-- checksum: d9b4a134e29e0063390ca0035f3540e232229f31d2e7efb2e0a4d0b0f7237291
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: 1f55f6c5c2f8e0c718a51a200d1ababf9067b3f3cff0be01a677dab3fd90f370
