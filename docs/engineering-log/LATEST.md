@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21881
-- when: 2024-11-12T18:54:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21882
+- when: 2024-11-12T20:24:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: 7ebf12477de9ea717e7f27c4293f2a0ef0e13d4c7720b563c3fb83acbc686571
+- kind: refactor
+- message: Split analytics compute from presentation APIs behind feature flag
+- checksum: 4031baf1316a85bd636ed0d6366ad4e51fc38c05486356e2bbb2edbb8a5a9bce
