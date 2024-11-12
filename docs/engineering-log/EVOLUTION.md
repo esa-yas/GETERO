@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21852 / 37897
+Progress: 21853 / 37897
 
-- `2024-11-10T14:07:06Z` — **Priya Nair**: Add load test fixtures for KPI endpoints after incident review
 - `2024-11-10T17:26:18Z` — **Priya Nair**: Parallelize analytics snapshot workers
 - `2024-11-10T22:22:27Z` — **Leo Petrov**: Simplify vector metadata schema mapping with better error codes
 - `2024-11-11T00:05:36Z` — **Leo Petrov**: fix: Fix analytics timezone bucket edges
@@ -44,3 +43,4 @@ Progress: 21852 / 37897
 - `2024-11-11T21:33:06Z` — **Marcus Webb**: Enforce SSO session policy scaffolding (#4850)
 - `2024-11-11T22:30:21Z` — **Diego Alvarez**: feat: Add AI tutoring agent for LMS lessons
 - `2024-11-11T23:17:26Z` — **Hannah Lind**: Update CI to build AI docker image
+- `2024-11-12T01:48:29Z` — **Riley Brooks**: refactor: Split analytics compute from presentation APIs in API gateway
