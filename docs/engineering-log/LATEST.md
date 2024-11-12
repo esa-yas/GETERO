@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21854
-- when: 2024-11-12T07:04:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21855
+- when: 2024-11-12T07:16:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image for multi-tenant path
-- checksum: e8375a12d5e702adfdbde748dfd06e8db08fb283aadfd1a9efecfba6c50188bf
+- kind: perf
+- message: Cache embedding results for duplicate chunks behind feature flag
+- checksum: 020bc28f8ee5ae82063cd69937e139915699da93ef7a2d081a1f5874f188083f
