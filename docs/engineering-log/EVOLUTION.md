@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21871 / 37897
+Progress: 21872 / 37897
 
-- `2024-11-11T12:46:58Z` — **Priya Nair**: Modularize LangChain tool registrations
 - `2024-11-11T13:09:25Z` — **Elena Rossi**: Add natural language analytics query agent
 - `2024-11-11T14:57:05Z` — **Elena Rossi**: Add runbook for RAG reindex operations across packages
 - `2024-11-11T15:07:01Z` — **Sofia Park**: Redact PII from AI prompt logging
@@ -44,3 +43,4 @@ Progress: 21871 / 37897
 - `2024-11-12T12:45:36Z` — **Amira Hassan**: fix: Fix embedding batch size overflow behind feature flag
 - `2024-11-12T13:06:38Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs
 - `2024-11-12T13:31:04Z` — **Diego Alvarez**: Refactor authentication service architecture
+- `2024-11-12T14:12:28Z` — **Diego Alvarez**: docs: Add runbook for RAG reindex operations (#4872)
