@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21867
-- when: 2024-11-12T12:16:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21868
+- when: 2024-11-12T12:41:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 6afe248fdb0ac90f93e06a9b7c5036f84557b41c4e19010e8f1970e64519eda1
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons in API gateway
+- checksum: 1a2c5bfd6446480a35d1d1f23d26fd3e6a7cd8d394242fa04235a93b2c73911e
