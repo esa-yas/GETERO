@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21877
-- when: 2024-11-12T16:06:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21878
+- when: 2024-11-12T16:12:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints across packages
-- checksum: d077613d27c918135a84fa10d80a62f1d5ed66eedb39d804ec017e00647a1679
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 52168d9ff57d2c39c70b8a92aeeb5a4383326c2f10cc76e3ba5a52a213666f58
