@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21863
-- when: 2024-11-12T11:03:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21864
+- when: 2024-11-12T11:15:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image behind feature flag
-- checksum: ee8aa95786488432943838100538985f810041d0bf58000aede63f173ad24c02
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: cc1b1c3505ce455643246c1ca24d58df130fd289dc49374e8253492b499dca1a
