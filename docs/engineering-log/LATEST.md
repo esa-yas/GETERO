@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21862
-- when: 2024-11-12T10:19:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21863
+- when: 2024-11-12T11:03:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: b2646136d9e659ba206bab1632b3d890da5740439a059a8bf7298aee3577994c
+- kind: chore
+- message: Update CI to build AI docker image behind feature flag
+- checksum: ee8aa95786488432943838100538985f810041d0bf58000aede63f173ad24c02
