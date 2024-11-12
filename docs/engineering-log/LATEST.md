@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21859
-- when: 2024-11-12T07:56:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21860
+- when: 2024-11-12T09:08:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline (#4859)
-- checksum: 1451a2397df003b93ea0679251cdad476d2778984c32f5d1ef9d9ca1e929f175
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 4fa5dbd1654249054628745a43338357a53d1a6bfd4f145c311a0835de12aef2
