@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21860
-- when: 2024-11-12T09:08:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21861
+- when: 2024-11-12T09:28:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 4fa5dbd1654249054628745a43338357a53d1a6bfd4f145c311a0835de12aef2
+- kind: refactor
+- message: Split analytics compute from presentation APIs behind feature flag
+- checksum: 4e39d0498f8c4646850109947525f61c3abe37f0538189e08b33f491158b4a90
