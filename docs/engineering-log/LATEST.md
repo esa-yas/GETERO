@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21880
-- when: 2024-11-12T17:54:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21881
+- when: 2024-11-12T18:54:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 6733e42bece301bf766738b77d1a980697a27dcc424018378e13c3c13b23d222
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 7ebf12477de9ea717e7f27c4293f2a0ef0e13d4c7720b563c3fb83acbc686571
