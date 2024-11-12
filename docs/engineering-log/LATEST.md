@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21858
-- when: 2024-11-12T07:37:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21859
+- when: 2024-11-12T07:56:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints behind feature flag
-- checksum: f027b449feb27015bf8006e10155ed039628a37281442b56a6512118c0bd3514
+- kind: feat
+- message: Add RAG document ingest pipeline (#4859)
+- checksum: 1451a2397df003b93ea0679251cdad476d2778984c32f5d1ef9d9ca1e929f175
