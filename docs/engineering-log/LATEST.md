@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21904
-- when: 2024-11-13T12:17:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21905
+- when: 2024-11-13T12:17:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: Add Kubernetes deployment manifests
-- checksum: 5f411c583fe27b7a96c321fe6394576168d1986fc7682e04ad4006d3a6e1841b
+- message: Add company knowledge assistant chat API
+- checksum: 410e335b811fc22817e2616a28cf8a2a451060711425bb34ef16cb7338a10437
