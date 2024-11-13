@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21905
-- when: 2024-11-13T12:17:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21906
+- when: 2024-11-13T12:25:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: 410e335b811fc22817e2616a28cf8a2a451060711425bb34ef16cb7338a10437
+- message: Add read-replica routing guidance in docs in API gateway
+- checksum: c1de5bd88dd90c2a6e91f7d89f1439a6ba6934b1bbec312051ea0d2e72ddef71
