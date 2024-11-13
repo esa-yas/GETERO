@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21901
-- when: 2024-11-13T11:45:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21902
+- when: 2024-11-13T11:45:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model
-- checksum: 401a5e8d42e3b9665389e38bdb60348b431629ae11e3127bddbfd49bc0c318b3
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: f98211c2a92ccc0efd396328e996f6e5f42a8fa364ba195b46e13c60d3e40194
