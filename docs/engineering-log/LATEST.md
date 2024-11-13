@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21912
-- when: 2024-11-13T15:51:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21913
+- when: 2024-11-13T16:47:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture for multi-tenant path
-- checksum: 82d2fa617a4c5b090049fd92ea1fe6b8daca3339a498949b5eea8d496028cd88
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- checksum: bf91785c88a60946e4aee5ea3c4df5c67506bed2ef0eb613d05a0bc7cb024b43
