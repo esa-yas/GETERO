@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21908
-- when: 2024-11-13T13:27:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21909
+- when: 2024-11-13T14:05:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: Add automated workflow definition model (#4908)
-- checksum: 7c0e5278feb517ec53e3227c8820e2fa6d873440610878bd09d6a431a89034ee
+- message: Add Kubernetes deployment manifests behind feature flag
+- checksum: e2caa9d45a805ea757dcff67eba00798138ad76adc787fb8dc0ac51b67abf799

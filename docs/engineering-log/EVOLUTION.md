@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21908 / 37897
+Progress: 21909 / 37897
 
-- `2024-11-12T12:45:36Z` — **Amira Hassan**: fix: Fix embedding batch size overflow behind feature flag
 - `2024-11-12T13:06:38Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs
 - `2024-11-12T13:31:04Z` — **Diego Alvarez**: Refactor authentication service architecture
 - `2024-11-12T14:12:28Z` — **Diego Alvarez**: docs: Add runbook for RAG reindex operations (#4872)
@@ -44,3 +43,4 @@ Progress: 21908 / 37897
 - `2024-11-13T12:25:50Z` — **Leo Petrov**: Add read-replica routing guidance in docs in API gateway
 - `2024-11-13T13:14:24Z` — **Grace Osei**: test: Add workflow runner failure-path tests after incident review
 - `2024-11-13T13:27:34Z` — **Elena Rossi**: Add automated workflow definition model (#4908)
+- `2024-11-13T14:05:20Z` — **Jonah Blake**: Add Kubernetes deployment manifests behind feature flag
