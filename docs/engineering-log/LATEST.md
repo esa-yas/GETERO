@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21906
-- when: 2024-11-13T12:25:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21907
+- when: 2024-11-13T13:14:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs in API gateway
-- checksum: c1de5bd88dd90c2a6e91f7d89f1439a6ba6934b1bbec312051ea0d2e72ddef71
+- kind: test
+- message: test: Add workflow runner failure-path tests after incident review
+- checksum: 8e3967e2ad80f3a856c19f336fc625a168fd3fed5db2d1a47b420deff25b0e5b
