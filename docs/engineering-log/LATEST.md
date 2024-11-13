@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21913
-- when: 2024-11-13T16:47:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21914
+- when: 2024-11-13T18:48:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
-- checksum: bf91785c88a60946e4aee5ea3c4df5c67506bed2ef0eb613d05a0bc7cb024b43
+- message: chore: Update CI to build AI docker image for multi-tenant path
+- checksum: ab0b2ea0507344f84a7b6c6088ee07d20aba03331aa7f4697ac76cb418172d3c
