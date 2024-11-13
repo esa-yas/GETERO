@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21907
-- when: 2024-11-13T13:14:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21908
+- when: 2024-11-13T13:27:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests after incident review
-- checksum: 8e3967e2ad80f3a856c19f336fc625a168fd3fed5db2d1a47b420deff25b0e5b
+- kind: feat
+- message: Add automated workflow definition model (#4908)
+- checksum: 7c0e5278feb517ec53e3227c8820e2fa6d873440610878bd09d6a431a89034ee
