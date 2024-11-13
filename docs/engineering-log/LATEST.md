@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21896
-- when: 2024-11-13T09:59:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21897
+- when: 2024-11-13T10:10:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 5f5cb48f14d171345fcef9da7da10683fb3601bb190d5007a4fe23ee51670f0f
+- kind: perf
+- message: Tune Postgres work_mem for report queries across packages
+- checksum: 78d2db5bc9ce76a44cd3fab8aaa0f60421463be1c30937df505294fedf739479
