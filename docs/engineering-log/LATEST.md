@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21916
-- when: 2024-11-13T19:06:18Z
+- commit_index: 21917
+- when: 2024-11-13T20:02:21Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#4916)
-- checksum: bf72bec33e8a9b7f7f345bb09ef55be59aa106a216d6f0f43aa8de057a49d41e
+- kind: test
+- message: test: Add AI health and rag unit tests across packages
+- checksum: 4420aeb02c447b194954b9e17baf772345616d5d651246c1c2e6265e0eac1cd3
