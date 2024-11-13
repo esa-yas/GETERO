@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21903
-- when: 2024-11-13T11:54:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21904
+- when: 2024-11-13T12:17:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services for multi-tenant path
-- checksum: e6851c4524b318374495baa9538d4dcc11f6f2cc14721493bba2d280d7b33e15
+- kind: feat
+- message: Add Kubernetes deployment manifests
+- checksum: 5f411c583fe27b7a96c321fe6394576168d1986fc7682e04ad4006d3a6e1841b
