@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21931 / 37897
+Progress: 21932 / 37897
 
-- `2024-11-13T05:53:17Z` — **Marcus Webb**: Publish analytics metric catalog with better error codes
 - `2024-11-13T06:17:48Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback
 - `2024-11-13T08:54:24Z` — **Sofia Park**: refactor: Extract AI client gateway from API modules behind feature flag
 - `2024-11-13T09:11:57Z` — **Jonah Blake**: docs: Update ADR for vector database choice
@@ -44,3 +43,4 @@ Progress: 21931 / 37897
 - `2024-11-14T08:28:52Z` — **Marcus Webb**: Simplify vector metadata schema mapping
 - `2024-11-14T08:35:08Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
 - `2024-11-14T08:50:57Z` — **Riley Brooks**: test: Add workflow runner failure-path tests
+- `2024-11-14T10:11:13Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations

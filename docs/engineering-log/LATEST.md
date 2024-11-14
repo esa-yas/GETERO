@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21931
-- when: 2024-11-14T08:50:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21932
+- when: 2024-11-14T10:11:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: beb6de2cad3a9d0365e2b65df16a660c0e4387b976b313c174df14272d1046bc
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 659c8b2aa3f0d03de094b28fb58bae3760a4a066d727b18cb36c50f928ef7526
