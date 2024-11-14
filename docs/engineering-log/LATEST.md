@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21940
-- when: 2024-11-14T13:49:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 21941
+- when: 2024-11-14T14:10:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API after incident review
-- checksum: 661aa639f3643732030bbe5367cd5a20e4e57e92e5b4ca47c5155013e7502f3e
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes with better error codes
+- checksum: 033596e02c31edec8d216efaca10bfb2a2e27689c5af7ba4f1e2976bc24658b7
