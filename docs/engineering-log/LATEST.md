@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21943
-- when: 2024-11-14T14:31:28Z
+- commit_index: 21944
+- when: 2024-11-14T14:39:04Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: 10e109b3b0a9e4ab8f2d9dda64607342be50716b0bce40f7c8255266e851e5a0
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: dfdb0e8560811f1ebce12757b752a6b3d0c3c5b56b232f12f96cbb9717b26bb0
