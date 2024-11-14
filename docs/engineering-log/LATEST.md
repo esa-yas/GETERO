@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21954
-- when: 2024-11-14T20:45:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21955
+- when: 2024-11-14T20:54:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes across packages
-- checksum: 0f469d5f8f12a9a3d5b4ecd45f5fa9b438ffce49ee768fae5a09ebfb8994b2b4
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests across packages
+- checksum: 01e758d74bbe43b86c4b0bfb542d4f10b5c8b97dc2153957f4486f961db9eead
