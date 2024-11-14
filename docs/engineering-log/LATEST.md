@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21949
-- when: 2024-11-14T19:32:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21950
+- when: 2024-11-14T19:39:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 705a93bbaac91345724dab60d7a6f40814c96053838e4b6df8e8b375894d8057
+- kind: refactor
+- message: refactor: Refactor authentication service architecture across packages
+- checksum: bef223caff1e8f2b12f9da51e83344ff19982c7d3785b0df2e8c196b6294f3c6
