@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21922
-- when: 2024-11-14T02:10:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21923
+- when: 2024-11-14T02:40:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks across packages
-- checksum: 1f5673dc4349bf606ee2fe81c3fbda97efa84bd5e8d9c53518faf3b14cb34e0c
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#4923)
+- checksum: a8f135a8a40b25bce905522baa8a948ed3b438bb7f7dbdcbab1319ef3cff0749
