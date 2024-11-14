@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21938
-- when: 2024-11-14T13:18:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 21939
+- when: 2024-11-14T13:47:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots after incident review
-- checksum: 71e9b8505af78666ebb44c7dc4981e6b7d99d22d3bdd9f15c03f3859154f514e
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback with better error codes
+- checksum: 976ee9ce10b73b486bd4724b242bcddcb3f7a971d859fd416c02787baccc98f0
