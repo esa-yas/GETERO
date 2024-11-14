@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21939
-- when: 2024-11-14T13:47:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 21940
+- when: 2024-11-14T13:49:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: 976ee9ce10b73b486bd4724b242bcddcb3f7a971d859fd416c02787baccc98f0
+- kind: feat
+- message: Add company knowledge assistant chat API after incident review
+- checksum: 661aa639f3643732030bbe5367cd5a20e4e57e92e5b4ca47c5155013e7502f3e
