@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21930
-- when: 2024-11-14T08:35:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 21931
+- when: 2024-11-14T08:50:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: 9771bc7081b85a0790a833956ab2570a838c91592378a3f83c6988a2e4d3eb2f
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: beb6de2cad3a9d0365e2b65df16a660c0e4387b976b313c174df14272d1046bc
