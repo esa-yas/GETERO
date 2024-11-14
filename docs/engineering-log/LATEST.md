@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21927
-- when: 2024-11-14T08:07:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21928
+- when: 2024-11-14T08:11:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes with better error codes
-- checksum: 8a8de14dec015051d51708b15f07c530c56a5b5c46605c8a69d17650473423cf
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: fbf591d348ab90db60a7a9076929de7abff9a6a4d0f6b1e5dd45cb851938d494
