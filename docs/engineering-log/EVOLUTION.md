@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21929 / 37897
+Progress: 21930 / 37897
 
-- `2024-11-13T02:39:44Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine behind feature flag
 - `2024-11-13T02:41:52Z` — **Kai Nakamura**: Add analytics dashboards and widgets schema behind feature flag
 - `2024-11-13T05:53:17Z` — **Marcus Webb**: Publish analytics metric catalog with better error codes
 - `2024-11-13T06:17:48Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback
@@ -44,3 +43,4 @@ Progress: 21929 / 37897
 - `2024-11-14T08:07:53Z` — **Sofia Park**: Reduce AI cold-start with model warm pool notes with better error codes
 - `2024-11-14T08:11:47Z` — **Leo Petrov**: Add meeting summary generation workflow
 - `2024-11-14T08:28:52Z` — **Marcus Webb**: Simplify vector metadata schema mapping
+- `2024-11-14T08:35:08Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
