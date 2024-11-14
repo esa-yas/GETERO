@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21934
-- when: 2024-11-14T10:40:21Z
+- commit_index: 21935
+- when: 2024-11-14T11:31:55Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: d63856016001c915a98dd224925c51612f68ffdd6dfc2e7b0d02816906785fe7
+- kind: feat
+- message: feat: Add LangGraph assistant state machine in API gateway
+- checksum: 85165935216c723f9476a051850726da4ed79771ab8830eb84848242442d9b88
