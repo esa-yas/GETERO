@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21923
-- when: 2024-11-14T02:40:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21924
+- when: 2024-11-14T05:52:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints (#4923)
-- checksum: a8f135a8a40b25bce905522baa8a948ed3b438bb7f7dbdcbab1319ef3cff0749
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 9b16be53b5bd5f7d5d4fe2f4fb3426f0797fec353a0d9f25c62dd3a433855ab5
