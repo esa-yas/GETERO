@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21933
-- when: 2024-11-14T10:27:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21934
+- when: 2024-11-14T10:40:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: 1060032d9f0436fca3c0fdbaa1da086f5ffe0f364a3f72d8bf14b21b6a1919f0
+- message: fix: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: d63856016001c915a98dd224925c51612f68ffdd6dfc2e7b0d02816906785fe7
