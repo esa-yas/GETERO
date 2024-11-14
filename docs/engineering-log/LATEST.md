@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21955
-- when: 2024-11-14T20:54:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21956
+- when: 2024-11-14T23:13:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Kubernetes deployment manifests across packages
-- checksum: 01e758d74bbe43b86c4b0bfb542d4f10b5c8b97dc2153957f4486f961db9eead
+- message: Add analytics dashboards and widgets schema for multi-tenant path
+- checksum: 517a3299b63bbe11f6c34dfbfe37138dac49a619ba5dc225b6fcb1cc3fb1ed72
