@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21952
-- when: 2024-11-14T19:49:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21953
+- when: 2024-11-14T20:32:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim behind feature flag
-- checksum: c2979eae2ef852b027c4359b5ad43621ccc381cbaee1cd640ed75426d7fd0fba
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs
+- checksum: 9e0527c0bfb504b04515f6fcc3535429ae7d3eae7ea655c9327942bae5237bb8
