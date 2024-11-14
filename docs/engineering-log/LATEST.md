@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21925
-- when: 2024-11-14T06:13:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21926
+- when: 2024-11-14T07:24:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model with better error codes
-- checksum: 4dcf86217d0cb63bf010e0b013e079e7becc213e927436abbf375ff290e5d005
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema after incident review
+- checksum: 590889bc7cc83a12e30f70c46462946466ef72708f191b6b82de8acadf1614de
