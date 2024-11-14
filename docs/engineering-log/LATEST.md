@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21950
-- when: 2024-11-14T19:39:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21951
+- when: 2024-11-14T19:47:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture across packages
-- checksum: bef223caff1e8f2b12f9da51e83344ff19982c7d3785b0df2e8c196b6294f3c6
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs with better error codes
+- checksum: f296edc68a85d54a5857708be9bbaff635ee0e63e3662f0fbcb982c9addab6b8
