@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21924
-- when: 2024-11-14T05:52:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21925
+- when: 2024-11-14T06:13:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 9b16be53b5bd5f7d5d4fe2f4fb3426f0797fec353a0d9f25c62dd3a433855ab5
+- kind: docs
+- message: Document AI microservice threat model with better error codes
+- checksum: 4dcf86217d0cb63bf010e0b013e079e7becc213e927436abbf375ff290e5d005
