@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21984
-- when: 2024-11-15T17:43:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21985
+- when: 2024-11-15T17:45:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: dacaabea288d2a2cf049f35f656006dbdb796667168f70dc7a9de2c290b332cd
+- kind: test
+- message: Add workflow runner failure-path tests after incident review
+- checksum: 6f6d33ef7e14f25b3e37fdbefc0625aa07f28004cbab4d9bbaebc8be3590b5bc
