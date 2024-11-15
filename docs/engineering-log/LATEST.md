@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21958
-- when: 2024-11-15T00:08:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21959
+- when: 2024-11-15T00:44:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules in API gateway
-- checksum: bc4e9263d515c704dc851728d3a5325d6fe71c978558268b0ddcea16f2c0453d
+- kind: feat
+- message: Add vector store abstraction for knowledge docs with better error codes
+- checksum: c04c6428e5552b9d1d968a406217c554b10eb73b34a471c6098548f471adc2c2
