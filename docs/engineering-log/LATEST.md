@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21983
-- when: 2024-11-15T16:58:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21984
+- when: 2024-11-15T17:43:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs behind feature flag
-- checksum: 7bd38097408623aca00c8103ed5f85361d79984f5181d71b9a6f7bae9354a353
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
+- checksum: dacaabea288d2a2cf049f35f656006dbdb796667168f70dc7a9de2c290b332cd
