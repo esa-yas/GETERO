@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21975
-- when: 2024-11-15T11:01:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 21976
+- when: 2024-11-15T12:41:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 09a7f6e83ca616cb7b6906887b3d85f9fec8994e8b94574bff9fd78bce4fb0b2
+- kind: feat
+- message: Add company knowledge assistant chat API after incident review
+- checksum: a64d8cfc3a33b2c88b8b54b8018a756bd61188ddf72f0739e86dc18a1ea228f5
