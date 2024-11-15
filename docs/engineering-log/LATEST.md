@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21976
-- when: 2024-11-15T12:41:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21977
+- when: 2024-11-15T13:11:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API after incident review
-- checksum: a64d8cfc3a33b2c88b8b54b8018a756bd61188ddf72f0739e86dc18a1ea228f5
+- kind: docs
+- message: Add runbook for RAG reindex operations (#4977)
+- checksum: 1561c96cbf34055831ce7fb5849eb942c6ea993110532de77b796987be63e28a
