@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21982
-- when: 2024-11-15T15:38:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21983
+- when: 2024-11-15T16:58:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: 8c5a4c3a804d7253ce7b408b0f789b6cf7bd1413c0c77fd9da20a548d618e896
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs behind feature flag
+- checksum: 7bd38097408623aca00c8103ed5f85361d79984f5181d71b9a6f7bae9354a353
