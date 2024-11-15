@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21986
-- when: 2024-11-15T20:24:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21987
+- when: 2024-11-15T21:12:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: c4d0394c8504418781456e3485b9f890e0275c3abf6a2191c4e2fba44be5ccc6
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 996d5cf53bba46573baaaec40b5f6ec86563c2eb17cabf0724d40063e3889ce7
