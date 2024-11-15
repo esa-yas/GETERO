@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21985
-- when: 2024-11-15T17:45:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 21986
+- when: 2024-11-15T20:24:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests after incident review
-- checksum: 6f6d33ef7e14f25b3e37fdbefc0625aa07f28004cbab4d9bbaebc8be3590b5bc
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: c4d0394c8504418781456e3485b9f890e0275c3abf6a2191c4e2fba44be5ccc6
