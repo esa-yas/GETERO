@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21963
-- when: 2024-11-15T07:17:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 21964
+- when: 2024-11-15T07:24:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 47b59721fbd87458b2130da95b4f6b9056b126273b1e75ea53d760b0b338db62
+- kind: test
+- message: test: Add workflow runner failure-path tests after incident review
+- checksum: a89fc0cc641c0bf0277dd5e6112d51c709f5af89016a7d8eceef25b85d639906
