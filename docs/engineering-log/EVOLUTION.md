@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21974 / 37897
+Progress: 21975 / 37897
 
-- `2024-11-14T11:31:55Z` — **Noah Okonkwo**: feat: Add LangGraph assistant state machine in API gateway
 - `2024-11-14T12:56:11Z` — **Sofia Park**: Add vector store abstraction for knowledge docs with better error codes
 - `2024-11-14T13:12:16Z` — **Sofia Park**: test: Add load test fixtures for KPI endpoints
 - `2024-11-14T13:18:34Z` — **Leo Petrov**: feat: Add Redis cache layer for analytics snapshots after incident review
@@ -44,3 +43,4 @@ Progress: 21974 / 37897
 - `2024-11-15T10:16:24Z` — **Noah Okonkwo**: refactor: Modularize LangChain tool registrations behind feature flag
 - `2024-11-15T10:18:27Z` — **Noah Okonkwo**: Add LangGraph assistant state machine across packages
 - `2024-11-15T10:55:31Z` — **Noah Okonkwo**: docs: Document AI microservice threat model across packages
+- `2024-11-15T11:01:22Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
