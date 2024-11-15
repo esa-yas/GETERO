@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21980
-- when: 2024-11-15T14:30:20Z
+- commit_index: 21981
+- when: 2024-11-15T14:39:42Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: ce7e998d9000228f7c51696f02b843c894a8df8829700ffa5b960c1f8fd41b82
+- kind: refactor
+- message: Refactor authentication service architecture after incident review
+- checksum: 2d4a7893675a703fc6b36ea822174c3bbdfce14fd875fdd66ff0ef829434fd7e
