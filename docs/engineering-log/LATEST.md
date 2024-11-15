@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21966
-- when: 2024-11-15T08:31:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 21967
+- when: 2024-11-15T08:59:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 1ee61bc866b887fa5b65dd418b0f8e4c8d3cfaef5cb2d1e374a534a1042ccb80
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: 2a07fd8f77fddba6bd3933ba66a6153db61ea516f8d0664837d3f7107c4ade4b
