@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21968 / 37897
+Progress: 21969 / 37897
 
-- `2024-11-14T08:28:52Z` — **Marcus Webb**: Simplify vector metadata schema mapping
 - `2024-11-14T08:35:08Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
 - `2024-11-14T08:50:57Z` — **Riley Brooks**: test: Add workflow runner failure-path tests
 - `2024-11-14T10:11:13Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations
@@ -44,3 +43,4 @@ Progress: 21968 / 37897
 - `2024-11-15T08:31:23Z` — **Grace Osei**: security: Harden service-to-service mTLS documentation
 - `2024-11-15T08:59:55Z` — **Amira Hassan**: Tune Postgres work_mem for report queries
 - `2024-11-15T09:28:56Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations
+- `2024-11-15T09:33:18Z` — **Theo Martin**: refactor: Modularize LangChain tool registrations behind feature flag
