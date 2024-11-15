@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21961
-- when: 2024-11-15T02:09:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 21962
+- when: 2024-11-15T02:59:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add employee analytics retention metrics behind feature flag
-- checksum: f14751bb3204948dc7e4fef593169cfb9f05f3d3e6f38058a4ae0d17d43cc247
+- message: feat: Add RAG document ingest pipeline
+- checksum: 260f40ef03a34b27a14cec586a04f00df93270b68ee94ff9874572add5412c4b
