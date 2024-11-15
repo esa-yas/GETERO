@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21962
-- when: 2024-11-15T02:59:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21963
+- when: 2024-11-15T07:17:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: 260f40ef03a34b27a14cec586a04f00df93270b68ee94ff9874572add5412c4b
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 47b59721fbd87458b2130da95b4f6b9056b126273b1e75ea53d760b0b338db62
