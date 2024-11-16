@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21992
-- when: 2024-11-16T11:11:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 21993
+- when: 2024-11-16T13:16:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: d8831f1859f67de7d563586a192be066e7bba5cb601829881c17e90029a2bb49
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 3f94896fd2aec24dcad779359fcfb5e0fbf928c0276cd63da5a2b549900b75d7
