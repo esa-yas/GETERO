@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21994
-- when: 2024-11-16T13:32:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21995
+- when: 2024-11-16T17:31:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow across packages
-- checksum: 7cec00f6851593b1c0fbbc326f6f08bde185391fe8edd9f2f36edda5730c514a
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: 8eeb610074f4ee65d025253c64884739039d0ac55ab2564ee385c3c06332a8cc
