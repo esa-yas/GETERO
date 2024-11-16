@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21995
-- when: 2024-11-16T17:31:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 21996
+- when: 2024-11-16T17:57:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: 8eeb610074f4ee65d025253c64884739039d0ac55ab2564ee385c3c06332a8cc
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: b6338210190405adb887ab040ee4d1621dffc5b747257f812231b215b0ac5785
