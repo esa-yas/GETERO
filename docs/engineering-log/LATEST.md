@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21998
-- when: 2024-11-16T20:35:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 21999
+- when: 2024-11-16T23:25:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI after incident review
-- checksum: 8ba50083cf376221c844c61df9e5262d5db475ad49f91dd4b403d401fedae03f
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations for multi-tenant path
+- checksum: 574621b66e80da07f6df7da93c1a32d0c7cc35b52f3c5799b1e101a600873810
