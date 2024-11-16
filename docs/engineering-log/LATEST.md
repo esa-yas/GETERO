@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21997
-- when: 2024-11-16T19:17:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 21998
+- when: 2024-11-16T20:35:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback for multi-tenant path
-- checksum: f0994c4e576a7117e05ebaa2354b442d6af332a7440925071488a3d84c3721dd
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI after incident review
+- checksum: 8ba50083cf376221c844c61df9e5262d5db475ad49f91dd4b403d401fedae03f
