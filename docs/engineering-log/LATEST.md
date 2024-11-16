@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21996
-- when: 2024-11-16T17:57:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 21997
+- when: 2024-11-16T19:17:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: b6338210190405adb887ab040ee4d1621dffc5b747257f812231b215b0ac5785
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback for multi-tenant path
+- checksum: f0994c4e576a7117e05ebaa2354b442d6af332a7440925071488a3d84c3721dd
