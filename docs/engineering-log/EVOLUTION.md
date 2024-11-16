@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 21991 / 37897
+Progress: 21992 / 37897
 
-- `2024-11-14T19:49:19Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2024-11-14T20:32:33Z` — **Sofia Park**: feat: Add vector store abstraction for knowledge docs
 - `2024-11-14T20:45:32Z` — **Sofia Park**: perf: Reduce AI cold-start with model warm pool notes across packages
 - `2024-11-14T20:54:10Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests across packages
@@ -44,3 +43,4 @@ Progress: 21991 / 37897
 - `2024-11-16T08:23:14Z` — **Theo Martin**: security: Redact PII from AI prompt logging after incident review
 - `2024-11-16T09:53:25Z` — **Diego Alvarez**: Pin Python dependency hashes in lockfile notes for multi-tenant path
 - `2024-11-16T10:39:50Z` — **Elena Rossi**: security: Redact PII from AI prompt logging
+- `2024-11-16T11:11:29Z` — **Sofia Park**: perf: Optimize vector similarity search filters by org
