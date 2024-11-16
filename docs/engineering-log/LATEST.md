@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 21987
-- when: 2024-11-15T21:12:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 21988
+- when: 2024-11-16T06:50:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
-- checksum: 996d5cf53bba46573baaaec40b5f6ec86563c2eb17cabf0724d40063e3889ce7
+- kind: chore
+- message: Bump Next.js to patched security release (#4988)
+- checksum: 2839ae6a3522651848bbd625b44c4d41061535bf4a5c956a28211502ed1b9925
