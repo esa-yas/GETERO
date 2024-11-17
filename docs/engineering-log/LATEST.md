@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22006
-- when: 2024-11-17T12:19:35Z
+- commit_index: 22007
+- when: 2024-11-17T14:42:17Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: 5d3db4d104ef9623d8d9540af1d1a2f2b602a5773dee8089126ce195645eb832
+- kind: feat
+- message: Add vector store abstraction for knowledge docs for multi-tenant path
+- checksum: 54e1760c6e070e55110e194711313ed682ace6dfb90e48b24c335e76165944ac
