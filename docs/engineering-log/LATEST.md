@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22007
-- when: 2024-11-17T14:42:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22008
+- when: 2024-11-17T14:46:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs for multi-tenant path
-- checksum: 54e1760c6e070e55110e194711313ed682ace6dfb90e48b24c335e76165944ac
+- kind: docs
+- message: Publish analytics metric catalog (#5008)
+- checksum: 45b707262b99c94ec815f3d71a0a778c8f87d956cf8a5468c15706a2267747a2
