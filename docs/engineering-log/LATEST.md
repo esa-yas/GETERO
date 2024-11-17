@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22001
-- when: 2024-11-17T01:44:50Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22002
+- when: 2024-11-17T05:17:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service (#5001)
-- checksum: f0d7e96d35b9c60470bcda9bfa56aa32837d5ca62d98d2fc1d340e8a9f66eef7
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: c7dba655d68a74c84a8d8a5786e394284a0e55ef97e2cf434384fe2d4342f597
