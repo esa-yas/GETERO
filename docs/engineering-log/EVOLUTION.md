@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22000 / 37897
+Progress: 22001 / 37897
 
-- `2024-11-15T02:09:54Z` — **Jonah Blake**: Add employee analytics retention metrics behind feature flag
 - `2024-11-15T02:59:18Z` — **Hannah Lind**: feat: Add RAG document ingest pipeline
 - `2024-11-15T07:17:47Z` — **Ava Chen**: Document Kubernetes capacity planning
 - `2024-11-15T07:24:54Z` — **Theo Martin**: test: Add workflow runner failure-path tests after incident review
@@ -44,3 +43,4 @@ Progress: 22000 / 37897
 - `2024-11-16T20:35:40Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI after incident review
 - `2024-11-16T23:25:49Z` — **Diego Alvarez**: docs: Add runbook for RAG reindex operations for multi-tenant path
 - `2024-11-16T23:30:55Z` — **Jonah Blake**: fix: Fix k8s probe path mismatch for AI service after incident review
+- `2024-11-17T01:44:50Z` — **Grace Osei**: fix: Fix k8s probe path mismatch for AI service (#5001)

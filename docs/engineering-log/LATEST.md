@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22000
-- when: 2024-11-16T23:30:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22001
+- when: 2024-11-17T01:44:50Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service after incident review
-- checksum: 68b8f043e7d857b628c89d2a422449c474f4cf96cbd008202881f4546d12fc39
+- message: fix: Fix k8s probe path mismatch for AI service (#5001)
+- checksum: f0d7e96d35b9c60470bcda9bfa56aa32837d5ca62d98d2fc1d340e8a9f66eef7
