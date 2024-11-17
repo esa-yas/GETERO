@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22005
-- when: 2024-11-17T11:42:14Z
+- commit_index: 22006
+- when: 2024-11-17T12:19:35Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release behind feature flag
-- checksum: a8f5ac9405d7ec9e8d758248013432a46438b5b401cba5c16b47d3118583c673
+- kind: docs
+- message: docs: Document AI microservice threat model
+- checksum: 5d3db4d104ef9623d8d9540af1d1a2f2b602a5773dee8089126ce195645eb832
