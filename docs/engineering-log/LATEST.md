@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22035
-- when: 2024-11-18T18:02:36Z
+- commit_index: 22036
+- when: 2024-11-18T18:04:01Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback (#5035)
-- checksum: 0ca10320886432f6883008db44d1aa94efbdef6965daf68aead904bcf044af2a
+- kind: feat
+- message: feat: Add natural language analytics query agent
+- checksum: 734ae596761c9fb7766735bf6b82f65c02e7a02e08f36e26f30bf4d7a6d52db0
