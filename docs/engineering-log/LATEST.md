@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22024
-- when: 2024-11-18T12:53:02Z
+- commit_index: 22025
+- when: 2024-11-18T13:00:15Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels with better error codes
-- checksum: b86a85e48da6929466e7215d2af1aae85125b0e9d7f028fc9510e045a45537dd
+- kind: docs
+- message: docs: Document Kubernetes capacity planning with better error codes
+- checksum: b389fccc48fcddfea9023f03e1aa3252a5e07f19853af0b7b639ef94f0866ca5
