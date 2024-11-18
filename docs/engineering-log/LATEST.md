@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22020
-- when: 2024-11-18T09:52:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22021
+- when: 2024-11-18T10:41:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: 93393852f2bdec28009a5a2c3db22f73c0952403ad96fcd4cf42c09b0b473de2
+- kind: feat
+- message: Add read-replica routing guidance in docs
+- checksum: 66dcba60a10f916b0bc02f102d784e4c1d68c13950c39a5a8e7ec9ee2ce926f9
