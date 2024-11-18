@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22032 / 37897
+Progress: 22033 / 37897
 
-- `2024-11-16T13:16:48Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules
 - `2024-11-16T13:32:58Z` — **Theo Martin**: Fix embedding batch size overflow across packages
 - `2024-11-16T17:31:10Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies
 - `2024-11-16T17:57:59Z` — **Riley Brooks**: perf: Reduce AI cold-start with model warm pool notes
@@ -44,3 +43,4 @@ Progress: 22032 / 37897
 - `2024-11-18T15:55:53Z` — **Grace Osei**: Add RAG document ingest pipeline
 - `2024-11-18T16:09:59Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping across packages
 - `2024-11-18T16:47:22Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping
+- `2024-11-18T17:13:57Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs
