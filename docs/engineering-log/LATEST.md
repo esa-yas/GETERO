@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22015
-- when: 2024-11-18T08:04:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22016
+- when: 2024-11-18T08:22:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog after incident review
-- checksum: 3c4cc8b900692482c977d18a5724201ff4ab0434a9d3ce966c27cc004e21c979
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 079c6d656baaad58a30e0aeb8b03bde543834a22a60c1406c96aa994732f8a9f
