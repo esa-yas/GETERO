@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22016 / 37897
+Progress: 22017 / 37897
 
-- `2024-11-15T13:11:39Z` — **Sofia Park**: Add runbook for RAG reindex operations (#4977)
 - `2024-11-15T13:16:44Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2024-11-15T14:03:44Z` — **Diego Alvarez**: Document Kubernetes capacity planning for multi-tenant path
 - `2024-11-15T14:30:20Z` — **Jonah Blake**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 22016 / 37897
 - `2024-11-18T07:14:26Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons behind feature flag
 - `2024-11-18T08:04:52Z` — **Hannah Lind**: docs: Publish analytics metric catalog after incident review
 - `2024-11-18T08:22:14Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- `2024-11-18T08:27:17Z` — **Theo Martin**: Fix AI JWT forwarding tenant claim
