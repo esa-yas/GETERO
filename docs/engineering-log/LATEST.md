@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22034
-- when: 2024-11-18T17:59:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22035
+- when: 2024-11-18T18:02:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: d640bc8e2aca597b254338eebded0d890f711f006326c8e059cdad3c99bc416c
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback (#5035)
+- checksum: 0ca10320886432f6883008db44d1aa94efbdef6965daf68aead904bcf044af2a

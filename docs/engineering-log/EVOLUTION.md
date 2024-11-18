@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22034 / 37897
+Progress: 22035 / 37897
 
-- `2024-11-16T17:31:10Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies
 - `2024-11-16T17:57:59Z` — **Riley Brooks**: perf: Reduce AI cold-start with model warm pool notes
 - `2024-11-16T19:17:21Z` — **Elena Rossi**: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2024-11-16T20:35:40Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI after incident review
@@ -44,3 +43,4 @@ Progress: 22034 / 37897
 - `2024-11-18T16:47:22Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping
 - `2024-11-18T17:13:57Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs
 - `2024-11-18T17:59:13Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons
+- `2024-11-18T18:02:36Z` — **Sofia Park**: fix: Fix RAG retriever empty corpus fallback (#5035)
