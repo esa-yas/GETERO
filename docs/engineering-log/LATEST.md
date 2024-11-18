@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22025
-- when: 2024-11-18T13:00:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22026
+- when: 2024-11-18T13:15:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning with better error codes
-- checksum: b389fccc48fcddfea9023f03e1aa3252a5e07f19853af0b7b639ef94f0866ca5
+- kind: test
+- message: Add workflow runner failure-path tests across packages
+- checksum: 46e8a478e4bc8943229f61ffbcacc52193f5b7b541a73b3a2a1183000d98e72c
