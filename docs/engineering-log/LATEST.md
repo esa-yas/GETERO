@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22027
-- when: 2024-11-18T14:01:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22028
+- when: 2024-11-18T14:51:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add meeting summary generation workflow
-- checksum: 27c0668b64cd429eece39da4e0370d2f3a6c998e8f95bc0f9804e38d7a476ee4
+- message: Add AI-generated executive report endpoint
+- checksum: b56062ef3ba16954b71044c2bfebde5e58ea8cc4921cb16884ad9a247d1badbe
