@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22022 / 37897
+Progress: 22023 / 37897
 
-- `2024-11-15T16:58:30Z` — **Noah Okonkwo**: refactor: Split analytics compute from presentation APIs behind feature flag
 - `2024-11-15T17:43:21Z` — **Theo Martin**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2024-11-15T17:45:48Z` — **Kai Nakamura**: Add workflow runner failure-path tests after incident review
 - `2024-11-15T20:24:20Z` — **Elena Rossi**: chore: Update CI to build AI docker image
@@ -44,3 +43,4 @@ Progress: 22022 / 37897
 - `2024-11-18T09:52:20Z` — **Amira Hassan**: fix: Fix k8s probe path mismatch for AI service
 - `2024-11-18T10:41:00Z` — **Priya Nair**: Add read-replica routing guidance in docs
 - `2024-11-18T10:43:26Z` — **Priya Nair**: test: Add workflow runner failure-path tests
+- `2024-11-18T12:48:51Z` — **Riley Brooks**: Update CI to build AI docker image in API gateway

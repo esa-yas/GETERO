@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22022
-- when: 2024-11-18T10:43:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22023
+- when: 2024-11-18T12:48:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 73510591802b5c7a87f70650c82a3a487350718ff320b8872b8b337bc9c269f0
+- kind: chore
+- message: Update CI to build AI docker image in API gateway
+- checksum: 28e2b6e643e037fbb805fe8d3fcb47b06e96fb9f722a9dbd3b9dd5002086d777
