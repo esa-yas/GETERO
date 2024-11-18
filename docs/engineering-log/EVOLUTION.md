@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22013 / 37897
+Progress: 22014 / 37897
 
-- `2024-11-15T10:55:31Z` — **Noah Okonkwo**: docs: Document AI microservice threat model across packages
 - `2024-11-15T11:01:22Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
 - `2024-11-15T12:41:02Z` — **Priya Nair**: Add company knowledge assistant chat API after incident review
 - `2024-11-15T13:11:39Z` — **Sofia Park**: Add runbook for RAG reindex operations (#4977)
@@ -44,3 +43,4 @@ Progress: 22013 / 37897
 - `2024-11-18T05:11:11Z` — **Theo Martin**: Introduce AI microservice FastAPI scaffold in API gateway
 - `2024-11-18T05:42:38Z` — **Theo Martin**: feat: Add project analytics burndown endpoints with better error codes
 - `2024-11-18T07:12:40Z` — **Elena Rossi**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- `2024-11-18T07:14:26Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons behind feature flag

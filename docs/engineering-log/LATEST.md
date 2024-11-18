@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22013
-- when: 2024-11-18T07:12:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22014
+- when: 2024-11-18T07:14:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: b5f2f7d76307d1ce409945cb9a08ac29da653305af2f6b6939ac332d72165eab
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons behind feature flag
+- checksum: f720f2888bc225123a068abc5eb248c44cbc97e5dc4acd80bb060be925abac7a
