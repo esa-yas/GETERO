@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22038
-- when: 2024-11-18T19:00:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22039
+- when: 2024-11-18T19:19:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests in API gateway
-- checksum: 79c663c61a1a5f89feffb8bb20282c996bffe25513377d2457b069faf0d52fda
+- kind: docs
+- message: Document AI microservice threat model in API gateway
+- checksum: 9e93646cd2cf9c698542c3fa3698dabf0301f4a015396ff2947d57770682d2cf
