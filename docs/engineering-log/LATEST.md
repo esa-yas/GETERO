@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22021
-- when: 2024-11-18T10:41:00Z
+- commit_index: 22022
+- when: 2024-11-18T10:43:26Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs
-- checksum: 66dcba60a10f916b0bc02f102d784e4c1d68c13950c39a5a8e7ec9ee2ce926f9
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 73510591802b5c7a87f70650c82a3a487350718ff320b8872b8b337bc9c269f0
