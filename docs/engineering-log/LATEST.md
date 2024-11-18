@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22012
-- when: 2024-11-18T05:42:38Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22013
+- when: 2024-11-18T07:12:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints with better error codes
-- checksum: 0b7a8a193499cb7859f57c1f158dfa8c0408dc33fa7e28c85f4c8e4f8d465086
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: b5f2f7d76307d1ce409945cb9a08ac29da653305af2f6b6939ac332d72165eab
