@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22014 / 37897
+Progress: 22015 / 37897
 
-- `2024-11-15T11:01:22Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
 - `2024-11-15T12:41:02Z` — **Priya Nair**: Add company knowledge assistant chat API after incident review
 - `2024-11-15T13:11:39Z` — **Sofia Park**: Add runbook for RAG reindex operations (#4977)
 - `2024-11-15T13:16:44Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 22014 / 37897
 - `2024-11-18T05:42:38Z` — **Theo Martin**: feat: Add project analytics burndown endpoints with better error codes
 - `2024-11-18T07:12:40Z` — **Elena Rossi**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2024-11-18T07:14:26Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons behind feature flag
+- `2024-11-18T08:04:52Z` — **Hannah Lind**: docs: Publish analytics metric catalog after incident review
