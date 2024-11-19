@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22090
-- when: 2024-11-19T20:57:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22091
+- when: 2024-11-19T20:58:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints across packages
-- checksum: 8a78a7b157d2530580ffdae8c3781ea73227dc49d614e95323a9c9530f18054e
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 4f7d488dd5af4249ebd01f06794ae788dd9752b7aefe02d2d12001144965a7cd
