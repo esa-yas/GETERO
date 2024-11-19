@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22083
-- when: 2024-11-19T17:53:44Z
+- commit_index: 22084
+- when: 2024-11-19T18:05:35Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 8d4951a4892ba00cc58a190ad1371147eeacc9ff3b6c23f2e2f1877e43710276
+- kind: test
+- message: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: 3a3b4e0736ebbb1fd626a148c7f32df405c3d9a354fdc03b99cc7f027ec743c1
