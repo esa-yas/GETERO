@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22062 / 37897
+Progress: 22063 / 37897
 
-- `2024-11-18T12:48:51Z` — **Riley Brooks**: Update CI to build AI docker image in API gateway
 - `2024-11-18T12:53:02Z` — **Priya Nair**: feat: Add learning analytics completion funnels with better error codes
 - `2024-11-18T13:00:15Z` — **Priya Nair**: docs: Document Kubernetes capacity planning with better error codes
 - `2024-11-18T13:15:00Z` — **Diego Alvarez**: Add workflow runner failure-path tests across packages
@@ -44,3 +43,4 @@ Progress: 22062 / 37897
 - `2024-11-19T11:11:44Z` — **Jonah Blake**: test: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2024-11-19T11:12:08Z` — **Kai Nakamura**: feat: Add Redis cache layer for analytics snapshots for multi-tenant path
 - `2024-11-19T11:14:01Z` — **Amira Hassan**: docs: Publish analytics metric catalog
+- `2024-11-19T11:20:01Z` — **Theo Martin**: docs: Add runbook for RAG reindex operations after incident review
