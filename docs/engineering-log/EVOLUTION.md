@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22074 / 37897
+Progress: 22075 / 37897
 
-- `2024-11-18T18:02:36Z` — **Sofia Park**: fix: Fix RAG retriever empty corpus fallback (#5035)
 - `2024-11-18T18:04:01Z` — **Sofia Park**: feat: Add natural language analytics query agent
 - `2024-11-18T18:08:46Z` — **Theo Martin**: feat: Add revenue analytics aggregation jobs
 - `2024-11-18T19:00:46Z` — **Ava Chen**: Add workflow runner failure-path tests in API gateway
@@ -44,3 +43,4 @@ Progress: 22074 / 37897
 - `2024-11-19T13:58:45Z` — **Ava Chen**: Fix analytics timezone bucket edges
 - `2024-11-19T14:29:12Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service across packages
 - `2024-11-19T14:36:03Z` — **Theo Martin**: Document Kubernetes capacity planning
+- `2024-11-19T14:52:22Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs (#5075)

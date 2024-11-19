@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22074
-- when: 2024-11-19T14:36:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22075
+- when: 2024-11-19T14:52:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: cc3887e3f3009c889fce00861d9a0faae37e8c1a8b0ed1a0a8a3a303d53f6bec
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs (#5075)
+- checksum: 7f4e2d19705f1aad855e850f571b90561dd28bebc78cf7c5fafbb034b1c8e78a
