@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22082
-- when: 2024-11-19T17:23:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22083
+- when: 2024-11-19T17:53:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image behind feature flag
-- checksum: 7681d82dd918cf724805c274960652b9a040128fb21a924bb88db17987200eaa
+- kind: docs
+- message: Publish analytics metric catalog
+- checksum: 8d4951a4892ba00cc58a190ad1371147eeacc9ff3b6c23f2e2f1877e43710276
