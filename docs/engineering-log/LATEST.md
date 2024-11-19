@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22089
-- when: 2024-11-19T20:20:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22090
+- when: 2024-11-19T20:57:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image with better error codes
-- checksum: 1e2883847e59615fefa42790ed62916f98a7684a7c2b5284a2f0093af8769dfd
+- kind: feat
+- message: Add project analytics burndown endpoints across packages
+- checksum: 8a78a7b157d2530580ffdae8c3781ea73227dc49d614e95323a9c9530f18054e
