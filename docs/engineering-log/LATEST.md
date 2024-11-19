@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22057
-- when: 2024-11-19T10:02:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22058
+- when: 2024-11-19T10:41:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: b42b7ef35cb18f20c5ade920f430353421a763b51699792d60bae4be2e00c281
+- kind: security
+- message: security: Harden service-to-service mTLS documentation behind feature flag
+- checksum: ab4a203e201d39597f7aa02e1dcf70a3a5d0966c80da6e4eef507f631b04ac3a
