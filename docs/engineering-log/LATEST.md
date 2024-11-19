@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22086
-- when: 2024-11-19T18:33:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22087
+- when: 2024-11-19T18:52:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 63991d89a4ce6e8a0affeb513a810d476a87fc50ecf9f75b8307e1f77e9e51be
+- kind: chore
+- message: Align compose healthchecks across services after incident review
+- checksum: e0d972c63d7a7270fd0fb402c991d526a73c467caf48674b0f5880e86afa3580
