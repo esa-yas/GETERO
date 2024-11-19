@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22063
-- when: 2024-11-19T11:20:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22064
+- when: 2024-11-19T11:28:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations after incident review
-- checksum: c745fddc76265b2aae75a75a806444f64c1f19e98a62306e5a09a6a6e298d9fc
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes with better error codes
+- checksum: ed85c942b93d55eb253cfa3d9553dba73e21cc928df1fc36a716d363c03c4291
