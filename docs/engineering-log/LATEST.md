@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22078
-- when: 2024-11-19T16:39:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22079
+- when: 2024-11-19T16:39:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: f0a9ddd1f0acf8351ebbf1a569666263ac35f292e697c53b8b7fbf8612c5dd55
+- kind: security
+- message: security: Redact PII from AI prompt logging with better error codes
+- checksum: 8bba671fc9ef7d5cae4b435b47d12e60698bd2b0ff95aa56bbaa6b7dbfa56cc9
