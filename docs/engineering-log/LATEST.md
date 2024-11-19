@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22072
-- when: 2024-11-19T13:58:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22073
+- when: 2024-11-19T14:29:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: 43a1794c934a9be1a83f27d5c5948ab4f75b6edd5303413a88cba56f68caf705
+- message: fix: Fix k8s probe path mismatch for AI service across packages
+- checksum: bce03c838ee0a76f63e5213a8e4c13b24cbce85e8de8ddb5e2f658effd1c9bb6
