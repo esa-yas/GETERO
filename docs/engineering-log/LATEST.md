@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22067
-- when: 2024-11-19T12:56:39Z
+- commit_index: 22068
+- when: 2024-11-19T13:08:42Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging (#5067)
-- checksum: 344171cefa906e0777035ec677c9fa2c47c6a030e02248b9d5c60ed6aede5c9e
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations in API gateway
+- checksum: 8e71e35b20f2eded345a6ecd0008de87b1f1f134c51ba1e3acb116adc8a2d95b
