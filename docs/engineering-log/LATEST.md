@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22061
-- when: 2024-11-19T11:12:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22062
+- when: 2024-11-19T11:14:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots for multi-tenant path
-- checksum: 9ffbc3bb38a9948ad2ea061cde87d131f85a90c58c04d1cd7df9ea9e3088ab66
+- kind: docs
+- message: docs: Publish analytics metric catalog
+- checksum: 792bbed0eff7462b72e67e70152a2639224d6399a3c0813657ecedf32636eac5
