@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22058
-- when: 2024-11-19T10:41:26Z
+- commit_index: 22059
+- when: 2024-11-19T11:09:37Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation behind feature flag
-- checksum: ab4a203e201d39597f7aa02e1dcf70a3a5d0966c80da6e4eef507f631b04ac3a
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#5059)
+- checksum: 3a1f8a9f877f8be8ff5fc84b1144ff6ff6960394af42fe466dc0f4b39b8f67ba
