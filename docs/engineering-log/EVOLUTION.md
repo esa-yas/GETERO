@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22053 / 37897
+Progress: 22054 / 37897
 
-- `2024-11-18T07:14:26Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons behind feature flag
 - `2024-11-18T08:04:52Z` — **Hannah Lind**: docs: Publish analytics metric catalog after incident review
 - `2024-11-18T08:22:14Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2024-11-18T08:27:17Z` — **Theo Martin**: Fix AI JWT forwarding tenant claim
@@ -44,3 +43,4 @@ Progress: 22053 / 37897
 - `2024-11-19T05:45:18Z` — **Priya Nair**: chore: Bump Next.js to patched security release for multi-tenant path
 - `2024-11-19T06:05:33Z` — **Priya Nair**: Tune Postgres work_mem for report queries behind feature flag
 - `2024-11-19T06:42:44Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping for multi-tenant path
+- `2024-11-19T08:55:21Z` — **Leo Petrov**: Simplify vector metadata schema mapping for multi-tenant path
