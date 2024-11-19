@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22084
-- when: 2024-11-19T18:05:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22085
+- when: 2024-11-19T18:06:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints for multi-tenant path
-- checksum: 3a3b4e0736ebbb1fd626a148c7f32df405c3d9a354fdc03b99cc7f027ec743c1
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes for multi-tenant path
+- checksum: 15ab87888c6121db3e63b1ea65b00aeeb6ce775a2d63833eedcfc2b54a758c68
