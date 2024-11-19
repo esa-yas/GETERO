@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22065
-- when: 2024-11-19T12:14:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22066
+- when: 2024-11-19T12:31:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs for multi-tenant path
-- checksum: 81a91dba652e9d8cc7c3ec72df24badb1b58f9effabb0a2040a23e6e7bd366e1
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: f0dfd099571825ca2fa331e1055d073bcc96fce2cd4cb74d130f2bc827e5d2aa
