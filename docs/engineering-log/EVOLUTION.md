@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22069 / 37897
+Progress: 22070 / 37897
 
-- `2024-11-18T15:55:53Z` — **Grace Osei**: Add RAG document ingest pipeline
 - `2024-11-18T16:09:59Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping across packages
 - `2024-11-18T16:47:22Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping
 - `2024-11-18T17:13:57Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 22069 / 37897
 - `2024-11-19T12:56:39Z` — **Theo Martin**: Redact PII from AI prompt logging (#5067)
 - `2024-11-19T13:08:42Z` — **Theo Martin**: refactor: Modularize LangChain tool registrations in API gateway
 - `2024-11-19T13:33:23Z` — **Hannah Lind**: Publish analytics metric catalog behind feature flag
+- `2024-11-19T13:38:18Z` — **Hannah Lind**: feat: Add meeting summary generation workflow (#5070)
