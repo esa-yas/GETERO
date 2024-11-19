@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22066
-- when: 2024-11-19T12:31:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22067
+- when: 2024-11-19T12:56:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition
-- checksum: f0dfd099571825ca2fa331e1055d073bcc96fce2cd4cb74d130f2bc827e5d2aa
+- kind: security
+- message: Redact PII from AI prompt logging (#5067)
+- checksum: 344171cefa906e0777035ec677c9fa2c47c6a030e02248b9d5c60ed6aede5c9e
