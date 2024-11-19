@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22081
-- when: 2024-11-19T17:06:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22082
+- when: 2024-11-19T17:23:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping behind feature flag
-- checksum: 3ed59b3d4adabc1ad23b0c2f536200b17de52b8478f21693c73587c8fa16bbcf
+- kind: chore
+- message: chore: Update CI to build AI docker image behind feature flag
+- checksum: 7681d82dd918cf724805c274960652b9a040128fb21a924bb88db17987200eaa
