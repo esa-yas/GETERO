@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22080
-- when: 2024-11-19T17:02:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22081
+- when: 2024-11-19T17:06:14Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: 489546ad580536b8745ec165f76997b7bacb41564fee8228086a14be695645d8
+- kind: refactor
+- message: Simplify vector metadata schema mapping behind feature flag
+- checksum: 3ed59b3d4adabc1ad23b0c2f536200b17de52b8478f21693c73587c8fa16bbcf
