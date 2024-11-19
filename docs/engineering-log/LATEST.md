@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22046
-- when: 2024-11-19T02:01:17Z
+- commit_index: 22047
+- when: 2024-11-19T02:16:44Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs in API gateway
-- checksum: 7cabb7805494c990bb5b0bd6e1dec509c18b75c61b91e58f69cde667e7cbdc17
+- kind: refactor
+- message: Modularize LangChain tool registrations for multi-tenant path
+- checksum: 455200cf668ca5e23532d36dad685bc1f76da39aa53ebc5b4207cf7c3dec4226
