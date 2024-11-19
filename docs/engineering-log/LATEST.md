@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22047
-- when: 2024-11-19T02:16:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22048
+- when: 2024-11-19T02:51:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations for multi-tenant path
-- checksum: 455200cf668ca5e23532d36dad685bc1f76da39aa53ebc5b4207cf7c3dec4226
+- kind: feat
+- message: Add analytics dashboards and widgets schema (#5048)
+- checksum: 45dae67d4d45730106926b1a7e7175eca9571b9e6782d64489e3fb55addbb4dd
