@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22115
-- when: 2024-11-20T15:13:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22116
+- when: 2024-11-20T15:17:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service after incident review
-- checksum: 361eba4aac31346a9ed81abcd8c5dc854cc65aa47c91d398f5ff56aed91e810b
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations (#5116)
+- checksum: 512c989fdb002d9305ac04b8dd498bc39c2c0a3593907842bf7eef96baff6ee9
