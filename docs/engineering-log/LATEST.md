@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22093
-- when: 2024-11-20T01:42:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22094
+- when: 2024-11-20T02:15:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 7a1e328eecd687e82b1dd29893587d701a3ce5583869fbaa43f11426cd59f5f0
+- kind: feat
+- message: Add revenue analytics aggregation jobs across packages
+- checksum: a5af44da27bcb51fcd570bad365b0a5af808639a3192f0ca6199d796bd9fee7d
