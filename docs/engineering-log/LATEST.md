@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22118
-- when: 2024-11-20T16:00:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22119
+- when: 2024-11-20T16:57:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics (#5118)
-- checksum: 5ada9d981127cb3381bb523dd7b41e1b4fcfaf8ad27387942af3a58b5c61321c
+- kind: fix
+- message: Fix embedding batch size overflow for multi-tenant path
+- checksum: 0291468fa60830c3191b2c520cf31c87f2bbdfd71ad28dcfb50d4dc7ffec8904
