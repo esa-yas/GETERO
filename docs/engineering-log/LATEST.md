@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22104
-- when: 2024-11-20T10:21:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22105
+- when: 2024-11-20T10:35:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service behind feature flag
-- checksum: 1eebca31600a0bef49e649cf097469079a1de7d023a14c017babf1adeb99ecbe
+- kind: test
+- message: test: Add analytics aggregation integration tests in API gateway
+- checksum: ab1938c83f04b3e4a27cf50ce9055b0f3431595efa11f141b34fb5363d298f65
