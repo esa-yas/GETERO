@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22116
-- when: 2024-11-20T15:17:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22117
+- when: 2024-11-20T15:20:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations (#5116)
-- checksum: 512c989fdb002d9305ac04b8dd498bc39c2c0a3593907842bf7eef96baff6ee9
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: bba10b41cb985572f94c195bc8d0ff5e9b32e3c6e116b919d46c20a7d046f506
