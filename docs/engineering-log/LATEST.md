@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22098
-- when: 2024-11-20T07:24:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22099
+- when: 2024-11-20T07:35:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 2fae9fc686bfb083a6bd6662edc9a4dadd3267a47203374d63f246d9b2ac9ad0
+- message: fix: Fix analytics timezone bucket edges
+- checksum: 504f99ec65c82e8cf62a98e6aedc96efdf208d0511e077893c679519ec8957f6
