@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22117
-- when: 2024-11-20T15:20:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22118
+- when: 2024-11-20T16:00:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: bba10b41cb985572f94c195bc8d0ff5e9b32e3c6e116b919d46c20a7d046f506
+- kind: feat
+- message: Add employee analytics retention metrics (#5118)
+- checksum: 5ada9d981127cb3381bb523dd7b41e1b4fcfaf8ad27387942af3a58b5c61321c
