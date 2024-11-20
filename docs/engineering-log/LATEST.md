@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22096
-- when: 2024-11-20T05:10:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22097
+- when: 2024-11-20T06:43:05Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow across packages
-- checksum: a6288c237f6dc65afd2e98dc9e8c371e84d1922899f189d803ed029cb9f08497
+- message: Fix k8s probe path mismatch for AI service behind feature flag
+- checksum: 428ddf669897246d70a9c85409fd922a15829fdfec88df8ffa81a9c6748bbf2c
