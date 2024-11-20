@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22113
-- when: 2024-11-20T14:36:15Z
+- commit_index: 22114
+- when: 2024-11-20T15:00:07Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
-- checksum: 3d8fcd799a86072cc7d74e787237407153e1450d9f715864d1ac38213423e766
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 43d0eed7635944f56a657fd0b429aef69207ecbed28fc2e40efb2a8695692e22
