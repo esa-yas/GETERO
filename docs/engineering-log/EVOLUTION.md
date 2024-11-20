@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22112 / 37897
+Progress: 22113 / 37897
 
-- `2024-11-19T14:29:12Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service across packages
 - `2024-11-19T14:36:03Z` — **Theo Martin**: Document Kubernetes capacity planning
 - `2024-11-19T14:52:22Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs (#5075)
 - `2024-11-19T14:52:55Z` — **Ava Chen**: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 22112 / 37897
 - `2024-11-20T13:41:52Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim
 - `2024-11-20T14:08:08Z` — **Riley Brooks**: refactor: Refactor authentication service architecture behind feature flag
 - `2024-11-20T14:14:34Z` — **Marcus Webb**: test: Expand e2e coverage for AI assistant UI in API gateway
+- `2024-11-20T14:36:15Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies after incident review
