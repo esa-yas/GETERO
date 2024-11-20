@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22097
-- when: 2024-11-20T06:43:05Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22098
+- when: 2024-11-20T07:24:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service behind feature flag
-- checksum: 428ddf669897246d70a9c85409fd922a15829fdfec88df8ffa81a9c6748bbf2c
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 2fae9fc686bfb083a6bd6662edc9a4dadd3267a47203374d63f246d9b2ac9ad0
