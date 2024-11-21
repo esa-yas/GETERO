@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22143
-- when: 2024-11-21T11:56:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22144
+- when: 2024-11-21T12:23:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests
-- checksum: 36a5d948f28b005d792fedb51ffdab56dad27472b23dde30be0ae3b4eb3e6316
+- kind: test
+- message: Add load test fixtures for KPI endpoints behind feature flag
+- checksum: be51119eb1f94490aa9381267fcbbe40e0a83a3ed4c7fa8af51a2693ff04b873
