@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22124
-- when: 2024-11-20T23:02:09Z
+- commit_index: 22125
+- when: 2024-11-21T00:45:17Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service (#5124)
-- checksum: ca5b1373fbc25d307a29322e4af7ce484dae3c7dfa414c8fb2ab28b53e456947
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: 1780e72aefa58418a3bce0eaad6556455870e895ac6a9de45be6541f6efecbc1
