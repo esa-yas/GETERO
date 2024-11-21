@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22128
-- when: 2024-11-21T07:36:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22129
+- when: 2024-11-21T07:39:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder
-- checksum: dab32aba1c8b7f12b965b6c803a9b32dfc32023e0e4bfb9e2dd8c2b12c89f0bc
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping for multi-tenant path
+- checksum: fe8da133dd2cfa4bc11b71a3431f4161e450075e469db259578194c1bc7fc76f
