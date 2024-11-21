@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22159
-- when: 2024-11-21T20:24:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22160
+- when: 2024-11-21T23:18:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: 80b8a18b075e80406f36c1ad7825d26a7dec935e090b4c10b6e3647707b6a32f
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 8b1a0c2ef0e042128a8143db866f8371b5986fa8add95f75e7bd384ea00c106f
