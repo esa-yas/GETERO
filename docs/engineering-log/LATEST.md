@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22149
-- when: 2024-11-21T16:41:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22150
+- when: 2024-11-21T16:43:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow (#5149)
-- checksum: 9323332695d757e97e95d266a20a73e07e136753ade2af71db6dc6a5cf4f7596
+- kind: feat
+- message: feat: Add chroma vector service to compose stack
+- checksum: 0f891e6c3ca6be1b8134ba1bcca77bf160e4e064ed2e99d39720ff4242591f6e
