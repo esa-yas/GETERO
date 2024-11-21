@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22146
-- when: 2024-11-21T14:10:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22147
+- when: 2024-11-21T14:25:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: aaecaea7d02e49ee2aacdf74c0107edb3604f106750e3e37356dfbab90fa1686
+- kind: chore
+- message: Update CI to build AI docker image after incident review
+- checksum: a795ffd6065edfe9bdf0328996f535aa2e446f1852ca1c61414ca042316225ad
