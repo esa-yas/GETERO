@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22155
-- when: 2024-11-21T19:24:32Z
+- commit_index: 22156
+- when: 2024-11-21T19:25:29Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
-- checksum: ba33db57daae0cd1e8c7cb8a77589d3bea4bf12dde7f6bea1ddf245ece0ed118
+- kind: feat
+- message: Add learning analytics completion funnels behind feature flag
+- checksum: b83ac32bc1657ce47695c26d2d1a7d339e085b6b0e12d8ac7acb450aaabe00ad

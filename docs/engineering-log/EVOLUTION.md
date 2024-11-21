@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22155 / 37897
+Progress: 22156 / 37897
 
-- `2024-11-20T15:17:04Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations (#5116)
 - `2024-11-20T15:20:25Z` — **Marcus Webb**: Fix analytics timezone bucket edges
 - `2024-11-20T16:00:02Z` — **Grace Osei**: Add employee analytics retention metrics (#5118)
 - `2024-11-20T16:57:57Z` — **Marcus Webb**: Fix embedding batch size overflow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 22155 / 37897
 - `2024-11-21T18:23:02Z` — **Sofia Park**: feat: Add analytics dashboards and widgets schema after incident review
 - `2024-11-21T19:12:26Z` — **Diego Alvarez**: security: Isolate vector namespaces per organization with better error codes
 - `2024-11-21T19:24:32Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- `2024-11-21T19:25:29Z` — **Theo Martin**: Add learning analytics completion funnels behind feature flag
