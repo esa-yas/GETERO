@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22148
-- when: 2024-11-21T15:53:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22149
+- when: 2024-11-21T16:41:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: 217ea44371c54c32d43c2e6dcdce0b71065a39c8d94843cc3e1392423c1ca75d
+- kind: fix
+- message: fix: Fix embedding batch size overflow (#5149)
+- checksum: 9323332695d757e97e95d266a20a73e07e136753ade2af71db6dc6a5cf4f7596

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22148 / 37897
+Progress: 22149 / 37897
 
-- `2024-11-20T13:22:15Z` — **Riley Brooks**: Add runbook for RAG reindex operations
 - `2024-11-20T13:41:52Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim
 - `2024-11-20T14:08:08Z` — **Riley Brooks**: refactor: Refactor authentication service architecture behind feature flag
 - `2024-11-20T14:14:34Z` — **Marcus Webb**: test: Expand e2e coverage for AI assistant UI in API gateway
@@ -44,3 +43,4 @@ Progress: 22148 / 37897
 - `2024-11-21T14:10:55Z` — **Elena Rossi**: test: Add analytics aggregation integration tests
 - `2024-11-21T14:25:20Z` — **Theo Martin**: Update CI to build AI docker image after incident review
 - `2024-11-21T15:53:49Z` — **Priya Nair**: Tune Postgres work_mem for report queries
+- `2024-11-21T16:41:36Z` — **Elena Rossi**: fix: Fix embedding batch size overflow (#5149)
