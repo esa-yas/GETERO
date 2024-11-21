@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22144
-- when: 2024-11-21T12:23:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22145
+- when: 2024-11-21T13:16:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints behind feature flag
-- checksum: be51119eb1f94490aa9381267fcbbe40e0a83a3ed4c7fa8af51a2693ff04b873
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 2ed1c024eea3dc643a0954c3e70415a1178c5f39b30cae091c81f86abbb41b63
