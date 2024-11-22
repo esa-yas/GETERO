@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22168
-- when: 2024-11-22T06:31:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22169
+- when: 2024-11-22T07:08:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release across packages
-- checksum: b05210761c9c7d7e1bbdebe7d7e82e90faf8db53fb6d07ec252d52db3cf8534e
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 4485779827a0f94f6755fa742507614f37815bd3b7656c8bcc75e603e288d08d
