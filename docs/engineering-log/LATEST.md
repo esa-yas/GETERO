@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22179
-- when: 2024-11-22T09:52:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22180
+- when: 2024-11-22T10:16:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: d1c5528303e729919814841989de108a00894bfe2226c9ec60316ab5a991d4fe
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: d75df94ead7b2e5b27e301c0934e11ada1013a3e868d1f55e58d74642a4f7a7e
