@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22184
-- when: 2024-11-22T14:21:34Z
+- commit_index: 22185
+- when: 2024-11-22T14:22:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Kubernetes deployment manifests (#5184)
-- checksum: 3447466913164d01288db4ad0c1b7099dc5d4c2ed8c732f9d602da87bbc6e02d
+- message: Add Redis cache layer for analytics snapshots behind feature flag
+- checksum: 824bc92604f5787799840347caafce27ec54a4cdeac98106dc956a595c427dcd
