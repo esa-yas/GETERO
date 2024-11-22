@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22183
-- when: 2024-11-22T13:33:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22184
+- when: 2024-11-22T14:21:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback in API gateway
-- checksum: 3b80d49d36463b4d29a0a1f2dd73f8e07ba186094d1631f1aafa9855ade96b44
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests (#5184)
+- checksum: 3447466913164d01288db4ad0c1b7099dc5d4c2ed8c732f9d602da87bbc6e02d
