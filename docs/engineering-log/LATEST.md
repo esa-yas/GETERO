@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22164
-- when: 2024-11-22T04:14:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22165
+- when: 2024-11-22T05:26:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine across packages
-- checksum: 9d13c15364c4ba2b4b12995511eef7001eef2a0609be93d71df04ab73c4a5a1d
+- kind: refactor
+- message: Simplify vector metadata schema mapping with better error codes
+- checksum: 323acd2f64a2bc7035a11605fe88d03d09b700500f2892692e1d842f1d85fc48
