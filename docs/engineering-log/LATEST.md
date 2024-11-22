@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22169
-- when: 2024-11-22T07:08:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22170
+- when: 2024-11-22T07:33:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: 4485779827a0f94f6755fa742507614f37815bd3b7656c8bcc75e603e288d08d
+- message: refactor: Simplify vector metadata schema mapping for multi-tenant path
+- checksum: 32ee5951f5e5480ba869e19821f6a0fb5832a27ba4d2265d54b3bddc0d8a2e8e
