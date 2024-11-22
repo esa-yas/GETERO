@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22170
-- when: 2024-11-22T07:33:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22171
+- when: 2024-11-22T08:04:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping for multi-tenant path
-- checksum: 32ee5951f5e5480ba869e19821f6a0fb5832a27ba4d2265d54b3bddc0d8a2e8e
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: fae053510ff819f11f5ae9e197ce87f08f3d86f91f3ab3936238f45fae8f7d76
