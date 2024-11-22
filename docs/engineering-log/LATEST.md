@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22187
-- when: 2024-11-22T15:02:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22188
+- when: 2024-11-22T15:04:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition
-- checksum: c11b60329e67c46c1efeb924f3f9330dbde0ef1deb8358acb665c27696e36663
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers (#5188)
+- checksum: 5b7b667d96495ffa3825f3680f92652ddd8ceff332ee005e916ec8245a51c94f
