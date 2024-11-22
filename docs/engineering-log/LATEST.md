@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22182
-- when: 2024-11-22T11:34:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22183
+- when: 2024-11-22T13:33:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model after incident review
-- checksum: 7925e463847803bd6e47933215271633a79a3af47bb407fc4b308f38ee0a38a7
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 3b80d49d36463b4d29a0a1f2dd73f8e07ba186094d1631f1aafa9855ade96b44
