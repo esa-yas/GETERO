@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22178
-- when: 2024-11-22T09:34:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22179
+- when: 2024-11-22T09:52:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: c1e30f38138872c29a78483bc3ed91b12f41f33178fd2d6b580a13785306dba7
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: d1c5528303e729919814841989de108a00894bfe2226c9ec60316ab5a991d4fe
