@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22163
-- when: 2024-11-22T03:33:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22164
+- when: 2024-11-22T04:14:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls after incident review
-- checksum: 1264895e8664299779889664d682f3982d026f6453bd8b35bcdeb06cea015147
+- kind: feat
+- message: feat: Add LangGraph assistant state machine across packages
+- checksum: 9d13c15364c4ba2b4b12995511eef7001eef2a0609be93d71df04ab73c4a5a1d
