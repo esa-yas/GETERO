@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22165
-- when: 2024-11-22T05:26:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22166
+- when: 2024-11-22T06:06:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping with better error codes
-- checksum: 323acd2f64a2bc7035a11605fe88d03d09b700500f2892692e1d842f1d85fc48
+- kind: feat
+- message: feat: Add Prometheus metrics exposition (#5166)
+- checksum: 50574adc43b801085bc6762a4c80a13798a35e855272550cb4a9a2bf48ef386b
