@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22173
-- when: 2024-11-22T08:08:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22174
+- when: 2024-11-22T08:15:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 941a459efc3ecd0b3a5c5ae619851c395e767f74ba1ac6e7d75c1b806aca5f56
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: ab3fbfad0e63d5c6bdbd1eb298afbe9c9cb90fdf27dcc01f61c5ee2862e63b11
