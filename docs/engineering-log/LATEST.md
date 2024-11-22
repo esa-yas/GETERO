@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22196
-- when: 2024-11-22T21:32:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22197
+- when: 2024-11-22T22:59:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback in API gateway
-- checksum: b869b1ca4b0ec0d6becb64268ed53b84e1179fd9f7f649eb5bb00bc06f87e02e
+- kind: feat
+- message: feat: Add meeting summary generation workflow in API gateway
+- checksum: c4b2f7bccd2c8cb8db9b5a9733b16a5deefd88058f79210d6d5f8836c04e54eb
