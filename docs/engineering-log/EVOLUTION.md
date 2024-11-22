@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22166 / 37897
+Progress: 22167 / 37897
 
-- `2024-11-21T05:48:48Z` — **Amira Hassan**: fix: Fix RAG retriever empty corpus fallback with better error codes
 - `2024-11-21T07:36:12Z` — **Theo Martin**: feat: Add custom saved report builder
 - `2024-11-21T07:39:20Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping for multi-tenant path
 - `2024-11-21T07:48:45Z` — **Jonah Blake**: feat: Add Prometheus metrics exposition with better error codes
@@ -44,3 +43,4 @@ Progress: 22166 / 37897
 - `2024-11-22T04:14:09Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine across packages
 - `2024-11-22T05:26:40Z` — **Noah Okonkwo**: Simplify vector metadata schema mapping with better error codes
 - `2024-11-22T06:06:03Z` — **Ava Chen**: feat: Add Prometheus metrics exposition (#5166)
+- `2024-11-22T06:12:10Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs behind feature flag

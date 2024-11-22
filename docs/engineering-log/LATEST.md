@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22166
-- when: 2024-11-22T06:06:03Z
+- commit_index: 22167
+- when: 2024-11-22T06:12:10Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Prometheus metrics exposition (#5166)
-- checksum: 50574adc43b801085bc6762a4c80a13798a35e855272550cb4a9a2bf48ef386b
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: da972259351ab6ed2bb61c9168fd08844ac08687b16aa96da4c1797fda8f770e
