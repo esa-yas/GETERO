@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22162
-- when: 2024-11-22T00:00:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22163
+- when: 2024-11-22T03:33:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests
-- checksum: e4d4fd38073753e6af1f81c7a17cd36c5802d3c2c6657ec985518c3be3ccdb77
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls after incident review
+- checksum: 1264895e8664299779889664d682f3982d026f6453bd8b35bcdeb06cea015147
