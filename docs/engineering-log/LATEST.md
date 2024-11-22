@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22191
-- when: 2024-11-22T16:40:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22192
+- when: 2024-11-22T17:19:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation behind feature flag
-- checksum: 938a071b1fc3e40365fcfa12ae35e3c007851a344d00cb2a95fbbf570115701a
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 30e4be3443c87702181e3afef2e4abb22956a16e8473f5b30dd7c6bbf934557b
