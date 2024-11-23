@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22200
-- when: 2024-11-23T08:34:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22201
+- when: 2024-11-23T08:37:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add Redis cache layer for analytics snapshots with better error codes
-- checksum: 1a58c0965a3808944df85c160db24d25741718547114dd7d3f4be0a3a5afe8a3
+- message: Add analytics dashboards and widgets schema
+- checksum: 654789c1add738367df9737bea7e542593dc111eb73304c476deeb49760d7b48
