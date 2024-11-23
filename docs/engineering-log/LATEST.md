@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22205
-- when: 2024-11-23T11:13:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22206
+- when: 2024-11-23T13:29:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests after incident review
-- checksum: c02aa6b90b57e8ee02173737eb338de573e08fe58787552b91537954e703f6fd
+- kind: feat
+- message: Add distributed tracing hooks (#5206)
+- checksum: e2ea7641c02b18877e73b54ada4b3f5d2bcb322de1d9d000b54aa91540d1c238
