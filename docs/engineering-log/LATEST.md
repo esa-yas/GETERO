@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22199
-- when: 2024-11-23T08:31:56Z
+- commit_index: 22200
+- when: 2024-11-23T08:34:41Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add distributed tracing hooks across packages
-- checksum: e3f3b671ed6d2b97d71d6ab2c4f5df3e6a66e9926d3b276a60ffa5e0bdb04720
+- message: Add Redis cache layer for analytics snapshots with better error codes
+- checksum: 1a58c0965a3808944df85c160db24d25741718547114dd7d3f4be0a3a5afe8a3
