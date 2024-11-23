@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22208
-- when: 2024-11-23T17:24:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22209
+- when: 2024-11-23T18:30:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: 036343ae12f568d3764fcb1932b503eb171042b404da10983d94ec1f98815302
+- kind: docs
+- message: docs: Document Kubernetes capacity planning with better error codes
+- checksum: ec367f13abb56b3b2db61ce61450b01872724b55580d1a5a7de387740d7d0784
