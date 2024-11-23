@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22210
-- when: 2024-11-23T18:31:43Z
+- commit_index: 22211
+- when: 2024-11-23T19:51:27Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image for multi-tenant path
-- checksum: 23553bcf0951a1e4d0ab7ab2835c42a886166e9e1dc60506ae2ca1576c0c13e5
+- kind: feat
+- message: Add employee analytics retention metrics for multi-tenant path
+- checksum: c7bc3bbf01cf2edba3b24f09bcd1621745cdafa9eef9d58f45ee219ecc944157
