@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22202
-- when: 2024-11-23T09:26:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22203
+- when: 2024-11-23T10:01:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: refactor
-- message: Simplify vector metadata schema mapping with better error codes
-- checksum: 198f5c06547132bb90aaed4e34ef2793c9b0f6b6ab09ce70e5e33e5e31489518
+- message: Simplify vector metadata schema mapping
+- checksum: 4d8b72924f872bd3b91bc4a25504616cb849dde08851ca062485129e2f3e5cde
