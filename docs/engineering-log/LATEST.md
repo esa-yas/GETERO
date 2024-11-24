@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22225
-- when: 2024-11-24T18:17:24Z
+- commit_index: 22226
+- when: 2024-11-24T20:28:03Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints with better error codes
-- checksum: 5a5a8828b3c1a4bdc46771b4fc74237ff3aa0b31f04965726cb86752aa3565f4
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes behind feature flag
+- checksum: b1cb643e14b055d1d4047aa3eecebfb367290cd9b1a5bffa06d6f01cc4404ab2
