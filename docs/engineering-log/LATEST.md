@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22216
-- when: 2024-11-24T09:19:27Z
+- commit_index: 22217
+- when: 2024-11-24T09:45:54Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: e09b1b7cdfaf3c68a847c853119fc919dda0f5318f526f30d12bf71bfe00a33c
+- kind: fix
+- message: Fix workflow run stuck in running state for multi-tenant path
+- checksum: 07a1c2af30298f6ac8c80b7dc20920f05dcb4a03580d5c31f096f2454f354e05
