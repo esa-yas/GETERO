@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22215
-- when: 2024-11-24T08:24:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22216
+- when: 2024-11-24T09:19:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold in API gateway
-- checksum: fe966525901859099ad958b09df5765c6b38bf5cc62178ea5e0353203110f0e1
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: e09b1b7cdfaf3c68a847c853119fc919dda0f5318f526f30d12bf71bfe00a33c
