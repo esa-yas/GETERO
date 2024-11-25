@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22240
-- when: 2024-11-25T15:16:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22241
+- when: 2024-11-25T15:59:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations (#5240)
-- checksum: 3ac6fcab138efcf91b2e034e6c51e48aa426e1a87e1a005e9828a69665b77f4a
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: a4888cfacc38a1e9f3eed7fe742bdec6cfdb8d0243bf7596416975092a8dc017
