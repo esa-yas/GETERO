@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22248
-- when: 2024-11-25T21:03:57Z
+- commit_index: 22249
+- when: 2024-11-25T21:08:40Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim (#5248)
-- checksum: dee3c24a166a530d123d1bca51619dcc71e659068069fc37232e4faeee76fa16
+- kind: feat
+- message: feat: Add RAG document ingest pipeline after incident review
+- checksum: a418dcd5708654266dcf0421a699a97dad780ce4324033f4bafc3f1d74bcd145
