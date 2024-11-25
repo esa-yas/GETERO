@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22247
-- when: 2024-11-25T19:55:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22248
+- when: 2024-11-25T21:03:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: b55888bd843a93fbb6bd84c7c7fb76bfdcc3dc0b448173a2caf37682f85f1954
+- message: Fix AI JWT forwarding tenant claim (#5248)
+- checksum: dee3c24a166a530d123d1bca51619dcc71e659068069fc37232e4faeee76fa16
