@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22231
-- when: 2024-11-25T05:29:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22232
+- when: 2024-11-25T06:43:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: fb6af303a3ef524f881cecd84f1354ec18feb5be9cc8932eb3f8e9c1b7784b8d
+- kind: refactor
+- message: Refactor authentication service architecture in API gateway
+- checksum: a17d77c7291906c35c8c7ec4279965de35cae86344b21ede93f71acbe851373f
