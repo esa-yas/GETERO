@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22249 / 37897
+Progress: 22250 / 37897
 
-- `2024-11-23T18:31:43Z` — **Priya Nair**: chore: Update CI to build AI docker image for multi-tenant path
 - `2024-11-23T19:51:27Z` — **Priya Nair**: Add employee analytics retention metrics for multi-tenant path
 - `2024-11-24T01:02:36Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim with better error codes
 - `2024-11-24T02:58:17Z` — **Priya Nair**: perf: Parallelize analytics snapshot workers
@@ -44,3 +43,4 @@ Progress: 22249 / 37897
 - `2024-11-25T19:55:14Z` — **Grace Osei**: fix: Fix RAG retriever empty corpus fallback
 - `2024-11-25T21:03:57Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim (#5248)
 - `2024-11-25T21:08:40Z` — **Amira Hassan**: feat: Add RAG document ingest pipeline after incident review
+- `2024-11-25T23:10:29Z` — **Theo Martin**: Add learning analytics completion funnels (#5250)
