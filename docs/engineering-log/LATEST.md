@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22244
-- when: 2024-11-25T19:11:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22245
+- when: 2024-11-25T19:44:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization after incident review
-- checksum: 59effa670513f1d1a26fd553639b4ec4452df6472b54859be29b9073f6661e54
+- kind: test
+- message: test: Add analytics aggregation integration tests behind feature flag
+- checksum: 728a414be82169fe9fbb1a9ed3f8fcec43fad5790de51ea2f7919747d2a25dc8
