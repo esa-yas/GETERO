@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22229
-- when: 2024-11-25T04:13:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22230
+- when: 2024-11-25T04:37:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: b0e96576bf83179401683c38bc7ebaac1c50d602ea5441f17dc5261df89e0d1f
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: 9c213114785173cca981938a264d1da0294684ba591cfca2f5c1cf02d915399f
