@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22228
-- when: 2024-11-25T01:32:16Z
+- commit_index: 22229
+- when: 2024-11-25T04:13:35Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image behind feature flag
-- checksum: 4ef022a78a0eb4e062e287fb193aada0f5b1a32d4d502f584336e51fe8a2cc70
+- kind: security
+- message: Harden service-to-service mTLS documentation
+- checksum: b0e96576bf83179401683c38bc7ebaac1c50d602ea5441f17dc5261df89e0d1f
