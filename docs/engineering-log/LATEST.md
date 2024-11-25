@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22237
-- when: 2024-11-25T11:53:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22238
+- when: 2024-11-25T14:15:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state across packages
-- checksum: 928c095780b36e6cc9b503da28fa1fb2c17eb2299c507c8469602ecfef67defc
+- kind: chore
+- message: Align compose healthchecks across services in API gateway
+- checksum: 557528e04ac4a5afc406d2e1bb87c4296c5af23eb3be2dd7a9c175f8e69e6b2c
