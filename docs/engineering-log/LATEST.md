@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22278
-- when: 2024-11-26T18:58:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22279
+- when: 2024-11-26T19:45:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 5ecad782ab3da4251051dbc4ad435a4f5ae9e95dc2f69abf39413a19839e4c0a
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 0af64fd9c8a8050490f96a92a1e6d178436f45444e0ad7bb4d4f9118095ca06a
