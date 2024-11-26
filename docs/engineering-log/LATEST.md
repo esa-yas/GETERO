@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22283
-- when: 2024-11-26T20:39:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22284
+- when: 2024-11-26T22:49:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes with better error codes
-- checksum: dac7d18f989c5d885e07c8497244b4a6bda439f8f2aca5edde76464332b007ca
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#5284)
+- checksum: bc60d901921492e49b6841b31c4bcdb3381fe16faa6c585c39fd5f456c208ce5
