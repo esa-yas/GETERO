@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22280
-- when: 2024-11-26T19:54:39Z
+- commit_index: 22281
+- when: 2024-11-26T19:56:22Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning after incident review
-- checksum: c27bdb7ef9f2382a90339f82269d9284afb899fd702486531014e769f8150642
+- kind: feat
+- message: Add project analytics burndown endpoints with better error codes
+- checksum: ee2476428d34772323b18ab57e628594a153bff72e45248e0285bdefdf16b0c9
