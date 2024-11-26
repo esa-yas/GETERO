@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22265
-- when: 2024-11-26T12:22:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22266
+- when: 2024-11-26T12:35:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: cb67bd7c2d1bccda9a24b7ee121c6381e0d118c90fc56af6e46faac0c563accb
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: bf22493383e7625755c014aad6deb62da4cf4f9c9d195de11a32256ebdbd4fa9
