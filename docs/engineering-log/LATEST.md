@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22270
-- when: 2024-11-26T15:02:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22271
+- when: 2024-11-26T15:06:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline
-- checksum: 24ec1a4a9797346350b91696a0779616fc072e4196f8f4ec1104f2d8cd2069da
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: 693a297bbde0be7ee313dc8dd4582b913e3642cc1136f2c929e5564335bc1bb9
