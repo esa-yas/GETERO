@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22275
-- when: 2024-11-26T16:00:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22276
+- when: 2024-11-26T16:29:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: 4b2a366c632c49724d565d6f0a2c0043d116e26a0102ad2c32f5306be0723b98
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs after incident review
+- checksum: 8c917fa690f7d1f8af8be34b1e70f47224dc30a12917395a96364513d41b6d50
