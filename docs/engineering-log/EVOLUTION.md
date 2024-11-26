@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22251 / 37897
+Progress: 22252 / 37897
 
-- `2024-11-24T01:02:36Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim with better error codes
 - `2024-11-24T02:58:17Z` — **Priya Nair**: perf: Parallelize analytics snapshot workers
 - `2024-11-24T08:02:58Z` — **Noah Okonkwo**: Harden service-to-service mTLS documentation in API gateway
 - `2024-11-24T08:24:43Z` — **Noah Okonkwo**: Introduce AI microservice FastAPI scaffold in API gateway
@@ -44,3 +43,4 @@ Progress: 22251 / 37897
 - `2024-11-25T21:08:40Z` — **Amira Hassan**: feat: Add RAG document ingest pipeline after incident review
 - `2024-11-25T23:10:29Z` — **Theo Martin**: Add learning analytics completion funnels (#5250)
 - `2024-11-26T00:37:15Z` — **Riley Brooks**: security: Isolate vector namespaces per organization across packages
+- `2024-11-26T00:53:28Z` — **Leo Petrov**: feat: Add analytics dashboards and widgets schema (#5252)
