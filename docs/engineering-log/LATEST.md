@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22267
-- when: 2024-11-26T12:46:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22268
+- when: 2024-11-26T13:19:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow for multi-tenant path
-- checksum: 6d873b1597f9429f5bddf158350fda7aa11822e7fe559d7c7694c0ed5a41b1c3
+- kind: docs
+- message: Publish analytics metric catalog
+- checksum: ac3e98ff2f8f578203d5bb478259f06b22567979ca112745e88573ff560bb7ef
