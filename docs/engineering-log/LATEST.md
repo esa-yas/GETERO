@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22256
-- when: 2024-11-26T07:46:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22257
+- when: 2024-11-26T07:53:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model
-- checksum: b2bf1cabc8b4a08b03a4fdc0ce7906e0f62abda26a5924c4accadfa56011d56c
+- kind: docs
+- message: Document Kubernetes capacity planning across packages
+- checksum: 7565b214b839223a23b547e39f7cb09371c58381f2b9a927c243699c41d0f89c
