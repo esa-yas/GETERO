@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22284
-- when: 2024-11-26T22:49:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22285
+- when: 2024-11-27T05:12:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints (#5284)
-- checksum: bc60d901921492e49b6841b31c4bcdb3381fe16faa6c585c39fd5f456c208ce5
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks in API gateway
+- checksum: aa4ae1c3f1f41b21d3e0d10c7671df1ab257e1f04d195a87fecbb28c2e6d4837
