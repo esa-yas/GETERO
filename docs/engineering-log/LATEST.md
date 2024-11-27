@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22287
-- when: 2024-11-27T08:13:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22288
+- when: 2024-11-27T08:33:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint (#5287)
-- checksum: 3d3ed15e83345b6b6cdcc4b2d6c763aa034a7d6c39c28ac55146f51ff5fbd5d0
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel across packages
+- checksum: a7b6b689af98bb71d2ea76580c3cb70019a733211f4a1db26b9f284787288e03
