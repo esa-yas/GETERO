@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22300
-- when: 2024-11-27T16:08:12Z
+- commit_index: 22301
+- when: 2024-11-27T16:30:20Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org
-- checksum: e6d29e8d1e7ee7ac4cdfac91c31c0d35160b61011f79563408038366344ce9b6
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: dbf1d177759825f2d580aa0bad06a320129d350bb655d28fc174ca737c3c4b41
