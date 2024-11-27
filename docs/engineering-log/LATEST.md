@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22309
-- when: 2024-11-27T19:40:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22310
+- when: 2024-11-27T20:48:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: refactor
-- message: Simplify vector metadata schema mapping in API gateway
-- checksum: 3ec99a55160a11cbfd57826b5b81ff8e88e64e27ac064cf355b4e863b544878a
+- message: refactor: Extract AI client gateway from API modules across packages
+- checksum: aba9c921a6150ad0f53e1e1f23328773005621cc85f2b564d5c286f2422a2a1e
