@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22302
-- when: 2024-11-27T16:40:37Z
+- commit_index: 22303
+- when: 2024-11-27T16:45:47Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model for multi-tenant path
-- checksum: aed34f6cadf1cf10039ec2870804624b34ade8578a1130589bc3882ce3794bdd
+- kind: feat
+- message: feat: Add distributed tracing hooks for multi-tenant path
+- checksum: dc00474fe3fd7b5730dbfe19857ab12a0f37a17e6847d72564a2ec7b75a5df3e
