@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22306
-- when: 2024-11-27T18:23:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22307
+- when: 2024-11-27T18:50:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: 4d5f37a988330e8d2b6e04c7301cd114579e0bbb51d9a831cc39b640b659af80
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 8f4daaebaa1c2bf8285b4ac343f0982fe9a8a75499e6b497a7b3f8c8a1cd3949
