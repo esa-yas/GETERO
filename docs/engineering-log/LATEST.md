@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22298
-- when: 2024-11-27T15:07:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22299
+- when: 2024-11-27T15:12:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add meeting summary generation workflow
-- checksum: 96de68ba2d75733564c0be2999a71bcfac6e2d8061925a1d9202e358323091d8
+- message: feat: Add project analytics burndown endpoints
+- checksum: efe8d793419b77d48adeba80bd0aa195bb567d7666aa3b75e4a5e2705b0bb725
