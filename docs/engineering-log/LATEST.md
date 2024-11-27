@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22297
-- when: 2024-11-27T14:48:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22298
+- when: 2024-11-27T15:07:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 2704e5984d6d78bfd9d2098c8adba1523f327450502d1417357f087c3585186f
+- kind: feat
+- message: feat: Add meeting summary generation workflow
+- checksum: 96de68ba2d75733564c0be2999a71bcfac6e2d8061925a1d9202e358323091d8
