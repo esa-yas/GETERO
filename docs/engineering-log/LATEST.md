@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22303
-- when: 2024-11-27T16:45:47Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22304
+- when: 2024-11-27T17:20:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks for multi-tenant path
-- checksum: dc00474fe3fd7b5730dbfe19857ab12a0f37a17e6847d72564a2ec7b75a5df3e
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel across packages
+- checksum: a48c3807783f0cfec7a47a9ba1525ca298606720f95161542e999358520f1369
