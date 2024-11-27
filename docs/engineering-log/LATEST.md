@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22291
-- when: 2024-11-27T10:37:52Z
+- commit_index: 22292
+- when: 2024-11-27T11:48:23Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: d39fc40d3285ec06b140d5a1100e0fe151e0d2a575a228b502a961b4f3f33056
+- kind: security
+- message: Add allowlist for outbound AI tool calls across packages
+- checksum: a3c01508a0fc4de2d5079398cfec750671b88ad43bde95e839704b4bde8f4b31
