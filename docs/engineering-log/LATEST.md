@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22326
-- when: 2024-11-28T14:29:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22327
+- when: 2024-11-28T15:56:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow with better error codes
-- checksum: 174b9d4840858a5ba4ce979a95a6c4f9a1fbc73f693b27cf882c4919e62da0b3
+- kind: refactor
+- message: refactor: Refactor authentication service architecture across packages
+- checksum: a0eaedff80102baba25842bb482c742df7d33362ca5e20a590772aaae34762bc
