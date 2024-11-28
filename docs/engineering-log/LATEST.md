@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22321
-- when: 2024-11-28T12:28:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22322
+- when: 2024-11-28T13:07:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: cb6960a6cbc83011ec95c55c2b238cdb7de5371be0ac4a7764a21a09fb103a4e
+- kind: chore
+- message: chore: Bump Next.js to patched security release in API gateway
+- checksum: 5a3336c5cecfd7cc7364c94b138ee24393efd7aaac0b172c6fc6fdae1b681cf7
