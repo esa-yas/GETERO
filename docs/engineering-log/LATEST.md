@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22312
-- when: 2024-11-28T00:48:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22313
+- when: 2024-11-28T01:59:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons with better error codes
-- checksum: 7d8277f815aa408066832427111cf3ed0d6da792dddff5127d4e5f40cc1728f1
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes
+- checksum: c2a2ff4033eca1fed5719e027e1c91fcb3a47b3b6297108ae9b8db0b6432e615
