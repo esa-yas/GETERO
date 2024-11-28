@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22328
-- when: 2024-11-28T16:06:07Z
+- commit_index: 22329
+- when: 2024-11-28T16:36:40Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services across packages
-- checksum: 68bd6a1363ba7956fc5583bba636bd5f85e49b37dd72955283c92457ac0f7ca1
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: a600cc253f34ef1912fbf44ada12b05a0edca2a6eec2250d3aace8c2d72b611e
