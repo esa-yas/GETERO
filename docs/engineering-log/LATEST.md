@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22317
-- when: 2024-11-28T11:21:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22318
+- when: 2024-11-28T11:29:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim in API gateway
-- checksum: 9c29d839b241ecef5240036ca2a536d8ed23dc68eca3831e3292d535889ea335
+- kind: security
+- message: Add allowlist for outbound AI tool calls with better error codes
+- checksum: 6484a3f2db3cc171c3388d0cac1c7d44868e6589424fe778b3ee2975819fc6f3
