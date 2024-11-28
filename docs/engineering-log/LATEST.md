@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22336
-- when: 2024-11-28T20:57:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22337
+- when: 2024-11-28T22:57:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests across packages
-- checksum: bb67138aaffc6f36bcfed6b6dd8cf90ad4bbc65956c381d8d50d4cac798647ea
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes (#5337)
+- checksum: 2281b2c6e1ac56cc8e93c4ecdb05e09e7671c1f0023228515c397278565cfca3
