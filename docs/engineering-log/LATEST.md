@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22335
-- when: 2024-11-28T20:47:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22336
+- when: 2024-11-28T20:57:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add load test fixtures for KPI endpoints across packages
-- checksum: f68fcd0f550e4241da93e933e34b8821c80e354ffa2951c2667e933de3b30d9d
+- message: Add workflow runner failure-path tests across packages
+- checksum: bb67138aaffc6f36bcfed6b6dd8cf90ad4bbc65956c381d8d50d4cac798647ea
