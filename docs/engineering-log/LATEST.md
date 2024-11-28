@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22329
-- when: 2024-11-28T16:36:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22330
+- when: 2024-11-28T17:13:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: a600cc253f34ef1912fbf44ada12b05a0edca2a6eec2250d3aace8c2d72b611e
+- kind: feat
+- message: Add meeting summary generation workflow (#5330)
+- checksum: 6fced6ef072da375ef75b2b50903d04c04ee0e3c79de9353a33617a9bffe4b58
