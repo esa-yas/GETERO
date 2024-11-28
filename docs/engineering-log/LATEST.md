@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22315
-- when: 2024-11-28T10:27:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22316
+- when: 2024-11-28T11:07:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: f4cee94c098c550a80b85a01efe1af856c0b68e5454bf6a09492030f1f3c5b94
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers behind feature flag
+- checksum: 4bfd0c44895dcf671a61a4d978fadedd35d1c44e0848ca871812cbc736fbf8f8
