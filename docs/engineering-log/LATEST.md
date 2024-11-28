@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22334
-- when: 2024-11-28T20:33:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22335
+- when: 2024-11-28T20:47:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization with better error codes
-- checksum: 25beb3348383d2c32217be3e8c0378abac36bc53b90a71f38ba61c1dc13e64ab
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints across packages
+- checksum: f68fcd0f550e4241da93e933e34b8821c80e354ffa2951c2667e933de3b30d9d
