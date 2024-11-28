@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22327
-- when: 2024-11-28T15:56:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22328
+- when: 2024-11-28T16:06:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture across packages
-- checksum: a0eaedff80102baba25842bb482c742df7d33362ca5e20a590772aaae34762bc
+- kind: chore
+- message: chore: Align compose healthchecks across services across packages
+- checksum: 68bd6a1363ba7956fc5583bba636bd5f85e49b37dd72955283c92457ac0f7ca1
