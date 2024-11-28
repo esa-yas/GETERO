@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22319 / 37897
+Progress: 22320 / 37897
 
-- `2024-11-26T19:54:39Z` — **Ava Chen**: Document Kubernetes capacity planning after incident review
 - `2024-11-26T19:56:22Z` — **Ava Chen**: Add project analytics burndown endpoints with better error codes
 - `2024-11-26T20:23:43Z` — **Kai Nakamura**: Introduce AI microservice FastAPI scaffold
 - `2024-11-26T20:39:06Z` — **Elena Rossi**: chore: Pin Python dependency hashes in lockfile notes with better error codes
@@ -44,3 +43,4 @@ Progress: 22319 / 37897
 - `2024-11-28T11:21:24Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim in API gateway
 - `2024-11-28T11:29:02Z` — **Priya Nair**: Add allowlist for outbound AI tool calls with better error codes
 - `2024-11-28T11:29:25Z` — **Leo Petrov**: Fix RAG retriever empty corpus fallback with better error codes
+- `2024-11-28T12:10:34Z` — **Kai Nakamura**: Fix AI JWT forwarding tenant claim

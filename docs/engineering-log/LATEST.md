@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22319
-- when: 2024-11-28T11:29:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22320
+- when: 2024-11-28T12:10:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: dd880b582ac2a0df8e71e73adaf8502175c1a8ddd3e18dbc83b09541f52642bb
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 36d9db2c63fac68a8f387d6712642d3810a39f7c17f35cf2a7915dee7f59a223
