@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22357 / 37897
+Progress: 22358 / 37897
 
-- `2024-11-28T11:29:02Z` — **Priya Nair**: Add allowlist for outbound AI tool calls with better error codes
 - `2024-11-28T11:29:25Z` — **Leo Petrov**: Fix RAG retriever empty corpus fallback with better error codes
 - `2024-11-28T12:10:34Z` — **Kai Nakamura**: Fix AI JWT forwarding tenant claim
 - `2024-11-28T12:28:22Z` — **Kai Nakamura**: feat: Add AI-generated executive report endpoint
@@ -44,3 +43,4 @@ Progress: 22357 / 37897
 - `2024-11-29T12:11:02Z` — **Riley Brooks**: Fix workflow run stuck in running state across packages
 - `2024-11-29T13:34:17Z` — **Jonah Blake**: feat: Add chroma vector service to compose stack for multi-tenant path
 - `2024-11-29T14:41:50Z` — **Theo Martin**: Update ADR for vector database choice behind feature flag
+- `2024-11-29T17:01:54Z` — **Theo Martin**: refactor: Modularize LangChain tool registrations
