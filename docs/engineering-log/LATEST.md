@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22337
-- when: 2024-11-28T22:57:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22338
+- when: 2024-11-29T00:02:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes (#5337)
-- checksum: 2281b2c6e1ac56cc8e93c4ecdb05e09e7671c1f0023228515c397278565cfca3
+- kind: feat
+- message: Add read-replica routing guidance in docs (#5338)
+- checksum: 19f8c088f6fcbc272174fe0da2c93b2b52fad8162088c42b7491e96f3bd764f7

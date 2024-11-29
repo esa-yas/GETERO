@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22337 / 37897
+Progress: 22338 / 37897
 
-- `2024-11-27T15:07:25Z` — **Amira Hassan**: feat: Add meeting summary generation workflow
 - `2024-11-27T15:12:32Z` — **Grace Osei**: feat: Add project analytics burndown endpoints
 - `2024-11-27T16:08:12Z` — **Leo Petrov**: Optimize vector similarity search filters by org
 - `2024-11-27T16:30:20Z` — **Leo Petrov**: fix: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 22337 / 37897
 - `2024-11-28T20:47:55Z` — **Grace Osei**: test: Add load test fixtures for KPI endpoints across packages
 - `2024-11-28T20:57:31Z` — **Theo Martin**: Add workflow runner failure-path tests across packages
 - `2024-11-28T22:57:39Z` — **Kai Nakamura**: Reduce AI cold-start with model warm pool notes (#5337)
+- `2024-11-29T00:02:15Z` — **Hannah Lind**: Add read-replica routing guidance in docs (#5338)
