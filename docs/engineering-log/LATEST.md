@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22341
-- when: 2024-11-29T01:38:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22342
+- when: 2024-11-29T02:27:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests (#5341)
-- checksum: 152ddbf2cf4e4401532a67f433d2d3d52d202e7c54a828efa42c413281172709
+- kind: refactor
+- message: Split analytics compute from presentation APIs behind feature flag
+- checksum: bc0387ea5b2078546e82863ba8fc3d71e92298e6a8cda9e8b7da7f92f655b7c8

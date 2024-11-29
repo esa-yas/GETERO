@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22341 / 37897
+Progress: 22342 / 37897
 
-- `2024-11-27T16:40:37Z` — **Kai Nakamura**: Document AI microservice threat model for multi-tenant path
 - `2024-11-27T16:45:47Z` — **Kai Nakamura**: feat: Add distributed tracing hooks for multi-tenant path
 - `2024-11-27T17:20:26Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel across packages
 - `2024-11-27T18:19:25Z` — **Elena Rossi**: Extract AI client gateway from API modules
@@ -44,3 +43,4 @@ Progress: 22341 / 37897
 - `2024-11-29T00:44:15Z` — **Jonah Blake**: refactor: Modularize LangChain tool registrations
 - `2024-11-29T01:34:16Z` — **Jonah Blake**: Add custom saved report builder (#5340)
 - `2024-11-29T01:38:52Z` — **Leo Petrov**: test: Add AI health and rag unit tests (#5341)
+- `2024-11-29T02:27:42Z` — **Theo Martin**: Split analytics compute from presentation APIs behind feature flag
