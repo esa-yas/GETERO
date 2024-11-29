@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22350
-- when: 2024-11-29T08:45:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22351
+- when: 2024-11-29T09:29:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline behind feature flag
-- checksum: 1f5d204a1eacccfc6aeda77e251e716c259da0a5a8afc4bf1d607bf3d9aa6cf7
+- kind: docs
+- message: Add runbook for RAG reindex operations across packages
+- checksum: a13f4143692d4e2f045e741db95ea0f6199e690e40834bec6cc13664295fbba4
