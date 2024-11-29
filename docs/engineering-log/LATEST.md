@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22354
-- when: 2024-11-29T11:00:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22355
+- when: 2024-11-29T12:11:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: e6822553d6f7b0cbdfb57f7e7e8ee2aee779a5f72199219eff2cd07e6f4b6c6d
+- kind: fix
+- message: Fix workflow run stuck in running state across packages
+- checksum: aa6902da9ae20da202239a0d6c38d9b5284af714621f6f9a856acb738ac2a770
