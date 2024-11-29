@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22356
-- when: 2024-11-29T13:34:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22357
+- when: 2024-11-29T14:41:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack for multi-tenant path
-- checksum: a7aea041b20834790aa7227025c262291e039a9e3a32a380d75e3c99c431a679
+- kind: docs
+- message: Update ADR for vector database choice behind feature flag
+- checksum: 14336dd295c4365b78365f04d0d9b0abacc0a0291929d637067ce6aa04b92c40
