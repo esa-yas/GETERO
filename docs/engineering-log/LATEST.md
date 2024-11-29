@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22348
-- when: 2024-11-29T07:58:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22349
+- when: 2024-11-29T08:17:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: c0b42bfd7dbadc1760c66f4d1aa7da7370938c4c0ba11f2a471fba6d81e3212c
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 80a8d343206b858f76d23d932d6b7322abdf2a6c806efaecd45203f5990c08a6
