@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22363
-- when: 2024-11-29T18:58:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22364
+- when: 2024-11-29T18:59:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog (#5363)
-- checksum: fb752ac251dfd4f6dc89538144e89cdb242c243ec56ef3ed62ba199524a448b8
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations
+- checksum: 42fc96b0de4cda102bb2a37101bd481b2a956cf8d663dbc30fef6d7b9aa2e60c
