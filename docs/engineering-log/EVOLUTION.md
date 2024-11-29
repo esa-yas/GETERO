@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22346 / 37897
+Progress: 22347 / 37897
 
-- `2024-11-27T18:50:22Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints
 - `2024-11-27T19:09:43Z` — **Hannah Lind**: test: Add workflow runner failure-path tests across packages
 - `2024-11-27T19:40:32Z` — **Sofia Park**: Simplify vector metadata schema mapping in API gateway
 - `2024-11-27T20:48:05Z` — **Priya Nair**: refactor: Extract AI client gateway from API modules across packages
@@ -44,3 +43,4 @@ Progress: 22346 / 37897
 - `2024-11-29T04:07:46Z` — **Kai Nakamura**: Simplify vector metadata schema mapping in API gateway
 - `2024-11-29T04:31:06Z` — **Priya Nair**: docs: Document Kubernetes capacity planning behind feature flag
 - `2024-11-29T07:01:00Z` — **Ava Chen**: feat: Add RAG document ingest pipeline in API gateway
+- `2024-11-29T07:03:04Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service (#5347)
