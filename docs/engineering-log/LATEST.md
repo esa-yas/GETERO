@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22359
-- when: 2024-11-29T17:15:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22360
+- when: 2024-11-29T18:09:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: 582d0370bd600a74e71212a1d3832cbb7f8b93ced5416fec789428731645dff6
+- kind: security
+- message: Harden service-to-service mTLS documentation with better error codes
+- checksum: af155f4ac4408fb0e49a5bd2851fd4cac82f30578a78bb9d33df2764d312ff59

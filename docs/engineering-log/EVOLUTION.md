@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22359 / 37897
+Progress: 22360 / 37897
 
-- `2024-11-28T12:10:34Z` — **Kai Nakamura**: Fix AI JWT forwarding tenant claim
 - `2024-11-28T12:28:22Z` — **Kai Nakamura**: feat: Add AI-generated executive report endpoint
 - `2024-11-28T13:07:26Z` — **Noah Okonkwo**: chore: Bump Next.js to patched security release in API gateway
 - `2024-11-28T13:20:10Z` — **Noah Okonkwo**: feat: Add revenue analytics aggregation jobs across packages
@@ -44,3 +43,4 @@ Progress: 22359 / 37897
 - `2024-11-29T14:41:50Z` — **Theo Martin**: Update ADR for vector database choice behind feature flag
 - `2024-11-29T17:01:54Z` — **Theo Martin**: refactor: Modularize LangChain tool registrations
 - `2024-11-29T17:15:18Z` — **Theo Martin**: Add runbook for RAG reindex operations
+- `2024-11-29T18:09:31Z` — **Leo Petrov**: Harden service-to-service mTLS documentation with better error codes
