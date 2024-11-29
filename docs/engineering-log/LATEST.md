@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22353
-- when: 2024-11-29T10:33:14Z
+- commit_index: 22354
+- when: 2024-11-29T11:00:31Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 1c77b01c01cec23fcd9aee25591c97b7e90dec696688d7f6c4c5c996284e5d0b
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: e6822553d6f7b0cbdfb57f7e7e8ee2aee779a5f72199219eff2cd07e6f4b6c6d

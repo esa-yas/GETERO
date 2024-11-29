@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22353 / 37897
+Progress: 22354 / 37897
 
-- `2024-11-28T07:43:40Z` — **Elena Rossi**: perf: Parallelize analytics snapshot workers for multi-tenant path
 - `2024-11-28T10:27:05Z` — **Theo Martin**: feat: Add RAG document ingest pipeline
 - `2024-11-28T11:07:32Z` — **Hannah Lind**: perf: Parallelize analytics snapshot workers behind feature flag
 - `2024-11-28T11:21:24Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim in API gateway
@@ -44,3 +43,4 @@ Progress: 22353 / 37897
 - `2024-11-29T09:29:57Z` — **Kai Nakamura**: Add runbook for RAG reindex operations across packages
 - `2024-11-29T10:31:46Z` — **Sofia Park**: Add runbook for RAG reindex operations across packages
 - `2024-11-29T10:33:14Z` — **Sofia Park**: refactor: Extract AI client gateway from API modules
+- `2024-11-29T11:00:31Z` — **Sofia Park**: docs: Update ADR for vector database choice
