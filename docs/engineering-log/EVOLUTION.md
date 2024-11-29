@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22344 / 37897
+Progress: 22345 / 37897
 
-- `2024-11-27T18:19:25Z` — **Elena Rossi**: Extract AI client gateway from API modules
 - `2024-11-27T18:23:29Z` — **Kai Nakamura**: chore: Pin Python dependency hashes in lockfile notes
 - `2024-11-27T18:50:22Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints
 - `2024-11-27T19:09:43Z` — **Hannah Lind**: test: Add workflow runner failure-path tests across packages
@@ -44,3 +43,4 @@ Progress: 22344 / 37897
 - `2024-11-29T02:27:42Z` — **Theo Martin**: Split analytics compute from presentation APIs behind feature flag
 - `2024-11-29T03:42:32Z` — **Jonah Blake**: test: Add AI health and rag unit tests
 - `2024-11-29T04:07:46Z` — **Kai Nakamura**: Simplify vector metadata schema mapping in API gateway
+- `2024-11-29T04:31:06Z` — **Priya Nair**: docs: Document Kubernetes capacity planning behind feature flag

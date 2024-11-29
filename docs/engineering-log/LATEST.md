@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22344
-- when: 2024-11-29T04:07:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22345
+- when: 2024-11-29T04:31:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping in API gateway
-- checksum: b96d10d3be545909ed232ece0170ab75eda326940d99cfd5d53027758b62108f
+- kind: docs
+- message: docs: Document Kubernetes capacity planning behind feature flag
+- checksum: c7afdb033afa3b88a22754f7687e0deb2c5cc1b11010f4aaf250a82c9eb216c3
