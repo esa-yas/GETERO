@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22345
-- when: 2024-11-29T04:31:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22346
+- when: 2024-11-29T07:01:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning behind feature flag
-- checksum: c7afdb033afa3b88a22754f7687e0deb2c5cc1b11010f4aaf250a82c9eb216c3
+- kind: feat
+- message: feat: Add RAG document ingest pipeline in API gateway
+- checksum: 041e254daf4857d842da3c425fffc91459c6cca1b9a261776a7bc31c4a554991
