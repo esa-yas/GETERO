@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22371
-- when: 2024-11-29T23:35:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22372
+- when: 2024-11-29T23:45:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: 1635f32d86688cbf2cdc061ac209d987be05e0acfd5aa74a9a67a1ff1e49213b
+- kind: chore
+- message: Align compose healthchecks across services with better error codes
+- checksum: 294b07cecad659209ef93d712850306051cf7eea75cbccaec4d5d03f2fc9e596
