@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22370
-- when: 2024-11-29T22:29:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22371
+- when: 2024-11-29T23:35:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services in API gateway
-- checksum: 239973f96da9fb4d1f6c25074a16d5f930349bda0bc79bb50714396d9b30f67c
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 1635f32d86688cbf2cdc061ac209d987be05e0acfd5aa74a9a67a1ff1e49213b
