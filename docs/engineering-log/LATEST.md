@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22366
-- when: 2024-11-29T20:03:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22367
+- when: 2024-11-29T20:04:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: e580f61225567b57792d7e939b4b1710752f4b4baf4a0b10a302a523ccf6ceb0
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: 6c09c1197627b9acf904402c8b1e1037988916715ea0047e05411c7c41fed044
