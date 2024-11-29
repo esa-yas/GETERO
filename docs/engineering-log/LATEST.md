@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22355
-- when: 2024-11-29T12:11:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22356
+- when: 2024-11-29T13:34:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state across packages
-- checksum: aa6902da9ae20da202239a0d6c38d9b5284af714621f6f9a856acb738ac2a770
+- kind: feat
+- message: feat: Add chroma vector service to compose stack for multi-tenant path
+- checksum: a7aea041b20834790aa7227025c262291e039a9e3a32a380d75e3c99c431a679
