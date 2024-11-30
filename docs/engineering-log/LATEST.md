@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22381
-- when: 2024-11-30T20:24:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22382
+- when: 2024-11-30T20:41:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 5835da3a94b041e02627cdbdacb98ce113648dcbcd7af47060eeb0ec29e52a57
+- kind: fix
+- message: Fix workflow run stuck in running state for multi-tenant path
+- checksum: ff33d01764f9022f3c970fc43f3b098258508eedfda10d84f7af569b60106b0c
