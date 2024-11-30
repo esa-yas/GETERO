@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22380
-- when: 2024-11-30T19:36:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22381
+- when: 2024-11-30T20:24:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations
-- checksum: e71db68fcd75560f99d9743ea9c05778b91808fffc9edf43c2edf7ccc86369ba
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 5835da3a94b041e02627cdbdacb98ce113648dcbcd7af47060eeb0ec29e52a57

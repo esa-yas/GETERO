@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22380 / 37897
+Progress: 22381 / 37897
 
-- `2024-11-29T01:38:52Z` — **Leo Petrov**: test: Add AI health and rag unit tests (#5341)
 - `2024-11-29T02:27:42Z` — **Theo Martin**: Split analytics compute from presentation APIs behind feature flag
 - `2024-11-29T03:42:32Z` — **Jonah Blake**: test: Add AI health and rag unit tests
 - `2024-11-29T04:07:46Z` — **Kai Nakamura**: Simplify vector metadata schema mapping in API gateway
@@ -44,3 +43,4 @@ Progress: 22380 / 37897
 - `2024-11-30T17:52:54Z` — **Priya Nair**: test: Expand e2e coverage for AI assistant UI (#5378)
 - `2024-11-30T18:18:31Z` — **Jonah Blake**: Split analytics compute from presentation APIs after incident review
 - `2024-11-30T19:36:12Z` — **Leo Petrov**: Modularize LangChain tool registrations
+- `2024-11-30T20:24:01Z` — **Elena Rossi**: feat: Add read-replica routing guidance in docs
