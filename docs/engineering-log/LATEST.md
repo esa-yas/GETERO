@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22379
-- when: 2024-11-30T18:18:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22380
+- when: 2024-11-30T19:36:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: refactor
-- message: Split analytics compute from presentation APIs after incident review
-- checksum: d029f17256d8d25ef5038468655a3b4a65104033f20bc05b449d2e401081ade7
+- message: Modularize LangChain tool registrations
+- checksum: e71db68fcd75560f99d9743ea9c05778b91808fffc9edf43c2edf7ccc86369ba
