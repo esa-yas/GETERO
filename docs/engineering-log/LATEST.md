@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22375
-- when: 2024-11-30T12:40:28Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22376
+- when: 2024-11-30T13:10:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 30be47f5068d86507e7f76fbdfb6d98092755dc3def787a9bb91c4ec5ac4115d
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: 870b40b5a173cfc5ab3f8a71b3a6219600653c366516afbcf9a56c6b746d199b
