@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22386
-- when: 2024-12-01T10:47:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22387
+- when: 2024-12-01T11:39:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation for multi-tenant path
-- checksum: 28fe0178bc79218ad37a26568f86eb711835f78823890d71012e0f1e326ff8f9
+- kind: feat
+- message: Add employee analytics retention metrics for multi-tenant path
+- checksum: 46d2b2eec070ddc9666bc7d05ed428987c8d040e9a61303893bdbcbb318e0174
