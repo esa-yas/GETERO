@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22387
-- when: 2024-12-01T11:39:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22388
+- when: 2024-12-01T11:44:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics for multi-tenant path
-- checksum: 46d2b2eec070ddc9666bc7d05ed428987c8d040e9a61303893bdbcbb318e0174
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges behind feature flag
+- checksum: 353d13b093c6684f2c9d01b13ff25351f2de330257d95e34abbf053428b3fba5
