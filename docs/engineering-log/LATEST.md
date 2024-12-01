@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22389
-- when: 2024-12-01T12:04:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22390
+- when: 2024-12-01T14:08:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: f006e5ebfbc07e476b8220ea10b54c04d1d7ca182646eb4e4ea379956aeb3322
+- kind: perf
+- message: Parallelize analytics snapshot workers
+- checksum: 46c08775a2a36c93bc952d7f011848c8622eebb91a0e8c5048cbb688986e347a
