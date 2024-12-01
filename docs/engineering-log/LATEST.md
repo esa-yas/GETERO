@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22388
-- when: 2024-12-01T11:44:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22389
+- when: 2024-12-01T12:04:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges behind feature flag
-- checksum: 353d13b093c6684f2c9d01b13ff25351f2de330257d95e34abbf053428b3fba5
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs
+- checksum: f006e5ebfbc07e476b8220ea10b54c04d1d7ca182646eb4e4ea379956aeb3322
