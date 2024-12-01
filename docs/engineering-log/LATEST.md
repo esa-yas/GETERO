@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22382
-- when: 2024-11-30T20:41:48Z
+- commit_index: 22383
+- when: 2024-12-01T06:52:28Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state for multi-tenant path
-- checksum: ff33d01764f9022f3c970fc43f3b098258508eedfda10d84f7af569b60106b0c
+- kind: feat
+- message: Add vector store abstraction for knowledge docs for multi-tenant path
+- checksum: 0a1d074b00e7514b0f4ec25d6f69e8863c73c74788de5ce3bb6e8f62cb275538
