@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22391
-- when: 2024-12-01T16:38:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22392
+- when: 2024-12-01T18:06:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning (#5391)
-- checksum: 6d3352a5b3604d059403ace59455091562607015a78c5d152b0ab5588cb03131
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: fc4b9fe185d6452b5342b9318540cbff912d38cd9ceba3fe97e4f6684ae1fb52

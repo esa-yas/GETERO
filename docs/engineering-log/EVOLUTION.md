@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22391 / 37897
+Progress: 22392 / 37897
 
-- `2024-11-29T10:31:46Z` — **Sofia Park**: Add runbook for RAG reindex operations across packages
 - `2024-11-29T10:33:14Z` — **Sofia Park**: refactor: Extract AI client gateway from API modules
 - `2024-11-29T11:00:31Z` — **Sofia Park**: docs: Update ADR for vector database choice
 - `2024-11-29T12:11:02Z` — **Riley Brooks**: Fix workflow run stuck in running state across packages
@@ -44,3 +43,4 @@ Progress: 22391 / 37897
 - `2024-12-01T12:04:29Z` — **Sofia Park**: feat: Add revenue analytics aggregation jobs
 - `2024-12-01T14:08:56Z` — **Marcus Webb**: Parallelize analytics snapshot workers
 - `2024-12-01T16:38:43Z` — **Marcus Webb**: docs: Document Kubernetes capacity planning (#5391)
+- `2024-12-01T18:06:44Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs
