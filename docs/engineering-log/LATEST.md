@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22390
-- when: 2024-12-01T14:08:56Z
+- commit_index: 22391
+- when: 2024-12-01T16:38:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 46c08775a2a36c93bc952d7f011848c8622eebb91a0e8c5048cbb688986e347a
+- kind: docs
+- message: docs: Document Kubernetes capacity planning (#5391)
+- checksum: 6d3352a5b3604d059403ace59455091562607015a78c5d152b0ab5588cb03131
