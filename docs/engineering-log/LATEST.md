@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22393
-- when: 2024-12-01T19:05:38Z
+- commit_index: 22394
+- when: 2024-12-01T20:26:55Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: fa85810da2ad72c5fb68af34518e6f8cd5803bb4917534f54f0e6cb67890dee0
+- kind: fix
+- message: Fix analytics timezone bucket edges in API gateway
+- checksum: b951e698b9f5b39ff761a2454252a5120184be5ba34ccc39198681298c33e2c4
