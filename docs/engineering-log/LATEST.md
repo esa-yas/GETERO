@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22398
-- when: 2024-12-02T08:11:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22399
+- when: 2024-12-02T08:38:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org in API gateway
-- checksum: 5d78737dce510245576e38664f284cf860e6dc4eed849707f0c937d5cc7eb7f1
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: 386798aa1c8d5f2dc366b214e9506c1501c1bf34b84cf9876d3d56b6998ce3b6
