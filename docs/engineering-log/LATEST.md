@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22402
-- when: 2024-12-02T09:33:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22403
+- when: 2024-12-02T09:37:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Extract AI client gateway from API modules across packages
-- checksum: 361505b722ff4e39ffeb103c4da9ac5f1c1395c156ba0db87fea2cdb65e21366
+- message: Simplify vector metadata schema mapping (#5403)
+- checksum: 7f6540815af7ba240583586c0b488307fc47ad86ddefc7bb0c211fbc3bc99c9e
