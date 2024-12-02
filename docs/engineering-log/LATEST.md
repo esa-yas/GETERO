@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22401
-- when: 2024-12-02T09:11:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22402
+- when: 2024-12-02T09:33:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons across packages
-- checksum: 6c433c949d35372dd3b429c6e28a0d85eed65dff3d9c7e4dc69e2ca5e9e371bd
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules across packages
+- checksum: 361505b722ff4e39ffeb103c4da9ac5f1c1395c156ba0db87fea2cdb65e21366

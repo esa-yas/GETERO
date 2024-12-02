@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22401 / 37897
+Progress: 22402 / 37897
 
-- `2024-11-29T18:33:52Z` — **Priya Nair**: fix: Fix embedding batch size overflow for multi-tenant path
 - `2024-11-29T18:58:57Z` — **Noah Okonkwo**: Publish analytics metric catalog (#5363)
 - `2024-11-29T18:59:48Z` — **Diego Alvarez**: refactor: Modularize LangChain tool registrations
 - `2024-11-29T19:27:29Z` — **Hannah Lind**: security: Harden service-to-service mTLS documentation behind feature flag
@@ -44,3 +43,4 @@ Progress: 22401 / 37897
 - `2024-12-02T08:38:13Z` — **Leo Petrov**: Split analytics compute from presentation APIs
 - `2024-12-02T08:53:55Z` — **Grace Osei**: feat: Add employee analytics retention metrics across packages
 - `2024-12-02T09:11:56Z` — **Grace Osei**: Add AI tutoring agent for LMS lessons across packages
+- `2024-12-02T09:33:16Z` — **Riley Brooks**: refactor: Extract AI client gateway from API modules across packages
