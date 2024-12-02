@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22405
-- when: 2024-12-02T10:23:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22406
+- when: 2024-12-02T10:26:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow with better error codes
-- checksum: 2fd2b343fd6c7c23369640c13496f30b4d35ebdfc1e8db15e931e5b453cf794d
+- kind: docs
+- message: docs: Document Kubernetes capacity planning
+- checksum: f01898633b89ddd1026d0aee6b2977cea713210655171a6c1968a8280da65b3b
