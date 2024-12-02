@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22400
-- when: 2024-12-02T08:53:55Z
+- commit_index: 22401
+- when: 2024-12-02T09:11:56Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add employee analytics retention metrics across packages
-- checksum: 9b2b254ff4d647add9abe4c35bb17e7f8d959fc6b13d5a1161f314f4efe167c2
+- message: Add AI tutoring agent for LMS lessons across packages
+- checksum: 6c433c949d35372dd3b429c6e28a0d85eed65dff3d9c7e4dc69e2ca5e9e371bd
