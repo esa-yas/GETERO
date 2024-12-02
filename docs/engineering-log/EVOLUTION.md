@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22420 / 37897
+Progress: 22421 / 37897
 
-- `2024-11-30T20:24:01Z` — **Elena Rossi**: feat: Add read-replica routing guidance in docs
 - `2024-11-30T20:41:48Z` — **Sofia Park**: Fix workflow run stuck in running state for multi-tenant path
 - `2024-12-01T06:52:28Z` — **Sofia Park**: Add vector store abstraction for knowledge docs for multi-tenant path
 - `2024-12-01T06:54:56Z` — **Sofia Park**: feat: Add RAG document ingest pipeline
@@ -44,3 +43,4 @@ Progress: 22420 / 37897
 - `2024-12-02T18:45:00Z` — **Noah Okonkwo**: Add runbook for RAG reindex operations across packages
 - `2024-12-02T19:11:45Z` — **Hannah Lind**: chore: Bump Next.js to patched security release for multi-tenant path
 - `2024-12-02T19:57:52Z` — **Amira Hassan**: feat: Add project analytics burndown endpoints after incident review
+- `2024-12-02T20:14:20Z` — **Diego Alvarez**: feat: Add project analytics burndown endpoints behind feature flag
