@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22419
-- when: 2024-12-02T19:11:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22420
+- when: 2024-12-02T19:57:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release for multi-tenant path
-- checksum: 4bda40500cf95632348478626b7451eb29e5d598f5bf55b7d691b381d14a6af3
+- kind: feat
+- message: feat: Add project analytics burndown endpoints after incident review
+- checksum: a673ae04db5aee1a7bf638a8159b0c115ea9e5d30f8767a13bfe6af4a1f11649
