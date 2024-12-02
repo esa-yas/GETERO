@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22394
-- when: 2024-12-01T20:26:55Z
+- commit_index: 22395
+- when: 2024-12-02T00:36:51Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges in API gateway
-- checksum: b951e698b9f5b39ff761a2454252a5120184be5ba34ccc39198681298c33e2c4
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: 1ee95935b873a09445a8f251f4837294ba699980ab0e5af9443ff952ee05bcba
