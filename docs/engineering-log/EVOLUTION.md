@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22412 / 37897
+Progress: 22413 / 37897
 
-- `2024-11-30T01:35:18Z` — **Theo Martin**: feat: Add natural language analytics query agent for multi-tenant path
 - `2024-11-30T09:17:42Z` — **Elena Rossi**: chore: Pin Python dependency hashes in lockfile notes across packages
 - `2024-11-30T12:40:28Z` — **Elena Rossi**: docs: Publish analytics metric catalog
 - `2024-11-30T13:10:40Z` — **Kai Nakamura**: Simplify vector metadata schema mapping
@@ -44,3 +43,4 @@ Progress: 22412 / 37897
 - `2024-12-02T11:44:05Z` — **Sofia Park**: Modularize LangChain tool registrations across packages
 - `2024-12-02T12:30:48Z` — **Leo Petrov**: refactor: Split analytics compute from presentation APIs for multi-tenant path
 - `2024-12-02T13:01:50Z` — **Marcus Webb**: feat: Add analytics dashboards and widgets schema (#5412)
+- `2024-12-02T13:06:23Z` — **Marcus Webb**: feat: Add project analytics burndown endpoints
