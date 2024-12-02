@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22407
-- when: 2024-12-02T10:33:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22408
+- when: 2024-12-02T10:50:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog with better error codes
-- checksum: e5b8eaa1f460c89007c28cddad7c1292166350943dbb5dff804c599093ea1f8a
+- kind: security
+- message: Redact PII from AI prompt logging across packages
+- checksum: 5dfb3e9d069770b1c19cb139f22c38759dc4b4b88ad76cd249f715e4d5468150
