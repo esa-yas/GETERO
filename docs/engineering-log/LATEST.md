@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22441
-- when: 2024-12-03T15:53:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22442
+- when: 2024-12-03T16:41:00Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state across packages
-- checksum: eb8b2406d37c38173b1f8b3684146a8e501af842cb5b0284a54cfbae687e47c3
+- kind: chore
+- message: chore: Align compose healthchecks across services with better error codes
+- checksum: f1558ec49b887bffbba43ce17a1aca4b14d5f4c6a9e763129b50f2633366696b
