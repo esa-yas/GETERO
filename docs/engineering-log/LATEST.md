@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22450
-- when: 2024-12-03T22:36:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22451
+- when: 2024-12-03T22:44:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests behind feature flag
-- checksum: 15c49f1d29812af92ee16bd2ebe4aba4ac666d3a2eae1532606293b03e432668
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback with better error codes
+- checksum: ec6085aa0246420f0bf2fdca8a9fce91c2585e4028dda4432c3568f43459d2bf
