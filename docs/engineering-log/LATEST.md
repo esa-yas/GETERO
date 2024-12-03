@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22440
-- when: 2024-12-03T15:07:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22441
+- when: 2024-12-03T15:53:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes with better error codes
-- checksum: ef9d8b85d807b1a3ed79ad2dc798bb00aef8e50a570002b6cf3e918521c243db
+- kind: fix
+- message: Fix workflow run stuck in running state across packages
+- checksum: eb8b2406d37c38173b1f8b3684146a8e501af842cb5b0284a54cfbae687e47c3
