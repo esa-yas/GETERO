@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22421
-- when: 2024-12-02T20:14:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22422
+- when: 2024-12-03T00:03:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints behind feature flag
-- checksum: 40cd0da38697c41ddf741c8202d160e8fe62c76c56c87392e2d5bc4c0c67c4e9
+- message: Add distributed tracing hooks
+- checksum: 84c482a7011e9330bbf01a89c5f2e5b27c2cf8558b9df586a62f73e2362f6d9a
