@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22435
-- when: 2024-12-03T12:13:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22436
+- when: 2024-12-03T12:28:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state across packages
-- checksum: c02cc5aa4aa43b09cd828c987d3a786632e6a557d7a29318a47fabd986aed0d4
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints with better error codes
+- checksum: 3cadee32c8df82e1ef2762fd73b14d92c9e2f9f00d5a68280b50d394ae482fd0
