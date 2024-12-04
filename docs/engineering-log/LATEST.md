@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22453
-- when: 2024-12-04T07:08:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22454
+- when: 2024-12-04T07:20:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow after incident review
-- checksum: 724c18c9ce1998336afc9cfdd0df48916c8a60005aaebd0948c384d405dac8a3
+- kind: refactor
+- message: Simplify vector metadata schema mapping across packages
+- checksum: 2c58b9d3314e0b73ec2805b7d7135a452b1d7ceeac35680f6615934e96f937aa
