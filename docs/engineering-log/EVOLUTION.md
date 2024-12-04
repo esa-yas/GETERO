@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22477 / 37897
+Progress: 22478 / 37897
 
-- `2024-12-03T14:39:09Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints
 - `2024-12-03T15:06:22Z` — **Hannah Lind**: Fix analytics timezone bucket edges
 - `2024-12-03T15:07:37Z` — **Marcus Webb**: Pin Python dependency hashes in lockfile notes with better error codes
 - `2024-12-03T15:53:16Z` — **Noah Okonkwo**: Fix workflow run stuck in running state across packages
@@ -44,3 +43,4 @@ Progress: 22477 / 37897
 - `2024-12-04T15:56:59Z` — **Kai Nakamura**: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2024-12-04T16:11:54Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping after incident review
 - `2024-12-04T17:22:40Z` — **Sofia Park**: feat: Add LangGraph assistant state machine after incident review
+- `2024-12-04T17:45:15Z` — **Sofia Park**: perf: Optimize vector similarity search filters by org for multi-tenant path

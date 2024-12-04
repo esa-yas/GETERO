@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22477
-- when: 2024-12-04T17:22:40Z
+- commit_index: 22478
+- when: 2024-12-04T17:45:15Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine after incident review
-- checksum: f7723a594041092721c8857b278626544da41b9f52ec463cef88c7a8847dbeff
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org for multi-tenant path
+- checksum: 3c6a85e7541236e77bd07ec26f067b7c082a99037fca82f9c8b9970f02796761
