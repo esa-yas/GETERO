@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22473
-- when: 2024-12-04T15:19:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22474
+- when: 2024-12-04T15:35:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix AI JWT forwarding tenant claim (#5473)
-- checksum: 0cfbd35d9bffa5826931206ba782de1d371f5bc76f3b92da11e7d48cfc5c9d27
+- message: fix: Fix workflow run stuck in running state
+- checksum: 3ec723e3a2fbc3f44bc62acc2677c0fed0a00254b5931340ed0fe3736357d557
