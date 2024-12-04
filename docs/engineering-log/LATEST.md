@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22463
-- when: 2024-12-04T10:25:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22464
+- when: 2024-12-04T11:28:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services across packages
-- checksum: 9ee19f2ec63f2406c512fea93cf6bd9cbb45b9d2337f70dfeb4cd6f578fddcd1
+- kind: perf
+- message: Tune Postgres work_mem for report queries for multi-tenant path
+- checksum: 1849e36af6449a95f2e8327025d9ccd36af7645189270f6363b1219ca8718f22
