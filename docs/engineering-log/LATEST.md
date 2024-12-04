@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22467
-- when: 2024-12-04T13:47:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22468
+- when: 2024-12-04T14:00:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add AI-generated executive report endpoint with better error codes
-- checksum: 3d3593eec56c96e39daa47a43e05d493aa6c151f3271f4a4807b6866695f4105
+- message: feat: Add meeting summary generation workflow in API gateway
+- checksum: 47f0e8450ffa97d821e0cea2c58c8de0f951428623367eaff716bf6ba9629190
