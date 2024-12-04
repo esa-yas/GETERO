@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22457
-- when: 2024-12-04T08:55:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22458
+- when: 2024-12-04T09:08:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add meeting summary generation workflow across packages
-- checksum: 79420ceb0cd7f384be8db814b5d6b0de335285653a8bca34b74e11ef06408d0a
+- message: Add company knowledge assistant chat API behind feature flag
+- checksum: 62c4cb438c742f76fcb873b8710266d067afaa66680b5d9d0abfbf031182757b
