@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22461
-- when: 2024-12-04T10:16:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22462
+- when: 2024-12-04T10:23:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: 306c873c2e2b774d4e39a92aad9c5f7556df25bb1185a3bf6b5ac809a424cbdd
+- kind: docs
+- message: Add runbook for RAG reindex operations for multi-tenant path
+- checksum: 96b39e0430327b06a7c84971541363f5cf36c211efcfea35a44d74324be8e1d7
