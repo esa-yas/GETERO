@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22454
-- when: 2024-12-04T07:20:59Z
+- commit_index: 22455
+- when: 2024-12-04T07:26:45Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping across packages
-- checksum: 2c58b9d3314e0b73ec2805b7d7135a452b1d7ceeac35680f6615934e96f937aa
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies across packages
+- checksum: 9fce67897b36fa47f7c10f8ab54794854a093ce8ccd7e2b1b9a80bee82bcbf5e
