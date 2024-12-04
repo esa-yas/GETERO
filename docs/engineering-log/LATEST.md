@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22476
-- when: 2024-12-04T16:11:54Z
+- commit_index: 22477
+- when: 2024-12-04T17:22:40Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping after incident review
-- checksum: df9ebba21b3fc9789257f857e95cbcfcfb5e90dc873729a6670bcd96af066ede
+- kind: feat
+- message: feat: Add LangGraph assistant state machine after incident review
+- checksum: f7723a594041092721c8857b278626544da41b9f52ec463cef88c7a8847dbeff
