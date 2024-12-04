@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22458
-- when: 2024-12-04T09:08:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22459
+- when: 2024-12-04T09:37:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API behind feature flag
-- checksum: 62c4cb438c742f76fcb873b8710266d067afaa66680b5d9d0abfbf031182757b
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#5459)
+- checksum: 1483f29441d436a5f459184516d728ad707fc7505e1dfdd7f8c7d987635e66e2
