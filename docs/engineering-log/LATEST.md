@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22479
-- when: 2024-12-04T18:35:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22480
+- when: 2024-12-04T19:16:06Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations with better error codes
-- checksum: ba78dee28b50c19fc8f299bbedd2ccbad8559e66a811936fb49ab3bc06b78d79
+- kind: feat
+- message: Add revenue analytics aggregation jobs in API gateway
+- checksum: b4030f9f8ebe33934221f410bc584e479148fe20c67a76e46e86bfa9321a6b79
