@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22465
-- when: 2024-12-04T12:33:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22466
+- when: 2024-12-04T13:31:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs after incident review
-- checksum: a78a2c62508b6d5c1e4dac4c0aa698a55020c19acace89c2cc0c0c213c44308d
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 5373acbfbeb774d1246c82a440d6d007faf4ac44effb3ca008f03c174c3f27ef
