@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22506
-- when: 2024-12-05T16:31:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22507
+- when: 2024-12-05T17:23:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder behind feature flag
-- checksum: 7936a8fb9ff25c5f9caf20c4c9bddfbb2a3c5003847940d93b1d36ae0fdbcf42
+- kind: chore
+- message: chore: Bump Next.js to patched security release (#5507)
+- checksum: 6d0d7044b29f40ecc2fb03e75511afe5833edc9180840280e864bcf8d2a92924
