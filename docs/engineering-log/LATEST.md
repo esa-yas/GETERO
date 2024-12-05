@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22511
-- when: 2024-12-05T18:38:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22512
+- when: 2024-12-05T19:22:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: b228f15a139d5b60d30ee7866a64a9ec41458c429dcf2e13873c7f117d9f0ab3
+- kind: security
+- message: Enforce SSO session policy scaffolding behind feature flag
+- checksum: 85cb3e3298a34693685e12531f915e8cbba8770c997304042677405a334b469c
