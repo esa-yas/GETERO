@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22483
-- when: 2024-12-05T01:19:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22484
+- when: 2024-12-05T01:25:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition
-- checksum: 20ffe90ba62d0c4941db998a8348b67e844a26e2e194604198f48daffba942c8
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: 217ce6f55259c7486e44e0d819c2daaa18876f11793ce73388eec57eb63ea164
