@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22482
-- when: 2024-12-05T00:47:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22483
+- when: 2024-12-05T01:19:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add read-replica routing guidance in docs across packages
-- checksum: fa1cb001d3254a82d0d3effd811a02e0c4ee42d09a3d25e760100913440afca3
+- message: Add Prometheus metrics exposition
+- checksum: 20ffe90ba62d0c4941db998a8348b67e844a26e2e194604198f48daffba942c8
