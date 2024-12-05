@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22500
-- when: 2024-12-05T12:03:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22501
+- when: 2024-12-05T13:39:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 7d2ff6ca7f83d9b9bfcf224899bc3ea7d5a73f11607f13502889b0e925764cf8
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim for multi-tenant path
+- checksum: fe128f4c45f800ecf166f1afebce0b70f1cebc69e6b92bb44c80f010e3d1b7bd
