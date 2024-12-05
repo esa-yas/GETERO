@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22505
-- when: 2024-12-05T16:25:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22506
+- when: 2024-12-05T16:31:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog across packages
-- checksum: f2058d183d682ae4bc8fafee08cfbdbb76fdc1b8f601d573eab84bbda8a865aa
+- kind: feat
+- message: Add custom saved report builder behind feature flag
+- checksum: 7936a8fb9ff25c5f9caf20c4c9bddfbb2a3c5003847940d93b1d36ae0fdbcf42
