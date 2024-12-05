@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22498
-- when: 2024-12-05T11:03:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22499
+- when: 2024-12-05T11:35:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging (#5498)
-- checksum: c23a0cb3d7e01e2b9030b66a779d843756e30fdc7d5800e64de15f65daf2b107
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 29998ce88a1a1b10f8bb4708b8d0e30dd7aa5988c499606876cebbbfe5680ead
