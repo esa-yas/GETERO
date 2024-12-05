@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22504
-- when: 2024-12-05T15:55:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22505
+- when: 2024-12-05T16:25:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state (#5504)
-- checksum: 6e4aa675555aa71c9d97ab2e045b1b771886281f6743e57cfe64e27837600035
+- kind: docs
+- message: Publish analytics metric catalog across packages
+- checksum: f2058d183d682ae4bc8fafee08cfbdbb76fdc1b8f601d573eab84bbda8a865aa
