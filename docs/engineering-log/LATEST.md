@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22499
-- when: 2024-12-05T11:35:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22500
+- when: 2024-12-05T12:03:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 29998ce88a1a1b10f8bb4708b8d0e30dd7aa5988c499606876cebbbfe5680ead
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 7d2ff6ca7f83d9b9bfcf224899bc3ea7d5a73f11607f13502889b0e925764cf8
