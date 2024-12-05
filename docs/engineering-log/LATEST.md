@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22507
-- when: 2024-12-05T17:23:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22508
+- when: 2024-12-05T17:25:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release (#5507)
-- checksum: 6d0d7044b29f40ecc2fb03e75511afe5833edc9180840280e864bcf8d2a92924
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: 61f58f0a719ababe0f205980288fc5727d79e229f9ad4594d01877857468e06a
