@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22517 / 37897
+Progress: 22518 / 37897
 
-- `2024-12-04T17:45:15Z` — **Sofia Park**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2024-12-04T18:35:37Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations with better error codes
 - `2024-12-04T19:16:06Z` — **Hannah Lind**: Add revenue analytics aggregation jobs in API gateway
 - `2024-12-04T23:42:46Z` — **Hannah Lind**: chore: Align compose healthchecks across services for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 22517 / 37897
 - `2024-12-05T20:17:16Z` — **Kai Nakamura**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2024-12-05T20:36:17Z` — **Hannah Lind**: Document Kubernetes capacity planning with better error codes
 - `2024-12-05T21:37:13Z` — **Sofia Park**: docs: Document Kubernetes capacity planning behind feature flag
+- `2024-12-05T23:05:32Z` — **Sofia Park**: Extract AI client gateway from API modules in API gateway

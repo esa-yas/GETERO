@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22517
-- when: 2024-12-05T21:37:13Z
+- commit_index: 22518
+- when: 2024-12-05T23:05:32Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning behind feature flag
-- checksum: c58ac16450f49b2ce5f44691562123f49ed4cc32ff00d170d703575f1273fcf8
+- kind: refactor
+- message: Extract AI client gateway from API modules in API gateway
+- checksum: 7c219c99b2b4795b357e2e510a216c8e4d665813e4a7c2a452f39f7bbf6fa63b
