@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22508
-- when: 2024-12-05T17:25:03Z
+- commit_index: 22509
+- when: 2024-12-05T17:31:43Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 61f58f0a719ababe0f205980288fc5727d79e229f9ad4594d01877857468e06a
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: c0572a44a8a74d25480bf345901b36f7a8be27e330e4e2b75f43e092c68591ea
