@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22515 / 37897
+Progress: 22516 / 37897
 
-- `2024-12-04T16:11:54Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping after incident review
 - `2024-12-04T17:22:40Z` — **Sofia Park**: feat: Add LangGraph assistant state machine after incident review
 - `2024-12-04T17:45:15Z` — **Sofia Park**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2024-12-04T18:35:37Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations with better error codes
@@ -44,3 +43,4 @@ Progress: 22515 / 37897
 - `2024-12-05T19:38:57Z` — **Diego Alvarez**: chore: Align compose healthchecks across services after incident review
 - `2024-12-05T19:45:27Z` — **Grace Osei**: Add chroma vector service to compose stack
 - `2024-12-05T20:17:16Z` — **Kai Nakamura**: Fix AI JWT forwarding tenant claim behind feature flag
+- `2024-12-05T20:36:17Z` — **Hannah Lind**: Document Kubernetes capacity planning with better error codes
