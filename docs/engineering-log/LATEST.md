@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22487
-- when: 2024-12-05T04:05:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22488
+- when: 2024-12-05T05:42:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks across packages
-- checksum: 0623f346e8d052f43b7f5323ab6a11f3f1ab816cdc1f308b9cf8033103eb54dd
+- kind: fix
+- message: Fix workflow run stuck in running state in API gateway
+- checksum: 341e1a16caa6359235c80e4b55a6a5333f521e39ca33dacee9f8df62994dd60a
