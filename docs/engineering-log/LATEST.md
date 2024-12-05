@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22497
-- when: 2024-12-05T08:50:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22498
+- when: 2024-12-05T11:03:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: b27a605580151e4860673a07e366bda786a4558d0e894d519bb866e0b0545d57
+- kind: security
+- message: Redact PII from AI prompt logging (#5498)
+- checksum: c23a0cb3d7e01e2b9030b66a779d843756e30fdc7d5800e64de15f65daf2b107
