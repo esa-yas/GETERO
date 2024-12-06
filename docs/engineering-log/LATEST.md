@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22518
-- when: 2024-12-05T23:05:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22519
+- when: 2024-12-06T01:10:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules in API gateway
-- checksum: 7c219c99b2b4795b357e2e510a216c8e4d665813e4a7c2a452f39f7bbf6fa63b
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: b93e004754e06f9494a3a8a2cc4c6a663651d3a3bbea01169436554c509a334d
