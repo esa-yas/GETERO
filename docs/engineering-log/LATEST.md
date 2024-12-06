@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22526
-- when: 2024-12-06T09:00:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22527
+- when: 2024-12-06T09:57:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add chroma vector service to compose stack behind feature flag
-- checksum: 1c4d59a070b4ff5a7aec821528bfec8d7603bb681a636d3b57febbb3676412d5
+- message: feat: Add vector store abstraction for knowledge docs (#5527)
+- checksum: 377d4a915a6793223edc89fe0fbea69206c6acfceae868fd006f110dcce8b27e
