@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22527
-- when: 2024-12-06T09:57:49Z
+- commit_index: 22528
+- when: 2024-12-06T10:52:13Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs (#5527)
-- checksum: 377d4a915a6793223edc89fe0fbea69206c6acfceae868fd006f110dcce8b27e
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: a56af197ffc318dabe5b14900856efa9904ad0179adccf9022230592df3023b5
