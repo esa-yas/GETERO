@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22520
-- when: 2024-12-06T01:51:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22521
+- when: 2024-12-06T02:52:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging for multi-tenant path
-- checksum: ea6434471eb2ddb60528a786b2b2082cd7d1972eb357ca4d6e0597a021543c3b
+- kind: chore
+- message: chore: Bump Next.js to patched security release across packages
+- checksum: 0b2ad8cf4b3e1d0277c383bfb8c03be191e7a1c675692320a4367dbe0106055b
