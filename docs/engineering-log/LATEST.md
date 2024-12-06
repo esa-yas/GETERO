@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22543
-- when: 2024-12-06T20:01:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22544
+- when: 2024-12-06T21:02:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs with better error codes
-- checksum: 5b96917644fff56edcfcf102449df755766e9f85d3a9db25a3e337a8b12074df
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 5928f338a87888a6240fa3624f90fe2dcad79d030c42280eeb0d6effff596f46
