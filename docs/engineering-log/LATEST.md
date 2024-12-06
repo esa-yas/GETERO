@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22528
-- when: 2024-12-06T10:52:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22529
+- when: 2024-12-06T12:43:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: a56af197ffc318dabe5b14900856efa9904ad0179adccf9022230592df3023b5
+- message: Fix Redis cache stampede on KPI endpoints (#5529)
+- checksum: ff12d973e33eef4b4d5ff787122f3582e01eb5c896f97118eb1c94d84ed63ff9
