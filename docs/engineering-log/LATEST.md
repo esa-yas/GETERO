@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22544
-- when: 2024-12-06T21:02:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22545
+- when: 2024-12-07T00:26:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 5928f338a87888a6240fa3624f90fe2dcad79d030c42280eeb0d6effff596f46
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints behind feature flag
+- checksum: d3a59797fdcf3310e10d3b58de7294c6ac6dcd518bbb427931eca94cc8d930f5
