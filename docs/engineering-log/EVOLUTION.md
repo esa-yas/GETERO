@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22551 / 37897
+Progress: 22552 / 37897
 
-- `2024-12-05T19:22:33Z` — **Diego Alvarez**: Enforce SSO session policy scaffolding behind feature flag
 - `2024-12-05T19:38:57Z` — **Diego Alvarez**: chore: Align compose healthchecks across services after incident review
 - `2024-12-05T19:45:27Z` — **Grace Osei**: Add chroma vector service to compose stack
 - `2024-12-05T20:17:16Z` — **Kai Nakamura**: Fix AI JWT forwarding tenant claim behind feature flag
@@ -44,3 +43,4 @@ Progress: 22551 / 37897
 - `2024-12-07T07:30:24Z` — **Theo Martin**: Add allowlist for outbound AI tool calls with better error codes
 - `2024-12-07T11:04:11Z` — **Elena Rossi**: test: Add analytics aggregation integration tests
 - `2024-12-07T14:39:25Z` — **Marcus Webb**: feat: Add automated workflow definition model
+- `2024-12-07T15:05:09Z` — **Grace Osei**: Add Kubernetes deployment manifests (#5552)
