@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22545
-- when: 2024-12-07T00:26:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22546
+- when: 2024-12-07T00:41:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints behind feature flag
-- checksum: d3a59797fdcf3310e10d3b58de7294c6ac6dcd518bbb427931eca94cc8d930f5
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: f4a1ccc95d1e964e8ac2e53ca1853f2c0feff57227dc779083f46d36880c0d41
