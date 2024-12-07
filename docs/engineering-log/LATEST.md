@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22547
-- when: 2024-12-07T01:34:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22548
+- when: 2024-12-07T04:41:01Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: 68ee81017da7c64816e07d9dbbe969618b3b48a8dce9133e54051d0978e7da3d
+- message: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: d847d69f3f787b0149919cebec867c5b8d8f39e2babbeacb2d7aff9714c895ec
