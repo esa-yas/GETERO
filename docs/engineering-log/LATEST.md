@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22549
-- when: 2024-12-07T07:30:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22550
+- when: 2024-12-07T11:04:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls with better error codes
-- checksum: db79430d780f91d4c56c79e329ed84c975aaf9ff71f5bb3e79270f8b00159c31
+- kind: test
+- message: test: Add analytics aggregation integration tests
+- checksum: 560440fed7410741ea3105983cba91df177e66ad362bdc4d1d42bc7083317e63
