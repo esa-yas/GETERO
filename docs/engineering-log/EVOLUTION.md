@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22548 / 37897
+Progress: 22549 / 37897
 
-- `2024-12-05T17:31:43Z` — **Noah Okonkwo**: fix: Fix Redis cache stampede on KPI endpoints after incident review
 - `2024-12-05T17:49:43Z` — **Theo Martin**: Update ADR for vector database choice after incident review
 - `2024-12-05T18:38:31Z` — **Sofia Park**: fix: Fix k8s probe path mismatch for AI service
 - `2024-12-05T19:22:33Z` — **Diego Alvarez**: Enforce SSO session policy scaffolding behind feature flag
@@ -44,3 +43,4 @@ Progress: 22548 / 37897
 - `2024-12-07T00:41:26Z` — **Leo Petrov**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2024-12-07T01:34:58Z` — **Noah Okonkwo**: Fix embedding batch size overflow in API gateway
 - `2024-12-07T04:41:01Z` — **Marcus Webb**: Fix Redis cache stampede on KPI endpoints in API gateway
+- `2024-12-07T07:30:24Z` — **Theo Martin**: Add allowlist for outbound AI tool calls with better error codes
