@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22559
-- when: 2024-12-08T08:52:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22560
+- when: 2024-12-08T12:14:14Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging across packages
-- checksum: 612270181cd60feae6d75c7cd36b385c3aceaa699a2ceb838f693e1288f50f0b
+- kind: refactor
+- message: Simplify vector metadata schema mapping behind feature flag
+- checksum: 70265b7e72b86dc31178c4faea4a39f4a59649ea118caaa05df579274ebd1487
