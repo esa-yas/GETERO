@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22581
-- when: 2024-12-09T17:24:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22582
+- when: 2024-12-09T19:15:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline
-- checksum: e031c9f7f7c51f9a7b9d89ac2e0d1e1d7407355e45c4aab573cb18fba9f42d47
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 9a12131c92af2cca198ed889c3c592b2d701fdd95217147984f6140cd384add0
