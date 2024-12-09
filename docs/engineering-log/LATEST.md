@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22579
-- when: 2024-12-09T15:26:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22580
+- when: 2024-12-09T16:12:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: 1c724464b048b865b1e96a4a6a2e8ce3f02f5ea25a4e4fb1e4224347143d77f5
+- kind: feat
+- message: feat: Add chroma vector service to compose stack
+- checksum: 30080ba94a92e3128ec2fed11d987601951efaa6dc7d4817311598aa5c200f50
