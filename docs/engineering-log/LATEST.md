@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22571
-- when: 2024-12-09T11:40:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22572
+- when: 2024-12-09T11:41:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service across packages
-- checksum: 5f231ed06bf292666c09039721e274ef87c2b9dabcd6e7fd1efa970819ed03aa
+- kind: feat
+- message: feat: Add company knowledge assistant chat API for multi-tenant path
+- checksum: 93643844be6703ef32ae989a49170308fe6a21e714b0e70b52b903f00fbf1f9a
