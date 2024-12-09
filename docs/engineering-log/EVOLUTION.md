@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22565 / 37897
+Progress: 22566 / 37897
 
-- `2024-12-06T09:00:51Z` — **Ava Chen**: feat: Add chroma vector service to compose stack behind feature flag
 - `2024-12-06T09:57:49Z` — **Grace Osei**: feat: Add vector store abstraction for knowledge docs (#5527)
 - `2024-12-06T10:52:13Z` — **Grace Osei**: fix: Fix embedding batch size overflow
 - `2024-12-06T12:43:26Z` — **Noah Okonkwo**: Fix Redis cache stampede on KPI endpoints (#5529)
@@ -44,3 +43,4 @@ Progress: 22565 / 37897
 - `2024-12-08T17:36:08Z` — **Theo Martin**: Add allowlist for outbound AI tool calls with better error codes
 - `2024-12-09T00:04:29Z` — **Jonah Blake**: security: Redact PII from AI prompt logging
 - `2024-12-09T07:10:37Z` — **Diego Alvarez**: feat: Add revenue analytics aggregation jobs behind feature flag
+- `2024-12-09T07:17:09Z` — **Riley Brooks**: Fix AI JWT forwarding tenant claim after incident review
