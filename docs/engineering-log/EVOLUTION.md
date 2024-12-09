@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22584 / 37897
+Progress: 22585 / 37897
 
-- `2024-12-07T00:26:33Z` — **Priya Nair**: test: Add load test fixtures for KPI endpoints behind feature flag
 - `2024-12-07T00:41:26Z` — **Leo Petrov**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2024-12-07T01:34:58Z` — **Noah Okonkwo**: Fix embedding batch size overflow in API gateway
 - `2024-12-07T04:41:01Z` — **Marcus Webb**: Fix Redis cache stampede on KPI endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 22584 / 37897
 - `2024-12-09T19:15:52Z` — **Marcus Webb**: refactor: Refactor authentication service architecture
 - `2024-12-09T19:22:11Z` — **Jonah Blake**: perf: Tune Postgres work_mem for report queries after incident review
 - `2024-12-09T19:43:46Z` — **Marcus Webb**: security: Enforce SSO session policy scaffolding in API gateway
+- `2024-12-09T19:44:34Z` — **Marcus Webb**: fix: Fix embedding batch size overflow

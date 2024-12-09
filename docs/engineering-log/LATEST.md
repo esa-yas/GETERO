@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22584
-- when: 2024-12-09T19:43:46Z
+- commit_index: 22585
+- when: 2024-12-09T19:44:34Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding in API gateway
-- checksum: f052eca73ee8fbdbaed2a25c309595f5b21870c8d3d0da0f5f0980274d6f4fbc
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: 6a179a5fa4dd90531034dc33a46729a098bab62a4b42a01c8d5339fff301786d
