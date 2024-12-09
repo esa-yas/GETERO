@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22580
-- when: 2024-12-09T16:12:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22581
+- when: 2024-12-09T17:24:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add chroma vector service to compose stack
-- checksum: 30080ba94a92e3128ec2fed11d987601951efaa6dc7d4817311598aa5c200f50
+- message: Add RAG document ingest pipeline
+- checksum: e031c9f7f7c51f9a7b9d89ac2e0d1e1d7407355e45c4aab573cb18fba9f42d47
