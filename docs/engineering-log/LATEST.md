@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22578
-- when: 2024-12-09T15:08:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22579
+- when: 2024-12-09T15:26:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: chore
-- message: Bump Next.js to patched security release with better error codes
-- checksum: b7c5bb45afc5a1c5efefc1e2666e2d63944c1edbccc4cb09d98923c54b7312d3
+- message: chore: Align compose healthchecks across services
+- checksum: 1c724464b048b865b1e96a4a6a2e8ce3f02f5ea25a4e4fb1e4224347143d77f5
