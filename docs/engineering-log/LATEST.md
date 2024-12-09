@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22582
-- when: 2024-12-09T19:15:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22583
+- when: 2024-12-09T19:22:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: 9a12131c92af2cca198ed889c3c592b2d701fdd95217147984f6140cd384add0
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries after incident review
+- checksum: 99a283cd74a0d8fd4e9be84bbd59fa58ae5281cba32887bfbfe3abea561f12ee
