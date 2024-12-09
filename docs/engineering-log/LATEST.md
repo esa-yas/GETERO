@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22567
-- when: 2024-12-09T08:27:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22568
+- when: 2024-12-09T08:50:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges for multi-tenant path
-- checksum: f5f9456784988e8a1a3bb2d5abb3cf81b7b6bd176900a55b0719521fa2bfff87
+- kind: feat
+- message: feat: Add LangGraph assistant state machine across packages
+- checksum: 3f4ba4ece07fb32a44ba426a161bdd57eb49233c66a2bad1a2a56bcef3e42d28
