@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22607 / 37897
+Progress: 22608 / 37897
 
-- `2024-12-09T08:50:27Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine across packages
 - `2024-12-09T08:59:02Z` — **Priya Nair**: refactor: Extract AI client gateway from API modules across packages
 - `2024-12-09T08:59:07Z` — **Theo Martin**: feat: Add RAG document ingest pipeline for multi-tenant path
 - `2024-12-09T11:40:18Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service across packages
@@ -44,3 +43,4 @@ Progress: 22607 / 37897
 - `2024-12-10T12:46:37Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning (#5605)
 - `2024-12-10T12:47:33Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests
 - `2024-12-10T13:44:46Z` — **Riley Brooks**: Fix AI JWT forwarding tenant claim in API gateway
+- `2024-12-10T13:59:01Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim
