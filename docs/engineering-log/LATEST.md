@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22594
-- when: 2024-12-10T05:52:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22595
+- when: 2024-12-10T07:16:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges across packages
-- checksum: eb9c38e44ff2e6fbebc67a578f813ccb1bb2fcd6a14e7ea2e10571d127e8fa48
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: b06d663dd794870872608aef3374a3c06b0f8c0b691e3886c3c61fe78b305e9b
