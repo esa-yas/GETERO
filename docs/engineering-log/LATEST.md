@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22587
-- when: 2024-12-10T00:05:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22588
+- when: 2024-12-10T00:15:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel with better error codes
-- checksum: fecdb5f79da5bd1c43a2fb33345cc7eaae511c3dd63a21a221d753c440cb62fe
+- kind: security
+- message: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: 40b4dddf7c2a8f68e7843168365b4acb0cb1efcd299364bb6a0af336995f031c
