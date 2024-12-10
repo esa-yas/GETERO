@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22588
-- when: 2024-12-10T00:15:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22589
+- when: 2024-12-10T01:04:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls behind feature flag
-- checksum: 40b4dddf7c2a8f68e7843168365b4acb0cb1efcd299364bb6a0af336995f031c
+- kind: feat
+- message: feat: Add LangGraph assistant state machine with better error codes
+- checksum: d161b7eb48204530d55d0e9c7c0d2ed5a5a9e2f06d15c5ebdd3c999cc6eac9bd
