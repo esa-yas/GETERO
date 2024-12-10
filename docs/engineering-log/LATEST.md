@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22586
-- when: 2024-12-09T21:31:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22587
+- when: 2024-12-10T00:05:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: a8853785f0b88cd34594c7ce6a1610625cfa5625bfa36138a64ba21a90ba4c4d
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: fecdb5f79da5bd1c43a2fb33345cc7eaae511c3dd63a21a221d753c440cb62fe
