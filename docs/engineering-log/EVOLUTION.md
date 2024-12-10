@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22605 / 37897
+Progress: 22606 / 37897
 
-- `2024-12-09T07:17:09Z` — **Riley Brooks**: Fix AI JWT forwarding tenant claim after incident review
 - `2024-12-09T08:27:56Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges for multi-tenant path
 - `2024-12-09T08:50:27Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine across packages
 - `2024-12-09T08:59:02Z` — **Priya Nair**: refactor: Extract AI client gateway from API modules across packages
@@ -44,3 +43,4 @@ Progress: 22605 / 37897
 - `2024-12-10T11:16:07Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs
 - `2024-12-10T11:25:24Z` — **Leo Petrov**: Update ADR for vector database choice
 - `2024-12-10T12:46:37Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning (#5605)
+- `2024-12-10T12:47:33Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests
