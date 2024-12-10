@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22596
-- when: 2024-12-10T07:44:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22597
+- when: 2024-12-10T07:54:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI in API gateway
-- checksum: 35fabff4589e315b054bfe277ecd6685a2b7e2d141747793534be69352ee3966
+- kind: docs
+- message: docs: Publish analytics metric catalog behind feature flag
+- checksum: eaebfbdf79b9f167cfd128026da2e54b970c55968e2586e6771583b05bce5091
