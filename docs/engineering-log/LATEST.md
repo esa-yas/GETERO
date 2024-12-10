@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22589
-- when: 2024-12-10T01:04:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22590
+- when: 2024-12-10T02:19:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine with better error codes
-- checksum: d161b7eb48204530d55d0e9c7c0d2ed5a5a9e2f06d15c5ebdd3c999cc6eac9bd
+- kind: chore
+- message: Update CI to build AI docker image after incident review
+- checksum: dd04ebb600345f1cb5f088e936ebcaee7a7d2d546d70d1c6bd42e19235d840cc
