@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22610 / 37897
+Progress: 22611 / 37897
 
-- `2024-12-09T11:40:18Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service across packages
 - `2024-12-09T11:41:47Z` — **Grace Osei**: feat: Add company knowledge assistant chat API for multi-tenant path
 - `2024-12-09T13:18:33Z` — **Leo Petrov**: Isolate vector namespaces per organization with better error codes
 - `2024-12-09T14:02:00Z` — **Sofia Park**: fix: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 22610 / 37897
 - `2024-12-10T13:59:01Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim
 - `2024-12-10T14:00:57Z` — **Marcus Webb**: Refactor authentication service architecture
 - `2024-12-10T14:43:25Z` — **Marcus Webb**: Add distributed tracing hooks with better error codes
+- `2024-12-10T16:07:42Z` — **Grace Osei**: Update ADR for vector database choice
