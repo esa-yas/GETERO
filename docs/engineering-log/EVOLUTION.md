@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22616 / 37897
+Progress: 22617 / 37897
 
-- `2024-12-09T14:45:02Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel across packages
 - `2024-12-09T15:08:40Z` — **Jonah Blake**: Bump Next.js to patched security release with better error codes
 - `2024-12-09T15:26:58Z` — **Grace Osei**: chore: Align compose healthchecks across services
 - `2024-12-09T16:12:35Z` — **Sofia Park**: feat: Add chroma vector service to compose stack
@@ -44,3 +43,4 @@ Progress: 22616 / 37897
 - `2024-12-10T18:07:36Z` — **Diego Alvarez**: Add analytics aggregation integration tests behind feature flag
 - `2024-12-10T18:16:35Z` — **Ava Chen**: fix: Fix Grafana dashboard JSON invalid panel with better error codes
 - `2024-12-10T19:08:24Z` — **Diego Alvarez**: Add AI health and rag unit tests after incident review
+- `2024-12-10T19:10:24Z` — **Leo Petrov**: docs: Update ADR for vector database choice (#5617)

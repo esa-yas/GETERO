@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22616
-- when: 2024-12-10T19:08:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22617
+- when: 2024-12-10T19:10:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests after incident review
-- checksum: 26d363fcf8fb9f44748f49e99bf5d433bd974558fc06bc35155b9cf5ccde67ac
+- kind: docs
+- message: docs: Update ADR for vector database choice (#5617)
+- checksum: ff6bad43d2bb57f364b183a7cf17cf99582c1951362f0e5b56e7f6cf04214501
