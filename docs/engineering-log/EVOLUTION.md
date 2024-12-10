@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22602 / 37897
+Progress: 22603 / 37897
 
-- `2024-12-08T17:36:08Z` — **Theo Martin**: Add allowlist for outbound AI tool calls with better error codes
 - `2024-12-09T00:04:29Z` — **Jonah Blake**: security: Redact PII from AI prompt logging
 - `2024-12-09T07:10:37Z` — **Diego Alvarez**: feat: Add revenue analytics aggregation jobs behind feature flag
 - `2024-12-09T07:17:09Z` — **Riley Brooks**: Fix AI JWT forwarding tenant claim after incident review
@@ -44,3 +43,4 @@ Progress: 22602 / 37897
 - `2024-12-10T09:21:12Z` — **Diego Alvarez**: test: Add AI health and rag unit tests for multi-tenant path
 - `2024-12-10T11:04:36Z` — **Amira Hassan**: Update ADR for vector database choice after incident review
 - `2024-12-10T11:08:34Z` — **Amira Hassan**: feat: Add analytics dashboards and widgets schema with better error codes
+- `2024-12-10T11:16:07Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs
