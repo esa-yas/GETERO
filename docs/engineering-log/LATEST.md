@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22604
-- when: 2024-12-10T11:25:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22605
+- when: 2024-12-10T12:46:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: docs
-- message: Update ADR for vector database choice
-- checksum: c8c49d7ac444c32604aa3c2261212d3924880d416f8803f50e50db13215a1016
+- message: docs: Document Kubernetes capacity planning (#5605)
+- checksum: 900c1a888e3ee9d6cccb64e7669720b55c29d6dfc567048a792a95e150c875a4
