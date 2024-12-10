@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22590
-- when: 2024-12-10T02:19:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22591
+- when: 2024-12-10T02:46:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image after incident review
-- checksum: dd04ebb600345f1cb5f088e936ebcaee7a7d2d546d70d1c6bd42e19235d840cc
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: d48e766104b36f53f9167724679863a48a3f66e16976d6389f0282adc8128e77
