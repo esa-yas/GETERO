@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22635
-- when: 2024-12-11T16:26:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22636
+- when: 2024-12-11T16:26:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 37f0120cbe3653b64de70678ccd5bfb738e0b6471b160e96e325416e088c8e49
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 50c98679e9097ebd75a20ec3c5879df4de1a4fa9022a78987bab4a6b929fb076
