@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22638
-- when: 2024-12-11T20:17:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22639
+- when: 2024-12-11T22:32:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder
-- checksum: 4b1e1358893e5d8cbd757cdd3910ab4eba6fa1deb706f04e78f8f2ac938ce99e
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service after incident review
+- checksum: 94610a5bf5a4328d4af974fcd1f5f23a6c94b6de97723687dd37a05f25eb2db7
