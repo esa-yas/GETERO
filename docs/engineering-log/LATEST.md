@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22620
-- when: 2024-12-11T05:42:45Z
+- commit_index: 22621
+- when: 2024-12-11T07:27:28Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add vector store abstraction for knowledge docs with better error codes
-- checksum: 6abd7ff45f4ef2f413fb27befacf00a1feddaa22ea588f28e6af2608391cc779
+- message: Add distributed tracing hooks (#5621)
+- checksum: b4d33cf1c0d0c3c7d83170341c3f2833226ba9d144d1209c2fab6983f0a6a431
