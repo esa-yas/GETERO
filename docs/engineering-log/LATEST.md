@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22628
-- when: 2024-12-11T14:39:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22629
+- when: 2024-12-11T14:39:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding after incident review
-- checksum: 7bac61aa1f9fe332b8b4e2729085985badf8895726396c634169f0299b1f55dc
+- kind: test
+- message: Add workflow runner failure-path tests for multi-tenant path
+- checksum: 7ddcde0614fad47afacf6c8297f8c0234443158053b6612e1b4cac824b5fae3f
