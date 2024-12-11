@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22624
-- when: 2024-12-11T11:19:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22625
+- when: 2024-12-11T11:20:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 2807f7e2c064473d9e63b89f823c56dc713c1d4c5cb10b5ff7c425e8a0557e17
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: 660ab085114bd681b0cb0cab428a37ddfcce806a2a8f91063987d1a7edb3a68c
