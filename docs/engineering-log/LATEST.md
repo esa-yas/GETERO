@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22634
-- when: 2024-12-11T16:15:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22635
+- when: 2024-12-11T16:26:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model with better error codes
-- checksum: d0ce2fb723dc15b0739d4cb687ef14098ed037c098a5463db6c3d9d5037ac797
+- kind: refactor
+- message: Refactor authentication service architecture
+- checksum: 37f0120cbe3653b64de70678ccd5bfb738e0b6471b160e96e325416e088c8e49
