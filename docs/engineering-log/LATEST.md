@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22621
-- when: 2024-12-11T07:27:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22622
+- when: 2024-12-11T08:50:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks (#5621)
-- checksum: b4d33cf1c0d0c3c7d83170341c3f2833226ba9d144d1209c2fab6983f0a6a431
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: 910f0330595ff28f545fe924376b039ef75f83a34e9cd803cc6d17d5abbae191
