@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22626
-- when: 2024-12-11T11:58:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22627
+- when: 2024-12-11T13:49:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add meeting summary generation workflow
-- checksum: f60fe81353b89fd152aefc453b88cf834861357cba3e5020dcef9c27180ed8c9
+- message: Add AI tutoring agent for LMS lessons after incident review
+- checksum: dd9d65b2b94ad223615b4b1f0243f3f518249a5b47e6d2033047db3bc47b19ca
