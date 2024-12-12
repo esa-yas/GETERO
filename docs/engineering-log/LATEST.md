@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22640
-- when: 2024-12-11T22:53:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22641
+- when: 2024-12-12T10:52:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: 5c0c1b0cbc52e6d9b6190c1a8d49eb82f8c73413c02191ccf77fd6664c931d36
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim behind feature flag
+- checksum: cdbf76bf76c39e691a2584aa0bc5952450a51d705b84c3cd496508310281b9a2
