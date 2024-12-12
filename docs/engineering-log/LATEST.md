@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22649
-- when: 2024-12-12T15:08:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22650
+- when: 2024-12-12T15:31:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: 087e558c9f56932fbbcf2dc6f15f99de4737cc69d58e60d95a8dcaa3bff40c7b
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: 416f26e74d74a534f9047f86218cd9aa60f08d79d517b5f93773ae72c27b8200
