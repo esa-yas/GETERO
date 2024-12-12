@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22645
-- when: 2024-12-12T13:20:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22646
+- when: 2024-12-12T14:15:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs behind feature flag
-- checksum: 2cc30170b93a2cbac4a41552bc6429b13e04d61364de0fefc3de3a2db6109bef
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: f53000518394a89e1b655c91137089d47cb7a29b4555fd44a8b58077342036f8
