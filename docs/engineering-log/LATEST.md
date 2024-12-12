@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22648
-- when: 2024-12-12T14:54:40Z
+- commit_index: 22649
+- when: 2024-12-12T15:08:42Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org for multi-tenant path
-- checksum: 7f576fa591c165516f470cf7e3fe2af44e03de1ccd28332c22c18f7f55a45b00
+- kind: feat
+- message: Add company knowledge assistant chat API
+- checksum: 087e558c9f56932fbbcf2dc6f15f99de4737cc69d58e60d95a8dcaa3bff40c7b
