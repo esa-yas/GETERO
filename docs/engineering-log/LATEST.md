@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22643
-- when: 2024-12-12T10:54:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22644
+- when: 2024-12-12T13:00:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service after incident review
-- checksum: e8be9be7c31cda44d1c141c8a1d2a72820d80303e4d563b43a167a7528a64cff
+- message: Fix analytics timezone bucket edges in API gateway
+- checksum: a8d4d6d226d1a6e38afd278885d19aef5a6c18e1ae080d6415dec2f2560897ab
