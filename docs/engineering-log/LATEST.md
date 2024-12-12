@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22659
-- when: 2024-12-12T17:56:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22660
+- when: 2024-12-12T17:57:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests after incident review
-- checksum: ce445e16d818f649cfc17832924acb1b7a27e8e7fe1ee6dfb8e8cdd59960ab68
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI with better error codes
+- checksum: 57ec9b8716f73d10bb72369ce039e39771ed17b3eade8dcb7afc9282b95cc121
