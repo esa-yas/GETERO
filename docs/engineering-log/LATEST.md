@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22664
-- when: 2024-12-12T20:24:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22665
+- when: 2024-12-12T20:48:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics behind feature flag
-- checksum: fcbcefbf463880b04e7c1e6bac2a88aaefbce0d32790101751f6f90ce36e5f26
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 081008e87b6aa0d4d48f4c8f6b869e497e327dd5775c13212f8592bda879b330
