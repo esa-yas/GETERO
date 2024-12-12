@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22654
-- when: 2024-12-12T16:57:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22655
+- when: 2024-12-12T17:01:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 63573a81b532c267c51fd4caf420ae84f96fda0f8622b1ede5423a0523742ebc
+- kind: docs
+- message: Publish analytics metric catalog in API gateway
+- checksum: b7484e922f736d0e4e4da3bfa044f8ebbb0aca7a9cb9bb5c3a5ce1b96812b665
