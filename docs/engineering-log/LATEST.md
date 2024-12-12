@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22658
-- when: 2024-12-12T17:26:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22659
+- when: 2024-12-12T17:56:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback for multi-tenant path
-- checksum: 7ecf481eeb8689986690987449bc1855d549abdc8ddcdb98e2aee6adc61d5105
+- kind: feat
+- message: Add Kubernetes deployment manifests after incident review
+- checksum: ce445e16d818f649cfc17832924acb1b7a27e8e7fe1ee6dfb8e8cdd59960ab68
