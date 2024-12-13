@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22686
-- when: 2024-12-13T11:47:23Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22687
+- when: 2024-12-13T12:31:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack
-- checksum: 552fbebb9a96629a9408556617cbd0e13a57afc1dcf11bda6fc45d0181246dea
+- kind: security
+- message: security: Enforce SSO session policy scaffolding after incident review
+- checksum: b5b7caff4e0e501a73957e019d9fb1348653452c8d050f0cd7e4a8b8092f608f
