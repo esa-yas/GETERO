@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22687
-- when: 2024-12-13T12:31:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22688
+- when: 2024-12-13T12:45:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding after incident review
-- checksum: b5b7caff4e0e501a73957e019d9fb1348653452c8d050f0cd7e4a8b8092f608f
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping across packages
+- checksum: 6d4e88ff23bd9a204420b2075aa204cd674cc3ebd1bc5b1bf116f103fe6fed69
