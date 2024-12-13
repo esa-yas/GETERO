@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22667
-- when: 2024-12-13T01:34:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22668
+- when: 2024-12-13T02:12:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations after incident review
-- checksum: e0920eae84d5741a8e6e4c58750cad6ab9f4c61b2710361f2685e33263b2f7d2
+- kind: feat
+- message: feat: Add LangGraph assistant state machine in API gateway
+- checksum: fd24aaa844ae8ab9c1b1e9e3bad5ce0e098b8f9a119e221f1f6d43493e1c7f4b
