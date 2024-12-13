@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22679
-- when: 2024-12-13T09:52:45Z
+- commit_index: 22680
+- when: 2024-12-13T10:10:33Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: 69cfa47a1ede1cb86ef9e2e73acde481e012d488d0b13e4e44f3851d91e40d25
+- message: feat: Add meeting summary generation workflow
+- checksum: eba56077b83ead7dbd9d5f4a0dccc25ac212d40b99ea60afcbd393ac8dbd257c
