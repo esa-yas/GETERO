@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22708
-- when: 2024-12-13T21:59:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22709
+- when: 2024-12-13T23:04:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels
-- checksum: 3f4941b70c582ce5cd7aecab2056ef89bc6aa4285d129a2791dccb81373c0dc9
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls with better error codes
+- checksum: 754f68b154c743efba4996c9f7af5538e6fb737c691651fe64da1567bd8072c6
