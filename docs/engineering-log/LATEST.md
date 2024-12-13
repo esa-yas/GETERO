@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22672
-- when: 2024-12-13T07:25:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22673
+- when: 2024-12-13T07:29:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 018532ab0c41bc076e1e411d7b764993224a37f46c559f19298f6b02f43022f3
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: 4dc69fb6dd3bd12a7326d131c2a69355b07094f33fab9bf4d71ad944a9427396
