@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22689
-- when: 2024-12-13T12:48:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22690
+- when: 2024-12-13T12:55:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs in API gateway
-- checksum: 2d9a90660688487b758823030aac27854b1af8c66391728c144c853feec800e0
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges in API gateway
+- checksum: 27b89fa5d8bbe4a62ad3d60aaf0c6904395b5fe662b8f017b9b7862de034dd4f
