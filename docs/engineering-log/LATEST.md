@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22703
-- when: 2024-12-13T18:16:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22704
+- when: 2024-12-13T18:55:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding across packages
-- checksum: e59d0f5fdc3e011018873771d82c40ac5a67b9fad8e8161d2c597ed3ac2b79ee
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback with better error codes
+- checksum: 93833befb2a52501fb5747e193194f34e30113eca7d920d081bb41e2d10376db
