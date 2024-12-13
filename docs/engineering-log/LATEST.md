@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22692
-- when: 2024-12-13T13:00:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22693
+- when: 2024-12-13T13:36:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
-- checksum: d5fbaca2182bb5578c189a2109b3527fec9faf1abb63307ef100174430329098
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: d2a4596b175ccbb43952854cdaaceb846e1df14b5bbbdc2760ee1bee373bf3f0
