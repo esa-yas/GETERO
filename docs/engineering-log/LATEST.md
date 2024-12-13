@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22675
-- when: 2024-12-13T09:21:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22676
+- when: 2024-12-13T09:22:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow (#5675)
-- checksum: 83f8903899b522f70ab4919510499cf6e96b41a92f6d18e21747fa95d9c5cd3a
+- kind: feat
+- message: feat: Add automated workflow definition model across packages
+- checksum: 6e3e8de3a210b9c1237dd5062cd0a429373fa7c2c68e025ba2765c70af98199c
