@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22685 / 37897
+Progress: 22686 / 37897
 
-- `2024-12-12T14:15:02Z` — **Diego Alvarez**: perf: Reduce AI cold-start with model warm pool notes after incident review
 - `2024-12-12T14:47:55Z` — **Leo Petrov**: Fix Grafana dashboard JSON invalid panel
 - `2024-12-12T14:54:40Z` — **Amira Hassan**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2024-12-12T15:08:42Z` — **Amira Hassan**: Add company knowledge assistant chat API
@@ -44,3 +43,4 @@ Progress: 22685 / 37897
 - `2024-12-13T11:18:30Z` — **Leo Petrov**: feat: Add vector store abstraction for knowledge docs
 - `2024-12-13T11:30:46Z` — **Jonah Blake**: test: Add workflow runner failure-path tests in API gateway
 - `2024-12-13T11:46:57Z` — **Jonah Blake**: test: Add analytics aggregation integration tests for multi-tenant path
+- `2024-12-13T11:47:23Z` — **Jonah Blake**: feat: Add chroma vector service to compose stack
