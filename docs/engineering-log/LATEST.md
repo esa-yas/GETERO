@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22699
-- when: 2024-12-13T15:24:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22700
+- when: 2024-12-13T15:46:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes (#5699)
-- checksum: 1f3e92ea7e0e332ab9b007949abc3f4ad5f7167c4aa55cca95819238b873204d
+- kind: feat
+- message: feat: Add RAG document ingest pipeline with better error codes
+- checksum: 43a7c63debe903db23dabd8b288356ba23fee203eee042c5b3d61a9d3c3c2021
