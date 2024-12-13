@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22707
-- when: 2024-12-13T20:28:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22708
+- when: 2024-12-13T21:59:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 05d3df1e9d0d7632357c777bf8c1678545bfaf53237b05b9f9a37d62131dc924
+- kind: feat
+- message: Add learning analytics completion funnels
+- checksum: 3f4941b70c582ce5cd7aecab2056ef89bc6aa4285d129a2791dccb81373c0dc9
