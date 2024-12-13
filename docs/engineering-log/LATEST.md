@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22674
-- when: 2024-12-13T08:01:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22675
+- when: 2024-12-13T09:21:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 5c3007fc2d6105df76e4b089240a5e1f05437f6282d5bb4fd1f6e87cb11264fd
+- kind: fix
+- message: fix: Fix embedding batch size overflow (#5675)
+- checksum: 83f8903899b522f70ab4919510499cf6e96b41a92f6d18e21747fa95d9c5cd3a
