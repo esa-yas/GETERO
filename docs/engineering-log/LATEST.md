@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22702
-- when: 2024-12-13T16:48:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22703
+- when: 2024-12-13T18:16:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests (#5702)
-- checksum: d737c8a92365ed282e39824bce5e9b1bc7a3c3086aa614e570487377f412a182
+- kind: security
+- message: Enforce SSO session policy scaffolding across packages
+- checksum: e59d0f5fdc3e011018873771d82c40ac5a67b9fad8e8161d2c597ed3ac2b79ee
