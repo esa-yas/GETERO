@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22701
-- when: 2024-12-13T16:45:27Z
+- commit_index: 22702
+- when: 2024-12-13T16:48:46Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder for multi-tenant path
-- checksum: beb680954026369994e809aa82695229704631035d1872e27c49df46b1d53d8a
+- kind: test
+- message: test: Add workflow runner failure-path tests (#5702)
+- checksum: d737c8a92365ed282e39824bce5e9b1bc7a3c3086aa614e570487377f412a182
