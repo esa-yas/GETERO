@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22706
-- when: 2024-12-13T20:17:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22707
+- when: 2024-12-13T20:28:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services after incident review
-- checksum: 3149759975d2825da886b66eef86934a9462e62f5a0be8d61f91186d71e9f658
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 05d3df1e9d0d7632357c777bf8c1678545bfaf53237b05b9f9a37d62131dc924
