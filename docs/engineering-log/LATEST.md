@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22690
-- when: 2024-12-13T12:55:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22691
+- when: 2024-12-13T12:56:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges in API gateway
-- checksum: 27b89fa5d8bbe4a62ad3d60aaf0c6904395b5fe662b8f017b9b7862de034dd4f
+- kind: feat
+- message: feat: Add distributed tracing hooks with better error codes
+- checksum: 37d5b056f953efe8df50336f8764c7831e8215b89d55112f9e7f5a3e79394d80
