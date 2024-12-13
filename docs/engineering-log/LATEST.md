@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22705
-- when: 2024-12-13T20:01:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22706
+- when: 2024-12-13T20:17:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks for multi-tenant path
-- checksum: 7f5772fca0259a439a894ca400f0bb61ea88bfacbb6cc092ffffc5673a0de3c6
+- kind: chore
+- message: chore: Align compose healthchecks across services after incident review
+- checksum: 3149759975d2825da886b66eef86934a9462e62f5a0be8d61f91186d71e9f658
