@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22666
-- when: 2024-12-12T21:43:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22667
+- when: 2024-12-13T01:34:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests (#5666)
-- checksum: c9fd9c873af7ce904d5673aa1bb785a0e1be2178a1b0a34960d1b94aad88fd45
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations after incident review
+- checksum: e0920eae84d5741a8e6e4c58750cad6ab9f4c61b2710361f2685e33263b2f7d2
