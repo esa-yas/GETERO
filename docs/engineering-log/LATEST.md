@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22710
-- when: 2024-12-14T02:08:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22711
+- when: 2024-12-14T02:42:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels across packages
-- checksum: 803d7de3a361eada02c41240a6de772c197a705ea8ce62939953451748b02b3b
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 2cab72496f7255fc3170921a4c11b04a93c72a1b46321db97194533dd5545e96
