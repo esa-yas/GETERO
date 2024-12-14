@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22721
-- when: 2024-12-14T13:51:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22722
+- when: 2024-12-14T16:40:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels
-- checksum: 44a971d26464edd760074b83b340ce6e8ff7f6ae1f168a4da6faa5683a701b05
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI with better error codes
+- checksum: 013b8c80ba9768595dab8ce5e779e32689d0e4d183dca3e1f589f115ef4ca6bb
