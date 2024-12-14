@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22711
-- when: 2024-12-14T02:42:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22712
+- when: 2024-12-14T05:56:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: 2cab72496f7255fc3170921a4c11b04a93c72a1b46321db97194533dd5545e96
+- kind: feat
+- message: feat: Add LangGraph assistant state machine for multi-tenant path
+- checksum: 8261bea5f203a2f4069262bc5f05c536c41b3884d401ee3df00b4cd3445f5229
