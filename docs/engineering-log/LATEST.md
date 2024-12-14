@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22716
-- when: 2024-12-14T08:21:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22717
+- when: 2024-12-14T09:31:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: 2da8e04029b8a07e66ca44cb6ec9c9a59565dbcd022376bdd1ccd3c9bee5da4c
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes across packages
+- checksum: dff0227a8609490c6a81ab850d2d02119e7f03c255cb64ddcf70712917eac001
