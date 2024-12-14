@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22719
-- when: 2024-12-14T11:48:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22720
+- when: 2024-12-14T13:14:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation behind feature flag
-- checksum: 72786ea26b4c1620b784c52166ff999633fd473ba3bb3129b1d94d44ed7812bb
+- kind: fix
+- message: Fix workflow run stuck in running state after incident review
+- checksum: 97253fa4b0f5d4e7cd608b882d4a8da902ebb967fa65dd9940b529b3ba6b715b
