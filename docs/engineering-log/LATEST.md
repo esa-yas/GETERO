@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22713
-- when: 2024-12-14T07:11:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22714
+- when: 2024-12-14T07:25:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: 3b80e3ad0e328922515d88d4d4267efd1bfec79ce06a6c41a772baf205a4c408
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 894c22d7f6d748283f6e878d5368b3f89d1f3318b39a737eeed6becb6a082213
