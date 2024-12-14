@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22712
-- when: 2024-12-14T05:56:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22713
+- when: 2024-12-14T07:11:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine for multi-tenant path
-- checksum: 8261bea5f203a2f4069262bc5f05c536c41b3884d401ee3df00b4cd3445f5229
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations
+- checksum: 3b80e3ad0e328922515d88d4d4267efd1bfec79ce06a6c41a772baf205a4c408
