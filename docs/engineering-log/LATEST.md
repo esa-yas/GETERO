@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22715
-- when: 2024-12-14T07:41:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22716
+- when: 2024-12-14T08:21:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services for multi-tenant path
-- checksum: 38df37ad98d65ad6e76ac1dea193c4d17b467c498b93fc40a91cfbb82a21508c
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 2da8e04029b8a07e66ca44cb6ec9c9a59565dbcd022376bdd1ccd3c9bee5da4c
