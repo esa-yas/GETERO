@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22724
-- when: 2024-12-14T18:08:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22725
+- when: 2024-12-14T21:25:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition in API gateway
-- checksum: 8e882db215ef2a1c53ad94eb0967e74eeacfab21e422a245cee3e9f05129df1e
+- kind: chore
+- message: Update CI to build AI docker image behind feature flag
+- checksum: 5a829562c0c34a553ae6e3f06cd5601ddacae092bb20df0b7b1b5a04f783f12b
