@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22723
-- when: 2024-12-14T17:41:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22724
+- when: 2024-12-14T18:08:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs with better error codes
-- checksum: 63838e182e21d0e5e64060edc1c65c955ad727b5176a02381944a8514b8ed17a
+- kind: feat
+- message: feat: Add Prometheus metrics exposition in API gateway
+- checksum: 8e882db215ef2a1c53ad94eb0967e74eeacfab21e422a245cee3e9f05129df1e

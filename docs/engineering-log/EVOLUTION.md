@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22723 / 37897
+Progress: 22724 / 37897
 
-- `2024-12-13T11:30:46Z` — **Jonah Blake**: test: Add workflow runner failure-path tests in API gateway
 - `2024-12-13T11:46:57Z` — **Jonah Blake**: test: Add analytics aggregation integration tests for multi-tenant path
 - `2024-12-13T11:47:23Z` — **Jonah Blake**: feat: Add chroma vector service to compose stack
 - `2024-12-13T12:31:28Z` — **Kai Nakamura**: security: Enforce SSO session policy scaffolding after incident review
@@ -44,3 +43,4 @@ Progress: 22723 / 37897
 - `2024-12-14T13:51:27Z` — **Hannah Lind**: Add learning analytics completion funnels
 - `2024-12-14T16:40:37Z` — **Marcus Webb**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2024-12-14T17:41:00Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs with better error codes
+- `2024-12-14T18:08:41Z` — **Kai Nakamura**: feat: Add Prometheus metrics exposition in API gateway
