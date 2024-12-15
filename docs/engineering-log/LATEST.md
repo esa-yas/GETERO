@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22728
-- when: 2024-12-15T08:49:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22729
+- when: 2024-12-15T09:00:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests behind feature flag
-- checksum: 29c26830503dd36f4a3ac09802843f7b4d6528db4e2712469ed96abc51cca23e
+- kind: feat
+- message: feat: Add Prometheus metrics exposition (#5729)
+- checksum: 8c64810036dee820eeb38290a1ec38a237ef55bcb25935dd3a64b492f941a969
