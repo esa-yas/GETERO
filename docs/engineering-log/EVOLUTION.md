@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22733 / 37897
+Progress: 22734 / 37897
 
-- `2024-12-13T14:42:31Z` — **Marcus Webb**: feat: Add employee analytics retention metrics
 - `2024-12-13T15:11:32Z` — **Jonah Blake**: feat: Add AI tutoring agent for LMS lessons behind feature flag
 - `2024-12-13T15:14:16Z` — **Sofia Park**: Fix Grafana dashboard JSON invalid panel
 - `2024-12-13T15:21:06Z` — **Marcus Webb**: chore: Update CI to build AI docker image across packages
@@ -44,3 +43,4 @@ Progress: 22733 / 37897
 - `2024-12-15T13:44:51Z` — **Jonah Blake**: docs: Add runbook for RAG reindex operations
 - `2024-12-15T13:49:58Z` — **Marcus Webb**: perf: Parallelize analytics snapshot workers with better error codes
 - `2024-12-15T16:26:38Z` — **Noah Okonkwo**: Add RAG document ingest pipeline for multi-tenant path
+- `2024-12-15T18:34:48Z` — **Hannah Lind**: Add read-replica routing guidance in docs in API gateway
