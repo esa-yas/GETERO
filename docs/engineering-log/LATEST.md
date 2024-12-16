@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22745
-- when: 2024-12-16T08:48:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22746
+- when: 2024-12-16T09:12:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release behind feature flag
-- checksum: f0e66a805236c970b75be52fd84aa2c99b5f1ea97d862a48fefb7a6f875c5749
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: f4cb4e353f39f56950afb9e952c42936553510fa5a43f2cb4467938d959b8c3a

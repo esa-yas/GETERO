@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22745 / 37897
+Progress: 22746 / 37897
 
-- `2024-12-13T20:17:47Z` — **Sofia Park**: chore: Align compose healthchecks across services after incident review
 - `2024-12-13T20:28:44Z` — **Grace Osei**: Fix workflow run stuck in running state
 - `2024-12-13T21:59:51Z` — **Diego Alvarez**: Add learning analytics completion funnels
 - `2024-12-13T23:04:07Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls with better error codes
@@ -44,3 +43,4 @@ Progress: 22745 / 37897
 - `2024-12-16T08:19:11Z` — **Kai Nakamura**: fix: Fix workflow run stuck in running state
 - `2024-12-16T08:46:12Z` — **Riley Brooks**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2024-12-16T08:48:59Z` — **Jonah Blake**: chore: Bump Next.js to patched security release behind feature flag
+- `2024-12-16T09:12:16Z` — **Sofia Park**: fix: Fix AI JWT forwarding tenant claim
