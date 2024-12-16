@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22741 / 37897
+Progress: 22742 / 37897
 
-- `2024-12-13T16:48:46Z` — **Marcus Webb**: test: Add workflow runner failure-path tests (#5702)
 - `2024-12-13T18:16:16Z` — **Diego Alvarez**: Enforce SSO session policy scaffolding across packages
 - `2024-12-13T18:55:52Z` — **Marcus Webb**: Fix RAG retriever empty corpus fallback with better error codes
 - `2024-12-13T20:01:03Z` — **Priya Nair**: feat: Add distributed tracing hooks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 22741 / 37897
 - `2024-12-16T06:26:03Z` — **Jonah Blake**: feat: Add RAG document ingest pipeline (#5739)
 - `2024-12-16T06:35:59Z` — **Grace Osei**: feat: Add Prometheus metrics exposition after incident review
 - `2024-12-16T07:29:38Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback
+- `2024-12-16T08:18:53Z` — **Jonah Blake**: Split analytics compute from presentation APIs with better error codes
