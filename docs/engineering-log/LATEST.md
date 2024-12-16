@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22750
-- when: 2024-12-16T10:35:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22751
+- when: 2024-12-16T10:50:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: 45e25aa14eea742cd566172ca2e1eebed3aad55ad11af8d94f93325cc12d5c3a
+- kind: refactor
+- message: Split analytics compute from presentation APIs after incident review
+- checksum: e706d79a439de069a4edd9dfdada3c1e5788e4877aef2c5d841b4a1359f1ea0c
