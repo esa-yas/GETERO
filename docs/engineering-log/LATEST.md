@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22735
-- when: 2024-12-16T02:11:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22736
+- when: 2024-12-16T03:19:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs with better error codes
-- checksum: 89a32978ab3814ab164682a5fe29a79e6043345c16af23141f43d74daa1d5593
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel (#5736)
+- checksum: 38202e9fbedd78a9efa9bad21ec9593145236e286260bb3a1ab2ae6959fc8e62
