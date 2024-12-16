@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22763
-- when: 2024-12-16T17:07:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22764
+- when: 2024-12-16T17:10:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: b9e5a7cf604e913ab19f5e16d0afe9073570dd8cb377d4bb535e462578297842
+- kind: feat
+- message: feat: Add RAG document ingest pipeline with better error codes
+- checksum: c17e8e4a3e5ef4185e97cb419f11306312c9061555b01ac4017d95359c70d89d
