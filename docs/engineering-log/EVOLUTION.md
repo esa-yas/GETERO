@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22749 / 37897
+Progress: 22750 / 37897
 
-- `2024-12-14T02:08:10Z` — **Elena Rossi**: feat: Add learning analytics completion funnels across packages
 - `2024-12-14T02:42:35Z` — **Kai Nakamura**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2024-12-14T05:56:25Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine for multi-tenant path
 - `2024-12-14T07:11:21Z` — **Elena Rossi**: refactor: Modularize LangChain tool registrations
@@ -44,3 +43,4 @@ Progress: 22749 / 37897
 - `2024-12-16T09:19:14Z` — **Sofia Park**: fix: Fix embedding batch size overflow after incident review
 - `2024-12-16T09:30:30Z` — **Jonah Blake**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2024-12-16T10:10:30Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack
+- `2024-12-16T10:35:34Z` — **Elena Rossi**: docs: Update ADR for vector database choice after incident review
