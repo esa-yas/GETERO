@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22762
-- when: 2024-12-16T16:40:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22763
+- when: 2024-12-16T17:07:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent after incident review
-- checksum: ee773b4cfb867b97f4248265b0bbf8f118336454ae4fefdf23e691fd7e34b006
+- kind: perf
+- message: Parallelize analytics snapshot workers
+- checksum: b9e5a7cf604e913ab19f5e16d0afe9073570dd8cb377d4bb535e462578297842
