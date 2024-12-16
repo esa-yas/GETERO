@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22765
-- when: 2024-12-16T17:45:21Z
+- commit_index: 22766
+- when: 2024-12-16T19:41:23Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services behind feature flag
-- checksum: eb7f977f26139cf4ebf02a3038a06bc1419dd1a8bc171fe4db5785c8a8b79bb2
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: 7390313e0688b7df610576369d17cb8674df147af32e5a91cad22906692a5e50
