@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22736
-- when: 2024-12-16T03:19:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22737
+- when: 2024-12-16T03:45:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel (#5736)
-- checksum: 38202e9fbedd78a9efa9bad21ec9593145236e286260bb3a1ab2ae6959fc8e62
+- kind: feat
+- message: Add RAG document ingest pipeline for multi-tenant path
+- checksum: ad93970e6e4ceb946af1fd6e01c8f6a63ccc0a031425f9050f17fefb49f23a30

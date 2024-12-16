@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22736 / 37897
+Progress: 22737 / 37897
 
-- `2024-12-13T15:21:06Z` — **Marcus Webb**: chore: Update CI to build AI docker image across packages
 - `2024-12-13T15:22:58Z` — **Hannah Lind**: feat: Add Redis cache layer for analytics snapshots
 - `2024-12-13T15:24:01Z` — **Diego Alvarez**: Reduce AI cold-start with model warm pool notes (#5699)
 - `2024-12-13T15:46:39Z` — **Elena Rossi**: feat: Add RAG document ingest pipeline with better error codes
@@ -44,3 +43,4 @@ Progress: 22736 / 37897
 - `2024-12-15T18:34:48Z` — **Hannah Lind**: Add read-replica routing guidance in docs in API gateway
 - `2024-12-16T02:11:04Z` — **Ava Chen**: feat: Add vector store abstraction for knowledge docs with better error codes
 - `2024-12-16T03:19:23Z` — **Hannah Lind**: fix: Fix Grafana dashboard JSON invalid panel (#5736)
+- `2024-12-16T03:45:19Z` — **Jonah Blake**: Add RAG document ingest pipeline for multi-tenant path
