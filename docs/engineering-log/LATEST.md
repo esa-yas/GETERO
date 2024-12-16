@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22738
-- when: 2024-12-16T04:48:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22739
+- when: 2024-12-16T06:26:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: 20b68bce4071a309fbc2a12c492c190b4ea783b0980508297a9a787629a005c5
+- kind: feat
+- message: feat: Add RAG document ingest pipeline (#5739)
+- checksum: f3fa6b4c12bb01afe4fa4cd8a508d84c874239b6d1770fa31e3980213c4c03ae
