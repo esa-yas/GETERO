@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22759
-- when: 2024-12-16T16:14:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22760
+- when: 2024-12-16T16:24:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold in API gateway
-- checksum: a25d4a00f8a9e8b03ed20e0493030517fcbd91195cd948695a4a5d679f5a435f
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: bfda1b7be118a94733a6ef4305182dde895e1d6fa72bd54ed022b3bc27ebb401
