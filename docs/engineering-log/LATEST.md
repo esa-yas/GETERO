@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22764
-- when: 2024-12-16T17:10:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22765
+- when: 2024-12-16T17:45:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline with better error codes
-- checksum: c17e8e4a3e5ef4185e97cb419f11306312c9061555b01ac4017d95359c70d89d
+- kind: chore
+- message: chore: Align compose healthchecks across services behind feature flag
+- checksum: eb7f977f26139cf4ebf02a3038a06bc1419dd1a8bc171fe4db5785c8a8b79bb2
