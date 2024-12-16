@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22758
-- when: 2024-12-16T15:54:38Z
+- commit_index: 22759
+- when: 2024-12-16T16:14:47Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: f23012682578974f3ff29a95b4fa4db3cf8de046bc007fcf8d6d885bec030a09
+- kind: feat
+- message: Introduce AI microservice FastAPI scaffold in API gateway
+- checksum: a25d4a00f8a9e8b03ed20e0493030517fcbd91195cd948695a4a5d679f5a435f
