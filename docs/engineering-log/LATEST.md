@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22760
-- when: 2024-12-16T16:24:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22761
+- when: 2024-12-16T16:37:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: bfda1b7be118a94733a6ef4305182dde895e1d6fa72bd54ed022b3bc27ebb401
+- kind: feat
+- message: feat: Add custom saved report builder (#5761)
+- checksum: c8ed5a4ecae03559b5b6a4ba2e1e767f6ccaf6606443acb7182bf8dd8a15c6db
