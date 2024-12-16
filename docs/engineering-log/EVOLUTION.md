@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22769 / 37897
+Progress: 22770 / 37897
 
-- `2024-12-15T11:13:46Z` — **Diego Alvarez**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2024-12-15T13:44:51Z` — **Jonah Blake**: docs: Add runbook for RAG reindex operations
 - `2024-12-15T13:49:58Z` — **Marcus Webb**: perf: Parallelize analytics snapshot workers with better error codes
 - `2024-12-15T16:26:38Z` — **Noah Okonkwo**: Add RAG document ingest pipeline for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 22769 / 37897
 - `2024-12-16T19:42:22Z` — **Marcus Webb**: feat: Add meeting summary generation workflow for multi-tenant path
 - `2024-12-16T19:44:48Z` — **Leo Petrov**: Add AI health and rag unit tests after incident review
 - `2024-12-16T19:55:47Z` — **Leo Petrov**: refactor: Refactor authentication service architecture in API gateway
+- `2024-12-16T20:32:38Z` — **Marcus Webb**: docs: Document AI microservice threat model across packages
