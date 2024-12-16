@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22757
-- when: 2024-12-16T15:31:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22758
+- when: 2024-12-16T15:54:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI after incident review
-- checksum: b3512813d5257b5eeb06dfe591308585bdf7cf44b9df47d0b3dea22a41550b93
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: f23012682578974f3ff29a95b4fa4db3cf8de046bc007fcf8d6d885bec030a09
