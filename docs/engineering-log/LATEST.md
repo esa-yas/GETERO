@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22775
-- when: 2024-12-17T00:29:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22776
+- when: 2024-12-17T08:11:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org in API gateway
-- checksum: d9bc322de8e17550ce03b2ddacf8e7c97893ca1ca379bb69e0897324e67b1f48
+- kind: feat
+- message: feat: Add RAG document ingest pipeline (#5776)
+- checksum: f48e64c2a2b9b831cb564bb27caf100eb3ac37031d7ddd01d9fd1266ae876488
