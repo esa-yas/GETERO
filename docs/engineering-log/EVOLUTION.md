@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22799 / 37897
+Progress: 22800 / 37897
 
-- `2024-12-16T16:24:17Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
 - `2024-12-16T16:37:48Z` — **Riley Brooks**: feat: Add custom saved report builder (#5761)
 - `2024-12-16T16:40:15Z` — **Marcus Webb**: feat: Add natural language analytics query agent after incident review
 - `2024-12-16T17:07:17Z` — **Hannah Lind**: Parallelize analytics snapshot workers
@@ -44,3 +43,4 @@ Progress: 22799 / 37897
 - `2024-12-17T17:52:32Z` — **Grace Osei**: Pin Python dependency hashes in lockfile notes
 - `2024-12-17T19:04:58Z` — **Grace Osei**: Optimize vector similarity search filters by org
 - `2024-12-17T22:29:09Z` — **Grace Osei**: chore: Align compose healthchecks across services behind feature flag
+- `2024-12-17T22:38:28Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs behind feature flag
