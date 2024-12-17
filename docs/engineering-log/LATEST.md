@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22782
-- when: 2024-12-17T09:28:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22783
+- when: 2024-12-17T09:39:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations after incident review
-- checksum: 026c4c40cca7336e5ce3b05b9ba6aac569361949004a5a285d3c2f0d9a835105
+- kind: feat
+- message: Add Kubernetes deployment manifests across packages
+- checksum: fdca87eacaa081b9742e0c7ad070273e1a001c0b6e05c315f5e78969471265de
