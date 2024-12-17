@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22781
-- when: 2024-12-17T09:05:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22782
+- when: 2024-12-17T09:28:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries in API gateway
-- checksum: 9c8813f7682d51d46248cb6bbaf43ed5f99992a557ec639234d27506e0b516bf
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations after incident review
+- checksum: 026c4c40cca7336e5ce3b05b9ba6aac569361949004a5a285d3c2f0d9a835105
