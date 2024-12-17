@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22787 / 37897
+Progress: 22788 / 37897
 
-- `2024-12-16T09:30:30Z` — **Jonah Blake**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2024-12-16T10:10:30Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack
 - `2024-12-16T10:35:34Z` — **Elena Rossi**: docs: Update ADR for vector database choice after incident review
 - `2024-12-16T10:50:50Z` — **Noah Okonkwo**: Split analytics compute from presentation APIs after incident review
@@ -44,3 +43,4 @@ Progress: 22787 / 37897
 - `2024-12-17T11:27:33Z` — **Ava Chen**: Add AI tutoring agent for LMS lessons behind feature flag
 - `2024-12-17T11:30:42Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
 - `2024-12-17T12:24:30Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI
+- `2024-12-17T13:23:13Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim behind feature flag

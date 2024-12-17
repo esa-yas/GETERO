@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22787
-- when: 2024-12-17T12:24:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22788
+- when: 2024-12-17T13:23:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: a0903e825a7af90ed3e3d1d77cdf6fbf7e5fcecb82a970087ad7d9bff1754172
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim behind feature flag
+- checksum: 76e9f7308bddcb23441eee12c6bab20d455fff78f87d8bf03501c04c9d077be7
