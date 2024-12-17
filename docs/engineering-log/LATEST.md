@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22794
-- when: 2024-12-17T17:01:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22795
+- when: 2024-12-17T17:33:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: a9d2483a4d4442deea6efef7e51e1eee2dc9a23e6cb16e80a6222db4edfaf38e
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations after incident review
+- checksum: f8f4cfb65212a05cd33f41b9941cd3d50dad59294d2e0420cea342ae94c94a68
