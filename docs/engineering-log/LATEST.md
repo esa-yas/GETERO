@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22783
-- when: 2024-12-17T09:39:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22784
+- when: 2024-12-17T09:49:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests across packages
-- checksum: fdca87eacaa081b9742e0c7ad070273e1a001c0b6e05c315f5e78969471265de
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations in API gateway
+- checksum: 145f09ee1756bdd0f2514cfd34434db055b43918dee2c3d41c77365ad9f5ecc5

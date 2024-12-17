@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22783 / 37897
+Progress: 22784 / 37897
 
-- `2024-12-16T08:46:12Z` — **Riley Brooks**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2024-12-16T08:48:59Z` — **Jonah Blake**: chore: Bump Next.js to patched security release behind feature flag
 - `2024-12-16T09:12:16Z` — **Sofia Park**: fix: Fix AI JWT forwarding tenant claim
 - `2024-12-16T09:19:14Z` — **Sofia Park**: fix: Fix embedding batch size overflow after incident review
@@ -44,3 +43,4 @@ Progress: 22783 / 37897
 - `2024-12-17T09:05:40Z` — **Grace Osei**: Tune Postgres work_mem for report queries in API gateway
 - `2024-12-17T09:28:42Z` — **Jonah Blake**: refactor: Modularize LangChain tool registrations after incident review
 - `2024-12-17T09:39:16Z` — **Noah Okonkwo**: Add Kubernetes deployment manifests across packages
+- `2024-12-17T09:49:54Z` — **Kai Nakamura**: refactor: Modularize LangChain tool registrations in API gateway
