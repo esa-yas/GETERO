@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22785
-- when: 2024-12-17T11:27:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22786
+- when: 2024-12-17T11:30:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons behind feature flag
-- checksum: 4148137fa5148eaea471c1939c9378ec0b95a3a24b31df7fb7e32b38e731b25a
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 0cbd55192dd427af7eb854d804262e34c1851ef9f2df18035f763a1e0e830f34
