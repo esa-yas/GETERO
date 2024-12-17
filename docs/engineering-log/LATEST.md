@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22788
-- when: 2024-12-17T13:23:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22789
+- when: 2024-12-17T14:01:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim behind feature flag
-- checksum: 76e9f7308bddcb23441eee12c6bab20d455fff78f87d8bf03501c04c9d077be7
+- kind: security
+- message: Harden service-to-service mTLS documentation across packages
+- checksum: 0658d1f7ea02dc728ae04e206d627a369abe08bbec950ed72a73e78381f68c19
