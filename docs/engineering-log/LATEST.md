@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22774
-- when: 2024-12-16T22:57:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22775
+- when: 2024-12-17T00:29:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests after incident review
-- checksum: e9c5fbb474380686bd170b8ff6ddd9fad75c1f544ae18071ed42b81c56c4b27a
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org in API gateway
+- checksum: d9bc322de8e17550ce03b2ddacf8e7c97893ca1ca379bb69e0897324e67b1f48
