@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22778 / 37897
+Progress: 22779 / 37897
 
-- `2024-12-16T06:26:03Z` — **Jonah Blake**: feat: Add RAG document ingest pipeline (#5739)
 - `2024-12-16T06:35:59Z` — **Grace Osei**: feat: Add Prometheus metrics exposition after incident review
 - `2024-12-16T07:29:38Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback
 - `2024-12-16T08:18:53Z` — **Jonah Blake**: Split analytics compute from presentation APIs with better error codes
@@ -44,3 +43,4 @@ Progress: 22778 / 37897
 - `2024-12-17T08:11:38Z` — **Sofia Park**: feat: Add RAG document ingest pipeline (#5776)
 - `2024-12-17T08:26:54Z` — **Sofia Park**: docs: Document Kubernetes capacity planning (#5777)
 - `2024-12-17T08:37:59Z` — **Grace Osei**: refactor: Split analytics compute from presentation APIs in API gateway
+- `2024-12-17T08:54:13Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs after incident review
