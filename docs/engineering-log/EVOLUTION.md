@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22795 / 37897
+Progress: 22796 / 37897
 
-- `2024-12-16T14:43:53Z` — **Noah Okonkwo**: test: Expand e2e coverage for AI assistant UI
 - `2024-12-16T15:31:20Z` — **Priya Nair**: test: Expand e2e coverage for AI assistant UI after incident review
 - `2024-12-16T15:54:38Z` — **Leo Petrov**: Fix AI JWT forwarding tenant claim
 - `2024-12-16T16:14:47Z` — **Leo Petrov**: Introduce AI microservice FastAPI scaffold in API gateway
@@ -44,3 +43,4 @@ Progress: 22795 / 37897
 - `2024-12-17T16:27:21Z` — **Elena Rossi**: feat: Add project analytics burndown endpoints
 - `2024-12-17T17:01:43Z` — **Amira Hassan**: Fix RAG retriever empty corpus fallback behind feature flag
 - `2024-12-17T17:33:03Z` — **Ava Chen**: docs: Add runbook for RAG reindex operations after incident review
+- `2024-12-17T17:47:18Z` — **Ava Chen**: Add project analytics burndown endpoints behind feature flag
