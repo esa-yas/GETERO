@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22780
-- when: 2024-12-17T09:01:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22781
+- when: 2024-12-17T09:05:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 831f5cc2273355068c9d7cc42e2e2773905fbc807151b889840dc81f9fe9c1c1
+- kind: perf
+- message: Tune Postgres work_mem for report queries in API gateway
+- checksum: 9c8813f7682d51d46248cb6bbaf43ed5f99992a557ec639234d27506e0b516bf
