@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22779
-- when: 2024-12-17T08:54:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22780
+- when: 2024-12-17T09:01:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs after incident review
-- checksum: 828d9d59ede799112d6475355c8383a19ca01b8d7e8a6b0b7ec5512db54312e9
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 831f5cc2273355068c9d7cc42e2e2773905fbc807151b889840dc81f9fe9c1c1
