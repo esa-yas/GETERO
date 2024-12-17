@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22797
-- when: 2024-12-17T17:52:32Z
+- commit_index: 22798
+- when: 2024-12-17T19:04:58Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: 497522b008eca8aaddc3942f075fc5da7c17cab4c0bcd14358c386f5aad4e7cd
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: 04d22cfa980b53692a6ae638126d290f89f6f4063908658b5bd0d05b32fe0eac

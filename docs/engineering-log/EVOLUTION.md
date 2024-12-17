@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22797 / 37897
+Progress: 22798 / 37897
 
-- `2024-12-16T15:54:38Z` — **Leo Petrov**: Fix AI JWT forwarding tenant claim
 - `2024-12-16T16:14:47Z` — **Leo Petrov**: Introduce AI microservice FastAPI scaffold in API gateway
 - `2024-12-16T16:24:17Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
 - `2024-12-16T16:37:48Z` — **Riley Brooks**: feat: Add custom saved report builder (#5761)
@@ -44,3 +43,4 @@ Progress: 22797 / 37897
 - `2024-12-17T17:33:03Z` — **Ava Chen**: docs: Add runbook for RAG reindex operations after incident review
 - `2024-12-17T17:47:18Z` — **Ava Chen**: Add project analytics burndown endpoints behind feature flag
 - `2024-12-17T17:52:32Z` — **Grace Osei**: Pin Python dependency hashes in lockfile notes
+- `2024-12-17T19:04:58Z` — **Grace Osei**: Optimize vector similarity search filters by org
