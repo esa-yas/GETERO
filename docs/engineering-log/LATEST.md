@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22792
-- when: 2024-12-17T15:44:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22793
+- when: 2024-12-17T16:27:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints across packages
-- checksum: fbe9266c1704d7abdbf9974283b00e6e199e2e148c51dad64ef41618bbf0042a
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 025ffb7d0c2bf0ad6c03cfb984a801e35385df356b20db6629741cd13c2e20b2
