@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22804
-- when: 2024-12-18T02:25:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22805
+- when: 2024-12-18T03:41:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 2c8abf5818996d49b0baf624fedeaa71dbd103935126a9bca6e6edf6baf9301d
+- kind: test
+- message: Add load test fixtures for KPI endpoints behind feature flag
+- checksum: b9dbf8dbb88da89a5112789dceb58cdb902f995e42056e67ecfa88e84edaadd4
