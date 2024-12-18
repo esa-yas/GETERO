@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22827
-- when: 2024-12-18T20:16:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22828
+- when: 2024-12-18T20:22:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: Add revenue analytics aggregation jobs
-- checksum: a5d99865a5218930cdd148b17ad1340099d8e67523be75ed4212dbd367cb8263
+- message: feat: Add analytics dashboards and widgets schema across packages
+- checksum: d9d21d0791d6c8b9219be34ba654de4a56e32b1d13ce7e12cf2da6ee3ce93b1b
