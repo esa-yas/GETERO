@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22824
-- when: 2024-12-18T18:31:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22825
+- when: 2024-12-18T18:37:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: ea6aabfc2421e1640fa2c9628a622d80d02fff2a8ec6846d948f98fc8652f663
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: a40da6d51ae54982758722bb26fdbc1546d6ad9384c3ed24d35b5766c3041499

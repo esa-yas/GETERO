@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22824 / 37897
+Progress: 22825 / 37897
 
-- `2024-12-17T11:27:33Z` — **Ava Chen**: Add AI tutoring agent for LMS lessons behind feature flag
 - `2024-12-17T11:30:42Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
 - `2024-12-17T12:24:30Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI
 - `2024-12-17T13:23:13Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim behind feature flag
@@ -44,3 +43,4 @@ Progress: 22824 / 37897
 - `2024-12-18T17:52:13Z` — **Sofia Park**: docs: Document Kubernetes capacity planning
 - `2024-12-18T18:26:23Z` — **Priya Nair**: Tune Postgres work_mem for report queries across packages
 - `2024-12-18T18:31:49Z` — **Diego Alvarez**: Fix Redis cache stampede on KPI endpoints behind feature flag
+- `2024-12-18T18:37:03Z` — **Priya Nair**: Split analytics compute from presentation APIs
