@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22816 / 37897
+Progress: 22817 / 37897
 
-- `2024-12-17T08:26:54Z` — **Sofia Park**: docs: Document Kubernetes capacity planning (#5777)
 - `2024-12-17T08:37:59Z` — **Grace Osei**: refactor: Split analytics compute from presentation APIs in API gateway
 - `2024-12-17T08:54:13Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs after incident review
 - `2024-12-17T09:01:40Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs
@@ -44,3 +43,4 @@ Progress: 22816 / 37897
 - `2024-12-18T12:38:16Z` — **Hannah Lind**: Cache embedding results for duplicate chunks with better error codes
 - `2024-12-18T14:11:07Z` — **Theo Martin**: Add Kubernetes deployment manifests
 - `2024-12-18T15:01:28Z` — **Theo Martin**: Add learning analytics completion funnels
+- `2024-12-18T15:13:52Z` — **Priya Nair**: Upgrade LangChain and FastAPI dependencies

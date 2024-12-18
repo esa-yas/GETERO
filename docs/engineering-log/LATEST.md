@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22816
-- when: 2024-12-18T15:01:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22817
+- when: 2024-12-18T15:13:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels
-- checksum: 6e984a4f58f1e779b1e03cdb9b14ab9142747c51b1cc83ae82b07ecf092676bc
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: 64aa827962850fce9ace67aea2339f6a02fd7c38ddbc1dc2d0a8b77e69ad6646
