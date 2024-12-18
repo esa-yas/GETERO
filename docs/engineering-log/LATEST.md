@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22820
-- when: 2024-12-18T17:00:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22821
+- when: 2024-12-18T17:20:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding behind feature flag
-- checksum: ee8b013809b054c9c36927d63b8e098ae91c949d6334ec9e8f7372b1bd5c35da
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 5b6ead71e08cf04184483f9d4d857a55c64e541c504497bbc9486f97436adef8
