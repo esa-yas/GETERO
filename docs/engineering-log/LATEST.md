@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22817
-- when: 2024-12-18T15:13:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22818
+- when: 2024-12-18T15:22:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: 64aa827962850fce9ace67aea2339f6a02fd7c38ddbc1dc2d0a8b77e69ad6646
+- kind: test
+- message: Add workflow runner failure-path tests after incident review
+- checksum: 14cf9561e98fa88ffec23e513061b5f85cf2bcf673f61f5a72fa4f94cb785db2
