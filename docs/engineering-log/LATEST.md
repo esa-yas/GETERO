@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22801
-- when: 2024-12-18T00:15:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22802
+- when: 2024-12-18T00:21:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services in API gateway
-- checksum: ef89cb7f0a1058385b827e33ab580cd78afbafe30f8e327e9948bfa47c5683b2
+- kind: security
+- message: security: Isolate vector namespaces per organization (#5802)
+- checksum: c9b21c894a0c6a1200cd1bfd59f3abe18398623a34eab2966ea6d3d1e0239cc4
