@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22829
-- when: 2024-12-18T20:24:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22830
+- when: 2024-12-18T21:52:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: abdc7f778d6a82ac6b154368d90ce00ca8013bd9d75ac117f980857d85aacaa2
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 92cecb68c74cd4ce90ee2f99516a247899804ee9076e9c90c3cee2fee4b1c939
