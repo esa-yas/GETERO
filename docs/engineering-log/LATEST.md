@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22825
-- when: 2024-12-18T18:37:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22826
+- when: 2024-12-18T19:02:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: a40da6d51ae54982758722bb26fdbc1546d6ad9384c3ed24d35b5766c3041499
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: 897fea9550e1eb9530e4a57f6658960da5ad229a1766d83fd8b39712071d3e83
