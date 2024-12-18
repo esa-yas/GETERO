@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22821
-- when: 2024-12-18T17:20:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22822
+- when: 2024-12-18T17:52:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 5b6ead71e08cf04184483f9d4d857a55c64e541c504497bbc9486f97436adef8
+- kind: docs
+- message: docs: Document Kubernetes capacity planning
+- checksum: 4ccc2e23bacdf579aa61a77d1fdd57e3b5d696e3a49075d509a48b20c175a706
