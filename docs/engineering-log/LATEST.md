@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22856
-- when: 2024-12-19T17:25:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22857
+- when: 2024-12-19T18:02:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls (#5856)
-- checksum: b4ecf062e861a2c473bf700505d502ad744252d6a338a084e43904663a466e5b
+- kind: feat
+- message: Add vector store abstraction for knowledge docs in API gateway
+- checksum: efba88f39c0ff0764e393b72fda1189c9e32fe407e19e00cab100f406508671d
