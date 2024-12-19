@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22852
-- when: 2024-12-19T15:47:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22853
+- when: 2024-12-19T16:06:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent in API gateway
-- checksum: 90e4498581c0843a9ba368bc79656dc0f168b4f88ba5aaf4b4beba866fd783fc
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies with better error codes
+- checksum: 3c8f7163ff992bf116d6063d3b93ef82f077ff0e6d361b0a7c4078bb6496ff37
