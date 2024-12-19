@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22830
-- when: 2024-12-18T21:52:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22831
+- when: 2024-12-19T01:13:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 92cecb68c74cd4ce90ee2f99516a247899804ee9076e9c90c3cee2fee4b1c939
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: ddcef8b1ec64b6b3a9504faad86302911cca69607d0a1f1d387052de124ad810
