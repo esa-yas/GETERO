@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22857
-- when: 2024-12-19T18:02:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22858
+- when: 2024-12-19T18:44:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs in API gateway
-- checksum: efba88f39c0ff0764e393b72fda1189c9e32fe407e19e00cab100f406508671d
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service after incident review
+- checksum: 79065ec6bb8d8a38ae98c65102165406e1941ca73957bf3a2ddf396cf5a92402
