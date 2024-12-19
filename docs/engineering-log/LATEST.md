@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22855
-- when: 2024-12-19T17:12:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 22856
+- when: 2024-12-19T17:25:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests with better error codes
-- checksum: b061146325c7a103f65082a87bc6efdcb83e0f70847b39633ecee8577cff39e2
+- kind: security
+- message: Add allowlist for outbound AI tool calls (#5856)
+- checksum: b4ecf062e861a2c473bf700505d502ad744252d6a338a084e43904663a466e5b
