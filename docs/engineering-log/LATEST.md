@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22862
-- when: 2024-12-19T19:15:51Z
+- commit_index: 22863
+- when: 2024-12-19T20:18:38Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add natural language analytics query agent (#5862)
-- checksum: d88619209a24b3d59968260c531a93b7c93adafc7a042d95c9ddf965fb8cf312
+- message: feat: Add company knowledge assistant chat API in API gateway
+- checksum: d3233706cba5f63f8db7ec48ae497602912c3659f52aff4bc9846ec282a657a9
