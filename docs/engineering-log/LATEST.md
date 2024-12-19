@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22849
-- when: 2024-12-19T14:21:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 22850
+- when: 2024-12-19T14:46:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack for multi-tenant path
-- checksum: 3c9eecda05b011e9ea4cb12d24f8beb9cc2ae88f410931c52d06e1ab5ef89aa4
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- checksum: a732267177966bcc707a3bbe047bf281b78f35e927f20fc931a6c1d88f279553
