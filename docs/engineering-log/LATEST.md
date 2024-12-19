@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22863
-- when: 2024-12-19T20:18:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 22864
+- when: 2024-12-19T20:44:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add company knowledge assistant chat API in API gateway
-- checksum: d3233706cba5f63f8db7ec48ae497602912c3659f52aff4bc9846ec282a657a9
+- message: feat: Add AI tutoring agent for LMS lessons in API gateway
+- checksum: 584d450e2ef80ff011db4c4556e17556fedf44e2405c6ad625b168cb5c7c503c
