@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22837
-- when: 2024-12-19T08:34:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22838
+- when: 2024-12-19T08:46:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add employee analytics retention metrics after incident review
-- checksum: 870fea1f612982b83c13e21df2b2060974a74f8e90fcbe4f80d9f7919d977ced
+- message: feat: Add company knowledge assistant chat API
+- checksum: 8ae56148e679b3d3b823b729143c83a738cd2d4848b5e82d1a9fd6f0114181e8
