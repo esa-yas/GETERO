@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22864
-- when: 2024-12-19T20:44:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22865
+- when: 2024-12-19T20:54:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons in API gateway
-- checksum: 584d450e2ef80ff011db4c4556e17556fedf44e2405c6ad625b168cb5c7c503c
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: bb66a283c6bc232b9b0fdaac038867a12405322b18353fbe87d12f589dbdf965
