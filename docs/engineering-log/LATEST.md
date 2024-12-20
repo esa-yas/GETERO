@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22879
-- when: 2024-12-20T15:08:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22880
+- when: 2024-12-20T15:59:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries (#5879)
-- checksum: daf29c2bc8b9d4084067dfdbcddfd6b152e6d09c9d591ffb8cac8899da6aa86d
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI across packages
+- checksum: e36fbf59f8bf7e53d75125d08251a69ab5d38b22e41d3d90dbac4daf38430205
