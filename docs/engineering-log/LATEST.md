@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22877
-- when: 2024-12-20T14:09:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22878
+- when: 2024-12-20T14:37:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: d274b17edff0fa7ee8ac1a2a9210007bf6e2ab68d1db745331339ae83071897a
+- kind: security
+- message: security: Redact PII from AI prompt logging (#5878)
+- checksum: 962dd7d7ce705c36dea2d7d337e81c7dd689e7a159e4b956d5c058f8ad847650
