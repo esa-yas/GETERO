@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22881
-- when: 2024-12-20T16:17:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22882
+- when: 2024-12-20T16:23:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: a9eb8a2ec9f6122f7752434d30795d63637e0c9528e56c27857e274727b9f563
+- kind: feat
+- message: Add Redis cache layer for analytics snapshots with better error codes
+- checksum: 20e63407f0caf668f00f653f4d488ad8ae6354cf2dea4dfb2dc44a8a523cb0a2
