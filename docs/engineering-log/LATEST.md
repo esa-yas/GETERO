@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22867
-- when: 2024-12-20T03:21:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22868
+- when: 2024-12-20T05:51:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests for multi-tenant path
-- checksum: bb80e7161501caa5b690267ffe7480912d6ac9ada60f787cb4f3217a6e8172cb
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: 1913948ca721384d84f3f7794624e87380376ba2e3d0e4336e3bb7a0e26600e9
