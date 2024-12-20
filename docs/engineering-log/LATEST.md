@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22874
-- when: 2024-12-20T10:58:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22875
+- when: 2024-12-20T11:35:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent after incident review
-- checksum: 16f27fdbda1eeec9fa150a2d8bed7a50f14effdbfb41d02d70e970d7a153531e
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback after incident review
+- checksum: 4807f3a72cbde472c7eee50da3ddef9bf4b66ac0eff29a8a1c210c3266a0ef92
