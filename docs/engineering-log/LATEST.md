@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22890
-- when: 2024-12-20T19:34:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22891
+- when: 2024-12-20T20:10:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: 37babeea6caeeca13ae1b333eab2317cda2dd8f4453644d4efb568df4e373c46
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 69249a87dafdeae0aceea4eb18aa1b0ea3db8eee33fa61d762087a70570ee25f
