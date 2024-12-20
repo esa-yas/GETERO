@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22878
-- when: 2024-12-20T14:37:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22879
+- when: 2024-12-20T15:08:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging (#5878)
-- checksum: 962dd7d7ce705c36dea2d7d337e81c7dd689e7a159e4b956d5c058f8ad847650
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries (#5879)
+- checksum: daf29c2bc8b9d4084067dfdbcddfd6b152e6d09c9d591ffb8cac8899da6aa86d
