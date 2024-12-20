@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22886
-- when: 2024-12-20T17:38:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 22887
+- when: 2024-12-20T17:46:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints (#5886)
-- checksum: 0190c12d3f60a065c404f42455ed5e3ca8cbe3f746304a78b52f3d7ef4664318
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: 78b5edc9f63297332fce873d873016a14e4d244ab2596a42e1b2f384e5d9c9d9

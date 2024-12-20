@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22886 / 37897
+Progress: 22887 / 37897
 
-- `2024-12-19T14:10:34Z` — **Priya Nair**: Add learning analytics completion funnels
 - `2024-12-19T14:10:44Z` — **Grace Osei**: Add load test fixtures for KPI endpoints with better error codes
 - `2024-12-19T14:21:59Z` — **Grace Osei**: Add chroma vector service to compose stack for multi-tenant path
 - `2024-12-19T14:46:30Z` — **Leo Petrov**: Upgrade LangChain and FastAPI dependencies for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 22886 / 37897
 - `2024-12-20T16:45:38Z` — **Riley Brooks**: feat: Add LangGraph assistant state machine
 - `2024-12-20T17:29:52Z` — **Grace Osei**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2024-12-20T17:38:16Z` — **Theo Martin**: Add load test fixtures for KPI endpoints (#5886)
+- `2024-12-20T17:46:57Z` — **Jonah Blake**: Split analytics compute from presentation APIs
