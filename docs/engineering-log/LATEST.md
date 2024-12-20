@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22884
-- when: 2024-12-20T16:45:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22885
+- when: 2024-12-20T17:29:52Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine
-- checksum: 1eef2914dc55c5ee4f76dc796acdb5dc3c74d3b8e3e24e54ee03211f2703a7ed
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 0dd306f18e4b985194f00123bddd3a89ff092c4c745df1605fbb0b5636014fb3
