@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22870
-- when: 2024-12-20T07:56:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 22871
+- when: 2024-12-20T08:39:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state behind feature flag
-- checksum: bc2574d52ca1a1b1c4899f3ecc3c46d65beb2a870f9c9d1bf0036b53d75ea16a
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: 12d428d8b22209e6912b5333b1488c44c4e63a539d79c7c5ffd27e099ff397bb
