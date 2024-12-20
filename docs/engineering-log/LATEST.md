@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22883
-- when: 2024-12-20T16:43:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22884
+- when: 2024-12-20T16:45:38Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow after incident review
-- checksum: 9b34e20ae4adaa8a246e5a0d32a2a98365626dbd98f1edd928045c574f87c691
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: 1eef2914dc55c5ee4f76dc796acdb5dc3c74d3b8e3e24e54ee03211f2703a7ed
