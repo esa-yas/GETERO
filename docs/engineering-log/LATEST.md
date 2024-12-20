@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22865
-- when: 2024-12-19T20:54:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22866
+- when: 2024-12-20T01:47:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: bb66a283c6bc232b9b0fdaac038867a12405322b18353fbe87d12f589dbdf965
+- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: 04da222315faa6ce3cc4a5d55d277122ed7296798ebae7aa5c16600adb7f0280
