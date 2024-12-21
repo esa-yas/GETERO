@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22896
-- when: 2024-12-21T15:49:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22897
+- when: 2024-12-21T15:53:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#5896)
-- checksum: cb670817a2f648d52e64e0354ba361b7e15246a21d1e648c17d88a642e5384e3
+- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
+- checksum: 07082717426beb5adc8d7ee5768f40e190342a4954b77b2a2abe21c9fbe1f1fe

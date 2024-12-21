@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22896 / 37897
+Progress: 22897 / 37897
 
-- `2024-12-19T18:02:34Z` — **Theo Martin**: Add vector store abstraction for knowledge docs in API gateway
 - `2024-12-19T18:44:13Z` — **Sofia Park**: Fix k8s probe path mismatch for AI service after incident review
 - `2024-12-19T18:44:49Z` — **Kai Nakamura**: Add AI health and rag unit tests across packages
 - `2024-12-19T18:55:15Z` — **Kai Nakamura**: Fix Redis cache stampede on KPI endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 22896 / 37897
 - `2024-12-21T10:10:25Z` — **Elena Rossi**: Add workflow runner failure-path tests for multi-tenant path
 - `2024-12-21T14:40:58Z` — **Ava Chen**: feat: Add revenue analytics aggregation jobs with better error codes
 - `2024-12-21T15:49:53Z` — **Ava Chen**: chore: Upgrade LangChain and FastAPI dependencies (#5896)
+- `2024-12-21T15:53:47Z` — **Riley Brooks**: chore: Upgrade LangChain and FastAPI dependencies after incident review
