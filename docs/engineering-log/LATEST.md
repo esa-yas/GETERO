@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22897
-- when: 2024-12-21T15:53:47Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22898
+- when: 2024-12-21T17:19:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
-- checksum: 07082717426beb5adc8d7ee5768f40e190342a4954b77b2a2abe21c9fbe1f1fe
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs for multi-tenant path
+- checksum: 33c93871c347c05539caafbab898c5a19fe15a46a8d9b5cf7f412e322e98299d
