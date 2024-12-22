@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22912
-- when: 2024-12-22T19:47:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22913
+- when: 2024-12-22T20:09:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model in API gateway
-- checksum: abbdddea49c9027e917f7b3a14427f04027fb189b1f79c94683b256407d11b2a
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: 16198ad99442bad6b2e2d66e4068600f17778cee31e64bfaccbb173fd57c66c4
