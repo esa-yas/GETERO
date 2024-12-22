@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22909
-- when: 2024-12-22T17:05:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22910
+- when: 2024-12-22T18:29:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org in API gateway
-- checksum: 149911a58f0a29eba0e1851142fdc2a354d8d4fc79ae792c6439e961e5b442db
+- kind: feat
+- message: Add learning analytics completion funnels
+- checksum: 8d36a0d97dad57575c5957bc7f3bff7c484a7cf19a279cd2f91d7dc539227d8e
