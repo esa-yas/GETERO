@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22925
-- when: 2024-12-23T13:07:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22926
+- when: 2024-12-23T13:40:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: ba82ee7d395ce8078226f3e7cd4a085393d0e1c96a40f5ffc0fd9c36a1b7de19
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules in API gateway
+- checksum: 660cfa8e4f7fd29581eb1b3c0f8b31819052bb63d3caff006e0296260ed2a4df

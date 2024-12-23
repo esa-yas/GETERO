@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22925 / 37897
+Progress: 22926 / 37897
 
-- `2024-12-20T17:38:16Z` — **Theo Martin**: Add load test fixtures for KPI endpoints (#5886)
 - `2024-12-20T17:46:57Z` — **Jonah Blake**: Split analytics compute from presentation APIs
 - `2024-12-20T19:08:13Z` — **Elena Rossi**: Isolate vector namespaces per organization
 - `2024-12-20T19:32:15Z` — **Diego Alvarez**: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 22925 / 37897
 - `2024-12-23T11:57:38Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs (#5923)
 - `2024-12-23T12:36:14Z` — **Sofia Park**: chore: Bump Next.js to patched security release (#5924)
 - `2024-12-23T13:07:36Z` — **Amira Hassan**: Update ADR for vector database choice
+- `2024-12-23T13:40:37Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules in API gateway
