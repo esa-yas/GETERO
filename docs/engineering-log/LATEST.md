@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22917
-- when: 2024-12-23T05:25:21Z
+- commit_index: 22918
+- when: 2024-12-23T07:07:49Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: a640b4c7c21f0b461e39bb20b4054b980077bb72b75c23c1d6141d3ac9afcb32
+- kind: feat
+- message: Add vector store abstraction for knowledge docs across packages
+- checksum: e4bc318ab20b7fdcfca5f9d7a2276fc09764287a9efcd3b9c8713953c669d241
