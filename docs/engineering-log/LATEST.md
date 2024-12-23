@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22932
-- when: 2024-12-23T15:58:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22933
+- when: 2024-12-23T16:12:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons in API gateway
-- checksum: 64e97d7f9e0bd0ad46847f80b8919976e3da10f81d0212838ee3371aea7d4930
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs (#5933)
+- checksum: d22ae50da9b2d0331aad999ae808a0f0300264d25fb35e8f04a052c423e8fe45

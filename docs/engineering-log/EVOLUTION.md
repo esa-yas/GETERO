@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22932 / 37897
+Progress: 22933 / 37897
 
-- `2024-12-21T07:56:10Z` — **Sofia Park**: test: Expand e2e coverage for AI assistant UI across packages
 - `2024-12-21T10:10:25Z` — **Elena Rossi**: Add workflow runner failure-path tests for multi-tenant path
 - `2024-12-21T14:40:58Z` — **Ava Chen**: feat: Add revenue analytics aggregation jobs with better error codes
 - `2024-12-21T15:49:53Z` — **Ava Chen**: chore: Upgrade LangChain and FastAPI dependencies (#5896)
@@ -44,3 +43,4 @@ Progress: 22932 / 37897
 - `2024-12-23T15:18:23Z` — **Priya Nair**: docs: Update ADR for vector database choice after incident review
 - `2024-12-23T15:30:12Z` — **Ava Chen**: refactor: Extract AI client gateway from API modules in API gateway
 - `2024-12-23T15:58:42Z` — **Kai Nakamura**: feat: Add AI tutoring agent for LMS lessons in API gateway
+- `2024-12-23T16:12:17Z` — **Ava Chen**: refactor: Split analytics compute from presentation APIs (#5933)
