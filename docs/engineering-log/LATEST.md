@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22924
-- when: 2024-12-23T12:36:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22925
+- when: 2024-12-23T13:07:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release (#5924)
-- checksum: 2a2a0e3dfcb8c15a5ba88f2059bef88f369b274158a544915f4d89522d2c99aa
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: ba82ee7d395ce8078226f3e7cd4a085393d0e1c96a40f5ffc0fd9c36a1b7de19
