@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22916
-- when: 2024-12-23T00:23:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22917
+- when: 2024-12-23T05:25:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint behind feature flag
-- checksum: ad1e7a5f05ffe622b178fe53ba5fa2ec776e0fc2050f09cdb7840bf912a6c732
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: a640b4c7c21f0b461e39bb20b4054b980077bb72b75c23c1d6141d3ac9afcb32
