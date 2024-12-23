@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22934
-- when: 2024-12-23T16:35:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 22935
+- when: 2024-12-23T17:13:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 50646d90495048689d39f4f3674b6a542a6c1bcb50983692df123edf3c6d91e5
+- message: Modularize LangChain tool registrations across packages
+- checksum: 4d8240d78f114b3e9ee5cf97c387cc506872901fe1f9dc3ae40df11173bc2b42
