@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22943
-- when: 2024-12-23T20:00:12Z
+- commit_index: 22944
+- when: 2024-12-23T20:01:24Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules with better error codes
-- checksum: cd64d5eeb9081e4812200e4e4714f9443dbe1da32198726e61330d5a14c84b90
+- kind: feat
+- message: feat: Add project analytics burndown endpoints across packages
+- checksum: f1f1f2bdf3d1913630feae28cdc1c593c2e7a64ffac5e97d04dfc27b81276ff2
