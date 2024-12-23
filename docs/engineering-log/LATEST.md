@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22930
-- when: 2024-12-23T15:18:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22931
+- when: 2024-12-23T15:30:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: 3e36ac8384822558923e8bc94e75012e78d86ebbc89aad4e645a7f10b7dc9bef
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules in API gateway
+- checksum: 6752c60ff58b54440196338388a228f522edbf3e6a85c12e0b8cc7a92a4e81ea
