@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22918
-- when: 2024-12-23T07:07:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22919
+- when: 2024-12-23T10:47:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs across packages
-- checksum: e4bc318ab20b7fdcfca5f9d7a2276fc09764287a9efcd3b9c8713953c669d241
+- kind: refactor
+- message: Extract AI client gateway from API modules across packages
+- checksum: 0602a3ba9161e2a04d4330dcc5439172f21410296afe52678b3910974cd0f211
