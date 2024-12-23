@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22938
-- when: 2024-12-23T18:35:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22939
+- when: 2024-12-23T19:01:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 6a7101808bddea148c023453c88e585805c0912eb44a8a3f20af969596530cb2
+- kind: fix
+- message: fix: Fix workflow run stuck in running state behind feature flag
+- checksum: e5d1938627fa4218543a0f8dd34b32563056a9ad214d0d458077d5d48d3c4fa5
