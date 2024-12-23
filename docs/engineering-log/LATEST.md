@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22937
-- when: 2024-12-23T18:30:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22938
+- when: 2024-12-23T18:35:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics after incident review
-- checksum: f3cc09c6c5765c0b25fc3cc2bbedd288366f79f2d957f75ac1b960803b492326
+- kind: docs
+- message: Publish analytics metric catalog
+- checksum: 6a7101808bddea148c023453c88e585805c0912eb44a8a3f20af969596530cb2
