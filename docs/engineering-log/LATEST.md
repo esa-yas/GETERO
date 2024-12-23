@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22923
-- when: 2024-12-23T11:57:38Z
+- commit_index: 22924
+- when: 2024-12-23T12:36:14Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs (#5923)
-- checksum: 8e0c3368c3c2c64211491a8aa754798704f0dafeca0ae355a0f5a24037f3de23
+- kind: chore
+- message: chore: Bump Next.js to patched security release (#5924)
+- checksum: 2a2a0e3dfcb8c15a5ba88f2059bef88f369b274158a544915f4d89522d2c99aa
