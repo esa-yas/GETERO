@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22955
-- when: 2024-12-24T10:27:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 22956
+- when: 2024-12-24T10:40:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: 8b9fecdbe62bb2ff33b1abf2b43277a74cc6fc989fc7368a0c51073100fae1a7
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs
+- checksum: c4aabcd762b420b6c8e69f1c692dc50384fd6b088bc513c6d13d2d7bcf1a5445
