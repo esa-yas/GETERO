@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22977
-- when: 2024-12-24T22:03:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 22978
+- when: 2024-12-24T22:06:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix workflow run stuck in running state for multi-tenant path
-- checksum: 5da33f34abc4be71c3515eaf69b00cef9c33d95345435f1dea9cf126315c0c7f
+- message: Fix embedding batch size overflow
+- checksum: 8c9eea0012ad87b3e1a1b596a8a681bd64bb77a09ff417787cec428b579d4fa4
