@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22963 / 37897
+Progress: 22964 / 37897
 
-- `2024-12-23T12:36:14Z` — **Sofia Park**: chore: Bump Next.js to patched security release (#5924)
 - `2024-12-23T13:07:36Z` — **Amira Hassan**: Update ADR for vector database choice
 - `2024-12-23T13:40:37Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules in API gateway
 - `2024-12-23T13:51:25Z` — **Sofia Park**: Fix workflow run stuck in running state for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 22963 / 37897
 - `2024-12-24T14:17:10Z` — **Elena Rossi**: Extract AI client gateway from API modules (#5961)
 - `2024-12-24T14:20:41Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
 - `2024-12-24T16:12:56Z` — **Leo Petrov**: Reduce AI cold-start with model warm pool notes across packages
+- `2024-12-24T17:01:39Z` — **Hannah Lind**: docs: Document AI microservice threat model
