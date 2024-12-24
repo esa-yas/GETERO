@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22982
-- when: 2024-12-24T22:54:17Z
+- commit_index: 22983
+- when: 2024-12-24T22:59:08Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline
-- checksum: bd1bed74c5a03a0bf96b644175b670dc36d2597b60171a487d96e30284368069
+- kind: refactor
+- message: Modularize LangChain tool registrations after incident review
+- checksum: dc49bd6899c4db20a3594b2ccb2490d9a935fe05ea2cc60885225af4983c36da
