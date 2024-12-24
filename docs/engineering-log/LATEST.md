@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22973
-- when: 2024-12-24T19:44:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22974
+- when: 2024-12-24T19:59:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules after incident review
-- checksum: aa107e5f9a20924a7da92acd01ae081781f260458a00a816f335497403afc7bb
+- kind: docs
+- message: Document AI microservice threat model for multi-tenant path
+- checksum: cf2f77eeb131aefb86ec5f90031435bcc0f9f54a6ef4a864d8f74f0cc3195bbc
