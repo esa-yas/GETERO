@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22949
-- when: 2024-12-24T06:15:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22950
+- when: 2024-12-24T06:43:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release with better error codes
-- checksum: 7ba11362a4c336bef0d0d7426874f45c6be20a6452eff405e3d68da7283bea44
+- kind: test
+- message: Add load test fixtures for KPI endpoints in API gateway
+- checksum: 01a4e280a8826d2c28d808aa1d4df0d1d7dcbd0e04e3ef6e64ade24e93911a53
