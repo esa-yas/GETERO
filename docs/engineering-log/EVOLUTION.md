@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22964 / 37897
+Progress: 22965 / 37897
 
-- `2024-12-23T13:07:36Z` — **Amira Hassan**: Update ADR for vector database choice
 - `2024-12-23T13:40:37Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules in API gateway
 - `2024-12-23T13:51:25Z` — **Sofia Park**: Fix workflow run stuck in running state for multi-tenant path
 - `2024-12-23T14:38:36Z` — **Noah Okonkwo**: Add LangGraph assistant state machine behind feature flag
@@ -44,3 +43,4 @@ Progress: 22964 / 37897
 - `2024-12-24T14:20:41Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
 - `2024-12-24T16:12:56Z` — **Leo Petrov**: Reduce AI cold-start with model warm pool notes across packages
 - `2024-12-24T17:01:39Z` — **Hannah Lind**: docs: Document AI microservice threat model
+- `2024-12-24T17:48:23Z` — **Riley Brooks**: fix: Fix workflow run stuck in running state
