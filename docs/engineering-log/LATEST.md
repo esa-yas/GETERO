@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22970
-- when: 2024-12-24T19:12:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22971
+- when: 2024-12-24T19:40:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints with better error codes
-- checksum: d531bfa0fe79c0a7a6b7ab2db45c03ba7426a1e21861aaf93a36c570432fb2cc
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: d2dfe331431cd7e87931ac924d3ec99ae7cda2e543b7d013447f7fdb6f5c89eb
