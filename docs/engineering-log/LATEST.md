@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22967
-- when: 2024-12-24T18:18:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22968
+- when: 2024-12-24T18:22:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: ca63b707a4efd477a05df75e9c161783285a700351c0fdfc780048273da99c86
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 0b960fcbf26f5d4f3182ddd35edbf8209a343366cd13b5133440259af6ca5fca
