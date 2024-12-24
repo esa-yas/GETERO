@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22965
-- when: 2024-12-24T17:48:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22966
+- when: 2024-12-24T18:15:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: dc21b899345996254573e92e52f1f5fe2e54801cb8ddd66f310c7fc43b815799
+- kind: docs
+- message: docs: Document Kubernetes capacity planning with better error codes
+- checksum: 2f176d80d355bad5a529dffb9f536f75fa3907cc8283fa5877bc4c64bb40b09e
