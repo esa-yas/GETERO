@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22972
-- when: 2024-12-24T19:41:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 22973
+- when: 2024-12-24T19:44:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 9781fc83503fa07fca9313d2ae7027444838aba8f3bb34dd20277e49dd58b459
+- kind: refactor
+- message: Extract AI client gateway from API modules after incident review
+- checksum: aa107e5f9a20924a7da92acd01ae081781f260458a00a816f335497403afc7bb
