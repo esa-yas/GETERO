@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22981
-- when: 2024-12-24T22:50:30Z
+- commit_index: 22982
+- when: 2024-12-24T22:54:17Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline behind feature flag
-- checksum: 2a965fbc148bf017693308bb73b37c1cdf50768923967219a1e7d10dfacc2ae9
+- message: Add RAG document ingest pipeline
+- checksum: bd1bed74c5a03a0bf96b644175b670dc36d2597b60171a487d96e30284368069
