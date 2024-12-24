@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22966
-- when: 2024-12-24T18:15:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 22967
+- when: 2024-12-24T18:18:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning with better error codes
-- checksum: 2f176d80d355bad5a529dffb9f536f75fa3907cc8283fa5877bc4c64bb40b09e
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: ca63b707a4efd477a05df75e9c161783285a700351c0fdfc780048273da99c86
