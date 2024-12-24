@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22953
-- when: 2024-12-24T08:58:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 22954
+- when: 2024-12-24T10:17:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 0e63d15e10e9d280652854d4eec08cd58c87cf620bc6e374d3c045d0f741e59f
+- kind: security
+- message: Harden service-to-service mTLS documentation with better error codes
+- checksum: 64fef070a447721def31367b2c8e1925477ee29903e1c83bf05bad8836267377
