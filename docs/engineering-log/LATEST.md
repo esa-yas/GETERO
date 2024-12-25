@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22992
-- when: 2024-12-25T11:17:28Z
+- commit_index: 22993
+- when: 2024-12-25T12:02:31Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 9dca4e75479274189fdf68baa47ebb008bc56bcdb0097de75dab46829a427ea7
+- kind: feat
+- message: feat: Add Prometheus metrics exposition across packages
+- checksum: 4e55c7034157f58a4828829792b1db773e7f537890136bd44d9ccfd59e3b0f0a
