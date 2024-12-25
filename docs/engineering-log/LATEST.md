@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23002
-- when: 2024-12-25T14:49:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23003
+- when: 2024-12-25T15:11:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies across packages
-- checksum: 86d38e106356cb74b8794bb62acd569602fc4f699738ceb387d7010f34dcf13e
+- kind: feat
+- message: Add RAG document ingest pipeline in API gateway
+- checksum: 1e09945563d19a4f1cd3404eb5bca37f4bd398c7d15ebb875cb9fdd095935e88
