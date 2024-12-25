@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23009
-- when: 2024-12-25T20:13:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23010
+- when: 2024-12-25T22:19:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls (#6009)
-- checksum: 12ae5d84e84b2e46a196139567113a10cc70707b10008f03dc597fd528faf345
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests for multi-tenant path
+- checksum: 93dbf1f3dd9d061bcd7554e3ac97352c06de189a5148be0afee4eeb57cd843c9
