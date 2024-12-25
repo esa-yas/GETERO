@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22990
-- when: 2024-12-25T09:54:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 22991
+- when: 2024-12-25T11:02:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging with better error codes
-- checksum: f4982a86d2741c7bfd4eba1d30b2c8dd4e90eaddbeeccd6d4da4879a08e33330
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 917175b798f9d322be5f12e01e6752ffec9171befc9c4534445573dfa86f70ec
