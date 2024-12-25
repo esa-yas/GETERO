@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23008
-- when: 2024-12-25T18:59:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23009
+- when: 2024-12-25T20:13:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: ba0d5b0a69b0ece06bba0252c6d5d91241d105dcd4106a988d49adba1084c170
+- message: Add allowlist for outbound AI tool calls (#6009)
+- checksum: 12ae5d84e84b2e46a196139567113a10cc70707b10008f03dc597fd528faf345
