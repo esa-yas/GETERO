@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22988
-- when: 2024-12-25T07:44:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22989
+- when: 2024-12-25T08:44:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations across packages
-- checksum: 34acb0acb59ae80e01bf2ef56c80736d0dc356f67fae5815287138644469ea90
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules for multi-tenant path
+- checksum: 37267884f5501d40fa9561032fdf4bf3cc0119c97e6319b3743907481d21dbab
