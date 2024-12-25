@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22995
-- when: 2024-12-25T12:36:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 22996
+- when: 2024-12-25T12:45:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state after incident review
-- checksum: d86cacb30838d51afdd313a3e5dc6516558e6deadbfd290cb5918dc52066d3bf
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping across packages
+- checksum: 0e328bdc133bf5c940193a16a16f5716e7a6f36270de011dcfd84d927a0be49d
