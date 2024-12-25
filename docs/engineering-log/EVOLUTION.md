@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 22997 / 37897
+Progress: 22998 / 37897
 
-- `2024-12-24T12:03:12Z` — **Priya Nair**: fix: Fix analytics timezone bucket edges
 - `2024-12-24T12:18:19Z` — **Kai Nakamura**: test: Expand e2e coverage for AI assistant UI
 - `2024-12-24T13:45:17Z` — **Grace Osei**: refactor: Split analytics compute from presentation APIs
 - `2024-12-24T14:17:10Z` — **Elena Rossi**: Extract AI client gateway from API modules (#5961)
@@ -44,3 +43,4 @@ Progress: 22997 / 37897
 - `2024-12-25T12:36:52Z` — **Kai Nakamura**: fix: Fix workflow run stuck in running state after incident review
 - `2024-12-25T12:45:20Z` — **Riley Brooks**: refactor: Simplify vector metadata schema mapping across packages
 - `2024-12-25T12:49:40Z` — **Ava Chen**: feat: Add vector store abstraction for knowledge docs
+- `2024-12-25T13:13:19Z` — **Ava Chen**: docs: Add runbook for RAG reindex operations (#5998)
