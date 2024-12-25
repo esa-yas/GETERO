@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22996
-- when: 2024-12-25T12:45:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 22997
+- when: 2024-12-25T12:49:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 0e328bdc133bf5c940193a16a16f5716e7a6f36270de011dcfd84d927a0be49d
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs
+- checksum: a395ccd9e4c105747af2907adcd70690087131ea46f32cba0963c79a7a7f3133
