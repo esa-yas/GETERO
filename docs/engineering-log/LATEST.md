@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 22983
-- when: 2024-12-24T22:59:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 22984
+- when: 2024-12-25T01:50:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations after incident review
-- checksum: dc49bd6899c4db20a3594b2ccb2490d9a935fe05ea2cc60885225af4983c36da
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: b1dd5d8979fe2f9c9935d86076c2dfd3dbd2ceae8dcb511524b0e162bac014c1
