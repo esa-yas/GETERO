@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23000
-- when: 2024-12-25T13:54:50Z
+- commit_index: 23001
+- when: 2024-12-25T14:31:10Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: 12b8de952dee55b555c3040dbae1eaf1a7d7d9f933cc9c04a320b594b2247537
+- kind: refactor
+- message: Simplify vector metadata schema mapping across packages
+- checksum: adb3f2e872dc7e87521b49152d7ab044ee779b24158f4d353838c6b124747c49
