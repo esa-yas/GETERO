@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23045
-- when: 2024-12-26T20:36:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23046
+- when: 2024-12-26T20:55:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix analytics timezone bucket edges in API gateway
-- checksum: 4665e8e42d54e32b4307473acde394cfc588af98074114b72b5869a5a5fb180f
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: 4831cc44b502d4c12d671f061a25e2ca05297de65eba6c58bc2358854376ae12
