@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23042
-- when: 2024-12-26T20:01:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23043
+- when: 2024-12-26T20:22:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image with better error codes
-- checksum: 3f298e3db3ec454c61acf6a811a848b6e676adc874314193af3ca70750c81607
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations across packages
+- checksum: 09e85dd1eefc4c1aaa713ad59b8bf483859933a7def69f31b3ee5aea0f5be56f
