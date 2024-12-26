@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23036
-- when: 2024-12-26T17:15:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23037
+- when: 2024-12-26T17:27:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: f4769c7f159ce5a283f7af807475b9980ae2eae598ec190845bf6e5f058ffa17
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: 481551aaf43f50498d97c51af54f618e22ac9aa79ae70eb42b36591aa9f3c464
