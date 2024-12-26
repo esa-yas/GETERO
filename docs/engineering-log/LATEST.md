@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23028
-- when: 2024-12-26T13:57:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23029
+- when: 2024-12-26T14:05:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes across packages
-- checksum: bae3782914001016c1f8b986b3c9b6945cf53e799efa0d2019c68ec68cfbd9e1
+- kind: feat
+- message: feat: Add chroma vector service to compose stack after incident review
+- checksum: 3c384d6a5c850919a4626fac53d4508948e4191fed7d02f1641d07ed2f61f264
