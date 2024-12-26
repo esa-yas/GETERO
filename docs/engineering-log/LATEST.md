@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23037
-- when: 2024-12-26T17:27:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23038
+- when: 2024-12-26T18:09:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: 481551aaf43f50498d97c51af54f618e22ac9aa79ae70eb42b36591aa9f3c464
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service (#6038)
+- checksum: cbd91ca666fec86e6f0841cfd3f02d27fd66dc7bb5fdf05357977ea480d8f553
