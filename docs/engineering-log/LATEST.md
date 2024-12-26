@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23038
-- when: 2024-12-26T18:09:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23039
+- when: 2024-12-26T18:53:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service (#6038)
-- checksum: cbd91ca666fec86e6f0841cfd3f02d27fd66dc7bb5fdf05357977ea480d8f553
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: 336c612421d1b76d461f764d53067e227851be7f0a40e26dea93902a40081ea2
