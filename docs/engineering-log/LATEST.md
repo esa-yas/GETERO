@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23014
-- when: 2024-12-26T02:32:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23015
+- when: 2024-12-26T03:26:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: ab9384788f43550d73286aae22e3bbe576b59cb177bbba62d051076161413b97
+- kind: feat
+- message: Add Kubernetes deployment manifests behind feature flag
+- checksum: 4934a217db8d54e6264d0bdba1a04112c29a5a1f0d6366ed69ef6b8655266f9c
