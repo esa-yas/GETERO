@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23044
-- when: 2024-12-26T20:33:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23045
+- when: 2024-12-26T20:36:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix RAG retriever empty corpus fallback (#6044)
-- checksum: dec757cbcb0fbb95cb1ddad362a3c804f96c66759764088a8065466e231dd834
+- message: fix: Fix analytics timezone bucket edges in API gateway
+- checksum: 4665e8e42d54e32b4307473acde394cfc588af98074114b72b5869a5a5fb180f
