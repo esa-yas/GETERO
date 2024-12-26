@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23041
-- when: 2024-12-26T19:45:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23042
+- when: 2024-12-26T20:01:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests for multi-tenant path
-- checksum: b48bfe17bce83adbdb5ae3e1be082633a9ad84f9b6f3e03708088ae14d09055d
+- kind: chore
+- message: chore: Update CI to build AI docker image with better error codes
+- checksum: 3f298e3db3ec454c61acf6a811a848b6e676adc874314193af3ca70750c81607
