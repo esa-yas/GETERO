@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23043
-- when: 2024-12-26T20:22:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23044
+- when: 2024-12-26T20:33:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations across packages
-- checksum: 09e85dd1eefc4c1aaa713ad59b8bf483859933a7def69f31b3ee5aea0f5be56f
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback (#6044)
+- checksum: dec757cbcb0fbb95cb1ddad362a3c804f96c66759764088a8065466e231dd834
