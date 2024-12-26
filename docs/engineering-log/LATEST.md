@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23034
-- when: 2024-12-26T17:03:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23035
+- when: 2024-12-26T17:13:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add natural language analytics query agent (#6034)
-- checksum: a6e7f25fba1d48c6d6085b4904276fd63d4d1568dca4a6e90383cc99b826f920
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 6273ffcd5f9b72b6747c9837651013080d2e08ecb52fb9ec3c5568d94bf7c87b
