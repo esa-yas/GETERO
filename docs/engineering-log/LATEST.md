@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23046
-- when: 2024-12-26T20:55:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23047
+- when: 2024-12-26T21:43:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim across packages
-- checksum: 4831cc44b502d4c12d671f061a25e2ca05297de65eba6c58bc2358854376ae12
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema behind feature flag
+- checksum: 89bd42bc463f07ab0eb9a5b343afd12b820267b9b0b11b5b5252ba580528ba65
