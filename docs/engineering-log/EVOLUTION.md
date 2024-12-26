@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23017 / 37897
+Progress: 23018 / 37897
 
-- `2024-12-24T22:06:14Z` — **Marcus Webb**: Fix embedding batch size overflow
 - `2024-12-24T22:20:40Z` — **Jonah Blake**: Add revenue analytics aggregation jobs (#5979)
 - `2024-12-24T22:22:59Z` — **Ava Chen**: Refactor authentication service architecture
 - `2024-12-24T22:50:30Z` — **Priya Nair**: feat: Add RAG document ingest pipeline behind feature flag
@@ -44,3 +43,4 @@ Progress: 23017 / 37897
 - `2024-12-26T03:26:16Z` — **Sofia Park**: Add Kubernetes deployment manifests behind feature flag
 - `2024-12-26T03:27:29Z` — **Grace Osei**: fix: Fix embedding batch size overflow (#6016)
 - `2024-12-26T07:09:39Z` — **Theo Martin**: feat: Add RAG document ingest pipeline
+- `2024-12-26T07:31:43Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs

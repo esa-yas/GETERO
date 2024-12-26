@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23017
-- when: 2024-12-26T07:09:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23018
+- when: 2024-12-26T07:31:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: 1081f093045089e4c0d8d493a3052ae0e4a9cea864cfb1d121138d1daadfa9e3
+- message: feat: Add read-replica routing guidance in docs
+- checksum: e8cb24033b296046cdc836c81df456fc6fba71a721daef0eefe1166cc9975ef3
