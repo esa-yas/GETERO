@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23016
-- when: 2024-12-26T03:27:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23017
+- when: 2024-12-26T07:09:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow (#6016)
-- checksum: d502b8eb112b69909b5484a6141eead9295d94d0418e5219595673ed09b8e193
+- kind: feat
+- message: feat: Add RAG document ingest pipeline
+- checksum: 1081f093045089e4c0d8d493a3052ae0e4a9cea864cfb1d121138d1daadfa9e3
