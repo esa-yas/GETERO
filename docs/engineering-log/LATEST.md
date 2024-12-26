@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23012
-- when: 2024-12-26T02:10:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23013
+- when: 2024-12-26T02:16:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests (#6012)
-- checksum: 983823ea7ba16539243a962a6b9ba19db627ae5459712e8163f21cd37eea0c39
+- kind: docs
+- message: Add runbook for RAG reindex operations for multi-tenant path
+- checksum: 17a6ca1ab9d58089110be689940b464986a80e277946a208940609b3a1e919f8
