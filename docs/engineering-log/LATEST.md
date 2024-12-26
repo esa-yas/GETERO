@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23024
-- when: 2024-12-26T11:17:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23025
+- when: 2024-12-26T11:55:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent (#6024)
-- checksum: b8a6cb19e4bfc1444d89dbd7d8d80087f330ebdb86ffa718eb980f3517a32828
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
+- checksum: 1a8a45c273137cedb6afe726498522dde0c925ade62e70d11fc48370879164d4
