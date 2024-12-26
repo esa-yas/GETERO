@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23020
-- when: 2024-12-26T08:48:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23021
+- when: 2024-12-26T09:17:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 70de2858dbed2d975a049a9f08d1ef96c7e591eca141b0e2c516c8fa51ce49d6
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service after incident review
+- checksum: 31d965110ffafa9b9a9169257a2a6a2f1b819a93f8e31f30f85698cc5cc98340
