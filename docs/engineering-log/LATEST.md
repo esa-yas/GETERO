@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23052
-- when: 2024-12-27T01:25:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23053
+- when: 2024-12-27T03:03:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service with better error codes
-- checksum: fb519f3fb639067c303cd853d082d88db93094de18ebbb34daf1d986401daf0b
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: 8baf3d7b6881c41c710e6e5faf0f1573864457d476aa77fe31a63ba469035469
