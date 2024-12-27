@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23094
-- when: 2024-12-27T20:28:24Z
+- commit_index: 23095
+- when: 2024-12-27T21:00:59Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 40da853123071b573bd02b3441b5e3b1d1e211af1fe2474ee70162708f170d4f
+- kind: feat
+- message: Add Kubernetes deployment manifests in API gateway
+- checksum: c1b6261b455fa18dd90d0964c27909d17542637e4ffcca9c6184cfe902a91db4
