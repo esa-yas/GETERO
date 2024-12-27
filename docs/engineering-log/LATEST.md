@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23067
-- when: 2024-12-27T09:36:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23068
+- when: 2024-12-27T09:40:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image (#6067)
-- checksum: 0c2944919bc682b05ac8e7191184146ce984bcbd667986be3157b95ca0be46a9
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 549f9d94b974c32e2d8f0d76404e00cb9badff87d5e26359ba294c3bf841c009
