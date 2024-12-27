@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23074 / 37897
+Progress: 23075 / 37897
 
-- `2024-12-26T17:13:48Z` — **Noah Okonkwo**: feat: Add read-replica routing guidance in docs behind feature flag
 - `2024-12-26T17:15:14Z` — **Hannah Lind**: Fix RAG retriever empty corpus fallback
 - `2024-12-26T17:27:57Z` — **Marcus Webb**: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2024-12-26T18:09:07Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service (#6038)
@@ -44,3 +43,4 @@ Progress: 23074 / 37897
 - `2024-12-27T11:56:32Z` — **Jonah Blake**: feat: Add employee analytics retention metrics
 - `2024-12-27T13:06:19Z` — **Diego Alvarez**: refactor: Simplify vector metadata schema mapping
 - `2024-12-27T13:11:12Z` — **Amira Hassan**: Expand e2e coverage for AI assistant UI after incident review
+- `2024-12-27T13:34:37Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations
