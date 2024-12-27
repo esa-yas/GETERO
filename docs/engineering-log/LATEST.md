@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23068
-- when: 2024-12-27T09:40:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23069
+- when: 2024-12-27T09:41:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 549f9d94b974c32e2d8f0d76404e00cb9badff87d5e26359ba294c3bf841c009
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 0beae7c760e813593052e48a6ac472611011f9651045d3d61597cdb93fd1e01f
