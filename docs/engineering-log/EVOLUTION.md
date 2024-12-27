@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23051 / 37897
+Progress: 23052 / 37897
 
-- `2024-12-26T02:10:54Z` — **Hannah Lind**: feat: Add Kubernetes deployment manifests (#6012)
 - `2024-12-26T02:16:52Z` — **Kai Nakamura**: Add runbook for RAG reindex operations for multi-tenant path
 - `2024-12-26T02:32:31Z` — **Noah Okonkwo**: Add AI health and rag unit tests
 - `2024-12-26T03:26:16Z` — **Sofia Park**: Add Kubernetes deployment manifests behind feature flag
@@ -44,3 +43,4 @@ Progress: 23051 / 37897
 - `2024-12-26T23:19:35Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack (#6049)
 - `2024-12-27T00:24:22Z` — **Elena Rossi**: Tune Postgres work_mem for report queries (#6050)
 - `2024-12-27T01:22:22Z` — **Grace Osei**: feat: Add distributed tracing hooks with better error codes
+- `2024-12-27T01:25:41Z` — **Noah Okonkwo**: fix: Fix k8s probe path mismatch for AI service with better error codes
