@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23089
-- when: 2024-12-27T18:08:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23090
+- when: 2024-12-27T18:51:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Add runbook for RAG reindex operations with better error codes
-- checksum: 6aea3f96d9bb628eedaa6cfdb5eaa200bf6d73267261fb6f2f0512449f3eaa84
+- message: docs: Publish analytics metric catalog (#6090)
+- checksum: 9df828c9f6f44248847d49e73b448f9222436650655036ea0489d5647f6ae2ed
