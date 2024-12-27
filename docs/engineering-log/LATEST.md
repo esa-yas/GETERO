@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23080
-- when: 2024-12-27T16:17:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23081
+- when: 2024-12-27T16:31:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs (#6080)
-- checksum: 635729bce4642e58149011812b79e3ba79f42cbcbdeb83ed49d059a6451973a2
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: bd98f38f5a0b68f038b1d5e2c31866cd141886390f2ed36859c08963f70c89b4
