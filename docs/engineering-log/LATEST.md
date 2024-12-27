@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23075
-- when: 2024-12-27T13:34:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23076
+- when: 2024-12-27T14:36:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: dd42f2fe143f619aa7f6761df351567aedcf3adc021e13df37f0f8c1db5659e2
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback across packages
+- checksum: 1ce2ee9c4eeb00cb2caa253108754c12a8f65147efe37f54746503b1b0291b7f
