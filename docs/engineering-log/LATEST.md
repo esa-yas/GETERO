@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23066
-- when: 2024-12-27T09:32:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23067
+- when: 2024-12-27T09:36:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations across packages
-- checksum: a445d1a203e9a0b25b18f74f934871d499f6fe8080aabf507f5718b33b26de6f
+- kind: chore
+- message: chore: Update CI to build AI docker image (#6067)
+- checksum: 0c2944919bc682b05ac8e7191184146ce984bcbd667986be3157b95ca0be46a9
