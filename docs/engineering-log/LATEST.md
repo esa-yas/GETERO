@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23084
-- when: 2024-12-27T17:09:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23085
+- when: 2024-12-27T17:14:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder behind feature flag
-- checksum: fd57981677b3e4dfb86f00ce434ebec891faca5ce470e43c288874b7267a5cc4
+- message: Add employee analytics retention metrics
+- checksum: 4c34b1feecd83ffc222f5f80c1d3a2c3a24de55034af1616a095f694f62d7981
