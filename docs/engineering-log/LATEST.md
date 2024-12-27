@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23077
-- when: 2024-12-27T14:46:50Z
+- commit_index: 23078
+- when: 2024-12-27T14:54:46Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 426a67f9585ae5b28910e359130496c9b9570fa21ab2286a369c3f881de31ab1
+- kind: chore
+- message: chore: Bump Next.js to patched security release across packages
+- checksum: 985b24a2b613c2deb8735c1baa453965ffff9ac5c84361253b6c9d756f897fde
