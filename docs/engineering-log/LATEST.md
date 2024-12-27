@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23060
-- when: 2024-12-27T07:17:20Z
+- commit_index: 23061
+- when: 2024-12-27T08:06:25Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state across packages
-- checksum: 4dfe82314c4f1962ce68e7c448d8456645faa4eed321e3cf1d792b31409a0a40
+- kind: feat
+- message: Add learning analytics completion funnels behind feature flag
+- checksum: ad0e51919dd5b4ab4ca9e68c1394b0841e64da53a9986f4b1fb053f69b02e154
