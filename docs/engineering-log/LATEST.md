@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23085
-- when: 2024-12-27T17:14:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23086
+- when: 2024-12-27T17:37:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics
-- checksum: 4c34b1feecd83ffc222f5f80c1d3a2c3a24de55034af1616a095f694f62d7981
+- kind: docs
+- message: docs: Document AI microservice threat model for multi-tenant path
+- checksum: 95fb83e38628e86311b7e197311c55dca04784f0065c6ff470f4b978bf0d5485
