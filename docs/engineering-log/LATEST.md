@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23063
-- when: 2024-12-27T09:07:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23064
+- when: 2024-12-27T09:24:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add read-replica routing guidance in docs with better error codes
-- checksum: 4727ac2edae001d1989ec80561f160ea6f69c38e5ea8070864c8f1cdf3390199
+- message: feat: Add RAG document ingest pipeline behind feature flag
+- checksum: 1ef51e0aecc14b96e1fe2595dc26d0bee0876177dc035832b6ab21ef7976c150
