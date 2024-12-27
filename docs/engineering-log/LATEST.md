@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23059
-- when: 2024-12-27T07:08:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23060
+- when: 2024-12-27T07:17:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: 68f54c2710061e196e8ddbbb4b6834513958c09fc2d555b76556a90acecf88cc
+- message: Fix workflow run stuck in running state across packages
+- checksum: 4dfe82314c4f1962ce68e7c448d8456645faa4eed321e3cf1d792b31409a0a40
