@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23079
-- when: 2024-12-27T15:19:18Z
+- commit_index: 23080
+- when: 2024-12-27T16:17:01Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: 46fbc1bdea3951b35f679abd4b888cf3d6da9de14a0ce826c390bc396d57a68b
+- message: Add read-replica routing guidance in docs (#6080)
+- checksum: 635729bce4642e58149011812b79e3ba79f42cbcbdeb83ed49d059a6451973a2
