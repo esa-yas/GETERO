@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23055
-- when: 2024-12-27T03:48:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23056
+- when: 2024-12-27T04:01:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints for multi-tenant path
-- checksum: d07a953c63d3e9cccc075df470931fb296e291ab97ef89a8632a0ea45665fd52
+- kind: refactor
+- message: Simplify vector metadata schema mapping after incident review
+- checksum: 36ca5d9b8aee395f387838c596a77bc2c890fa2d2dc948d3889c27a492e9901d
