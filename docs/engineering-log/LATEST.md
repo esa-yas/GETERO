@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23050
-- when: 2024-12-27T00:24:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23051
+- when: 2024-12-27T01:22:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries (#6050)
-- checksum: e3d7fb82aaea9d53cc7d368fb293bcf323c93c6581238f79d0a6e2f9a6e63463
+- kind: feat
+- message: feat: Add distributed tracing hooks with better error codes
+- checksum: 36f125e0daf64180a47fc2b0769926372ec5efd0c9b605ceec054fe23caa1f23
