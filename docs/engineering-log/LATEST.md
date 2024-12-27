@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23064
-- when: 2024-12-27T09:24:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23065
+- when: 2024-12-27T09:31:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline behind feature flag
-- checksum: 1ef51e0aecc14b96e1fe2595dc26d0bee0876177dc035832b6ab21ef7976c150
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: 52956fd5f5e857870b2ddf5bb1c958deebe6c2a6757934d0fb02ae7595c3701b
