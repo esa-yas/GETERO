@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23072
-- when: 2024-12-27T11:56:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23073
+- when: 2024-12-27T13:06:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics
-- checksum: e8f868b6ae49aa7470806f2e5ca35f152dd9d819eae29c6dcc90383292d6aa26
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 63613bd6cdbd334673682a644d4df97209fc2da5dae088527a2edf621cb54639
