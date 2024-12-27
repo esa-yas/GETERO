@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23087
-- when: 2024-12-27T17:37:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23088
+- when: 2024-12-27T17:52:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model in API gateway
-- checksum: b04f749bca5e581216f8142956b1b11c2a2954f294dc32fbef4d1815aaf9230d
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 03c9de9e39c2c7b28ea0f5bf63a4e07e7e990fe205eb0d717e20b73de10ab2e0
