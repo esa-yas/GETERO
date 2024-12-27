@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23054
-- when: 2024-12-27T03:38:20Z
+- commit_index: 23055
+- when: 2024-12-27T03:48:11Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls after incident review
-- checksum: 4ef21382bab1a8ab90815f4233713c154f730a2364a7adda20188de6c0b395b3
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints for multi-tenant path
+- checksum: d07a953c63d3e9cccc075df470931fb296e291ab97ef89a8632a0ea45665fd52
