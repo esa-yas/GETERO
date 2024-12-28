@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23104
-- when: 2024-12-28T10:03:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23105
+- when: 2024-12-28T10:29:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: cecac2734cb61f6814dcbe1936683840e30f13166aab288477e7f38ae8f765f4
+- message: test: Expand e2e coverage for AI assistant UI with better error codes
+- checksum: 11679278ff2d301e7953e038ccdae9e257ed3e1025610726ce7bfa545e0b2375
