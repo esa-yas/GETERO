@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23110
-- when: 2024-12-28T16:52:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23111
+- when: 2024-12-28T17:53:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: 0033ff26dfff422f6a2c08d6d09f1484847d224186e5886fbbffcdb3d197e7ca
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: dfcb3c4703982372cbf6756e4a08fbaf6fc2431f1c7cffc7965ea0ee682206d8
