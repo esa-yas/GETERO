@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23106
-- when: 2024-12-28T11:07:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23107
+- when: 2024-12-28T11:52:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Prometheus metrics exposition
-- checksum: 8cf99a8926373ce7b6ed4f068bac997501671b1e8e63815a84d20e3216d6cde6
+- message: feat: Add AI-generated executive report endpoint behind feature flag
+- checksum: 489e048619363ef13c0a6d0fb3714aba355b97a6c0e39250454924896cf9d03f
