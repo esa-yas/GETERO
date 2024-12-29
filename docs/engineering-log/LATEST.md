@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23117
-- when: 2024-12-29T15:02:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23118
+- when: 2024-12-29T16:05:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: 99e44e11e7822db3e5e6dc8d077f1f76eb361df3f2b0a6e47b548e4fbb4916ef
+- message: test: Add workflow runner failure-path tests with better error codes
+- checksum: e38c93147c27e4c5cb309712f8b7ba6cd1832cae5974943ad05f02db0f1fa50e
