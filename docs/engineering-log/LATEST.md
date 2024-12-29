@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23115
-- when: 2024-12-29T01:56:24Z
+- commit_index: 23116
+- when: 2024-12-29T09:13:07Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: 8ecde50b6f6dfcceccf71c6a2ce17b432611b3aedabd1fa7ba32bbb3da2b95b1
+- kind: feat
+- message: Add chroma vector service to compose stack with better error codes
+- checksum: 14a35063033399bbcb09fb3ab65fde71dce0827e877be3775ba4ea5100a73ebd
