@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23119
-- when: 2024-12-29T16:59:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23120
+- when: 2024-12-29T18:25:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs behind feature flag
-- checksum: bf5c7b847bbaf0380f6b70e1b25fa67b7caa066c6b19cee90940f892feac56eb
+- kind: chore
+- message: Bump Next.js to patched security release with better error codes
+- checksum: dd292d760297921536cd0c3e98dd0c3a1c0ccb8e2b73512c4307511a95558e91
