@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23152 / 37897
+Progress: 23153 / 37897
 
-- `2024-12-28T19:54:43Z` — **Grace Osei**: refactor: Simplify vector metadata schema mapping for multi-tenant path
 - `2024-12-28T20:01:07Z` — **Hannah Lind**: docs: Document AI microservice threat model
 - `2024-12-29T01:56:24Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI
 - `2024-12-29T09:13:07Z` — **Hannah Lind**: Add chroma vector service to compose stack with better error codes
@@ -44,3 +43,4 @@ Progress: 23152 / 37897
 - `2024-12-30T21:19:14Z` — **Jonah Blake**: Add automated workflow definition model (#6150)
 - `2024-12-30T22:06:11Z` — **Theo Martin**: Parallelize analytics snapshot workers across packages
 - `2024-12-30T23:32:05Z` — **Sofia Park**: chore: Bump Next.js to patched security release after incident review
+- `2024-12-30T23:41:10Z` — **Hannah Lind**: Document Kubernetes capacity planning
