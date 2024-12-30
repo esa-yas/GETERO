@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23131
-- when: 2024-12-30T13:13:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23132
+- when: 2024-12-30T13:32:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image for multi-tenant path
-- checksum: 7161c110ad0a509f4682d4950bef641b599f0d351db0a80eb782be8503c059f3
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: 314b273b2e00502e27c1bf4536de6adcf4e521a5c16a84931fca8f8c5cdd722e
