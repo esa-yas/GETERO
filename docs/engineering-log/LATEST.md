@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23142
-- when: 2024-12-30T18:22:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23143
+- when: 2024-12-30T18:41:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix RAG retriever empty corpus fallback across packages
-- checksum: 7efbd9b1f24dcfc3a3af7beb479adb3a5763d53142a0d0b6295a91023351c66f
+- message: Fix AI JWT forwarding tenant claim with better error codes
+- checksum: 3553fc301293a19ec33dae321e5bc6810331ca398d5e1f5df016422f34e3740c
