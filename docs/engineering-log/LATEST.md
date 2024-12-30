@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23144
-- when: 2024-12-30T18:42:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23145
+- when: 2024-12-30T19:08:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release with better error codes
-- checksum: 9020f1d9ec9b73a0ccaafd76f35a8bbedff1c9aadcd566c1179a36b382e07b46
+- kind: feat
+- message: feat: Add learning analytics completion funnels behind feature flag
+- checksum: 10c25358b63cd95ae36172d174d06a1998045bc14368e3d5aff18c4e83a86411
