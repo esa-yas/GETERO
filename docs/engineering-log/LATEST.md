@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23145
-- when: 2024-12-30T19:08:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23146
+- when: 2024-12-30T20:11:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels behind feature flag
-- checksum: 10c25358b63cd95ae36172d174d06a1998045bc14368e3d5aff18c4e83a86411
+- kind: security
+- message: Harden service-to-service mTLS documentation with better error codes
+- checksum: 21e3fceb544eb78672e028f10c4672405fbacec42221c8ae8a220f46bc83d417
