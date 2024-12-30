@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23141
-- when: 2024-12-30T18:13:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23142
+- when: 2024-12-30T18:22:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
-- checksum: bf974de311a49ce460e4467d0bb2b6cdb56d1b217b9bfa3ecc55116827347dfd
+- message: Fix RAG retriever empty corpus fallback across packages
+- checksum: 7efbd9b1f24dcfc3a3af7beb479adb3a5763d53142a0d0b6295a91023351c66f
