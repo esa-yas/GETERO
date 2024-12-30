@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23150
-- when: 2024-12-30T21:19:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23151
+- when: 2024-12-30T22:06:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model (#6150)
-- checksum: aef347bb24831d97c28904423a8c4fc11efc55ebb2528f779e4ed5c79d99cedf
+- kind: perf
+- message: Parallelize analytics snapshot workers across packages
+- checksum: b2854672d049618fc40ce548c86cdae4b78fb108cd14c388587caf9f53834ab3
