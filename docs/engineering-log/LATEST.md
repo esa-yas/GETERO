@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23122
-- when: 2024-12-29T22:59:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23123
+- when: 2024-12-30T03:28:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 5148ee2117dbf1d93d65353e274e9b9debffb9a75e1e5e7c84dbd76cc6b4d1ce
+- kind: feat
+- message: Add RAG document ingest pipeline (#6123)
+- checksum: 0fc8adf429288a9ea634a73b7abaf86c9e6cd62f83ec80bf9bc79ec92ab46500
