@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23135
-- when: 2024-12-30T14:47:06Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23136
+- when: 2024-12-30T15:12:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add revenue analytics aggregation jobs with better error codes
-- checksum: 2f823217df6d60039c8aec281f27f321e23613429b2b45acb833f265d3ca206e
+- message: Add chroma vector service to compose stack in API gateway
+- checksum: 1ce45ec7ef8054eea5cf5df2d3eeacd7572316b4369a386b85774bf970463c08
