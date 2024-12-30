@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23143
-- when: 2024-12-30T18:41:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23144
+- when: 2024-12-30T18:42:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim with better error codes
-- checksum: 3553fc301293a19ec33dae321e5bc6810331ca398d5e1f5df016422f34e3740c
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: 9020f1d9ec9b73a0ccaafd76f35a8bbedff1c9aadcd566c1179a36b382e07b46
