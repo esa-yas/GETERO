@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23151
-- when: 2024-12-30T22:06:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23152
+- when: 2024-12-30T23:32:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers across packages
-- checksum: b2854672d049618fc40ce548c86cdae4b78fb108cd14c388587caf9f53834ab3
+- kind: chore
+- message: chore: Bump Next.js to patched security release after incident review
+- checksum: 5aa56b5aeea296bdebc4e7961e8fc4e8e3965dcacf0a18993689c7acd4cf014f
