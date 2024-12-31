@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23161
-- when: 2024-12-31T09:42:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23162
+- when: 2024-12-31T10:53:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping (#6161)
-- checksum: ee5599b838a74adda3e89ca6d0e05f148eb748dd9e3ffd9e4ef4a61e58883605
+- kind: security
+- message: Enforce SSO session policy scaffolding (#6162)
+- checksum: 6b88c4de010c38db71a4e34bbae7d05d24fc88d0de1746d12fa2917152f9e2d9
