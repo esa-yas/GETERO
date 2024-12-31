@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23177
-- when: 2024-12-31T16:41:34Z
+- commit_index: 23178
+- when: 2024-12-31T16:47:54Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots
-- checksum: 3bf825b3e9c9ecab76c0ec397cf04c3082434c130bdd3eaa1e04fca495d19ab6
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: 20a514ff6e911071119b7f6bb8c341d4b84a9de900383e26515a169971fb80c5
