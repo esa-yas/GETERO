@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23154
-- when: 2024-12-31T01:17:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23155
+- when: 2024-12-31T04:11:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI tutoring agent for LMS lessons
-- checksum: e0b7b88a889c1c7a2f73351aa77777ae1d7c620023398c35e4fb4b6b07f523a3
+- message: Add company knowledge assistant chat API
+- checksum: f4f0a6b3a3be45b6979e0862b819f5841bed170ce934e78c528dae2c9dd3a107
