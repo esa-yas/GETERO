@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23189
-- when: 2024-12-31T20:17:34Z
+- commit_index: 23190
+- when: 2024-12-31T20:30:49Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release after incident review
-- checksum: 3deea4d09fbbb36a79144f48fe34920f860f2c4db1978de72bd045d25066e816
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: 97d0db1a7fdcbb242c1afe5d9fa2bd32990f870e30c7db41ac7307974fd66ccc
