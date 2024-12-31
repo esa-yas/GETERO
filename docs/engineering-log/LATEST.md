@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23167
-- when: 2024-12-31T12:50:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23168
+- when: 2024-12-31T13:18:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API across packages
-- checksum: 4cb974cd33cd97f905b76c1db2b7442fd288a4ab2f9b133d06c99a8430fa57cc
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls in API gateway
+- checksum: b361b7a856a857199c152c1ea22aa218edc316f9d4ef72637c51af1fad852d51
