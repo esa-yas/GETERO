@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23155
-- when: 2024-12-31T04:11:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23156
+- when: 2024-12-31T05:51:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: f4f0a6b3a3be45b6979e0862b819f5841bed170ce934e78c528dae2c9dd3a107
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: e0d2343ec2d29c726d625a7acd0df552906a2929bdf1e600ca0292c9d888d4ac
