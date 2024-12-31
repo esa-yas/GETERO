@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23181
-- when: 2024-12-31T17:31:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23182
+- when: 2024-12-31T18:55:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes (#6181)
-- checksum: b5b1147f56a91e692a3e115625645821da6ac05dd92e9f3db9bd8ccf3d602ac9
+- kind: feat
+- message: Add project analytics burndown endpoints (#6182)
+- checksum: 54939a2560f1f77c4d1900d0ad1d5185f52d1245eb30dac56d43ab22b7c10899
