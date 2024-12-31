@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23179 / 37897
+Progress: 23180 / 37897
 
-- `2024-12-30T17:42:36Z` — **Theo Martin**: fix: Fix k8s probe path mismatch for AI service across packages
 - `2024-12-30T18:13:36Z` — **Marcus Webb**: fix: Fix Redis cache stampede on KPI endpoints in API gateway
 - `2024-12-30T18:22:27Z` — **Kai Nakamura**: Fix RAG retriever empty corpus fallback across packages
 - `2024-12-30T18:41:50Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim with better error codes
@@ -44,3 +43,4 @@ Progress: 23179 / 37897
 - `2024-12-31T16:41:34Z` — **Leo Petrov**: feat: Add Redis cache layer for analytics snapshots
 - `2024-12-31T16:47:54Z` — **Leo Petrov**: security: Harden service-to-service mTLS documentation
 - `2024-12-31T16:47:59Z` — **Amira Hassan**: Add distributed tracing hooks
+- `2024-12-31T17:05:57Z` — **Elena Rossi**: refactor: Split analytics compute from presentation APIs for multi-tenant path
