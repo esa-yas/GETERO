@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23184
-- when: 2024-12-31T19:29:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23185
+- when: 2024-12-31T19:32:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes in API gateway
-- checksum: 905d4eeb0a2ecae806249a4d32c3a168d8669f3ac2dfb124b9c9a3100fe87cec
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs with better error codes
+- checksum: 9c5bb0dedc01f70738ca85ec5134614e08d7ef2e6829b4ffccb2c822fdee07bd
