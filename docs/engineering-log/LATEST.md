@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23182
-- when: 2024-12-31T18:55:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23183
+- when: 2024-12-31T19:23:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints (#6182)
-- checksum: 54939a2560f1f77c4d1900d0ad1d5185f52d1245eb30dac56d43ab22b7c10899
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 327d2c2222537c14e00c8c4d35ab2e065aad849eaff74384db58be24d1124806
