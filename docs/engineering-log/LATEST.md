@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23186
-- when: 2024-12-31T19:50:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23187
+- when: 2024-12-31T20:10:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow after incident review
-- checksum: ff731d1f44500a9b46c629d4089c1f64fc84d281f7c2e0f63d8dbca0a6359dd5
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 6481487d4bd70cfb6a2577d9505db4307dde62aadcb6762e617aeaf3dca18c3e
