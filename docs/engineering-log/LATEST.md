@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23168
-- when: 2024-12-31T13:18:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23169
+- when: 2024-12-31T13:23:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls in API gateway
-- checksum: b361b7a856a857199c152c1ea22aa218edc316f9d4ef72637c51af1fad852d51
+- kind: docs
+- message: Document AI microservice threat model in API gateway
+- checksum: 78affe688947c0ef30c06aecb1bd0fd6197868479d88849ba83925a68f458183
