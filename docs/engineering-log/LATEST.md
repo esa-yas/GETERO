@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23169
-- when: 2024-12-31T13:23:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23170
+- when: 2024-12-31T13:24:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model in API gateway
-- checksum: 78affe688947c0ef30c06aecb1bd0fd6197868479d88849ba83925a68f458183
+- kind: perf
+- message: Optimize vector similarity search filters by org in API gateway
+- checksum: 0bd0d4a68ee5382b6843f6091fc19f6928e3b98539e7128be1c0c92559a433c6
