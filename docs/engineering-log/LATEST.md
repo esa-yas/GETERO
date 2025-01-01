@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23213
-- when: 2025-01-01T13:46:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23214
+- when: 2025-01-01T13:58:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: 5a208ea1a8d9975cb5049bb3f19940941e5f517682d4dffd6f05eaec80b644c3
+- kind: fix
+- message: Fix workflow run stuck in running state in API gateway
+- checksum: 7da3d6225136c985cd0f649b63cebace0d6f49113fcf979e95283aa825c2b4f2
