@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23209 / 37897
+Progress: 23210 / 37897
 
-- `2024-12-31T13:24:47Z` — **Amira Hassan**: Optimize vector similarity search filters by org in API gateway
 - `2024-12-31T13:37:17Z` — **Ava Chen**: Fix analytics timezone bucket edges after incident review
 - `2024-12-31T13:51:49Z` — **Jonah Blake**: fix: Fix analytics timezone bucket edges (#6172)
 - `2024-12-31T14:27:42Z` — **Jonah Blake**: docs: Publish analytics metric catalog after incident review
@@ -44,3 +43,4 @@ Progress: 23209 / 37897
 - `2025-01-01T12:39:44Z` — **Elena Rossi**: chore: Bump Next.js to patched security release with better error codes
 - `2025-01-01T12:39:47Z` — **Elena Rossi**: Publish analytics metric catalog
 - `2025-01-01T12:45:07Z` — **Jonah Blake**: security: Isolate vector namespaces per organization after incident review
+- `2025-01-01T13:04:07Z` — **Jonah Blake**: Split analytics compute from presentation APIs after incident review
