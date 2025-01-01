@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23226 / 37897
+Progress: 23227 / 37897
 
-- `2024-12-31T20:10:41Z` — **Grace Osei**: fix: Fix AI JWT forwarding tenant claim
 - `2024-12-31T20:13:46Z` — **Grace Osei**: feat: Add chroma vector service to compose stack
 - `2024-12-31T20:17:34Z` — **Grace Osei**: chore: Bump Next.js to patched security release after incident review
 - `2024-12-31T20:30:49Z` — **Grace Osei**: Add meeting summary generation workflow
@@ -44,3 +43,4 @@ Progress: 23226 / 37897
 - `2025-01-01T18:51:36Z` — **Grace Osei**: feat: Add project analytics burndown endpoints
 - `2025-01-01T19:56:39Z` — **Marcus Webb**: Add load test fixtures for KPI endpoints for multi-tenant path
 - `2025-01-01T20:07:35Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons across packages
+- `2025-01-01T20:34:08Z` — **Hannah Lind**: Document Kubernetes capacity planning (#6227)

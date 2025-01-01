@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23226
-- when: 2025-01-01T20:07:35Z
+- commit_index: 23227
+- when: 2025-01-01T20:34:08Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons across packages
-- checksum: 216e236f8f92eb536e782265779f991628966ef4d5ee2cc6689291b893fc3657
+- kind: docs
+- message: Document Kubernetes capacity planning (#6227)
+- checksum: c8690f6a7e8f9250bb5a1521cd3e84cfb708bbae8c086830441f1e28e36a7d3f
