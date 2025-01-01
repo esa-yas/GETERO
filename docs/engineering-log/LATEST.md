@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23203
-- when: 2025-01-01T10:27:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23204
+- when: 2025-01-01T11:16:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
-- checksum: a692252ba5fd245c26ede04af7be40f83b94ad9f6cc8905e338cb0262b827c47
+- kind: feat
+- message: feat: Add project analytics burndown endpoints across packages
+- checksum: bfb4e227bba07a9083a8b8bbefdf314efcb74147c1597e54ac7413fdf0c93e51
