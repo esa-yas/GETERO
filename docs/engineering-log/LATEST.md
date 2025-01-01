@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23208
-- when: 2025-01-01T12:39:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23209
+- when: 2025-01-01T12:45:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: bbda30331e05855e4d5ccec3f93a84c7a5423b89291737453b9a260d2b1895ad
+- kind: security
+- message: security: Isolate vector namespaces per organization after incident review
+- checksum: 801c8e99fcac9ffa2ee44353d080cdcc9e858b987e316bf3109460fb866f04e2
