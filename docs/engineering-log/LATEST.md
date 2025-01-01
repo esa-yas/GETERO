@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23229
-- when: 2025-01-01T21:28:01Z
+- commit_index: 23230
+- when: 2025-01-01T22:26:04Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder after incident review
-- checksum: 47e0c77bc869ef77bcc7be1c3531864e9574ba385a5aa4a6940f443cf13d6102
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 1a9bf8ac262f704bbe9c009ee494f21cfa490c2adca449d430572cd40d6061c1
