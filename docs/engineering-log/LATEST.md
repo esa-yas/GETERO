@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23204
-- when: 2025-01-01T11:16:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23205
+- when: 2025-01-01T11:39:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints across packages
-- checksum: bfb4e227bba07a9083a8b8bbefdf314efcb74147c1597e54ac7413fdf0c93e51
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: e0dec980e3f4d449fba8b54d1365746c6f41387876889b2534f63402bb3198a5
