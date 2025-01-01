@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23225
-- when: 2025-01-01T19:56:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23226
+- when: 2025-01-01T20:07:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints for multi-tenant path
-- checksum: 8a2f7fb70c8f1cd04e376a823b313ca70028a4293ac46e71b8556e0371d1082f
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons across packages
+- checksum: 216e236f8f92eb536e782265779f991628966ef4d5ee2cc6689291b893fc3657
