@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23198
-- when: 2025-01-01T08:22:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23199
+- when: 2025-01-01T08:30:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: c25d0bb2a7168c212ab6a61a4bc19e65867d7fd2ce52b2e9eaade06d79a7e791
+- kind: chore
+- message: Align compose healthchecks across services (#6199)
+- checksum: 27f9339712b48f19a4d9712f82219fbeb07d1f3656fae1cd1c6cb4de0ffa3cf4
