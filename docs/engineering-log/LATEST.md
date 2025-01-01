@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23206
-- when: 2025-01-01T12:12:43Z
+- commit_index: 23207
+- when: 2025-01-01T12:39:44Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 9b8216f13a2a0da2818a997033309e87805854714981546e39b508008929fca0
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: 37cfdac54b381bec46ebe115e1f3d196418371216eaabc504c1c7b3172ddbe0a
