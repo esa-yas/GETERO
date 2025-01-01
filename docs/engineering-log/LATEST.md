@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23224
-- when: 2025-01-01T18:51:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23225
+- when: 2025-01-01T19:56:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: 5177c9408644f6e973786fc834e36871bdc8d0baa26984e6c73a008b7c378cee
+- kind: test
+- message: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: 8a2f7fb70c8f1cd04e376a823b313ca70028a4293ac46e71b8556e0371d1082f
