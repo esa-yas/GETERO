@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23211
-- when: 2025-01-01T13:18:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23212
+- when: 2025-01-01T13:22:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog (#6211)
-- checksum: 8c1605114a4d7352cd7ab7e7f566fdbbb18607ae260fc69924e05a9feea2de2b
+- kind: feat
+- message: feat: Add distributed tracing hooks across packages
+- checksum: 5c0e528068d1420e058794e1fb69c7210d619153544be00dd826c6ac094a197e
