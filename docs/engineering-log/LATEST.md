@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23207
-- when: 2025-01-01T12:39:44Z
+- commit_index: 23208
+- when: 2025-01-01T12:39:47Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release with better error codes
-- checksum: 37cfdac54b381bec46ebe115e1f3d196418371216eaabc504c1c7b3172ddbe0a
+- kind: docs
+- message: Publish analytics metric catalog
+- checksum: bbda30331e05855e4d5ccec3f93a84c7a5423b89291737453b9a260d2b1895ad
