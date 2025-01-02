@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23234
-- when: 2025-01-02T07:55:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23235
+- when: 2025-01-02T08:02:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: 0d87a6b99edfd0c1268bf75dd72f5622e73851af13c31492016db788ef9f31cf
+- kind: fix
+- message: Fix workflow run stuck in running state behind feature flag
+- checksum: 62099c991198034485bb8e1022c0230c8cc5d9e9387d310db0a103cf626e0423
