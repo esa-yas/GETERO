@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23240
-- when: 2025-01-02T09:54:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23241
+- when: 2025-01-02T14:51:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons with better error codes
-- checksum: c54bfe604bd1651d5deae7a7b69f69e8f7c83cf8bbb4ef376bef6dd29650c2f6
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries in API gateway
+- checksum: cb1c32f0ec0f9dbb60b1cb773669926dc02593d4d9fbe4422cc6d92a81635563
