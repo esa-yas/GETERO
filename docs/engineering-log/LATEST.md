@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23237
-- when: 2025-01-02T08:42:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23238
+- when: 2025-01-02T08:46:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries behind feature flag
-- checksum: d517cd08fb0a32ff4f91e3a72004025083e086264e3c4da0e55f927156f45b6b
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#6238)
+- checksum: 3b0b239403537e174e1eb8422d628edf45dc4d1e78908b9db5fe8e27d6d0cf7a
