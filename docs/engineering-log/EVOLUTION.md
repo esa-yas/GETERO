@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23243 / 37897
+Progress: 23244 / 37897
 
-- `2025-01-01T11:16:46Z` — **Priya Nair**: feat: Add project analytics burndown endpoints across packages
 - `2025-01-01T11:39:08Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs
 - `2025-01-01T12:12:43Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning
 - `2025-01-01T12:39:44Z` — **Elena Rossi**: chore: Bump Next.js to patched security release with better error codes
@@ -44,3 +43,4 @@ Progress: 23243 / 37897
 - `2025-01-02T14:51:29Z` — **Elena Rossi**: perf: Tune Postgres work_mem for report queries in API gateway
 - `2025-01-02T15:07:48Z` — **Marcus Webb**: Redact PII from AI prompt logging with better error codes
 - `2025-01-02T15:57:07Z` — **Riley Brooks**: Split analytics compute from presentation APIs
+- `2025-01-02T17:11:10Z` — **Marcus Webb**: Add learning analytics completion funnels across packages

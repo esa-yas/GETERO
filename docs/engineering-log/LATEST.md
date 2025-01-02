@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23243
-- when: 2025-01-02T15:57:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23244
+- when: 2025-01-02T17:11:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: 08d062092af67d066aed9ecd61fb088130a9507c269672ed5a4d2b774715553e
+- kind: feat
+- message: Add learning analytics completion funnels across packages
+- checksum: f61dc268749ec3e14247495c5545f961254133e5afa3558f35b1b0d91b8bcc30
