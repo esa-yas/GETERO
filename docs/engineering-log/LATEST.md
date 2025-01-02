@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23247
-- when: 2025-01-02T17:42:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23248
+- when: 2025-01-02T19:12:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: e34ff14d2d641a4e9272d9e9fbafe58df38ba709998191a96902e415f53ce642
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: ac4ac7485cbe0114c02be00ced16abc3ea3a57b7e891dd8fec630687c85ed22d
