@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23239
-- when: 2025-01-02T09:45:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23240
+- when: 2025-01-02T09:54:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 7fde11af59b5287317239a82a983dbc64016135040a728a6ad2b46591b5a795f
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons with better error codes
+- checksum: c54bfe604bd1651d5deae7a7b69f69e8f7c83cf8bbb4ef376bef6dd29650c2f6
