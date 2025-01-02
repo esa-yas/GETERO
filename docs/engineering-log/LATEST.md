@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23231
-- when: 2025-01-02T02:50:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23232
+- when: 2025-01-02T06:41:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping for multi-tenant path
-- checksum: c48effcceed6a3b013bbb40694a0e3be46d1859adef1d8216c6b36f221622f6e
+- kind: security
+- message: Isolate vector namespaces per organization
+- checksum: 8cb3c1fcaa145dcad7c3d2b35821822ea23c76c42fe7ab0f665dcf3b769caa92
