@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23246
-- when: 2025-01-02T17:29:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23247
+- when: 2025-01-02T17:42:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Modularize LangChain tool registrations after incident review
-- checksum: e2b867982cae5a50627a8492b49871b4e8d50965b73ae6dbd1ff7c2c79d1a378
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: e34ff14d2d641a4e9272d9e9fbafe58df38ba709998191a96902e415f53ce642
