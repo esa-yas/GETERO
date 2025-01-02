@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23232
-- when: 2025-01-02T06:41:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23233
+- when: 2025-01-02T07:45:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization
-- checksum: 8cb3c1fcaa145dcad7c3d2b35821822ea23c76c42fe7ab0f665dcf3b769caa92
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons
+- checksum: a83ecac17be80cd3c435cf1d1b109f983a432721b07c357e8e034b6eb067729c
