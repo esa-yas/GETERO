@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23241
-- when: 2025-01-02T14:51:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23242
+- when: 2025-01-02T15:07:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries in API gateway
-- checksum: cb1c32f0ec0f9dbb60b1cb773669926dc02593d4d9fbe4422cc6d92a81635563
+- kind: security
+- message: Redact PII from AI prompt logging with better error codes
+- checksum: 2add4804a248c00face029f1ade8cd145e339d3ad0709b2355264b6e224175d4
