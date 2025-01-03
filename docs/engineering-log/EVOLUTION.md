@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23272 / 37897
+Progress: 23273 / 37897
 
-- `2025-01-02T07:45:14Z` — **Kai Nakamura**: feat: Add AI tutoring agent for LMS lessons
 - `2025-01-02T07:55:28Z` — **Diego Alvarez**: test: Add analytics aggregation integration tests
 - `2025-01-02T08:02:00Z` — **Theo Martin**: Fix workflow run stuck in running state behind feature flag
 - `2025-01-02T08:40:33Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image across packages
@@ -44,3 +43,4 @@ Progress: 23272 / 37897
 - `2025-01-03T12:57:20Z` — **Ava Chen**: Add load test fixtures for KPI endpoints (#6270)
 - `2025-01-03T13:07:50Z` — **Hannah Lind**: test: Add analytics aggregation integration tests across packages
 - `2025-01-03T13:16:56Z` — **Jonah Blake**: Add project analytics burndown endpoints
+- `2025-01-03T13:27:00Z` — **Theo Martin**: refactor: Simplify vector metadata schema mapping after incident review
