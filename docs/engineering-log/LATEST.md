@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23260
-- when: 2025-01-03T07:15:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23261
+- when: 2025-01-03T07:49:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks in API gateway
-- checksum: fb2bc5394621799c9d4d88290513e90466149518ad4c2c6349922d070a431c60
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 9b2dab8288da8a7a69463ac2f4403c1263156662268e8fab6d421a6d0733c4ad
