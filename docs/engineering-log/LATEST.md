@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23254
-- when: 2025-01-03T00:34:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23255
+- when: 2025-01-03T01:04:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition with better error codes
-- checksum: 36f3c4888c5742a01248d936163a7dd06f564f84bd5d482ac9ee1fa15b6d749c
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 194e42679dcd0f6b7202dd2d5405c21baade6532ca462d293150904979810ce0
