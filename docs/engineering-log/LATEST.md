@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23283
-- when: 2025-01-03T19:50:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23284
+- when: 2025-01-03T21:04:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel (#6283)
-- checksum: 253d61fcaf349f8fa577063b2caa2d23880b16969390149183eb49c050a761b6
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes
+- checksum: 8186e6f511b26d1054bbad6f375adb7ae2c96505a1aca247e37cf0bf13277161
