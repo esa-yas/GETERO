@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23281
-- when: 2025-01-03T18:24:18Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23282
+- when: 2025-01-03T19:00:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: chore
-- message: Bump Next.js to patched security release with better error codes
-- checksum: 710a997ad3f82a647167228e8b464310f2eee6aeabd52e6706e4cc91f12bbffd
+- message: Bump Next.js to patched security release in API gateway
+- checksum: f100394d6116f9786c5c194d8a28c8106e35a905246c569c90d2983278b66298

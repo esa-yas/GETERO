@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23281 / 37897
+Progress: 23282 / 37897
 
-- `2025-01-02T15:07:48Z` — **Marcus Webb**: Redact PII from AI prompt logging with better error codes
 - `2025-01-02T15:57:07Z` — **Riley Brooks**: Split analytics compute from presentation APIs
 - `2025-01-02T17:11:10Z` — **Marcus Webb**: Add learning analytics completion funnels across packages
 - `2025-01-02T17:17:59Z` — **Grace Osei**: security: Harden service-to-service mTLS documentation behind feature flag
@@ -44,3 +43,4 @@ Progress: 23281 / 37897
 - `2025-01-03T16:47:14Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine in API gateway
 - `2025-01-03T16:54:15Z` — **Kai Nakamura**: Fix embedding batch size overflow
 - `2025-01-03T18:24:18Z` — **Amira Hassan**: Bump Next.js to patched security release with better error codes
+- `2025-01-03T19:00:24Z` — **Riley Brooks**: Bump Next.js to patched security release in API gateway
