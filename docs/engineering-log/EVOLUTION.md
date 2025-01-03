@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23275 / 37897
+Progress: 23276 / 37897
 
-- `2025-01-02T08:40:33Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image across packages
 - `2025-01-02T08:42:28Z` — **Leo Petrov**: perf: Tune Postgres work_mem for report queries behind feature flag
 - `2025-01-02T08:46:50Z` — **Diego Alvarez**: Add load test fixtures for KPI endpoints (#6238)
 - `2025-01-02T09:45:58Z` — **Hannah Lind**: test: Add load test fixtures for KPI endpoints
@@ -44,3 +43,4 @@ Progress: 23275 / 37897
 - `2025-01-03T13:27:00Z` — **Theo Martin**: refactor: Simplify vector metadata schema mapping after incident review
 - `2025-01-03T14:09:38Z` — **Kai Nakamura**: Update ADR for vector database choice across packages
 - `2025-01-03T14:17:42Z` — **Diego Alvarez**: security: Add allowlist for outbound AI tool calls in API gateway
+- `2025-01-03T15:57:39Z` — **Marcus Webb**: feat: Add RAG document ingest pipeline (#6276)

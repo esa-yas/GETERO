@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23275
-- when: 2025-01-03T14:17:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23276
+- when: 2025-01-03T15:57:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls in API gateway
-- checksum: 14fec6f00015c3934d1e08a4d6bb611acd85a4ece0d93cd6380eec30d847a7b8
+- kind: feat
+- message: feat: Add RAG document ingest pipeline (#6276)
+- checksum: 8eb6ef35c69b01b5f4d968deeb5fb10959b64bc89e9ba369574bdf025b14794e
