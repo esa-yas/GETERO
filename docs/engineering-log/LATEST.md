@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23263
-- when: 2025-01-03T08:27:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23264
+- when: 2025-01-03T08:59:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints for multi-tenant path
-- checksum: ca2695bad4123cbca0e92705eecae85a8dbff2ccedd8205defced51f954bf579
+- kind: refactor
+- message: Modularize LangChain tool registrations behind feature flag
+- checksum: 02b5e1c982352e09af52e9476cbff79e67d151fbe6bf79b7d9552a9a8912721c
