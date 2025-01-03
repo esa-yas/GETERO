@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23258
-- when: 2025-01-03T05:19:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23259
+- when: 2025-01-03T06:13:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries in API gateway
-- checksum: 3c7d8b8702702f1d08ecaf9345af85d09616e23f85429d5e82e732018f454d84
+- kind: chore
+- message: chore: Bump Next.js to patched security release for multi-tenant path
+- checksum: 5b4bd42178f3f624111ffad20344acd4242670c4cb0123874b664281fadffe3d
