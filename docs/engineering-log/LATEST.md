@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23280
-- when: 2025-01-03T16:54:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23281
+- when: 2025-01-03T18:24:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 605f32f781220b3d68e7d84b69e8f9ae2a0b844f4724596325c7bf72fdd5ceb2
+- kind: chore
+- message: Bump Next.js to patched security release with better error codes
+- checksum: 710a997ad3f82a647167228e8b464310f2eee6aeabd52e6706e4cc91f12bbffd
