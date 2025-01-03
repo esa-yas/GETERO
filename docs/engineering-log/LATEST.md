@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23270
-- when: 2025-01-03T12:57:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23271
+- when: 2025-01-03T13:07:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: test
-- message: Add load test fixtures for KPI endpoints (#6270)
-- checksum: a95deb4db616089c62b66cc4d6c7c8873d5c48f8814cf522e87e781fe194112f
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: 494db53a7d56f03a85339b69b88bb74b67efa390d63d80408fc63286c0283d44
