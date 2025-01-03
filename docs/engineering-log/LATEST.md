@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23264
-- when: 2025-01-03T08:59:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23265
+- when: 2025-01-03T09:11:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations behind feature flag
-- checksum: 02b5e1c982352e09af52e9476cbff79e67d151fbe6bf79b7d9552a9a8912721c
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 8b4211059dc8fbeb5b13ecb0f8d7d2c033a745abd4de1458d928b5dc5372620d
