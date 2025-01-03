@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23276
-- when: 2025-01-03T15:57:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23277
+- when: 2025-01-03T16:15:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline (#6276)
-- checksum: 8eb6ef35c69b01b5f4d968deeb5fb10959b64bc89e9ba369574bdf025b14794e
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: 75318e1e7de2687b6fb737739bff58a5050929d88b596cd64d29877def9d3158
