@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23279
-- when: 2025-01-03T16:47:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23280
+- when: 2025-01-03T16:54:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine in API gateway
-- checksum: b7b8ea438c8f3d269d74ef69a001de4eee2283f3cd43e9937d492b04788326f6
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 605f32f781220b3d68e7d84b69e8f9ae2a0b844f4724596325c7bf72fdd5ceb2

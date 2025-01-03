@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23279 / 37897
+Progress: 23280 / 37897
 
-- `2025-01-02T09:54:23Z` — **Riley Brooks**: Add AI tutoring agent for LMS lessons with better error codes
 - `2025-01-02T14:51:29Z` — **Elena Rossi**: perf: Tune Postgres work_mem for report queries in API gateway
 - `2025-01-02T15:07:48Z` — **Marcus Webb**: Redact PII from AI prompt logging with better error codes
 - `2025-01-02T15:57:07Z` — **Riley Brooks**: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 23279 / 37897
 - `2025-01-03T16:15:28Z` — **Leo Petrov**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2025-01-03T16:36:50Z` — **Sofia Park**: refactor: Modularize LangChain tool registrations behind feature flag
 - `2025-01-03T16:47:14Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine in API gateway
+- `2025-01-03T16:54:15Z` — **Kai Nakamura**: Fix embedding batch size overflow
