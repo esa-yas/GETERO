@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23284
-- when: 2025-01-03T21:04:12Z
+- commit_index: 23285
+- when: 2025-01-03T23:09:39Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 8186e6f511b26d1054bbad6f375adb7ae2c96505a1aca247e37cf0bf13277161
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints behind feature flag
+- checksum: 637bcc9b6e9fa69591ceb585e03f3ca8b8bc6e0db5911511b62bb6c92ce882cc
