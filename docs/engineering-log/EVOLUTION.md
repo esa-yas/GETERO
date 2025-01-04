@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23288 / 37897
+Progress: 23289 / 37897
 
-- `2025-01-02T20:24:33Z` — **Priya Nair**: Expand e2e coverage for AI assistant UI
 - `2025-01-02T20:32:55Z` — **Marcus Webb**: Add project analytics burndown endpoints with better error codes
 - `2025-01-02T23:14:12Z` — **Grace Osei**: Refactor authentication service architecture
 - `2025-01-02T23:16:53Z` — **Priya Nair**: Add workflow runner failure-path tests
@@ -44,3 +43,4 @@ Progress: 23288 / 37897
 - `2025-01-04T00:51:56Z` — **Leo Petrov**: feat: Add LangGraph assistant state machine
 - `2025-01-04T03:54:33Z` — **Priya Nair**: Add analytics aggregation integration tests in API gateway
 - `2025-01-04T08:16:45Z` — **Theo Martin**: Tune Postgres work_mem for report queries with better error codes
+- `2025-01-04T10:37:21Z` — **Elena Rossi**: test: Add workflow runner failure-path tests
