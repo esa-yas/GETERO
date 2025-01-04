@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23286 / 37897
+Progress: 23287 / 37897
 
-- `2025-01-02T17:42:51Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs
 - `2025-01-02T19:12:20Z` — **Priya Nair**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2025-01-02T20:24:33Z` — **Priya Nair**: Expand e2e coverage for AI assistant UI
 - `2025-01-02T20:32:55Z` — **Marcus Webb**: Add project analytics burndown endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 23286 / 37897
 - `2025-01-03T21:04:12Z` — **Hannah Lind**: Reduce AI cold-start with model warm pool notes
 - `2025-01-03T23:09:39Z` — **Hannah Lind**: test: Add load test fixtures for KPI endpoints behind feature flag
 - `2025-01-04T00:51:56Z` — **Leo Petrov**: feat: Add LangGraph assistant state machine
+- `2025-01-04T03:54:33Z` — **Priya Nair**: Add analytics aggregation integration tests in API gateway
