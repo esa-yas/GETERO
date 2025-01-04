@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23285
-- when: 2025-01-03T23:09:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23286
+- when: 2025-01-04T00:51:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints behind feature flag
-- checksum: 637bcc9b6e9fa69591ceb585e03f3ca8b8bc6e0db5911511b62bb6c92ce882cc
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: e0654650ccb98b6f82511a080572b1bfb0cfdcee8822a5d9ec1cb219e938a225
