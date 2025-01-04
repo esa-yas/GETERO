@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23290
-- when: 2025-01-04T17:47:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23291
+- when: 2025-01-04T18:52:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons in API gateway
-- checksum: 580ba4818577a79311e9cc1aa636d50b8a84cb490d4fb17a0c09c966cb44810b
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 21baa959e5b586d5e9535bdd50c91ac8cbd45e05f87a0f5e4cbcd24c54cc9afb
