@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23296
-- when: 2025-01-05T08:31:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23297
+- when: 2025-01-05T08:50:39Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services across packages
-- checksum: 3932b5b5786772d8f38069c3786ec0e804274259e1f59fbc81773228bfb1f693
+- kind: fix
+- message: fix: Fix workflow run stuck in running state for multi-tenant path
+- checksum: 0edc7b46e6d1ada12dc305a8fea91080d49ca47777a437d5e126ce0b33ab344d
