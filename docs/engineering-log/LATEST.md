@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23295
-- when: 2025-01-05T07:53:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23296
+- when: 2025-01-05T08:31:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: 8313352dc2504ca18386a7ceba0b43225988e371937600d7e3d6d8fd3bfaf18b
+- kind: chore
+- message: chore: Align compose healthchecks across services across packages
+- checksum: 3932b5b5786772d8f38069c3786ec0e804274259e1f59fbc81773228bfb1f693
