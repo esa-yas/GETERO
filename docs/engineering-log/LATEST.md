@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23302
-- when: 2025-01-05T18:23:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23303
+- when: 2025-01-05T18:37:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots for multi-tenant path
-- checksum: 69bf5381f863f9729c298462258a68fdec0837673a34bad39444487e95fe3f51
+- message: Add project analytics burndown endpoints with better error codes
+- checksum: 8405ec042746c3bbbee7ed8d30d15182d8961e2f5096a95ded3cb0e8f955a708
