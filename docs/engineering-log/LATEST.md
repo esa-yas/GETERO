@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23297
-- when: 2025-01-05T08:50:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23298
+- when: 2025-01-05T10:02:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state for multi-tenant path
-- checksum: 0edc7b46e6d1ada12dc305a8fea91080d49ca47777a437d5e126ce0b33ab344d
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: f7836820bfd65224b38aeb09e28687de59daa39676cd528f10b7ae7126a7c5f8
