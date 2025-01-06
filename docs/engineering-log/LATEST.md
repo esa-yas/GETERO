@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23334
-- when: 2025-01-06T19:19:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23335
+- when: 2025-01-06T20:22:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 60ff5b70001edd69fadde1d0cd6a7a0013eeaec36bc8e1c6c6182fe312852b49
+- message: chore: Update CI to build AI docker image with better error codes
+- checksum: 4fbd49db91b9a1b4e156e9c727ebe970daf5bd3b7b068a3f5c79325a1a6a4e40
