@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23335
-- when: 2025-01-06T20:22:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23336
+- when: 2025-01-06T20:39:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image with better error codes
-- checksum: 4fbd49db91b9a1b4e156e9c727ebe970daf5bd3b7b068a3f5c79325a1a6a4e40
+- kind: feat
+- message: Add read-replica routing guidance in docs with better error codes
+- checksum: aad8608f0f39bddb00b19973cc51d48adc83fcce1eea973d5df2c237be48a997
