@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23316
-- when: 2025-01-06T10:51:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23317
+- when: 2025-01-06T11:11:30Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests after incident review
-- checksum: 6e4170f5f8c0370664857cfd64ceda164520bab1793a990ca309c9efd11baccf
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs behind feature flag
+- checksum: 2fee586fb292f8de02237c4b5ef05c3f165fbb7349360fd9cb17df1a2c4f08d9
