@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23308
-- when: 2025-01-06T02:52:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23309
+- when: 2025-01-06T05:09:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: 81acd79fb78fe2f584722da919dd39a5e1582bebb88119d90b18e85175c14687
+- kind: feat
+- message: feat: Add LangGraph assistant state machine after incident review
+- checksum: 8cc6067d75e45165726bb7c8b21bba9df8132a44620393a8cb160328874a1ab7
