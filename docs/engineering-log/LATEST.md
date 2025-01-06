@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23320
-- when: 2025-01-06T12:44:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23321
+- when: 2025-01-06T12:53:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints after incident review
-- checksum: 82dae20174c723f1c573384e5211fedc5907c87d112c68fe30e680d8d107de71
+- kind: fix
+- message: Fix embedding batch size overflow (#6321)
+- checksum: 741c4263d4385010b29be2a8f0bd5b99638523f743ce62049a68c73b789d3f70
