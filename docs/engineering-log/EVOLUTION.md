@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23313 / 37897
+Progress: 23314 / 37897
 
-- `2025-01-03T14:09:38Z` — **Kai Nakamura**: Update ADR for vector database choice across packages
 - `2025-01-03T14:17:42Z` — **Diego Alvarez**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2025-01-03T15:57:39Z` — **Marcus Webb**: feat: Add RAG document ingest pipeline (#6276)
 - `2025-01-03T16:15:28Z` — **Leo Petrov**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
@@ -44,3 +43,4 @@ Progress: 23313 / 37897
 - `2025-01-06T07:23:27Z` — **Leo Petrov**: test: Expand e2e coverage for AI assistant UI (#6311)
 - `2025-01-06T08:18:26Z` — **Diego Alvarez**: feat: Add Kubernetes deployment manifests with better error codes
 - `2025-01-06T08:26:47Z` — **Kai Nakamura**: chore: Update CI to build AI docker image
+- `2025-01-06T09:32:43Z` — **Leo Petrov**: chore: Upgrade LangChain and FastAPI dependencies
