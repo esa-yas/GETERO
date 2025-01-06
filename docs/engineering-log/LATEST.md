@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23317
-- when: 2025-01-06T11:11:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23318
+- when: 2025-01-06T11:16:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs behind feature flag
-- checksum: 2fee586fb292f8de02237c4b5ef05c3f165fbb7349360fd9cb17df1a2c4f08d9
+- kind: feat
+- message: Add project analytics burndown endpoints (#6318)
+- checksum: 66856327b191f6eb3730ac6dcf8b5acd3a393caea7523a3533bb474c4454a397
