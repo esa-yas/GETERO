@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23338
-- when: 2025-01-06T22:14:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23339
+- when: 2025-01-06T22:49:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: 19bf60da508a335c04df3ffb4fb7f2ee4eaaa116f2567bfbcd7981fa6182e924
+- kind: refactor
+- message: Modularize LangChain tool registrations in API gateway
+- checksum: cc581596958f8379f63caef1b5e5819c2f61380a690636539b943aa3bce7afe5
