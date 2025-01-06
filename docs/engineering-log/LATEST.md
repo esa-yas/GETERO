@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23336
-- when: 2025-01-06T20:39:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23337
+- when: 2025-01-06T21:40:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add read-replica routing guidance in docs with better error codes
-- checksum: aad8608f0f39bddb00b19973cc51d48adc83fcce1eea973d5df2c237be48a997
+- message: feat: Add RAG document ingest pipeline after incident review
+- checksum: cfaaedeefbd533debedc276ce11a79e1614ca3b5a69f5181c4ed5650e8ba0334
