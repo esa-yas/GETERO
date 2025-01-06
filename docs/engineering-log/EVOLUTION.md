@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23319 / 37897
+Progress: 23320 / 37897
 
-- `2025-01-03T16:54:15Z` — **Kai Nakamura**: Fix embedding batch size overflow
 - `2025-01-03T18:24:18Z` — **Amira Hassan**: Bump Next.js to patched security release with better error codes
 - `2025-01-03T19:00:24Z` — **Riley Brooks**: Bump Next.js to patched security release in API gateway
 - `2025-01-03T19:50:16Z` — **Leo Petrov**: fix: Fix Grafana dashboard JSON invalid panel (#6283)
@@ -44,3 +43,4 @@ Progress: 23319 / 37897
 - `2025-01-06T11:11:30Z` — **Ava Chen**: refactor: Split analytics compute from presentation APIs behind feature flag
 - `2025-01-06T11:16:12Z` — **Priya Nair**: Add project analytics burndown endpoints (#6318)
 - `2025-01-06T11:54:20Z` — **Priya Nair**: Document AI microservice threat model behind feature flag
+- `2025-01-06T12:44:42Z` — **Priya Nair**: feat: Add project analytics burndown endpoints after incident review

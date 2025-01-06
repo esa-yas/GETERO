@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23319
-- when: 2025-01-06T11:54:20Z
+- commit_index: 23320
+- when: 2025-01-06T12:44:42Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model behind feature flag
-- checksum: dec273f387f9042628dae5c42b3ffbf33f1c34ded68f78ae12514f40201e0b41
+- kind: feat
+- message: feat: Add project analytics burndown endpoints after incident review
+- checksum: 82dae20174c723f1c573384e5211fedc5907c87d112c68fe30e680d8d107de71
