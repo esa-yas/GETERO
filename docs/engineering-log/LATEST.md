@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23330
-- when: 2025-01-06T17:17:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23331
+- when: 2025-01-06T18:19:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries after incident review
-- checksum: fe70a45e702cd384e48128ed7d77e11bc42f748d046c386d296df2e9c6d15c04
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes
+- checksum: 6ee8a72933ee69115966f8b99f49845e220e92a991cf8ab4bf52fb107fa8a575
