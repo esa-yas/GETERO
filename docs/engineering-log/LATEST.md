@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23329
-- when: 2025-01-06T17:11:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23330
+- when: 2025-01-06T17:17:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold across packages
-- checksum: e2bd24b42c92e5fdaa2876b66fbca9a2f10a050e2f1c4e25f095252b06f4457b
+- kind: perf
+- message: Tune Postgres work_mem for report queries after incident review
+- checksum: fe70a45e702cd384e48128ed7d77e11bc42f748d046c386d296df2e9c6d15c04
