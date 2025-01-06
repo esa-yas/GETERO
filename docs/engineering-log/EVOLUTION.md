@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23332 / 37897
+Progress: 23333 / 37897
 
-- `2025-01-05T00:19:39Z` — **Diego Alvarez**: Modularize LangChain tool registrations with better error codes
 - `2025-01-05T06:01:31Z` — **Leo Petrov**: Parallelize analytics snapshot workers after incident review
 - `2025-01-05T07:53:37Z` — **Theo Martin**: perf: Tune Postgres work_mem for report queries
 - `2025-01-05T08:31:30Z` — **Marcus Webb**: chore: Align compose healthchecks across services across packages
@@ -44,3 +43,4 @@ Progress: 23332 / 37897
 - `2025-01-06T17:17:29Z` — **Elena Rossi**: Tune Postgres work_mem for report queries after incident review
 - `2025-01-06T18:19:58Z` — **Marcus Webb**: Pin Python dependency hashes in lockfile notes
 - `2025-01-06T18:59:08Z` — **Diego Alvarez**: test: Add analytics aggregation integration tests for multi-tenant path
+- `2025-01-06T19:02:40Z` — **Diego Alvarez**: Split analytics compute from presentation APIs for multi-tenant path
