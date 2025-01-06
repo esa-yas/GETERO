@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23321
-- when: 2025-01-06T12:53:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23322
+- when: 2025-01-06T13:05:33Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix embedding batch size overflow (#6321)
-- checksum: 741c4263d4385010b29be2a8f0bd5b99638523f743ce62049a68c73b789d3f70
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 764da5b759c245578e6370ed698c8aafee73a895b42e2905832eac34954131dd
