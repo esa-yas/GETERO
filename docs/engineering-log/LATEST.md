@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23340
-- when: 2025-01-06T23:30:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23341
+- when: 2025-01-07T00:07:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges (#6340)
-- checksum: c81dd0e325699e7bb3faf561758ca70135ac64310d911f5c790a00932b7ea6e5
+- kind: feat
+- message: Add vector store abstraction for knowledge docs in API gateway
+- checksum: da3d374bd850a07af1f7bce7841c2506b32807232abdfd75b13bd0c10da5d702
