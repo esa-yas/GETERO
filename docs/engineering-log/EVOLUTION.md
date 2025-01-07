@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23360 / 37897
+Progress: 23361 / 37897
 
-- `2025-01-06T12:53:05Z` — **Riley Brooks**: Fix embedding batch size overflow (#6321)
 - `2025-01-06T13:05:33Z` — **Ava Chen**: Fix Grafana dashboard JSON invalid panel
 - `2025-01-06T13:14:00Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries for multi-tenant path
 - `2025-01-06T13:53:27Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 23360 / 37897
 - `2025-01-07T15:20:08Z` — **Kai Nakamura**: Add automated workflow definition model with better error codes
 - `2025-01-07T15:24:58Z` — **Riley Brooks**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2025-01-07T15:59:32Z` — **Kai Nakamura**: fix: Fix workflow run stuck in running state
+- `2025-01-07T16:44:59Z` — **Kai Nakamura**: feat: Add AI tutoring agent for LMS lessons in API gateway
