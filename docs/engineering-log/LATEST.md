@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23364
-- when: 2025-01-07T20:00:36Z
+- commit_index: 23365
+- when: 2025-01-07T20:47:31Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback after incident review
-- checksum: aef2b458a3a5d6bd2c82b5d2bde98cdf147ec4c0990a04c40053806adbf4ccaf
+- message: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: a9cbb58678ae54fc60b70ac1cd2c1b787e477cc06300c3b2ee118b457a1c1cde
