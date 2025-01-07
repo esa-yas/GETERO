@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23343
-- when: 2025-01-07T03:26:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23344
+- when: 2025-01-07T05:46:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 0650f348789d8c615343a920b586fe13dad2d44fcb3fab0c3c26a9433fc6b65a
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 6ddcda81d29ea50a394ae8563642ad37c9c6194555824024e70184c1f376510f
