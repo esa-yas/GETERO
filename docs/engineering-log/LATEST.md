@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23346
-- when: 2025-01-07T06:02:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23347
+- when: 2025-01-07T07:33:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service across packages
-- checksum: f0e5ee767a1263dba6da7a1ac68af786594b595f981d7dd63247a8d01a9ec8b4
+- kind: feat
+- message: feat: Add AI-generated executive report endpoint behind feature flag
+- checksum: 1054b971fb7fedb0d803ced7e4344f6bf9956ec1da308b59322225f62d6e7ddc
