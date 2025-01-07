@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23345
-- when: 2025-01-07T05:56:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23346
+- when: 2025-01-07T06:02:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests (#6345)
-- checksum: addffd1fa6daf996e8ccadcc1ad0314252a1595c048b2801ec95e01bb3005c36
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service across packages
+- checksum: f0e5ee767a1263dba6da7a1ac68af786594b595f981d7dd63247a8d01a9ec8b4
