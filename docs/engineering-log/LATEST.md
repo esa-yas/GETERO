@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23365
-- when: 2025-01-07T20:47:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23366
+- when: 2025-01-07T20:55:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: a9cbb58678ae54fc60b70ac1cd2c1b787e477cc06300c3b2ee118b457a1c1cde
+- kind: feat
+- message: feat: Add LangGraph assistant state machine in API gateway
+- checksum: 55eeb485c1a3bcdf7a246edc7657a4c53c6e475db7aa694089ae50c07d504e20
