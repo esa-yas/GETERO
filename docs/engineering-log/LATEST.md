@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23344
-- when: 2025-01-07T05:46:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23345
+- when: 2025-01-07T05:56:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 6ddcda81d29ea50a394ae8563642ad37c9c6194555824024e70184c1f376510f
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests (#6345)
+- checksum: addffd1fa6daf996e8ccadcc1ad0314252a1595c048b2801ec95e01bb3005c36
