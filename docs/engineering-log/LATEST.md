@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23355
-- when: 2025-01-07T13:33:37Z
+- commit_index: 23356
+- when: 2025-01-07T13:33:58Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: bb1ca26e9dd78a798d0105b9de51b69651557326bbeca904859dbdeb8c0e9489
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 5bbf0283aae9d799de97377a7b74e29583e5c4a64ba27a091d64c44cc2cfa2e0
