@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23358
-- when: 2025-01-07T15:20:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23359
+- when: 2025-01-07T15:24:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model with better error codes
-- checksum: 43c5427ff7a66a94b38eed3de433ac3926b0d212bee57c0bac9b1637d5535ee6
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls with better error codes
+- checksum: 8937eb3486e7a9b51be923dd6f119d534168a41bab167302bae58a498f85291b

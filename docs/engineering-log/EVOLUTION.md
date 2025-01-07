@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23358 / 37897
+Progress: 23359 / 37897
 
-- `2025-01-06T11:54:20Z` — **Priya Nair**: Document AI microservice threat model behind feature flag
 - `2025-01-06T12:44:42Z` — **Priya Nair**: feat: Add project analytics burndown endpoints after incident review
 - `2025-01-06T12:53:05Z` — **Riley Brooks**: Fix embedding batch size overflow (#6321)
 - `2025-01-06T13:05:33Z` — **Ava Chen**: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 23358 / 37897
 - `2025-01-07T13:33:58Z` — **Elena Rossi**: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
 - `2025-01-07T14:00:56Z` — **Grace Osei**: Expand e2e coverage for AI assistant UI
 - `2025-01-07T15:20:08Z` — **Kai Nakamura**: Add automated workflow definition model with better error codes
+- `2025-01-07T15:24:58Z` — **Riley Brooks**: security: Add allowlist for outbound AI tool calls with better error codes
