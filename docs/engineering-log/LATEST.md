@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23351
-- when: 2025-01-07T09:21:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23352
+- when: 2025-01-07T09:49:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 40c3e971e8aee94c729d55a73c56b56ca3239b6a9ddcd156187bb5fe436bec2b
+- kind: feat
+- message: Add distributed tracing hooks (#6352)
+- checksum: 431244af1e369c5ad015b69881b9ff788390801fbf417fda562e4636edc4e445
