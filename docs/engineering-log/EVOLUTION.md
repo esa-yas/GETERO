@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23390 / 37897
+Progress: 23391 / 37897
 
-- `2025-01-07T09:21:43Z` — **Theo Martin**: fix: Fix AI JWT forwarding tenant claim
 - `2025-01-07T09:49:02Z` — **Amira Hassan**: Add distributed tracing hooks (#6352)
 - `2025-01-07T12:18:52Z` — **Theo Martin**: feat: Add project analytics burndown endpoints for multi-tenant path
 - `2025-01-07T12:30:10Z` — **Marcus Webb**: perf: Reduce AI cold-start with model warm pool notes after incident review
@@ -44,3 +43,4 @@ Progress: 23390 / 37897
 - `2025-01-08T15:15:58Z` — **Noah Okonkwo**: feat: Add distributed tracing hooks (#6388)
 - `2025-01-08T15:21:09Z` — **Leo Petrov**: Pin Python dependency hashes in lockfile notes across packages
 - `2025-01-08T15:48:36Z` — **Marcus Webb**: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- `2025-01-08T15:56:52Z` — **Hannah Lind**: Simplify vector metadata schema mapping in API gateway

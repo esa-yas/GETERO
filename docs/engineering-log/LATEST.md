@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23390
-- when: 2025-01-08T15:48:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23391
+- when: 2025-01-08T15:56:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
-- checksum: 4b380b479d9b29f0c211917327b23b9080a4c5a1ea8a5fe664f0a726d69db061
+- kind: refactor
+- message: Simplify vector metadata schema mapping in API gateway
+- checksum: a8560f030dc4c29c76be475672412cfb6f271bd7ebefc297e99816b1fec52280
