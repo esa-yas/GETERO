@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23379
-- when: 2025-01-08T09:45:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23380
+- when: 2025-01-08T09:58:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 40a9cd75e8e159ed432fb1d280aea0614d6ba72b2fb8d0e3b4275476da757475
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 64b38ea998ad1891494db1412935f697bf91592a06a89142b1768b8adc3edaee
