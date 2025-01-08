@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23369
-- when: 2025-01-08T01:51:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23370
+- when: 2025-01-08T02:04:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons (#6369)
-- checksum: 2ad7138ba96db27f19ce9c824eb4c21d4441e0d3f202c1a2c5a79402e0ffae76
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback after incident review
+- checksum: bedcb902b24f546bc77f5c22527c7e009308da05234afca13cdf9d9dd0239efd
