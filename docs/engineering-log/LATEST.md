@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23377
-- when: 2025-01-08T09:10:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23378
+- when: 2025-01-08T09:14:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs behind feature flag
-- checksum: 09fe868ddad66fe71b513256506296ef780407071a7920015d97d652da857f33
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 22864d8fbd87b5ef68a79e17abbe425d0f41755d8147af8bbeb6db2a64f81446
