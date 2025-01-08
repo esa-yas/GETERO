@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23371
-- when: 2025-01-08T05:07:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23372
+- when: 2025-01-08T05:24:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Update CI to build AI docker image (#6371)
-- checksum: df88d1ab0c4b3529b11a909c7f3bd93be9f577823ac6e0b9a535998b749755a2
+- message: chore: Bump Next.js to patched security release for multi-tenant path
+- checksum: 156151ebdbf8b25330e5b093c73b970db91aff127778137f2514faa2bf2612b7
