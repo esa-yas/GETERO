@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23392
-- when: 2025-01-08T16:04:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23393
+- when: 2025-01-08T16:23:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 75f26487a68f4a0724026e7f530581508708a3e72992bec4e13342533c6ce017
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests in API gateway
+- checksum: b3786fa10b1dd7b3dbd847e5d2fccdfafcd8949b82e8c86dfc8e0209e4f0f027
