@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23380
-- when: 2025-01-08T09:58:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23381
+- when: 2025-01-08T11:44:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 64b38ea998ad1891494db1412935f697bf91592a06a89142b1768b8adc3edaee
+- kind: chore
+- message: Align compose healthchecks across services
+- checksum: f7e586fba49e257a296450a640d9e51b676c8483a2a5d8980d3d8c44922cd1b3
