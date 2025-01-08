@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23376
-- when: 2025-01-08T08:23:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23377
+- when: 2025-01-08T09:10:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: Add company knowledge assistant chat API with better error codes
-- checksum: ead49decd8fdc7c17311cd875c89dfea9e823caaa9c2d9748eda5a3d8e0c92ef
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 09fe868ddad66fe71b513256506296ef780407071a7920015d97d652da857f33

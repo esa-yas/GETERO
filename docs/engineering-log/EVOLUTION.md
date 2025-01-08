@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23376 / 37897
+Progress: 23377 / 37897
 
-- `2025-01-06T21:40:27Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline after incident review
 - `2025-01-06T22:14:48Z` — **Noah Okonkwo**: perf: Parallelize analytics snapshot workers
 - `2025-01-06T22:49:16Z` — **Riley Brooks**: Modularize LangChain tool registrations in API gateway
 - `2025-01-06T23:30:21Z` — **Sofia Park**: fix: Fix analytics timezone bucket edges (#6340)
@@ -44,3 +43,4 @@ Progress: 23376 / 37897
 - `2025-01-08T06:28:28Z` — **Leo Petrov**: Simplify vector metadata schema mapping across packages
 - `2025-01-08T07:32:06Z` — **Leo Petrov**: feat: Add Prometheus metrics exposition after incident review
 - `2025-01-08T08:23:20Z` — **Leo Petrov**: Add company knowledge assistant chat API with better error codes
+- `2025-01-08T09:10:12Z` — **Jonah Blake**: feat: Add read-replica routing guidance in docs behind feature flag
