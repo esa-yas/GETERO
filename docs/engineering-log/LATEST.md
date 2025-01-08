@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23388
-- when: 2025-01-08T15:15:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23389
+- when: 2025-01-08T15:21:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks (#6388)
-- checksum: 3e5d89bafc3f3109c0cfd39d9a210e397a73c1368f76a88e24cd19c0422c1516
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes across packages
+- checksum: 94e613b1d69dcf0e694876782393cb10e93c3cd30cff0e4387416fe08155e694
