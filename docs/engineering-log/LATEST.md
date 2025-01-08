@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23394
-- when: 2025-01-08T16:32:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23395
+- when: 2025-01-08T16:55:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests for multi-tenant path
-- checksum: 5044672ada16e7d677725f4bb7a69198f4db2d82feae51ab9f5bd667e7e156bf
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules (#6395)
+- checksum: da58f46726256accdf42f1458802307e959126359a2b425f990000c597de0c63
