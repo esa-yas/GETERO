@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23399
-- when: 2025-01-08T19:28:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23400
+- when: 2025-01-08T20:05:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image behind feature flag
-- checksum: c16edacd3c8a3386ce6ab3a20840e51b9426a1bf9947af19b91d0a2a2eaaf765
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs
+- checksum: 883a294c09a85e6a39610bd17e50db3155c88a6b2c1e0c3d3d22c27648b64d0c
