@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23370
-- when: 2025-01-08T02:04:59Z
+- commit_index: 23371
+- when: 2025-01-08T05:07:31Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback after incident review
-- checksum: bedcb902b24f546bc77f5c22527c7e009308da05234afca13cdf9d9dd0239efd
+- kind: chore
+- message: chore: Update CI to build AI docker image (#6371)
+- checksum: df88d1ab0c4b3529b11a909c7f3bd93be9f577823ac6e0b9a535998b749755a2
