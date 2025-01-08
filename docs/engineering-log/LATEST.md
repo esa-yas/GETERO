@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23396
-- when: 2025-01-08T18:03:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23397
+- when: 2025-01-08T18:13:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
-- checksum: 28b06813359f6d12328901b5087d462bd6d049dc479f56dbeb9937ce7d0ab8f4
+- kind: feat
+- message: Add revenue analytics aggregation jobs (#6397)
+- checksum: dda856adc69a145798be652a3fb1da01d23d23520ed1c149e9fe43a284f903b6
