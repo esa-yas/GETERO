@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23400
-- when: 2025-01-08T20:05:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23401
+- when: 2025-01-08T21:23:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs
-- checksum: 883a294c09a85e6a39610bd17e50db3155c88a6b2c1e0c3d3d22c27648b64d0c
+- kind: fix
+- message: fix: Fix embedding batch size overflow after incident review
+- checksum: dfabc3534065062ee8e862f2c7d02683d4b3f15f824df9a32e74589f67377f5b
