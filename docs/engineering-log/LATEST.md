@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23419
-- when: 2025-01-09T12:41:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23420
+- when: 2025-01-09T13:39:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: ac8b68671475d4d3b3648ec9dbb302ad00d4966c18428eb4f09c6b3cba2572d4
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries for multi-tenant path
+- checksum: 84f26a20e56cc093edddc4b8c5b352b74e5da84ce5623042e22e2f8047e53ce5
