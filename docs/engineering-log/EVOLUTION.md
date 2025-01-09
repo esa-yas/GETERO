@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23405 / 37897
+Progress: 23406 / 37897
 
-- `2025-01-07T20:55:31Z` — **Theo Martin**: feat: Add LangGraph assistant state machine in API gateway
 - `2025-01-07T21:43:30Z` — **Leo Petrov**: feat: Add revenue analytics aggregation jobs
 - `2025-01-07T23:19:07Z` — **Jonah Blake**: fix: Fix Redis cache stampede on KPI endpoints (#6368)
 - `2025-01-08T01:51:13Z` — **Diego Alvarez**: Add AI tutoring agent for LMS lessons (#6369)
@@ -44,3 +43,4 @@ Progress: 23405 / 37897
 - `2025-01-09T01:07:45Z` — **Marcus Webb**: Add company knowledge assistant chat API across packages
 - `2025-01-09T02:30:02Z` — **Marcus Webb**: security: Add allowlist for outbound AI tool calls
 - `2025-01-09T02:47:23Z` — **Priya Nair**: Tune Postgres work_mem for report queries behind feature flag
+- `2025-01-09T03:33:31Z` — **Kai Nakamura**: Add Prometheus metrics exposition (#6406)

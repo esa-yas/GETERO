@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23405
-- when: 2025-01-09T02:47:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23406
+- when: 2025-01-09T03:33:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries behind feature flag
-- checksum: ecd92c3e124cca82965d6d006e72773c297feda4389455fa341bb239e7720f06
+- kind: feat
+- message: Add Prometheus metrics exposition (#6406)
+- checksum: b3fd606bb422ef4b39ecd0eb09c9318580be52ed1365417542f0cbcf47085e57
