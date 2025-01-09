@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23412
-- when: 2025-01-09T08:24:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23413
+- when: 2025-01-09T09:05:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation behind feature flag
-- checksum: 1429dc0d666a71d549fe73d94b0ee2cdc1f0716e7b794f39ed9b391324210083
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org for multi-tenant path
+- checksum: b7b0dedc71cd1418ab81e16ea981fa2458856314df2832315d3531cef48d0fd6
