@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23433
-- when: 2025-01-09T20:35:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23434
+- when: 2025-01-09T23:24:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 10665cebf7822370b32eefd085b7dcbdfd87aa65139ec63c5d17638c3dcbfe6f
+- kind: feat
+- message: Introduce AI microservice FastAPI scaffold across packages
+- checksum: 56b0d440c529b317da4174dede3e606ef47e32ffe8a7de9e5cda4139c9beec07
