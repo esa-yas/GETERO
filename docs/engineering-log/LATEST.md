@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23410
-- when: 2025-01-09T07:07:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23411
+- when: 2025-01-09T07:43:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service after incident review
-- checksum: 554a9edadf9d6a43e0e02f1fb909ca0ca9efce23a662a640300113f8b0c76b91
+- message: Fix AI JWT forwarding tenant claim for multi-tenant path
+- checksum: 71f2be4f796de1a689669f28d3b86a30d0b022ce8747a842223771fb9c4efcb2
