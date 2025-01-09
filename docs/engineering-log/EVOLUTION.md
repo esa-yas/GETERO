@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23430 / 37897
+Progress: 23431 / 37897
 
-- `2025-01-08T15:56:52Z` — **Hannah Lind**: Simplify vector metadata schema mapping in API gateway
 - `2025-01-08T16:04:58Z` — **Hannah Lind**: Document Kubernetes capacity planning
 - `2025-01-08T16:23:52Z` — **Amira Hassan**: feat: Add Kubernetes deployment manifests in API gateway
 - `2025-01-08T16:32:46Z` — **Grace Osei**: test: Add workflow runner failure-path tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 23430 / 37897
 - `2025-01-09T18:11:04Z` — **Sofia Park**: perf: Cache embedding results for duplicate chunks
 - `2025-01-09T18:55:15Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-01-09T19:14:34Z` — **Elena Rossi**: Isolate vector namespaces per organization for multi-tenant path
+- `2025-01-09T19:25:55Z` — **Grace Osei**: refactor: Split analytics compute from presentation APIs

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23430
-- when: 2025-01-09T19:14:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23431
+- when: 2025-01-09T19:25:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization for multi-tenant path
-- checksum: edbc96fd09842fd5c9f3d884659d7df8db5bd9aa4bccb2ff9bb60964584393e0
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 213f1289a4d4f7e4df160498ccff53b273dad1c58e2d87d3a4370c8b55e3e2f7
