@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23428 / 37897
+Progress: 23429 / 37897
 
-- `2025-01-08T15:21:09Z` — **Leo Petrov**: Pin Python dependency hashes in lockfile notes across packages
 - `2025-01-08T15:48:36Z` — **Marcus Webb**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-01-08T15:56:52Z` — **Hannah Lind**: Simplify vector metadata schema mapping in API gateway
 - `2025-01-08T16:04:58Z` — **Hannah Lind**: Document Kubernetes capacity planning
@@ -44,3 +43,4 @@ Progress: 23428 / 37897
 - `2025-01-09T16:20:24Z` — **Sofia Park**: feat: Add LangGraph assistant state machine
 - `2025-01-09T16:21:00Z` — **Priya Nair**: security: Add allowlist for outbound AI tool calls after incident review
 - `2025-01-09T18:11:04Z` — **Sofia Park**: perf: Cache embedding results for duplicate chunks
+- `2025-01-09T18:55:15Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim behind feature flag

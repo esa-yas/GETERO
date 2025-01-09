@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23428
-- when: 2025-01-09T18:11:04Z
+- commit_index: 23429
+- when: 2025-01-09T18:55:15Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 29d43e7bb538e98698976be72e2aa26f08ba75034788738fb6e2746918aa6300
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim behind feature flag
+- checksum: e1dc56264d33bfa768687e48bdf733d85fd4b384c34a5f4896e0e3b85bb2112d
