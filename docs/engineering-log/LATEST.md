@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23407
-- when: 2025-01-09T04:29:52Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23408
+- when: 2025-01-09T05:19:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers after incident review
-- checksum: 94879271b3aec89a293c0881c8bdbd1a3b604553431252a0502a35802c72906e
+- kind: feat
+- message: Add analytics dashboards and widgets schema in API gateway
+- checksum: 1fb76115d694fa9d0c046b2054f84d736fe83e8b1e2828baca0800a71c8d584a
