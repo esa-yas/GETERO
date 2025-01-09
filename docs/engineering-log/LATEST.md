@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23427
-- when: 2025-01-09T16:21:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23428
+- when: 2025-01-09T18:11:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls after incident review
-- checksum: c996f555d9eb33b243f5726695e2d9a4e8c197aff3b3d8f4e48e77652b7e29a1
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 29d43e7bb538e98698976be72e2aa26f08ba75034788738fb6e2746918aa6300
