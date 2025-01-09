@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23408
-- when: 2025-01-09T05:19:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23409
+- when: 2025-01-09T05:55:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema in API gateway
-- checksum: 1fb76115d694fa9d0c046b2054f84d736fe83e8b1e2828baca0800a71c8d584a
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: bd76de38098565f9cdad4f8287f2ef3a5429f35b50279cc1439db1e59a0d1103
