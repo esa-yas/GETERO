@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23432
-- when: 2025-01-09T19:50:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23433
+- when: 2025-01-09T20:35:26Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent
-- checksum: 5568aeb7b668b015403f1c91712aee470b244b63c7547d24dff879b3c6dd1821
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 10665cebf7822370b32eefd085b7dcbdfd87aa65139ec63c5d17638c3dcbfe6f

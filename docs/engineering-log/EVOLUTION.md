@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23432 / 37897
+Progress: 23433 / 37897
 
-- `2025-01-08T16:23:52Z` — **Amira Hassan**: feat: Add Kubernetes deployment manifests in API gateway
 - `2025-01-08T16:32:46Z` — **Grace Osei**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2025-01-08T16:55:39Z` — **Hannah Lind**: refactor: Extract AI client gateway from API modules (#6395)
 - `2025-01-08T18:03:27Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
@@ -44,3 +43,4 @@ Progress: 23432 / 37897
 - `2025-01-09T19:14:34Z` — **Elena Rossi**: Isolate vector namespaces per organization for multi-tenant path
 - `2025-01-09T19:25:55Z` — **Grace Osei**: refactor: Split analytics compute from presentation APIs
 - `2025-01-09T19:50:40Z` — **Theo Martin**: Add natural language analytics query agent
+- `2025-01-09T20:35:26Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim
