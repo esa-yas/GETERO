@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23418
-- when: 2025-01-09T12:12:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23419
+- when: 2025-01-09T12:41:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations for multi-tenant path
-- checksum: d07302bc8fc846ea427e97849876965176e0c236e9a00dee704b9b0fdf35a18b
+- kind: test
+- message: test: Add analytics aggregation integration tests
+- checksum: ac8b68671475d4d3b3648ec9dbb302ad00d4966c18428eb4f09c6b3cba2572d4
