@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23409
-- when: 2025-01-09T05:55:07Z
+- commit_index: 23410
+- when: 2025-01-09T07:07:10Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: bd76de38098565f9cdad4f8287f2ef3a5429f35b50279cc1439db1e59a0d1103
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service after incident review
+- checksum: 554a9edadf9d6a43e0e02f1fb909ca0ca9efce23a662a640300113f8b0c76b91
