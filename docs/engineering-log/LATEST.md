@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23404
-- when: 2025-01-09T02:30:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23405
+- when: 2025-01-09T02:47:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: 4a9d5a027e04a1df854a667af38b875a979cf58615fd28a236a7eee9cefb3d97
+- kind: perf
+- message: Tune Postgres work_mem for report queries behind feature flag
+- checksum: ecd92c3e124cca82965d6d006e72773c297feda4389455fa341bb239e7720f06
