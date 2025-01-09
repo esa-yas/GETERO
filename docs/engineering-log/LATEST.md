@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23420
-- when: 2025-01-09T13:39:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23421
+- when: 2025-01-09T13:43:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries for multi-tenant path
-- checksum: 84f26a20e56cc093edddc4b8c5b352b74e5da84ce5623042e22e2f8047e53ce5
+- kind: feat
+- message: Add Redis cache layer for analytics snapshots
+- checksum: bb26248283830b2e22ccd9dadbb29ca888bf98f5708bb7a397422390948f8835
