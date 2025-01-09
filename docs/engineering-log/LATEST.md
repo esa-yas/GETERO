@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23402
-- when: 2025-01-08T23:31:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23403
+- when: 2025-01-09T01:07:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services behind feature flag
-- checksum: 78423c721a0b6693f14195aeafab80b0d1106acbaea379d71f6a430276ca3e26
+- kind: feat
+- message: Add company knowledge assistant chat API across packages
+- checksum: 2c90ed7ee250af2741b66fdcbd872470b2fede5e35681690235ca27cc83f1d9e
