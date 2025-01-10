@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23439
-- when: 2025-01-10T07:04:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23440
+- when: 2025-01-10T08:01:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: ff62b59933ba9bbaad4dabd4888211a9943dc0a7a521cfef7daeb78786232bfa
+- kind: feat
+- message: Add chroma vector service to compose stack in API gateway
+- checksum: 00f096e40ff1e169fb8437da94df8382b06f4b842a8107e241943bb1c572006d
