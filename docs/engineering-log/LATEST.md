@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23460
-- when: 2025-01-10T18:53:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23461
+- when: 2025-01-10T19:11:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging with better error codes
-- checksum: 024e86834443cf58d15b9264433a45a053e924b33b316c72799824a2b0e95f9a
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges after incident review
+- checksum: 76896f43dea7fcd2611a9717be38ddfcf7f7af3741db9c76c73177a8d1839bb9
