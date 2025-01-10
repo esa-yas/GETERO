@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23455
-- when: 2025-01-10T17:37:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23456
+- when: 2025-01-10T17:43:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent
-- checksum: b66efed302d3fbd8f7e30edea3e0333df5b0cf02ab45f8369d922507c3ca8792
+- kind: refactor
+- message: Split analytics compute from presentation APIs in API gateway
+- checksum: 18c2062f520a60009c70c38109d5e8121b0b5b1392a668bcae94554cb12cb187
