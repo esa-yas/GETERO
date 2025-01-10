@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23457
-- when: 2025-01-10T17:52:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23458
+- when: 2025-01-10T17:54:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI across packages
-- checksum: 15a0e9746aead0b327a0746288ee923b8bc94b5c93c926a7a469d8f93622429e
+- kind: feat
+- message: Add distributed tracing hooks behind feature flag
+- checksum: d31820e62af29da7b58189c1868fa99e1a1fd064a02fb2dc381b415d66ff5054
