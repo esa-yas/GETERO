@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23448 / 37897
+Progress: 23449 / 37897
 
-- `2025-01-09T05:55:07Z` — **Amira Hassan**: perf: Tune Postgres work_mem for report queries
 - `2025-01-09T07:07:10Z` — **Amira Hassan**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2025-01-09T07:43:39Z` — **Diego Alvarez**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2025-01-09T08:24:48Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation behind feature flag
@@ -44,3 +43,4 @@ Progress: 23448 / 37897
 - `2025-01-10T10:46:47Z` — **Noah Okonkwo**: test: Add AI health and rag unit tests
 - `2025-01-10T11:02:09Z` — **Sofia Park**: Refactor authentication service architecture after incident review
 - `2025-01-10T11:35:54Z` — **Sofia Park**: feat: Add vector store abstraction for knowledge docs with better error codes
+- `2025-01-10T12:03:07Z` — **Hannah Lind**: perf: Optimize vector similarity search filters by org

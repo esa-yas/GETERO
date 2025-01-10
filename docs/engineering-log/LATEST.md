@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23448
-- when: 2025-01-10T11:35:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23449
+- when: 2025-01-10T12:03:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs with better error codes
-- checksum: c12aca533ae7bb96b195b955f0d8d953d92372c4c446a1b9b4866931bab0298d
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: cbda084af748e5fad8b1563a58996cfcb06b77b237ce4b8007ca20d2d98e14f0
