@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23447
-- when: 2025-01-10T11:02:09Z
+- commit_index: 23448
+- when: 2025-01-10T11:35:54Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture after incident review
-- checksum: 5d16a83deebb008cc0e50f21b1ded998951da6e6718e24c84541950c1c667629
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs with better error codes
+- checksum: c12aca533ae7bb96b195b955f0d8d953d92372c4c446a1b9b4866931bab0298d
