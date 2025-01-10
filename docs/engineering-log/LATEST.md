@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23451
-- when: 2025-01-10T12:18:45Z
+- commit_index: 23452
+- when: 2025-01-10T14:47:43Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 61214a4471cc9d9174f1aa3c185a54aa2c9d72b29cb0b31c2975c04a76333521
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks (#6452)
+- checksum: bcdd2db1e7ebd17fe915ee63c0c48eafc683b581ec739e9e452a6a8fa189651f
