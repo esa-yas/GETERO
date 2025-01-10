@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23458
-- when: 2025-01-10T17:54:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23459
+- when: 2025-01-10T18:44:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks behind feature flag
-- checksum: d31820e62af29da7b58189c1868fa99e1a1fd064a02fb2dc381b415d66ff5054
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations after incident review
+- checksum: c2d343f89f20123e284ce4149cf6134043e6e5fb52432777ea334bf6d13a1233
