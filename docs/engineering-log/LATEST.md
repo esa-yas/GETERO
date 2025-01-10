@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23441
-- when: 2025-01-10T08:53:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23442
+- when: 2025-01-10T09:31:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim after incident review
-- checksum: 69277ba2e3d19be46385dd5887d964705f61008d9dd3a89cc08ae09badc4daa9
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#6442)
+- checksum: 4f2174314fdbe10f3331b8357b97114f12a5750f1ab4033b4feee208c674ebd7
