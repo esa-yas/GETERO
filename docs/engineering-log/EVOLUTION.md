@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23440 / 37897
+Progress: 23441 / 37897
 
-- `2025-01-08T21:23:44Z` — **Amira Hassan**: fix: Fix embedding batch size overflow after incident review
 - `2025-01-08T23:31:36Z` — **Grace Osei**: Align compose healthchecks across services behind feature flag
 - `2025-01-09T01:07:45Z` — **Marcus Webb**: Add company knowledge assistant chat API across packages
 - `2025-01-09T02:30:02Z` — **Marcus Webb**: security: Add allowlist for outbound AI tool calls
@@ -44,3 +43,4 @@ Progress: 23440 / 37897
 - `2025-01-10T04:38:35Z` — **Marcus Webb**: test: Add AI health and rag unit tests
 - `2025-01-10T07:04:53Z` — **Marcus Webb**: fix: Fix analytics timezone bucket edges
 - `2025-01-10T08:01:55Z` — **Priya Nair**: Add chroma vector service to compose stack in API gateway
+- `2025-01-10T08:53:55Z` — **Priya Nair**: Fix AI JWT forwarding tenant claim after incident review
