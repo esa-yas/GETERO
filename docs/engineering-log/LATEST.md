@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23473
-- when: 2025-01-11T20:39:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23474
+- when: 2025-01-11T20:59:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow after incident review
-- checksum: c1d0a1a32c016b7ed9de62cf1603779257bda3cd4ae26b558d18e3448b13f9d4
+- message: Fix k8s probe path mismatch for AI service after incident review
+- checksum: a04c6902431197c25ab25b9715cf436514d1a94319e796e975b235eb8a75fcab
