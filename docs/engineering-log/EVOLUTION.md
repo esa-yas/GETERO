@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23466 / 37897
+Progress: 23467 / 37897
 
-- `2025-01-09T16:21:00Z` — **Priya Nair**: security: Add allowlist for outbound AI tool calls after incident review
 - `2025-01-09T18:11:04Z` — **Sofia Park**: perf: Cache embedding results for duplicate chunks
 - `2025-01-09T18:55:15Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-01-09T19:14:34Z` — **Elena Rossi**: Isolate vector namespaces per organization for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 23466 / 37897
 - `2025-01-11T12:33:45Z` — **Noah Okonkwo**: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-01-11T12:42:31Z` — **Noah Okonkwo**: docs: Publish analytics metric catalog
 - `2025-01-11T14:48:43Z` — **Diego Alvarez**: Fix Grafana dashboard JSON invalid panel after incident review
+- `2025-01-11T15:10:54Z` — **Grace Osei**: Add chroma vector service to compose stack
