@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23472
-- when: 2025-01-11T20:21:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23473
+- when: 2025-01-11T20:39:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: f8fadcb851d59b47f005f0b796dd616a716376b1e04f1ec6aa277f2f09af8156
+- kind: fix
+- message: fix: Fix embedding batch size overflow after incident review
+- checksum: c1d0a1a32c016b7ed9de62cf1603779257bda3cd4ae26b558d18e3448b13f9d4
