@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23464
-- when: 2025-01-11T12:33:45Z
+- commit_index: 23465
+- when: 2025-01-11T12:42:31Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback in API gateway
-- checksum: 622f7775b581bb35f410d7f1ab93e5bd5616b19a86b6bbbe53e807220701df80
+- kind: docs
+- message: docs: Publish analytics metric catalog
+- checksum: 01787f6cf303bdc5934d59e2227f3635b362d614d2a44679756c4a0eec8089f3
