@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23465
-- when: 2025-01-11T12:42:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23466
+- when: 2025-01-11T14:48:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 01787f6cf303bdc5934d59e2227f3635b362d614d2a44679756c4a0eec8089f3
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 81fa13a5b59da9aef00dfd498e96c3d66b16ccfeef850e55e57bb97dfe2f5bad
