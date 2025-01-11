@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23469
-- when: 2025-01-11T15:27:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23470
+- when: 2025-01-11T18:36:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs
-- checksum: 4e0411e81fc19541d60bfe5641b4c06d798c998df9d511058d0aed3b34e562f3
+- kind: security
+- message: Isolate vector namespaces per organization behind feature flag
+- checksum: ddf8dcd37f6421213cb4705a6c98feddeb77be62b99faa0083f5137748124a47
