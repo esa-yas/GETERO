@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23470 / 37897
+Progress: 23471 / 37897
 
-- `2025-01-09T19:25:55Z` — **Grace Osei**: refactor: Split analytics compute from presentation APIs
 - `2025-01-09T19:50:40Z` — **Theo Martin**: Add natural language analytics query agent
 - `2025-01-09T20:35:26Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim
 - `2025-01-09T23:24:38Z` — **Ava Chen**: Introduce AI microservice FastAPI scaffold across packages
@@ -44,3 +43,4 @@ Progress: 23470 / 37897
 - `2025-01-11T15:11:07Z` — **Marcus Webb**: feat: Add company knowledge assistant chat API with better error codes
 - `2025-01-11T15:27:45Z` — **Noah Okonkwo**: Add vector store abstraction for knowledge docs
 - `2025-01-11T18:36:34Z` — **Marcus Webb**: Isolate vector namespaces per organization behind feature flag
+- `2025-01-11T19:34:33Z` — **Grace Osei**: feat: Add learning analytics completion funnels
