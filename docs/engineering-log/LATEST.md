@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23467
-- when: 2025-01-11T15:10:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23468
+- when: 2025-01-11T15:11:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: Add chroma vector service to compose stack
-- checksum: 2f0542547c06f2ded9280659040d2996f0d5eb0f0511b5ecd51f764d74907368
+- message: feat: Add company knowledge assistant chat API with better error codes
+- checksum: 5c29d7b8e32066d2e1885ea38af385dc0bc43168d9c6b1408417d27122ba9e98
