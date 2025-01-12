@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23484 / 37897
+Progress: 23485 / 37897
 
-- `2025-01-10T10:24:50Z` — **Priya Nair**: feat: Add chroma vector service to compose stack
 - `2025-01-10T10:46:47Z` — **Noah Okonkwo**: test: Add AI health and rag unit tests
 - `2025-01-10T11:02:09Z` — **Sofia Park**: Refactor authentication service architecture after incident review
 - `2025-01-10T11:35:54Z` — **Sofia Park**: feat: Add vector store abstraction for knowledge docs with better error codes
@@ -44,3 +43,4 @@ Progress: 23484 / 37897
 - `2025-01-12T12:14:00Z` — **Elena Rossi**: feat: Add distributed tracing hooks
 - `2025-01-12T12:15:22Z` — **Elena Rossi**: Add Prometheus metrics exposition
 - `2025-01-12T15:19:15Z` — **Ava Chen**: Simplify vector metadata schema mapping for multi-tenant path
+- `2025-01-12T20:13:42Z` — **Kai Nakamura**: chore: Update CI to build AI docker image in API gateway

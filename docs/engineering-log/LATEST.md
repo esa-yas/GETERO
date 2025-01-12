@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23484
-- when: 2025-01-12T15:19:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23485
+- when: 2025-01-12T20:13:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping for multi-tenant path
-- checksum: de00a9f66842dc50fb673f9b338a4970ec634784b6a36c4e77ecebfcd62ea8a9
+- kind: chore
+- message: chore: Update CI to build AI docker image in API gateway
+- checksum: 6d1cd9372c887fed448bef219694a78fc4f73c4757ff26ddabbfcd032edf4146
