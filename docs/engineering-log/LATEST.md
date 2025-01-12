@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23476
-- when: 2025-01-12T04:36:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23477
+- when: 2025-01-12T08:15:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: ae78bb5dbeeaf5059202f659c79a881926989ac464c2d9411307d3752f1d2e66
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks with better error codes
+- checksum: 12b17c2d07598264cd2c888cdcd3d7981d287f5a60a86b558d0cb3475b011f6f
