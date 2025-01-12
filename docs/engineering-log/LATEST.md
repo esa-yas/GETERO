@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23478
-- when: 2025-01-12T08:58:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23479
+- when: 2025-01-12T10:13:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs with better error codes
-- checksum: d015039c3264509864412c7e33549db82f116e90aea6d208bba92a064dd030f1
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges for multi-tenant path
+- checksum: 53925fdad1bed658c6c61f638518bf2ea0fb985b501ffadbf472e0f9ef61a739
