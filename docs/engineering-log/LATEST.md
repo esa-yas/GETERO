@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23485
-- when: 2025-01-12T20:13:42Z
+- commit_index: 23486
+- when: 2025-01-12T22:41:48Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image in API gateway
-- checksum: 6d1cd9372c887fed448bef219694a78fc4f73c4757ff26ddabbfcd032edf4146
+- kind: feat
+- message: feat: Add LangGraph assistant state machine for multi-tenant path
+- checksum: 1c5862e5ececc1a4a898d4cc1b4e6303f42ee2d72c8e0126f6378bbc298352b8
