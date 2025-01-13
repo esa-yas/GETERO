@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23495
-- when: 2025-01-13T10:58:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23496
+- when: 2025-01-13T11:33:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding (#6495)
-- checksum: 755cf4546bedaf06f5212881897560727dd7b7b6900d1f598d441daa8c964f62
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: 9bda4570a61120b570dfc85d354afecac471e0f375e6836f73f045356c84a89b
