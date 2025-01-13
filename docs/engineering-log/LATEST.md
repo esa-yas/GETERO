@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23494
-- when: 2025-01-13T09:02:32Z
+- commit_index: 23495
+- when: 2025-01-13T10:58:30Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests after incident review
-- checksum: 4c28bcb717b44a7102ae3533f0c254dcc6ea4695dd2c01fb6911ca078f21eede
+- kind: security
+- message: security: Enforce SSO session policy scaffolding (#6495)
+- checksum: 755cf4546bedaf06f5212881897560727dd7b7b6900d1f598d441daa8c964f62
