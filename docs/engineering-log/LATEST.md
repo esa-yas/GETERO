@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23502
-- when: 2025-01-13T16:42:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23503
+- when: 2025-01-13T18:15:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests with better error codes
-- checksum: f963240e58347ddb86114468494a3fb401698512e308fd93127b6064e1f39a15
+- kind: docs
+- message: Document Kubernetes capacity planning for multi-tenant path
+- checksum: 8075f28db49152cd087920d78e484be053027725cb52c5d7acee7f1341f1ef33
