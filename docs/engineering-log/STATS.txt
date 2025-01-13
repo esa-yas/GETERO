@@ -1,5 +1,5 @@
-commits=23497
+commits=23498
 era=2
 year=2025
-kind=refactor
-hash=f80b8e7e7949477d
+kind=security
+hash=c4e6aa8000059ae8
