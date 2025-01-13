@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23490
-- when: 2025-01-13T07:09:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23491
+- when: 2025-01-13T07:52:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs
-- checksum: 0d770fbf4f0cfaacf305faab3bb15294548a16aa5672b605d91d3247165d01e0
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: 153bd3ae2b1191918e711323dfb69855832d89d5cb675cae559450bb79ecea04
