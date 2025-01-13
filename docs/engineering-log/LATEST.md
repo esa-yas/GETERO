@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23501
-- when: 2025-01-13T16:39:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23502
+- when: 2025-01-13T16:42:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services behind feature flag
-- checksum: 3babc96d6c606f66ca65f16baf11733d0230a0af0c7252696a42b9afeee4438a
+- kind: test
+- message: Add analytics aggregation integration tests with better error codes
+- checksum: f963240e58347ddb86114468494a3fb401698512e308fd93127b6064e1f39a15
