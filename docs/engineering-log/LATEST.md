@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23496
-- when: 2025-01-13T11:33:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23497
+- when: 2025-01-13T13:12:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: 9bda4570a61120b570dfc85d354afecac471e0f375e6836f73f045356c84a89b
+- kind: refactor
+- message: Refactor authentication service architecture
+- checksum: f80b8e7e7949477dabf88f9891ac925d77414ffc6eafbc469635104746136a06
