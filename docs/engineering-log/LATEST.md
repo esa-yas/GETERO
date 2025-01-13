@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23487
-- when: 2025-01-12T23:10:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23488
+- when: 2025-01-13T00:48:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API (#6487)
-- checksum: 9f0c8b8b4ffe104e4df20645ce3661a77b9fb8479166f06eacf48adfdb418a48
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
+- checksum: de90d029317c011bfcfc4a1d67e76142c8502f6289cf5570afcf72b3306e1a1f
