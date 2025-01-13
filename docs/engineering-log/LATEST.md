@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23498
-- when: 2025-01-13T14:27:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23499
+- when: 2025-01-13T15:57:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging
-- checksum: c4e6aa8000059ae8b313f554ec57018fcd735ea39df1269b5ccbb42c87aceac1
+- kind: chore
+- message: chore: Bump Next.js to patched security release in API gateway
+- checksum: 9e16dc5fe43c92472162287d5c11f796ba64a215b4839a8ebb78563df5b09ffb
