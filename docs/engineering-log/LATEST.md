@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23499
-- when: 2025-01-13T15:57:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23500
+- when: 2025-01-13T16:01:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Bump Next.js to patched security release in API gateway
-- checksum: 9e16dc5fe43c92472162287d5c11f796ba64a215b4839a8ebb78563df5b09ffb
+- message: chore: Bump Next.js to patched security release
+- checksum: 2fb6a7ee7799f06107c65b7bdcfbb46090ff401597a6681a28fa2e47fa32937a
