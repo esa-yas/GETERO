@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23503
-- when: 2025-01-13T18:15:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23504
+- when: 2025-01-13T18:39:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning for multi-tenant path
-- checksum: 8075f28db49152cd087920d78e484be053027725cb52c5d7acee7f1341f1ef33
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs behind feature flag
+- checksum: 847194f130670426f8fb0965eeaca5dc4970195799b5f70f06753d58fbcc2e1d
