@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23488
-- when: 2025-01-13T00:48:35Z
+- commit_index: 23489
+- when: 2025-01-13T02:20:37Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
-- checksum: de90d029317c011bfcfc4a1d67e76142c8502f6289cf5570afcf72b3306e1a1f
+- kind: feat
+- message: Add distributed tracing hooks
+- checksum: 8f86e6ac413498cc47d8c4b8d111355d646989a4388e482114f1c8d7e714832b
