@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23491
-- when: 2025-01-13T07:52:06Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23492
+- when: 2025-01-13T08:29:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: 153bd3ae2b1191918e711323dfb69855832d89d5cb675cae559450bb79ecea04
+- kind: perf
+- message: Optimize vector similarity search filters by org (#6492)
+- checksum: ed5f7ba37583b2006ca83461ab0a69b4fcc5ebe77f95e89555236d79d861b8ea
