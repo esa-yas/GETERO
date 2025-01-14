@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23543
-- when: 2025-01-14T19:28:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23544
+- when: 2025-01-14T20:54:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: d5a0ae87741cae69368cb34fd167a5c796a5e2eb4e4652c347c8dcd5951d346e
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 3d9f81f45a8dadc039b4e6c943cbe2c2c4cf75064659ba87c8ca1796af1e21cb

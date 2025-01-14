@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23543 / 37897
+Progress: 23544 / 37897
 
-- `2025-01-13T18:39:30Z` — **Priya Nair**: feat: Add revenue analytics aggregation jobs behind feature flag
 - `2025-01-13T19:17:15Z` — **Diego Alvarez**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2025-01-13T20:31:10Z` — **Amira Hassan**: Add AI tutoring agent for LMS lessons behind feature flag
 - `2025-01-13T20:49:06Z` — **Jonah Blake**: test: Add workflow runner failure-path tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 23543 / 37897
 - `2025-01-14T17:40:38Z` — **Kai Nakamura**: feat: Add company knowledge assistant chat API
 - `2025-01-14T17:56:40Z` — **Marcus Webb**: docs: Add runbook for RAG reindex operations
 - `2025-01-14T19:28:01Z` — **Riley Brooks**: fix: Fix AI JWT forwarding tenant claim
+- `2025-01-14T20:54:51Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
