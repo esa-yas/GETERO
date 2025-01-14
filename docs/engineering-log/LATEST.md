@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23539
-- when: 2025-01-14T17:11:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23540
+- when: 2025-01-14T17:28:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks across packages
-- checksum: c41d911218bc3f84a9e4150179cbfc1bc31b83977aa09ae7b3812b084b3137c7
+- kind: fix
+- message: Fix embedding batch size overflow across packages
+- checksum: 00595852fcb86e59e0092bd7260f3343760a95471828a05457d9bf8ecd3d673f
