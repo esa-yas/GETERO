@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23513
-- when: 2025-01-14T06:29:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23514
+- when: 2025-01-14T06:53:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs
-- checksum: 60b2675658844f9d0ddb0be522d3128e5e76c49c367f43b91423cccfe9ef225b
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 439dc69a1ef779a35854e13ca5f172da0e45cb983f8e270c312632805761e335
