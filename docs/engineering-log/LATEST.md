@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23531
-- when: 2025-01-14T14:06:29Z
+- commit_index: 23532
+- when: 2025-01-14T14:43:31Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services with better error codes
-- checksum: a90d96ac8421324d997c769e7064347326706b967dc00379d06f6f6cb297f8ce
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: 47606abe85414350358303a6370b8bf523a2fe83b45487768bbcc7579fdcc1c5
