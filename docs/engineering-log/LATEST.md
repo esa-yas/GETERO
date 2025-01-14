@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23542
-- when: 2025-01-14T17:56:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23543
+- when: 2025-01-14T19:28:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 4db8c2fdea62e82358de18a11e54a40f9b6ddcde73dc746ba181977a880dab3a
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: d5a0ae87741cae69368cb34fd167a5c796a5e2eb4e4652c347c8dcd5951d346e
