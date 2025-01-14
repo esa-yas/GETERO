@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23541
-- when: 2025-01-14T17:40:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23542
+- when: 2025-01-14T17:56:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API
-- checksum: 7bfd0c4faf6a5fa9d42b32907019e08b008f94886e6d7006af628f1aa6895845
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 4db8c2fdea62e82358de18a11e54a40f9b6ddcde73dc746ba181977a880dab3a
