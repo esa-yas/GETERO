@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23530
-- when: 2025-01-14T13:32:54Z
+- commit_index: 23531
+- when: 2025-01-14T14:06:29Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics for multi-tenant path
-- checksum: 33957203e29c3f261d45df76259a25e5a48d157bb74e6c72c54a6eb0ffa755c7
+- kind: chore
+- message: chore: Align compose healthchecks across services with better error codes
+- checksum: a90d96ac8421324d997c769e7064347326706b967dc00379d06f6f6cb297f8ce
