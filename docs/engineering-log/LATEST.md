@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23516
-- when: 2025-01-14T08:08:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23517
+- when: 2025-01-14T08:22:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 5e550025260ef16d1aa19fc44889e9e6e828c7ee61aaa87f26a04387e85a5df9
+- message: fix: Fix workflow run stuck in running state
+- checksum: bac382cce728e756aef8047b31e504cf0ae550fef67b2cb45548a79a485cda85
