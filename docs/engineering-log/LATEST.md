@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23511
-- when: 2025-01-14T04:18:12Z
+- commit_index: 23512
+- when: 2025-01-14T04:20:02Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service in API gateway
-- checksum: c12225911ed50afde52f06104764b0c570e3d5ece5accecaa5a0a99959f69d2a
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: f38b24195ad781d21c740d9c5bdc151a0c5c890d69509736cfbcf80606f64ef2
