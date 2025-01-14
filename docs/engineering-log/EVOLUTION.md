@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23507 / 37897
+Progress: 23508 / 37897
 
-- `2025-01-11T15:11:07Z` — **Marcus Webb**: feat: Add company knowledge assistant chat API with better error codes
 - `2025-01-11T15:27:45Z` — **Noah Okonkwo**: Add vector store abstraction for knowledge docs
 - `2025-01-11T18:36:34Z` — **Marcus Webb**: Isolate vector namespaces per organization behind feature flag
 - `2025-01-11T19:34:33Z` — **Grace Osei**: feat: Add learning analytics completion funnels
@@ -44,3 +43,4 @@ Progress: 23507 / 37897
 - `2025-01-13T19:17:15Z` — **Diego Alvarez**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2025-01-13T20:31:10Z` — **Amira Hassan**: Add AI tutoring agent for LMS lessons behind feature flag
 - `2025-01-13T20:49:06Z` — **Jonah Blake**: test: Add workflow runner failure-path tests behind feature flag
+- `2025-01-14T00:43:49Z` — **Elena Rossi**: docs: Document AI microservice threat model

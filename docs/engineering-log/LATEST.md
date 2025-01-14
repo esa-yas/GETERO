@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23507
-- when: 2025-01-13T20:49:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23508
+- when: 2025-01-14T00:43:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests behind feature flag
-- checksum: 8313217a9b068deb8f7bfbcb959c4fbc757bf9c157f3891ec6f677065032fa47
+- kind: docs
+- message: docs: Document AI microservice threat model
+- checksum: 1ea9727ca086b86289c7196dbd3c24107e7065d308a46d5faaee6fc127dd262f
