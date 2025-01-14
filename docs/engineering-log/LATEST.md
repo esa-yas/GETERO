@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23534
-- when: 2025-01-14T15:46:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23535
+- when: 2025-01-14T15:53:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release across packages
-- checksum: b599e1350c4d2f2c793ef343277cbdd6cf5b710cd071c32b428fa31b26ab36b8
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations for multi-tenant path
+- checksum: 17d1c266e93a94520831c4d1e9e0a2643fbcc3a35df8f4c474405c084eafe2c8
