@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23532
-- when: 2025-01-14T14:43:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23533
+- when: 2025-01-14T15:03:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: 47606abe85414350358303a6370b8bf523a2fe83b45487768bbcc7579fdcc1c5
+- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: 9f0b68eb72d79dd37234e6e2a421df0ed15289b3598e612353f9e7292b696efd
