@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23538
-- when: 2025-01-14T16:45:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23539
+- when: 2025-01-14T17:11:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release with better error codes
-- checksum: d1142bf49293e856abfa8ae05b11d869081f64ed138e7bc1c858a96b5b83b70a
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks across packages
+- checksum: c41d911218bc3f84a9e4150179cbfc1bc31b83977aa09ae7b3812b084b3137c7
