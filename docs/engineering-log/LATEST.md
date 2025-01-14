@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23514
-- when: 2025-01-14T06:53:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23515
+- when: 2025-01-14T07:42:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: 439dc69a1ef779a35854e13ca5f172da0e45cb983f8e270c312632805761e335
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 04001f6b2bce8a510d2bf8d0ee51adf6d234c8f96d6867d5d444ee14069f554c
