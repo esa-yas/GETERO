@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23522 / 37897
+Progress: 23523 / 37897
 
-- `2025-01-12T12:15:22Z` — **Elena Rossi**: Add Prometheus metrics exposition
 - `2025-01-12T15:19:15Z` — **Ava Chen**: Simplify vector metadata schema mapping for multi-tenant path
 - `2025-01-12T20:13:42Z` — **Kai Nakamura**: chore: Update CI to build AI docker image in API gateway
 - `2025-01-12T22:41:48Z` — **Kai Nakamura**: feat: Add LangGraph assistant state machine for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 23522 / 37897
 - `2025-01-14T10:05:14Z` — **Sofia Park**: chore: Align compose healthchecks across services behind feature flag
 - `2025-01-14T10:12:28Z` — **Priya Nair**: Pin Python dependency hashes in lockfile notes with better error codes
 - `2025-01-14T10:27:00Z` — **Ava Chen**: feat: Add meeting summary generation workflow
+- `2025-01-14T10:43:09Z` — **Sofia Park**: Add vector store abstraction for knowledge docs (#6523)
