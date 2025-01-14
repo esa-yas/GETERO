@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23528
-- when: 2025-01-14T13:05:21Z
+- commit_index: 23529
+- when: 2025-01-14T13:23:30Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes across packages
-- checksum: f8ec4208f706b755213b3a6f80de199bea6e711db066f2f28286ec2321284d59
+- kind: security
+- message: Harden service-to-service mTLS documentation
+- checksum: 3be470df7c51db0b33033917e9e3e789fb379a4b8af3e844385d279deb861246
