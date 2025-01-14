@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23540
-- when: 2025-01-14T17:28:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23541
+- when: 2025-01-14T17:40:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow across packages
-- checksum: 00595852fcb86e59e0092bd7260f3343760a95471828a05457d9bf8ecd3d673f
+- kind: feat
+- message: feat: Add company knowledge assistant chat API
+- checksum: 7bfd0c4faf6a5fa9d42b32907019e08b008f94886e6d7006af628f1aa6895845
