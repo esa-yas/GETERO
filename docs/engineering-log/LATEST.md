@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23544
-- when: 2025-01-14T20:54:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23545
+- when: 2025-01-14T23:11:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 3d9f81f45a8dadc039b4e6c943cbe2c2c4cf75064659ba87c8ca1796af1e21cb
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
+- checksum: 56c9fecceaabff28e624b990ad6e32aac45a42bf9d668c588e712d7b4a34551a
