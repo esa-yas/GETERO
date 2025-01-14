@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23509
-- when: 2025-01-14T01:20:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23510
+- when: 2025-01-14T03:41:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests for multi-tenant path
-- checksum: 51c75342f3fc4c6d17c4f59079511cc7625b3c896d04ea07ff9bbe1e9051fec2
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 1928b2453d7f35d071d3c4bbeb15aa1498b193fd9f47161229cd699a996ba7b3
