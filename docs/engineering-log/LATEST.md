@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23508
-- when: 2025-01-14T00:43:49Z
+- commit_index: 23509
+- when: 2025-01-14T01:20:37Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: 1ea9727ca086b86289c7196dbd3c24107e7065d308a46d5faaee6fc127dd262f
+- kind: test
+- message: test: Add workflow runner failure-path tests for multi-tenant path
+- checksum: 51c75342f3fc4c6d17c4f59079511cc7625b3c896d04ea07ff9bbe1e9051fec2
