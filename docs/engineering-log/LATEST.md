@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23537
-- when: 2025-01-14T16:31:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23538
+- when: 2025-01-14T16:45:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons behind feature flag
-- checksum: f321a15884ab4d75ad47472542841614df52e64e708f9316f68a880ba7ce4037
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: d1142bf49293e856abfa8ae05b11d869081f64ed138e7bc1c858a96b5b83b70a
