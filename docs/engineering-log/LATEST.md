@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23535
-- when: 2025-01-14T15:53:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23536
+- when: 2025-01-14T16:27:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations for multi-tenant path
-- checksum: 17d1c266e93a94520831c4d1e9e0a2643fbcc3a35df8f4c474405c084eafe2c8
+- kind: feat
+- message: Add read-replica routing guidance in docs across packages
+- checksum: e327d0d146e61a4d477deb75a816d535df6eb9a4aa8f698cbc71a0817f25c20c
