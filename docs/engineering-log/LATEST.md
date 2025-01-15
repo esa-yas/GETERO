@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23555
-- when: 2025-01-15T10:08:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23556
+- when: 2025-01-15T10:10:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests with better error codes
-- checksum: 737fd4976c13c77219db851c5a52310c12d732d3823083e6d5eaca04ad68b593
+- kind: feat
+- message: feat: Add company knowledge assistant chat API in API gateway
+- checksum: 125cdd77c6f26bc311658c9262a08845e062605fb119317b88519a4c2b003ab3
