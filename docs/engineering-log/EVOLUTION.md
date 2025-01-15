@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23546 / 37897
+Progress: 23547 / 37897
 
-- `2025-01-13T20:49:06Z` — **Jonah Blake**: test: Add workflow runner failure-path tests behind feature flag
 - `2025-01-14T00:43:49Z` — **Elena Rossi**: docs: Document AI microservice threat model
 - `2025-01-14T01:20:37Z` — **Elena Rossi**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2025-01-14T03:41:51Z` — **Hannah Lind**: fix: Fix RAG retriever empty corpus fallback behind feature flag
@@ -44,3 +43,4 @@ Progress: 23546 / 37897
 - `2025-01-14T20:54:51Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
 - `2025-01-14T23:11:04Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-01-15T05:23:10Z` — **Kai Nakamura**: Add vector store abstraction for knowledge docs for multi-tenant path
+- `2025-01-15T05:33:42Z` — **Elena Rossi**: Harden service-to-service mTLS documentation

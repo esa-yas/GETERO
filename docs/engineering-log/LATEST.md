@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23546
-- when: 2025-01-15T05:23:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23547
+- when: 2025-01-15T05:33:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs for multi-tenant path
-- checksum: 69c715fd6f18959e2d9573bac6584387b3ec83cc2d316f9db3948d8e80d1a33c
+- kind: security
+- message: Harden service-to-service mTLS documentation
+- checksum: f4b17b042ab6ec6b59d59820f2aa0054eb5c9818bfaadc055ff69a8eb5f5df1d
