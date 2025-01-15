@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23580 / 37897
+Progress: 23581 / 37897
 
-- `2025-01-14T17:40:38Z` — **Kai Nakamura**: feat: Add company knowledge assistant chat API
 - `2025-01-14T17:56:40Z` — **Marcus Webb**: docs: Add runbook for RAG reindex operations
 - `2025-01-14T19:28:01Z` — **Riley Brooks**: fix: Fix AI JWT forwarding tenant claim
 - `2025-01-14T20:54:51Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
@@ -44,3 +43,4 @@ Progress: 23580 / 37897
 - `2025-01-15T18:53:30Z` — **Amira Hassan**: feat: Introduce AI microservice FastAPI scaffold with better error codes
 - `2025-01-15T20:05:10Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints
 - `2025-01-15T21:14:27Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations
+- `2025-01-15T23:55:34Z` — **Ava Chen**: Fix embedding batch size overflow
