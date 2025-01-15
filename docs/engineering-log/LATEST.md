@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23560
-- when: 2025-01-15T13:18:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23561
+- when: 2025-01-15T13:27:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 8a7d62e0f88d1821e213f4b607dd9734ff68878b961ac7ef2373b1f437e27fc0
+- kind: feat
+- message: feat: Add project analytics burndown endpoints in API gateway
+- checksum: 04cea7fe19bcda8aeb7e6a657858a1601c91b0937c1ce2a99c8b0c7065db2524
