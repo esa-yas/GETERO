@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23559
-- when: 2025-01-15T13:17:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23560
+- when: 2025-01-15T13:18:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack in API gateway
-- checksum: d4ca67dac5ecddaee8d3c09d2a95eb424e9c6f0327dbf7c7c6b0c66a91a8d931
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 8a7d62e0f88d1821e213f4b607dd9734ff68878b961ac7ef2373b1f437e27fc0
