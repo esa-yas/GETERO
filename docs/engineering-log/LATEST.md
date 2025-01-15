@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23574
-- when: 2025-01-15T16:43:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23575
+- when: 2025-01-15T17:12:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
-- checksum: 60978e5a515dbf283db09823f1efb8f94cc31f77562a72493cd2f788ac77ccef
+- kind: feat
+- message: Add analytics dashboards and widgets schema behind feature flag
+- checksum: a66bf4d6bfa55df8a2a0dafdf849dd2fe0bc68ab7a8aa6ba2939586e704c9a0a
