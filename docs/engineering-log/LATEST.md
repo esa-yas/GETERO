@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23562
-- when: 2025-01-15T13:48:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23563
+- when: 2025-01-15T13:53:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation (#6562)
-- checksum: a59e1bb106836c9abdf35d171ab4a4e16e3221959246c8f7dd7f900c2103d00b
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 7ab489d8b6dbb33479f78903832408f974b500f66ee165b19bdc7c4ac17088a2
