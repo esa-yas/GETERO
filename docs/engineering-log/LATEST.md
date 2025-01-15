@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23563
-- when: 2025-01-15T13:53:36Z
+- commit_index: 23564
+- when: 2025-01-15T14:10:45Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 7ab489d8b6dbb33479f78903832408f974b500f66ee165b19bdc7c4ac17088a2
+- kind: security
+- message: Redact PII from AI prompt logging
+- checksum: 8a8d4fbbecf27215b9326587864f48abe635f115ce5db2376a26648cfd9cb220
