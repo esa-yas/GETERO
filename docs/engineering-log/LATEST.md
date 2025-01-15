@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23557
-- when: 2025-01-15T11:33:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23558
+- when: 2025-01-15T12:10:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 828906ecaad6f96dbbc6e0d8f9b4f763314d26e3542daea24a6675b61eeaa6f6
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: fb5800f7cf88a035c4101b0950f069de66d0e7b32a72c2fe18e373bf9163784c
