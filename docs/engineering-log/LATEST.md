@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23561
-- when: 2025-01-15T13:27:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23562
+- when: 2025-01-15T13:48:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints in API gateway
-- checksum: 04cea7fe19bcda8aeb7e6a657858a1601c91b0937c1ce2a99c8b0c7065db2524
+- kind: security
+- message: Harden service-to-service mTLS documentation (#6562)
+- checksum: a59e1bb106836c9abdf35d171ab4a4e16e3221959246c8f7dd7f900c2103d00b
