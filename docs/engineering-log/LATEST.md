@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23545
-- when: 2025-01-14T23:11:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23546
+- when: 2025-01-15T05:23:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: 56c9fecceaabff28e624b990ad6e32aac45a42bf9d668c588e712d7b4a34551a
+- kind: feat
+- message: Add vector store abstraction for knowledge docs for multi-tenant path
+- checksum: 69c715fd6f18959e2d9573bac6584387b3ec83cc2d316f9db3948d8e80d1a33c
