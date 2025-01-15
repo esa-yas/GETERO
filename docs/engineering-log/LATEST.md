@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23576
-- when: 2025-01-15T17:56:50Z
+- commit_index: 23577
+- when: 2025-01-15T18:21:19Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries across packages
-- checksum: 61834fbf5f6aaf0fb39b6bd8847d87678f8aec71f3ed6d0a270a39aa258ecbf5
+- kind: test
+- message: Add AI health and rag unit tests
+- checksum: 25bd061bacb0ef06f2f91fd4c5cc02e4228e2682f75c46a023088ed7bc9b3222
