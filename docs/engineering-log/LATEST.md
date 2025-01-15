@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23558
-- when: 2025-01-15T12:10:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23559
+- when: 2025-01-15T13:17:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: fb5800f7cf88a035c4101b0950f069de66d0e7b32a72c2fe18e373bf9163784c
+- kind: feat
+- message: Add chroma vector service to compose stack in API gateway
+- checksum: d4ca67dac5ecddaee8d3c09d2a95eb424e9c6f0327dbf7c7c6b0c66a91a8d931
