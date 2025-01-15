@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23550
-- when: 2025-01-15T08:55:52Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23551
+- when: 2025-01-15T09:22:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries in API gateway
-- checksum: 9c8b311f92e61df56c39745d5fb94db08d609779c273859d58fc1574fc397134
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: c18a4f5189a99ede489b1357e99829c88ad5ee04213e37a6f3e71e3b57babdc5
