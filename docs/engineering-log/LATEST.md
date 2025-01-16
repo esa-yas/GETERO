@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23603
-- when: 2025-01-16T20:40:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23604
+- when: 2025-01-16T22:41:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: 797ac682af20d34bd61d2f2d1ca7542c7591c1c77c6010b5a5aca4bc90263ff9
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI across packages
+- checksum: ff02097a16313add75de7ba27c6a47bfb28cd23a0f177e0d45895e2463d51d4b
