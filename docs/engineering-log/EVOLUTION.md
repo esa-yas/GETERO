@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23584 / 37897
+Progress: 23585 / 37897
 
-- `2025-01-14T23:11:04Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-01-15T05:23:10Z` — **Kai Nakamura**: Add vector store abstraction for knowledge docs for multi-tenant path
 - `2025-01-15T05:33:42Z` — **Elena Rossi**: Harden service-to-service mTLS documentation
 - `2025-01-15T06:23:17Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 23584 / 37897
 - `2025-01-16T01:36:44Z` — **Sofia Park**: feat: Add project analytics burndown endpoints
 - `2025-01-16T02:26:18Z` — **Hannah Lind**: fix: Fix RAG retriever empty corpus fallback
 - `2025-01-16T03:05:06Z` — **Hannah Lind**: Add read-replica routing guidance in docs
+- `2025-01-16T06:32:10Z` — **Amira Hassan**: Add employee analytics retention metrics
