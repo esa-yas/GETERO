@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23600
-- when: 2025-01-16T18:02:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23601
+- when: 2025-01-16T18:09:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks behind feature flag
-- checksum: 2702a1ec432c1ac4cc07771bca48feded7670b7e4220b9ebe5eefd5095a76ecc
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs across packages
+- checksum: d70de9e3221afd6882863ef328b8b794c28c2c68a51744b60c4d421c71e77696

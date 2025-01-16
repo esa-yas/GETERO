@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23600 / 37897
+Progress: 23601 / 37897
 
-- `2025-01-15T13:27:22Z` — **Elena Rossi**: feat: Add project analytics burndown endpoints in API gateway
 - `2025-01-15T13:48:03Z` — **Amira Hassan**: Harden service-to-service mTLS documentation (#6562)
 - `2025-01-15T13:53:36Z` — **Ava Chen**: Fix workflow run stuck in running state
 - `2025-01-15T14:10:45Z` — **Ava Chen**: Redact PII from AI prompt logging
@@ -44,3 +43,4 @@ Progress: 23600 / 37897
 - `2025-01-16T17:56:34Z` — **Diego Alvarez**: Add AI health and rag unit tests
 - `2025-01-16T17:56:52Z` — **Sofia Park**: Add workflow runner failure-path tests in API gateway
 - `2025-01-16T18:02:36Z` — **Elena Rossi**: Add distributed tracing hooks behind feature flag
+- `2025-01-16T18:09:12Z` — **Amira Hassan**: refactor: Split analytics compute from presentation APIs across packages
