@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23599
-- when: 2025-01-16T17:56:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23600
+- when: 2025-01-16T18:02:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests in API gateway
-- checksum: 1d1ba274181e1f26030e95952b1da4a4af75074305bfbf1cc98c0433c4719676
+- kind: feat
+- message: Add distributed tracing hooks behind feature flag
+- checksum: 2702a1ec432c1ac4cc07771bca48feded7670b7e4220b9ebe5eefd5095a76ecc
