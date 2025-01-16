@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23582
-- when: 2025-01-16T01:36:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23583
+- when: 2025-01-16T02:26:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: aae9be5d72c957832c4ba8767a9f4cfb862e241d601398d5229e66b781c92130
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 5c6f27a1a18baec48826614731425f39bea89fc3d173c8bd7834fca366aa41c6
