@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23601
-- when: 2025-01-16T18:09:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23602
+- when: 2025-01-16T18:27:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs across packages
-- checksum: d70de9e3221afd6882863ef328b8b794c28c2c68a51744b60c4d421c71e77696
+- kind: test
+- message: test: Add workflow runner failure-path tests with better error codes
+- checksum: e55ee71ec22440e311be0b334f4bd88ff5f226b52411a2893c6a35fa9689c2dc
