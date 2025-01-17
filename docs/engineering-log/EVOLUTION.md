@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23621 / 37897
+Progress: 23622 / 37897
 
-- `2025-01-16T01:36:44Z` — **Sofia Park**: feat: Add project analytics burndown endpoints
 - `2025-01-16T02:26:18Z` — **Hannah Lind**: fix: Fix RAG retriever empty corpus fallback
 - `2025-01-16T03:05:06Z` — **Hannah Lind**: Add read-replica routing guidance in docs
 - `2025-01-16T06:32:10Z` — **Amira Hassan**: Add employee analytics retention metrics
@@ -44,3 +43,4 @@ Progress: 23621 / 37897
 - `2025-01-17T16:10:34Z` — **Hannah Lind**: chore: Update CI to build AI docker image with better error codes
 - `2025-01-17T16:31:55Z` — **Riley Brooks**: feat: Add meeting summary generation workflow
 - `2025-01-17T16:35:55Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations in API gateway
+- `2025-01-17T16:36:39Z` — **Grace Osei**: Upgrade LangChain and FastAPI dependencies behind feature flag

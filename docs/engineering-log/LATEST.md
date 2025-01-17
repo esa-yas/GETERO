@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23621
-- when: 2025-01-17T16:35:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23622
+- when: 2025-01-17T16:36:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations in API gateway
-- checksum: 70b5affae08223dd1ab845e95e2cb6133ac8700e8b335f520ec3fe8ff7a20f5f
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies behind feature flag
+- checksum: 403224281f0fff3401b54695bf5e78d46402785028cfe7b46c2a14ceff49a87e
