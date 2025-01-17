@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23627
-- when: 2025-01-17T18:08:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23628
+- when: 2025-01-17T18:27:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 17a41412083d3308eb33e8ee1afb514593c551a0dcaee8117c2a1f2befd7b7b6
+- message: feat: Add revenue analytics aggregation jobs (#6628)
+- checksum: 7d42ad97992547a5be5636652ddd0cf1503afd032d6cbb2223b6264cfaba7199
