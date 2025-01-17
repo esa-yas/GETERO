@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23626 / 37897
+Progress: 23627 / 37897
 
-- `2025-01-16T07:08:25Z` — **Ava Chen**: Add load test fixtures for KPI endpoints
 - `2025-01-16T07:18:28Z` — **Hannah Lind**: Pin Python dependency hashes in lockfile notes for multi-tenant path
 - `2025-01-16T07:48:08Z` — **Hannah Lind**: security: Harden service-to-service mTLS documentation
 - `2025-01-16T08:02:58Z` — **Elena Rossi**: Fix Redis cache stampede on KPI endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 23626 / 37897
 - `2025-01-17T17:01:32Z` — **Sofia Park**: feat: Add revenue analytics aggregation jobs
 - `2025-01-17T17:07:43Z` — **Ava Chen**: Upgrade LangChain and FastAPI dependencies
 - `2025-01-17T17:53:24Z` — **Marcus Webb**: Document AI microservice threat model
+- `2025-01-17T18:08:54Z` — **Riley Brooks**: feat: Add read-replica routing guidance in docs

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23626
-- when: 2025-01-17T17:53:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23627
+- when: 2025-01-17T18:08:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model
-- checksum: b818e40e5394c1e7cd226c56b98f3be77e49b4dd3a2bb5d9a8654d535dab5682
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 17a41412083d3308eb33e8ee1afb514593c551a0dcaee8117c2a1f2befd7b7b6
