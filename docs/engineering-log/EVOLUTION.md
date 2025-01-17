@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23611 / 37897
+Progress: 23612 / 37897
 
-- `2025-01-15T16:01:39Z` — **Ava Chen**: feat: Add analytics dashboards and widgets schema with better error codes
 - `2025-01-15T16:04:07Z` — **Theo Martin**: Split analytics compute from presentation APIs
 - `2025-01-15T16:43:03Z` — **Grace Osei**: fix: Fix Redis cache stampede on KPI endpoints in API gateway
 - `2025-01-15T17:12:58Z` — **Marcus Webb**: Add analytics dashboards and widgets schema behind feature flag
@@ -44,3 +43,4 @@ Progress: 23611 / 37897
 - `2025-01-17T07:32:28Z` — **Grace Osei**: Isolate vector namespaces per organization
 - `2025-01-17T08:58:33Z` — **Jonah Blake**: chore: Update CI to build AI docker image
 - `2025-01-17T09:11:09Z` — **Priya Nair**: Fix Redis cache stampede on KPI endpoints
+- `2025-01-17T11:01:50Z` — **Priya Nair**: Add read-replica routing guidance in docs
