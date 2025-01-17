@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23622
-- when: 2025-01-17T16:36:39Z
+- commit_index: 23623
+- when: 2025-01-17T16:51:49Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: chore
-- message: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: 403224281f0fff3401b54695bf5e78d46402785028cfe7b46c2a14ceff49a87e
+- message: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: e56cd67aeab3c46f241167a5e801539bd374000d564df9cc2900e644a81abfa8
