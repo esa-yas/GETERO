@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23613
-- when: 2025-01-17T12:42:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23614
+- when: 2025-01-17T13:35:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules with better error codes
-- checksum: b65a1c4d6e05b72c56834f08e6cb133fe08ceb3c0f0ebe20051fea57ae08b4a1
+- kind: feat
+- message: feat: Add LangGraph assistant state machine with better error codes
+- checksum: efe27d299a65c206b8f0c647667a7b8667dee2d50a4438b36f716ee74c35ce07
