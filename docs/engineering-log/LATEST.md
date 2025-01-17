@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23609
-- when: 2025-01-17T07:32:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23610
+- when: 2025-01-17T08:58:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization
-- checksum: 91dd6814c89d7713a7b9b5d518ad9639b88fefe25d950707c1f74b5982274539
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: b5e003ba8f690a4275fea9c8f0d8a39cedbaf58c3f5526e3af952f84ba5d9d1d
