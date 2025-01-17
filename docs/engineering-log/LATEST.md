@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23605
-- when: 2025-01-17T00:19:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23606
+- when: 2025-01-17T01:44:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks after incident review
-- checksum: 06b697a8fd9685c93bd05229aedf8106a1f1eafd4506c26b20b214dae713428e
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: d24167c33292213afea2070f7e7943ce8913dd3033ac12e47868a003007a2809
