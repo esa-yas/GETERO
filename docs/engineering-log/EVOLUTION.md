@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23619 / 37897
+Progress: 23620 / 37897
 
-- `2025-01-15T21:14:27Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations
 - `2025-01-15T23:55:34Z` — **Ava Chen**: Fix embedding batch size overflow
 - `2025-01-16T01:36:44Z` — **Sofia Park**: feat: Add project analytics burndown endpoints
 - `2025-01-16T02:26:18Z` — **Hannah Lind**: fix: Fix RAG retriever empty corpus fallback
@@ -44,3 +43,4 @@ Progress: 23619 / 37897
 - `2025-01-17T15:26:03Z` — **Noah Okonkwo**: Update CI to build AI docker image
 - `2025-01-17T15:59:43Z` — **Sofia Park**: Add load test fixtures for KPI endpoints for multi-tenant path
 - `2025-01-17T16:10:34Z` — **Hannah Lind**: chore: Update CI to build AI docker image with better error codes
+- `2025-01-17T16:31:55Z` — **Riley Brooks**: feat: Add meeting summary generation workflow
