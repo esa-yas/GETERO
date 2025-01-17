@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23618
-- when: 2025-01-17T15:59:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23619
+- when: 2025-01-17T16:10:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints for multi-tenant path
-- checksum: ee7a43f794047fc5442195c92d2648075e86929c9d15b5b5fdc34056dc0508bb
+- kind: chore
+- message: chore: Update CI to build AI docker image with better error codes
+- checksum: 3a963c8adb8387d065c094ae0585ecb58dc34cc8e366dcbc32b57bf877f8b934
