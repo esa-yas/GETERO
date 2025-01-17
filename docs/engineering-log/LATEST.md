@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23629
-- when: 2025-01-17T18:31:02Z
+- commit_index: 23630
+- when: 2025-01-17T20:17:48Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests after incident review
-- checksum: f12fba65b875f2bd11aa4d830dcc30e4714137122def7813251283557c05857f
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes for multi-tenant path
+- checksum: 962609040fe87d043b642f49d8dec825122b48414821ed3a9659d2deec07d19f
