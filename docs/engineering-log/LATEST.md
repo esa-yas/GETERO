@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23631
-- when: 2025-01-17T21:20:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23632
+- when: 2025-01-18T02:04:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim with better error codes
-- checksum: 46b38720cc4f9a3c840b4a0c2d7f3ab8b32c4c8e9c65822142808cf1a9914f3b
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: 0bbcd23ad3991bb8010bbbe601c6d5be5410f87abd2081779476398310296061
