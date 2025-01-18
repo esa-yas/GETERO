@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23634
-- when: 2025-01-18T05:00:40Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23635
+- when: 2025-01-18T08:22:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold
-- checksum: bdf2e414227a01e2d831d585611d51d593f8647a5beb5bc991485b31fb03ff29
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: cbb535b7f5516da2bee85f694b7cc81a9e250ec28efed905893671d483d90733
