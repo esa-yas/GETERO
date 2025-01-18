@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23637
-- when: 2025-01-18T17:58:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23638
+- when: 2025-01-18T20:23:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 9d5dcd7b68e9d3f17d9f3818bc67ede6b4c68960ec737aca043a2cfee586bad4
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 983e9b88e0d0477b052691539a97e0caba222fcc111bf4aeec710de7753e4fb1
