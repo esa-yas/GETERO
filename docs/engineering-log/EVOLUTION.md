@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23636 / 37897
+Progress: 23637 / 37897
 
-- `2025-01-16T17:52:36Z` — **Amira Hassan**: docs: Document AI microservice threat model across packages
 - `2025-01-16T17:56:34Z` — **Diego Alvarez**: Add AI health and rag unit tests
 - `2025-01-16T17:56:52Z` — **Sofia Park**: Add workflow runner failure-path tests in API gateway
 - `2025-01-16T18:02:36Z` — **Elena Rossi**: Add distributed tracing hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 23636 / 37897
 - `2025-01-18T05:00:40Z` — **Sofia Park**: feat: Introduce AI microservice FastAPI scaffold
 - `2025-01-18T08:22:24Z` — **Jonah Blake**: Tune Postgres work_mem for report queries
 - `2025-01-18T09:46:07Z` — **Jonah Blake**: feat: Add AI-generated executive report endpoint
+- `2025-01-18T17:58:59Z` — **Sofia Park**: Fix k8s probe path mismatch for AI service
