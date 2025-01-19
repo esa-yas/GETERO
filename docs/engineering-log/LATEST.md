@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23640
-- when: 2025-01-19T08:39:48Z
+- commit_index: 23641
+- when: 2025-01-19T08:43:16Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules in API gateway
-- checksum: 7540d910cd8ba63c8f2a7ed63d6c2e00ba7d0533bbcbf01ea825631db1722b0f
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 96cbfd1c6dd802f728272d46ab140c4ffbd3739f4bf5c53159a869783df8c7ab
