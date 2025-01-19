@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23642 / 37897
+Progress: 23643 / 37897
 
-- `2025-01-16T20:40:24Z` — **Priya Nair**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2025-01-16T22:41:50Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI across packages
 - `2025-01-17T00:19:29Z` — **Grace Osei**: Add distributed tracing hooks after incident review
 - `2025-01-17T01:44:18Z` — **Leo Petrov**: perf: Reduce AI cold-start with model warm pool notes
@@ -44,3 +43,4 @@ Progress: 23642 / 37897
 - `2025-01-19T08:39:48Z` — **Priya Nair**: Extract AI client gateway from API modules in API gateway
 - `2025-01-19T08:43:16Z` — **Priya Nair**: Document Kubernetes capacity planning
 - `2025-01-19T09:13:45Z` — **Ava Chen**: Add runbook for RAG reindex operations in API gateway
+- `2025-01-19T09:43:05Z` — **Leo Petrov**: feat: Introduce AI microservice FastAPI scaffold (#6643)
