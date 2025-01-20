@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23663
-- when: 2025-01-20T10:27:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23664
+- when: 2025-01-20T11:26:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: 4f4c534b4059bc921bbdccbbfb408277ac59e82aed9a820eb2b3b4d8d34c99c3
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: dcce4728a9ec910c9f3536e603027aa9060c93805c18daf91929091ca51c6ba8
