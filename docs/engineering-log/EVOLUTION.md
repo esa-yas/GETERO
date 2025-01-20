@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23658 / 37897
+Progress: 23659 / 37897
 
-- `2025-01-17T16:10:34Z` — **Hannah Lind**: chore: Update CI to build AI docker image with better error codes
 - `2025-01-17T16:31:55Z` — **Riley Brooks**: feat: Add meeting summary generation workflow
 - `2025-01-17T16:35:55Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations in API gateway
 - `2025-01-17T16:36:39Z` — **Grace Osei**: Upgrade LangChain and FastAPI dependencies behind feature flag
@@ -44,3 +43,4 @@ Progress: 23658 / 37897
 - `2025-01-20T08:28:10Z` — **Priya Nair**: Document AI microservice threat model
 - `2025-01-20T08:30:41Z` — **Diego Alvarez**: fix: Fix RAG retriever empty corpus fallback
 - `2025-01-20T08:35:16Z` — **Grace Osei**: feat: Add distributed tracing hooks after incident review
+- `2025-01-20T08:55:54Z` — **Leo Petrov**: Modularize LangChain tool registrations across packages

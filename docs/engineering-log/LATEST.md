@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23658
-- when: 2025-01-20T08:35:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23659
+- when: 2025-01-20T08:55:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks after incident review
-- checksum: 1c360e8fea24b25fee469a43afa5a4ee8f036de9d21c9343678a4032d23494e4
+- kind: refactor
+- message: Modularize LangChain tool registrations across packages
+- checksum: c42f990e4c00223f7c8aefa70060db763c3203ce29d4bbb32e98039eb511e000
