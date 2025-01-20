@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23665
-- when: 2025-01-20T11:33:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23666
+- when: 2025-01-20T12:21:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent across packages
-- checksum: 0c094fa3a16317d73a8f9f870f71202e71ac8c00ee937a3348a5c2dceeb5b718
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: bed06f67b9dd1a49e4dfd30eccda0d5ddcdf94101520972d1a163b0520a48449
