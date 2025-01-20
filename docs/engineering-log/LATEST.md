@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23655
-- when: 2025-01-20T08:04:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23656
+- when: 2025-01-20T08:28:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints (#6655)
-- checksum: d10919abed1af874a0a8e38b12d17b4ceef63144a5389a0a5135db1f47968556
+- kind: docs
+- message: Document AI microservice threat model
+- checksum: 489acdff3039ae7dbb90536d9cd78bf502e7ba7bd254c0511bbceab91997389a

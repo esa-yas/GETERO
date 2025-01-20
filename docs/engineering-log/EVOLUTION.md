@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23655 / 37897
+Progress: 23656 / 37897
 
-- `2025-01-17T14:32:32Z` — **Noah Okonkwo**: Split analytics compute from presentation APIs
 - `2025-01-17T15:26:03Z` — **Noah Okonkwo**: Update CI to build AI docker image
 - `2025-01-17T15:59:43Z` — **Sofia Park**: Add load test fixtures for KPI endpoints for multi-tenant path
 - `2025-01-17T16:10:34Z` — **Hannah Lind**: chore: Update CI to build AI docker image with better error codes
@@ -44,3 +43,4 @@ Progress: 23655 / 37897
 - `2025-01-20T07:33:19Z` — **Leo Petrov**: Pin Python dependency hashes in lockfile notes
 - `2025-01-20T07:36:59Z` — **Kai Nakamura**: refactor: Split analytics compute from presentation APIs
 - `2025-01-20T08:04:17Z` — **Hannah Lind**: Add project analytics burndown endpoints (#6655)
+- `2025-01-20T08:28:10Z` — **Priya Nair**: Document AI microservice threat model
