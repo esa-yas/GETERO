@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23648
-- when: 2025-01-19T21:25:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23649
+- when: 2025-01-20T03:47:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers with better error codes
-- checksum: 70042489fc40b57dda8e0a350b404d8a67d45844725ef32f0733e1752a89229b
+- kind: feat
+- message: feat: Add employee analytics retention metrics
+- checksum: a086c519177ecab91e02d5ee266deeeebe16bcb1111a10c70d8b38cc46b16084
