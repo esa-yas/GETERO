@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23680
-- when: 2025-01-20T19:32:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23681
+- when: 2025-01-20T20:41:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 744c06ea238dc3c721250301a57b5112298d7272c4a1528e5025dd3ced221db1
+- message: fix: Fix workflow run stuck in running state in API gateway
+- checksum: 8a8bf9e0aa01ec711263a7176edc35161aa3b9168662853e140b64dbf4f1beea
