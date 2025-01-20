@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23670
-- when: 2025-01-20T14:27:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23671
+- when: 2025-01-20T14:28:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API across packages
-- checksum: 9fab46d19d3f9f8f741c25125dccf7feb090481afef83f9b96bfe7da85939607
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: f5da45cd74efa08413b5642bb98ec07181ad76da71c7ca9708446e0b93e6d4bc

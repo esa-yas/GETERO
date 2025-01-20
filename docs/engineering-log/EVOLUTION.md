@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23670 / 37897
+Progress: 23671 / 37897
 
-- `2025-01-17T21:20:13Z` — **Amira Hassan**: fix: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-01-18T02:04:26Z` — **Grace Osei**: Pin Python dependency hashes in lockfile notes after incident review
 - `2025-01-18T03:41:51Z` — **Hannah Lind**: feat: Add employee analytics retention metrics
 - `2025-01-18T05:00:40Z` — **Sofia Park**: feat: Introduce AI microservice FastAPI scaffold
@@ -44,3 +43,4 @@ Progress: 23670 / 37897
 - `2025-01-20T12:33:06Z` — **Sofia Park**: chore: Align compose healthchecks across services with better error codes
 - `2025-01-20T14:22:05Z` — **Marcus Webb**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-01-20T14:27:01Z` — **Jonah Blake**: Add company knowledge assistant chat API across packages
+- `2025-01-20T14:28:23Z` — **Leo Petrov**: Fix embedding batch size overflow
