@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23661
-- when: 2025-01-20T10:04:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23662
+- when: 2025-01-20T10:07:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: dd9fb1cd11afbfd3f84627b5c1a2965435ffe39224b0013609a044ac13a8ae0f
+- kind: test
+- message: Add analytics aggregation integration tests across packages
+- checksum: fab11cdca23e64046e1be51c6881c06125e8ff67126c11fe0fef8b33ab3250cd
