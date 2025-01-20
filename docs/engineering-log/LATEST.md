@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23659
-- when: 2025-01-20T08:55:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23660
+- when: 2025-01-20T09:09:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations across packages
-- checksum: c42f990e4c00223f7c8aefa70060db763c3203ce29d4bbb32e98039eb511e000
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 8e1676cbd26832c7c94f00f6658966743f0ce4e86bd86492673788ebe2e68d58
