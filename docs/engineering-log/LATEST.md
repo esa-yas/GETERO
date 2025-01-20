@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23672
-- when: 2025-01-20T14:45:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23673
+- when: 2025-01-20T14:47:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: Add vector store abstraction for knowledge docs with better error codes
-- checksum: 28ed913d8f84ed6ec35821e06a693ea482b04879ff5023c46e2aa80b86bce62b
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: b0c25e62abc1ea61c1d878cd0103b7b2cbc1016005489bd34e84071ca0449cd7
