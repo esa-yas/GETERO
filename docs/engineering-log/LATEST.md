@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23669
-- when: 2025-01-20T14:22:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23670
+- when: 2025-01-20T14:27:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: f8540f826a0e7abfebe00f92f2802460afae7723e89a4d6ace1237f53665833b
+- kind: feat
+- message: Add company knowledge assistant chat API across packages
+- checksum: 9fab46d19d3f9f8f741c25125dccf7feb090481afef83f9b96bfe7da85939607
