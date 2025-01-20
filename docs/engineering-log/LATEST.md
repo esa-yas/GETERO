@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23652
-- when: 2025-01-20T06:48:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23653
+- when: 2025-01-20T07:33:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons after incident review
-- checksum: 7bf7dfb5bd501d9a2302b4256aa6c1f04ede8ca563f9202587f474d9797eaaa7
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes
+- checksum: 81e7e58d729851f06d7b7b566de5ae2868a083ca613038fc1287e622a8f8ba27
