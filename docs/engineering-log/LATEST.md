@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23654
-- when: 2025-01-20T07:36:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23655
+- when: 2025-01-20T08:04:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: f26a55d5138be0b9fa41bf867f6cf2310eed6683bf49b83a292c07e036f5ab62
+- kind: feat
+- message: Add project analytics burndown endpoints (#6655)
+- checksum: d10919abed1af874a0a8e38b12d17b4ceef63144a5389a0a5135db1f47968556
