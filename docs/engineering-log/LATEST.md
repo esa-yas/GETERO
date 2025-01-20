@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23673
-- when: 2025-01-20T14:47:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23674
+- when: 2025-01-20T15:16:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: b0c25e62abc1ea61c1d878cd0103b7b2cbc1016005489bd34e84071ca0449cd7
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 1f9841a35e933137d99b2d78781f1a35db57a72de654f7d85834583301f877cd
