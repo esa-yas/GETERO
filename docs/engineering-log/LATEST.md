@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23675
-- when: 2025-01-20T15:28:01Z
+- commit_index: 23676
+- when: 2025-01-20T15:59:45Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 6bb062a6f18e16ef7ee891a7d09bb6edbaffa4449d9e5a058cf52945c24cf25b
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons behind feature flag
+- checksum: 305a619fef765382d44afde780ffd2a06e70fd2a8cdd4693ad2f052c4e3c7058
