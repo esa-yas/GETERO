@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23679
-- when: 2025-01-20T17:27:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23680
+- when: 2025-01-20T19:32:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: a255e8ed3a45868ceedf1b19973d19ade0e0a40eefc2d92acdee0ecbe18dd380
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 744c06ea238dc3c721250301a57b5112298d7272c4a1528e5025dd3ced221db1
