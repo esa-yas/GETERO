@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23671
-- when: 2025-01-20T14:28:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23672
+- when: 2025-01-20T14:45:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: f5da45cd74efa08413b5642bb98ec07181ad76da71c7ca9708446e0b93e6d4bc
+- kind: feat
+- message: Add vector store abstraction for knowledge docs with better error codes
+- checksum: 28ed913d8f84ed6ec35821e06a693ea482b04879ff5023c46e2aa80b86bce62b
