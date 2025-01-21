@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23701
-- when: 2025-01-21T11:09:43Z
+- commit_index: 23702
+- when: 2025-01-21T11:51:06Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service behind feature flag
-- checksum: e0c0300caaa2480c190985d1a9ea900b41e25992df92d9e237510bb85996cf0e
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema in API gateway
+- checksum: ce7cd1eacee3e8d3277f2e6db507918d205c928a7d3f4a57977d69aa6a13bdd8
