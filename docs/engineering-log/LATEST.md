@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23710
-- when: 2025-01-21T17:50:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23711
+- when: 2025-01-21T19:41:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: e4c5b439498c7cda4718ed1cbfb15bd29e37a5052819bd4e8402e64470831fc6
+- kind: security
+- message: Add allowlist for outbound AI tool calls with better error codes
+- checksum: 360ef46ec334236d8ec80cb1793af33ebdff6cc21c866813c3a2c00e69222ab9
