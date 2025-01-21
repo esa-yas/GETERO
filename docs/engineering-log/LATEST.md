@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23694
-- when: 2025-01-21T09:02:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23695
+- when: 2025-01-21T09:39:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add chroma vector service to compose stack after incident review
-- checksum: 0c3ce3de479469c7306d27031cbdfda8387674fc97c1bd0202b793c85687a456
+- message: Add read-replica routing guidance in docs with better error codes
+- checksum: cc8212ec89ddf11a71107c6c751c4725f2206e378d3ee892cae1c7f728798443
