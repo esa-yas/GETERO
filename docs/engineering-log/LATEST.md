@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23697
-- when: 2025-01-21T10:26:45Z
+- commit_index: 23698
+- when: 2025-01-21T10:27:56Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints
-- checksum: 85f946c319bc439595f8185c540baf651ce55d7841a5901973d408f9701b0f27
+- kind: docs
+- message: Update ADR for vector database choice across packages
+- checksum: 1e9ef6c25e52e15a800a0ff7aaa6d473a2b98728a23abec6385a3e65c8f9acf7
