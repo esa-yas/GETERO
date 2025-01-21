@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23686
-- when: 2025-01-21T00:05:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23687
+- when: 2025-01-21T03:09:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services behind feature flag
-- checksum: b98dfdb1552d759b82e4929faa1feeaf39dcb8ec3dafd7f84ac163bde7db888c
+- kind: feat
+- message: Add chroma vector service to compose stack after incident review
+- checksum: b08a1ad702f98eca1f117d70bbd3c00bccd2c566a56901abc649976a3d20acd6
