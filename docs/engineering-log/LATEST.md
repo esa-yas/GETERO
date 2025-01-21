@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23708
-- when: 2025-01-21T15:45:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23709
+- when: 2025-01-21T16:35:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI-generated executive report endpoint
-- checksum: 6d2881267750a9f27e35f991c50d73881cdcb337af15d0e6e88ab0e6c7225ae0
+- message: Add meeting summary generation workflow
+- checksum: 425f1ea4de747ddc282a703eeb331a898f0afa52e0e7943f38d320fca0c9a9ad
