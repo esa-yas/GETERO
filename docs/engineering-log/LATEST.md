@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23688
-- when: 2025-01-21T04:16:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23689
+- when: 2025-01-21T04:25:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints in API gateway
-- checksum: 32c88dd22970c5ab2d3f6b1647183d8e18abf0f0c0472abe45729d792d226068
+- kind: feat
+- message: feat: Add project analytics burndown endpoints with better error codes
+- checksum: 6ee791367fbd37fbcffa7d97fd3030a646fffc8678bb305e3db8ed82c6fbbac8
