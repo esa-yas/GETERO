@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23704
-- when: 2025-01-21T12:47:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23705
+- when: 2025-01-21T12:58:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: df3e93fc9c5b1dcfa35078f41b25c380259a8b1985c9aca5d9ea35b9e9e33262
+- kind: chore
+- message: Update CI to build AI docker image with better error codes
+- checksum: 4d6892bff8212597dfb6ce41a1d5d4de8e8f2b671d2e1789ff612b32a84dc74c
