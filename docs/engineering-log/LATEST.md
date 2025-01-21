@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23705
-- when: 2025-01-21T12:58:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23706
+- when: 2025-01-21T13:52:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image with better error codes
-- checksum: 4d6892bff8212597dfb6ce41a1d5d4de8e8f2b671d2e1789ff612b32a84dc74c
+- kind: fix
+- message: Fix workflow run stuck in running state (#6706)
+- checksum: 218afe93b220579489c2d493b6614f1054dec6fc6015d1d020064c59e7254a00
