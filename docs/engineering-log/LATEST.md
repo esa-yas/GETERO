@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23691
-- when: 2025-01-21T07:45:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23692
+- when: 2025-01-21T08:08:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add meeting summary generation workflow (#6691)
-- checksum: d1f089c7afe832d5b4e45c65a142d341365464d042ec01397fc8e87c91c2e87e
+- message: Add company knowledge assistant chat API (#6692)
+- checksum: e1e6f511f446e9d17359d52c791a5583f4da9f509b33530f2a9292611fe90cf8
