@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23685
-- when: 2025-01-20T22:50:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23686
+- when: 2025-01-21T00:05:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: 8f69f064c57b5adeab67861fff5c7df708d05249877ebb638a8cfca85d23c158
+- kind: chore
+- message: Align compose healthchecks across services behind feature flag
+- checksum: b98dfdb1552d759b82e4929faa1feeaf39dcb8ec3dafd7f84ac163bde7db888c
