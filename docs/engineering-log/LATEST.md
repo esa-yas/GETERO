@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23741
-- when: 2025-01-22T19:20:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23742
+- when: 2025-01-22T19:31:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition in API gateway
-- checksum: df36f78dcfb4d5de5e0f6ff8359f4211fd1772634c6951b3d9c0440896766c75
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints after incident review
+- checksum: abf5cc41f19d998d049c5e2f464629cd5a81d338b7f898d7a003c35a6f47e365
