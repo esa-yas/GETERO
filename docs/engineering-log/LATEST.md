@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23723
-- when: 2025-01-22T12:18:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23724
+- when: 2025-01-22T12:52:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow (#6723)
-- checksum: 48f5b0f785fb355de2a1f143b71595c08bd1a2bb43a57607e52c41fef23c2f11
+- message: fix: Fix AI JWT forwarding tenant claim for multi-tenant path
+- checksum: 64688a27a7268d2bfed193fd0c99cac7aecc64331975cb35a8e0952992594589
