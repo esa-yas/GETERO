@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23728
-- when: 2025-01-22T13:47:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23729
+- when: 2025-01-22T14:06:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 2e84c23cd2f787a76ed77d8a778a6b57ed9e6ac689bd3f8402a0e0c3e97ccc2b
+- message: Add load test fixtures for KPI endpoints in API gateway
+- checksum: 23f70c29e80e3fa8bac5a3c2de88f56b2f7137f80db002a93cc7feb70282fdcf
