@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23736
-- when: 2025-01-22T16:56:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23737
+- when: 2025-01-22T17:16:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: f7e81942f45ac62078b3a76560aedda795afa9615ac8f19bd6aed43f88280150
+- message: docs: Update ADR for vector database choice across packages
+- checksum: 156d6a8e603abec154a6fabe75ce3a22cf34a0bbfc6cc61c355eba770517273d
