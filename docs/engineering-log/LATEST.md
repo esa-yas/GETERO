@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23722
-- when: 2025-01-22T09:41:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23723
+- when: 2025-01-22T12:18:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs across packages
-- checksum: da19770dc197cc37ba5c6fc701b009eed2520ac8bb77bb6c34c266477d51d225
+- kind: fix
+- message: fix: Fix embedding batch size overflow (#6723)
+- checksum: 48f5b0f785fb355de2a1f143b71595c08bd1a2bb43a57607e52c41fef23c2f11

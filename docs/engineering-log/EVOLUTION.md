@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23722 / 37897
+Progress: 23723 / 37897
 
-- `2025-01-20T20:55:11Z` — **Riley Brooks**: Fix RAG retriever empty corpus fallback (#6683)
 - `2025-01-20T22:26:55Z` — **Riley Brooks**: Document AI microservice threat model
 - `2025-01-20T22:50:05Z` — **Riley Brooks**: Add AI health and rag unit tests
 - `2025-01-21T00:05:29Z` — **Kai Nakamura**: Align compose healthchecks across services behind feature flag
@@ -44,3 +43,4 @@ Progress: 23722 / 37897
 - `2025-01-22T08:39:59Z` — **Sofia Park**: test: Expand e2e coverage for AI assistant UI across packages
 - `2025-01-22T08:43:38Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping
 - `2025-01-22T09:41:29Z` — **Jonah Blake**: feat: Add vector store abstraction for knowledge docs across packages
+- `2025-01-22T12:18:37Z` — **Theo Martin**: fix: Fix embedding batch size overflow (#6723)
