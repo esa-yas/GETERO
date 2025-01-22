@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23713
-- when: 2025-01-21T21:49:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23714
+- when: 2025-01-22T04:30:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: Add company knowledge assistant chat API after incident review
-- checksum: 3fe38d060e55d4b47c23f7ee557126f4ccf7e56b83f74655e2d0c9cadced3b05
+- message: Add distributed tracing hooks
+- checksum: 71934d531b21c5e18d08d7615d02d055f3c13be85d33cd5a6839e34499c11831
