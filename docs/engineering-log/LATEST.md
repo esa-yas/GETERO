@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23720
-- when: 2025-01-22T08:39:59Z
+- commit_index: 23721
+- when: 2025-01-22T08:43:38Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI across packages
-- checksum: f9a3d264ca4bf22124b034921ea33e35b5a9f9790888a9f3c7fc6f29d7edf5b0
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 05c386ada85cae7c128f39c77f51ba47c1211107b312742784707cd4103c518c
