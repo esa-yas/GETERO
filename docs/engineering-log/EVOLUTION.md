@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23724 / 37897
+Progress: 23725 / 37897
 
-- `2025-01-20T22:50:05Z` — **Riley Brooks**: Add AI health and rag unit tests
 - `2025-01-21T00:05:29Z` — **Kai Nakamura**: Align compose healthchecks across services behind feature flag
 - `2025-01-21T03:09:58Z` — **Priya Nair**: Add chroma vector service to compose stack after incident review
 - `2025-01-21T04:16:30Z` — **Riley Brooks**: Add load test fixtures for KPI endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 23724 / 37897
 - `2025-01-22T09:41:29Z` — **Jonah Blake**: feat: Add vector store abstraction for knowledge docs across packages
 - `2025-01-22T12:18:37Z` — **Theo Martin**: fix: Fix embedding batch size overflow (#6723)
 - `2025-01-22T12:52:20Z` — **Leo Petrov**: fix: Fix AI JWT forwarding tenant claim for multi-tenant path
+- `2025-01-22T13:01:06Z` — **Leo Petrov**: docs: Document Kubernetes capacity planning for multi-tenant path

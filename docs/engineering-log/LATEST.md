@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23724
-- when: 2025-01-22T12:52:20Z
+- commit_index: 23725
+- when: 2025-01-22T13:01:06Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim for multi-tenant path
-- checksum: 64688a27a7268d2bfed193fd0c99cac7aecc64331975cb35a8e0952992594589
+- kind: docs
+- message: docs: Document Kubernetes capacity planning for multi-tenant path
+- checksum: 44721c35d6641c4304a04374cc3c0714cf10bb47612abd90d1b3525fab98a7bc
