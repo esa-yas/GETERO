@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23737
-- when: 2025-01-22T17:16:08Z
+- commit_index: 23738
+- when: 2025-01-22T18:04:54Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice across packages
-- checksum: 156d6a8e603abec154a6fabe75ce3a22cf34a0bbfc6cc61c355eba770517273d
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema for multi-tenant path
+- checksum: 09ffdf7be2f93cd83730069d29db9474c6942ab5dc7689252e1e6c0aa633f154
