@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23776 / 37897
+Progress: 23777 / 37897
 
-- `2025-01-22T17:16:08Z` — **Marcus Webb**: docs: Update ADR for vector database choice across packages
 - `2025-01-22T18:04:54Z` — **Marcus Webb**: feat: Add analytics dashboards and widgets schema for multi-tenant path
 - `2025-01-22T18:45:04Z` — **Grace Osei**: Add Prometheus metrics exposition with better error codes
 - `2025-01-22T19:01:23Z` — **Marcus Webb**: Add revenue analytics aggregation jobs across packages
@@ -44,3 +43,4 @@ Progress: 23776 / 37897
 - `2025-01-23T18:35:39Z` — **Sofia Park**: test: Add analytics aggregation integration tests behind feature flag
 - `2025-01-23T18:36:27Z` — **Hannah Lind**: fix: Fix embedding batch size overflow after incident review
 - `2025-01-23T18:37:23Z` — **Marcus Webb**: test: Add AI health and rag unit tests (#6776)
+- `2025-01-23T18:55:36Z` — **Priya Nair**: feat: Add chroma vector service to compose stack behind feature flag
