@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23753
-- when: 2025-01-23T09:01:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23754
+- when: 2025-01-23T09:31:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks across packages
-- checksum: 702d419604d0176c4b5083440e9a05d1fd314c2920bf5ff28c7c0dfadefef249
+- kind: refactor
+- message: Modularize LangChain tool registrations for multi-tenant path
+- checksum: e121fff817503aafc607aa5e08e7ec181ad6cf32c1bdb4c71af0f3c1054df928
