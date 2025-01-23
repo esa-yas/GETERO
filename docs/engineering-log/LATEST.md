@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23763
-- when: 2025-01-23T12:11:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23764
+- when: 2025-01-23T12:47:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons
-- checksum: ec72690951f4f063abd6bfe960a1b9b794b0a1a68dc577e8bbd8e18b2a944458
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim after incident review
+- checksum: 802b8c0a1125af7445e9599a5df0678a3bce2ab470f051ee376b13fca8e46c35
