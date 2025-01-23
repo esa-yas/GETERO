@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23779 / 37897
+Progress: 23780 / 37897
 
-- `2025-01-22T19:01:23Z` — **Marcus Webb**: Add revenue analytics aggregation jobs across packages
 - `2025-01-22T19:20:48Z` — **Leo Petrov**: Add Prometheus metrics exposition in API gateway
 - `2025-01-22T19:31:24Z` — **Diego Alvarez**: test: Add load test fixtures for KPI endpoints after incident review
 - `2025-01-22T20:44:58Z` — **Hannah Lind**: security: Redact PII from AI prompt logging for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 23779 / 37897
 - `2025-01-23T18:55:36Z` — **Priya Nair**: feat: Add chroma vector service to compose stack behind feature flag
 - `2025-01-23T19:50:25Z` — **Kai Nakamura**: Add learning analytics completion funnels with better error codes
 - `2025-01-23T20:57:41Z` — **Hannah Lind**: refactor: Extract AI client gateway from API modules after incident review
+- `2025-01-23T21:11:14Z` — **Hannah Lind**: feat: Add project analytics burndown endpoints
