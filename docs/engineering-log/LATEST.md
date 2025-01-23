@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23768
-- when: 2025-01-23T13:10:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23769
+- when: 2025-01-23T13:11:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs
-- checksum: 7d54b82187257a1f4489c83a5933266ae405951af63a8270a0f94240dfce1f84
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: 84faf179ff161154ef63dac9bbde9fc3ec99444b5aa3665d3afa5ce419a3cf7f
