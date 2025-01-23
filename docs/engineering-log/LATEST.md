@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23774
-- when: 2025-01-23T18:35:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23775
+- when: 2025-01-23T18:36:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests behind feature flag
-- checksum: ad5c7e6596c8a3e6caa5eade7919fae7193fee7135805eb0be0b735d8922af40
+- kind: fix
+- message: fix: Fix embedding batch size overflow after incident review
+- checksum: a5a6f72afc3a75a69564319b9c158a58bb5204110b6b74cf69c280f3bc418424
