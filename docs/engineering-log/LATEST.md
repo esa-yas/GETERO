@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23745
-- when: 2025-01-23T00:44:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23746
+- when: 2025-01-23T02:16:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: 3218835a61fa3c11305f7cf12b8a7cfed426db40eca7251d72a812bb1d690049
+- kind: chore
+- message: Update CI to build AI docker image (#6746)
+- checksum: e0543c667a0a12d5d550b90454631489f728c09668ae7e8ce46e306841f79802
