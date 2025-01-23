@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23759
-- when: 2025-01-23T11:08:52Z
+- commit_index: 23760
+- when: 2025-01-23T11:26:42Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: bfd57f3c8f070ca88fcabd9c97efe3b6def43406932e3242e6b19f0ddca39ea3
+- kind: fix
+- message: Fix workflow run stuck in running state with better error codes
+- checksum: 7001e2f5823a95ca935a317ec6d4f5c97caed56c1c09ec1f4837101971f0004d
