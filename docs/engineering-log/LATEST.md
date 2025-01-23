@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23751
-- when: 2025-01-23T08:29:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23752
+- when: 2025-01-23T08:47:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules for multi-tenant path
-- checksum: 29f8955c21bdf4bfc4c3937c487999ba9ed109ace1542f40ac591b565f6d60d4
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons
+- checksum: cdfbbcff6eef1dbb95ac5c736bbd39e1249e0f8aa2dd8d8e86fe15797f6e922c
