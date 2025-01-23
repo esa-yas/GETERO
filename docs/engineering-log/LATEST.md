@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23771
-- when: 2025-01-23T17:21:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23772
+- when: 2025-01-23T18:17:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: 97867ce116d3286cc5120b89721f44d07a5e83579f58342ae8b53fd8fbbcdd44
+- message: Add meeting summary generation workflow
+- checksum: ac1d37540203a90cde8e76a71a51d153c6ebdab9a75bfabb3d0c20a584d9f8bc
