@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23760
-- when: 2025-01-23T11:26:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23761
+- when: 2025-01-23T11:33:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state with better error codes
-- checksum: 7001e2f5823a95ca935a317ec6d4f5c97caed56c1c09ec1f4837101971f0004d
+- kind: security
+- message: Redact PII from AI prompt logging with better error codes
+- checksum: 408b9e7888bf4cee8fbd1a6a302b423622dc15221418515758c81aa37ce97bcd
