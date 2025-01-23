@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23748
-- when: 2025-01-23T04:10:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23749
+- when: 2025-01-23T07:03:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests
-- checksum: 01a523cb9cc39046691e2646352639461ab0e86490b38311eb17d7bb623b9065
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 0858383ac6e3288d5a1d40d684cd8d9918e3a911254c66e58a4e63d469062ebe
