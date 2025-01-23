@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23778
-- when: 2025-01-23T19:50:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23779
+- when: 2025-01-23T20:57:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels with better error codes
-- checksum: 7e0e5200388d16464064da973573ec84cec3c2fe5367782973ec2effe18135f5
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules after incident review
+- checksum: a5e1bf1a8fd8f55d2867a1094a259bbfa3abd3e4d0781c7af9fc4ecb5ad0ffc2
