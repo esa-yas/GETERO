@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23796
-- when: 2025-01-24T13:31:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23797
+- when: 2025-01-24T13:33:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state with better error codes
-- checksum: 49bd16d2eeb0cf21f4c08021c9448b262a9f24652980990ac40f561a28aa8c37
+- kind: refactor
+- message: Split analytics compute from presentation APIs after incident review
+- checksum: 54f24a8c4a070b29c50ed87ac5c1417f27447b2cf31ce72fa36a2c8d091658dc
