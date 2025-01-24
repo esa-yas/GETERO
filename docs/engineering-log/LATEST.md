@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23786
-- when: 2025-01-24T05:04:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23787
+- when: 2025-01-24T07:38:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers for multi-tenant path
-- checksum: 8f10cc9f70dae38e00070802a212c0a0555c6f06f514a5795a8b5a86e16fd47b
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: e3c46f258bf9d932a3cc15012164efcaaa35305af4f69f2ddc2d857919d63d41
