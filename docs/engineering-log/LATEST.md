@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23805
-- when: 2025-01-24T17:16:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23806
+- when: 2025-01-24T18:33:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 640e59864155cb89730e5f760b0165005be85bda35db0c861e14c519ca87ab27
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons
+- checksum: bae175758b00d3a80c2884cbafa67487d748231b30f77a6a0234b3a8e66885b0
