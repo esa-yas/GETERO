@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23812
-- when: 2025-01-24T20:33:54Z
+- commit_index: 23813
+- when: 2025-01-24T20:40:36Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks across packages
-- checksum: 5a47aec3167db78f307db7bc99517afdd742ed005ad4aa838ac7e032547663cc
+- kind: perf
+- message: Cache embedding results for duplicate chunks behind feature flag
+- checksum: dc57caf384a8ff379b551a777dba1ec9591c554c7b401ab2fc6e9916d56279ce
