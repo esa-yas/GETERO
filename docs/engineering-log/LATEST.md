@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23784
-- when: 2025-01-24T04:35:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23785
+- when: 2025-01-24T04:41:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks with better error codes
-- checksum: 7811e04c6dee8421adf1e6d5d418da161e062bc1284fe5f955f100381c421e60
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: e0ce807f872407e758da072373e4a64d12e23a9d3471bba8d4692a5fcd46bf5e
