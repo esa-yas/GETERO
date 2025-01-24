@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23799 / 37897
+Progress: 23800 / 37897
 
-- `2025-01-23T11:26:42Z` — **Hannah Lind**: Fix workflow run stuck in running state with better error codes
 - `2025-01-23T11:33:22Z` — **Ava Chen**: Redact PII from AI prompt logging with better error codes
 - `2025-01-23T12:02:33Z` — **Elena Rossi**: test: Add AI health and rag unit tests across packages
 - `2025-01-23T12:11:40Z` — **Priya Nair**: Add AI tutoring agent for LMS lessons
@@ -44,3 +43,4 @@ Progress: 23799 / 37897
 - `2025-01-24T13:33:24Z` — **Jonah Blake**: Split analytics compute from presentation APIs after incident review
 - `2025-01-24T13:59:48Z` — **Leo Petrov**: feat: Add natural language analytics query agent
 - `2025-01-24T14:11:31Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs
+- `2025-01-24T14:24:41Z` — **Marcus Webb**: docs: Update ADR for vector database choice behind feature flag
