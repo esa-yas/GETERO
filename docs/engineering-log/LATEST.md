@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23813
-- when: 2025-01-24T20:40:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23814
+- when: 2025-01-24T22:13:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: perf
-- message: Cache embedding results for duplicate chunks behind feature flag
-- checksum: dc57caf384a8ff379b551a777dba1ec9591c554c7b401ab2fc6e9916d56279ce
+- message: Reduce AI cold-start with model warm pool notes (#6814)
+- checksum: 9134fe8626659fbe8876df1671bfc5009147a44f0b22f30005dbd23fb73657ae
