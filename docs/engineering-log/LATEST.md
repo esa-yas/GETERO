@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23787
-- when: 2025-01-24T07:38:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23788
+- when: 2025-01-24T08:19:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: e3c46f258bf9d932a3cc15012164efcaaa35305af4f69f2ddc2d857919d63d41
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers behind feature flag
+- checksum: 99b35d9028057fb7db377723a894bc5d538d949324c248d413329c281fb18c6a
