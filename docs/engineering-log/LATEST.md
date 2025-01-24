@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23806
-- when: 2025-01-24T18:33:56Z
+- commit_index: 23807
+- when: 2025-01-24T18:38:24Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: bae175758b00d3a80c2884cbafa67487d748231b30f77a6a0234b3a8e66885b0
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 925543c479a615f428a409749b4befa029829e8b750723a93cc2967e3935c72f
