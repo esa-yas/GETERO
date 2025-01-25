@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23817
-- when: 2025-01-25T12:23:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23818
+- when: 2025-01-25T12:44:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: d83c9247c77376e34abac3c75128c37af94913331dbdcf4c37736026cdf2ad8f
+- kind: feat
+- message: feat: Add RAG document ingest pipeline
+- checksum: 45377231d02333d1c6d5bb499d8d89d4f68d6240f1307d877500ad1b40e1e875
