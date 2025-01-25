@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23820
-- when: 2025-01-25T15:01:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23821
+- when: 2025-01-25T16:04:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: 39e856ba6fd304ea1bc2b8d412d08f33c85ae53d10c3c41946f7fcac5b905ada
+- kind: perf
+- message: Tune Postgres work_mem for report queries with better error codes
+- checksum: 3103992905a78739be5724026015237c1bf5d71a365f2a730136b2d585aa8ed1
