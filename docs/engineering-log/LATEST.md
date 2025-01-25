@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23824
-- when: 2025-01-25T18:12:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23825
+- when: 2025-01-25T20:09:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: 7581aa5ce644a9b94fb14443c568ce81a300cb1b8cb3e5cb33347bd9dc6795f3
+- kind: feat
+- message: Add LangGraph assistant state machine in API gateway
+- checksum: 6f4750ee3559842f2c862da8123ccd270ce84daf2cec6ad3eb7556d1bebffcc5
