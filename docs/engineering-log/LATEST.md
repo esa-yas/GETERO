@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23823
-- when: 2025-01-25T18:12:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 23824
+- when: 2025-01-25T18:12:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow
-- checksum: 2e64d901bf7cb24cdfc5ef66c9a2131b896f1294caee4f892c57ad979eaba6e2
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 7581aa5ce644a9b94fb14443c568ce81a300cb1b8cb3e5cb33347bd9dc6795f3
