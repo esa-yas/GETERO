@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23821 / 37897
+Progress: 23822 / 37897
 
-- `2025-01-24T02:29:58Z` — **Amira Hassan**: Refactor authentication service architecture with better error codes
 - `2025-01-24T02:34:12Z` — **Amira Hassan**: feat: Add Prometheus metrics exposition across packages
 - `2025-01-24T04:35:19Z` — **Ava Chen**: feat: Add distributed tracing hooks with better error codes
 - `2025-01-24T04:41:33Z` — **Hannah Lind**: Add runbook for RAG reindex operations
@@ -44,3 +43,4 @@ Progress: 23821 / 37897
 - `2025-01-25T14:11:04Z` — **Theo Martin**: feat: Add RAG document ingest pipeline in API gateway
 - `2025-01-25T15:01:45Z` — **Noah Okonkwo**: test: Expand e2e coverage for AI assistant UI
 - `2025-01-25T16:04:15Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries with better error codes
+- `2025-01-25T16:32:29Z` — **Riley Brooks**: fix: Fix AI JWT forwarding tenant claim in API gateway

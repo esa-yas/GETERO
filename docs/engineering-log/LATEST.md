@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23821
-- when: 2025-01-25T16:04:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23822
+- when: 2025-01-25T16:32:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries with better error codes
-- checksum: 3103992905a78739be5724026015237c1bf5d71a365f2a730136b2d585aa8ed1
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim in API gateway
+- checksum: 5d83336389a4881f3482a29a75ff66a0c88274e70025958d382ffc0c64964f32
