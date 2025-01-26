@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23828
-- when: 2025-01-26T07:03:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23829
+- when: 2025-01-26T12:26:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: d437fde39c55df8b458dfe1ccd748e7c83bf1b5265219f0ec296064d6953796f
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: 355206542fd570c2449a959356f5d24468a07a9df8b84344bb40b666d8aae059
