@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23832
-- when: 2025-01-26T16:09:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23833
+- when: 2025-01-26T17:23:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state across packages
-- checksum: ce050de51ab33d86c75673f79faccb02f70ab9fec7585db98a6930b7562d222b
+- kind: refactor
+- message: Split analytics compute from presentation APIs (#6833)
+- checksum: fecfa56569be99d79eeb4c02156e6b5281a955e41ebf1314f5e1a6d3a8d821cb

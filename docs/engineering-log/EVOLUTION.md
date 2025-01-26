@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23832 / 37897
+Progress: 23833 / 37897
 
-- `2025-01-24T10:23:30Z` — **Amira Hassan**: feat: Add chroma vector service to compose stack
 - `2025-01-24T12:19:56Z` — **Leo Petrov**: feat: Introduce AI microservice FastAPI scaffold for multi-tenant path
 - `2025-01-24T13:24:39Z` — **Priya Nair**: Tune Postgres work_mem for report queries
 - `2025-01-24T13:31:20Z` — **Ava Chen**: Fix workflow run stuck in running state with better error codes
@@ -44,3 +43,4 @@ Progress: 23832 / 37897
 - `2025-01-26T13:58:23Z` — **Jonah Blake**: refactor: Simplify vector metadata schema mapping after incident review
 - `2025-01-26T15:01:20Z` — **Theo Martin**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-01-26T16:09:36Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state across packages
+- `2025-01-26T17:23:54Z` — **Diego Alvarez**: Split analytics compute from presentation APIs (#6833)
