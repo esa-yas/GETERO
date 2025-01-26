@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23826
-- when: 2025-01-26T04:20:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23827
+- when: 2025-01-26T05:23:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests in API gateway
-- checksum: 923148988e6ac1855350fbb9991cffe9a2b5dd27fcf22f2bfa592987ad944431
+- kind: docs
+- message: docs: Document AI microservice threat model with better error codes
+- checksum: ec01278a3e65fa494be1133bc61fc2fcef5d4bc6824617be0c72fa8329b49305
