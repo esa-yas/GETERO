@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23844
-- when: 2025-01-27T08:40:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23845
+- when: 2025-01-27T08:55:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs after incident review
-- checksum: 01bd9aa4be74c4cc592935dfc6ee88d99a044a8388cb98ec7c8d98b9e8a55ab2
+- kind: docs
+- message: docs: Publish analytics metric catalog (#6845)
+- checksum: 7a754a25ee6448b6754ff118130bcd6c8fdd33da7db8fb1485b9305d6445ffca

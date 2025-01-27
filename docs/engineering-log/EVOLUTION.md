@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23844 / 37897
+Progress: 23845 / 37897
 
-- `2025-01-24T17:16:20Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim
 - `2025-01-24T18:33:56Z` — **Jonah Blake**: feat: Add AI tutoring agent for LMS lessons
 - `2025-01-24T18:38:24Z` — **Jonah Blake**: refactor: Extract AI client gateway from API modules
 - `2025-01-24T19:02:12Z` — **Noah Okonkwo**: Add chroma vector service to compose stack
@@ -44,3 +43,4 @@ Progress: 23844 / 37897
 - `2025-01-27T07:47:31Z` — **Theo Martin**: Add AI health and rag unit tests
 - `2025-01-27T07:51:33Z` — **Noah Okonkwo**: security: Isolate vector namespaces per organization
 - `2025-01-27T08:40:33Z` — **Noah Okonkwo**: Add revenue analytics aggregation jobs after incident review
+- `2025-01-27T08:55:56Z` — **Elena Rossi**: docs: Publish analytics metric catalog (#6845)
