@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23855
-- when: 2025-01-27T17:02:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23856
+- when: 2025-01-27T17:26:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: 285c7b8f05dbf17164df2d6b26f6285c533dbff36f159c8e8cf22258f630b856
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 0646ddbf2855aa960b67c15298876f998b89414a7944370070695014854bcc1d
