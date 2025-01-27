@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23846
-- when: 2025-01-27T09:28:13Z
+- commit_index: 23847
+- when: 2025-01-27T11:55:13Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add AI-generated executive report endpoint behind feature flag
-- checksum: 64756c4246a9be84b97d1beb45c0e1f1de4fd721daf6b1a8db69fcae66e7e8a1
+- message: feat: Add LangGraph assistant state machine across packages
+- checksum: 245e93fa2c78c731dc91cb206e9e4827037fada7c45aba118c94d6c966ce0147
