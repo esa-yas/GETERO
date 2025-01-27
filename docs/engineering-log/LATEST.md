@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23839
-- when: 2025-01-27T04:48:54Z
+- commit_index: 23840
+- when: 2025-01-27T06:34:38Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add revenue analytics aggregation jobs behind feature flag
-- checksum: 3b11a9ec895fae880f359717dcdf17878dd391291fdd46f26ce50a053e4cf31a
+- message: Add employee analytics retention metrics across packages
+- checksum: 6b563b40059d68a1b079f9d3c977f50b10608a731fdf954088f89d3e9af7512a
