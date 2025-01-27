@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23863
-- when: 2025-01-27T19:46:35Z
+- commit_index: 23864
+- when: 2025-01-27T20:33:17Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow behind feature flag
-- checksum: 1bac5e007a1c5c2b59985bba35d8e8fe3699e00e4a979e7709037a8e307ad99a
+- kind: security
+- message: Enforce SSO session policy scaffolding in API gateway
+- checksum: 4edff141de50f1fabb72db48140cae046684be4c93636f6c3bdaa32e88919e03
