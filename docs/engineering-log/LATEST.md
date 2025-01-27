@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23862
-- when: 2025-01-27T19:15:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23863
+- when: 2025-01-27T19:46:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 168acd29b8df1a210f6c19255bc847beafaad12d72e0f5f458e99284a9cacc8c
+- kind: feat
+- message: feat: Add meeting summary generation workflow behind feature flag
+- checksum: 1bac5e007a1c5c2b59985bba35d8e8fe3699e00e4a979e7709037a8e307ad99a
