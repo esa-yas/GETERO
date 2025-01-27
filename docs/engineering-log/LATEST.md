@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23842
-- when: 2025-01-27T07:47:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23843
+- when: 2025-01-27T07:51:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: a06197bf49aa0b73d8f17e4447dbd84a059bf4872282c597cfe8ff5fa973851a
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: f341a24ca0e322d21c1664658f7033115ee3196dff34e1bfb373ae4a3cced644
