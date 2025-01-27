@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23864 / 37897
+Progress: 23865 / 37897
 
-- `2025-01-25T20:09:28Z` — **Leo Petrov**: Add LangGraph assistant state machine in API gateway
 - `2025-01-26T04:20:59Z` — **Amira Hassan**: test: Add workflow runner failure-path tests in API gateway
 - `2025-01-26T05:23:49Z` — **Leo Petrov**: docs: Document AI microservice threat model with better error codes
 - `2025-01-26T07:03:59Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 23864 / 37897
 - `2025-01-27T19:15:28Z` — **Kai Nakamura**: Publish analytics metric catalog
 - `2025-01-27T19:46:35Z` — **Riley Brooks**: feat: Add meeting summary generation workflow behind feature flag
 - `2025-01-27T20:33:17Z` — **Riley Brooks**: Enforce SSO session policy scaffolding in API gateway
+- `2025-01-27T23:02:14Z` — **Amira Hassan**: chore: Upgrade LangChain and FastAPI dependencies across packages
