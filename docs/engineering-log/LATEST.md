@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23866
-- when: 2025-01-27T23:15:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23867
+- when: 2025-01-27T23:46:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: c6c6332665408627e621df61094d89ae4b2f65e8d4cda5281c7166b1b5b70c12
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 051cf5bdd411c09157dc27574c8c09e19fd1e48d108158bc83de07e76af3f59a
