@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23860
-- when: 2025-01-27T18:51:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23861
+- when: 2025-01-27T18:58:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots
-- checksum: b754cbbd6f1a7e89a3020fce92e86f4bc49293a39360242ad2a2acdfeef9ffe6
+- kind: docs
+- message: Publish analytics metric catalog after incident review
+- checksum: e9c050b00ed90c25ae3715d8234d34992fe373ad219637079dcedb0ba60a5ce3
