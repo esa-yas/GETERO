@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23837
-- when: 2025-01-27T00:40:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23838
+- when: 2025-01-27T01:24:22Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: e2d566d559ab0ab17697ed9c106ee0120929ac9124c611ce29efe58a6979bfba
+- kind: security
+- message: security: Redact PII from AI prompt logging
+- checksum: a59d3d08dfdf1beb8f1222d81f174791fa2ffd279eabc9af0ae1a61c871d8186
