@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23879
-- when: 2025-01-28T09:36:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23880
+- when: 2025-01-28T10:28:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs for multi-tenant path
-- checksum: 3f8cf32e23b1ebb830fe965e275d1842ec38b0cbc3501f59a4cd1f12432846d4
+- kind: security
+- message: Enforce SSO session policy scaffolding in API gateway
+- checksum: eda6d5825aecc7d3da85f9ab71a217668e3daad93eaf657735c32301d96bb040
