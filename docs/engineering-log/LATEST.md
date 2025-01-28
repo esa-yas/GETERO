@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23873
-- when: 2025-01-28T07:06:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23874
+- when: 2025-01-28T07:16:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests with better error codes
-- checksum: 201b70c691bade1b3d49a1e13df1c1e91aeb85e8de4ef7f9c1ecfd43694ecda8
+- kind: feat
+- message: feat: Add project analytics burndown endpoints after incident review
+- checksum: f34327cd3a799f8e00c90fc952c588c23867e52ec33c9897284179448067dd6e
