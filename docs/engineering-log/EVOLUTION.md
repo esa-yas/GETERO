@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23904 / 37897
+Progress: 23905 / 37897
 
-- `2025-01-27T23:02:14Z` — **Amira Hassan**: chore: Upgrade LangChain and FastAPI dependencies across packages
 - `2025-01-27T23:15:30Z` — **Riley Brooks**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-01-27T23:46:00Z` — **Diego Alvarez**: Fix Redis cache stampede on KPI endpoints
 - `2025-01-28T00:45:33Z` — **Diego Alvarez**: Document AI microservice threat model across packages
@@ -44,3 +43,4 @@ Progress: 23904 / 37897
 - `2025-01-28T17:00:29Z` — **Ava Chen**: Align compose healthchecks across services
 - `2025-01-28T17:16:06Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2025-01-28T18:18:35Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping with better error codes
+- `2025-01-28T19:02:23Z` — **Riley Brooks**: security: Add allowlist for outbound AI tool calls for multi-tenant path
