@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23899
-- when: 2025-01-28T16:31:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23900
+- when: 2025-01-28T16:35:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges (#6899)
-- checksum: 5d2d288e8f99e576f549c602b8dcfc68d47fc4cf362cc94b78a017edd2fdd085
+- kind: chore
+- message: chore: Align compose healthchecks across services behind feature flag
+- checksum: 1c43865163747a2a97a462021d2da1f1370e3a7f262ac9d0e6171a3ae458ef3e
