@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23894
-- when: 2025-01-28T14:55:14Z
+- commit_index: 23895
+- when: 2025-01-28T15:22:40Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix workflow run stuck in running state in API gateway
-- checksum: 157b5c73f89cca4e95a12ee1f6afbe579e6478709bfbb7a92f97c01d9aaecf88
+- message: Fix embedding batch size overflow
+- checksum: f4e6e0d9494b4e038ac7ab76d3ed5a649797270f7e9addf2db9c04600a2c6648
