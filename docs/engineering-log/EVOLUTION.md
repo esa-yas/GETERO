@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23875 / 37897
+Progress: 23876 / 37897
 
-- `2025-01-26T20:45:08Z` — **Hannah Lind**: Add workflow runner failure-path tests
 - `2025-01-27T00:40:31Z` — **Hannah Lind**: Add runbook for RAG reindex operations
 - `2025-01-27T01:24:22Z` — **Jonah Blake**: security: Redact PII from AI prompt logging
 - `2025-01-27T04:48:54Z` — **Sofia Park**: feat: Add revenue analytics aggregation jobs behind feature flag
@@ -44,3 +43,4 @@ Progress: 23875 / 37897
 - `2025-01-28T07:06:57Z` — **Kai Nakamura**: Add AI health and rag unit tests with better error codes
 - `2025-01-28T07:16:35Z` — **Jonah Blake**: feat: Add project analytics burndown endpoints after incident review
 - `2025-01-28T07:26:01Z` — **Amira Hassan**: test: Add analytics aggregation integration tests (#6875)
+- `2025-01-28T08:01:06Z` — **Jonah Blake**: refactor: Split analytics compute from presentation APIs in API gateway
