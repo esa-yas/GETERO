@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23872 / 37897
+Progress: 23873 / 37897
 
-- `2025-01-26T17:23:54Z` — **Diego Alvarez**: Split analytics compute from presentation APIs (#6833)
 - `2025-01-26T19:21:08Z` — **Diego Alvarez**: Add natural language analytics query agent
 - `2025-01-26T20:25:17Z` — **Marcus Webb**: test: Expand e2e coverage for AI assistant UI
 - `2025-01-26T20:45:08Z` — **Hannah Lind**: Add workflow runner failure-path tests
@@ -44,3 +43,4 @@ Progress: 23872 / 37897
 - `2025-01-28T04:54:39Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping
 - `2025-01-28T06:13:46Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service
 - `2025-01-28T07:01:27Z` — **Kai Nakamura**: feat: Introduce AI microservice FastAPI scaffold for multi-tenant path
+- `2025-01-28T07:06:57Z` — **Kai Nakamura**: Add AI health and rag unit tests with better error codes
