@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23898
-- when: 2025-01-28T16:30:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23899
+- when: 2025-01-28T16:31:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service across packages
-- checksum: 2430bf7aa08b712b78a5ab6e4666779de922f4017b2891cb4fdd6a10e4116d4e
+- message: Fix analytics timezone bucket edges (#6899)
+- checksum: 5d2d288e8f99e576f549c602b8dcfc68d47fc4cf362cc94b78a017edd2fdd085
