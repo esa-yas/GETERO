@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23869
-- when: 2025-01-28T04:35:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23870
+- when: 2025-01-28T04:54:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 97eb4ff5d2b2c961214379ff08ee3126fbf36f1fe4c7e16713fcc90fd958bac6
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 4acbad9d1593ecbbd3b21a25131cbe8ecfd3ffa786cd70647ab43660bc6a96fe
