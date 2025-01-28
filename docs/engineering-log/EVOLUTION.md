@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23870 / 37897
+Progress: 23871 / 37897
 
-- `2025-01-26T15:01:20Z` — **Theo Martin**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-01-26T16:09:36Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state across packages
 - `2025-01-26T17:23:54Z` — **Diego Alvarez**: Split analytics compute from presentation APIs (#6833)
 - `2025-01-26T19:21:08Z` — **Diego Alvarez**: Add natural language analytics query agent
@@ -44,3 +43,4 @@ Progress: 23870 / 37897
 - `2025-01-28T00:45:33Z` — **Diego Alvarez**: Document AI microservice threat model across packages
 - `2025-01-28T04:35:55Z` — **Grace Osei**: chore: Update CI to build AI docker image
 - `2025-01-28T04:54:39Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping
+- `2025-01-28T06:13:46Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service

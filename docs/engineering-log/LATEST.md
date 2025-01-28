@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23870
-- when: 2025-01-28T04:54:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23871
+- when: 2025-01-28T06:13:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 4acbad9d1593ecbbd3b21a25131cbe8ecfd3ffa786cd70647ab43660bc6a96fe
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: 4bbe33cc33cfc80a22741084f475f6dea437b24a01f6610fc08c5ebd5fff7d93
