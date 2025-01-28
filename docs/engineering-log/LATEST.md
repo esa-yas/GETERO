@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23883
-- when: 2025-01-28T12:09:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23884
+- when: 2025-01-28T12:10:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model (#6883)
-- checksum: ed1efef50df5f0257264bbf2c246c75137f0cace0672724d43b4496dba8c3fb5
+- kind: feat
+- message: feat: Add AI-generated executive report endpoint behind feature flag
+- checksum: 7a2ac1673a53fc689bf108f01eb260a41273c0dafc33a129ec2feae09f125635
