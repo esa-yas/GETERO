@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23906
-- when: 2025-01-28T19:05:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23907
+- when: 2025-01-28T19:08:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: d692b654958d9724da5aad28824bce43a6cfcbcac23e006704ae30b7cd53158d
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations after incident review
+- checksum: c366de12b98286f3d88e3e5c7c6091a4e3b80074c852d914e86eba6799c37574
