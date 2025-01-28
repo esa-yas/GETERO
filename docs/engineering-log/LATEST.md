@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23897
-- when: 2025-01-28T16:21:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23898
+- when: 2025-01-28T16:30:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels (#6897)
-- checksum: b237c270020299e596d9fddaf5178bf4b3009691173051b01f90aaf9b9095d9b
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service across packages
+- checksum: 2430bf7aa08b712b78a5ab6e4666779de922f4017b2891cb4fdd6a10e4116d4e
