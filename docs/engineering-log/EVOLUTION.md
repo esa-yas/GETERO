@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23886 / 37897
+Progress: 23887 / 37897
 
-- `2025-01-27T11:55:13Z` — **Riley Brooks**: feat: Add LangGraph assistant state machine across packages
 - `2025-01-27T12:26:27Z` — **Noah Okonkwo**: Modularize LangChain tool registrations for multi-tenant path
 - `2025-01-27T13:39:41Z` — **Sofia Park**: fix: Fix Grafana dashboard JSON invalid panel
 - `2025-01-27T14:45:13Z` — **Diego Alvarez**: Split analytics compute from presentation APIs across packages
@@ -44,3 +43,4 @@ Progress: 23886 / 37897
 - `2025-01-28T12:10:20Z` — **Theo Martin**: feat: Add AI-generated executive report endpoint behind feature flag
 - `2025-01-28T12:38:06Z` — **Theo Martin**: Add project analytics burndown endpoints across packages
 - `2025-01-28T13:01:10Z` — **Priya Nair**: docs: Update ADR for vector database choice with better error codes
+- `2025-01-28T13:02:13Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim
