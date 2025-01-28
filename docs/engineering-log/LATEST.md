@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23868
-- when: 2025-01-28T00:45:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23869
+- when: 2025-01-28T04:35:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model across packages
-- checksum: 38182421d173128e9c4a6c90b78d4fbb7ef60ec7fe411136bac19b93bed49eee
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 97eb4ff5d2b2c961214379ff08ee3126fbf36f1fe4c7e16713fcc90fd958bac6
