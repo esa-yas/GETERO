@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23913
-- when: 2025-01-29T00:56:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23914
+- when: 2025-01-29T03:55:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow
-- checksum: 15dee075ec91dba5db3b0bad9c69e85829bb7b68cf6c8956c2de215f3990df3a
+- kind: perf
+- message: Parallelize analytics snapshot workers
+- checksum: 2a72d672f35c089b325b7e6fe7343be36daf8d8fb40e77d0422581eb95802ec3
