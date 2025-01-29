@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23934
-- when: 2025-01-29T17:09:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23935
+- when: 2025-01-29T18:31:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels with better error codes
-- checksum: d90b244643c5a7c6949d314a0e25711e541cb89f7b92b12c9e68cc9b2b7950e3
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org after incident review
+- checksum: d272ce62998fc2c69af5ef3b6ed065f011271e04f5b83733b8a6ba707b3e2aee
