@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23920
-- when: 2025-01-29T09:40:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23921
+- when: 2025-01-29T09:54:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: e1036290e3e292afcf8d65f8592cdcc48b0102f59448aeeb486f1526ff1b351e
+- message: Simplify vector metadata schema mapping
+- checksum: 38039575c701b4cecbc3a987cfdbd29957c8752dfdec28497a42047d4afd74be
