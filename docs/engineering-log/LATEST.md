@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23938
-- when: 2025-01-29T19:43:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23939
+- when: 2025-01-29T21:39:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack after incident review
-- checksum: 949975122a649bad0c0c5c23f89b9deea2fef09999d24d75c66547c906453163
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 8d457030c3bf722ec72332fe0905ec41f3fa7a9c903505ad4bdeff139ba0de1a
