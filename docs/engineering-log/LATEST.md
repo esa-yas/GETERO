@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23931
-- when: 2025-01-29T16:35:56Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23932
+- when: 2025-01-29T17:06:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots behind feature flag
-- checksum: 492aa71e8fb2f01fa8b24946903689ee6058ffbf39a1e44b3fa38952cda8165f
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim for multi-tenant path
+- checksum: 5a0f90140ef5bcd8cae588a20fb79a4ab2fc08521098377102aaa04f4b8ab195
