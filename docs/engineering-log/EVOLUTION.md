@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23917 / 37897
+Progress: 23918 / 37897
 
-- `2025-01-28T08:19:54Z` — **Priya Nair**: fix: Fix Redis cache stampede on KPI endpoints behind feature flag
 - `2025-01-28T09:36:46Z` — **Kai Nakamura**: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-01-28T10:28:18Z` — **Jonah Blake**: Enforce SSO session policy scaffolding in API gateway
 - `2025-01-28T10:28:19Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline with better error codes
@@ -44,3 +43,4 @@ Progress: 23917 / 37897
 - `2025-01-29T04:51:53Z` — **Leo Petrov**: Isolate vector namespaces per organization
 - `2025-01-29T06:00:23Z` — **Leo Petrov**: Add AI health and rag unit tests
 - `2025-01-29T07:32:18Z` — **Amira Hassan**: Add natural language analytics query agent
+- `2025-01-29T07:41:27Z` — **Kai Nakamura**: Update ADR for vector database choice
