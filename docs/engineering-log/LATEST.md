@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23921
-- when: 2025-01-29T09:54:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23922
+- when: 2025-01-29T10:16:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping
-- checksum: 38039575c701b4cecbc3a987cfdbd29957c8752dfdec28497a42047d4afd74be
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries with better error codes
+- checksum: bfb7bc95a636792032cbbf0c6fef1b7e6ecf44b6a9a2deb4e9ddde9fcca47d90
