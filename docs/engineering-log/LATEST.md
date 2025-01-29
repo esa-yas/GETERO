@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23923
-- when: 2025-01-29T11:05:13Z
+- commit_index: 23924
+- when: 2025-01-29T12:01:46Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix analytics timezone bucket edges in API gateway
-- checksum: 2ab30ec416463f3c9eb692f2ebc452e8e16a4030e1cbedc6e026e303cb4ac336
+- message: Fix AI JWT forwarding tenant claim
+- checksum: c46c2ea565719dd3b90b3f995ab9a0e6e4e9c3cd85b4a0e821ebc1e54990f3b1
