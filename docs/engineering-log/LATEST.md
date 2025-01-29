@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23919
-- when: 2025-01-29T08:07:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 23920
+- when: 2025-01-29T09:40:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold
-- checksum: 5021241212edcb8d1dd52085078cc90613966172c41ca0d3c1f4cfda3cf4b940
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: e1036290e3e292afcf8d65f8592cdcc48b0102f59448aeeb486f1526ff1b351e
