@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23924 / 37897
+Progress: 23925 / 37897
 
-- `2025-01-28T12:38:06Z` — **Theo Martin**: Add project analytics burndown endpoints across packages
 - `2025-01-28T13:01:10Z` — **Priya Nair**: docs: Update ADR for vector database choice with better error codes
 - `2025-01-28T13:02:13Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim
 - `2025-01-28T13:08:07Z` — **Elena Rossi**: Add AI health and rag unit tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 23924 / 37897
 - `2025-01-29T10:16:00Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries with better error codes
 - `2025-01-29T11:05:13Z` — **Sofia Park**: fix: Fix analytics timezone bucket edges in API gateway
 - `2025-01-29T12:01:46Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
+- `2025-01-29T12:03:03Z` — **Sofia Park**: Extract AI client gateway from API modules
