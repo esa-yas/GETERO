@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23928
-- when: 2025-01-29T14:15:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23929
+- when: 2025-01-29T14:50:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline for multi-tenant path
-- checksum: 6e60b75113edd887e00f0ec7f7924a6440e4ef52b246d858676fa658864b5028
+- kind: security
+- message: security: Isolate vector namespaces per organization with better error codes
+- checksum: bce35ddf14bd922e8203db41228d1f6385d3bf3c72033da94e8da85d0b0895f1
