@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23932
-- when: 2025-01-29T17:06:59Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23933
+- when: 2025-01-29T17:07:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim for multi-tenant path
-- checksum: 5a0f90140ef5bcd8cae588a20fb79a4ab2fc08521098377102aaa04f4b8ab195
+- kind: security
+- message: Isolate vector namespaces per organization with better error codes
+- checksum: 0f04c37b5f455b5bb8ac64a3fc60b1844136f61949e9f52ed6e4509459d51f41
