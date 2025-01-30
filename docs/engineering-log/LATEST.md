@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23949
-- when: 2025-01-30T08:56:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23950
+- when: 2025-01-30T09:38:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks
-- checksum: b55ed1de26fa215961b55410c0eca2bbccb0c27466e6e81bd87360afe3a66482
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org behind feature flag
+- checksum: 893491e1514c99bff329e6404dc9ac32b0db9d34166e880432a74e2ecf4fb181

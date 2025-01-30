@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23949 / 37897
+Progress: 23950 / 37897
 
-- `2025-01-28T20:30:57Z` — **Noah Okonkwo**: Add chroma vector service to compose stack
 - `2025-01-28T20:33:08Z` — **Priya Nair**: feat: Add meeting summary generation workflow
 - `2025-01-28T21:17:24Z` — **Hannah Lind**: feat: Add RAG document ingest pipeline behind feature flag
 - `2025-01-29T00:56:31Z` — **Leo Petrov**: feat: Add meeting summary generation workflow
@@ -44,3 +43,4 @@ Progress: 23949 / 37897
 - `2025-01-30T08:14:09Z` — **Sofia Park**: Add company knowledge assistant chat API (#6947)
 - `2025-01-30T08:21:28Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine
 - `2025-01-30T08:56:59Z` — **Grace Osei**: Add distributed tracing hooks
+- `2025-01-30T09:38:51Z` — **Noah Okonkwo**: perf: Optimize vector similarity search filters by org behind feature flag
