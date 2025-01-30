@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23950
-- when: 2025-01-30T09:38:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 23951
+- when: 2025-01-30T09:57:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org behind feature flag
-- checksum: 893491e1514c99bff329e6404dc9ac32b0db9d34166e880432a74e2ecf4fb181
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: 2e4dee1182e788a87adcbd29f19a67e614edfdafee9f9532549ad6093e960789
