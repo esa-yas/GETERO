@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23958
-- when: 2025-01-30T12:21:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23959
+- when: 2025-01-30T13:13:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests across packages
-- checksum: a416b0143047df2993766486cb2857735b0f38d5167f2b984402b866e9e4e346
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations
+- checksum: d818b89d63a950f33bf83b2a3309e510a6270b3f8ad13d19249df5b558e132a1
