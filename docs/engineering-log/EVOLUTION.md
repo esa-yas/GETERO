@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23946 / 37897
+Progress: 23947 / 37897
 
-- `2025-01-28T19:08:42Z` — **Ava Chen**: docs: Add runbook for RAG reindex operations after incident review
 - `2025-01-28T19:58:36Z` — **Noah Okonkwo**: feat: Add custom saved report builder
 - `2025-01-28T20:07:33Z` — **Elena Rossi**: Add Prometheus metrics exposition with better error codes
 - `2025-01-28T20:30:57Z` — **Noah Okonkwo**: Add chroma vector service to compose stack
@@ -44,3 +43,4 @@ Progress: 23946 / 37897
 - `2025-01-30T07:09:22Z` — **Marcus Webb**: test: Add AI health and rag unit tests
 - `2025-01-30T07:46:59Z` — **Ava Chen**: Add meeting summary generation workflow across packages
 - `2025-01-30T07:51:35Z` — **Jonah Blake**: Extract AI client gateway from API modules for multi-tenant path
+- `2025-01-30T08:14:09Z` — **Sofia Park**: Add company knowledge assistant chat API (#6947)
