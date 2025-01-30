@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23954
-- when: 2025-01-30T11:53:27Z
+- commit_index: 23955
+- when: 2025-01-30T12:00:35Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs in API gateway
-- checksum: 713b61e572a413e52817365ddd031da7ba8fe113f2b9dec6cff690493578fd65
+- kind: perf
+- message: Tune Postgres work_mem for report queries in API gateway
+- checksum: 284c7ad5c123f12a3b2e74f7476ac35fc55800e9e3536053b10c9e5d227f2519
