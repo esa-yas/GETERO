@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23971 / 37897
+Progress: 23972 / 37897
 
-- `2025-01-29T17:06:59Z` — **Diego Alvarez**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2025-01-29T17:07:45Z` — **Theo Martin**: Isolate vector namespaces per organization with better error codes
 - `2025-01-29T17:09:09Z` — **Noah Okonkwo**: feat: Add learning analytics completion funnels with better error codes
 - `2025-01-29T18:31:17Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org after incident review
@@ -44,3 +43,4 @@ Progress: 23971 / 37897
 - `2025-01-30T17:31:58Z` — **Priya Nair**: Bump Next.js to patched security release after incident review
 - `2025-01-30T18:52:37Z` — **Theo Martin**: Add automated workflow definition model in API gateway
 - `2025-01-30T19:07:11Z` — **Sofia Park**: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- `2025-01-30T19:56:52Z` — **Sofia Park**: Add allowlist for outbound AI tool calls with better error codes
