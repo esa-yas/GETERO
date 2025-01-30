@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23968
-- when: 2025-01-30T16:44:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23969
+- when: 2025-01-30T17:31:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots
-- checksum: cc68f504c21ae30aa2abc2e8f4c2c37be7b1e1555db72211b31cc513e5da2a88
+- kind: chore
+- message: Bump Next.js to patched security release after incident review
+- checksum: fced41868a88fb635348dd1fe5f753b343a30a3bb3ada22b6c0e51e28f9b29f8
