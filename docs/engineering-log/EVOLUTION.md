@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23961 / 37897
+Progress: 23962 / 37897
 
-- `2025-01-29T10:16:00Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries with better error codes
 - `2025-01-29T11:05:13Z` — **Sofia Park**: fix: Fix analytics timezone bucket edges in API gateway
 - `2025-01-29T12:01:46Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
 - `2025-01-29T12:03:03Z` — **Sofia Park**: Extract AI client gateway from API modules
@@ -44,3 +43,4 @@ Progress: 23961 / 37897
 - `2025-01-30T13:13:17Z` — **Ava Chen**: refactor: Modularize LangChain tool registrations
 - `2025-01-30T14:44:28Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2025-01-30T15:39:05Z` — **Priya Nair**: security: Enforce SSO session policy scaffolding behind feature flag
+- `2025-01-30T15:45:30Z` — **Priya Nair**: feat: Add chroma vector service to compose stack
