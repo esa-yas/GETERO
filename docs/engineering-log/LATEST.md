@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23945
-- when: 2025-01-30T07:46:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 23946
+- when: 2025-01-30T07:51:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow across packages
-- checksum: 529489050e6d2f6ee5fe5ea16565f6e2b74b62cb75d6280d6fc5b7981f1de6a6
+- kind: refactor
+- message: Extract AI client gateway from API modules for multi-tenant path
+- checksum: 50050d448f997713b2b8018f2b725495d91570e8c7c157e1a3b9e092f31fa114
