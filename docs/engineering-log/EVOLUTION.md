@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23956 / 37897
+Progress: 23957 / 37897
 
-- `2025-01-29T07:32:18Z` — **Amira Hassan**: Add natural language analytics query agent
 - `2025-01-29T07:41:27Z` — **Kai Nakamura**: Update ADR for vector database choice
 - `2025-01-29T08:07:35Z` — **Leo Petrov**: feat: Introduce AI microservice FastAPI scaffold
 - `2025-01-29T09:40:49Z` — **Hannah Lind**: refactor: Extract AI client gateway from API modules
@@ -44,3 +43,4 @@ Progress: 23956 / 37897
 - `2025-01-30T11:53:27Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs in API gateway
 - `2025-01-30T12:00:35Z` — **Riley Brooks**: Tune Postgres work_mem for report queries in API gateway
 - `2025-01-30T12:18:44Z` — **Diego Alvarez**: Add LangGraph assistant state machine across packages
+- `2025-01-30T12:19:51Z` — **Diego Alvarez**: Upgrade LangChain and FastAPI dependencies in API gateway
