@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23973
-- when: 2025-01-30T20:10:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23974
+- when: 2025-01-30T20:13:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: 9166e88845254bc413c3cff7aae44dd11e31943cba7a274f2c0c0d12274aef7c
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers behind feature flag
+- checksum: d0d6b147322fcdc88ca4d4a60f407dbe4827f35c5ba1a78819c810356317e435
