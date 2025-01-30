@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23957
-- when: 2025-01-30T12:19:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 23958
+- when: 2025-01-30T12:21:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: 9a24f6b467f198168b777300ddb009be75402a8d60a98b474378dec830b4b10a
+- kind: test
+- message: Add workflow runner failure-path tests across packages
+- checksum: a416b0143047df2993766486cb2857735b0f38d5167f2b984402b866e9e4e346
