@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23969
-- when: 2025-01-30T17:31:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 23970
+- when: 2025-01-30T18:52:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release after incident review
-- checksum: fced41868a88fb635348dd1fe5f753b343a30a3bb3ada22b6c0e51e28f9b29f8
+- kind: feat
+- message: Add automated workflow definition model in API gateway
+- checksum: 4861c556e4760ac182444837071462a0470214e6eb40702937bc435038f9534a
