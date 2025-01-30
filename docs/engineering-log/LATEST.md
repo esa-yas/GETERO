@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23947
-- when: 2025-01-30T08:14:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 23948
+- when: 2025-01-30T08:21:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: Add company knowledge assistant chat API (#6947)
-- checksum: 9ae54f84940381d3eceb944cdb41418bc5da4680ee0291bb91a54d514e1bd512
+- message: feat: Add LangGraph assistant state machine
+- checksum: db9c53c2c8829ded056a813b1a39e2524f84f99d936730604b05326560f049d5
