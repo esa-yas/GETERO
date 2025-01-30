@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23964
-- when: 2025-01-30T15:52:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 23965
+- when: 2025-01-30T15:56:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema for multi-tenant path
-- checksum: 4676525d1bba346a136c80c0a805927c7c8fa873a5ec2b493e178e72f86bdd5f
+- kind: perf
+- message: Parallelize analytics snapshot workers with better error codes
+- checksum: 49cf56375b4342a935de07c0d7bf16579d5b26e52206d02eb78b3db1a09ec1d1
