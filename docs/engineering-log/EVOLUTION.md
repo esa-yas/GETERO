@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23963 / 37897
+Progress: 23964 / 37897
 
-- `2025-01-29T12:01:46Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
 - `2025-01-29T12:03:03Z` — **Sofia Park**: Extract AI client gateway from API modules
 - `2025-01-29T13:27:44Z` — **Kai Nakamura**: Add allowlist for outbound AI tool calls
 - `2025-01-29T14:15:07Z` — **Marcus Webb**: fix: Fix Grafana dashboard JSON invalid panel with better error codes
@@ -44,3 +43,4 @@ Progress: 23963 / 37897
 - `2025-01-30T15:39:05Z` — **Priya Nair**: security: Enforce SSO session policy scaffolding behind feature flag
 - `2025-01-30T15:45:30Z` — **Priya Nair**: feat: Add chroma vector service to compose stack
 - `2025-01-30T15:49:34Z` — **Riley Brooks**: chore: Update CI to build AI docker image
+- `2025-01-30T15:52:43Z` — **Riley Brooks**: Add analytics dashboards and widgets schema for multi-tenant path

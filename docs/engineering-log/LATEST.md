@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23963
-- when: 2025-01-30T15:49:34Z
+- commit_index: 23964
+- when: 2025-01-30T15:52:43Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 3f79176f2eb5bcbffdcd136871d6d37ce92a78a24e526c62eb2442183309b626
+- kind: feat
+- message: Add analytics dashboards and widgets schema for multi-tenant path
+- checksum: 4676525d1bba346a136c80c0a805927c7c8fa873a5ec2b493e178e72f86bdd5f
