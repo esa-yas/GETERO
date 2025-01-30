@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23953
-- when: 2025-01-30T11:52:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 23954
+- when: 2025-01-30T11:53:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 0bf7e160e40dff896eb0f18d5f4f046c43270696a85ab6f187963b4beb6a5fc6
+- kind: feat
+- message: Add vector store abstraction for knowledge docs in API gateway
+- checksum: 713b61e572a413e52817365ddd031da7ba8fe113f2b9dec6cff690493578fd65
