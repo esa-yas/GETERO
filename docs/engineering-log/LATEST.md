@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23977
-- when: 2025-01-31T00:46:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23978
+- when: 2025-01-31T01:31:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: d389bf2110b094ba938de34eb153208a20939f618d282011fdcc9839819f9e60
+- kind: perf
+- message: Cache embedding results for duplicate chunks for multi-tenant path
+- checksum: c60484dfb82c4338c81f525ab00ffced2d0a5b5018d173f93c8b120ff2a08f72
