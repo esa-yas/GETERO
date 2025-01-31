@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24010
-- when: 2025-01-31T19:26:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24011
+- when: 2025-01-31T20:05:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 3c947432af0aa5e6d75c4da1196d21bd75d205def9bf2dae88d6f09d62b54ff2
+- kind: feat
+- message: Add Prometheus metrics exposition (#7011)
+- checksum: 372dc9126f41a16c90a61f19d6ae2cf62c553bc4805e0a1b832748cad4128aa6
