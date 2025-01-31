@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24007
-- when: 2025-01-31T19:08:33Z
+- commit_index: 24008
+- when: 2025-01-31T19:11:22Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 8f0a3b7c01857ba2f4c3f1c1bf369451cb3f8ba89778db06ec1a0b2a5f67af54
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: ddd2a9e2f0ab4f19c13f7268fcd826096672f2342cf2c73c25d1c1067af15882
