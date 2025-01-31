@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23980
-- when: 2025-01-31T04:48:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 23981
+- when: 2025-01-31T06:33:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI across packages
-- checksum: 14404911fdd1036a30d10dbc1c1af5ca5d7368b26bec728663fafa3fea2a93d0
+- kind: refactor
+- message: Split analytics compute from presentation APIs after incident review
+- checksum: 208961a7b49c2f728c258b8d09620d6fb10ccea9ab410c7b613e05d3574a4c64
