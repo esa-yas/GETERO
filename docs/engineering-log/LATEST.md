@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23998
-- when: 2025-01-31T14:51:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 23999
+- when: 2025-01-31T15:11:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: test
-- message: Add workflow runner failure-path tests for multi-tenant path
-- checksum: a9810ae46669b3d80562dc04d6b0ef27a1f33cb9c8912c6236830d09631201ef
+- message: test: Add workflow runner failure-path tests with better error codes
+- checksum: e419bd9bbf1ab30413c7347f93e67c1575e4b036a13c6bc8dd90fb0e261dd7a4
