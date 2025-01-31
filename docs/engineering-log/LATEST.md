@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24000
-- when: 2025-01-31T15:41:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24001
+- when: 2025-01-31T16:35:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model after incident review
-- checksum: 6dc700439f46e45d853c7c19712e7e7dec3e4814abbb185633583da145df5aba
+- kind: refactor
+- message: Simplify vector metadata schema mapping across packages
+- checksum: 3f00a5d214b4ff887432ef7137716a12de7043c80be003f05c0d11556d371d84

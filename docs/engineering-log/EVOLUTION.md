@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24000 / 37897
+Progress: 24001 / 37897
 
-- `2025-01-30T15:39:05Z` — **Priya Nair**: security: Enforce SSO session policy scaffolding behind feature flag
 - `2025-01-30T15:45:30Z` — **Priya Nair**: feat: Add chroma vector service to compose stack
 - `2025-01-30T15:49:34Z` — **Riley Brooks**: chore: Update CI to build AI docker image
 - `2025-01-30T15:52:43Z` — **Riley Brooks**: Add analytics dashboards and widgets schema for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 24000 / 37897
 - `2025-01-31T14:51:23Z` — **Theo Martin**: Add workflow runner failure-path tests for multi-tenant path
 - `2025-01-31T15:11:48Z` — **Amira Hassan**: test: Add workflow runner failure-path tests with better error codes
 - `2025-01-31T15:41:23Z` — **Amira Hassan**: Document AI microservice threat model after incident review
+- `2025-01-31T16:35:57Z` — **Marcus Webb**: Simplify vector metadata schema mapping across packages
