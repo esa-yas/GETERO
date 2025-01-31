@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23991
-- when: 2025-01-31T12:11:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 23992
+- when: 2025-01-31T12:28:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice behind feature flag
-- checksum: 45c2ab83c87ad4c9a2d3a98b1159a81d172bfa9996b6e40ab4b895a10b5f2380
+- kind: perf
+- message: Optimize vector similarity search filters by org (#6992)
+- checksum: dcaf6ddeede4775c50327e83191888aa2a0e83b0382dbd3646247adeece3983b

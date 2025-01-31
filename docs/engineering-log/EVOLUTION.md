@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23991 / 37897
+Progress: 23992 / 37897
 
-- `2025-01-30T10:21:37Z` — **Amira Hassan**: feat: Add vector store abstraction for knowledge docs
 - `2025-01-30T11:52:01Z` — **Hannah Lind**: Document Kubernetes capacity planning
 - `2025-01-30T11:53:27Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs in API gateway
 - `2025-01-30T12:00:35Z` — **Riley Brooks**: Tune Postgres work_mem for report queries in API gateway
@@ -44,3 +43,4 @@ Progress: 23991 / 37897
 - `2025-01-31T11:47:30Z` — **Riley Brooks**: Isolate vector namespaces per organization with better error codes
 - `2025-01-31T12:10:13Z` — **Elena Rossi**: fix: Fix Grafana dashboard JSON invalid panel in API gateway
 - `2025-01-31T12:11:05Z` — **Marcus Webb**: docs: Update ADR for vector database choice behind feature flag
+- `2025-01-31T12:28:22Z` — **Elena Rossi**: Optimize vector similarity search filters by org (#6992)
