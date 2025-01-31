@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24012
-- when: 2025-01-31T20:52:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24013
+- when: 2025-01-31T23:58:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: c2d7e82296bda580b73ebdabcdde5bcad36ae68f7e8e61b33fcca3df9ec2a83c
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations behind feature flag
+- checksum: e825d429412a1559e385c743758904e06223d404b5501f46377dcb960fbb4c9d
