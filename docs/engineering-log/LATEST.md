@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24006
-- when: 2025-01-31T19:06:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24007
+- when: 2025-01-31T19:08:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: 885f55667b8b7517c5c1bcda042dd0740cbfae15a5367dc2873b139269f8f65d
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 8f0a3b7c01857ba2f4c3f1c1bf369451cb3f8ba89778db06ec1a0b2a5f67af54
