@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23993 / 37897
+Progress: 23994 / 37897
 
-- `2025-01-30T11:53:27Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs in API gateway
 - `2025-01-30T12:00:35Z` — **Riley Brooks**: Tune Postgres work_mem for report queries in API gateway
 - `2025-01-30T12:18:44Z` — **Diego Alvarez**: Add LangGraph assistant state machine across packages
 - `2025-01-30T12:19:51Z` — **Diego Alvarez**: Upgrade LangChain and FastAPI dependencies in API gateway
@@ -44,3 +43,4 @@ Progress: 23993 / 37897
 - `2025-01-31T12:11:05Z` — **Marcus Webb**: docs: Update ADR for vector database choice behind feature flag
 - `2025-01-31T12:28:22Z` — **Elena Rossi**: Optimize vector similarity search filters by org (#6992)
 - `2025-01-31T13:26:06Z` — **Amira Hassan**: feat: Add Prometheus metrics exposition after incident review
+- `2025-01-31T13:34:21Z` — **Hannah Lind**: security: Enforce SSO session policy scaffolding in API gateway

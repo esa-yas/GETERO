@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23993
-- when: 2025-01-31T13:26:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 23994
+- when: 2025-01-31T13:34:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition after incident review
-- checksum: c3780fb9c0dbabd87703b601c2e35a692ce7ed16ce62a4b4a1618c8a6a196d7f
+- kind: security
+- message: security: Enforce SSO session policy scaffolding in API gateway
+- checksum: c0330c08adc6436c92658df0f0af036b578a0306f29d0fb0182c0e507b1aa2cc
