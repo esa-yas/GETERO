@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23987
-- when: 2025-01-31T11:01:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 23988
+- when: 2025-01-31T11:26:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice for multi-tenant path
-- checksum: a9d867c78df985a2872a4e3f4f40f180774a94973afc84e7d8deac60df283591
+- kind: feat
+- message: feat: Add automated workflow definition model in API gateway
+- checksum: 599a865470f9f825ce9729d7cdce4fdbce16175d561c0452e3edb52633495a57
