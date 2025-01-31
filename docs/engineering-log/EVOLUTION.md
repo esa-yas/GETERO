@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 23986 / 37897
+Progress: 23987 / 37897
 
-- `2025-01-30T08:14:09Z` — **Sofia Park**: Add company knowledge assistant chat API (#6947)
 - `2025-01-30T08:21:28Z` — **Diego Alvarez**: feat: Add LangGraph assistant state machine
 - `2025-01-30T08:56:59Z` — **Grace Osei**: Add distributed tracing hooks
 - `2025-01-30T09:38:51Z` — **Noah Okonkwo**: perf: Optimize vector similarity search filters by org behind feature flag
@@ -44,3 +43,4 @@ Progress: 23986 / 37897
 - `2025-01-31T09:33:47Z` — **Hannah Lind**: perf: Cache embedding results for duplicate chunks
 - `2025-01-31T09:34:57Z` — **Riley Brooks**: test: Add AI health and rag unit tests with better error codes
 - `2025-01-31T10:01:15Z` — **Diego Alvarez**: chore: Align compose healthchecks across services with better error codes
+- `2025-01-31T11:01:32Z` — **Grace Osei**: docs: Update ADR for vector database choice for multi-tenant path
