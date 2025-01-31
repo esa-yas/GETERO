@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24011 / 37897
+Progress: 24012 / 37897
 
-- `2025-01-30T19:56:52Z` — **Sofia Park**: Add allowlist for outbound AI tool calls with better error codes
 - `2025-01-30T20:10:36Z` — **Priya Nair**: feat: Add revenue analytics aggregation jobs
 - `2025-01-30T20:13:08Z` — **Jonah Blake**: perf: Parallelize analytics snapshot workers behind feature flag
 - `2025-01-30T20:49:04Z` — **Noah Okonkwo**: chore: Pin Python dependency hashes in lockfile notes across packages
@@ -44,3 +43,4 @@ Progress: 24011 / 37897
 - `2025-01-31T19:16:15Z` — **Jonah Blake**: chore: Update CI to build AI docker image
 - `2025-01-31T19:26:12Z` — **Elena Rossi**: Cache embedding results for duplicate chunks
 - `2025-01-31T20:05:40Z` — **Diego Alvarez**: Add Prometheus metrics exposition (#7011)
+- `2025-01-31T20:52:16Z` — **Diego Alvarez**: docs: Update ADR for vector database choice
