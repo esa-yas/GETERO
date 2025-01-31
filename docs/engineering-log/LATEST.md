@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24008
-- when: 2025-01-31T19:11:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24009
+- when: 2025-01-31T19:16:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: ddd2a9e2f0ab4f19c13f7268fcd826096672f2342cf2c73c25d1c1067af15882
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 75d08dfa68f658726a000675ff02eb2e2461261c21a09c1e77a5fadc94842f51
