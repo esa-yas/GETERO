@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 23997
-- when: 2025-01-31T14:44:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 23998
+- when: 2025-01-31T14:51:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint (#6997)
-- checksum: 2f0fddf965086d49c1daa2a406071303a435e606a84d1a6d4ddbd672985cfcb5
+- kind: test
+- message: Add workflow runner failure-path tests for multi-tenant path
+- checksum: a9810ae46669b3d80562dc04d6b0ef27a1f33cb9c8912c6236830d09631201ef
