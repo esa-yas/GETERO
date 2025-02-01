@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24025
-- when: 2025-02-01T18:17:50Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24026
+- when: 2025-02-01T18:45:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints after incident review
-- checksum: fd9627601c174c5feb589d6acd40be088aea15287f74d4b068845f324b7aa552
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks after incident review
+- checksum: c17e6e2b226e64b1b5906158e12d8671e8a93781d238489fc00b915be767f163
