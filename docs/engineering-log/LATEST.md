@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24017
-- when: 2025-02-01T13:25:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24018
+- when: 2025-02-01T13:55:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes after incident review
-- checksum: 10bedf24178d6d554d8bb71e7739865b0c5f2cb473542c82542acaa06e9975e1
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: 4cd9ac733257f6c71fa6c9d71eddc3b533e537dd470dd8895a7e2dde50ab335a
