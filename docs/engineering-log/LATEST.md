@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24013
-- when: 2025-01-31T23:58:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24014
+- when: 2025-02-01T11:55:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations behind feature flag
-- checksum: e825d429412a1559e385c743758904e06223d404b5501f46377dcb960fbb4c9d
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: 59868e43c4b0f5634f4975f5f2556119797de866e5d0d1ca6575b4cc1076cdf1
