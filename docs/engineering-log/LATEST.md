@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24016
-- when: 2025-02-01T12:33:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24017
+- when: 2025-02-01T13:25:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels across packages
-- checksum: d146385e9caed507c098122c51a3e8eb7de270cb224907153c4dbf288e514be8
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: 10bedf24178d6d554d8bb71e7739865b0c5f2cb473542c82542acaa06e9975e1
