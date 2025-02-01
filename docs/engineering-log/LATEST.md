@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24018
-- when: 2025-02-01T13:55:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24019
+- when: 2025-02-01T14:55:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: 4cd9ac733257f6c71fa6c9d71eddc3b533e537dd470dd8895a7e2dde50ab335a
+- kind: chore
+- message: chore: Bump Next.js to patched security release for multi-tenant path
+- checksum: 33fb86b270544edff7f51af71bbb32f59b89638cc06cb5457cf61e4386f33882
