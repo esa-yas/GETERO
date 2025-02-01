@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24019
-- when: 2025-02-01T14:55:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24020
+- when: 2025-02-01T16:43:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release for multi-tenant path
-- checksum: 33fb86b270544edff7f51af71bbb32f59b89638cc06cb5457cf61e4386f33882
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 8a1cba694c77293aafbb22b6c72beb004af49b6b2ccb88a85e76011883a75380
