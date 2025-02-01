@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24015
-- when: 2025-02-01T11:57:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24016
+- when: 2025-02-01T12:33:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: 45eea285ee95a8ab25a12c312be061ffd998d7eb20ed66477060ba8da70a03d4
+- message: Add learning analytics completion funnels across packages
+- checksum: d146385e9caed507c098122c51a3e8eb7de270cb224907153c4dbf288e514be8
