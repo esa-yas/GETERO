@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24021
-- when: 2025-02-01T16:55:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24022
+- when: 2025-02-01T17:26:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 901ec14baf0cb0d82a3762dcb3f734975a3d5ad406a23c33f31efec040e15d27
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges across packages
+- checksum: c4f47f58f186523f9ab852bb857161c6756e82d739ae99eb772a1564056c59b2
