@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24033
-- when: 2025-02-02T14:01:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24034
+- when: 2025-02-02T14:22:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
-- checksum: 04d0262e4d7282d256f135578b9c4beaca0825e3dbc479f5a3c888fc9d339abd
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: e4917ddf54a2f7b82e46710fcfb798da5b7efc59b2917d182dbbc1b1cc673a67
