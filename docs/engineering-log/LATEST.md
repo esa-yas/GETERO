@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24030
-- when: 2025-02-02T09:40:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24031
+- when: 2025-02-02T11:28:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release after incident review
-- checksum: e9c55324bcf009475fd2f559f8e277ed3286a7a92f72f8e26df7faa06964a0e6
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: 2f746cfe9928f2e364f3b4d8e05f3f25fca80b0edc9ed3d7fefca5ad3551ac95

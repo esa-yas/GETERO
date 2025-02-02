@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24030 / 37897
+Progress: 24031 / 37897
 
-- `2025-01-31T12:11:05Z` — **Marcus Webb**: docs: Update ADR for vector database choice behind feature flag
 - `2025-01-31T12:28:22Z` — **Elena Rossi**: Optimize vector similarity search filters by org (#6992)
 - `2025-01-31T13:26:06Z` — **Amira Hassan**: feat: Add Prometheus metrics exposition after incident review
 - `2025-01-31T13:34:21Z` — **Hannah Lind**: security: Enforce SSO session policy scaffolding in API gateway
@@ -44,3 +43,4 @@ Progress: 24030 / 37897
 - `2025-02-01T20:41:13Z` — **Amira Hassan**: test: Add AI health and rag unit tests with better error codes
 - `2025-02-02T07:04:53Z` — **Priya Nair**: Fix AI JWT forwarding tenant claim
 - `2025-02-02T09:40:47Z` — **Priya Nair**: Bump Next.js to patched security release after incident review
+- `2025-02-02T11:28:13Z` — **Marcus Webb**: feat: Add Prometheus metrics exposition
