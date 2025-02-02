@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24038
-- when: 2025-02-02T17:56:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24039
+- when: 2025-02-02T18:11:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine
-- checksum: 67355627a6afe8f1958e1bbdaa31ac2386d921d42d3aa5d6e815bdb86d1f6341
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 2ab7cd73a750e440de1d7049d2e7465384553ecab5372571e54a1f8315ab73f0
