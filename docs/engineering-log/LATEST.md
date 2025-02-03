@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24063
-- when: 2025-02-03T14:33:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24064
+- when: 2025-02-03T14:48:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs in API gateway
-- checksum: 87a1860c983b185c7ce9a6241eec2a28cfe4590f17a02fb289a961a0d66f5721
+- kind: fix
+- message: fix: Fix embedding batch size overflow in API gateway
+- checksum: 73a9a1245c552f9a01154f373788da19c4ce5d36b291e0660907f310e2dc6491
