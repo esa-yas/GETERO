@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24051
-- when: 2025-02-03T10:47:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24052
+- when: 2025-02-03T11:18:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: 7ac50dd754a0aef840a143f214c386edac941af2700f86da0377ceebe72bf1d4
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: 12f4d3c7a2658ad5581ee522e8447e2348979454e7b2f3d610c68be4020828b5
