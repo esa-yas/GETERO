@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24061
-- when: 2025-02-03T14:19:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24062
+- when: 2025-02-03T14:19:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: f72df28bc95e8a095511ce1b6622aa4ae161e63ccc25665fd5a10c52dace275b
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: efe98e268f55e67c25b0b75b2f2beed46397be39fa31fd8d02a594906a685d49
