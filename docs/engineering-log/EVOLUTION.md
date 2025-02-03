@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24041 / 37897
+Progress: 24042 / 37897
 
-- `2025-01-31T16:55:35Z` — **Theo Martin**: feat: Add Prometheus metrics exposition
 - `2025-01-31T17:36:49Z` — **Riley Brooks**: test: Add AI health and rag unit tests (#7003)
 - `2025-01-31T17:43:32Z` — **Grace Osei**: feat: Add RAG document ingest pipeline with better error codes
 - `2025-01-31T18:42:52Z` — **Grace Osei**: feat: Add project analytics burndown endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 24041 / 37897
 - `2025-02-02T18:11:42Z` — **Riley Brooks**: Fix RAG retriever empty corpus fallback
 - `2025-02-02T19:33:13Z` — **Grace Osei**: Fix Redis cache stampede on KPI endpoints
 - `2025-02-03T00:03:40Z` — **Grace Osei**: Fix AI JWT forwarding tenant claim in API gateway
+- `2025-02-03T01:31:00Z` — **Amira Hassan**: docs: Document Kubernetes capacity planning
