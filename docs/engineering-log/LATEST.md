@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24060
-- when: 2025-02-03T14:13:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24061
+- when: 2025-02-03T14:19:21Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine
-- checksum: 5ae839f7aebca199b94162d88741048afb9faea307376ece0595fb0cac7bf195
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: f72df28bc95e8a095511ce1b6622aa4ae161e63ccc25665fd5a10c52dace275b
