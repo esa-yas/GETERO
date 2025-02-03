@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24072
-- when: 2025-02-03T20:39:47Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24073
+- when: 2025-02-03T20:58:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation (#7072)
-- checksum: f94fea03cb9c48bb91ab0e0c5cfc62033f8be7e7beac4b46e4aaa3159982486c
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 3f38155251371a63c273335374012751515c8f2a3eef0043297d5b2ac57aaf12
