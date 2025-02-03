@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24065
-- when: 2025-02-03T14:54:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24066
+- when: 2025-02-03T15:05:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: c9eef2f6e7d8f49db1d0f5974768045687464d17ae7b19bc31a398d59f972dfc
+- kind: security
+- message: security: Harden service-to-service mTLS documentation after incident review
+- checksum: c9fef32ea48b8f36f306c037f10541faaf7f34453705ec21ece42e9d41c9c284
