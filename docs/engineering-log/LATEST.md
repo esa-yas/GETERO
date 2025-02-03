@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24046
-- when: 2025-02-03T06:01:32Z
+- commit_index: 24047
+- when: 2025-02-03T07:32:54Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: 04dc5e06de5363cacd775282a826f3e3c751d0133edc7f8734f6f6187cbb87cb
+- message: Fix AI JWT forwarding tenant claim behind feature flag
+- checksum: a429940bfb9fffef6eff4cff772f201d1c697578a8d7deb865309fe71812633e

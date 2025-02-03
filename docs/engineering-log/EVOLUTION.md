@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24046 / 37897
+Progress: 24047 / 37897
 
-- `2025-01-31T19:08:33Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints
 - `2025-01-31T19:11:22Z` — **Amira Hassan**: feat: Add project analytics burndown endpoints
 - `2025-01-31T19:16:15Z` — **Jonah Blake**: chore: Update CI to build AI docker image
 - `2025-01-31T19:26:12Z` — **Elena Rossi**: Cache embedding results for duplicate chunks
@@ -44,3 +43,4 @@ Progress: 24046 / 37897
 - `2025-02-03T03:09:55Z` — **Marcus Webb**: feat: Add AI-generated executive report endpoint
 - `2025-02-03T04:48:48Z` — **Amira Hassan**: docs: Update ADR for vector database choice
 - `2025-02-03T06:01:32Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- `2025-02-03T07:32:54Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim behind feature flag
