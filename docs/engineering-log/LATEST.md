@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24089
-- when: 2025-02-04T10:12:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24090
+- when: 2025-02-04T10:15:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization
-- checksum: c03f0acc60d893475ff0340839d392179b7b76ed342ccd928bb4855eaff9a6e9
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers
+- checksum: bc5a0f62d460842b6b72c10444c571ff8a53c91fd5b0a5530281cd79c82b8035
