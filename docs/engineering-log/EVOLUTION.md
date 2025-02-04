@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24084 / 37897
+Progress: 24085 / 37897
 
-- `2025-02-03T04:48:48Z` — **Amira Hassan**: docs: Update ADR for vector database choice
 - `2025-02-03T06:01:32Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-02-03T07:32:54Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-02-03T09:49:32Z` — **Grace Osei**: feat: Add meeting summary generation workflow (#7048)
@@ -44,3 +43,4 @@ Progress: 24084 / 37897
 - `2025-02-04T07:20:42Z` — **Ava Chen**: feat: Add chroma vector service to compose stack across packages
 - `2025-02-04T08:14:03Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-02-04T08:17:29Z` — **Elena Rossi**: Bump Next.js to patched security release
+- `2025-02-04T08:46:31Z` — **Elena Rossi**: Document Kubernetes capacity planning
