@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24094
-- when: 2025-02-04T11:25:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24095
+- when: 2025-02-04T13:15:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine across packages
-- checksum: a59adb60e1847d07b383ffb623c693debbbbd4aafe3a0eef1cd165c1287ef2df
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: ffd6b57b00787fc6c044603799bcb5cd0543497ed48560c5d7967163449054cc
