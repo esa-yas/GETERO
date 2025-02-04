@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24075
-- when: 2025-02-03T22:56:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24076
+- when: 2025-02-04T02:29:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: 63e679d323e1c4e45664a85cba9e7a516d01baae583b72101a6a1242d331de31
+- kind: docs
+- message: docs: Publish analytics metric catalog
+- checksum: f9de1093f13f5f21eae02f2a461e3c4fb6e1e203560076b546661250376642f3
