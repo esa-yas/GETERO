@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24090 / 37897
+Progress: 24091 / 37897
 
-- `2025-02-03T10:47:28Z` — **Marcus Webb**: Harden service-to-service mTLS documentation
 - `2025-02-03T11:18:36Z` — **Priya Nair**: Fix analytics timezone bucket edges
 - `2025-02-03T11:38:53Z` — **Grace Osei**: chore: Update CI to build AI docker image behind feature flag
 - `2025-02-03T11:55:34Z` — **Kai Nakamura**: test: Add AI health and rag unit tests with better error codes
@@ -44,3 +43,4 @@ Progress: 24090 / 37897
 - `2025-02-04T10:03:41Z` — **Leo Petrov**: perf: Tune Postgres work_mem for report queries
 - `2025-02-04T10:12:35Z` — **Grace Osei**: Isolate vector namespaces per organization
 - `2025-02-04T10:15:14Z` — **Leo Petrov**: perf: Parallelize analytics snapshot workers
+- `2025-02-04T10:30:35Z` — **Riley Brooks**: feat: Add learning analytics completion funnels (#7091)
