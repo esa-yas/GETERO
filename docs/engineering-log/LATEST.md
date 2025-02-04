@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24087
-- when: 2025-02-04T09:42:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24088
+- when: 2025-02-04T10:03:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel across packages
-- checksum: b86d4687aceaf3c7537059dead941c376c156fb1a1764f87c49a846a4ef27382
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: 0a6d111fd32a6c8fee97a043f9b975d95c6118844279584505823684b50e4950
