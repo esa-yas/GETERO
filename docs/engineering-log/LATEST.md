@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24076
-- when: 2025-02-04T02:29:16Z
+- commit_index: 24077
+- when: 2025-02-04T02:53:38Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: f9de1093f13f5f21eae02f2a461e3c4fb6e1e203560076b546661250376642f3
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs across packages
+- checksum: 854f6ad53013eff3874fab2bfd68d8c6d37a1819db6e568b938ba1a899747263
