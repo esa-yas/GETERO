@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24101
-- when: 2025-02-04T18:00:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24102
+- when: 2025-02-04T18:20:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine behind feature flag
-- checksum: ae7ffc4fb1f60706702993fba29b1e01cc0b947059e5e7b8a9dd29c1a4859ccc
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping for multi-tenant path
+- checksum: ca987604bc66e6897fabb67f4a9c5b3f7a5525bdd106fe8d6304abe9fb2462b1
