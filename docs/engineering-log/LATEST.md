@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24103
-- when: 2025-02-04T19:10:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24104
+- when: 2025-02-04T19:43:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: d1e7f898780b92b691444263f6b95d1bbf26ac09fc7da95744ab4b2f02cf5974
+- kind: test
+- message: Add load test fixtures for KPI endpoints behind feature flag
+- checksum: 972e612377bc6a0564445edba63b4b556db5f1ab605bf3415bb9e5d14d5c99e5
