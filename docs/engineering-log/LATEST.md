@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24098
-- when: 2025-02-04T15:05:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24099
+- when: 2025-02-04T15:09:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes after incident review
-- checksum: b514597f55dfe349930d89c0daf06fc3182bd799f5dc2b93f6617cfe14f9f41b
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 202951f942b8ea4480065d814553b955bd865a7ac1a72c351e2c0fa25c692027
