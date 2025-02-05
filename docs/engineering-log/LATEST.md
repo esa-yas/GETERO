@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24117
-- when: 2025-02-05T08:42:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24118
+- when: 2025-02-05T08:46:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs across packages
-- checksum: 1e17b99bfeb2c94e191b82b563273e8e9eb140170a152282f413b27e0eb81a8b
+- kind: fix
+- message: Fix analytics timezone bucket edges for multi-tenant path
+- checksum: 9b28703ebf27b997dd97fd66e4b8d0cd30ef7d1f4a326f8117b44bfca459ed2e
