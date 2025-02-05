@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24133 / 37897
+Progress: 24134 / 37897
 
-- `2025-02-04T11:25:20Z` — **Hannah Lind**: Add LangGraph assistant state machine across packages
 - `2025-02-04T13:15:29Z` — **Ava Chen**: Extract AI client gateway from API modules
 - `2025-02-04T13:43:48Z` — **Kai Nakamura**: Add Prometheus metrics exposition (#7096)
 - `2025-02-04T14:08:01Z` — **Diego Alvarez**: Add AI health and rag unit tests (#7097)
@@ -44,3 +43,4 @@ Progress: 24133 / 37897
 - `2025-02-05T16:09:02Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2025-02-05T16:32:38Z` — **Amira Hassan**: perf: Tune Postgres work_mem for report queries
 - `2025-02-05T16:34:43Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping after incident review
+- `2025-02-05T17:00:18Z` — **Ava Chen**: docs: Update ADR for vector database choice

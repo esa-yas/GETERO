@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24133
-- when: 2025-02-05T16:34:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24134
+- when: 2025-02-05T17:00:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping after incident review
-- checksum: 3ecf2580d814a655f949ae9004b14c6ed874a7cb051bb3c0b29ee76ddaf4955f
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: f2d725b3a860821ac4c2fab4f96ab986dc4e27b1e06085dd8cad898ea3207d22
