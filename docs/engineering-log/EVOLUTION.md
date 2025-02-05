@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24122 / 37897
+Progress: 24123 / 37897
 
-- `2025-02-04T08:14:03Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-02-04T08:17:29Z` — **Elena Rossi**: Bump Next.js to patched security release
 - `2025-02-04T08:46:31Z` — **Elena Rossi**: Document Kubernetes capacity planning
 - `2025-02-04T08:49:44Z` — **Diego Alvarez**: chore: Pin Python dependency hashes in lockfile notes across packages
@@ -44,3 +43,4 @@ Progress: 24122 / 37897
 - `2025-02-05T09:46:54Z` — **Diego Alvarez**: Cache embedding results for duplicate chunks (#7120)
 - `2025-02-05T10:32:44Z` — **Diego Alvarez**: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-02-05T10:35:03Z` — **Diego Alvarez**: Add Prometheus metrics exposition
+- `2025-02-05T10:43:22Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service
