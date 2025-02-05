@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24139 / 37897
+Progress: 24140 / 37897
 
-- `2025-02-04T16:33:12Z` — **Marcus Webb**: Split analytics compute from presentation APIs behind feature flag
 - `2025-02-04T18:00:44Z` — **Priya Nair**: Add LangGraph assistant state machine behind feature flag
 - `2025-02-04T18:20:49Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping for multi-tenant path
 - `2025-02-04T19:10:21Z` — **Diego Alvarez**: fix: Fix k8s probe path mismatch for AI service
@@ -44,3 +43,4 @@ Progress: 24139 / 37897
 - `2025-02-05T17:11:40Z` — **Jonah Blake**: Pin Python dependency hashes in lockfile notes for multi-tenant path
 - `2025-02-05T17:34:19Z` — **Sofia Park**: docs: Publish analytics metric catalog
 - `2025-02-05T18:16:32Z` — **Diego Alvarez**: chore: Align compose healthchecks across services with better error codes
+- `2025-02-05T18:26:00Z` — **Jonah Blake**: Update CI to build AI docker image after incident review

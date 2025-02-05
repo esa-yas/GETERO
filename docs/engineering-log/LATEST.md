@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24139
-- when: 2025-02-05T18:16:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24140
+- when: 2025-02-05T18:26:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Align compose healthchecks across services with better error codes
-- checksum: 7b3636377cc462107daa145d7bff90469504bb8520c7cc7cca2032037579039b
+- message: Update CI to build AI docker image after incident review
+- checksum: feb4a00ce72233cfa40af6a1f431687e50627e5292b2441be653fd718b1d6afb
