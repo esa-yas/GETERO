@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24141
-- when: 2025-02-05T18:35:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24142
+- when: 2025-02-05T18:40:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model (#7141)
-- checksum: 4bc7fe8a73fb297fc5300a4c1a5c97e786e3fc6823c9519be07d27a485a08774
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 8d90774b0c6e058d832269ee62d6a503c27335d309aea3d276264de61476683b
