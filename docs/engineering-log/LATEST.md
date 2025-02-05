@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24116
-- when: 2025-02-05T08:39:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24117
+- when: 2025-02-05T08:42:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 4065d15804a935eb38f756afa9320d1e5861fd2047e23c79a80cf2b74d8b41a3
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs across packages
+- checksum: 1e17b99bfeb2c94e191b82b563273e8e9eb140170a152282f413b27e0eb81a8b
