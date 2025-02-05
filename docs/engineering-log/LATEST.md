@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24132
-- when: 2025-02-05T16:32:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24133
+- when: 2025-02-05T16:34:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: 79cab7161a51145da8868b823b00665dec8d2975c98c8594b360a0a513d4ad70
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping after incident review
+- checksum: 3ecf2580d814a655f949ae9004b14c6ed874a7cb051bb3c0b29ee76ddaf4955f
