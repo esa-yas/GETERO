@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24128
-- when: 2025-02-05T13:30:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24129
+- when: 2025-02-05T14:30:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: e83173d456f1bdc0f91825f2ac641c9e83d06db920c32ee1c5104c571ebae7a7
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: da1d3d72334ed907cfc63432f8efffdd8d88a6b906032a935bc1079930a90e65
