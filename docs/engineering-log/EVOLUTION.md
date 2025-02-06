@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24173 / 37897
+Progress: 24174 / 37897
 
-- `2025-02-05T17:00:18Z` — **Ava Chen**: docs: Update ADR for vector database choice
 - `2025-02-05T17:02:29Z` — **Ava Chen**: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-02-05T17:06:36Z` — **Leo Petrov**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-02-05T17:11:40Z` — **Jonah Blake**: Pin Python dependency hashes in lockfile notes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 24173 / 37897
 - `2025-02-06T17:29:48Z` — **Priya Nair**: Cache embedding results for duplicate chunks with better error codes
 - `2025-02-06T17:41:27Z` — **Grace Osei**: Align compose healthchecks across services for multi-tenant path
 - `2025-02-06T18:55:17Z` — **Theo Martin**: feat: Add LangGraph assistant state machine
+- `2025-02-06T19:17:13Z` — **Sofia Park**: docs: Update ADR for vector database choice behind feature flag
