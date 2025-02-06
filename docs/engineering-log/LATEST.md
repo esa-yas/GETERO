@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24149
-- when: 2025-02-06T00:27:00Z
+- commit_index: 24150
+- when: 2025-02-06T02:06:54Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI in API gateway
-- checksum: 69c7916e66c071b9a40280432fbcda46754c3271aaa20e042643a4e89c4d5b4d
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 490934c5cf1ab96c6a049e93b496321de3fd4f7d806108485ed7696ca8541a3f
