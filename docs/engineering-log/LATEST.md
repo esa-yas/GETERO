@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24162
-- when: 2025-02-06T14:10:49Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24163
+- when: 2025-02-06T14:15:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image (#7162)
-- checksum: 5f050052be0f13319aecf327080ad8ff034bcf25416f11887cd14063538813f4
+- kind: docs
+- message: Document Kubernetes capacity planning in API gateway
+- checksum: 9dd8954683c678186521727441bccdf3e9559b4bec8a149645f596b0a712fa21
