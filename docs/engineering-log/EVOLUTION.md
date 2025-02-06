@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24169 / 37897
+Progress: 24170 / 37897
 
-- `2025-02-05T14:37:30Z` — **Amira Hassan**: feat: Add Kubernetes deployment manifests (#7130)
 - `2025-02-05T16:09:02Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2025-02-05T16:32:38Z` — **Amira Hassan**: perf: Tune Postgres work_mem for report queries
 - `2025-02-05T16:34:43Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping after incident review
@@ -44,3 +43,4 @@ Progress: 24169 / 37897
 - `2025-02-06T16:37:30Z` — **Kai Nakamura**: Fix embedding batch size overflow
 - `2025-02-06T16:57:48Z` — **Kai Nakamura**: Fix RAG retriever empty corpus fallback across packages
 - `2025-02-06T17:01:16Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image
+- `2025-02-06T17:22:25Z` — **Noah Okonkwo**: Add read-replica routing guidance in docs (#7170)

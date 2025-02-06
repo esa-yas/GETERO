@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24169
-- when: 2025-02-06T17:01:16Z
+- commit_index: 24170
+- when: 2025-02-06T17:22:25Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 1d7d86704cc95c0a7ce39c48c4546af0ed083ce7fd9bbc2ee3e3c32e08d3e0e0
+- kind: feat
+- message: Add read-replica routing guidance in docs (#7170)
+- checksum: d914a6541b36d105f72e4b21c69124bac06c7787ff55b8711b55541fd7b772b3
