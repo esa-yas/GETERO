@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24176
-- when: 2025-02-06T19:28:23Z
+- commit_index: 24177
+- when: 2025-02-06T19:32:11Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: Add distributed tracing hooks after incident review
-- checksum: 91fd6c2ec0e1d95004e89b7b3146ee8216a25add2c6d232f8b056dab397ca966
+- message: Add learning analytics completion funnels
+- checksum: bb7ed1818026b4bc69283d1fe51cd2affc455c643d0270611303ad20f34040ae
