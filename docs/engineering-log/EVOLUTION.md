@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24172 / 37897
+Progress: 24173 / 37897
 
-- `2025-02-05T16:34:43Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping after incident review
 - `2025-02-05T17:00:18Z` — **Ava Chen**: docs: Update ADR for vector database choice
 - `2025-02-05T17:02:29Z` — **Ava Chen**: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-02-05T17:06:36Z` — **Leo Petrov**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
@@ -44,3 +43,4 @@ Progress: 24172 / 37897
 - `2025-02-06T17:22:25Z` — **Noah Okonkwo**: Add read-replica routing guidance in docs (#7170)
 - `2025-02-06T17:29:48Z` — **Priya Nair**: Cache embedding results for duplicate chunks with better error codes
 - `2025-02-06T17:41:27Z` — **Grace Osei**: Align compose healthchecks across services for multi-tenant path
+- `2025-02-06T18:55:17Z` — **Theo Martin**: feat: Add LangGraph assistant state machine
