@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24179
-- when: 2025-02-06T22:26:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24180
+- when: 2025-02-06T23:09:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: 9afc4c103f96c767ddf1bd0f4dc48ef4e0e433b36fd8a9c50e5e483d1c96a196
+- kind: security
+- message: security: Isolate vector namespaces per organization in API gateway
+- checksum: a2f6d154ce02b7ba567917408993958f6b8edd31c83bed6b843b3e255a6ff1ef
