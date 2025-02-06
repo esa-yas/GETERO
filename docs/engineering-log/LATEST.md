@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24174
-- when: 2025-02-06T19:17:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24175
+- when: 2025-02-06T19:26:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice behind feature flag
-- checksum: bcd4656ad0240871cdbc1627e3f1c2af7c813cec19a2b50418645db153fd71b6
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules after incident review
+- checksum: e9de83e05a79025411960166354b45ce4cdde9e08e50fcb79bf2943731288abb
