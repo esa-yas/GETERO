@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24157
-- when: 2025-02-06T10:02:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24158
+- when: 2025-02-06T11:16:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim across packages
-- checksum: f29ac1c66ecb12772ea7453eab5894ff0e72e8dd152c61fdeaf6e43101d90a63
+- kind: chore
+- message: chore: Update CI to build AI docker image behind feature flag
+- checksum: 0151c85738edef00760159ce451bde5232cbf1c5a67a1d04918efa88eaa4914b
