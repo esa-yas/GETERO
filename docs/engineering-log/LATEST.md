@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24165
-- when: 2025-02-06T14:36:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24166
+- when: 2025-02-06T15:28:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix analytics timezone bucket edges with better error codes
-- checksum: b544ad1843787ecb362d36089e604aaae415114da6a0ac91792d5477c4e04bb0
+- message: fix: Fix embedding batch size overflow
+- checksum: ac4eab47766f0ef4f806f9aba473474ae4235025e07b2f0588fffcaa06fe1d77
