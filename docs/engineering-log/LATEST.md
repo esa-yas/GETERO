@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24192
-- when: 2025-02-07T13:30:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24193
+- when: 2025-02-07T13:48:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs with better error codes
-- checksum: 98466993677ee99a253d6a2fd5fb842d81c6b0151ad89f9528139e5d4a62e7e7
+- kind: refactor
+- message: Extract AI client gateway from API modules in API gateway
+- checksum: 94a40d07224e2a2622d09ae8e47f5f14939732e923b7a9cacacec6719a4d4feb
