@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24187
-- when: 2025-02-07T09:52:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24188
+- when: 2025-02-07T10:05:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 2b88eff5dbcd9cc780a9d85a1ee7e47bfeebeb2f5ec23dca7771422646c209b5
+- kind: perf
+- message: Tune Postgres work_mem for report queries behind feature flag
+- checksum: b4bcfe64351949be86f7f6cc510e94a0838ab95448761729819d5e9658108fd3
