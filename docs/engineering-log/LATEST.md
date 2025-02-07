@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24204
-- when: 2025-02-07T20:00:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24205
+- when: 2025-02-07T20:58:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning for multi-tenant path
-- checksum: 0942a745b9295e0d46bbc1c631bfec0a9f3c8e2e177e31ccee26262dfe9cf2ad
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: 5925e86af961d5e7bb8fc34fc5294509482fc97f4c654b83720db3bb71e062f7
