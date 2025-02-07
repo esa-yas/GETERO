@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24184 / 37897
+Progress: 24185 / 37897
 
-- `2025-02-05T19:12:15Z` — **Riley Brooks**: fix: Fix embedding batch size overflow behind feature flag
 - `2025-02-05T20:40:14Z` — **Riley Brooks**: test: Add AI health and rag unit tests
 - `2025-02-05T20:57:09Z` — **Elena Rossi**: chore: Align compose healthchecks across services across packages
 - `2025-02-05T22:20:10Z` — **Noah Okonkwo**: Update CI to build AI docker image for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 24184 / 37897
 - `2025-02-07T06:01:19Z` — **Kai Nakamura**: feat: Add natural language analytics query agent
 - `2025-02-07T07:04:50Z` — **Amira Hassan**: test: Add analytics aggregation integration tests across packages
 - `2025-02-07T07:22:56Z` — **Kai Nakamura**: feat: Add employee analytics retention metrics with better error codes
+- `2025-02-07T08:08:13Z` — **Sofia Park**: Fix workflow run stuck in running state with better error codes
