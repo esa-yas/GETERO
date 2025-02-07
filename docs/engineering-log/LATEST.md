@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24199
-- when: 2025-02-07T16:41:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24200
+- when: 2025-02-07T17:02:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine across packages
-- checksum: c9b81220854940157f91a3143c50f2f5c19d59de5c50ad3c0455425fad1800f6
+- kind: chore
+- message: Bump Next.js to patched security release (#7200)
+- checksum: 104b0a2848636d27c2bbc99cd0a4d20e365cd9fe72c82efa5361b9fd2ba24848
