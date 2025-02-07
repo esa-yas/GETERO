@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24194 / 37897
+Progress: 24195 / 37897
 
-- `2025-02-06T08:56:46Z` — **Amira Hassan**: Fix embedding batch size overflow after incident review
 - `2025-02-06T09:17:40Z` — **Leo Petrov**: chore: Align compose healthchecks across services
 - `2025-02-06T10:02:47Z` — **Noah Okonkwo**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-02-06T11:16:06Z` — **Marcus Webb**: chore: Update CI to build AI docker image behind feature flag
@@ -44,3 +43,4 @@ Progress: 24194 / 37897
 - `2025-02-07T13:30:58Z` — **Elena Rossi**: feat: Add read-replica routing guidance in docs with better error codes
 - `2025-02-07T13:48:16Z` — **Noah Okonkwo**: Extract AI client gateway from API modules in API gateway
 - `2025-02-07T13:53:19Z` — **Noah Okonkwo**: Add learning analytics completion funnels
+- `2025-02-07T15:08:37Z` — **Ava Chen**: refactor: Split analytics compute from presentation APIs behind feature flag

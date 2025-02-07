@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24194
-- when: 2025-02-07T13:53:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24195
+- when: 2025-02-07T15:08:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels
-- checksum: bfa233204cec3ac72d93149a413a87feb3a38562953240bd6405ad89e1aef7f2
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs behind feature flag
+- checksum: c8fbc2fde19084ef9e8d1dff13c1c51d390ba49335f6425426d3691fc3b59735
