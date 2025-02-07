@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24203
-- when: 2025-02-07T19:53:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24204
+- when: 2025-02-07T20:00:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 7fa234d5e3730b76e03d3b7dab420fd18038bb06eb48c5f38c00826f1f205687
+- kind: docs
+- message: docs: Document Kubernetes capacity planning for multi-tenant path
+- checksum: 0942a745b9295e0d46bbc1c631bfec0a9f3c8e2e177e31ccee26262dfe9cf2ad
