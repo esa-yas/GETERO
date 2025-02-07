@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24205
-- when: 2025-02-07T20:58:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24206
+- when: 2025-02-07T21:03:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
-- checksum: 5925e86af961d5e7bb8fc34fc5294509482fc97f4c654b83720db3bb71e062f7
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries (#7206)
+- checksum: a0c3c118a2db2b0d1c49a208fad35a4e334482ef5b6f1538669778b03b6ffaa9
