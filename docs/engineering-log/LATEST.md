@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24202
-- when: 2025-02-07T18:42:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24203
+- when: 2025-02-07T19:53:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline behind feature flag
-- checksum: 27b0662cabd6f8e0859f4046d5cae09d5703942adf374186b8aedb2c83eaaa93
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 7fa234d5e3730b76e03d3b7dab420fd18038bb06eb48c5f38c00826f1f205687
