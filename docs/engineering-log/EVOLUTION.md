@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24206 / 37897
+Progress: 24207 / 37897
 
-- `2025-02-06T16:37:30Z` — **Kai Nakamura**: Fix embedding batch size overflow
 - `2025-02-06T16:57:48Z` — **Kai Nakamura**: Fix RAG retriever empty corpus fallback across packages
 - `2025-02-06T17:01:16Z` — **Noah Okonkwo**: chore: Update CI to build AI docker image
 - `2025-02-06T17:22:25Z` — **Noah Okonkwo**: Add read-replica routing guidance in docs (#7170)
@@ -44,3 +43,4 @@ Progress: 24206 / 37897
 - `2025-02-07T20:00:08Z` — **Ava Chen**: docs: Document Kubernetes capacity planning for multi-tenant path
 - `2025-02-07T20:58:10Z` — **Priya Nair**: fix: Fix Grafana dashboard JSON invalid panel with better error codes
 - `2025-02-07T21:03:05Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries (#7206)
+- `2025-02-07T21:22:11Z` — **Grace Osei**: perf: Optimize vector similarity search filters by org (#7207)
