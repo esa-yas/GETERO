@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24213
-- when: 2025-02-08T12:53:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24214
+- when: 2025-02-08T15:30:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs
-- checksum: 22ca66c14a132cb1d1b54dc25b9bb9482293c065c44047f702926739bb8ab533
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: 11561cba73d18e8db4da9fa8aafe5d57cb84ad472125b92fe2cf2949a0692f97
