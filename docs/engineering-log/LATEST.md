@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24214
-- when: 2025-02-08T15:30:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24215
+- when: 2025-02-08T17:07:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 11561cba73d18e8db4da9fa8aafe5d57cb84ad472125b92fe2cf2949a0692f97
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations for multi-tenant path
+- checksum: 1423874361be351490c5382c2ede09aa9543d47310f6c2b1d462713b21e1f1fa
