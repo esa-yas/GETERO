@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24207
-- when: 2025-02-07T21:22:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24208
+- when: 2025-02-08T07:32:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Optimize vector similarity search filters by org (#7207)
-- checksum: 21ea905c491171019867c3ee9c9f1244cb91e9f4036ec4b7c60d219bfe172709
+- message: Cache embedding results for duplicate chunks across packages
+- checksum: bfe1202b979a7315aa960a03ffd4f26ce20424e0c2ee0ef244d6edc1804aace2
