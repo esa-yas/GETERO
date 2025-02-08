@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24209 / 37897
+Progress: 24210 / 37897
 
-- `2025-02-06T17:22:25Z` — **Noah Okonkwo**: Add read-replica routing guidance in docs (#7170)
 - `2025-02-06T17:29:48Z` — **Priya Nair**: Cache embedding results for duplicate chunks with better error codes
 - `2025-02-06T17:41:27Z` — **Grace Osei**: Align compose healthchecks across services for multi-tenant path
 - `2025-02-06T18:55:17Z` — **Theo Martin**: feat: Add LangGraph assistant state machine
@@ -44,3 +43,4 @@ Progress: 24209 / 37897
 - `2025-02-07T21:22:11Z` — **Grace Osei**: perf: Optimize vector similarity search filters by org (#7207)
 - `2025-02-08T07:32:15Z` — **Noah Okonkwo**: Cache embedding results for duplicate chunks across packages
 - `2025-02-08T08:09:25Z` — **Jonah Blake**: feat: Add meeting summary generation workflow with better error codes
+- `2025-02-08T08:38:27Z` — **Diego Alvarez**: feat: Add Prometheus metrics exposition
