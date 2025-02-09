@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24226
-- when: 2025-02-09T19:07:52Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24227
+- when: 2025-02-09T20:18:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: security
-- message: security: Add allowlist for outbound AI tool calls with better error codes
-- checksum: 4fadab8f90e1d88f1a29bc731d43f365a53d1c4c6cb8c66334129d92c8228dc7
+- message: security: Isolate vector namespaces per organization across packages
+- checksum: 0b074e96881dbd250677c1d964a7db070146abe42602c050df2a1e367d04b4ab
