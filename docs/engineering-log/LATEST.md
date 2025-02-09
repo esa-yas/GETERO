@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24227
-- when: 2025-02-09T20:18:07Z
+- commit_index: 24228
+- when: 2025-02-09T20:51:12Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization across packages
-- checksum: 0b074e96881dbd250677c1d964a7db070146abe42602c050df2a1e367d04b4ab
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests
+- checksum: 5bece3b10fe590b3e364426417cedbd891b1e3197e772ffa149e628574bb8df2

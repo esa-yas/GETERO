@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24227 / 37897
+Progress: 24228 / 37897
 
-- `2025-02-07T10:05:27Z` — **Jonah Blake**: Tune Postgres work_mem for report queries behind feature flag
 - `2025-02-07T11:24:45Z` — **Diego Alvarez**: refactor: Simplify vector metadata schema mapping for multi-tenant path
 - `2025-02-07T12:40:28Z` — **Hannah Lind**: Extract AI client gateway from API modules
 - `2025-02-07T13:28:53Z` — **Grace Osei**: Document AI microservice threat model across packages
@@ -44,3 +43,4 @@ Progress: 24227 / 37897
 - `2025-02-09T18:59:49Z` — **Ava Chen**: Cache embedding results for duplicate chunks across packages
 - `2025-02-09T19:07:52Z` — **Ava Chen**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2025-02-09T20:18:07Z` — **Priya Nair**: security: Isolate vector namespaces per organization across packages
+- `2025-02-09T20:51:12Z` — **Priya Nair**: feat: Add Kubernetes deployment manifests
