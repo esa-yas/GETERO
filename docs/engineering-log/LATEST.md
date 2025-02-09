@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24218
-- when: 2025-02-09T10:17:16Z
+- commit_index: 24219
+- when: 2025-02-09T12:25:10Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs after incident review
-- checksum: e8f51654013d2e907480915527b212c5158f27dcb299dc448ae7cf8d97686402
+- kind: test
+- message: Add analytics aggregation integration tests after incident review
+- checksum: ffc11a880c6b1ab977317baf13fb12861265fb2183d3af05b75e52f8d4e34488
