@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24229
-- when: 2025-02-09T22:28:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24230
+- when: 2025-02-09T22:52:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: d277d7dabcb3ba63e88a0803656f1b9eb0d855f16e4656b905f07ecce55bc919
+- kind: chore
+- message: chore: Align compose healthchecks across services for multi-tenant path
+- checksum: dc89ad8eda866774d6d47b256a3f10b4e665e820cea3e558b430a315a5937589
