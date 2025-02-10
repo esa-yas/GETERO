@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24267
-- when: 2025-02-10T19:19:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24268
+- when: 2025-02-10T19:20:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation for multi-tenant path
-- checksum: 1f7c40ea71845efa604d67c9db740d8b7250fe980e9413b6de91981bd4a9147a
+- kind: feat
+- message: feat: Add project analytics burndown endpoints with better error codes
+- checksum: bc25a5568d563e6d28c2f0c7b9da674658626896b955926d62ffb03ad47905b3
