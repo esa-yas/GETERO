@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24258
-- when: 2025-02-10T15:21:59Z
+- commit_index: 24259
+- when: 2025-02-10T15:22:36Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: dd83cf236b03c3d927a49d1c43a22f438da4eb5222e218e51b0ab55379bc02db
+- message: perf: Tune Postgres work_mem for report queries in API gateway
+- checksum: 7cbc71664d67016707fc7122a7ad49e404251d7bb2ed021e6b83bfa4c29b217c
