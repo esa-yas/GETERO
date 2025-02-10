@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24266
-- when: 2025-02-10T18:50:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24267
+- when: 2025-02-10T19:19:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: 1ce27ebcf6e979423f90bab0f3a0f3adacf69839a7b98e79e93fbdff80ca294c
+- kind: security
+- message: Harden service-to-service mTLS documentation for multi-tenant path
+- checksum: 1f7c40ea71845efa604d67c9db740d8b7250fe980e9413b6de91981bd4a9147a
