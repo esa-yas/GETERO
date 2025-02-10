@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24270
-- when: 2025-02-10T19:27:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24271
+- when: 2025-02-10T19:35:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs for multi-tenant path
-- checksum: 67f418844d3cefd82a065146380223b825bab63c4aa5a76f7c4a278da1bcd58a
+- kind: fix
+- message: Fix workflow run stuck in running state behind feature flag
+- checksum: a72c3d386de7a7734d346ac1809f35f3d300376d6498e74949890cae0f15bf21
