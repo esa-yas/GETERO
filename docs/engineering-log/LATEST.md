@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24237
-- when: 2025-02-10T08:23:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24238
+- when: 2025-02-10T08:31:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: refactor
-- message: Split analytics compute from presentation APIs across packages
-- checksum: cfb7207633f433e98b5ccd2d320f67db5c325194e7dd7052546268e7398d67c6
+- message: Modularize LangChain tool registrations (#7238)
+- checksum: adc5c4a65754d9ba5c20dbd1e7a419ea3e4ca028b9e6886393a34aea0ab0cb55
