@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24239
-- when: 2025-02-10T08:46:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24240
+- when: 2025-02-10T09:32:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add company knowledge assistant chat API
-- checksum: a606cf912d08bdd98e976f1264e01e3924d7891321da07d0d854512c38a2334d
+- message: feat: Add distributed tracing hooks (#7240)
+- checksum: 55e2dbd777ddd07cfe9e5dd89d92869831984e451f0c7925d2c97760be2bb504
