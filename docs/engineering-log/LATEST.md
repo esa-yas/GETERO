@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24238
-- when: 2025-02-10T08:31:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24239
+- when: 2025-02-10T08:46:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations (#7238)
-- checksum: adc5c4a65754d9ba5c20dbd1e7a419ea3e4ca028b9e6886393a34aea0ab0cb55
+- kind: feat
+- message: feat: Add company knowledge assistant chat API
+- checksum: a606cf912d08bdd98e976f1264e01e3924d7891321da07d0d854512c38a2334d
