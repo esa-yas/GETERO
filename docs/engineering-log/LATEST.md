@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24264
-- when: 2025-02-10T18:24:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24265
+- when: 2025-02-10T18:46:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 5c140382ac23427c851640018e47fa667136abebafbdcf8d4916ddcb432f30df
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback for multi-tenant path
+- checksum: c20db21eb53512e063904aca03d0d104f9bd32d6c1bb9491d481903f963b5613
