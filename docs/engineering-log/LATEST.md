@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24255
-- when: 2025-02-10T14:58:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24256
+- when: 2025-02-10T15:01:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: 2024d5362673da8bce552b597d7f2a21cd188200705ddbf216a1eff7514a8d7d
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: 7a13bdd75141b82cb95d7af6d41713def1d3cce4dc2ed1dd814abf9a91081715
