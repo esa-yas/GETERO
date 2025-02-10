@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24269 / 37897
+Progress: 24270 / 37897
 
-- `2025-02-09T22:52:20Z` — **Hannah Lind**: chore: Align compose healthchecks across services for multi-tenant path
 - `2025-02-10T02:19:00Z` — **Hannah Lind**: test: Add load test fixtures for KPI endpoints behind feature flag
 - `2025-02-10T03:43:26Z` — **Amira Hassan**: Optimize vector similarity search filters by org with better error codes
 - `2025-02-10T04:29:50Z` — **Kai Nakamura**: Introduce AI microservice FastAPI scaffold
@@ -44,3 +43,4 @@ Progress: 24269 / 37897
 - `2025-02-10T19:19:58Z` — **Riley Brooks**: Harden service-to-service mTLS documentation for multi-tenant path
 - `2025-02-10T19:20:31Z` — **Leo Petrov**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-02-10T19:26:24Z` — **Sofia Park**: chore: Align compose healthchecks across services
+- `2025-02-10T19:27:10Z` — **Priya Nair**: feat: Add read-replica routing guidance in docs for multi-tenant path
