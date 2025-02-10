@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24260
-- when: 2025-02-10T16:25:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24261
+- when: 2025-02-10T17:30:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests across packages
-- checksum: 63ef599e06cd6d63a1ae242fa17537a8f80784aa335016e36779a27bb6c964a0
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: f63efb75a8f0c0fd47b4ec458c57c6453146800344c4d77b41d0625bac9fefe1
