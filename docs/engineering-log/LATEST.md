@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24261
-- when: 2025-02-10T17:30:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24262
+- when: 2025-02-10T17:36:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: f63efb75a8f0c0fd47b4ec458c57c6453146800344c4d77b41d0625bac9fefe1
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping (#7262)
+- checksum: d031088cf04c1844fdca10080b4b66344cb7a6e9ca1ba25ee79c235486d67a18
