@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24309
-- when: 2025-02-11T19:15:13Z
+- commit_index: 24310
+- when: 2025-02-11T21:10:44Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations (#7309)
-- checksum: 4f138e2c4d4954553158f5c75d12d5883bf0265654315c7ba5e0ad69b544e306
+- kind: chore
+- message: chore: Update CI to build AI docker image (#7310)
+- checksum: 76cfdb9108382312b891c41bfcace6d8a3f5aa2c8bc0329b0799f270d55f8a52
