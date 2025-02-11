@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24298 / 37897
+Progress: 24299 / 37897
 
-- `2025-02-10T15:22:36Z` — **Kai Nakamura**: perf: Tune Postgres work_mem for report queries in API gateway
 - `2025-02-10T16:25:23Z` — **Theo Martin**: feat: Add Kubernetes deployment manifests across packages
 - `2025-02-10T17:30:24Z` — **Diego Alvarez**: Fix RAG retriever empty corpus fallback
 - `2025-02-10T17:36:15Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping (#7262)
@@ -44,3 +43,4 @@ Progress: 24298 / 37897
 - `2025-02-11T15:09:38Z` — **Sofia Park**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-02-11T15:24:09Z` — **Theo Martin**: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-02-11T15:46:43Z` — **Diego Alvarez**: Fix Grafana dashboard JSON invalid panel in API gateway
+- `2025-02-11T15:48:25Z` — **Theo Martin**: security: Add allowlist for outbound AI tool calls with better error codes

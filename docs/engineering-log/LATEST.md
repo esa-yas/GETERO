@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24298
-- when: 2025-02-11T15:46:43Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24299
+- when: 2025-02-11T15:48:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel in API gateway
-- checksum: a9eb05983d38c36b3210465138bdec7fbbf7cafd7237a350d7fc0b925b91c52f
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls with better error codes
+- checksum: 00137cbf0295fffb562db1599af5b8a4039e1c3cf05e15abfe58738d7718a47f
