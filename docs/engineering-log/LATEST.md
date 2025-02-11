@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24308
-- when: 2025-02-11T18:59:38Z
+- commit_index: 24309
+- when: 2025-02-11T19:15:13Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks in API gateway
-- checksum: 4d9e2993c8edaec276b5df234e4a33f4d5de50fb69c4eb98a0ec4b78d2f340b6
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations (#7309)
+- checksum: 4f138e2c4d4954553158f5c75d12d5883bf0265654315c7ba5e0ad69b544e306
