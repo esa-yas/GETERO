@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24282 / 37897
+Progress: 24283 / 37897
 
-- `2025-02-10T10:33:55Z` — **Diego Alvarez**: docs: Publish analytics metric catalog
 - `2025-02-10T10:49:18Z` — **Elena Rossi**: Add workflow runner failure-path tests
 - `2025-02-10T10:54:27Z` — **Leo Petrov**: perf: Tune Postgres work_mem for report queries after incident review
 - `2025-02-10T11:02:34Z` — **Theo Martin**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
@@ -44,3 +43,4 @@ Progress: 24282 / 37897
 - `2025-02-11T08:35:26Z` — **Amira Hassan**: feat: Add chroma vector service to compose stack with better error codes
 - `2025-02-11T08:39:38Z` — **Hannah Lind**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-02-11T09:02:11Z` — **Priya Nair**: docs: Document Kubernetes capacity planning after incident review
+- `2025-02-11T09:33:52Z` — **Hannah Lind**: feat: Add Prometheus metrics exposition

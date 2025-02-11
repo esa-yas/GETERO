@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24282
-- when: 2025-02-11T09:02:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24283
+- when: 2025-02-11T09:33:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning after incident review
-- checksum: 1d41182f31171ded7795773e5114eee226f93eecb888aa53d284b2d1e43b9ed2
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: 454a57570c063ae6a730eb49751fd9649c8f9e934a2c13e8dd353fe86742b89d
