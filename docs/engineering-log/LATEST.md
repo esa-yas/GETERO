@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24281
-- when: 2025-02-11T08:39:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24282
+- when: 2025-02-11T09:02:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints with better error codes
-- checksum: e0695c3a7efa05780b9e312dc7f161da1cd3b71f2bea38a74ce8fd77b3bc162a
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: 1d41182f31171ded7795773e5114eee226f93eecb888aa53d284b2d1e43b9ed2
