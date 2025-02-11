@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24300
-- when: 2025-02-11T15:54:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24301
+- when: 2025-02-11T15:58:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 0b553cee1a405dcb2b85d4a2731e8db17110adc9122ad73a49e0d7c26708c5ca
+- kind: chore
+- message: Update CI to build AI docker image behind feature flag
+- checksum: 9acea4a585bc7c70b09f6f9b27b53d1f3a50cc05ee216a5c8e49c13f3d777511
