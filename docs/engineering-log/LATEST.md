@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24286
-- when: 2025-02-11T11:11:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24287
+- when: 2025-02-11T11:24:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: 0c1fc0b730a12043b8b33e41249d97434091a44199eefdc8c865724e66750424
+- kind: feat
+- message: Add read-replica routing guidance in docs (#7287)
+- checksum: ed916c7b0763a6b573341c49137d12376c826cd2f4dd7d80f1f189c32b49ea84
