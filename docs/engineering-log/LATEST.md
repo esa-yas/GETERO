@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24275
-- when: 2025-02-11T07:16:06Z
+- commit_index: 24276
+- when: 2025-02-11T07:18:45Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 9b2999ad5ff938b4ea14429762d051bae47130ccf1bb2f330e7723283a7bc015
+- kind: feat
+- message: feat: Add meeting summary generation workflow
+- checksum: 5e1a5be7a8c7f179262fdddec5c5e6880e886052235886783e1058c1098629f2
