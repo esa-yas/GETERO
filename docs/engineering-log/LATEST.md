@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24302
-- when: 2025-02-11T16:00:46Z
+- commit_index: 24303
+- when: 2025-02-11T17:33:35Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls across packages
-- checksum: 18d1c7a7570a6138d0c4ae4f0af8ee65b49c0f380edb6cbc85304f4aa1d26ea2
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: 403f1b15b6ea628baf5cdb5aebb404174ad8ed82a214c3874e42ed9a2d19cecb
