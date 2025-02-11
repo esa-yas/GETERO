@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24307
-- when: 2025-02-11T18:45:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24308
+- when: 2025-02-11T18:59:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: 09e4fd4e6c35c8f5b9a03ee2eaa0153270c0a27f1fcc2f3867fa911fe86daa5d
+- kind: perf
+- message: Cache embedding results for duplicate chunks in API gateway
+- checksum: 4d9e2993c8edaec276b5df234e4a33f4d5de50fb69c4eb98a0ec4b78d2f340b6
