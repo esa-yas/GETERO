@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24274
-- when: 2025-02-11T05:45:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24275
+- when: 2025-02-11T07:16:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow (#7274)
-- checksum: 198242fa56f381a499156fb1aeccdfe83e744e25eaf3926ba771e1273f3b96c9
+- kind: perf
+- message: Parallelize analytics snapshot workers
+- checksum: 9b2999ad5ff938b4ea14429762d051bae47130ccf1bb2f330e7723283a7bc015
