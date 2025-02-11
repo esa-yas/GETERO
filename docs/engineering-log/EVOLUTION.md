@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24290 / 37897
+Progress: 24291 / 37897
 
-- `2025-02-10T13:45:47Z` — **Kai Nakamura**: Upgrade LangChain and FastAPI dependencies
 - `2025-02-10T14:11:03Z` — **Hannah Lind**: perf: Parallelize analytics snapshot workers with better error codes
 - `2025-02-10T14:11:21Z` — **Grace Osei**: feat: Add Prometheus metrics exposition with better error codes
 - `2025-02-10T14:17:24Z` — **Ava Chen**: docs: Document Kubernetes capacity planning in API gateway
@@ -44,3 +43,4 @@ Progress: 24290 / 37897
 - `2025-02-11T11:34:58Z` — **Grace Osei**: Refactor authentication service architecture across packages
 - `2025-02-11T11:37:49Z` — **Amira Hassan**: Add Prometheus metrics exposition
 - `2025-02-11T12:18:15Z` — **Amira Hassan**: perf: Tune Postgres work_mem for report queries across packages
+- `2025-02-11T13:17:38Z` — **Sofia Park**: Add project analytics burndown endpoints in API gateway

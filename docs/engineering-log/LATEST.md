@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24290
-- when: 2025-02-11T12:18:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24291
+- when: 2025-02-11T13:17:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries across packages
-- checksum: af24de8f900c86affdc526ff143fc7afae8fa86f5e697a15ea827e9f0d32f6f8
+- kind: feat
+- message: Add project analytics burndown endpoints in API gateway
+- checksum: 4ddb79447430188af2343b23df6ebc4c9459e59c53fd116b85717a80e41a5b65
