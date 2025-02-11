@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24295
-- when: 2025-02-11T15:04:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24296
+- when: 2025-02-11T15:09:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: 66ec0676d825591b633b44a83905832c6a1eee269a94b7542ea50f78f428fd76
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 84b3fb868b164bb1513fe1d2b4c38f25413c3a4dda314f2f9684415f99872f25
