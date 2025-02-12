@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24312
-- when: 2025-02-12T01:00:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24313
+- when: 2025-02-12T01:12:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests (#7312)
-- checksum: 93eb864e47cf1581c2c07ad4ee48badb83095b6215ad6ebc9cceab490a888fc4
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: a9232cf32161e9428016943aa6de4d7c207c695d4d8993c8c4b00f010e3e69d5
