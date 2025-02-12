@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24319
-- when: 2025-02-12T07:50:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24320
+- when: 2025-02-12T08:20:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services with better error codes
-- checksum: 2d0e42165c108a9cc13e46b255ef47e40863f9573af640eccc6ec5c21e667e91
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests
+- checksum: 2f7b953a3b7b8c7dd1987996d849a48fb48ed7ea552efd9733a8218de9804753
