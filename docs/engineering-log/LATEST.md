@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24317
-- when: 2025-02-12T05:49:18Z
+- commit_index: 24318
+- when: 2025-02-12T06:03:43Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests for multi-tenant path
-- checksum: 03d033e6e468239d4eab8ff30532c02980ae89752cc541ec84fe3fa67bcf183c
+- kind: feat
+- message: Add distributed tracing hooks with better error codes
+- checksum: a3cc1d176f2c84e21e7cd39201e9957acde4feda0559cf5a1e2737addb602641
