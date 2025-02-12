@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24341
-- when: 2025-02-12T20:22:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24342
+- when: 2025-02-12T21:56:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: 0797aa61bf274bfb89837091b76170c42c549ef51ee6f2c57db3cdda2a632505
+- kind: docs
+- message: Document AI microservice threat model behind feature flag
+- checksum: 9d3bcd9d0dcaf2c67ad0108b7789a76f87a15cbed2edc0f3ea99fb105f836b52
