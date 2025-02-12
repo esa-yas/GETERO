@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24310
-- when: 2025-02-11T21:10:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24311
+- when: 2025-02-12T00:37:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image (#7310)
-- checksum: 76cfdb9108382312b891c41bfcace6d8a3f5aa2c8bc0329b0799f270d55f8a52
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service across packages
+- checksum: 729e1afc8f1395463be7fa1e8986c93894ee062ad7f44707cb42b9db77a992c3
