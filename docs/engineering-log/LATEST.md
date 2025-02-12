@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24329
-- when: 2025-02-12T13:12:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24330
+- when: 2025-02-12T14:08:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: d4cfd0062a8c37adf09e35216f2096e627202fb34eaf407e7ef6beca730c6a7f
+- kind: refactor
+- message: Extract AI client gateway from API modules in API gateway
+- checksum: 6272f06a69d71de2d35429ba1a38887ecc3508da6527baa02a8516a5f5ec13e1
