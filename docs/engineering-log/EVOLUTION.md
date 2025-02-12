@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24313 / 37897
+Progress: 24314 / 37897
 
-- `2025-02-11T05:45:32Z` — **Theo Martin**: Fix embedding batch size overflow (#7274)
 - `2025-02-11T07:16:06Z` — **Amira Hassan**: Parallelize analytics snapshot workers
 - `2025-02-11T07:18:45Z` — **Amira Hassan**: feat: Add meeting summary generation workflow
 - `2025-02-11T07:26:07Z` — **Sofia Park**: feat: Add Redis cache layer for analytics snapshots
@@ -44,3 +43,4 @@ Progress: 24313 / 37897
 - `2025-02-12T00:37:33Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service across packages
 - `2025-02-12T01:00:40Z` — **Hannah Lind**: test: Add workflow runner failure-path tests (#7312)
 - `2025-02-12T01:12:40Z` — **Noah Okonkwo**: Simplify vector metadata schema mapping
+- `2025-02-12T02:03:48Z` — **Noah Okonkwo**: feat: Add read-replica routing guidance in docs behind feature flag
