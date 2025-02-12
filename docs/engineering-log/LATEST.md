@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24323
-- when: 2025-02-12T09:11:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24324
+- when: 2025-02-12T09:38:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests (#7323)
-- checksum: a6ae0b919c5fedcac2c12906490d44e461f9f74b161f5afa7bfc8086f9452f75
+- kind: feat
+- message: Add analytics dashboards and widgets schema behind feature flag
+- checksum: c3ee4df4aa78a4f09e702db3b5c88f01ef43b2d6a70c5ecbf7d0ef2fcbd6708a
