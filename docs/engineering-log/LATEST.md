@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24325
-- when: 2025-02-12T09:48:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24326
+- when: 2025-02-12T12:07:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model for multi-tenant path
-- checksum: f7c61285ec449f749f894207d0800768e152c648917b2c4dc75f983153680580
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules in API gateway
+- checksum: c91d799f540759e9a906c5ce5013419be01e3205e45cb65db8c372b61555d208
