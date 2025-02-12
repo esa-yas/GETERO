@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24337
-- when: 2025-02-12T18:34:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24338
+- when: 2025-02-12T18:35:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: 1803b5b6688e0cd7190515b156d63e0005f5bff679dcf40add76a7d7dc471658
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: b3fdb6f45d927bd3b05874728984426037f4bd0836a8892dd1d03cfdd5eb3d16
