@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24372 / 37897
+Progress: 24373 / 37897
 
-- `2025-02-12T16:52:28Z` — **Marcus Webb**: Add LangGraph assistant state machine in API gateway
 - `2025-02-12T16:55:34Z` — **Sofia Park**: Add analytics dashboards and widgets schema for multi-tenant path
 - `2025-02-12T17:10:30Z` — **Noah Okonkwo**: Redact PII from AI prompt logging after incident review
 - `2025-02-12T17:59:07Z` — **Hannah Lind**: Expand e2e coverage for AI assistant UI with better error codes
@@ -44,3 +43,4 @@ Progress: 24372 / 37897
 - `2025-02-13T17:49:07Z` — **Riley Brooks**: docs: Update ADR for vector database choice across packages
 - `2025-02-13T17:59:44Z` — **Jonah Blake**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-02-13T19:01:38Z` — **Hannah Lind**: Add read-replica routing guidance in docs across packages
+- `2025-02-13T20:17:09Z` — **Hannah Lind**: fix: Fix Redis cache stampede on KPI endpoints
