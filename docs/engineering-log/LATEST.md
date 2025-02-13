@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24368
-- when: 2025-02-13T17:25:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24369
+- when: 2025-02-13T17:29:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping (#7368)
-- checksum: 35a066455dd2099a0abb14ca370bc3b6980e43414e4ae663ea9e409bceb51b62
+- kind: feat
+- message: feat: Add Prometheus metrics exposition with better error codes
+- checksum: 3f2769bde87657d83c8afada335002ca18f4738fc98216f3d625aefd9e0685fe
