@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24358
-- when: 2025-02-13T13:52:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24359
+- when: 2025-02-13T14:14:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests across packages
-- checksum: efeea97ee635b59b948d70c6505be330bbf19b61c8e412d9790afad857f61a02
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: f49af5a14c96513dd4ac40aeb7d0726a64f6212b0a6d5ba855a056cfbff97b8e
