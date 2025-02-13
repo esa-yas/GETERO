@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24375
-- when: 2025-02-13T21:19:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24376
+- when: 2025-02-13T21:27:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: c6a8246b3257303ead7b67b54c7d49a3b050b4cd0434a12277be9c481e9ed7c5
+- message: docs: Document AI microservice threat model
+- checksum: d9c71a636656044a12ca8ed51c2135ba66b42534f91772ab291c916ac0c3dd2a
