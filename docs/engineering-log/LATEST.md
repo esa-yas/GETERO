@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24366
-- when: 2025-02-13T16:35:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24367
+- when: 2025-02-13T16:47:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: c56185fa7d51692d987a583db2e76999d883283fc4866b63aaf77cba0b03b822
+- kind: refactor
+- message: Split analytics compute from presentation APIs after incident review
+- checksum: 7a3c3c6b9a4c2c9aa10e74a5e6a6820703f4f2fa8e6ab5b0924486f1957627a6
