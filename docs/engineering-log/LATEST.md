@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24357
-- when: 2025-02-13T13:38:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24358
+- when: 2025-02-13T13:52:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots
-- checksum: 01d9c1787bdac44d25a4f3df70b2c38e644cc140cdf3a2f0d82b52ea31b10fde
+- kind: test
+- message: test: Add workflow runner failure-path tests across packages
+- checksum: efeea97ee635b59b948d70c6505be330bbf19b61c8e412d9790afad857f61a02
