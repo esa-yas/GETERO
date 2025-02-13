@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24348 / 37897
+Progress: 24349 / 37897
 
-- `2025-02-11T19:15:13Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations (#7309)
 - `2025-02-11T21:10:44Z` — **Priya Nair**: chore: Update CI to build AI docker image (#7310)
 - `2025-02-12T00:37:33Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service across packages
 - `2025-02-12T01:00:40Z` — **Hannah Lind**: test: Add workflow runner failure-path tests (#7312)
@@ -44,3 +43,4 @@ Progress: 24348 / 37897
 - `2025-02-13T07:08:13Z` — **Leo Petrov**: feat: Add RAG document ingest pipeline behind feature flag
 - `2025-02-13T07:26:27Z` — **Ava Chen**: Add workflow runner failure-path tests
 - `2025-02-13T07:54:01Z` — **Theo Martin**: docs: Add runbook for RAG reindex operations in API gateway
+- `2025-02-13T07:54:53Z` — **Riley Brooks**: feat: Introduce AI microservice FastAPI scaffold behind feature flag
