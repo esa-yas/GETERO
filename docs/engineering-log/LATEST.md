@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24367
-- when: 2025-02-13T16:47:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24368
+- when: 2025-02-13T17:25:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: refactor
-- message: Split analytics compute from presentation APIs after incident review
-- checksum: 7a3c3c6b9a4c2c9aa10e74a5e6a6820703f4f2fa8e6ab5b0924486f1957627a6
+- message: refactor: Simplify vector metadata schema mapping (#7368)
+- checksum: 35a066455dd2099a0abb14ca370bc3b6980e43414e4ae663ea9e409bceb51b62
