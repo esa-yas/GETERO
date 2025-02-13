@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24374
-- when: 2025-02-13T20:17:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24375
+- when: 2025-02-13T21:19:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold
-- checksum: c440b6007c9ccecab451b00f8d5d84abb97803569d8c2fa1dd75794fc6d32578
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: c6a8246b3257303ead7b67b54c7d49a3b050b4cd0434a12277be9c481e9ed7c5
