@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24370 / 37897
+Progress: 24371 / 37897
 
-- `2025-02-12T14:28:21Z` — **Marcus Webb**: test: Add analytics aggregation integration tests
 - `2025-02-12T14:43:32Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2025-02-12T16:52:28Z` — **Marcus Webb**: Add LangGraph assistant state machine in API gateway
 - `2025-02-12T16:55:34Z` — **Sofia Park**: Add analytics dashboards and widgets schema for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 24370 / 37897
 - `2025-02-13T17:25:55Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping (#7368)
 - `2025-02-13T17:29:48Z` — **Riley Brooks**: feat: Add Prometheus metrics exposition with better error codes
 - `2025-02-13T17:49:07Z` — **Riley Brooks**: docs: Update ADR for vector database choice across packages
+- `2025-02-13T17:59:44Z` — **Jonah Blake**: feat: Add project analytics burndown endpoints with better error codes
