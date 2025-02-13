@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24349
-- when: 2025-02-13T07:54:53Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24350
+- when: 2025-02-13T08:45:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold behind feature flag
-- checksum: 02a422da9b2103c878a56fe1de85bfa0c14d973b7d7f922ae570f1984dac5873
+- kind: docs
+- message: docs: Document Kubernetes capacity planning (#7350)
+- checksum: 362e7718e1551515489878c421ac365c2faff2f9204e0db237af9d48a596b2c2
