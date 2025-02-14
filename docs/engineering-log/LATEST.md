@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24386
-- when: 2025-02-14T12:24:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24387
+- when: 2025-02-14T12:30:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine across packages
-- checksum: 223719cac408bc4f1cb5dffe30784b9bcb756a920a8adab3409565d978ed8a69
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: 1394ffbe69b9789895b2096ee75652da20f5dcc1ebd893a677398940a9146653
