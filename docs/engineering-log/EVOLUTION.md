@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24397 / 37897
+Progress: 24398 / 37897
 
-- `2025-02-13T13:52:48Z` — **Leo Petrov**: test: Add workflow runner failure-path tests across packages
 - `2025-02-13T14:14:21Z` — **Jonah Blake**: security: Harden service-to-service mTLS documentation
 - `2025-02-13T14:43:03Z` — **Sofia Park**: fix: Fix Grafana dashboard JSON invalid panel with better error codes
 - `2025-02-13T14:47:27Z` — **Sofia Park**: fix: Fix AI JWT forwarding tenant claim
@@ -44,3 +43,4 @@ Progress: 24397 / 37897
 - `2025-02-14T15:12:43Z` — **Theo Martin**: Add analytics aggregation integration tests in API gateway
 - `2025-02-14T15:44:38Z` — **Hannah Lind**: feat: Add RAG document ingest pipeline for multi-tenant path
 - `2025-02-14T16:13:49Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies (#7397)
+- `2025-02-14T16:31:22Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations in API gateway

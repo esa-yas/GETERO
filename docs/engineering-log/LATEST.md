@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24397
-- when: 2025-02-14T16:13:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24398
+- when: 2025-02-14T16:31:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#7397)
-- checksum: 1881fa691c2208a47f260fc809049748817ae4e40c60c097e505f6d783df46cc
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations in API gateway
+- checksum: 05917f0fab873b784073f3c01a0af22211d63ebccec8107c2c937ecf5a762de6
