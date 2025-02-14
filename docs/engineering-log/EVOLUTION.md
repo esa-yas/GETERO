@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24407 / 37897
+Progress: 24408 / 37897
 
-- `2025-02-13T17:25:55Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping (#7368)
 - `2025-02-13T17:29:48Z` — **Riley Brooks**: feat: Add Prometheus metrics exposition with better error codes
 - `2025-02-13T17:49:07Z` — **Riley Brooks**: docs: Update ADR for vector database choice across packages
 - `2025-02-13T17:59:44Z` — **Jonah Blake**: feat: Add project analytics burndown endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 24407 / 37897
 - `2025-02-14T19:09:39Z` — **Hannah Lind**: feat: Add Redis cache layer for analytics snapshots
 - `2025-02-14T19:22:01Z` — **Kai Nakamura**: refactor: Simplify vector metadata schema mapping
 - `2025-02-14T19:53:38Z` — **Kai Nakamura**: refactor: Split analytics compute from presentation APIs across packages
+- `2025-02-14T20:14:24Z` — **Kai Nakamura**: docs: Update ADR for vector database choice across packages
