@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24390
-- when: 2025-02-14T13:34:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24391
+- when: 2025-02-14T14:03:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#7390)
-- checksum: 0dc0363bb9f6a59ccd10e48a3d388eb824fbf4a1ff41ac11ac3f24e1e397290e
+- kind: security
+- message: security: Isolate vector namespaces per organization (#7391)
+- checksum: 5ee8a08b883ab3121ecfc91f28a8a63d75783234121cd23f1ac3e96704ba718a
