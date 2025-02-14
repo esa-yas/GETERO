@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24401
-- when: 2025-02-14T17:14:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24402
+- when: 2025-02-14T17:39:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls for multi-tenant path
-- checksum: e7a67567d0779a3767666f4027ca5c4ba4c5621d82c472d21b621764d6ae6d88
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies with better error codes
+- checksum: d4343322d98228fcca46e1048370a5110268ab269aada55029b84b42b66b5e21
