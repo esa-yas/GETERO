@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24408
-- when: 2025-02-14T20:14:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24409
+- when: 2025-02-14T20:18:01Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice across packages
-- checksum: 39b25f452d719190e7f08398575eb5e07e661a086c2e34429ce299e6ffec2f1c
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback (#7409)
+- checksum: 4b94075658c205a53bdccbef402122acecef1dd459a177a3e87c5fb9bf374fb2
