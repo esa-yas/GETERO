@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24384
-- when: 2025-02-14T10:26:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24385
+- when: 2025-02-14T11:13:29Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 8e3e1d9326bba758ec6c27ff06997c060ab03f094ebf6925e6d5413286ff82a2
+- kind: security
+- message: Isolate vector namespaces per organization
+- checksum: b34fcaf74e23f8544567db7c2360418380914f28bf71c6993623cb406b14feb5
