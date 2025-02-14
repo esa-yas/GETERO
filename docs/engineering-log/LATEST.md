@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24381
-- when: 2025-02-14T08:33:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24382
+- when: 2025-02-14T08:40:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema across packages
-- checksum: 9501df78849e4ffd74c2ea5388210cc88a89004f8abaed25342ea44cce9a7a5b
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: de11696cd8800e608fd75ed8acdf28729f5de17919ef9294b3703ea017d41ff8
