@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24391
-- when: 2025-02-14T14:03:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24392
+- when: 2025-02-14T14:15:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization (#7391)
-- checksum: 5ee8a08b883ab3121ecfc91f28a8a63d75783234121cd23f1ac3e96704ba718a
+- kind: refactor
+- message: Modularize LangChain tool registrations across packages
+- checksum: 0bda5f684b030dd0154464beab348e2823edc1183101a75a6beccc00d7a30915
