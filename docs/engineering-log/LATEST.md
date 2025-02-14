@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24382
-- when: 2025-02-14T08:40:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24383
+- when: 2025-02-14T09:20:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: de11696cd8800e608fd75ed8acdf28729f5de17919ef9294b3703ea017d41ff8
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: b31fd0648c3c033d61d9462a92dca1bcede02e13f7da89db5eeaa5cd67c509fa
