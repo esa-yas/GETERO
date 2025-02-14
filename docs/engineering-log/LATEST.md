@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24378
-- when: 2025-02-14T07:04:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24379
+- when: 2025-02-14T07:32:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: d77b9114940665b4421289dcd6fd89323accfab9c33d9c17524dc9fb08e8e816
+- kind: fix
+- message: Fix embedding batch size overflow (#7379)
+- checksum: 2307cdb15175c5489b011b7d76e2469ae23a57c6f039a17f385eb46ef089cb61
