@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24377
-- when: 2025-02-13T21:45:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24378
+- when: 2025-02-14T07:04:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 750438f5c017221e654de10c743ebf7faa836adc7fb93df52ddfc99f7a934fb6
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes
+- checksum: d77b9114940665b4421289dcd6fd89323accfab9c33d9c17524dc9fb08e8e816
