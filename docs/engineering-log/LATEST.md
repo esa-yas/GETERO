@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24379
-- when: 2025-02-14T07:32:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24380
+- when: 2025-02-14T07:34:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow (#7379)
-- checksum: 2307cdb15175c5489b011b7d76e2469ae23a57c6f039a17f385eb46ef089cb61
+- kind: test
+- message: Add analytics aggregation integration tests for multi-tenant path
+- checksum: 49305d2ee48c53df3c8ac1b7ae0b08cd922407e2622bf7ac17c4b9a1e2fef58f
