@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24395
-- when: 2025-02-14T15:12:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24396
+- when: 2025-02-14T15:44:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests in API gateway
-- checksum: 0dd34490558038976a3446c26985c7397980b10426f7a4898074eb1e9af476c7
+- kind: feat
+- message: feat: Add RAG document ingest pipeline for multi-tenant path
+- checksum: 88159b1422aa4cc821f59a05558c295a48589ad3ed82ad796c76866537804b90
