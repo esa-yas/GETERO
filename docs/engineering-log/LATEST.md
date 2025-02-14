@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24380
-- when: 2025-02-14T07:34:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24381
+- when: 2025-02-14T08:33:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests for multi-tenant path
-- checksum: 49305d2ee48c53df3c8ac1b7ae0b08cd922407e2622bf7ac17c4b9a1e2fef58f
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema across packages
+- checksum: 9501df78849e4ffd74c2ea5388210cc88a89004f8abaed25342ea44cce9a7a5b
