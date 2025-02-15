@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24417
-- when: 2025-02-15T08:16:28Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24418
+- when: 2025-02-15T13:46:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations across packages
-- checksum: 2e2c83d73be3f67dbeeb26932e1defbdf1945a275f58a2831596fae614c57a40
+- kind: security
+- message: Enforce SSO session policy scaffolding
+- checksum: 519c270a84f73dccfd752e4d10c860082a454ffed2368e36b4639e9f261e2883
