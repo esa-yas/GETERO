@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24419
-- when: 2025-02-15T14:03:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24420
+- when: 2025-02-15T14:08:30Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: b232b45cd464777f538f1f4f62b6e1c95edb71c1d882f01f3e8b5aab65fd88f6
+- kind: test
+- message: test: Add analytics aggregation integration tests for multi-tenant path
+- checksum: f674e96f02f319bd2f8fc2985738e5a39ba177f573c345cad50889f5cd5bd8c9
