@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24416
-- when: 2025-02-15T07:03:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24417
+- when: 2025-02-15T08:16:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests across packages
-- checksum: e3bef3a71a5a600e062e23d574d7ddb2db08ffeb89cce3284a77b2497c9682e3
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations across packages
+- checksum: 2e2c83d73be3f67dbeeb26932e1defbdf1945a275f58a2831596fae614c57a40

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24416 / 37897
+Progress: 24417 / 37897
 
-- `2025-02-13T21:45:13Z` — **Marcus Webb**: Document Kubernetes capacity planning
 - `2025-02-14T07:04:40Z` — **Diego Alvarez**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-02-14T07:32:46Z` — **Elena Rossi**: Fix embedding batch size overflow (#7379)
 - `2025-02-14T07:34:14Z` — **Amira Hassan**: Add analytics aggregation integration tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 24416 / 37897
 - `2025-02-15T03:19:21Z` — **Priya Nair**: Add Kubernetes deployment manifests after incident review
 - `2025-02-15T07:00:44Z` — **Riley Brooks**: fix: Fix k8s probe path mismatch for AI service (#7415)
 - `2025-02-15T07:03:44Z` — **Noah Okonkwo**: Add AI health and rag unit tests across packages
+- `2025-02-15T08:16:28Z` — **Diego Alvarez**: docs: Add runbook for RAG reindex operations across packages
