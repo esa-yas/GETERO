@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24414 / 37897
+Progress: 24415 / 37897
 
-- `2025-02-13T21:19:55Z` — **Theo Martin**: Add runbook for RAG reindex operations
 - `2025-02-13T21:27:55Z` — **Hannah Lind**: docs: Document AI microservice threat model
 - `2025-02-13T21:45:13Z` — **Marcus Webb**: Document Kubernetes capacity planning
 - `2025-02-14T07:04:40Z` — **Diego Alvarez**: chore: Pin Python dependency hashes in lockfile notes
@@ -44,3 +43,4 @@ Progress: 24414 / 37897
 - `2025-02-14T23:08:55Z` — **Ava Chen**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-02-14T23:26:22Z` — **Diego Alvarez**: fix: Fix Grafana dashboard JSON invalid panel in API gateway
 - `2025-02-15T03:19:21Z` — **Priya Nair**: Add Kubernetes deployment manifests after incident review
+- `2025-02-15T07:00:44Z` — **Riley Brooks**: fix: Fix k8s probe path mismatch for AI service (#7415)

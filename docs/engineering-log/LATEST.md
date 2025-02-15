@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24414
-- when: 2025-02-15T03:19:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24415
+- when: 2025-02-15T07:00:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests after incident review
-- checksum: 8787afb0189cb58285ca6f7a18f9f65721443ce98873cb75c3bb05cd42a38ee9
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service (#7415)
+- checksum: eddd945c6dd0fcceb826d22b1156fccc72b4475ef9289b271387596012aea2e9
