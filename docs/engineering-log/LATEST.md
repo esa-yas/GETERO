@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24415
-- when: 2025-02-15T07:00:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24416
+- when: 2025-02-15T07:03:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service (#7415)
-- checksum: eddd945c6dd0fcceb826d22b1156fccc72b4475ef9289b271387596012aea2e9
+- kind: test
+- message: Add AI health and rag unit tests across packages
+- checksum: e3bef3a71a5a600e062e23d574d7ddb2db08ffeb89cce3284a77b2497c9682e3
