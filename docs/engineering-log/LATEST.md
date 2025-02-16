@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24429
-- when: 2025-02-16T09:47:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24430
+- when: 2025-02-16T10:11:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: 4a6c320f5dc6729024b31263df5ba669aff0dac95c9791c29b978c3134c9b179
+- message: Fix analytics timezone bucket edges behind feature flag
+- checksum: bf90b0f5ad661f6e036708eb46a050479efa015f0f93e1bd1a890842325e9752
