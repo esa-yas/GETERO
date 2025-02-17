@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24452
-- when: 2025-02-17T11:59:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24453
+- when: 2025-02-17T12:08:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests across packages
-- checksum: 020061687c8cb8c9a9afc0c33fd07b089385b0260e6a8379115b9d75318cb1f8
+- kind: feat
+- message: Add project analytics burndown endpoints
+- checksum: 9def9e8493de408bcb6e2e7f4d6303f8f0e9b54086920025507d698e6fb72c6c
