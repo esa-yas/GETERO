@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24434
-- when: 2025-02-16T19:37:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24435
+- when: 2025-02-17T01:40:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder
-- checksum: 1026b8984869c0eb1abbd58ab60a95d3e9a4d02881713a70d7ab132a983b3373
+- kind: docs
+- message: docs: Publish analytics metric catalog across packages
+- checksum: fd997d25dc34495e961071db723377a5bb73a5e5463eff0909da9283d35e16c8
