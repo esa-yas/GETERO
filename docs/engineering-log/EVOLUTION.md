@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24461 / 37897
+Progress: 24462 / 37897
 
-- `2025-02-15T16:39:26Z` — **Marcus Webb**: Isolate vector namespaces per organization with better error codes
 - `2025-02-15T20:21:33Z` — **Amira Hassan**: feat: Add Redis cache layer for analytics snapshots for multi-tenant path
 - `2025-02-16T06:03:11Z` — **Noah Okonkwo**: refactor: Simplify vector metadata schema mapping
 - `2025-02-16T07:16:26Z` — **Theo Martin**: test: Add AI health and rag unit tests
@@ -44,3 +43,4 @@ Progress: 24461 / 37897
 - `2025-02-17T16:39:51Z` — **Noah Okonkwo**: feat: Add custom saved report builder behind feature flag
 - `2025-02-17T17:06:24Z` — **Sofia Park**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-02-17T17:08:09Z` — **Priya Nair**: fix: Fix workflow run stuck in running state
+- `2025-02-17T17:11:19Z` — **Priya Nair**: security: Add allowlist for outbound AI tool calls in API gateway

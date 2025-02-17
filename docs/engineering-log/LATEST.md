@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24461
-- when: 2025-02-17T17:08:09Z
+- commit_index: 24462
+- when: 2025-02-17T17:11:19Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 3d35ddb8c8a654861ebe6c478e915d3240f75f163b012c1bcf7edd781ddd5b06
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls in API gateway
+- checksum: ffac1a2ce404d1037cb0771b2ff5a9dc50ff43441b7c3db6ed56dec681e0175c
