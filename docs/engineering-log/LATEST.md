@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24465
-- when: 2025-02-17T18:19:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24466
+- when: 2025-02-17T18:37:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: 120d0374ea8b6c998c63563c927658d01736191b3ff057f57f0e82a88c2afc06
+- kind: feat
+- message: feat: Add meeting summary generation workflow behind feature flag
+- checksum: 937428a799c20622d78f60909a064a4b1ffe22d84dfe96c463a3b09aee4d1c9d
