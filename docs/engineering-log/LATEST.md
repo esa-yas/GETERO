@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24445
-- when: 2025-02-17T09:59:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24446
+- when: 2025-02-17T10:06:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations with better error codes
-- checksum: 34aba56aa961989449181b8b0bcd88b0cee8a3d9589cd900895e581b3984eef6
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: fedde2a3b8583000a639cb8d0b9f0b186b8ecbc07768d15ec93c2caf3135fed9
