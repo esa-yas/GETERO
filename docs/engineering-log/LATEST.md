@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24435
-- when: 2025-02-17T01:40:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24436
+- when: 2025-02-17T02:32:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog across packages
-- checksum: fd997d25dc34495e961071db723377a5bb73a5e5463eff0909da9283d35e16c8
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls across packages
+- checksum: b6791eb72494253486bf25e5cd1719f522723e71108c8bf4155e0d7ad8663770
