@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24456
-- when: 2025-02-17T13:51:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24457
+- when: 2025-02-17T15:50:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: a1027a6cc4535e49cdedc4ff4b229540d71a6d586a1a38c86fb1be9003999ef5
+- kind: feat
+- message: Add Prometheus metrics exposition
+- checksum: 3df55c711d8a1118aa1fcd2b0a702be6a1021a2d66704ef4126513208d500744
