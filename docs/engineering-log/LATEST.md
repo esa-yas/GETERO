@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24450
-- when: 2025-02-17T11:05:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24451
+- when: 2025-02-17T11:52:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: db9e8d371b541ea317fc33d0f249b11f9f239448f3ab74bbb62d4d9c09d34cba
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: 71243e4e0a403dd0f322cff123a02ac467e48ba080da1e94d03450a909489700
