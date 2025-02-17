@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24455
-- when: 2025-02-17T13:44:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24456
+- when: 2025-02-17T13:51:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Bump Next.js to patched security release for multi-tenant path
-- checksum: 869c7423657884a63bd43f1c6caceeb009bc6ece2e1870edd3b855d7dd95c18c
+- message: chore: Update CI to build AI docker image
+- checksum: a1027a6cc4535e49cdedc4ff4b229540d71a6d586a1a38c86fb1be9003999ef5
