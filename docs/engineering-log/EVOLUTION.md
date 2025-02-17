@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24446 / 37897
+Progress: 24447 / 37897
 
-- `2025-02-14T19:53:38Z` — **Kai Nakamura**: refactor: Split analytics compute from presentation APIs across packages
 - `2025-02-14T20:14:24Z` — **Kai Nakamura**: docs: Update ADR for vector database choice across packages
 - `2025-02-14T20:18:01Z` — **Marcus Webb**: Fix RAG retriever empty corpus fallback (#7409)
 - `2025-02-14T20:54:22Z` — **Sofia Park**: docs: Document AI microservice threat model
@@ -44,3 +43,4 @@ Progress: 24446 / 37897
 - `2025-02-17T09:50:58Z` — **Riley Brooks**: Reduce AI cold-start with model warm pool notes across packages
 - `2025-02-17T09:59:41Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations with better error codes
 - `2025-02-17T10:06:54Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback
+- `2025-02-17T10:10:12Z` — **Jonah Blake**: docs: Update ADR for vector database choice (#7447)
