@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24440
-- when: 2025-02-17T08:03:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24441
+- when: 2025-02-17T09:34:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls after incident review
-- checksum: 27be77b2ea9111627d501a168c5f5926112e4d7ddea6b1afbe39b77b19f1d873
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: ec696c58bdd3275ad3bc31fc5a63aa03b4609248d77ca6d44b20dbc0c4d30fc8

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24440 / 37897
+Progress: 24441 / 37897
 
-- `2025-02-14T17:14:52Z` — **Elena Rossi**: Add allowlist for outbound AI tool calls for multi-tenant path
 - `2025-02-14T17:39:49Z` — **Ava Chen**: Upgrade LangChain and FastAPI dependencies with better error codes
 - `2025-02-14T18:44:30Z` — **Marcus Webb**: Document AI microservice threat model after incident review
 - `2025-02-14T19:04:44Z` — **Priya Nair**: feat: Add Prometheus metrics exposition with better error codes
@@ -44,3 +43,4 @@ Progress: 24440 / 37897
 - `2025-02-17T05:36:11Z` — **Amira Hassan**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-02-17T07:08:17Z` — **Diego Alvarez**: docs: Add runbook for RAG reindex operations
 - `2025-02-17T08:03:17Z` — **Ava Chen**: security: Add allowlist for outbound AI tool calls after incident review
+- `2025-02-17T09:34:13Z` — **Marcus Webb**: test: Add workflow runner failure-path tests
