@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24442
-- when: 2025-02-17T09:45:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24443
+- when: 2025-02-17T09:47:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state (#7442)
-- checksum: fcdc1c8fe30d9abad5f9300d806e3906c65ad24316ffa4d214d7497ec0068ea9
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: 5efb06b414062ee79a79ac103f3a07fb0ca91dcb3a090dc06b89551e933a896a
