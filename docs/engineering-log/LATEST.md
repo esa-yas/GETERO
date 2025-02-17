@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24444
-- when: 2025-02-17T09:50:58Z
+- commit_index: 24445
+- when: 2025-02-17T09:59:41Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes across packages
-- checksum: dff33c797f39e05770ef93987c3e70447588c8950a97449c98fb535e32fc61b5
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations with better error codes
+- checksum: 34aba56aa961989449181b8b0bcd88b0cee8a3d9589cd900895e581b3984eef6
