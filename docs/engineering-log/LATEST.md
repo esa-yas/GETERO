@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24483
-- when: 2025-02-18T09:28:02Z
+- commit_index: 24484
+- when: 2025-02-18T10:47:13Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls with better error codes
-- checksum: f86da4e538a126b322caf2e47e95074514bed057388b786e76620caba3e804da
+- kind: fix
+- message: fix: Fix workflow run stuck in running state after incident review
+- checksum: e506a84792ec1febafeb21423ec1a1b491ad6023ca453055dfe6bf216ac6f1c6
