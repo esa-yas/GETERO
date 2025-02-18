@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24491
-- when: 2025-02-18T13:18:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24492
+- when: 2025-02-18T13:53:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add RAG document ingest pipeline across packages
-- checksum: 1e437acc125a2f3963e5ba8f13d1473fe1143642a2ca7f18bdd07cf6b4f15692
+- message: Add Prometheus metrics exposition in API gateway
+- checksum: 1b776360341d1451e973ea38c1799e6fdb0a8d035071c63fecb2701ae9bb93c7
