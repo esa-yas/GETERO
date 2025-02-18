@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24498
-- when: 2025-02-18T18:55:10Z
+- commit_index: 24499
+- when: 2025-02-18T19:27:43Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes across packages
-- checksum: e3c95033b26a21a45bdd01bdddd3f4f4ef8959b157276be63e9a7520838f44aa
+- kind: fix
+- message: fix: Fix workflow run stuck in running state for multi-tenant path
+- checksum: 329cf4d79b6caea021d34089d1b1afa3902a05b6347ebb535c55f9054e81f3c6
