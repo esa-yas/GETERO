@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24480
-- when: 2025-02-18T07:55:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24481
+- when: 2025-02-18T07:56:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: ef2001c798ba5498ce108831a77d054c43bf570e06c20fe4973d568e8cfd5f2c
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 415e0bac7bfe951c65231278d19ddb9e2766757cf3da4794af25b9c65e9037e5
