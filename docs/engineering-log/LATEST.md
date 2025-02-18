@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24501
-- when: 2025-02-18T20:27:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24502
+- when: 2025-02-18T20:43:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack for multi-tenant path
-- checksum: 84c51ca1f1b35a30ea3676e2b70f21a9acc35fedc00ebb513329f255bd30f5bb
+- kind: test
+- message: Add workflow runner failure-path tests with better error codes
+- checksum: 22a43f03ea2879735ff647008269db79c4afd740b2fa36c7abe57e5db8a79b0b

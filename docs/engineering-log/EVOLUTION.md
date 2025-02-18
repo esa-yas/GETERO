@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24501 / 37897
+Progress: 24502 / 37897
 
-- `2025-02-17T17:11:19Z` — **Priya Nair**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2025-02-17T17:31:34Z` — **Elena Rossi**: test: Expand e2e coverage for AI assistant UI after incident review
 - `2025-02-17T17:53:08Z` — **Elena Rossi**: Split analytics compute from presentation APIs
 - `2025-02-17T18:19:23Z` — **Ava Chen**: docs: Update ADR for vector database choice after incident review
@@ -44,3 +43,4 @@ Progress: 24501 / 37897
 - `2025-02-18T19:27:43Z` — **Theo Martin**: fix: Fix workflow run stuck in running state for multi-tenant path
 - `2025-02-18T20:16:05Z` — **Noah Okonkwo**: feat: Add Prometheus metrics exposition (#7500)
 - `2025-02-18T20:27:17Z` — **Priya Nair**: feat: Add chroma vector service to compose stack for multi-tenant path
+- `2025-02-18T20:43:48Z` — **Riley Brooks**: Add workflow runner failure-path tests with better error codes
