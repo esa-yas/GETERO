@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24486 / 37897
+Progress: 24487 / 37897
 
-- `2025-02-17T10:10:12Z` — **Jonah Blake**: docs: Update ADR for vector database choice (#7447)
 - `2025-02-17T10:41:29Z` — **Elena Rossi**: Add AI-generated executive report endpoint across packages
 - `2025-02-17T10:50:45Z` — **Priya Nair**: Document AI microservice threat model with better error codes
 - `2025-02-17T11:05:16Z` — **Priya Nair**: chore: Bump Next.js to patched security release
@@ -44,3 +43,4 @@ Progress: 24486 / 37897
 - `2025-02-18T10:47:13Z` — **Theo Martin**: fix: Fix workflow run stuck in running state after incident review
 - `2025-02-18T11:10:48Z` — **Theo Martin**: Add workflow runner failure-path tests (#7485)
 - `2025-02-18T11:24:55Z` — **Leo Petrov**: feat: Add analytics dashboards and widgets schema after incident review
+- `2025-02-18T11:34:31Z` — **Hannah Lind**: docs: Add runbook for RAG reindex operations behind feature flag
