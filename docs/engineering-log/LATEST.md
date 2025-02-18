@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24482
-- when: 2025-02-18T08:56:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24483
+- when: 2025-02-18T09:28:02Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: 4b7b740cb05decb044869448d3b59c204b7e16c946725d68c1fe4c71009dfee7
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls with better error codes
+- checksum: f86da4e538a126b322caf2e47e95074514bed057388b786e76620caba3e804da

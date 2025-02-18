@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24482 / 37897
+Progress: 24483 / 37897
 
-- `2025-02-17T09:47:21Z` — **Leo Petrov**: Optimize vector similarity search filters by org
 - `2025-02-17T09:50:58Z` — **Riley Brooks**: Reduce AI cold-start with model warm pool notes across packages
 - `2025-02-17T09:59:41Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations with better error codes
 - `2025-02-17T10:06:54Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback
@@ -44,3 +43,4 @@ Progress: 24482 / 37897
 - `2025-02-18T07:55:19Z` — **Jonah Blake**: test: Expand e2e coverage for AI assistant UI
 - `2025-02-18T07:56:45Z` — **Hannah Lind**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-02-18T08:56:59Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies
+- `2025-02-18T09:28:02Z` — **Theo Martin**: security: Add allowlist for outbound AI tool calls with better error codes
