@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24481
-- when: 2025-02-18T07:56:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24482
+- when: 2025-02-18T08:56:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
-- checksum: 415e0bac7bfe951c65231278d19ddb9e2766757cf3da4794af25b9c65e9037e5
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: 4b7b740cb05decb044869448d3b59c204b7e16c946725d68c1fe4c71009dfee7
