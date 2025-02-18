@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24496
-- when: 2025-02-18T16:22:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24497
+- when: 2025-02-18T18:21:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels
-- checksum: c3314fb2f873384107d0144496fbda6a102a57f6da5d57c174edf92a3eafe899
+- kind: refactor
+- message: Split analytics compute from presentation APIs in API gateway
+- checksum: e5a447967e65c03dbf551e520cdefb2ab483887d7a517abea6c61a1fd70c43a4

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24496 / 37897
+Progress: 24497 / 37897
 
-- `2025-02-17T15:50:18Z` — **Leo Petrov**: Add Prometheus metrics exposition
 - `2025-02-17T16:21:31Z` — **Hannah Lind**: Fix Grafana dashboard JSON invalid panel in API gateway
 - `2025-02-17T16:39:51Z` — **Noah Okonkwo**: feat: Add custom saved report builder behind feature flag
 - `2025-02-17T17:06:24Z` — **Sofia Park**: feat: Add project analytics burndown endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 24496 / 37897
 - `2025-02-18T15:48:46Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-02-18T15:50:16Z` — **Diego Alvarez**: Extract AI client gateway from API modules behind feature flag
 - `2025-02-18T16:22:57Z` — **Noah Okonkwo**: feat: Add learning analytics completion funnels
+- `2025-02-18T18:21:07Z` — **Riley Brooks**: Split analytics compute from presentation APIs in API gateway
