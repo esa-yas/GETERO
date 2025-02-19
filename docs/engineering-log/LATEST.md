@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24526
-- when: 2025-02-19T17:34:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24527
+- when: 2025-02-19T18:11:24Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: aae0b2d923de5ff967fbbf097045f30e867ec6916c83739c9508f40a77e70f13
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel (#7527)
+- checksum: ee6f619a26d3600d23ce3611af31e71db0efd3cf470cc44fde1e867ee0144dd6
