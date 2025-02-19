@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24528 / 37897
+Progress: 24529 / 37897
 
-- `2025-02-18T11:47:15Z` — **Kai Nakamura**: Add chroma vector service to compose stack in API gateway
 - `2025-02-18T11:54:34Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
 - `2025-02-18T13:18:09Z` — **Ava Chen**: Add RAG document ingest pipeline across packages
 - `2025-02-18T13:53:25Z` — **Elena Rossi**: Add Prometheus metrics exposition in API gateway
@@ -44,3 +43,4 @@ Progress: 24528 / 37897
 - `2025-02-19T17:34:49Z` — **Riley Brooks**: Add workflow runner failure-path tests
 - `2025-02-19T18:11:24Z` — **Noah Okonkwo**: Fix Grafana dashboard JSON invalid panel (#7527)
 - `2025-02-19T18:17:45Z` — **Elena Rossi**: Bump Next.js to patched security release with better error codes
+- `2025-02-19T18:24:14Z` — **Kai Nakamura**: docs: Document Kubernetes capacity planning
