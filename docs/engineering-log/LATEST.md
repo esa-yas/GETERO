@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24523
-- when: 2025-02-19T15:45:23Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24524
+- when: 2025-02-19T15:51:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: 2d8f8c0495aadd462aced71490eefc294f62a6e5b85e01eb55549f91414bbfec
+- kind: feat
+- message: Add distributed tracing hooks in API gateway
+- checksum: 1875e5c7ba79cdc8987de401edd058774b9bf66a141403eff98f980d9b2ef44f
