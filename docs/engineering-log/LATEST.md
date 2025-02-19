@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24525
-- when: 2025-02-19T16:58:30Z
+- commit_index: 24526
+- when: 2025-02-19T17:34:49Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition behind feature flag
-- checksum: 246b22165722ed470f0f544bc6d71d486cb788b7566b06d302411f551f128ac2
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: aae0b2d923de5ff967fbbf097045f30e867ec6916c83739c9508f40a77e70f13
