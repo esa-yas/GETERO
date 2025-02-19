@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24533 / 37897
+Progress: 24534 / 37897
 
-- `2025-02-18T15:48:46Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-02-18T15:50:16Z` — **Diego Alvarez**: Extract AI client gateway from API modules behind feature flag
 - `2025-02-18T16:22:57Z` — **Noah Okonkwo**: feat: Add learning analytics completion funnels
 - `2025-02-18T18:21:07Z` — **Riley Brooks**: Split analytics compute from presentation APIs in API gateway
@@ -44,3 +43,4 @@ Progress: 24533 / 37897
 - `2025-02-19T19:06:23Z` — **Diego Alvarez**: chore: Align compose healthchecks across services with better error codes
 - `2025-02-19T19:06:32Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs (#7532)
 - `2025-02-19T19:18:27Z` — **Jonah Blake**: Expand e2e coverage for AI assistant UI
+- `2025-02-19T19:22:58Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls
