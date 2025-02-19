@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24529
-- when: 2025-02-19T18:24:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24530
+- when: 2025-02-19T18:28:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 9671aae31c950cd16a8318d4e6444ea53764f25e5623173d02d39ec70096a050
+- message: docs: Document Kubernetes capacity planning for multi-tenant path
+- checksum: 46f8e6930066d6a3ee6f358eea8cef0df51aec78b5767ca873185e43b45d2b16
