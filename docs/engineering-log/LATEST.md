@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24505
-- when: 2025-02-19T04:12:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24506
+- when: 2025-02-19T04:47:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: ed8174ba19ba79338fc5da99270b3f2b6919ccb346716839b295ab9390b556b8
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: f646d6d135da58487472839455de90411afdced9c01cc9f9ccca5d82578fe107
