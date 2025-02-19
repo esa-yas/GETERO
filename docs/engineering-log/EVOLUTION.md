@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24520 / 37897
+Progress: 24521 / 37897
 
-- `2025-02-18T07:56:45Z` — **Hannah Lind**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-02-18T08:56:59Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-02-18T09:28:02Z` — **Theo Martin**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2025-02-18T10:47:13Z` — **Theo Martin**: fix: Fix workflow run stuck in running state after incident review
@@ -44,3 +43,4 @@ Progress: 24520 / 37897
 - `2025-02-19T14:07:30Z` — **Hannah Lind**: Add Kubernetes deployment manifests across packages
 - `2025-02-19T14:08:32Z` — **Leo Petrov**: Pin Python dependency hashes in lockfile notes
 - `2025-02-19T14:12:40Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs across packages
+- `2025-02-19T15:29:43Z` — **Leo Petrov**: Update ADR for vector database choice after incident review
