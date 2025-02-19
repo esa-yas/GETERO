@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24524
-- when: 2025-02-19T15:51:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24525
+- when: 2025-02-19T16:58:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: Add distributed tracing hooks in API gateway
-- checksum: 1875e5c7ba79cdc8987de401edd058774b9bf66a141403eff98f980d9b2ef44f
+- message: Add Prometheus metrics exposition behind feature flag
+- checksum: 246b22165722ed470f0f544bc6d71d486cb788b7566b06d302411f551f128ac2
