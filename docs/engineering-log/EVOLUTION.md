@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24522 / 37897
+Progress: 24523 / 37897
 
-- `2025-02-18T09:28:02Z` — **Theo Martin**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2025-02-18T10:47:13Z` — **Theo Martin**: fix: Fix workflow run stuck in running state after incident review
 - `2025-02-18T11:10:48Z` — **Theo Martin**: Add workflow runner failure-path tests (#7485)
 - `2025-02-18T11:24:55Z` — **Leo Petrov**: feat: Add analytics dashboards and widgets schema after incident review
@@ -44,3 +43,4 @@ Progress: 24522 / 37897
 - `2025-02-19T14:12:40Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs across packages
 - `2025-02-19T15:29:43Z` — **Leo Petrov**: Update ADR for vector database choice after incident review
 - `2025-02-19T15:31:38Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- `2025-02-19T15:45:23Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies
