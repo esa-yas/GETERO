@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24503
-- when: 2025-02-18T20:55:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24504
+- when: 2025-02-19T00:06:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs in API gateway
-- checksum: 2d408fdf6c944937b02ba52da9110cc5f450267a60eb0a8e09644d55ca6c8bb3
+- kind: docs
+- message: Add runbook for RAG reindex operations after incident review
+- checksum: bf7cfc8cda1268a601af817b8427ad58f99b0248762c7eefeab8f338d2d845d6
