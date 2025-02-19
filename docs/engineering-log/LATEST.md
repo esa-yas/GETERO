@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24517
-- when: 2025-02-19T13:26:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24518
+- when: 2025-02-19T14:07:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add custom saved report builder
-- checksum: 970cb319c3729fa67786680834036e5c7004dd9cf9eeeb52d4e5bf0a4d7853cb
+- message: Add Kubernetes deployment manifests across packages
+- checksum: 3e24444967e236bba73627756ce27948449ec537309ec118a5ab128558c770ec
