@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24519
-- when: 2025-02-19T14:08:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24520
+- when: 2025-02-19T14:12:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: 37e6b460df962b993efd3cb059b915b491f499021882fcb1dc7a988ed17a0a64
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs across packages
+- checksum: 2caa240f2c1924308b4e2c364e2bbe8a49d3951b28943039bf16808c08331937
