@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24549
-- when: 2025-02-20T12:29:10Z
+- commit_index: 24550
+- when: 2025-02-20T12:42:53Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services after incident review
-- checksum: 82144fdd04f5855189cd1ad773f8c154381278a073deb233c4d4d1c6f25e03ca
+- kind: docs
+- message: docs: Document Kubernetes capacity planning
+- checksum: 5d795cc79d6395fe30cead4bc194c0a33ecff086f60c1e1e783ff061d2cc409a
