@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24565
-- when: 2025-02-20T20:10:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24566
+- when: 2025-02-20T20:17:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Modularize LangChain tool registrations behind feature flag
-- checksum: f2b7e7512ed569bddc593edc751bd170512b1ba40cd3639f7a9025fc2152c524
+- message: refactor: Modularize LangChain tool registrations for multi-tenant path
+- checksum: d46ea5b100694b8927dae956ada84c87d25153d9ebc562a844cf7eccfe4c9ea9
