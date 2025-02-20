@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24566
-- when: 2025-02-20T20:17:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24567
+- when: 2025-02-20T20:35:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations for multi-tenant path
-- checksum: d46ea5b100694b8927dae956ada84c87d25153d9ebc562a844cf7eccfe4c9ea9
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs (#7567)
+- checksum: ee0a7746d4baa811ef73d5ab50fdc5068a4699e3db2e290f190008aa9f5d6f23
