@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24542
-- when: 2025-02-20T08:23:19Z
+- commit_index: 24543
+- when: 2025-02-20T08:33:37Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 0e9a82b382ac5e4f2b9ece08310a188080fffb59bea5318ff06c7624281f7fc5
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: 70bb16da1926bf7df4461820a1c034f5274910abc9f6b7fb3a3c9912e7555f1e
