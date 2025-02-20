@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24559
-- when: 2025-02-20T17:24:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24560
+- when: 2025-02-20T17:42:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks (#7559)
-- checksum: 9e1dc61f4bf6a484ec0440975e517c380c7896ea11d4b123a3bc40a510cf94f4
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org in API gateway
+- checksum: 3eb387fc7bd2c75d07c9bff3ebe4e8a6a9eed1f7bbb03145002abd3636c13289
