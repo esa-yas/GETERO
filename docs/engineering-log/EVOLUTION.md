@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24560 / 37897
+Progress: 24561 / 37897
 
-- `2025-02-19T15:29:43Z` — **Leo Petrov**: Update ADR for vector database choice after incident review
 - `2025-02-19T15:31:38Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints for multi-tenant path
 - `2025-02-19T15:45:23Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-02-19T15:51:38Z` — **Hannah Lind**: Add distributed tracing hooks in API gateway
@@ -44,3 +43,4 @@ Progress: 24560 / 37897
 - `2025-02-20T17:16:52Z` — **Leo Petrov**: Add AI health and rag unit tests
 - `2025-02-20T17:24:06Z` — **Leo Petrov**: Add distributed tracing hooks (#7559)
 - `2025-02-20T17:42:03Z` — **Amira Hassan**: perf: Optimize vector similarity search filters by org in API gateway
+- `2025-02-20T17:43:22Z` — **Amira Hassan**: feat: Add vector store abstraction for knowledge docs
