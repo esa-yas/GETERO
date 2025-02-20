@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24548
-- when: 2025-02-20T12:27:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24549
+- when: 2025-02-20T12:29:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests behind feature flag
-- checksum: c844eb0fd1f020652d93c837173d799c9bf1edb0aa1340a2af47fafd0a605923
+- kind: chore
+- message: chore: Align compose healthchecks across services after incident review
+- checksum: 82144fdd04f5855189cd1ad773f8c154381278a073deb233c4d4d1c6f25e03ca
