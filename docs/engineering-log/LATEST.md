@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24555
-- when: 2025-02-20T15:57:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24556
+- when: 2025-02-20T16:35:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow behind feature flag
-- checksum: 808be44692ffafc3dff990b6048cbcb1bdafe576edb9caa402f17e09de47f484
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: ee25d37d87f2783444bd672526f308b7e55fefa4d8b18ada050ba483fd3d9adf
