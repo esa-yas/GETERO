@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24554
-- when: 2025-02-20T15:22:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24555
+- when: 2025-02-20T15:57:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: f429eb6b4d98a1b5a6dd56280efd36199e644172e37dbed7252690cc1f60f4aa
+- kind: fix
+- message: Fix embedding batch size overflow behind feature flag
+- checksum: 808be44692ffafc3dff990b6048cbcb1bdafe576edb9caa402f17e09de47f484
