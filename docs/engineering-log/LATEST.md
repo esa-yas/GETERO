@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24551
-- when: 2025-02-20T13:48:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24552
+- when: 2025-02-20T13:59:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning for multi-tenant path
-- checksum: 61afa15063a348907945e2599884302ed04b65c6547329d3bc88991cc2f741aa
+- kind: feat
+- message: feat: Add company knowledge assistant chat API
+- checksum: fdc14e89115781b33e90e322b7ee2ba5e4542ccb774ff4cca4552ac53f03d2d3
