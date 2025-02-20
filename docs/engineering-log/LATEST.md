@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24538
-- when: 2025-02-20T05:45:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24539
+- when: 2025-02-20T05:55:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice (#7538)
-- checksum: cb64a3489eae5992be70f61e755f9c749fc8c94b10be04ca46edd4b674ddb167
+- kind: feat
+- message: Add chroma vector service to compose stack
+- checksum: 243820a63f64a66945e1beef1e3a3a54e1999804935947e3cecb9ac10df46595
