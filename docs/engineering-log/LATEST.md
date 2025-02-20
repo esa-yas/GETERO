@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24541
-- when: 2025-02-20T08:10:28Z
+- commit_index: 24542
+- when: 2025-02-20T08:23:19Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 58fde22cf4e57248fabec63ee3e7ef373fae0c8a7e41043ee7820274241a116f
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 0e9a82b382ac5e4f2b9ece08310a188080fffb59bea5318ff06c7624281f7fc5
