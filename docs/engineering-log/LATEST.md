@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24546
-- when: 2025-02-20T10:02:07Z
+- commit_index: 24547
+- when: 2025-02-20T10:46:47Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
-- checksum: ba064ea26f111f097380f9c1a8c2d2a46f90a6d8abaa94238e30fd4f9cad75c2
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: d9177ee036d9cb311bd16e260648dc3adeefd1a94cb3002ae0a65530a38afa6a
