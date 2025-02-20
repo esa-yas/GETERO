@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24545
-- when: 2025-02-20T09:08:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24546
+- when: 2025-02-20T10:02:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests after incident review
-- checksum: a435ba308e406395e3c8720ad330f60233197c4587d9015dbbb5174163c68a6a
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
+- checksum: ba064ea26f111f097380f9c1a8c2d2a46f90a6d8abaa94238e30fd4f9cad75c2
