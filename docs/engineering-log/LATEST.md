@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24550
-- when: 2025-02-20T12:42:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24551
+- when: 2025-02-20T13:48:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 5d795cc79d6395fe30cead4bc194c0a33ecff086f60c1e1e783ff061d2cc409a
+- message: Document Kubernetes capacity planning for multi-tenant path
+- checksum: 61afa15063a348907945e2599884302ed04b65c6547329d3bc88991cc2f741aa
