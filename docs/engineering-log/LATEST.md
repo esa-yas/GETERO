@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24599
-- when: 2025-02-21T18:42:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24600
+- when: 2025-02-21T19:14:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI-generated executive report endpoint across packages
-- checksum: af4026865e0536f5a3dfe327756a05d3d58a7c1f6b4841725920b9c1cb12a956
+- message: Add LangGraph assistant state machine with better error codes
+- checksum: a942940c1e496e9fce494046129d5fbb25735c8342ee079db37132d35288ed7d
