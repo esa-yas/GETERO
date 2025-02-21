@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24594
-- when: 2025-02-21T16:49:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24595
+- when: 2025-02-21T16:56:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: 924c03eefdb4bbe70a6b90023d5d294a50180cdb94dcd15d74d10dffcbfff404
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim for multi-tenant path
+- checksum: e496b62687d8f087ced44a77cb8667871f829954c24f746185edb0f9f4d1a636
