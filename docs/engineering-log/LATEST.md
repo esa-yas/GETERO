@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24587
-- when: 2025-02-21T12:58:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24588
+- when: 2025-02-21T13:02:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image behind feature flag
-- checksum: 1c4aeed224e8369782b012ee12c3172e5537accae6700a24f8c73a3e19188a43
+- kind: test
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: 14f15e64a9d43a2b8f5f523dc28475bc46e6075a240eb9ad6b09ab1a022dc9ef
