@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24582
-- when: 2025-02-21T10:51:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24583
+- when: 2025-02-21T11:20:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model
-- checksum: ff5f1d1ff868b0e318d76c81933cc05c51c5765976c50145fd8e5392bffe0e6b
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping in API gateway
+- checksum: 8323562fd9fbcef19ac234dc0a0acd5a6e0ae499a7bc42abc804503a61cc890e
