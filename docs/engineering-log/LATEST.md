@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24607
-- when: 2025-02-21T20:47:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24608
+- when: 2025-02-21T21:20:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim across packages
-- checksum: 78ad289be8728e005731ec3ff41e6ece9c33988309f54cda4cc22deec9d181ae
+- kind: docs
+- message: Add runbook for RAG reindex operations in API gateway
+- checksum: 9391d1d571824c4b7b85766b2ba18d2601608362659e27ea98699a456e5525f7
