@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24593 / 37897
+Progress: 24594 / 37897
 
-- `2025-02-20T15:22:24Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons
 - `2025-02-20T15:57:19Z` — **Elena Rossi**: Fix embedding batch size overflow behind feature flag
 - `2025-02-20T16:35:36Z` — **Theo Martin**: security: Add allowlist for outbound AI tool calls
 - `2025-02-20T16:39:57Z` — **Theo Martin**: feat: Add employee analytics retention metrics behind feature flag
@@ -44,3 +43,4 @@ Progress: 24593 / 37897
 - `2025-02-21T14:06:29Z` — **Riley Brooks**: feat: Add revenue analytics aggregation jobs (#7591)
 - `2025-02-21T16:17:39Z` — **Sofia Park**: fix: Fix k8s probe path mismatch for AI service behind feature flag
 - `2025-02-21T16:44:32Z` — **Sofia Park**: feat: Add project analytics burndown endpoints after incident review
+- `2025-02-21T16:49:59Z` — **Sofia Park**: Update ADR for vector database choice
