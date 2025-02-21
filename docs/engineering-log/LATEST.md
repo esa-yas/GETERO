@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24606
-- when: 2025-02-21T20:44:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24607
+- when: 2025-02-21T20:47:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: 86245a6db9db9a6808d289f02d2a28e89f4e0ace7221c78e32e5c88a3e1b17cf
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: 78ad289be8728e005731ec3ff41e6ece9c33988309f54cda4cc22deec9d181ae

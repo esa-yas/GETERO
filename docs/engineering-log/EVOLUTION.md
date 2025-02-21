@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24606 / 37897
+Progress: 24607 / 37897
 
-- `2025-02-20T20:35:26Z` — **Noah Okonkwo**: feat: Add read-replica routing guidance in docs (#7567)
 - `2025-02-21T01:21:41Z` — **Noah Okonkwo**: Fix workflow run stuck in running state
 - `2025-02-21T02:52:16Z` — **Noah Okonkwo**: feat: Add learning analytics completion funnels
 - `2025-02-21T02:57:12Z` — **Noah Okonkwo**: feat: Add vector store abstraction for knowledge docs
@@ -44,3 +43,4 @@ Progress: 24606 / 37897
 - `2025-02-21T19:59:32Z` — **Ava Chen**: Add LangGraph assistant state machine behind feature flag
 - `2025-02-21T20:24:50Z` — **Amira Hassan**: Optimize vector similarity search filters by org in API gateway
 - `2025-02-21T20:44:10Z` — **Theo Martin**: Harden service-to-service mTLS documentation
+- `2025-02-21T20:47:58Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim across packages
