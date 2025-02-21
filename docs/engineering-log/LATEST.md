@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24570
-- when: 2025-02-21T02:57:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24571
+- when: 2025-02-21T03:31:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs
-- checksum: 843494ee124086c7ec5aa04ab47a3a61db2edc00d528467eb735a1d41651584a
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 3f5ae3ade26a40ff9ea8d3055ba0e3336070ac497314203819a436f7af86bb84
