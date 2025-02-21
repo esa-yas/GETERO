@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24578
-- when: 2025-02-21T08:48:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24579
+- when: 2025-02-21T09:06:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: 3a6eeaaee698536b9ce071aa32445bf3dbf53d3f0b053f31305f10dc30a6cfa1
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: 632afda63aab5e671005bda5595952e25441a24f6405f2a71ff1fb16c10a86bd

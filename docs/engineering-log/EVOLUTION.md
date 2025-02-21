@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24578 / 37897
+Progress: 24579 / 37897
 
-- `2025-02-20T05:55:44Z` — **Diego Alvarez**: Add chroma vector service to compose stack
 - `2025-02-20T06:41:41Z` — **Riley Brooks**: test: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-02-20T08:10:28Z` — **Leo Petrov**: fix: Fix Grafana dashboard JSON invalid panel
 - `2025-02-20T08:23:19Z` — **Leo Petrov**: perf: Cache embedding results for duplicate chunks
@@ -44,3 +43,4 @@ Progress: 24578 / 37897
 - `2025-02-21T07:56:09Z` — **Noah Okonkwo**: docs: Update ADR for vector database choice
 - `2025-02-21T08:01:12Z` — **Jonah Blake**: fix: Fix k8s probe path mismatch for AI service (#7577)
 - `2025-02-21T08:48:59Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI
+- `2025-02-21T09:06:59Z` — **Leo Petrov**: chore: Align compose healthchecks across services
