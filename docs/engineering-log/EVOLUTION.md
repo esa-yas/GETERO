@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24591 / 37897
+Progress: 24592 / 37897
 
-- `2025-02-20T13:59:58Z` — **Diego Alvarez**: feat: Add company knowledge assistant chat API
 - `2025-02-20T15:21:18Z` — **Grace Osei**: security: Harden service-to-service mTLS documentation after incident review
 - `2025-02-20T15:22:24Z` — **Hannah Lind**: feat: Add AI tutoring agent for LMS lessons
 - `2025-02-20T15:57:19Z` — **Elena Rossi**: Fix embedding batch size overflow behind feature flag
@@ -44,3 +43,4 @@ Progress: 24591 / 37897
 - `2025-02-21T13:53:24Z` — **Amira Hassan**: feat: Add RAG document ingest pipeline
 - `2025-02-21T13:59:19Z` — **Riley Brooks**: feat: Add company knowledge assistant chat API (#7590)
 - `2025-02-21T14:06:29Z` — **Riley Brooks**: feat: Add revenue analytics aggregation jobs (#7591)
+- `2025-02-21T16:17:39Z` — **Sofia Park**: fix: Fix k8s probe path mismatch for AI service behind feature flag

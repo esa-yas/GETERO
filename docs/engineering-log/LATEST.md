@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24591
-- when: 2025-02-21T14:06:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24592
+- when: 2025-02-21T16:17:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs (#7591)
-- checksum: 5167aac7a0526ed0be2d12af7f61b726e721f2cd5d68e5acda034c0fd428f7af
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service behind feature flag
+- checksum: 0246ae71b4895daa4f70609039e5585a1d3f6415c7b039afdaf2d91749b749fa
