@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24576
-- when: 2025-02-21T07:56:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24577
+- when: 2025-02-21T08:01:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: 9a795215f7ee52abb6745999776faad0ce96eb7c82f77c7a1b18b96ce3897e70
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service (#7577)
+- checksum: 17d2da2cf9d79b3ef7c1c14bd7a2e7475c76f1cf903b5671d4b1039af9226b54
