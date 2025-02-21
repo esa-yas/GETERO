@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24572
-- when: 2025-02-21T04:56:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24573
+- when: 2025-02-21T05:00:04Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice across packages
-- checksum: 6110d6a2a2d10a408c6522e8262ce46e9e1549bd2cf93e02ab1302426643d764
+- kind: security
+- message: Redact PII from AI prompt logging with better error codes
+- checksum: 005e1392634f92866b95aa9e9577830d898aab7075e23b2165bb0f9d03dab947
