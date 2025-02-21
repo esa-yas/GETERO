@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24580
-- when: 2025-02-21T10:09:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24581
+- when: 2025-02-21T10:26:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema
-- checksum: a3a4469018d3f82aeb5d440467718d2ce218186eeddd06cb70ace47d397f2cee
+- kind: refactor
+- message: Simplify vector metadata schema mapping behind feature flag
+- checksum: 9ed5226e6a5a1f62e6558c3f75190f02a8b0fad1ddeb3f3d308af4b7b3be6676
