@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24586
-- when: 2025-02-21T12:41:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24587
+- when: 2025-02-21T12:58:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation behind feature flag
-- checksum: 53e1983a4d0fbcd75cd4745c3fa435021d987ca434460f93bafdc06594cf540b
+- kind: chore
+- message: chore: Update CI to build AI docker image behind feature flag
+- checksum: 1c4aeed224e8369782b012ee12c3172e5537accae6700a24f8c73a3e19188a43
