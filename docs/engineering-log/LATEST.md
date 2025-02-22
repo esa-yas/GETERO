@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24611
-- when: 2025-02-22T10:12:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24612
+- when: 2025-02-22T11:55:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Document AI microservice threat model (#7611)
-- checksum: 2083278881e89579ecebef633999af3c3f03227125964db9836e2507bb5c09d9
+- message: docs: Document AI microservice threat model
+- checksum: 8ed344930c9caa725ba78c2339473a24c12057b495d1f9e0201ed493585a1e01
