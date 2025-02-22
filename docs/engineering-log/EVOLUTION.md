@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24615 / 37897
+Progress: 24616 / 37897
 
-- `2025-02-21T07:56:09Z` — **Noah Okonkwo**: docs: Update ADR for vector database choice
 - `2025-02-21T08:01:12Z` — **Jonah Blake**: fix: Fix k8s probe path mismatch for AI service (#7577)
 - `2025-02-21T08:48:59Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI
 - `2025-02-21T09:06:59Z` — **Leo Petrov**: chore: Align compose healthchecks across services
@@ -44,3 +43,4 @@ Progress: 24615 / 37897
 - `2025-02-22T13:39:20Z` — **Jonah Blake**: Extract AI client gateway from API modules
 - `2025-02-22T14:55:16Z` — **Priya Nair**: Add company knowledge assistant chat API
 - `2025-02-22T18:10:35Z` — **Marcus Webb**: fix: Fix Redis cache stampede on KPI endpoints across packages
+- `2025-02-22T22:07:28Z` — **Marcus Webb**: Harden service-to-service mTLS documentation behind feature flag
