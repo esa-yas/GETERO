@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24616
-- when: 2025-02-22T22:07:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24617
+- when: 2025-02-22T23:47:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation behind feature flag
-- checksum: ceb8f4a982c819acb750c26e8dbeb8176ecf62c4042b0f054f12a0ee5cf0de8f
+- kind: feat
+- message: Add employee analytics retention metrics behind feature flag
+- checksum: d9c2dcdc8275de3b844cda66bbadee87754f28ae35749b045d3a3ab7f373a269
