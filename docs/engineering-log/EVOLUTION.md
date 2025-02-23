@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24620 / 37897
+Progress: 24621 / 37897
 
-- `2025-02-21T10:26:06Z` — **Priya Nair**: Simplify vector metadata schema mapping behind feature flag
 - `2025-02-21T10:51:18Z` — **Jonah Blake**: feat: Add automated workflow definition model
 - `2025-02-21T11:20:32Z` — **Leo Petrov**: refactor: Simplify vector metadata schema mapping in API gateway
 - `2025-02-21T11:37:23Z` — **Riley Brooks**: Enforce SSO session policy scaffolding
@@ -44,3 +43,4 @@ Progress: 24620 / 37897
 - `2025-02-23T00:33:47Z` — **Leo Petrov**: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-02-23T04:06:17Z` — **Hannah Lind**: refactor: Modularize LangChain tool registrations with better error codes
 - `2025-02-23T04:49:57Z` — **Jonah Blake**: Split analytics compute from presentation APIs
+- `2025-02-23T07:42:30Z` — **Riley Brooks**: Modularize LangChain tool registrations (#7621)
