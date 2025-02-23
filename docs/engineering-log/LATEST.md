@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24625
-- when: 2025-02-23T13:55:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24626
+- when: 2025-02-23T18:49:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: Add employee analytics retention metrics (#7625)
-- checksum: b82e72416d7b055a9e037ed910aea0608f8a1f4f60da6d0fd3db8decdaa795e1
+- message: feat: Add AI tutoring agent for LMS lessons for multi-tenant path
+- checksum: c469d0b2edef33eb177b8a9450756a5136cb98b9bc3af01a49b9278a8499aeae
