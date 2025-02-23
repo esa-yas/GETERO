@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24622
-- when: 2025-02-23T08:56:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24623
+- when: 2025-02-23T09:01:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release behind feature flag
-- checksum: d959f029aa4242ba0775e4e7cc7260f5554011640b7fb4d604d490ad3898c018
+- kind: refactor
+- message: Extract AI client gateway from API modules for multi-tenant path
+- checksum: f419c0722eaf5041f9f9a9783113b1bedfd10d5c65d4fd79bc6e5bec934f5c89
