@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24659
-- when: 2025-02-24T19:44:30Z
+- commit_index: 24660
+- when: 2025-02-24T19:58:51Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 4f9449b602e3e7d475feb5fff4d858372f20b3cc66d6790c2aeb797e821ba426
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#7660)
+- checksum: b947d9201ec73e4bc2e74d627b5e4eeb618e874a6ea0f9771c6e8a6a577db1ba
