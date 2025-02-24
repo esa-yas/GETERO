@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24650 / 37897
+Progress: 24651 / 37897
 
-- `2025-02-22T10:12:22Z` — **Kai Nakamura**: docs: Document AI microservice threat model (#7611)
 - `2025-02-22T11:55:18Z` — **Jonah Blake**: docs: Document AI microservice threat model
 - `2025-02-22T13:39:20Z` — **Jonah Blake**: Extract AI client gateway from API modules
 - `2025-02-22T14:55:16Z` — **Priya Nair**: Add company knowledge assistant chat API
@@ -44,3 +43,4 @@ Progress: 24650 / 37897
 - `2025-02-24T14:54:40Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim
 - `2025-02-24T16:15:06Z` — **Diego Alvarez**: Update ADR for vector database choice with better error codes
 - `2025-02-24T16:21:47Z` — **Jonah Blake**: Fix k8s probe path mismatch for AI service across packages
+- `2025-02-24T17:08:59Z` — **Jonah Blake**: Add vector store abstraction for knowledge docs
