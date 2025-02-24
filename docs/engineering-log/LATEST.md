@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24630
-- when: 2025-02-24T05:49:24Z
+- commit_index: 24631
+- when: 2025-02-24T06:33:56Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: 57bf52c5cd4198404fa1764641afd234857e38906230f190b81041360a5a5b8b
+- kind: chore
+- message: Align compose healthchecks across services across packages
+- checksum: 9e85306ba84aa4d715ba88c1a56d0dbd6dedd1b2c041fcd6279287ff12c71a15
