@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24629
-- when: 2025-02-24T05:39:47Z
+- commit_index: 24630
+- when: 2025-02-24T05:49:24Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging for multi-tenant path
-- checksum: 72580276b12d061d83894e8942ba0e8e5fc896e633ee99f1d996917fe5a10872
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: 57bf52c5cd4198404fa1764641afd234857e38906230f190b81041360a5a5b8b
