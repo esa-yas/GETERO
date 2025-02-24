@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24631
-- when: 2025-02-24T06:33:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24632
+- when: 2025-02-24T08:22:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services across packages
-- checksum: 9e85306ba84aa4d715ba88c1a56d0dbd6dedd1b2c041fcd6279287ff12c71a15
+- kind: feat
+- message: Add AI-generated executive report endpoint behind feature flag
+- checksum: c894f0e44f28b5d45abd1ab77b00fbbc019a97dedde1943e63a82446242dc0f2
