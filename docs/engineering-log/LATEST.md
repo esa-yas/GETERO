@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24661
-- when: 2025-02-24T20:11:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24662
+- when: 2025-02-24T20:46:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services in API gateway
-- checksum: 2fb9050270bdcaa16c553f1046187b96674b20d7a8672c7ef40555cc9aeb643b
+- kind: security
+- message: security: Harden service-to-service mTLS documentation with better error codes
+- checksum: ea139fe042bc02c8672ae38d257559f26a81a631343a26ba428a513df7db31e9
