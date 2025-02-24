@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24663
-- when: 2025-02-24T20:57:28Z
+- commit_index: 24664
+- when: 2025-02-24T23:14:31Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: 367e86ffc8560f516e398c167b6bdf575178e7545ea68a1ccd875efe173b7bf1
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies (#7664)
+- checksum: 379eeefff5fde4c2bca6f1984d1e458321dfd99f77df45c574b6459b52c72c70
