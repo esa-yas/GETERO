@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24653 / 37897
+Progress: 24654 / 37897
 
-- `2025-02-22T14:55:16Z` — **Priya Nair**: Add company knowledge assistant chat API
 - `2025-02-22T18:10:35Z` — **Marcus Webb**: fix: Fix Redis cache stampede on KPI endpoints across packages
 - `2025-02-22T22:07:28Z` — **Marcus Webb**: Harden service-to-service mTLS documentation behind feature flag
 - `2025-02-22T23:47:25Z` — **Leo Petrov**: Add employee analytics retention metrics behind feature flag
@@ -44,3 +43,4 @@ Progress: 24653 / 37897
 - `2025-02-24T17:08:59Z` — **Jonah Blake**: Add vector store abstraction for knowledge docs
 - `2025-02-24T17:33:04Z` — **Priya Nair**: Update CI to build AI docker image
 - `2025-02-24T17:52:16Z` — **Noah Okonkwo**: fix: Fix k8s probe path mismatch for AI service
+- `2025-02-24T18:03:22Z` — **Riley Brooks**: Split analytics compute from presentation APIs in API gateway

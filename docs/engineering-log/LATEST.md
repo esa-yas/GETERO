@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24653
-- when: 2025-02-24T17:52:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24654
+- when: 2025-02-24T18:03:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: 50a3c513dd19b4a17468ada5301ab3255d2734d3b9836d9ebe9716e52fae1d31
+- kind: refactor
+- message: Split analytics compute from presentation APIs in API gateway
+- checksum: 4b367ddac2dafd3c62171c965984b93a232a843c5de07a4435ae54fdf88394b8
