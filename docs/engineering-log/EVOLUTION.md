@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24644 / 37897
+Progress: 24645 / 37897
 
-- `2025-02-21T20:24:50Z` — **Amira Hassan**: Optimize vector similarity search filters by org in API gateway
 - `2025-02-21T20:44:10Z` — **Theo Martin**: Harden service-to-service mTLS documentation
 - `2025-02-21T20:47:58Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-02-21T21:20:37Z` — **Grace Osei**: Add runbook for RAG reindex operations in API gateway
@@ -44,3 +43,4 @@ Progress: 24644 / 37897
 - `2025-02-24T12:04:29Z` — **Sofia Park**: Add chroma vector service to compose stack after incident review
 - `2025-02-24T12:43:48Z` — **Elena Rossi**: test: Add workflow runner failure-path tests (#7643)
 - `2025-02-24T13:18:18Z` — **Elena Rossi**: feat: Add company knowledge assistant chat API after incident review
+- `2025-02-24T14:00:50Z` — **Priya Nair**: feat: Introduce AI microservice FastAPI scaffold
