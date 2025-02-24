@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24636
-- when: 2025-02-24T09:45:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24637
+- when: 2025-02-24T09:58:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine behind feature flag
-- checksum: 2ec01af8a772505f012c090cc9350d3daf6ad321c9e054005849cdf252b16d53
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs after incident review
+- checksum: 119e6fceddf6bda80e6236eba8b5b6309f45fe9fd57335eefab2a3414d0f9d1c

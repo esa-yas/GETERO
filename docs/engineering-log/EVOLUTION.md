@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24636 / 37897
+Progress: 24637 / 37897
 
-- `2025-02-21T17:25:41Z` — **Noah Okonkwo**: Document AI microservice threat model for multi-tenant path
 - `2025-02-21T18:06:47Z` — **Riley Brooks**: test: Add workflow runner failure-path tests across packages
 - `2025-02-21T18:42:28Z` — **Hannah Lind**: Add AI-generated executive report endpoint across packages
 - `2025-02-21T19:14:37Z` — **Kai Nakamura**: Add LangGraph assistant state machine with better error codes
@@ -44,3 +43,4 @@ Progress: 24636 / 37897
 - `2025-02-24T09:15:44Z` — **Theo Martin**: docs: Document AI microservice threat model
 - `2025-02-24T09:44:25Z` — **Sofia Park**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-02-24T09:45:02Z` — **Elena Rossi**: feat: Add LangGraph assistant state machine behind feature flag
+- `2025-02-24T09:58:21Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs after incident review
