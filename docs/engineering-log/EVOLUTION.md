@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24643 / 37897
+Progress: 24644 / 37897
 
-- `2025-02-21T19:59:32Z` — **Ava Chen**: Add LangGraph assistant state machine behind feature flag
 - `2025-02-21T20:24:50Z` — **Amira Hassan**: Optimize vector similarity search filters by org in API gateway
 - `2025-02-21T20:44:10Z` — **Theo Martin**: Harden service-to-service mTLS documentation
 - `2025-02-21T20:47:58Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim across packages
@@ -44,3 +43,4 @@ Progress: 24643 / 37897
 - `2025-02-24T11:47:05Z` — **Leo Petrov**: Add AI health and rag unit tests for multi-tenant path
 - `2025-02-24T12:04:29Z` — **Sofia Park**: Add chroma vector service to compose stack after incident review
 - `2025-02-24T12:43:48Z` — **Elena Rossi**: test: Add workflow runner failure-path tests (#7643)
+- `2025-02-24T13:18:18Z` — **Elena Rossi**: feat: Add company knowledge assistant chat API after incident review
