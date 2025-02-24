@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24634 / 37897
+Progress: 24635 / 37897
 
-- `2025-02-21T16:56:19Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2025-02-21T17:02:24Z` — **Grace Osei**: fix: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-02-21T17:25:41Z` — **Noah Okonkwo**: Document AI microservice threat model for multi-tenant path
 - `2025-02-21T18:06:47Z` — **Riley Brooks**: test: Add workflow runner failure-path tests across packages
@@ -44,3 +43,4 @@ Progress: 24634 / 37897
 - `2025-02-24T08:22:10Z` — **Theo Martin**: Add AI-generated executive report endpoint behind feature flag
 - `2025-02-24T08:49:03Z` — **Ava Chen**: Add vector store abstraction for knowledge docs
 - `2025-02-24T09:15:44Z` — **Theo Martin**: docs: Document AI microservice threat model
+- `2025-02-24T09:44:25Z` — **Sofia Park**: chore: Pin Python dependency hashes in lockfile notes
