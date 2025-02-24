@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24648
-- when: 2025-02-24T14:54:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24649
+- when: 2025-02-24T16:15:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 17f90c47598fac14bbb3af937ade9b270d1634de0f93904970b34c8cceee8028
+- kind: docs
+- message: Update ADR for vector database choice with better error codes
+- checksum: bcebe4976aed07bef24dd626fdf5e0474b52f0912363038ac96af88d55122018

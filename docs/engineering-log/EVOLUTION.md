@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24648 / 37897
+Progress: 24649 / 37897
 
-- `2025-02-21T22:10:12Z` — **Priya Nair**: Add AI tutoring agent for LMS lessons across packages
 - `2025-02-22T05:55:25Z` — **Riley Brooks**: Add chroma vector service to compose stack across packages
 - `2025-02-22T10:12:22Z` — **Kai Nakamura**: docs: Document AI microservice threat model (#7611)
 - `2025-02-22T11:55:18Z` — **Jonah Blake**: docs: Document AI microservice threat model
@@ -44,3 +43,4 @@ Progress: 24648 / 37897
 - `2025-02-24T14:30:46Z` — **Riley Brooks**: Extract AI client gateway from API modules
 - `2025-02-24T14:31:38Z` — **Hannah Lind**: Add automated workflow definition model for multi-tenant path
 - `2025-02-24T14:54:40Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim
+- `2025-02-24T16:15:06Z` — **Diego Alvarez**: Update ADR for vector database choice with better error codes
