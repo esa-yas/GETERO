@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24658
-- when: 2025-02-24T19:43:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24659
+- when: 2025-02-24T19:44:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback across packages
-- checksum: e93baf0679b78a11474b65ea96cdd46c63d5dec36f41b3b1afb7669813f2d21e
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: 4f9449b602e3e7d475feb5fff4d858372f20b3cc66d6790c2aeb797e821ba426
