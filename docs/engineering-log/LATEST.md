@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24683
-- when: 2025-02-25T13:47:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24684
+- when: 2025-02-25T14:27:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: ba60c5dae0571d8940f857653ba2ab66472bd835b68a1ecd2532ed078ab0a763
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: 3a80e3abf1c5d11b8ad9e3f1c49749b32f9d2953edb9b62c120595eb6d4943af
