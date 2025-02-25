@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24680
-- when: 2025-02-25T11:49:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24681
+- when: 2025-02-25T13:22:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: a52cbad8383fdcb60908bc4a6b7128334f766d45ad6102079ec0902948a3379d
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: 06cc702a6900ecee11f19b238268f409df3e7a879aae88efd8422853ba18f860
