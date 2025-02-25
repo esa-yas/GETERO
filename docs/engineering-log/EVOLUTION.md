@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24687 / 37897
+Progress: 24688 / 37897
 
-- `2025-02-24T14:54:40Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim
 - `2025-02-24T16:15:06Z` — **Diego Alvarez**: Update ADR for vector database choice with better error codes
 - `2025-02-24T16:21:47Z` — **Jonah Blake**: Fix k8s probe path mismatch for AI service across packages
 - `2025-02-24T17:08:59Z` — **Jonah Blake**: Add vector store abstraction for knowledge docs
@@ -44,3 +43,4 @@ Progress: 24687 / 37897
 - `2025-02-25T15:21:57Z` — **Leo Petrov**: Optimize vector similarity search filters by org
 - `2025-02-25T15:38:00Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations after incident review
 - `2025-02-25T15:42:02Z` — **Leo Petrov**: Add automated workflow definition model behind feature flag
+- `2025-02-25T16:10:47Z` — **Leo Petrov**: feat: Add distributed tracing hooks after incident review
