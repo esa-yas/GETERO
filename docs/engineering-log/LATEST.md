@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24697
-- when: 2025-02-25T19:20:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24698
+- when: 2025-02-25T19:26:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
-- checksum: d89e5f34c93634a33ed68f3d56b325643aae7c067e6047b35b8b060b9431c835
+- kind: docs
+- message: Document AI microservice threat model
+- checksum: 5717692f77459d0e8b3715cceb76a6ea6b72b66f7343b7eb694ce6580075a56a
