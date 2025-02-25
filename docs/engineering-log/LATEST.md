@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24664
-- when: 2025-02-24T23:14:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24665
+- when: 2025-02-25T00:43:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#7664)
-- checksum: 379eeefff5fde4c2bca6f1984d1e458321dfd99f77df45c574b6459b52c72c70
+- kind: feat
+- message: feat: Add distributed tracing hooks
+- checksum: f41f56b2c0ef20dcc57a1a62ea3c3b0cfe9690b715467b37f9457c151f62aade
