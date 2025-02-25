@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24693
-- when: 2025-02-25T18:29:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24694
+- when: 2025-02-25T18:43:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: 5fcb7d42f7db456795fbac2754424d5a0efd08c6a13592443c3c64aaedb7c79c
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: eaf0c005d1110596276fba1986b43662d779551159debf0c3f36a0c91b81a1ee
