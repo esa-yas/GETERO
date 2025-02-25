@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24688
-- when: 2025-02-25T16:10:47Z
+- commit_index: 24689
+- when: 2025-02-25T16:57:59Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks after incident review
-- checksum: 746cbf403a094146a93d92a95fa0d84c68109638abd88fe3e7a2186227a64cda
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: f8f252b36ec839e42748dc15758917b799bacb81f4bc9f29131d83f1d66fda25
