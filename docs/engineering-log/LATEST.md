@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24684
-- when: 2025-02-25T14:27:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24685
+- when: 2025-02-25T15:21:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes after incident review
-- checksum: 3a80e3abf1c5d11b8ad9e3f1c49749b32f9d2953edb9b62c120595eb6d4943af
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: f69984a1575fe7db2316aa37a87fe798d8848c2df178be4c9a517d0229f4e94c
