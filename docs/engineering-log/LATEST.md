@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24696
-- when: 2025-02-25T19:02:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24697
+- when: 2025-02-25T19:20:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: 66be75beb8a3e9a30a1ee39606d7a515a6882b704c4a44d75c7e3aea976cd58e
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: d89e5f34c93634a33ed68f3d56b325643aae7c067e6047b35b8b060b9431c835
