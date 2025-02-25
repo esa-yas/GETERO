@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24685 / 37897
+Progress: 24686 / 37897
 
-- `2025-02-24T14:30:46Z` — **Riley Brooks**: Extract AI client gateway from API modules
 - `2025-02-24T14:31:38Z` — **Hannah Lind**: Add automated workflow definition model for multi-tenant path
 - `2025-02-24T14:54:40Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim
 - `2025-02-24T16:15:06Z` — **Diego Alvarez**: Update ADR for vector database choice with better error codes
@@ -44,3 +43,4 @@ Progress: 24685 / 37897
 - `2025-02-25T13:47:43Z` — **Kai Nakamura**: security: Add allowlist for outbound AI tool calls
 - `2025-02-25T14:27:17Z` — **Riley Brooks**: chore: Pin Python dependency hashes in lockfile notes after incident review
 - `2025-02-25T15:21:57Z` — **Leo Petrov**: Optimize vector similarity search filters by org
+- `2025-02-25T15:38:00Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations after incident review

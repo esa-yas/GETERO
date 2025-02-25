@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24685
-- when: 2025-02-25T15:21:57Z
+- commit_index: 24686
+- when: 2025-02-25T15:38:00Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org
-- checksum: f69984a1575fe7db2316aa37a87fe798d8848c2df178be4c9a517d0229f4e94c
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations after incident review
+- checksum: 94b0b6c33633c68808162d5e95d4ee567a4690cd448e85a9da469790bf0094da
