@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24714
-- when: 2025-02-26T13:38:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24715
+- when: 2025-02-26T14:18:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services in API gateway
-- checksum: 532eb3e544e3ca29531f6da35260f30ca5db8b11c5374d2a9a08f0a3fc6c4b49
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: fa04885cba089d5e2246f74d269c7f6f77f488ea035f8acb3ca6ed8a6af3e305
