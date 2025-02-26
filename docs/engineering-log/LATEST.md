@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24708
-- when: 2025-02-26T07:59:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24709
+- when: 2025-02-26T08:28:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation in API gateway
-- checksum: 5dc9275257a617e285be159f73fadc649cdf4ae7b45b2bd2fb47d7c4ee7093a9
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 3c7d95cb559c3d52d9a3b50d04d079376f86eff46c59f60ba136fb7cedc23c4e
