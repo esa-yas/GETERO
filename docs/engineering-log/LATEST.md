@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24722
-- when: 2025-02-26T19:19:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24723
+- when: 2025-02-26T20:08:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: feat
-- message: Add vector store abstraction for knowledge docs for multi-tenant path
-- checksum: 8a89db3ea0e6ec43687cb33e842fa128931f998a7df86d3758798823cbcc6246
+- message: Add chroma vector service to compose stack
+- checksum: 00a2f7c69f61d1ff77e93ebf5a4a35a4cf1504062346141c8613c8dc6432eece

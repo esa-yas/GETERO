@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24722 / 37897
+Progress: 24723 / 37897
 
-- `2025-02-25T13:47:43Z` — **Kai Nakamura**: security: Add allowlist for outbound AI tool calls
 - `2025-02-25T14:27:17Z` — **Riley Brooks**: chore: Pin Python dependency hashes in lockfile notes after incident review
 - `2025-02-25T15:21:57Z` — **Leo Petrov**: Optimize vector similarity search filters by org
 - `2025-02-25T15:38:00Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations after incident review
@@ -44,3 +43,4 @@ Progress: 24722 / 37897
 - `2025-02-26T19:05:43Z` — **Theo Martin**: Add AI health and rag unit tests
 - `2025-02-26T19:11:00Z` — **Amira Hassan**: Add analytics dashboards and widgets schema in API gateway
 - `2025-02-26T19:19:30Z` — **Marcus Webb**: Add vector store abstraction for knowledge docs for multi-tenant path
+- `2025-02-26T20:08:39Z` — **Theo Martin**: Add chroma vector service to compose stack
