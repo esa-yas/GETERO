@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24723
-- when: 2025-02-26T20:08:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24724
+- when: 2025-02-26T20:58:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack
-- checksum: 00a2f7c69f61d1ff77e93ebf5a4a35a4cf1504062346141c8613c8dc6432eece
+- kind: perf
+- message: Parallelize analytics snapshot workers
+- checksum: fc5f32191147781404ecc35553dbe598cb9a5b7e4573a8f389312b895d018a1e
