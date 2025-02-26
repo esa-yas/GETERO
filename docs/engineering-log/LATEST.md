@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24707
-- when: 2025-02-26T07:09:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24708
+- when: 2025-02-26T07:59:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: bc876ef7722376621442f066fe49e4185c403edaed3bf645903806f830d28269
+- kind: security
+- message: security: Harden service-to-service mTLS documentation in API gateway
+- checksum: 5dc9275257a617e285be159f73fadc649cdf4ae7b45b2bd2fb47d7c4ee7093a9
