@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24713
-- when: 2025-02-26T12:56:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24714
+- when: 2025-02-26T13:38:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: c0e559832882cc0661ef0c6b0353efd0d8cda04855db4e3e5f43bfe3f0057573
+- kind: chore
+- message: Align compose healthchecks across services in API gateway
+- checksum: 532eb3e544e3ca29531f6da35260f30ca5db8b11c5374d2a9a08f0a3fc6c4b49
