@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24728
-- when: 2025-02-27T03:50:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24729
+- when: 2025-02-27T05:27:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog behind feature flag
-- checksum: 3b811daf6cad22b8582ae0fd56298ca205c514f989daa58adbef27dfb833754f
+- kind: test
+- message: test: Add analytics aggregation integration tests after incident review
+- checksum: eb84b481a52a54f8d54493e36841da5a4a581fb381727cf3d4f809ae51d4ad02
