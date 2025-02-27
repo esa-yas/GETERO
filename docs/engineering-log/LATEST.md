@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24750
-- when: 2025-02-27T17:19:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24751
+- when: 2025-02-27T17:19:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: e7befc7b79a131e3d23da39b0120c195c7e1b1c4a319c64dfa00f286aab55cc1
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints (#7751)
+- checksum: 56083bbb892ec099612cb1e4bdad4cbffae9508f864971f78c39f9e98e080e76
