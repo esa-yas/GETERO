@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24737
-- when: 2025-02-27T10:31:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24738
+- when: 2025-02-27T10:34:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: 2556be2752c789b6a5ca0557d9f00bb9b37539c8d1c090fee11cb7af45f03753
+- kind: feat
+- message: feat: Add distributed tracing hooks for multi-tenant path
+- checksum: 29e9f8b7806635475054e78ee793f3120976419ac87a19ba46547009bb669998
