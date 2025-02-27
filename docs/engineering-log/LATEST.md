@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24751
-- when: 2025-02-27T17:19:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24752
+- when: 2025-02-27T17:41:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints (#7751)
-- checksum: 56083bbb892ec099612cb1e4bdad4cbffae9508f864971f78c39f9e98e080e76
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim in API gateway
+- checksum: 7c9a09c27bc08071978731498ff729e14f09387f2d4a85bdd2d1f080810b343e
