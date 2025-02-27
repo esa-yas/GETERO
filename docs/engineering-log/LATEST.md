@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24746
-- when: 2025-02-27T13:38:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24747
+- when: 2025-02-27T14:08:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints (#7746)
-- checksum: 19beae5bcea0dbca61054aba62037e1b0f9b38d6c9e7eb708354f34472cd963a
+- kind: chore
+- message: chore: Align compose healthchecks across services behind feature flag
+- checksum: ae52fffa9ce4ef2baef0791bfe84fcf14982e63772401ef17da8b2fbd32e06cb
