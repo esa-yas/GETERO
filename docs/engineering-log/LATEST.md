@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24736
-- when: 2025-02-27T09:59:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24737
+- when: 2025-02-27T10:31:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: eee66fb1c67206bca847c08ae8e7280a68e1dced196250c7cc55dd5dbb9b1cd2
+- kind: fix
+- message: Fix embedding batch size overflow in API gateway
+- checksum: 2556be2752c789b6a5ca0557d9f00bb9b37539c8d1c090fee11cb7af45f03753
