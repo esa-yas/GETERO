@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24754
-- when: 2025-02-27T18:51:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24755
+- when: 2025-02-27T20:34:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition in API gateway
-- checksum: aa22d19fa391cd0aa10686f0983504d64ceb75ba55d76bf254eb3ca1285c6ec9
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: 8454ca3d2c6a7c371a459e436e59d65de25084943b1e9c11fcad4b5ac4bd111b
