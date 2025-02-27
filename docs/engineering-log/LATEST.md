@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24748
-- when: 2025-02-27T16:09:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24749
+- when: 2025-02-27T17:03:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI behind feature flag
-- checksum: 5ddad39dcd266574d2275929b4bea0a139f607152e2acbd612666b1b41077ce8
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs behind feature flag
+- checksum: 3e4e4392f097883fc3ef0059456e17dbba0ee5ad5b9d62be0464feb780dd70ee
