@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24770
-- when: 2025-02-28T11:55:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24771
+- when: 2025-02-28T12:07:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks
-- checksum: 781320bd1f6665f8b4b4b73f8e21707c0ef4d90fa719a9f5d1c12e2748f4a620
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: f9e5978e39089ee57436e653f7a687fdf2a4bc6505ee87f3e2d921c2f2a0ad62
