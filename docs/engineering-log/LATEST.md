@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24757
-- when: 2025-02-27T21:22:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24758
+- when: 2025-02-28T00:59:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 247bc27c3d968131f9ad7c8713a19719fecd519191d2e3c7fde0dad4ccc8db3f
+- kind: chore
+- message: Bump Next.js to patched security release for multi-tenant path
+- checksum: fda0227972ad6902ce9a02863ada0d183e638aa2ab14a24266a6d13db314b075
