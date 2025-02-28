@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24758 / 37897
+Progress: 24759 / 37897
 
-- `2025-02-26T16:16:58Z` — **Noah Okonkwo**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-02-26T19:05:43Z` — **Theo Martin**: Add AI health and rag unit tests
 - `2025-02-26T19:11:00Z` — **Amira Hassan**: Add analytics dashboards and widgets schema in API gateway
 - `2025-02-26T19:19:30Z` — **Marcus Webb**: Add vector store abstraction for knowledge docs for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 24758 / 37897
 - `2025-02-27T21:20:26Z` — **Amira Hassan**: chore: Bump Next.js to patched security release in API gateway
 - `2025-02-27T21:22:47Z` — **Amira Hassan**: fix: Fix analytics timezone bucket edges
 - `2025-02-28T00:59:19Z` — **Kai Nakamura**: Bump Next.js to patched security release for multi-tenant path
+- `2025-02-28T02:27:39Z` — **Theo Martin**: Update ADR for vector database choice in API gateway
