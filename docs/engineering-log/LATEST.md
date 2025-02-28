@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24772
-- when: 2025-02-28T13:07:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24773
+- when: 2025-02-28T13:30:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations for multi-tenant path
-- checksum: 7c59efada68e8f7e15beb8280b8046b841c824a96b05cd38890a44be7268eb0b
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 5498e19c992b6471cfaa67d4d91caf8acc19dfb6be8054c993bda55758c1809a
