@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24771
-- when: 2025-02-28T12:07:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24772
+- when: 2025-02-28T13:07:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services
-- checksum: f9e5978e39089ee57436e653f7a687fdf2a4bc6505ee87f3e2d921c2f2a0ad62
+- kind: docs
+- message: Add runbook for RAG reindex operations for multi-tenant path
+- checksum: 7c59efada68e8f7e15beb8280b8046b841c824a96b05cd38890a44be7268eb0b
