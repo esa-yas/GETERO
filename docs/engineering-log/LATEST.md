@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24784
-- when: 2025-02-28T19:54:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24785
+- when: 2025-02-28T20:20:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: ab0df5b4f02ca3110b4162908ef104152cdebcf5bc1558e6da6ba7c223ea3914
+- kind: feat
+- message: Add meeting summary generation workflow with better error codes
+- checksum: f26e2f534f6e3c713e7a66aaf97d5e4f999d6aba8eca84212cdde99675b23b59
