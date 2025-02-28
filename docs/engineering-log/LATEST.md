@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24773
-- when: 2025-02-28T13:30:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24774
+- when: 2025-02-28T13:48:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: 5498e19c992b6471cfaa67d4d91caf8acc19dfb6be8054c993bda55758c1809a
+- kind: feat
+- message: Add learning analytics completion funnels behind feature flag
+- checksum: 60f488d45739267eb940da1af6fea496827ff77beb175b6044724df3601e1369
