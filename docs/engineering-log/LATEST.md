@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24760
-- when: 2025-02-28T05:04:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24761
+- when: 2025-02-28T05:57:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service for multi-tenant path
-- checksum: 9d620953551c147ff9895796279cb930e5c4880513c1f18826740aeb217f015b
+- message: fix: Fix embedding batch size overflow
+- checksum: 95758267d0d62ec07ecd3cfbbb830a023efd2916e83229fd1ae6058fd04804d1
