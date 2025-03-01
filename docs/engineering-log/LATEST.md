@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24787
-- when: 2025-03-01T04:20:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24788
+- when: 2025-03-01T08:35:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: test
-- message: Add load test fixtures for KPI endpoints (#7787)
-- checksum: 54e50870a81e0e570bf609ccebdd01cb2b3a3e58ec6dfcfe2b1db70003fb3e35
+- message: test: Add workflow runner failure-path tests
+- checksum: 5fe13f8f6b57e6d1f679ae4db8f161c65dba3e717464db4536284169be0484fe
