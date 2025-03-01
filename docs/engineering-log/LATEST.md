@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24794
-- when: 2025-03-01T16:24:13Z
+- commit_index: 24795
+- when: 2025-03-01T16:50:12Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging
-- checksum: 165c233c7def2692dcccb8d00df0400dfcb5868d098c5a36741fc74b6d2d1f6e
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: bbc2ad69a7197234bbe0284ef51a3e1506692d41eafb5d6ea23e312d545f17c8
