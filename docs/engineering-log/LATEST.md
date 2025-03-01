@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24790
-- when: 2025-03-01T09:32:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24791
+- when: 2025-03-01T11:17:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema after incident review
-- checksum: d91e6d44f5da5e751593149ad5f206966628e08300f4139170d5fdfaad42b3f0
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 15534e251bfb6c75b434cb969a0b22c5771abcc2c33fb99037a20f0395358bc8
