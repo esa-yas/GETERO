@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24792
-- when: 2025-03-01T11:25:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24793
+- when: 2025-03-01T12:39:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints after incident review
-- checksum: 67d58da95a9aed35da95104b707180e1610a96086fd72b72c7834577f0516489
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests (#7793)
+- checksum: 1ea1eb2455bb53ca47f8ead2e3b9e613171fbbfaf1e0e73874584872a0984e85
