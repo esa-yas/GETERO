@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24800
-- when: 2025-03-02T07:14:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24801
+- when: 2025-03-02T12:08:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: 7697d198f52db4d729f84c5cf58ed4273166e24f9a04374e2794d84d9e764a64
+- kind: test
+- message: Add workflow runner failure-path tests in API gateway
+- checksum: 75c6609efc130a0c354c69f75afae084e0824bcd978b78144af6730ebc0902d8
