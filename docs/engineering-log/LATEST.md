@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24806
-- when: 2025-03-02T18:29:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24807
+- when: 2025-03-02T21:58:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 9e3bb71c08bb8b153f80243e6a0487682751db3b5ba050a7a31479611f156f3a
+- message: Bump Next.js to patched security release with better error codes
+- checksum: 88e84efc6f56ae8417dae4f667776f1bd8b374432a85e5fdc569248a9b7e2515
