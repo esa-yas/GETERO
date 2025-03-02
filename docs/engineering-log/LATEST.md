@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24797
-- when: 2025-03-02T00:27:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24798
+- when: 2025-03-02T01:27:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog behind feature flag
-- checksum: 6daae22103eb2180d7e9e1f95e97b045eee191d7639d92ea26977966e58cd0c1
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping (#7798)
+- checksum: 39f22fc8ce678dd904ae9192e496e7e8569018f326c57d2e3a2c8b7c0f8c2732
