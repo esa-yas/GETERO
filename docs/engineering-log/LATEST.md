@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24798
-- when: 2025-03-02T01:27:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24799
+- when: 2025-03-02T06:45:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping (#7798)
-- checksum: 39f22fc8ce678dd904ae9192e496e7e8569018f326c57d2e3a2c8b7c0f8c2732
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: a3c3205b02d0950c32085d9ad004ff2ae6145fadfc3d3693a7d1743565de8b8e
