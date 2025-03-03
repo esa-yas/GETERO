@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24823
-- when: 2025-03-03T11:24:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24824
+- when: 2025-03-03T11:33:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: b482dfb586dda7dc3eb61b0df088b49e719ff1adec24a87ee847578bcd427312
+- kind: docs
+- message: Document AI microservice threat model
+- checksum: 397d936c4cf986d8d4e82f8b3e50607d2882b678926348067305c884eebde6ba
