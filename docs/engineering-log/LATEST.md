@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24822
-- when: 2025-03-03T10:31:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24823
+- when: 2025-03-03T11:24:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests across packages
-- checksum: 68054b9d2170b4835d32d9137adcde87ab688a0df56d5eb45ab66c4770a714b4
+- kind: feat
+- message: Add company knowledge assistant chat API
+- checksum: b482dfb586dda7dc3eb61b0df088b49e719ff1adec24a87ee847578bcd427312
