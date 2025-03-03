@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24816
-- when: 2025-03-03T08:07:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24817
+- when: 2025-03-03T08:16:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: ce1ba049bc7b6d936dd58bf0c5b79d06e194580057d913c7d43f8ca10428bf37
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 7585df3704d8f288f018ba87dae6f986452fb1ef4c8dae29350ee4a6e336a97f
