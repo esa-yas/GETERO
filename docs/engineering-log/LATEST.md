@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24811
-- when: 2025-03-03T05:04:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24812
+- when: 2025-03-03T05:11:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service across packages
-- checksum: db2a935675a0278030a9f56c328fe39253cb3d81664f16b3c3c6be99b5fd586a
+- kind: chore
+- message: chore: Align compose healthchecks across services (#7812)
+- checksum: b0654302c6ab9bcd5ca0c1b067ae87a7982a25287b4e11612beef403499a6ff1
