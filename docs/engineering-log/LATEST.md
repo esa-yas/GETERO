@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24829
-- when: 2025-03-03T16:01:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24830
+- when: 2025-03-03T16:21:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests (#7829)
-- checksum: 508e9156862f12f2a623f6e11366231f3f302efb309b8e70c68ebad94860338f
+- kind: security
+- message: Harden service-to-service mTLS documentation
+- checksum: 21087a27800b6ca7db81e259199ea0266cf505690e64f818f86a93824be52704
