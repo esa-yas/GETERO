@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24832
-- when: 2025-03-03T17:07:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24833
+- when: 2025-03-03T17:47:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: 124b6d028340c47d31aaf5ff00e1415ac3018adf28c2633822cd1282202cd1e1
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes for multi-tenant path
+- checksum: c34fd928d3f3f229c092caab5771c0afbad6319740c7e674ed8a766620a527ea
