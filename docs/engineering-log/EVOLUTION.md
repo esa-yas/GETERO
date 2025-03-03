@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24836 / 37897
+Progress: 24837 / 37897
 
-- `2025-03-02T00:27:13Z` — **Theo Martin**: Publish analytics metric catalog behind feature flag
 - `2025-03-02T01:27:13Z` — **Kai Nakamura**: refactor: Simplify vector metadata schema mapping (#7798)
 - `2025-03-02T06:45:55Z` — **Elena Rossi**: fix: Fix RAG retriever empty corpus fallback
 - `2025-03-02T07:14:46Z` — **Ava Chen**: Update CI to build AI docker image
@@ -44,3 +43,4 @@ Progress: 24836 / 37897
 - `2025-03-03T17:48:02Z` — **Jonah Blake**: feat: Add Prometheus metrics exposition
 - `2025-03-03T17:58:06Z` — **Marcus Webb**: Fix analytics timezone bucket edges (#7835)
 - `2025-03-03T18:37:40Z` — **Sofia Park**: docs: Document AI microservice threat model
+- `2025-03-03T20:19:32Z` — **Riley Brooks**: Document Kubernetes capacity planning after incident review

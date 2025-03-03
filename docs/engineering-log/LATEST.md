@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24836
-- when: 2025-03-03T18:37:40Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24837
+- when: 2025-03-03T20:19:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: 3e0c06ae36dec86f65bf33bb0158a656586a14a42c8cedb97af2c3772401563d
+- message: Document Kubernetes capacity planning after incident review
+- checksum: c2e9f0aa9b2a05b2da1ca4bae66ca1d7b968f77706cc3483bce59dd7bd5d14f9
