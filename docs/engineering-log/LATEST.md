@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24831
-- when: 2025-03-03T17:01:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24832
+- when: 2025-03-03T17:07:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping with better error codes
-- checksum: 24fff132da3bf7298bde29472a29fffb65a7bf32f5790ebeeb426cfb99bc4ffe
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 124b6d028340c47d31aaf5ff00e1415ac3018adf28c2633822cd1282202cd1e1
