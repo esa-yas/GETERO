@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24821
-- when: 2025-03-03T10:06:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24822
+- when: 2025-03-03T10:31:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog across packages
-- checksum: ff3ab3ebcc96ec9354d98e643546c8dff63427d574bb821fc981d586fef735fa
+- kind: test
+- message: test: Add workflow runner failure-path tests across packages
+- checksum: 68054b9d2170b4835d32d9137adcde87ab688a0df56d5eb45ab66c4770a714b4
