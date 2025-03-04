@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24860
-- when: 2025-03-04T14:02:23Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24861
+- when: 2025-03-04T14:48:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: d732753ddfe4fc25b81db4d42acb3f0c4b3893cd8020434e3ddbd01029e98da5
+- kind: chore
+- message: chore: Update CI to build AI docker image across packages
+- checksum: c813a6bc2bc40bcf2dc73a7ac1ff56febf71e583b8e16f6a17afe5e47fb3564b
