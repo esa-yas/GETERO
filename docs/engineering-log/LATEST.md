@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24848
-- when: 2025-03-04T09:38:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24849
+- when: 2025-03-04T09:50:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: 8b8c0ab343edefe31c95398f56a7fd3287b5438873b2fee05d8beb22ded94233
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: 3f8bced0510ce80baea69bd250cd517019c82f3810a8d51142798f68178a14b3
