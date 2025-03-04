@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24850 / 37897
+Progress: 24851 / 37897
 
-- `2025-03-03T05:04:10Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service across packages
 - `2025-03-03T05:11:35Z` — **Sofia Park**: chore: Align compose healthchecks across services (#7812)
 - `2025-03-03T07:06:59Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs
 - `2025-03-03T07:25:02Z` — **Theo Martin**: perf: Tune Postgres work_mem for report queries in API gateway
@@ -44,3 +43,4 @@ Progress: 24850 / 37897
 - `2025-03-04T09:38:05Z` — **Hannah Lind**: Fix Redis cache stampede on KPI endpoints behind feature flag
 - `2025-03-04T09:50:10Z` — **Kai Nakamura**: feat: Add LangGraph assistant state machine
 - `2025-03-04T10:32:56Z` — **Marcus Webb**: Bump Next.js to patched security release
+- `2025-03-04T10:35:02Z` — **Marcus Webb**: docs: Publish analytics metric catalog across packages
