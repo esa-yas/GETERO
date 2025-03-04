@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24849
-- when: 2025-03-04T09:50:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24850
+- when: 2025-03-04T10:32:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine
-- checksum: 3f8bced0510ce80baea69bd250cd517019c82f3810a8d51142798f68178a14b3
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 9775c68aa1642f0f6b369a96456b8b5828d2260237bfeb655f165b66c1e6d6a3
