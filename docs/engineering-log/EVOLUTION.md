@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24861 / 37897
+Progress: 24862 / 37897
 
-- `2025-03-03T10:31:30Z` — **Riley Brooks**: test: Add workflow runner failure-path tests across packages
 - `2025-03-03T11:24:04Z` — **Elena Rossi**: Add company knowledge assistant chat API
 - `2025-03-03T11:33:14Z` — **Ava Chen**: Document AI microservice threat model
 - `2025-03-03T12:56:07Z` — **Ava Chen**: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 24861 / 37897
 - `2025-03-04T13:36:19Z` — **Jonah Blake**: Add LangGraph assistant state machine
 - `2025-03-04T14:02:23Z` — **Jonah Blake**: test: Add AI health and rag unit tests
 - `2025-03-04T14:48:22Z` — **Priya Nair**: chore: Update CI to build AI docker image across packages
+- `2025-03-04T14:57:48Z` — **Grace Osei**: Fix embedding batch size overflow with better error codes
