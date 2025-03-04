@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24847
-- when: 2025-03-04T08:32:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24848
+- when: 2025-03-04T09:38:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: a311e94af406dd7a6fbb3e4d5c2a7bf7993f8a551c86363aad2892c5c8dd251b
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 8b8c0ab343edefe31c95398f56a7fd3287b5438873b2fee05d8beb22ded94233
