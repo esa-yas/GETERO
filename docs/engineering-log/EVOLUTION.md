@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24866 / 37897
+Progress: 24867 / 37897
 
-- `2025-03-03T15:26:13Z` — **Theo Martin**: fix: Fix AI JWT forwarding tenant claim in API gateway
 - `2025-03-03T15:45:30Z` — **Priya Nair**: Add meeting summary generation workflow
 - `2025-03-03T16:01:15Z` — **Marcus Webb**: Add AI health and rag unit tests (#7829)
 - `2025-03-03T16:21:16Z` — **Grace Osei**: Harden service-to-service mTLS documentation
@@ -44,3 +43,4 @@ Progress: 24866 / 37897
 - `2025-03-04T15:17:00Z` — **Noah Okonkwo**: security: Isolate vector namespaces per organization
 - `2025-03-04T19:05:47Z` — **Hannah Lind**: Isolate vector namespaces per organization (#7865)
 - `2025-03-04T20:33:28Z` — **Leo Petrov**: Add natural language analytics query agent for multi-tenant path
+- `2025-03-04T21:02:14Z` — **Ava Chen**: docs: Update ADR for vector database choice
