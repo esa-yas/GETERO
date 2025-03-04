@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24852
-- when: 2025-03-04T10:43:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24853
+- when: 2025-03-04T11:18:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI (#7852)
-- checksum: 0c3a950c406a52e823d8d2d31137f876ca7537398afa4b4d384c26d8eafdb4d0
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: 286a456df651bae9898cb1ef895307242075c88cca53c57cc171c4eeacc00586
