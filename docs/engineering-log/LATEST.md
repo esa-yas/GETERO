@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24858
-- when: 2025-03-04T13:20:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24859
+- when: 2025-03-04T13:36:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints (#7858)
-- checksum: 23f6d07a88de2223b0a602bf93c91b565b634bfcb0a76b30c35d273f6358055b
+- kind: feat
+- message: Add LangGraph assistant state machine
+- checksum: a5cb90c5d9d70036bf8f653b6f357c96bd8952454e9552c7dd34554403cfabb5
