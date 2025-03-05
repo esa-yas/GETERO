@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24870
-- when: 2025-03-05T02:54:02Z
+- commit_index: 24871
+- when: 2025-03-05T05:44:04Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels
-- checksum: f9b0074826a53ad7ec214cd9da5252c3ce45cc4a4041827a68580952d3809c82
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers across packages
+- checksum: 236a68bc5878c8224fb8bfa81e6ed9d7b67d814b9428b6c8bd0a191131d508b5
