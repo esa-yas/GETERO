@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24881
-- when: 2025-03-05T10:50:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24882
+- when: 2025-03-05T11:06:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI behind feature flag
-- checksum: 14c9f48279f4fbb5c639a5720a304b616f86a85b36f6ac542cc49c60387d97b6
+- kind: feat
+- message: Add chroma vector service to compose stack across packages
+- checksum: da3ebc5c0ac62a211645e3558c917499f32c3d110b1f7a9bfa1c0ebe78949983
