@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24880
-- when: 2025-03-05T10:45:56Z
+- commit_index: 24881
+- when: 2025-03-05T10:50:41Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release for multi-tenant path
-- checksum: 7d3848761420ebbdc97904e7e207993e8061c2d8e01d8a5980e5462a69023f37
+- kind: test
+- message: Expand e2e coverage for AI assistant UI behind feature flag
+- checksum: 14c9f48279f4fbb5c639a5720a304b616f86a85b36f6ac542cc49c60387d97b6
