@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24871
-- when: 2025-03-05T05:44:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24872
+- when: 2025-03-05T05:47:22Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Parallelize analytics snapshot workers across packages
-- checksum: 236a68bc5878c8224fb8bfa81e6ed9d7b67d814b9428b6c8bd0a191131d508b5
+- message: Tune Postgres work_mem for report queries
+- checksum: 309f6860fba54c9dd16d46ed7cc292cfda25ee8a1e0b5418b38a56c5aebfb945
