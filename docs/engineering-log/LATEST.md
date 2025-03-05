@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24883
-- when: 2025-03-05T11:22:30Z
+- commit_index: 24884
+- when: 2025-03-05T12:00:01Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes in API gateway
-- checksum: 99d1829ccde38bffebe76d8e1a5c3aef5d0a2c522e01351cbecd031575aa7ccf
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: fe89870a3e680cc515b7933426dc2e857e190786fa60a8a852f4b2ba4afa3386
