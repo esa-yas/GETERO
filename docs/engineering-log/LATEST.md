@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24885
-- when: 2025-03-05T12:12:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24886
+- when: 2025-03-05T12:42:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: e73d2d762c50820c4c5b428129dd9831eae886a7312294b2215060c4a5e4e65a
+- kind: feat
+- message: feat: Add Prometheus metrics exposition after incident review
+- checksum: c4dfb6b6cf9794fff402b52564f305467ea1640abce5f7088b3702df1ceddfaa
