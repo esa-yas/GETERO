@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24889
-- when: 2025-03-05T13:42:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24890
+- when: 2025-03-05T13:45:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API behind feature flag
-- checksum: e9e217c22173f103337a9f8780dd62258dba37679fdec92a90c7f62f1e1475e9
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: 74883923025266cb9828caeeaf3a27ebbbbe8db32591a9be88ff5e9d6ba4a928
