@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24901 / 37897
+Progress: 24902 / 37897
 
-- `2025-03-04T14:57:48Z` — **Grace Osei**: Fix embedding batch size overflow with better error codes
 - `2025-03-04T15:00:43Z` — **Hannah Lind**: Pin Python dependency hashes in lockfile notes after incident review
 - `2025-03-04T15:17:00Z` — **Noah Okonkwo**: security: Isolate vector namespaces per organization
 - `2025-03-04T19:05:47Z` — **Hannah Lind**: Isolate vector namespaces per organization (#7865)
@@ -44,3 +43,4 @@ Progress: 24901 / 37897
 - `2025-03-05T17:54:52Z` — **Kai Nakamura**: Fix Redis cache stampede on KPI endpoints across packages
 - `2025-03-05T18:05:47Z` — **Amira Hassan**: Add Kubernetes deployment manifests
 - `2025-03-05T19:03:25Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries
+- `2025-03-05T19:15:21Z` — **Elena Rossi**: test: Add workflow runner failure-path tests for multi-tenant path
