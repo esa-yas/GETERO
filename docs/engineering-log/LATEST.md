@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24873
-- when: 2025-03-05T06:35:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24874
+- when: 2025-03-05T07:00:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging (#7873)
-- checksum: 3ab9309e34b47621476882d79a56b7f9ea3ea43a865d9a62d6c1d7e86eb33142
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org after incident review
+- checksum: 1fa14d8702147e035e6daaa3accc5ddaa1de824e883eb8040ffa868f69ec8e06
