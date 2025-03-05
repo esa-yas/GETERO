@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24867
-- when: 2025-03-04T21:02:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24868
+- when: 2025-03-05T00:42:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: 45589248c76e91de5cf8d3a02643c20f2b078a67dad485b84a8901b70053c2db
+- message: Document Kubernetes capacity planning across packages
+- checksum: e4c79b7b849680c83ac31cc119a950ff445e47af9b20751c9a04ed90d1e9dc6a
