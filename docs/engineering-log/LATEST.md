@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24874
-- when: 2025-03-05T07:00:53Z
+- commit_index: 24875
+- when: 2025-03-05T07:19:40Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org after incident review
-- checksum: 1fa14d8702147e035e6daaa3accc5ddaa1de824e883eb8040ffa868f69ec8e06
+- kind: chore
+- message: chore: Bump Next.js to patched security release for multi-tenant path
+- checksum: c6b9cb20f6d7683eb44ecf8f50dcb16485d6011e78da6d8d8203cb6336727c68
