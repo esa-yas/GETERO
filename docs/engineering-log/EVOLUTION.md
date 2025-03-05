@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24900 / 37897
+Progress: 24901 / 37897
 
-- `2025-03-04T14:48:22Z` — **Priya Nair**: chore: Update CI to build AI docker image across packages
 - `2025-03-04T14:57:48Z` — **Grace Osei**: Fix embedding batch size overflow with better error codes
 - `2025-03-04T15:00:43Z` — **Hannah Lind**: Pin Python dependency hashes in lockfile notes after incident review
 - `2025-03-04T15:17:00Z` — **Noah Okonkwo**: security: Isolate vector namespaces per organization
@@ -44,3 +43,4 @@ Progress: 24900 / 37897
 - `2025-03-05T17:24:59Z` — **Leo Petrov**: Fix embedding batch size overflow in API gateway
 - `2025-03-05T17:54:52Z` — **Kai Nakamura**: Fix Redis cache stampede on KPI endpoints across packages
 - `2025-03-05T18:05:47Z` — **Amira Hassan**: Add Kubernetes deployment manifests
+- `2025-03-05T19:03:25Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24900
-- when: 2025-03-05T18:05:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24901
+- when: 2025-03-05T19:03:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests
-- checksum: eb7b424b1575c7b6f7d4e2316ec758e01c5ad86627b43102802521e9e108ebcc
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: 456108ae5a1b183007c1416b2de7e08dd0c97ab8a9290109f32fbfb9264a2cee
