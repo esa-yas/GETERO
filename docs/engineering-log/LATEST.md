@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24895
-- when: 2025-03-05T15:09:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24896
+- when: 2025-03-05T16:38:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: b4c35dd0c1ca0ef0623adad094a715c7946e47f2fbefcc5009c886a85b78171b
+- kind: feat
+- message: Add company knowledge assistant chat API across packages
+- checksum: 111a2d969f3cbd4ba30138f454d682d981eba53a0156eab090341a6d0e55e56d
