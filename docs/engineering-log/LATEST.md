@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24872
-- when: 2025-03-05T05:47:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24873
+- when: 2025-03-05T06:35:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: 309f6860fba54c9dd16d46ed7cc292cfda25ee8a1e0b5418b38a56c5aebfb945
+- kind: security
+- message: security: Redact PII from AI prompt logging (#7873)
+- checksum: 3ab9309e34b47621476882d79a56b7f9ea3ea43a865d9a62d6c1d7e86eb33142
