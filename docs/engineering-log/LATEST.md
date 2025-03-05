@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24876
-- when: 2025-03-05T07:26:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24877
+- when: 2025-03-05T08:34:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls for multi-tenant path
-- checksum: 5f18c458b1e08f8e8e30f6864af0f71f41b730a4fb7255e3918e46f31a701e4d
+- kind: feat
+- message: feat: Add automated workflow definition model
+- checksum: cdf431847f8db01320aadb1361d6902d297489d7222e4fcf58c061dc292cc91b
