@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24898
-- when: 2025-03-05T17:24:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24899
+- when: 2025-03-05T17:54:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: 1076f40e357136504923a832265479155a306f48348746d2d60b9282ab3abec4
+- message: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 5f425341c1da2f0b95ba8d1400a4189dbc772342d83009a161e6c784a7515462
