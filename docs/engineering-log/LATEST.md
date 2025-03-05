@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24888
-- when: 2025-03-05T13:32:59Z
+- commit_index: 24889
+- when: 2025-03-05T13:42:05Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints (#7888)
-- checksum: 11aae657249ee71369082d1f592ce901e3b445b842b15d55209bd556851b7926
+- message: feat: Add company knowledge assistant chat API behind feature flag
+- checksum: e9e217c22173f103337a9f8780dd62258dba37679fdec92a90c7f62f1e1475e9
