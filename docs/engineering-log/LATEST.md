@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24906
-- when: 2025-03-05T22:56:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24907
+- when: 2025-03-05T22:58:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons across packages
-- checksum: 2c57e5cc88068edcfa7bb5f2ebf29270fa833ae2653331a7c068880e3bac2928
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
+- checksum: 20cb694960d1351bae0298e6cffe987cf694fb59e96f2d5f604e099aab945bfc

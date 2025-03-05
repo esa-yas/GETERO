@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24906 / 37897
+Progress: 24907 / 37897
 
-- `2025-03-04T21:02:14Z` — **Ava Chen**: docs: Update ADR for vector database choice
 - `2025-03-05T00:42:20Z` — **Jonah Blake**: Document Kubernetes capacity planning across packages
 - `2025-03-05T02:07:24Z` — **Jonah Blake**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2025-03-05T02:54:02Z` — **Priya Nair**: Add learning analytics completion funnels
@@ -44,3 +43,4 @@ Progress: 24906 / 37897
 - `2025-03-05T20:39:14Z` — **Elena Rossi**: perf: Tune Postgres work_mem for report queries after incident review
 - `2025-03-05T20:49:07Z` — **Elena Rossi**: Isolate vector namespaces per organization (#7905)
 - `2025-03-05T22:56:11Z` — **Elena Rossi**: feat: Add AI tutoring agent for LMS lessons across packages
+- `2025-03-05T22:58:21Z` — **Jonah Blake**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
