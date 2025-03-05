@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24875
-- when: 2025-03-05T07:19:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24876
+- when: 2025-03-05T07:26:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release for multi-tenant path
-- checksum: c6b9cb20f6d7683eb44ecf8f50dcb16485d6011e78da6d8d8203cb6336727c68
+- kind: security
+- message: Add allowlist for outbound AI tool calls for multi-tenant path
+- checksum: 5f18c458b1e08f8e8e30f6864af0f71f41b730a4fb7255e3918e46f31a701e4d
