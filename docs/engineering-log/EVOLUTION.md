@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24896 / 37897
+Progress: 24897 / 37897
 
-- `2025-03-04T13:19:35Z` — **Kai Nakamura**: Isolate vector namespaces per organization (#7857)
 - `2025-03-04T13:20:49Z` — **Kai Nakamura**: Add load test fixtures for KPI endpoints (#7858)
 - `2025-03-04T13:36:19Z` — **Jonah Blake**: Add LangGraph assistant state machine
 - `2025-03-04T14:02:23Z` — **Jonah Blake**: test: Add AI health and rag unit tests
@@ -44,3 +43,4 @@ Progress: 24896 / 37897
 - `2025-03-05T15:08:09Z` — **Theo Martin**: Fix AI JWT forwarding tenant claim across packages
 - `2025-03-05T15:09:24Z` — **Ava Chen**: refactor: Extract AI client gateway from API modules
 - `2025-03-05T16:38:23Z` — **Kai Nakamura**: Add company knowledge assistant chat API across packages
+- `2025-03-05T16:51:54Z` — **Leo Petrov**: feat: Add employee analytics retention metrics behind feature flag
