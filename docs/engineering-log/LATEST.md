@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24904
-- when: 2025-03-05T20:39:14Z
+- commit_index: 24905
+- when: 2025-03-05T20:49:07Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries after incident review
-- checksum: 793fab99398a55b0622f556b92708c07621d765249cddb03d32d9bb99d36d82a
+- kind: security
+- message: Isolate vector namespaces per organization (#7905)
+- checksum: 89367d9f3b2b1ef2eb361803a5ab22910d675b4de097dbf7b0f6c03867f6cfae
