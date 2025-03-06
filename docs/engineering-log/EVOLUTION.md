@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24935 / 37897
+Progress: 24936 / 37897
 
-- `2025-03-05T16:38:23Z` — **Kai Nakamura**: Add company knowledge assistant chat API across packages
 - `2025-03-05T16:51:54Z` — **Leo Petrov**: feat: Add employee analytics retention metrics behind feature flag
 - `2025-03-05T17:24:59Z` — **Leo Petrov**: Fix embedding batch size overflow in API gateway
 - `2025-03-05T17:54:52Z` — **Kai Nakamura**: Fix Redis cache stampede on KPI endpoints across packages
@@ -44,3 +43,4 @@ Progress: 24935 / 37897
 - `2025-03-06T16:44:55Z` — **Jonah Blake**: Split analytics compute from presentation APIs in API gateway
 - `2025-03-06T17:00:27Z` — **Hannah Lind**: feat: Add Redis cache layer for analytics snapshots
 - `2025-03-06T17:49:15Z` — **Grace Osei**: Parallelize analytics snapshot workers for multi-tenant path
+- `2025-03-06T17:51:22Z` — **Riley Brooks**: Isolate vector namespaces per organization (#7936)

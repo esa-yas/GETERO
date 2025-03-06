@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24935
-- when: 2025-03-06T17:49:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24936
+- when: 2025-03-06T17:51:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers for multi-tenant path
-- checksum: 1581310d24c50fb6480528e4788d62bff85b27c3c5e7b10ed44be6c1ddd7e6a1
+- kind: security
+- message: Isolate vector namespaces per organization (#7936)
+- checksum: ce2445f10d755f008a8003cc9072f4b9337e28852bfa960256f77504eaac9852
