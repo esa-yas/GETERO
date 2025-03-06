@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24929
-- when: 2025-03-06T15:26:30Z
+- commit_index: 24930
+- when: 2025-03-06T15:27:12Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests behind feature flag
-- checksum: ed7eb5b6013cbdf5f0453a179a269fca22834bfdc26828f22670ebdcd195eab1
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim after incident review
+- checksum: abaa2c3334e75612744221ba11ab04939950b6b33b078fe1a31595ee17817efe
