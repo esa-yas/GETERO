@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24920
-- when: 2025-03-06T12:11:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24921
+- when: 2025-03-06T12:39:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: 283a2a3588b21fc2971e29cd1540b19596023182205f55530b7f7b60d5d621ea
+- kind: perf
+- message: Tune Postgres work_mem for report queries after incident review
+- checksum: a4dd89696cd0ca4216dbce449913bbaccab9505b68bc4e32ba66e03115c34720
