@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24927 / 37897
+Progress: 24928 / 37897
 
-- `2025-03-05T13:32:59Z` — **Hannah Lind**: feat: Add project analytics burndown endpoints (#7888)
 - `2025-03-05T13:42:05Z` — **Hannah Lind**: feat: Add company knowledge assistant chat API behind feature flag
 - `2025-03-05T13:45:32Z` — **Ava Chen**: perf: Reduce AI cold-start with model warm pool notes
 - `2025-03-05T13:46:16Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback
@@ -44,3 +43,4 @@ Progress: 24927 / 37897
 - `2025-03-06T13:51:20Z` — **Theo Martin**: Align compose healthchecks across services behind feature flag
 - `2025-03-06T13:54:58Z` — **Priya Nair**: refactor: Refactor authentication service architecture
 - `2025-03-06T14:10:04Z` — **Hannah Lind**: refactor: Split analytics compute from presentation APIs in API gateway
+- `2025-03-06T15:10:40Z` — **Kai Nakamura**: feat: Add read-replica routing guidance in docs after incident review
