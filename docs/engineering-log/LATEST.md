@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24918
-- when: 2025-03-06T10:56:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24919
+- when: 2025-03-06T12:10:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service after incident review
-- checksum: c506616bffb8968779a7296fab1d98224c56d2384b77c929aa1304415f9687bf
+- kind: test
+- message: test: Add workflow runner failure-path tests behind feature flag
+- checksum: 03d4ba3aea925f39e6a153704339b2b89cd268ac3001d9968ccf498f29ced2c2
