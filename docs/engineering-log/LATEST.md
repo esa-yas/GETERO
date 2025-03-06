@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24941
-- when: 2025-03-06T19:46:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 24942
+- when: 2025-03-06T19:54:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: b2cd761612a8d36eae2e8e9545a14a45a5c5431539e09712042a11d69059ad10
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints with better error codes
+- checksum: c27dca7219b28791f0333c2c230a3a052581123316bded6c9c3ccebf66c555bc
