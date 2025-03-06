@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24936
-- when: 2025-03-06T17:51:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24937
+- when: 2025-03-06T18:08:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization (#7936)
-- checksum: ce2445f10d755f008a8003cc9072f4b9337e28852bfa960256f77504eaac9852
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#7937)
+- checksum: 8d9407a8a9ccf34f3f7e21d081cd747254826607a09f3b7569609bede1e587be
