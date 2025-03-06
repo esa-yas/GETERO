@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24925
-- when: 2025-03-06T13:51:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 24926
+- when: 2025-03-06T13:54:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services behind feature flag
-- checksum: 08cefc3e0c2b5ec810905cafce7ecaa9d454b07c4b98fcc16a0dfc6528be7668
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: ca02beaadc94abafc2528ab37f60e95a9fa4a914fcd8ab5222082d634c4d6b19
