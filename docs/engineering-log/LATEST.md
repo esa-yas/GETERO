@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24907
-- when: 2025-03-05T22:58:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24908
+- when: 2025-03-06T00:00:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: 20cb694960d1351bae0298e6cffe987cf694fb59e96f2d5f604e099aab945bfc
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 6051d7111e210a3a7e6084286ecf57a0e193feac21b4b75279b0678e35dc2393
