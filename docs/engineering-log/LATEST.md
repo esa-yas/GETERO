@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24928
-- when: 2025-03-06T15:10:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 24929
+- when: 2025-03-06T15:26:30Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs after incident review
-- checksum: 839d9be4bb4fed46aee546f38cafbd56d1e1bb6d64b060b8b6d2feaa26da7a18
+- kind: test
+- message: test: Add analytics aggregation integration tests behind feature flag
+- checksum: ed7eb5b6013cbdf5f0453a179a269fca22834bfdc26828f22670ebdcd195eab1
