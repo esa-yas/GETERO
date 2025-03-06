@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24916
-- when: 2025-03-06T07:03:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 24917
+- when: 2025-03-06T07:19:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: test
-- message: Expand e2e coverage for AI assistant UI after incident review
-- checksum: eb71755d01a4df50f959496e8fd298d3bd4347a19a3d8cf9d8609fae138c05bf
+- message: Add load test fixtures for KPI endpoints
+- checksum: 4847105dd0311519cdcec52830004591153d6b1bcbb9e6ec4e6d981ec9af7e8a
