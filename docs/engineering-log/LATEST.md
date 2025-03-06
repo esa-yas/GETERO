@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24931
-- when: 2025-03-06T16:08:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24932
+- when: 2025-03-06T16:33:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim after incident review
-- checksum: 85c8d9011ad7a4c292d68b382502e0183ecf9c254cdb56ce6482177b678cf944
+- kind: docs
+- message: Publish analytics metric catalog after incident review
+- checksum: d08d0a61e7b04aeb32fe2a1969c54322e47507673d2551d12c1f451fdb9fb291
