@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24924
-- when: 2025-03-06T13:36:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24925
+- when: 2025-03-06T13:51:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model across packages
-- checksum: 99e8a464ca0e985f5d1eda620267b0f8f1fbaf0062e44fe62c6d9140014cdce3
+- kind: chore
+- message: Align compose healthchecks across services behind feature flag
+- checksum: 08cefc3e0c2b5ec810905cafce7ecaa9d454b07c4b98fcc16a0dfc6528be7668
