@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24917
-- when: 2025-03-06T07:19:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24918
+- when: 2025-03-06T10:56:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 4847105dd0311519cdcec52830004591153d6b1bcbb9e6ec4e6d981ec9af7e8a
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service after incident review
+- checksum: c506616bffb8968779a7296fab1d98224c56d2384b77c929aa1304415f9687bf
