@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24921
-- when: 2025-03-06T12:39:42Z
+- commit_index: 24922
+- when: 2025-03-06T12:47:39Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries after incident review
-- checksum: a4dd89696cd0ca4216dbce449913bbaccab9505b68bc4e32ba66e03115c34720
+- kind: security
+- message: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: b2bbbab50627fdcb7019ac8dfd55b08d9266bfde0c6703365a2a2dc62343e271

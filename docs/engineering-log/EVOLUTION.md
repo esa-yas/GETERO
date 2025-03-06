@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24921 / 37897
+Progress: 24922 / 37897
 
-- `2025-03-05T11:06:05Z` — **Marcus Webb**: Add chroma vector service to compose stack across packages
 - `2025-03-05T11:22:30Z` — **Ava Chen**: chore: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-03-05T12:00:01Z` — **Ava Chen**: Reduce AI cold-start with model warm pool notes after incident review
 - `2025-03-05T12:12:58Z` — **Jonah Blake**: perf: Parallelize analytics snapshot workers
@@ -44,3 +43,4 @@ Progress: 24921 / 37897
 - `2025-03-06T12:10:33Z` — **Priya Nair**: test: Add workflow runner failure-path tests behind feature flag
 - `2025-03-06T12:11:48Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-03-06T12:39:42Z` — **Elena Rossi**: Tune Postgres work_mem for report queries after incident review
+- `2025-03-06T12:47:39Z` — **Elena Rossi**: Add allowlist for outbound AI tool calls behind feature flag
