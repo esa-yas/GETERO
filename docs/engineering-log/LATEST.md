@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24919
-- when: 2025-03-06T12:10:33Z
+- commit_index: 24920
+- when: 2025-03-06T12:11:48Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests behind feature flag
-- checksum: 03d4ba3aea925f39e6a153704339b2b89cd268ac3001d9968ccf498f29ced2c2
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: 283a2a3588b21fc2971e29cd1540b19596023182205f55530b7f7b60d5d621ea
