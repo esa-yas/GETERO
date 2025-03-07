@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24960
-- when: 2025-03-07T11:21:34Z
+- commit_index: 24961
+- when: 2025-03-07T12:17:36Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 1c27b594ece5cc442cacf1a26e3f46b7620a61041da2c4214966926b439a3abd
+- message: fix: Fix embedding batch size overflow with better error codes
+- checksum: 726c45a256b24a6a51124ece2b961f94a54fa4d7a78895572e054e5dda227c0f
