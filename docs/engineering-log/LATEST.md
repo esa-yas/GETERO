@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24973
-- when: 2025-03-07T19:45:54Z
+- commit_index: 24974
+- when: 2025-03-07T19:56:44Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder with better error codes
-- checksum: 7099e8f8c2c22ab3859c2bd684841f45ad78d76c5d3e4bfdf4d6ec4975e64e06
+- kind: refactor
+- message: Modularize LangChain tool registrations across packages
+- checksum: 73f31accdbbfcfac21691226e6397a528bb34faa7fbf9dbdf63aea5f4fe19874
