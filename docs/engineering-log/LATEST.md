@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24976
-- when: 2025-03-07T20:38:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 24977
+- when: 2025-03-07T21:06:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog behind feature flag
-- checksum: 3eb763d201aa9d03da3d588fb0f06865ce39d2484d6bddf9d2916f07b1462443
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim for multi-tenant path
+- checksum: dd36ec73137df695acff6c13aea73441909e47f51dee78d4b4450b871b9d5a44
