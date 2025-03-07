@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24974
-- when: 2025-03-07T19:56:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 24975
+- when: 2025-03-07T20:38:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations across packages
-- checksum: 73f31accdbbfcfac21691226e6397a528bb34faa7fbf9dbdf63aea5f4fe19874
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons
+- checksum: 960903f02fd81cbd2ba39d5bcfdfb0f0a03d1111ef2dd2d3d4d50e3a8b8ee4d8
