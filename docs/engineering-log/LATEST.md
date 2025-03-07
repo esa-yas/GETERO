@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24963
-- when: 2025-03-07T14:37:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24964
+- when: 2025-03-07T14:43:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs
-- checksum: 8d12649dcabc0369932379ad2c647001ae02242a94823c5922e1b0fc4570c460
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 4db08a2bdbd36f601eb1e3632884a469d9e345d5f0d5d4b7a8e7995fa327d6bc
