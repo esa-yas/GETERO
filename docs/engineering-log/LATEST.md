@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24961
-- when: 2025-03-07T12:17:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24962
+- when: 2025-03-07T13:52:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow with better error codes
-- checksum: 726c45a256b24a6a51124ece2b961f94a54fa4d7a78895572e054e5dda227c0f
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: a57cbb1224b23753357d4ef98f5a60618e1855f060e6e2d73b33b40bf5ce6516
