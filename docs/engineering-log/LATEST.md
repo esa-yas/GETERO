@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24965
-- when: 2025-03-07T14:47:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 24966
+- when: 2025-03-07T15:15:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules in API gateway
-- checksum: 0709377fda37285a7471ae6983525bbe806c3bd80a5dd1678ca965dd5239fb63
+- kind: chore
+- message: chore: Bump Next.js to patched security release across packages
+- checksum: 6296f6493eb06d008974aed3a1f925e244845cf0066f6ba8b2cd2306399604fd
