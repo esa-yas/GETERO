@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24970
-- when: 2025-03-07T18:21:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 24971
+- when: 2025-03-07T19:05:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 1a773cbdb27620c77e050678ad130a29b27febdb79ef8cc68e153901f02b2200
+- kind: feat
+- message: Add read-replica routing guidance in docs after incident review
+- checksum: 149cbb294b581eeef6da41477c390e0f38b26d0575139e30c47a75f12cf18ff3

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24970 / 37897
+Progress: 24971 / 37897
 
-- `2025-03-06T16:08:59Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim after incident review
 - `2025-03-06T16:33:50Z` — **Amira Hassan**: Publish analytics metric catalog after incident review
 - `2025-03-06T16:44:55Z` — **Jonah Blake**: Split analytics compute from presentation APIs in API gateway
 - `2025-03-06T17:00:27Z` — **Hannah Lind**: feat: Add Redis cache layer for analytics snapshots
@@ -44,3 +43,4 @@ Progress: 24970 / 37897
 - `2025-03-07T16:55:34Z` — **Kai Nakamura**: refactor: Modularize LangChain tool registrations after incident review
 - `2025-03-07T17:10:04Z` — **Diego Alvarez**: refactor: Refactor authentication service architecture (#7969)
 - `2025-03-07T18:21:01Z` — **Diego Alvarez**: Fix Redis cache stampede on KPI endpoints
+- `2025-03-07T19:05:57Z` — **Jonah Blake**: Add read-replica routing guidance in docs after incident review
