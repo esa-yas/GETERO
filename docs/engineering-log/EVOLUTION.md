@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24956 / 37897
+Progress: 24957 / 37897
 
-- `2025-03-06T07:19:58Z` — **Riley Brooks**: Add load test fixtures for KPI endpoints
 - `2025-03-06T10:56:56Z` — **Marcus Webb**: Fix k8s probe path mismatch for AI service after incident review
 - `2025-03-06T12:10:33Z` — **Priya Nair**: test: Add workflow runner failure-path tests behind feature flag
 - `2025-03-06T12:11:48Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 24956 / 37897
 - `2025-03-07T07:35:50Z` — **Noah Okonkwo**: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2025-03-07T09:10:37Z` — **Noah Okonkwo**: Simplify vector metadata schema mapping in API gateway
 - `2025-03-07T09:13:44Z` — **Hannah Lind**: Document Kubernetes capacity planning behind feature flag
+- `2025-03-07T09:40:26Z` — **Diego Alvarez**: Document Kubernetes capacity planning across packages
