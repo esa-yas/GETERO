@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24975
-- when: 2025-03-07T20:38:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 24976
+- when: 2025-03-07T20:38:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons
-- checksum: 960903f02fd81cbd2ba39d5bcfdfb0f0a03d1111ef2dd2d3d4d50e3a8b8ee4d8
+- kind: docs
+- message: docs: Publish analytics metric catalog behind feature flag
+- checksum: 3eb763d201aa9d03da3d588fb0f06865ce39d2484d6bddf9d2916f07b1462443
