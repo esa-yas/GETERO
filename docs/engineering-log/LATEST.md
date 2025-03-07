@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24972
-- when: 2025-03-07T19:24:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 24973
+- when: 2025-03-07T19:45:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests across packages
-- checksum: 84e67fb03cf8f1454235f453db2503074006083ab642e4244fa5bc6ea1f03576
+- kind: feat
+- message: feat: Add custom saved report builder with better error codes
+- checksum: 7099e8f8c2c22ab3859c2bd684841f45ad78d76c5d3e4bfdf4d6ec4975e64e06
