@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24969
-- when: 2025-03-07T17:10:04Z
+- commit_index: 24970
+- when: 2025-03-07T18:21:01Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture (#7969)
-- checksum: 6d2941bf4954c7c74b7cc100d0dbc31a7521b051d95f090061812384ddf4e991
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 1a773cbdb27620c77e050678ad130a29b27febdb79ef8cc68e153901f02b2200
