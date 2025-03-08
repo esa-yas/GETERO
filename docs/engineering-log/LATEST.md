@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24980
-- when: 2025-03-08T04:46:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24981
+- when: 2025-03-08T08:19:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: a5bdeebb4ca73febde43be1e57290b8fb85284ba2d12baa914cad97cdefdfb46
+- kind: security
+- message: Isolate vector namespaces per organization (#7981)
+- checksum: 79ca01e008c6839653536f74bfb15f9089a3bbbc10b676816cca32a36c65c590

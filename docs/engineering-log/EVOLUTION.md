@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24980 / 37897
+Progress: 24981 / 37897
 
-- `2025-03-06T19:46:18Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
 - `2025-03-06T19:54:07Z` — **Leo Petrov**: test: Add load test fixtures for KPI endpoints with better error codes
 - `2025-03-06T20:13:10Z` — **Marcus Webb**: fix: Fix AI JWT forwarding tenant claim
 - `2025-03-06T20:57:18Z` — **Amira Hassan**: Add revenue analytics aggregation jobs across packages
@@ -44,3 +43,4 @@ Progress: 24980 / 37897
 - `2025-03-08T02:12:25Z` — **Kai Nakamura**: perf: Cache embedding results for duplicate chunks behind feature flag
 - `2025-03-08T02:58:30Z` — **Ava Chen**: security: Enforce SSO session policy scaffolding
 - `2025-03-08T04:46:50Z` — **Ava Chen**: Upgrade LangChain and FastAPI dependencies behind feature flag
+- `2025-03-08T08:19:57Z` — **Riley Brooks**: Isolate vector namespaces per organization (#7981)
