@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24983
-- when: 2025-03-08T09:53:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 24984
+- when: 2025-03-08T09:55:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 08ffd68dfa17b940ed1ed59a5abb50f1d5f06273d3eff197e9e58872e1fe7c53
+- kind: docs
+- message: Document Kubernetes capacity planning (#7984)
+- checksum: 660da4199de320a059772523f7dfd401258ef53442ed762615086cdae315d6ad
