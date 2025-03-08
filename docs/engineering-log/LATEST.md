@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24979
-- when: 2025-03-08T02:58:30Z
+- commit_index: 24980
+- when: 2025-03-08T04:46:50Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: 79bf5016b0d137ef766a1fb311adc299e4d346bf764e124ef7f1c6a1d2a48203
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies behind feature flag
+- checksum: a5bdeebb4ca73febde43be1e57290b8fb85284ba2d12baa914cad97cdefdfb46

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 24979 / 37897
+Progress: 24980 / 37897
 
-- `2025-03-06T18:48:12Z` — **Sofia Park**: chore: Update CI to build AI docker image with better error codes
 - `2025-03-06T19:46:18Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
 - `2025-03-06T19:54:07Z` — **Leo Petrov**: test: Add load test fixtures for KPI endpoints with better error codes
 - `2025-03-06T20:13:10Z` — **Marcus Webb**: fix: Fix AI JWT forwarding tenant claim
@@ -44,3 +43,4 @@ Progress: 24979 / 37897
 - `2025-03-07T21:06:36Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2025-03-08T02:12:25Z` — **Kai Nakamura**: perf: Cache embedding results for duplicate chunks behind feature flag
 - `2025-03-08T02:58:30Z` — **Ava Chen**: security: Enforce SSO session policy scaffolding
+- `2025-03-08T04:46:50Z` — **Ava Chen**: Upgrade LangChain and FastAPI dependencies behind feature flag
