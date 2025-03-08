@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24985
-- when: 2025-03-08T15:16:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24986
+- when: 2025-03-08T17:15:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 9daa76ccb5b3fdc63d133c2e6367250d8aa783653fcc638b55cb4b062895879f
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: bf8263d4371d351078fc1dc307220f5e5a17126c7f02a9d5c18b663667641b35
