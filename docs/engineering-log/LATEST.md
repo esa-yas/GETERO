@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24977
-- when: 2025-03-07T21:06:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 24978
+- when: 2025-03-08T02:12:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim for multi-tenant path
-- checksum: dd36ec73137df695acff6c13aea73441909e47f51dee78d4b4450b871b9d5a44
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks behind feature flag
+- checksum: 21d6e6c67df86fb0a13c6bc42ece26185d15032e57d30b3f9c308281a60a2a29
