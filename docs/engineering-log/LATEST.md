@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24984
-- when: 2025-03-08T09:55:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24985
+- when: 2025-03-08T15:16:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning (#7984)
-- checksum: 660da4199de320a059772523f7dfd401258ef53442ed762615086cdae315d6ad
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 9daa76ccb5b3fdc63d133c2e6367250d8aa783653fcc638b55cb4b062895879f
