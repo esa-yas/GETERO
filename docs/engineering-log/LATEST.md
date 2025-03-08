@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24982
-- when: 2025-03-08T08:21:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24983
+- when: 2025-03-08T09:53:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow across packages
-- checksum: 35b87aad05a9964679b773d51139967ee102b1a3f63a33f7b87f3bf4825a73f0
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 08ffd68dfa17b940ed1ed59a5abb50f1d5f06273d3eff197e9e58872e1fe7c53
