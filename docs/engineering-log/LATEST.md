@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24988
-- when: 2025-03-08T21:51:53Z
+- commit_index: 24989
+- when: 2025-03-09T01:37:13Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding
-- checksum: 2d30bd970878399d4817de4d5019f36e9e4ee77b7be1ff4e1b737c5dacec7918
+- kind: feat
+- message: Add meeting summary generation workflow across packages
+- checksum: e48227e4f6eacff59a7a5b8e0f1219099e3e3316771ed8184c96b76819d1bac9
