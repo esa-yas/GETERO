@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25000
-- when: 2025-03-09T18:14:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25001
+- when: 2025-03-09T19:24:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints after incident review
-- checksum: 7efee6b5efc0339852fca0c97f0758c18df1922ba9be210a4fb1dd21e39ad9f3
+- kind: refactor
+- message: Modularize LangChain tool registrations after incident review
+- checksum: da25ca2ccb9e95e2f7ba3b166f2661ba481437fec7aa46aa20b047507e5d112f
