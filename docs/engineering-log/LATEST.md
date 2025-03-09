@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24998
-- when: 2025-03-09T15:33:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 24999
+- when: 2025-03-09T18:09:04Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: 7916acdedf3e7e4d5b860e879da8c8962adc1a9539c4bf6de36b12235c48dd33
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 5f41321a7b15de6abda916abc458233121e4fd548be19903340dd40468686d52
