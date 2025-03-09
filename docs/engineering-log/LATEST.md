@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24990
-- when: 2025-03-09T06:41:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 24991
+- when: 2025-03-09T07:48:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations with better error codes
-- checksum: 7ce843382881f11f910e62fca812e0496492c6e2bc5ed22dff47ee2dd166cd4b
+- kind: feat
+- message: feat: Add project analytics burndown endpoints (#7991)
+- checksum: 6b71de4f07d9213cff501f8c288f46553a8fb8ab21eceb6310afc5e0e82c8d93
