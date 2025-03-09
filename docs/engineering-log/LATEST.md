@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24999
-- when: 2025-03-09T18:09:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25000
+- when: 2025-03-09T18:14:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 5f41321a7b15de6abda916abc458233121e4fd548be19903340dd40468686d52
+- kind: test
+- message: Add load test fixtures for KPI endpoints after incident review
+- checksum: 7efee6b5efc0339852fca0c97f0758c18df1922ba9be210a4fb1dd21e39ad9f3
