@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24997
-- when: 2025-03-09T15:18:27Z
+- commit_index: 24998
+- when: 2025-03-09T15:33:18Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: 53b413a6762a43f7138deac5722b4927f263d4c86c8d50c0152649d33c46502f
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs
+- checksum: 7916acdedf3e7e4d5b860e879da8c8962adc1a9539c4bf6de36b12235c48dd33
