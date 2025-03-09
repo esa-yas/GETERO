@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 24995
-- when: 2025-03-09T11:49:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 24996
+- when: 2025-03-09T13:20:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes for multi-tenant path
-- checksum: 196f299b449eba1cb37c95dd8fc64426f3ddf10c16a62cbbc8c79ce771ba7221
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback (#7996)
+- checksum: 54f4756d049ec58ea245c0ac30ebfca7263d3c2786baf1fe9d5c38e8e2278d45
