@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25020
-- when: 2025-03-10T12:49:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25021
+- when: 2025-03-10T13:06:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state with better error codes
-- checksum: 5a258008bef400e8aeb45b93dbfecc4975c3c39c771992baf843e2e21aa9084e
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs with better error codes
+- checksum: 3b6d714318ea8c04a0a237fe1d3d697a7d903bfff0e537b1f913b4ba3f6f291c
