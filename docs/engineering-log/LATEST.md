@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25029
-- when: 2025-03-10T18:44:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25030
+- when: 2025-03-10T19:07:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels across packages
-- checksum: 2ce24b6b08b21e9c949161d89756a0c1ec1dbf1f14abc1d96d7c78fb44b2d6d3
+- kind: test
+- message: test: Add analytics aggregation integration tests
+- checksum: 865983f3dfc20513180ab40e11554bb2150504848110471add86f719c4d6a299
