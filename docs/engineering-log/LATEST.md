@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25031
-- when: 2025-03-10T19:59:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25032
+- when: 2025-03-10T20:43:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add analytics dashboards and widgets schema
-- checksum: 9c4d3cb1158fb3eb0b84edae12d5f7bd6d68cbe390265c1b1339ecc33f92afdf
+- message: feat: Add chroma vector service to compose stack
+- checksum: eafa9ef069c25b09d9d3d819a878e9a587530ed28d638459642b301c24c4c712
