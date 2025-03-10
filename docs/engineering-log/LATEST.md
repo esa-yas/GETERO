@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25018
-- when: 2025-03-10T12:33:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25019
+- when: 2025-03-10T12:37:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema behind feature flag
-- checksum: c3965fafb28f3743982491dcfe077067c785d5cfa38bc20a472787a6f83e1c49
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: cabc60e2ca8a1a487daea7f8d990f3b3c80cfb66ec186e073bd5b11deb474c68
