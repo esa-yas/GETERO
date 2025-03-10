@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25012
-- when: 2025-03-10T10:16:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25013
+- when: 2025-03-10T10:23:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack
-- checksum: 5bce29b3a114e47bff6782b0b0d62a5b161cb122e379e6f3f8f8a6c733a341ef
+- kind: docs
+- message: docs: Document AI microservice threat model for multi-tenant path
+- checksum: a6a87bfd53f4febea3cc61c987560203dfc7b47f16394174b8d3b021b283c091
