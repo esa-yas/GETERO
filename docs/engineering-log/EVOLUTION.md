@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25016 / 37897
+Progress: 25017 / 37897
 
-- `2025-03-07T21:06:36Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2025-03-08T02:12:25Z` — **Kai Nakamura**: perf: Cache embedding results for duplicate chunks behind feature flag
 - `2025-03-08T02:58:30Z` — **Ava Chen**: security: Enforce SSO session policy scaffolding
 - `2025-03-08T04:46:50Z` — **Ava Chen**: Upgrade LangChain and FastAPI dependencies behind feature flag
@@ -44,3 +43,4 @@ Progress: 25016 / 37897
 - `2025-03-10T10:38:40Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI
 - `2025-03-10T11:26:24Z` — **Theo Martin**: Redact PII from AI prompt logging for multi-tenant path
 - `2025-03-10T11:39:03Z` — **Leo Petrov**: feat: Add analytics dashboards and widgets schema
+- `2025-03-10T11:59:49Z` — **Jonah Blake**: Extract AI client gateway from API modules with better error codes
