@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25026
-- when: 2025-03-10T14:34:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25027
+- when: 2025-03-10T17:20:44Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics
-- checksum: 2f1bab65eda4bf109641274be3883c034be8c9a01842f85efc75754174a168ac
+- kind: test
+- message: test: Add workflow runner failure-path tests after incident review
+- checksum: b268cb003559a1bf71a784d323e845fa762186cc0c3b0cd01117d8dab50b3a7e
