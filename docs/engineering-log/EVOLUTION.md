@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25002 / 37897
+Progress: 25003 / 37897
 
-- `2025-03-07T14:37:56Z` — **Grace Osei**: feat: Add vector store abstraction for knowledge docs
 - `2025-03-07T14:43:48Z` — **Kai Nakamura**: Add load test fixtures for KPI endpoints
 - `2025-03-07T14:47:35Z` — **Noah Okonkwo**: refactor: Extract AI client gateway from API modules in API gateway
 - `2025-03-07T15:15:36Z` — **Leo Petrov**: chore: Bump Next.js to patched security release across packages
@@ -44,3 +43,4 @@ Progress: 25002 / 37897
 - `2025-03-09T18:14:08Z` — **Jonah Blake**: Add load test fixtures for KPI endpoints after incident review
 - `2025-03-09T19:24:20Z` — **Hannah Lind**: Modularize LangChain tool registrations after incident review
 - `2025-03-10T00:55:09Z` — **Jonah Blake**: Add chroma vector service to compose stack
+- `2025-03-10T02:37:16Z` — **Jonah Blake**: Fix embedding batch size overflow behind feature flag
