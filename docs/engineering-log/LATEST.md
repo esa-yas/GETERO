@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25015
-- when: 2025-03-10T11:26:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25016
+- when: 2025-03-10T11:39:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging for multi-tenant path
-- checksum: 70ed3c7b2b3a2cf80d944802bea2bb30872a55e4c01925e0c1fa0ea11399827c
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: 933d5a4420e122cf1a1754a61cb83be8ebeb62d993556c70cb770693b49f487e
