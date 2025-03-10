@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25022
-- when: 2025-03-10T13:10:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25023
+- when: 2025-03-10T13:12:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: security
-- message: security: Isolate vector namespaces per organization after incident review
-- checksum: 21f59e80e707c7193ac445e5e5be2f9073a1d5a17da501f50b5a1455d649a4b6
+- message: Redact PII from AI prompt logging for multi-tenant path
+- checksum: 46d7237c9be8172e762d7b3f044f38b4cae01270f4234324be2b61c21dc251a0
