@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25003
-- when: 2025-03-10T02:37:16Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25004
+- when: 2025-03-10T03:20:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow behind feature flag
-- checksum: 56f8eb480fb577710e24e3562a8fd47c9adfa1d3440cc404b268cfb38afecc0a
+- kind: docs
+- message: docs: Publish analytics metric catalog (#8004)
+- checksum: afaf26e8dac59d29a1218c1f447138e60ed93d37012f409fc72e499c21f815d4
