@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25013
-- when: 2025-03-10T10:23:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25014
+- when: 2025-03-10T10:38:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model for multi-tenant path
-- checksum: a6a87bfd53f4febea3cc61c987560203dfc7b47f16394174b8d3b021b283c091
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI
+- checksum: 26ba89195737bf70e112a12d56cecbfb9d3cb63ce36f1c15feb7f6515feb32a2
