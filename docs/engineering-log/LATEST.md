@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25023
-- when: 2025-03-10T13:12:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25024
+- when: 2025-03-10T13:29:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging for multi-tenant path
-- checksum: 46d7237c9be8172e762d7b3f044f38b4cae01270f4234324be2b61c21dc251a0
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: be345ee0834ec4aacff5fdc9258f24d951e829e4b980f48642367df686956d8a
