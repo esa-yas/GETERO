@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25011
-- when: 2025-03-10T09:19:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25012
+- when: 2025-03-10T10:16:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture for multi-tenant path
-- checksum: b5fdce0955e3d42d3f87a419def2a6ad33e1718e1e0a60a6569cba3e327ee130
+- kind: feat
+- message: Add chroma vector service to compose stack
+- checksum: 5bce29b3a114e47bff6782b0b0d62a5b161cb122e379e6f3f8f8a6c733a341ef
