@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25005
-- when: 2025-03-10T03:47:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25006
+- when: 2025-03-10T05:20:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots (#8005)
-- checksum: d64603fff6d21e00a6201c5449e600e37457d56302b3d09bf1f06f71e85f5cb9
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: 87e0c0db6f06d81bf6e550dcc07f11d4a7d1e54ba97a3f698f0d6ac18948e219
