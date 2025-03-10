@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25014 / 37897
+Progress: 25015 / 37897
 
-- `2025-03-07T20:38:05Z` — **Riley Brooks**: Add AI tutoring agent for LMS lessons
 - `2025-03-07T20:38:15Z` — **Hannah Lind**: docs: Publish analytics metric catalog behind feature flag
 - `2025-03-07T21:06:36Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2025-03-08T02:12:25Z` — **Kai Nakamura**: perf: Cache embedding results for duplicate chunks behind feature flag
@@ -44,3 +43,4 @@ Progress: 25014 / 37897
 - `2025-03-10T10:16:23Z` — **Hannah Lind**: Add chroma vector service to compose stack
 - `2025-03-10T10:23:07Z` — **Elena Rossi**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-03-10T10:38:40Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI
+- `2025-03-10T11:26:24Z` — **Theo Martin**: Redact PII from AI prompt logging for multi-tenant path
