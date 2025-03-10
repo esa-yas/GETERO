@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25030
-- when: 2025-03-10T19:07:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25031
+- when: 2025-03-10T19:59:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: 865983f3dfc20513180ab40e11554bb2150504848110471add86f719c4d6a299
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: 9c4d3cb1158fb3eb0b84edae12d5f7bd6d68cbe390265c1b1339ecc33f92afdf
