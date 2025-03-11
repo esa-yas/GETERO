@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25069
-- when: 2025-03-11T20:44:51Z
+- commit_index: 25070
+- when: 2025-03-11T21:09:20Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: b1c566b7fadaf1442d31e2d4eb0d4a8911389f3bd7ae1d7e1890a43c0ae09baf
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: e9ff3c419f611724bff7aebd1269ea6a30d9ed4ee7ee2a81fe679ccb44c09eb9
