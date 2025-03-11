@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25050 / 37897
+Progress: 25051 / 37897
 
-- `2025-03-10T09:19:50Z` — **Priya Nair**: refactor: Refactor authentication service architecture for multi-tenant path
 - `2025-03-10T10:16:23Z` — **Hannah Lind**: Add chroma vector service to compose stack
 - `2025-03-10T10:23:07Z` — **Elena Rossi**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-03-10T10:38:40Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 25050 / 37897
 - `2025-03-11T12:07:20Z` — **Leo Petrov**: Add vector store abstraction for knowledge docs
 - `2025-03-11T12:13:02Z` — **Kai Nakamura**: Fix Grafana dashboard JSON invalid panel
 - `2025-03-11T13:21:49Z` — **Riley Brooks**: chore: Pin Python dependency hashes in lockfile notes after incident review
+- `2025-03-11T13:22:35Z` — **Riley Brooks**: Add runbook for RAG reindex operations

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25050
-- when: 2025-03-11T13:21:49Z
+- commit_index: 25051
+- when: 2025-03-11T13:22:35Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes after incident review
-- checksum: c5c614e7c6523f965b2f2cc6e46a6149a08c791f7bab025a55e0c3a1e9aa46e1
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 12558be25032ea1383793b9fa657aadb5b67684e6a1b2284c5c26cb84f325633
