@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25034
-- when: 2025-03-11T01:27:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25035
+- when: 2025-03-11T02:43:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: a223ee5e0555f6ac8e420ac3074926a94f7599a0397a7fb9a57c3a0b962d3e13
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: 7e3b40ccd9f7baeca1f267f342881b6a9eb2e688272003a4d70c0d8939321653
