@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25035
-- when: 2025-03-11T02:43:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25036
+- when: 2025-03-11T03:53:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests across packages
-- checksum: 7e3b40ccd9f7baeca1f267f342881b6a9eb2e688272003a4d70c0d8939321653
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: c0661c4213dac38387362f7d5b9c9ed3f37bda4403c8c40c240e137e187f67b6
