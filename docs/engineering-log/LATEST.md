@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25048
-- when: 2025-03-11T12:07:20Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25049
+- when: 2025-03-11T12:13:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs
-- checksum: 4ead0ebf56da281b5e74cae42aa4cde9e5400a57c5952ac750fa0243c05e6f64
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 698671898965b329a28d7b774d1c36c1fd74eed90f9d2a67e89b60ebad3d9931
