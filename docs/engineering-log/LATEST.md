@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25056
-- when: 2025-03-11T14:36:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25057
+- when: 2025-03-11T14:53:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema for multi-tenant path
-- checksum: a18b37a3b61b900a2ac1bb612572b4168e40d3f2d93eb2b28e4600a185d1b736
+- kind: refactor
+- message: Refactor authentication service architecture across packages
+- checksum: 8f10ea1d3664d15bde8fd719e0fd363491f68cd882457cee751e6894fbf1d217
