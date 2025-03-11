@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25054
-- when: 2025-03-11T13:59:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25055
+- when: 2025-03-11T14:03:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 0af76fd7f224c5215d763fb73ec21733323918649236cdfd15c3349224755517
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
+- checksum: 84e2b4a28beda27ca136f6ef66e602074ad47a51baefd17d32ae6b8438258791
