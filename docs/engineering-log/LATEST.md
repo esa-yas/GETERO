@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25055
-- when: 2025-03-11T14:03:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25056
+- when: 2025-03-11T14:36:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
-- checksum: 84e2b4a28beda27ca136f6ef66e602074ad47a51baefd17d32ae6b8438258791
+- kind: feat
+- message: Add analytics dashboards and widgets schema for multi-tenant path
+- checksum: a18b37a3b61b900a2ac1bb612572b4168e40d3f2d93eb2b28e4600a185d1b736
