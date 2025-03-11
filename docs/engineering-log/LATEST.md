@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25043
-- when: 2025-03-11T10:30:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25044
+- when: 2025-03-11T11:09:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation behind feature flag
-- checksum: 617eb5d82e7661bd175fe957d8208fa123ed3594f60e62eb89a39f15a3c0918a
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers
+- checksum: a565f53d9a0a924ae4f1e461e16624fbb48e4d8c64290ba358900e77fbb42502
