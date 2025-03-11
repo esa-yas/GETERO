@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25046
-- when: 2025-03-11T11:44:33Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25047
+- when: 2025-03-11T11:55:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model
-- checksum: 809c237f824de09cb3e17eeadfbcc15acf544fb72d2aaab0c6b7fed520ed933c
+- kind: docs
+- message: docs: Document Kubernetes capacity planning with better error codes
+- checksum: fb3cb415cfbd662f92eeaffe1338da4d5af64151c2faf0352c211bde44c416cc
