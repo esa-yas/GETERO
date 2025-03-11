@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25058
-- when: 2025-03-11T14:59:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25059
+- when: 2025-03-11T15:14:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 07a26ea70cfc1af2a3ae6874bef7c935672c633594e2dc9e11dbe93522355988
+- kind: fix
+- message: fix: Fix workflow run stuck in running state with better error codes
+- checksum: 2925cad2f85cc28c59f33ed1d370ea441ab05a587885310215f67a3735109398
