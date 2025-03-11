@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25060
-- when: 2025-03-11T16:04:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25061
+- when: 2025-03-11T16:10:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: 8a3a7753733eb81f8258e928c321c7a70da034bc103a3b36227b2961d1f631f8
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: 4e88861a6321ac6e2be891b637a2b9cc6db1f6b58da4e7358f485ecc83945c3e
