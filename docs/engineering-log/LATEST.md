@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25064
-- when: 2025-03-11T18:24:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25065
+- when: 2025-03-11T18:43:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests
-- checksum: 2d4f0b7d86d361c87e20ecd45b7d320e5a4964a642eaffb37a0e004f7f559243
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: dd4b62c3e190fe7dcc8fa9f5dd2674f2299052e9c17fd61021673ed392ace2e6

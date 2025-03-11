@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25064 / 37897
+Progress: 25065 / 37897
 
-- `2025-03-10T14:03:17Z` — **Sofia Park**: Add analytics dashboards and widgets schema in API gateway
 - `2025-03-10T14:34:23Z` — **Priya Nair**: Add employee analytics retention metrics
 - `2025-03-10T17:20:44Z` — **Ava Chen**: test: Add workflow runner failure-path tests after incident review
 - `2025-03-10T18:36:47Z` — **Marcus Webb**: fix: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 25064 / 37897
 - `2025-03-11T16:51:32Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service behind feature flag
 - `2025-03-11T17:33:03Z` — **Theo Martin**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-03-11T18:24:33Z` — **Amira Hassan**: Add Kubernetes deployment manifests
+- `2025-03-11T18:43:23Z` — **Sofia Park**: Update ADR for vector database choice
