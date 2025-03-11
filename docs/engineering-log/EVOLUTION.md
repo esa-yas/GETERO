@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25061 / 37897
+Progress: 25062 / 37897
 
-- `2025-03-10T13:10:57Z` — **Kai Nakamura**: security: Isolate vector namespaces per organization after incident review
 - `2025-03-10T13:12:18Z` — **Diego Alvarez**: Redact PII from AI prompt logging for multi-tenant path
 - `2025-03-10T13:29:54Z` — **Theo Martin**: feat: Add LangGraph assistant state machine
 - `2025-03-10T14:03:17Z` — **Sofia Park**: Add analytics dashboards and widgets schema in API gateway
@@ -44,3 +43,4 @@ Progress: 25061 / 37897
 - `2025-03-11T15:14:03Z` — **Amira Hassan**: fix: Fix workflow run stuck in running state with better error codes
 - `2025-03-11T16:04:54Z` — **Amira Hassan**: security: Harden service-to-service mTLS documentation
 - `2025-03-11T16:10:41Z` — **Ava Chen**: fix: Fix k8s probe path mismatch for AI service
+- `2025-03-11T16:51:32Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service behind feature flag
