@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25036
-- when: 2025-03-11T03:53:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25037
+- when: 2025-03-11T07:31:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
-- checksum: c0661c4213dac38387362f7d5b9c9ed3f37bda4403c8c40c240e137e187f67b6
+- message: fix: Fix workflow run stuck in running state
+- checksum: 8455bab2558d79ea97e8f4b5ebecfc4bf27829034a312f7af1bbc7903ac18c0f
