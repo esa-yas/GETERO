@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25098
-- when: 2025-03-12T20:53:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25099
+- when: 2025-03-12T23:17:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics behind feature flag
-- checksum: 9fb6777f112c9caa659c5bcb69f7737ab3f52ee398da04335fb1a4bbc84a38e1
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 261f4a9ad99aa4329dc758ff8e10533ba02a39a56c5d3a5990fc7832c60af207
