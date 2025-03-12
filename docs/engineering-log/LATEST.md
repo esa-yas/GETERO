@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25092
-- when: 2025-03-12T17:08:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25093
+- when: 2025-03-12T17:26:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API after incident review
-- checksum: 4a85c1d6ab92e58ad17db89db1e7e2a462f02a5e3b9c0ab2d559528140f5459b
+- kind: fix
+- message: Fix workflow run stuck in running state behind feature flag
+- checksum: fd9c37bb4653b263d89462ecb7810b550a1774dd991eeb67abae74584474185a
