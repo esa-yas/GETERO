@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25083
-- when: 2025-03-12T13:07:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25084
+- when: 2025-03-12T13:38:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: e0e1213758937a7c5578897314f388b853bc0b315dd66f6b6acbf7f3a8efc7df
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 932d7f6b87bc69dad388b09e295344ab63e4d272863b93541f66444bd8f0f578
