@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25090
-- when: 2025-03-12T15:21:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25091
+- when: 2025-03-12T16:14:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release behind feature flag
-- checksum: dc639c1aab0160a91465268666e40a39edfecc9894d8322886fbc0e0d3748fe4
+- kind: test
+- message: test: Add AI health and rag unit tests in API gateway
+- checksum: 5a829dc21f54f1824494dd2d33c2848e9787e76401ed3bc87a835923345194ae
