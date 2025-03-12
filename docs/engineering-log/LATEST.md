@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25085
-- when: 2025-03-12T14:00:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25086
+- when: 2025-03-12T14:08:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 3bda4acbe7b8c2b9135262d8b84185b79ea581fe5e6a216337c06bc58797c8c1
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: ef75f0253d7bce8789e602f062c7616ae6914fbf4653e4a73da70c9ac0d9d704
