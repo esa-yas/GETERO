@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25078
-- when: 2025-03-12T08:49:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25079
+- when: 2025-03-12T10:39:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests (#8078)
-- checksum: 4ad1feb6785bffc7bc6942d7480769498d7d6ba49a19d494f9e2a92ee84749c6
+- kind: chore
+- message: Align compose healthchecks across services behind feature flag
+- checksum: 046df0a8cc154e572f29ee89abfae3dad9514c65939287050c3a7bfcf36fa44b
