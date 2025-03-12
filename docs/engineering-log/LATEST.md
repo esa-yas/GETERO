@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25080
-- when: 2025-03-12T10:43:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25081
+- when: 2025-03-12T11:17:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging for multi-tenant path
-- checksum: a6d32dcaf598602396cbf9ae581a240bb2fe21d910f9e6d666e4c5e872a8d203
+- kind: docs
+- message: Document AI microservice threat model across packages
+- checksum: b27a19f68fab9a18765d5aec46c7ceb30865ecc8b1b0acca0fa9efe725315d0d
