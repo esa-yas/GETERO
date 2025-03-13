@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25113
-- when: 2025-03-13T16:42:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25114
+- when: 2025-03-13T16:45:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine for multi-tenant path
-- checksum: 72d8249a620f2964dd03e8b863b9c90251680ed088f2351ceb7c0b3f5a653c31
+- message: feat: Add meeting summary generation workflow
+- checksum: 1494eb84d4adf150150c62f6341d742c0bac19bf5a6f4bfb385e919c674270a2
