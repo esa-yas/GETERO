@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25110
-- when: 2025-03-13T12:49:30Z
+- commit_index: 25111
+- when: 2025-03-13T16:13:06Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints with better error codes
-- checksum: c68e40ab6fac80890013948f447d2aaf64cb0008886e3b575782a0580aeda5bc
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 3e91b5e0dd4fcb7971e310cb33b0e7fff6428abf02dff4f43d7bfb0c5836d4a1
