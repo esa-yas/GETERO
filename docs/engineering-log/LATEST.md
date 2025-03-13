@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25119
-- when: 2025-03-13T17:16:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25120
+- when: 2025-03-13T18:05:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service after incident review
-- checksum: f39ede13439929994e26a4662189b8425576b5d2c0f4c508f3b59e1365168cfc
+- kind: docs
+- message: Document AI microservice threat model behind feature flag
+- checksum: c1c563ec758da1044e144bce8fe1e09ae16c9e7516e7a5acf3768d027cfea76d
