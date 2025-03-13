@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25121
-- when: 2025-03-13T18:34:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25122
+- when: 2025-03-13T19:02:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 1838509c5618470a2f5eb664dd40d6883a4853c0a898bd2a26221aed872d6eff
+- kind: security
+- message: security: Isolate vector namespaces per organization across packages
+- checksum: 00f5bec39cb9916c3c0238afa19a44f645c5a1101e36a5cb40812899edaf65fa
