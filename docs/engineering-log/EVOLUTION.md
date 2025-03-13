@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25123 / 37897
+Progress: 25124 / 37897
 
-- `2025-03-12T13:38:37Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim
 - `2025-03-12T14:00:47Z` — **Noah Okonkwo**: test: Add load test fixtures for KPI endpoints
 - `2025-03-12T14:08:14Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-03-12T14:26:27Z` — **Noah Okonkwo**: fix: Fix Redis cache stampede on KPI endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 25123 / 37897
 - `2025-03-13T18:34:44Z` — **Noah Okonkwo**: Cache embedding results for duplicate chunks
 - `2025-03-13T19:02:54Z` — **Diego Alvarez**: security: Isolate vector namespaces per organization across packages
 - `2025-03-13T19:32:41Z` — **Marcus Webb**: Add project analytics burndown endpoints
+- `2025-03-13T19:33:42Z` — **Noah Okonkwo**: feat: Add project analytics burndown endpoints
