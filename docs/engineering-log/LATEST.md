@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25118
-- when: 2025-03-13T17:15:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25119
+- when: 2025-03-13T17:16:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: f6aa0f75405ea65ef37b4453a26ef71500ffe7a3c63f009ba26f5e6dc7466a37
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service after incident review
+- checksum: f39ede13439929994e26a4662189b8425576b5d2c0f4c508f3b59e1365168cfc
