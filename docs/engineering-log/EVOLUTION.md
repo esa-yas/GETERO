@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25102 / 37897
+Progress: 25103 / 37897
 
-- `2025-03-11T17:33:03Z` — **Theo Martin**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-03-11T18:24:33Z` — **Amira Hassan**: Add Kubernetes deployment manifests
 - `2025-03-11T18:43:23Z` — **Sofia Park**: Update ADR for vector database choice
 - `2025-03-11T19:42:25Z` — **Elena Rossi**: fix: Fix Grafana dashboard JSON invalid panel with better error codes
@@ -44,3 +43,4 @@ Progress: 25102 / 37897
 - `2025-03-13T02:18:35Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-03-13T05:38:36Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
 - `2025-03-13T05:54:49Z` — **Diego Alvarez**: Add vector store abstraction for knowledge docs with better error codes
+- `2025-03-13T07:25:57Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service after incident review

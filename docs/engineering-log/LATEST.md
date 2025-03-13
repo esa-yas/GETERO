@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25102
-- when: 2025-03-13T05:54:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25103
+- when: 2025-03-13T07:25:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs with better error codes
-- checksum: 5e5f4a15297dc5a563ebb7d4413a93dc76ca921d0ad58d3d21038b7c849e0fcb
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service after incident review
+- checksum: 4e6ac517ddd757974325873bfd3adb8f6743a4e8826196565351513958337d6a
