@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25124
-- when: 2025-03-13T19:33:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25125
+- when: 2025-03-13T19:59:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: 7f3f56be783b77ec61a519f130442c8d58daa5e733323b3f3206a2339da90d0d
+- message: feat: Add vector store abstraction for knowledge docs
+- checksum: ab3c28ce6645a87ae77bcaf413a0b6d70700eb51b6ef00d2e8db6dd7bacccd7f
