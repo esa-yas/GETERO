@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25114
-- when: 2025-03-13T16:45:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25115
+- when: 2025-03-13T17:07:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow
-- checksum: 1494eb84d4adf150150c62f6341d742c0bac19bf5a6f4bfb385e919c674270a2
+- kind: docs
+- message: Publish analytics metric catalog (#8115)
+- checksum: bd7c07ab42f3098fdbdb6bb001ccef0c48afa7d28cf6a080403b1be7c6dd8210
