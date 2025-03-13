@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25126
-- when: 2025-03-13T20:18:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25127
+- when: 2025-03-13T20:27:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs
-- checksum: 279a47c6a60a2a0e96fe7a231f4a5b88c5d26813d7d5270c96057247922419df
+- kind: refactor
+- message: Refactor authentication service architecture for multi-tenant path
+- checksum: ab61ac793907cb486c0242b4786d2282b15288f02817bd0533e4af63e94bc6a1
