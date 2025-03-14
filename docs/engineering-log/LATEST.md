@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25159
-- when: 2025-03-14T20:49:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25160
+- when: 2025-03-14T20:59:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges after incident review
-- checksum: 88e5d5adc99b13d315334fb26761e3ec07d48ece5766ef4cf20b60fc90c51223
+- kind: feat
+- message: Add RAG document ingest pipeline
+- checksum: dc15dfc6a78aa7f908f1bcd1ce46073af3fb36fdbdc994c546c1d0151c835f69
