@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25140
-- when: 2025-03-14T11:28:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25141
+- when: 2025-03-14T11:52:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests for multi-tenant path
-- checksum: 2e3ade9b77b32f8b2b03792945770f244e5a0cbdced70606edeed493d71495b1
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: 46ac34afe20c68df8a912932a690032cec8cd10ac49d5b22d88df3bb127cad99

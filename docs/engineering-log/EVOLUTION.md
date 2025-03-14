@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25140 / 37897
+Progress: 25141 / 37897
 
-- `2025-03-13T05:38:36Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
 - `2025-03-13T05:54:49Z` — **Diego Alvarez**: Add vector store abstraction for knowledge docs with better error codes
 - `2025-03-13T07:25:57Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2025-03-13T08:25:44Z` — **Kai Nakamura**: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 25140 / 37897
 - `2025-03-14T11:01:09Z` — **Riley Brooks**: test: Expand e2e coverage for AI assistant UI after incident review
 - `2025-03-14T11:11:17Z` — **Sofia Park**: feat: Add distributed tracing hooks
 - `2025-03-14T11:28:39Z` — **Amira Hassan**: Add analytics aggregation integration tests for multi-tenant path
+- `2025-03-14T11:52:01Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service in API gateway
