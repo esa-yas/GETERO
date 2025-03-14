@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25158
-- when: 2025-03-14T20:41:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25159
+- when: 2025-03-14T20:49:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: dfb9f95f43b905387a12463a8f4e5bc5122247a7e825ecf2014c58ddbd5e2731
+- kind: fix
+- message: Fix analytics timezone bucket edges after incident review
+- checksum: 88e5d5adc99b13d315334fb26761e3ec07d48ece5766ef4cf20b60fc90c51223
