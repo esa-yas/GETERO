@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25156 / 37897
+Progress: 25157 / 37897
 
-- `2025-03-13T17:12:23Z` — **Diego Alvarez**: perf: Cache embedding results for duplicate chunks with better error codes
 - `2025-03-13T17:15:24Z` — **Marcus Webb**: feat: Add AI-generated executive report endpoint
 - `2025-03-13T17:16:54Z` — **Theo Martin**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2025-03-13T18:05:07Z` — **Marcus Webb**: Document AI microservice threat model behind feature flag
@@ -44,3 +43,4 @@ Progress: 25156 / 37897
 - `2025-03-14T16:44:25Z` — **Leo Petrov**: chore: Update CI to build AI docker image
 - `2025-03-14T19:03:04Z` — **Jonah Blake**: chore: Update CI to build AI docker image across packages
 - `2025-03-14T19:42:31Z` — **Grace Osei**: Fix workflow run stuck in running state behind feature flag
+- `2025-03-14T20:32:58Z` — **Hannah Lind**: test: Add workflow runner failure-path tests in API gateway
