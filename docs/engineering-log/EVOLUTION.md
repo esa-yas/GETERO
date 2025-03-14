@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25130 / 37897
+Progress: 25131 / 37897
 
-- `2025-03-12T16:14:21Z` — **Diego Alvarez**: test: Add AI health and rag unit tests in API gateway
 - `2025-03-12T17:08:25Z` — **Grace Osei**: feat: Add company knowledge assistant chat API after incident review
 - `2025-03-12T17:26:01Z` — **Ava Chen**: Fix workflow run stuck in running state behind feature flag
 - `2025-03-12T18:10:28Z` — **Ava Chen**: chore: Upgrade LangChain and FastAPI dependencies after incident review
@@ -44,3 +43,4 @@ Progress: 25130 / 37897
 - `2025-03-13T21:41:10Z` — **Riley Brooks**: refactor: Split analytics compute from presentation APIs
 - `2025-03-13T21:52:27Z` — **Hannah Lind**: docs: Document AI microservice threat model
 - `2025-03-14T00:40:38Z` — **Ava Chen**: Add LangGraph assistant state machine across packages
+- `2025-03-14T04:23:37Z` — **Ava Chen**: fix: Fix k8s probe path mismatch for AI service in API gateway
