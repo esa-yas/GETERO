@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25148
-- when: 2025-03-14T14:41:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25149
+- when: 2025-03-14T15:02:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add workflow runner failure-path tests in API gateway
-- checksum: b5f0e193fee07725e32ef269f485710b4fce8094c2e36994ec81e100ae018404
+- message: Add load test fixtures for KPI endpoints
+- checksum: a9458ab9df60e2c1ec70d706a3ff680186655ae4345fdd584dc42e58464d5530
