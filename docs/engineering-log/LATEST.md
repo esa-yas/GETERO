@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25142
-- when: 2025-03-14T11:59:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25143
+- when: 2025-03-14T12:16:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline with better error codes
-- checksum: b5f1f1bd1e3bdb6420afced7d48617fd0850b623b5d1e0e95dbaca57a28da577
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 76655210090b2cf8fcf9618264ae2d761b3239dc84b2293a87fd4fa506fd4a15
