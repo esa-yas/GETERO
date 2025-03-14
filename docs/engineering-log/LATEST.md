@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25144
-- when: 2025-03-14T12:54:39Z
+- commit_index: 25145
+- when: 2025-03-14T12:55:41Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks behind feature flag
-- checksum: 26f80d031e449dbbec4536ac82da054b87b9bba3fa03bf1e3a6cefc5a5b79e33
+- kind: feat
+- message: Add natural language analytics query agent
+- checksum: 0a634aeca90849f70564fbef702f8e87a6ca6ddf2300a581194c8b98cbaadffa
