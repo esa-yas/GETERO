@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25143
-- when: 2025-03-14T12:16:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25144
+- when: 2025-03-14T12:54:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 76655210090b2cf8fcf9618264ae2d761b3239dc84b2293a87fd4fa506fd4a15
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks behind feature flag
+- checksum: 26f80d031e449dbbec4536ac82da054b87b9bba3fa03bf1e3a6cefc5a5b79e33
