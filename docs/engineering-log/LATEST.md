@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25152
-- when: 2025-03-14T16:30:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25153
+- when: 2025-03-14T16:39:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema behind feature flag
-- checksum: 433859bbc6670a39dbf0f8e97a44fcca91b8a6455b0428daaba67eea35319af8
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: 3832bd762bd191846f21d83bcc29c7a1ed2c20475ee23bfac8bd0f6d83c8320e
