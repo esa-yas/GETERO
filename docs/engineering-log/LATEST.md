@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25141
-- when: 2025-03-14T11:52:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25142
+- when: 2025-03-14T11:59:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service in API gateway
-- checksum: 46ac34afe20c68df8a912932a690032cec8cd10ac49d5b22d88df3bb127cad99
+- kind: feat
+- message: Add RAG document ingest pipeline with better error codes
+- checksum: b5f1f1bd1e3bdb6420afced7d48617fd0850b623b5d1e0e95dbaca57a28da577
