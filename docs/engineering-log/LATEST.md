@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25160
-- when: 2025-03-14T20:59:30Z
+- commit_index: 25161
+- when: 2025-03-14T21:44:47Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline
-- checksum: dc15dfc6a78aa7f908f1bcd1ce46073af3fb36fdbdc994c546c1d0151c835f69
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 9563e2aecd092f14f2731feb67b42961126428aa36e046d3fd5ed310cdf09754
