@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25145
-- when: 2025-03-14T12:55:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25146
+- when: 2025-03-14T14:06:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent
-- checksum: 0a634aeca90849f70564fbef702f8e87a6ca6ddf2300a581194c8b98cbaadffa
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: ae77551ee8b263df19f966e2792705bf5ec86c302872e8bbf0a786e62370da6f
