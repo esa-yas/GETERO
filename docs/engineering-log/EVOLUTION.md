@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25147 / 37897
+Progress: 25148 / 37897
 
-- `2025-03-13T11:20:27Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-03-13T11:24:21Z` — **Ava Chen**: chore: Bump Next.js to patched security release
 - `2025-03-13T12:49:30Z` — **Diego Alvarez**: Add project analytics burndown endpoints with better error codes
 - `2025-03-13T16:13:06Z` — **Diego Alvarez**: refactor: Refactor authentication service architecture
@@ -44,3 +43,4 @@ Progress: 25147 / 37897
 - `2025-03-14T12:55:41Z` — **Hannah Lind**: Add natural language analytics query agent
 - `2025-03-14T14:06:38Z` — **Marcus Webb**: Add allowlist for outbound AI tool calls
 - `2025-03-14T14:18:20Z` — **Kai Nakamura**: Fix Redis cache stampede on KPI endpoints in API gateway
+- `2025-03-14T14:41:02Z` — **Leo Petrov**: test: Add workflow runner failure-path tests in API gateway
