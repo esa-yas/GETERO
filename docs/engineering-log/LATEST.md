@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25168
-- when: 2025-03-15T12:31:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25169
+- when: 2025-03-15T17:27:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow behind feature flag
-- checksum: bdfdd3ab91d93fbec08bdbf29d00d73e1e8c710b2fc5ebaef77523dad1f056de
+- kind: security
+- message: Enforce SSO session policy scaffolding (#8169)
+- checksum: af84984b10fb54fcb549eee1a89294cb153d6c5f97d16e33a4ec83f8d10350db
