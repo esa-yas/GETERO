@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25165
-- when: 2025-03-15T09:23:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25166
+- when: 2025-03-15T12:04:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations behind feature flag
-- checksum: 81e2e87191e7224cb4a26af4aeebe49394f52801d96e1df8b20a1b070f4441e2
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI (#8166)
+- checksum: 05df317381e5fb78bf32f9fd09eab5f2b2264be465eb77ec34393ea8f273b2f3
