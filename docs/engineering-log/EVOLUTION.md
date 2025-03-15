@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25164 / 37897
+Progress: 25165 / 37897
 
-- `2025-03-13T19:59:52Z` — **Diego Alvarez**: feat: Add vector store abstraction for knowledge docs
 - `2025-03-13T20:18:23Z` — **Theo Martin**: Add read-replica routing guidance in docs
 - `2025-03-13T20:27:38Z` — **Grace Osei**: Refactor authentication service architecture for multi-tenant path
 - `2025-03-13T21:41:10Z` — **Riley Brooks**: refactor: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 25164 / 37897
 - `2025-03-14T21:59:11Z` — **Ava Chen**: refactor: Modularize LangChain tool registrations (#8162)
 - `2025-03-14T23:06:49Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-03-15T02:14:24Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback
+- `2025-03-15T09:23:28Z` — **Riley Brooks**: refactor: Modularize LangChain tool registrations behind feature flag
