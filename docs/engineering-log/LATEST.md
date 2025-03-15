@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25166
-- when: 2025-03-15T12:04:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25167
+- when: 2025-03-15T12:13:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI (#8166)
-- checksum: 05df317381e5fb78bf32f9fd09eab5f2b2264be465eb77ec34393ea8f273b2f3
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks after incident review
+- checksum: 41abd231da5a6c04413ce9bc41d7750a7eef04acd1f8d35dfbb8ca64820aa015
