@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25182
-- when: 2025-03-16T15:23:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25183
+- when: 2025-03-16T20:08:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding behind feature flag
-- checksum: 3f78652d5873d890569c811d90785f66389de84625542080ab13f66c3db25fbf
+- kind: feat
+- message: feat: Add natural language analytics query agent (#8183)
+- checksum: 38fe470c9cda61812d61c3ce111204d29e3c18736df509dd889c4b06ab4cbff3
