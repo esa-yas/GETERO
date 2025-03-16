@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25172
-- when: 2025-03-15T20:56:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25173
+- when: 2025-03-16T02:47:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 00ed4b9a71637d6a9a2cdc7397796fc308808a450064ab8a879ab883abf68749
+- kind: test
+- message: test: Add workflow runner failure-path tests with better error codes
+- checksum: 8514d9817e59f1baf06693e9e6ca831dfe80fe44675c032cb53d472526da7cef
