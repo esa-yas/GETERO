@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25178
-- when: 2025-03-16T11:19:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25179
+- when: 2025-03-16T11:39:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel in API gateway
-- checksum: a06023e0e7cab1fb3d8a0da31cdbd2a2d95045112727f02c4c0a9198312d6266
+- kind: chore
+- message: Update CI to build AI docker image with better error codes
+- checksum: 0d8ccc574aadc9b312c834e7267833ebd4449889d5e7015d001844e86cbdf45d
