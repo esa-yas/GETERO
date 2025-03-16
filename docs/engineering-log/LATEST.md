@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25181
-- when: 2025-03-16T15:22:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25182
+- when: 2025-03-16T15:23:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels (#8181)
-- checksum: 8d839add750f3f73357632fb1ce5b30156dbe339c2b1ec08f9e4f1850d70cabb
+- kind: security
+- message: Enforce SSO session policy scaffolding behind feature flag
+- checksum: 3f78652d5873d890569c811d90785f66389de84625542080ab13f66c3db25fbf
