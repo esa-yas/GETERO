@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25176
-- when: 2025-03-16T10:29:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25177
+- when: 2025-03-16T11:12:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state with better error codes
-- checksum: 58f4204c72952ae4f3956f5a1735314b000c96c808643b57802246a42163aaa7
+- kind: feat
+- message: Add automated workflow definition model in API gateway
+- checksum: 0ab83a6bf98a5cbbb50f8ccc7526005566dded2382891d62625d761fae6b1096
