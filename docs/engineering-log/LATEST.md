@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25174
-- when: 2025-03-16T07:34:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25175
+- when: 2025-03-16T10:13:38Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations for multi-tenant path
-- checksum: 06646a34296a4ccb4722e3500d09dec00b49becd3662253e82352ddb2322c8e5
+- kind: test
+- message: Expand e2e coverage for AI assistant UI across packages
+- checksum: a2efb63fc383e473a8a7658812aa84c0af0c09a9e02d9f62028cf06e5f27bf68
