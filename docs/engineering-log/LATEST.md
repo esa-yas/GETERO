@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25175
-- when: 2025-03-16T10:13:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25176
+- when: 2025-03-16T10:29:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI across packages
-- checksum: a2efb63fc383e473a8a7658812aa84c0af0c09a9e02d9f62028cf06e5f27bf68
+- kind: fix
+- message: fix: Fix workflow run stuck in running state with better error codes
+- checksum: 58f4204c72952ae4f3956f5a1735314b000c96c808643b57802246a42163aaa7
