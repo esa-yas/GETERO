@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25191
-- when: 2025-03-17T08:50:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25192
+- when: 2025-03-17T08:52:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning for multi-tenant path
-- checksum: 7b544920c14619d2e32d705060f73def37f1f249ce23171c284412e504c1bcac
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: f61925ad22a08c27e83080f1f13397d9d25032acf0dbd64fe4dc3aa7ca921f49
