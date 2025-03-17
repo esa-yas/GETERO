@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25204
-- when: 2025-03-17T16:32:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25205
+- when: 2025-03-17T16:52:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: b379534d7e77a30c1c43e8eae099ef7faa2cd58ed34470aefac7412295bf3f0f
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: f61607e5cc66488216975fd18aace52cd7d415fe568c1c43f50e3b6db8c158ab
