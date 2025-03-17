@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25209 / 37897
+Progress: 25210 / 37897
 
-- `2025-03-15T18:49:11Z` — **Jonah Blake**: test: Add analytics aggregation integration tests behind feature flag
 - `2025-03-15T20:53:11Z` — **Jonah Blake**: fix: Fix analytics timezone bucket edges with better error codes
 - `2025-03-15T20:56:51Z` — **Jonah Blake**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-03-16T02:47:49Z` — **Hannah Lind**: test: Add workflow runner failure-path tests with better error codes
@@ -44,3 +43,4 @@ Progress: 25209 / 37897
 - `2025-03-17T18:36:15Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation after incident review
 - `2025-03-17T19:40:51Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback after incident review
 - `2025-03-17T20:01:45Z` — **Amira Hassan**: Update CI to build AI docker image
+- `2025-03-17T20:12:46Z` — **Kai Nakamura**: Add chroma vector service to compose stack
