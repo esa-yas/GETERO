@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25190
-- when: 2025-03-17T07:44:12Z
+- commit_index: 25191
+- when: 2025-03-17T08:50:36Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges across packages
-- checksum: 8a40a1eae46784a76fc0e3171d7a44772c2c547cae0d0a306cecbca2a48cb9b4
+- kind: docs
+- message: Document Kubernetes capacity planning for multi-tenant path
+- checksum: 7b544920c14619d2e32d705060f73def37f1f249ce23171c284412e504c1bcac
