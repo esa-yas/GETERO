@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25202 / 37897
+Progress: 25203 / 37897
 
-- `2025-03-14T23:06:49Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-03-15T02:14:24Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback
 - `2025-03-15T09:23:28Z` — **Riley Brooks**: refactor: Modularize LangChain tool registrations behind feature flag
 - `2025-03-15T12:04:53Z` — **Kai Nakamura**: test: Expand e2e coverage for AI assistant UI (#8166)
@@ -44,3 +43,4 @@ Progress: 25202 / 37897
 - `2025-03-17T13:23:50Z` — **Hannah Lind**: security: Isolate vector namespaces per organization after incident review
 - `2025-03-17T14:43:59Z` — **Noah Okonkwo**: refactor: Modularize LangChain tool registrations across packages
 - `2025-03-17T15:16:30Z` — **Theo Martin**: Add vector store abstraction for knowledge docs across packages
+- `2025-03-17T15:22:56Z` — **Marcus Webb**: Add vector store abstraction for knowledge docs with better error codes
