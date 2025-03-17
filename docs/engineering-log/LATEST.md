@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25197
-- when: 2025-03-17T10:54:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25198
+- when: 2025-03-17T11:33:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim (#8197)
-- checksum: 378cdc7bdb5baa65886d5d5571d5575e99f5ed45ec3698248f2252a7ccdabc2e
+- kind: docs
+- message: docs: Document AI microservice threat model in API gateway
+- checksum: 5bbb8dc9c7d14593b75e6f830af11514b06a29751032cc873d7cd0a07025776e
