@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25211 / 37897
+Progress: 25212 / 37897
 
-- `2025-03-15T20:56:51Z` — **Jonah Blake**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-03-16T02:47:49Z` — **Hannah Lind**: test: Add workflow runner failure-path tests with better error codes
 - `2025-03-16T07:34:46Z` — **Sofia Park**: docs: Add runbook for RAG reindex operations for multi-tenant path
 - `2025-03-16T10:13:38Z` — **Riley Brooks**: Expand e2e coverage for AI assistant UI across packages
@@ -44,3 +43,4 @@ Progress: 25211 / 37897
 - `2025-03-17T20:01:45Z` — **Amira Hassan**: Update CI to build AI docker image
 - `2025-03-17T20:12:46Z` — **Kai Nakamura**: Add chroma vector service to compose stack
 - `2025-03-17T20:13:18Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- `2025-03-17T20:21:21Z` — **Kai Nakamura**: Fix embedding batch size overflow (#8212)
