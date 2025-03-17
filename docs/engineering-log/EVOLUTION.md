@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25213 / 37897
+Progress: 25214 / 37897
 
-- `2025-03-16T07:34:46Z` — **Sofia Park**: docs: Add runbook for RAG reindex operations for multi-tenant path
 - `2025-03-16T10:13:38Z` — **Riley Brooks**: Expand e2e coverage for AI assistant UI across packages
 - `2025-03-16T10:29:46Z` — **Jonah Blake**: fix: Fix workflow run stuck in running state with better error codes
 - `2025-03-16T11:12:50Z` — **Riley Brooks**: Add automated workflow definition model in API gateway
@@ -44,3 +43,4 @@ Progress: 25213 / 37897
 - `2025-03-17T20:13:18Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2025-03-17T20:21:21Z` — **Kai Nakamura**: Fix embedding batch size overflow (#8212)
 - `2025-03-17T22:28:31Z` — **Ava Chen**: Fix Grafana dashboard JSON invalid panel
+- `2025-03-17T22:39:10Z` — **Marcus Webb**: perf: Optimize vector similarity search filters by org with better error codes
