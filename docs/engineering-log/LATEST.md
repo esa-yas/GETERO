@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25203
-- when: 2025-03-17T15:22:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25204
+- when: 2025-03-17T16:32:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs with better error codes
-- checksum: 791e3c269214950acea276ece2275eb15a6a78be24ecad83d05c18d8e180c86d
+- kind: docs
+- message: docs: Publish analytics metric catalog
+- checksum: b379534d7e77a30c1c43e8eae099ef7faa2cd58ed34470aefac7412295bf3f0f
