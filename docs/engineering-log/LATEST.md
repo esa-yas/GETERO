@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25208
-- when: 2025-03-17T19:40:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25209
+- when: 2025-03-17T20:01:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback after incident review
-- checksum: 5c0e200afa45e1b7547cd3c99cdb92010ce768d4a3d859ced36d687fa44384f5
+- kind: chore
+- message: Update CI to build AI docker image
+- checksum: 730e324e4eb89771a8e32fc9f02ec47319c4d3662952739e26f6b6f37ae8c02b

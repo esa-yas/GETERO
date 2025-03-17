@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25208 / 37897
+Progress: 25209 / 37897
 
-- `2025-03-15T17:27:31Z` — **Marcus Webb**: Enforce SSO session policy scaffolding (#8169)
 - `2025-03-15T18:49:11Z` — **Jonah Blake**: test: Add analytics aggregation integration tests behind feature flag
 - `2025-03-15T20:53:11Z` — **Jonah Blake**: fix: Fix analytics timezone bucket edges with better error codes
 - `2025-03-15T20:56:51Z` — **Jonah Blake**: fix: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 25208 / 37897
 - `2025-03-17T16:57:20Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow across packages
 - `2025-03-17T18:36:15Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation after incident review
 - `2025-03-17T19:40:51Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback after incident review
+- `2025-03-17T20:01:45Z` — **Amira Hassan**: Update CI to build AI docker image
