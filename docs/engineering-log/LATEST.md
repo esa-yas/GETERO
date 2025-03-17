@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25195
-- when: 2025-03-17T10:38:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25196
+- when: 2025-03-17T10:41:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests for multi-tenant path
-- checksum: 47c385bc2196c124afe73a2cc1110114b63824145b8b7035ac182a2e4bbe8b32
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback across packages
+- checksum: 7e6871c7ff406159d73d32b98d96ee4b82aae2975bae5864ef8a98966b9e3bb7
