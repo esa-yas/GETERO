@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25207
-- when: 2025-03-17T18:36:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25208
+- when: 2025-03-17T19:40:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation after incident review
-- checksum: 90ed4a1c2e54eba54340766354702416fb1dbe90351d3b55e177c9eb8c87c98d
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback after incident review
+- checksum: 5c0e200afa45e1b7547cd3c99cdb92010ce768d4a3d859ced36d687fa44384f5

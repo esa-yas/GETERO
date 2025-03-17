@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25207 / 37897
+Progress: 25208 / 37897
 
-- `2025-03-15T12:31:36Z` — **Ava Chen**: feat: Add meeting summary generation workflow behind feature flag
 - `2025-03-15T17:27:31Z` — **Marcus Webb**: Enforce SSO session policy scaffolding (#8169)
 - `2025-03-15T18:49:11Z` — **Jonah Blake**: test: Add analytics aggregation integration tests behind feature flag
 - `2025-03-15T20:53:11Z` — **Jonah Blake**: fix: Fix analytics timezone bucket edges with better error codes
@@ -44,3 +43,4 @@ Progress: 25207 / 37897
 - `2025-03-17T16:52:09Z` — **Marcus Webb**: chore: Align compose healthchecks across services
 - `2025-03-17T16:57:20Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow across packages
 - `2025-03-17T18:36:15Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation after incident review
+- `2025-03-17T19:40:51Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback after incident review
