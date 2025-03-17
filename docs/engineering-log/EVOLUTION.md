@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25187 / 37897
+Progress: 25188 / 37897
 
-- `2025-03-14T14:41:02Z` — **Leo Petrov**: test: Add workflow runner failure-path tests in API gateway
 - `2025-03-14T15:02:11Z` — **Jonah Blake**: Add load test fixtures for KPI endpoints
 - `2025-03-14T15:33:27Z` — **Diego Alvarez**: Fix workflow run stuck in running state
 - `2025-03-14T16:08:24Z` — **Diego Alvarez**: Extract AI client gateway from API modules with better error codes
@@ -44,3 +43,4 @@ Progress: 25187 / 37897
 - `2025-03-17T02:55:25Z` — **Riley Brooks**: feat: Add Prometheus metrics exposition across packages
 - `2025-03-17T04:23:09Z` — **Priya Nair**: fix: Fix workflow run stuck in running state with better error codes
 - `2025-03-17T07:22:01Z` — **Hannah Lind**: Enforce SSO session policy scaffolding
+- `2025-03-17T07:23:04Z` — **Hannah Lind**: feat: Introduce AI microservice FastAPI scaffold behind feature flag
