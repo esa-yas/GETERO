@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25189
-- when: 2025-03-17T07:30:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25190
+- when: 2025-03-17T07:44:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding in API gateway
-- checksum: 64ba1c68022010c57721afbaad14eb9b1403f511240ee8545f018143c2b1b1e9
+- kind: fix
+- message: Fix analytics timezone bucket edges across packages
+- checksum: 8a40a1eae46784a76fc0e3171d7a44772c2c547cae0d0a306cecbca2a48cb9b4
