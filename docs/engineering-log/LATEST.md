@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25185
-- when: 2025-03-17T02:55:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25186
+- when: 2025-03-17T04:23:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition across packages
-- checksum: b8fee3ce8fc6c3230fb0ee7d9a68d50d3aff48c1303d1a94df437d966503e383
+- kind: fix
+- message: fix: Fix workflow run stuck in running state with better error codes
+- checksum: 7e5fbfbdf12e86a4a67d2af35524208c090c29bc3d7612d0f53c9a6eca09964c
