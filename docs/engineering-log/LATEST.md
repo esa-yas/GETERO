@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25201
-- when: 2025-03-17T14:43:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25202
+- when: 2025-03-17T15:16:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations across packages
-- checksum: 0b4cc326aca7ad71d792e8d11f69edeab0a8986c75da67a1a4986c08bba99bf2
+- kind: feat
+- message: Add vector store abstraction for knowledge docs across packages
+- checksum: 3e818d2bb4ee7016c8d952e9fbae698b9666cad8f7f290d6d4211aa0572c74cd
