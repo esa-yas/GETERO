@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25196 / 37897
+Progress: 25197 / 37897
 
-- `2025-03-14T20:32:58Z` — **Hannah Lind**: test: Add workflow runner failure-path tests in API gateway
 - `2025-03-14T20:41:19Z` — **Riley Brooks**: refactor: Modularize LangChain tool registrations
 - `2025-03-14T20:49:25Z` — **Diego Alvarez**: Fix analytics timezone bucket edges after incident review
 - `2025-03-14T20:59:30Z` — **Priya Nair**: Add RAG document ingest pipeline
@@ -44,3 +43,4 @@ Progress: 25196 / 37897
 - `2025-03-17T08:59:53Z` — **Noah Okonkwo**: security: Harden service-to-service mTLS documentation for multi-tenant path
 - `2025-03-17T10:38:33Z` — **Sofia Park**: Add AI health and rag unit tests for multi-tenant path
 - `2025-03-17T10:41:04Z` — **Theo Martin**: fix: Fix RAG retriever empty corpus fallback across packages
+- `2025-03-17T10:54:34Z` — **Marcus Webb**: Fix AI JWT forwarding tenant claim (#8197)
