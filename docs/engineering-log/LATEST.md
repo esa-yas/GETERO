@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25198
-- when: 2025-03-17T11:33:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25199
+- when: 2025-03-17T12:41:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model in API gateway
-- checksum: 5bbb8dc9c7d14593b75e6f830af11514b06a29751032cc873d7cd0a07025776e
+- kind: feat
+- message: Add company knowledge assistant chat API across packages
+- checksum: aa55d2a6b71465c8a793413a1542953e8596c4f288a1d12f9cfb3c78404db754
