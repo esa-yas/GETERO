@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25225
-- when: 2025-03-18T11:25:46Z
+- commit_index: 25226
+- when: 2025-03-18T11:27:50Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog across packages
-- checksum: 2373dd66bfa2b3c8076cdb6da9b5aeb23e74c4496f4d4c4e4b71cd8203d6dcaa
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 4ccdf86167570d581560828646474d47ad2c640e91853c6a405fea7c3483d267
