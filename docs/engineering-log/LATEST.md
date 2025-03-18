@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25231
-- when: 2025-03-18T13:19:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25232
+- when: 2025-03-18T13:47:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow (#8231)
-- checksum: 6dbe29c06594d049943f3536a25c91a2bde5a3261a622be5494e02941d866a07
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: 494155aac989c989aade81f38f98f30e75149159c0afea7313e84940b982b01c
