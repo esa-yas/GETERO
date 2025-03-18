@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25222
-- when: 2025-03-18T08:11:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25223
+- when: 2025-03-18T08:20:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim behind feature flag
-- checksum: a15c9a12ab9dcc0cf109cf901e015278bf9b5e8a21361782b4935be93ebaf229
+- kind: refactor
+- message: Refactor authentication service architecture after incident review
+- checksum: c4c442aca5034539d331d15c825300bbaf5e4b5eecb9e96310da702405f50756
