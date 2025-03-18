@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25239
-- when: 2025-03-18T18:27:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25240
+- when: 2025-03-18T19:00:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: e1f60c6c087186af61c10108ca99c793a7bfe5e709f8a8c5177d32fee7ea7c3d
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 8afb25841a0418b5a834d4c414fcc07cf700dc7c150b14086f229ab921717bae
