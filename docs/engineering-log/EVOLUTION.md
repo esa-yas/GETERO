@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25230 / 37897
+Progress: 25231 / 37897
 
-- `2025-03-17T08:50:36Z` — **Theo Martin**: Document Kubernetes capacity planning for multi-tenant path
 - `2025-03-17T08:52:20Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state
 - `2025-03-17T08:57:50Z` — **Elena Rossi**: chore: Upgrade LangChain and FastAPI dependencies (#8193)
 - `2025-03-17T08:59:53Z` — **Noah Okonkwo**: security: Harden service-to-service mTLS documentation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 25230 / 37897
 - `2025-03-18T12:04:30Z` — **Leo Petrov**: feat: Add LangGraph assistant state machine behind feature flag
 - `2025-03-18T12:26:29Z` — **Riley Brooks**: Add Prometheus metrics exposition behind feature flag
 - `2025-03-18T13:06:03Z` — **Riley Brooks**: refactor: Simplify vector metadata schema mapping
+- `2025-03-18T13:19:09Z` — **Elena Rossi**: Add meeting summary generation workflow (#8231)
