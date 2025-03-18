@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25240
-- when: 2025-03-18T19:00:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25241
+- when: 2025-03-18T19:31:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 8afb25841a0418b5a834d4c414fcc07cf700dc7c150b14086f229ab921717bae
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons for multi-tenant path
+- checksum: df61437f181b8b34579d0f82e34be30fe9013b51773b50e449b3531c6265ce3b
