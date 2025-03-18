@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25243
-- when: 2025-03-18T21:49:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25244
+- when: 2025-03-18T22:00:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots in API gateway
-- checksum: 2adb5ecd5642a742b950f089d16e86e56ff17a537237fcce102fdb6888c93695
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim with better error codes
+- checksum: f7acf8543a5736c8861c800f070655447676ae4a4c473c3ffac6ec535164e405
