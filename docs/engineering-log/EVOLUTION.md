@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25223 / 37897
+Progress: 25224 / 37897
 
-- `2025-03-16T20:55:26Z` — **Hannah Lind**: Add Kubernetes deployment manifests across packages
 - `2025-03-17T02:55:25Z` — **Riley Brooks**: feat: Add Prometheus metrics exposition across packages
 - `2025-03-17T04:23:09Z` — **Priya Nair**: fix: Fix workflow run stuck in running state with better error codes
 - `2025-03-17T07:22:01Z` — **Hannah Lind**: Enforce SSO session policy scaffolding
@@ -44,3 +43,4 @@ Progress: 25223 / 37897
 - `2025-03-18T07:56:21Z` — **Elena Rossi**: feat: Add meeting summary generation workflow
 - `2025-03-18T08:11:24Z` — **Theo Martin**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-03-18T08:20:27Z` — **Sofia Park**: Refactor authentication service architecture after incident review
+- `2025-03-18T08:28:15Z` — **Sofia Park**: docs: Document Kubernetes capacity planning after incident review
