@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25245
-- when: 2025-03-18T22:22:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25246
+- when: 2025-03-18T22:48:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 689673693309e737a07f2ac00802a746ab7a005082ce502a2224bc46c1caa9f9
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: a464c0d69905268f0715923a92496fcea25cb0bc1aa8d495ef828564d16f2302
