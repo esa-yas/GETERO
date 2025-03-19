@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25271
-- when: 2025-03-19T16:20:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25272
+- when: 2025-03-19T17:45:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 96479b36f19dec3d0c30861e1056f1f2358c6f4a6e5f6ae58899cfb7116b2798
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: aa6a9386ce33dc2ff8fd34fc3e0d73b6b750417ea9b22f90b209141b5fbf7f9b

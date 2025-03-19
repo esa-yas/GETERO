@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25271 / 37897
+Progress: 25272 / 37897
 
-- `2025-03-18T13:47:15Z` — **Jonah Blake**: fix: Fix embedding batch size overflow
 - `2025-03-18T14:55:29Z` — **Jonah Blake**: Add company knowledge assistant chat API
 - `2025-03-18T16:03:52Z` — **Jonah Blake**: Add AI health and rag unit tests
 - `2025-03-18T16:14:19Z` — **Theo Martin**: Add read-replica routing guidance in docs for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 25271 / 37897
 - `2025-03-19T15:53:51Z` — **Hannah Lind**: perf: Cache embedding results for duplicate chunks after incident review
 - `2025-03-19T16:14:28Z` — **Jonah Blake**: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-03-19T16:20:20Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service
+- `2025-03-19T17:45:41Z` — **Jonah Blake**: security: Isolate vector namespaces per organization
