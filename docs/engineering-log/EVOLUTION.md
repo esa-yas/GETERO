@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25248 / 37897
+Progress: 25249 / 37897
 
-- `2025-03-17T20:01:45Z` — **Amira Hassan**: Update CI to build AI docker image
 - `2025-03-17T20:12:46Z` — **Kai Nakamura**: Add chroma vector service to compose stack
 - `2025-03-17T20:13:18Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2025-03-17T20:21:21Z` — **Kai Nakamura**: Fix embedding batch size overflow (#8212)
@@ -44,3 +43,4 @@ Progress: 25248 / 37897
 - `2025-03-18T22:48:30Z` — **Elena Rossi**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2025-03-19T00:41:15Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests in API gateway
 - `2025-03-19T00:52:14Z` — **Marcus Webb**: docs: Document AI microservice threat model for multi-tenant path
+- `2025-03-19T01:27:30Z` — **Amira Hassan**: Add workflow runner failure-path tests
