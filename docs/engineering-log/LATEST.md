@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25273
-- when: 2025-03-19T17:53:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25274
+- when: 2025-03-19T18:03:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Tune Postgres work_mem for report queries with better error codes
-- checksum: 04cc14c5a62eca4a7776fe848e9f2afad38814143a821a6643ceb7579ac16b6e
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 1ba6928c470246e02fdd65fbc8de1ad8a83032597da1976f90b939127211044a
