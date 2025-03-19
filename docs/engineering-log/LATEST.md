@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25277
-- when: 2025-03-19T18:40:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25278
+- when: 2025-03-19T19:10:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model across packages
-- checksum: 864f5df6c8632a5c1a457b403a512d6b5a77f40addba27ae75af7e7a26656a0a
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons with better error codes
+- checksum: 830ebfd90016c261db2dbc0e46f8e71b40e8fffce072f9f00b69897e064c8b11
