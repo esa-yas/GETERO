@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25266
-- when: 2025-03-19T14:38:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25267
+- when: 2025-03-19T14:59:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: b45139267ae1f980df92f1b3954ac52f205ec82b2088e3944ce365d6c03a7d40
+- message: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 718fe477f59cc4814b818d9e7234bafc55433c85c2caa0900e4df1cd458e83ea
