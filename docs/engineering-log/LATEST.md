@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25275
-- when: 2025-03-19T18:09:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25276
+- when: 2025-03-19T18:28:10Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: ce39732c40e717fada7cf32dff8cbaad2382b53c54eea7c4a3694c9264f6765d
+- kind: security
+- message: Isolate vector namespaces per organization across packages
+- checksum: 733f7d2e784853a6aa5cfcb43e6bd3598c81eb1c639c82822e7ddecac06e0a6c
