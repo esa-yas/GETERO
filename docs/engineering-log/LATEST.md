@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25256
-- when: 2025-03-19T09:07:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25257
+- when: 2025-03-19T09:15:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 56f0f8157b4d8a3ec96cf3415955766f1fbfa664e2dc71a545a2f145d538518e
+- kind: feat
+- message: Add distributed tracing hooks in API gateway
+- checksum: d2514b9db1ae9edf4c776117398c7dfe091fba7690cd82cc1ca231354a185ac9
