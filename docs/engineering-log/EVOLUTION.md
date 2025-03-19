@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25272 / 37897
+Progress: 25273 / 37897
 
-- `2025-03-18T14:55:29Z` — **Jonah Blake**: Add company knowledge assistant chat API
 - `2025-03-18T16:03:52Z` — **Jonah Blake**: Add AI health and rag unit tests
 - `2025-03-18T16:14:19Z` — **Theo Martin**: Add read-replica routing guidance in docs for multi-tenant path
 - `2025-03-18T17:03:46Z` — **Leo Petrov**: Fix Redis cache stampede on KPI endpoints (#8236)
@@ -44,3 +43,4 @@ Progress: 25272 / 37897
 - `2025-03-19T16:14:28Z` — **Jonah Blake**: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-03-19T16:20:20Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service
 - `2025-03-19T17:45:41Z` — **Jonah Blake**: security: Isolate vector namespaces per organization
+- `2025-03-19T17:53:36Z` — **Leo Petrov**: perf: Tune Postgres work_mem for report queries with better error codes
