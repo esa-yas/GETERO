@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25249
-- when: 2025-03-19T01:27:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25250
+- when: 2025-03-19T03:15:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: 06142daf5c2834a9a440e7950c03b1c8a4d70355337bde53f392e50c65c6dab3
+- kind: refactor
+- message: Extract AI client gateway from API modules behind feature flag
+- checksum: 04cead0a8f3677d871d12e37f64e540ea2101ee9962ddada91ffedebe7468d40
