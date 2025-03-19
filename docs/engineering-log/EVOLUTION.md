@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25251 / 37897
+Progress: 25252 / 37897
 
-- `2025-03-17T20:21:21Z` — **Kai Nakamura**: Fix embedding batch size overflow (#8212)
 - `2025-03-17T22:28:31Z` — **Ava Chen**: Fix Grafana dashboard JSON invalid panel
 - `2025-03-17T22:39:10Z` — **Marcus Webb**: perf: Optimize vector similarity search filters by org with better error codes
 - `2025-03-17T23:59:38Z` — **Priya Nair**: Extract AI client gateway from API modules after incident review
@@ -44,3 +43,4 @@ Progress: 25251 / 37897
 - `2025-03-19T01:27:30Z` — **Amira Hassan**: Add workflow runner failure-path tests
 - `2025-03-19T03:15:11Z` — **Ava Chen**: Extract AI client gateway from API modules behind feature flag
 - `2025-03-19T05:39:16Z` — **Amira Hassan**: security: Isolate vector namespaces per organization across packages
+- `2025-03-19T07:28:30Z` — **Hannah Lind**: feat: Add company knowledge assistant chat API after incident review
