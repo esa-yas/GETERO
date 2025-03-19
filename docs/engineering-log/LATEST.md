@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25276
-- when: 2025-03-19T18:28:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25277
+- when: 2025-03-19T18:40:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization across packages
-- checksum: 733f7d2e784853a6aa5cfcb43e6bd3598c81eb1c639c82822e7ddecac06e0a6c
+- kind: docs
+- message: docs: Document AI microservice threat model across packages
+- checksum: 864f5df6c8632a5c1a457b403a512d6b5a77f40addba27ae75af7e7a26656a0a
