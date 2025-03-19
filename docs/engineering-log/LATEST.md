@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25246
-- when: 2025-03-18T22:48:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25247
+- when: 2025-03-19T00:41:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
-- checksum: a464c0d69905268f0715923a92496fcea25cb0bc1aa8d495ef828564d16f2302
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests in API gateway
+- checksum: c167001f5a45e6f4900ac9369ae3cc7f4e4d341ae596ed6dcc6e9ec4f043394f

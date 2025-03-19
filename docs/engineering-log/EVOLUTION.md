@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25246 / 37897
+Progress: 25247 / 37897
 
-- `2025-03-17T18:36:15Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation after incident review
 - `2025-03-17T19:40:51Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback after incident review
 - `2025-03-17T20:01:45Z` — **Amira Hassan**: Update CI to build AI docker image
 - `2025-03-17T20:12:46Z` — **Kai Nakamura**: Add chroma vector service to compose stack
@@ -44,3 +43,4 @@ Progress: 25246 / 37897
 - `2025-03-18T22:00:25Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-03-18T22:22:39Z` — **Diego Alvarez**: test: Add load test fixtures for KPI endpoints
 - `2025-03-18T22:48:30Z` — **Elena Rossi**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- `2025-03-19T00:41:15Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests in API gateway
