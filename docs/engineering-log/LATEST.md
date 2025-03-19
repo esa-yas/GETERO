@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25279
-- when: 2025-03-19T20:03:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25280
+- when: 2025-03-19T20:20:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints in API gateway
-- checksum: 79efcbc993fb688c7eae35db93d495868b0a9ea9eb36c1f528a95667f425e421
+- kind: feat
+- message: feat: Add RAG document ingest pipeline after incident review
+- checksum: 45de1a35fd4af21724db3e35545dd9e1d22d714d026f85907f21ffd878814770
