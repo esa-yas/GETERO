@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25257
-- when: 2025-03-19T09:15:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25258
+- when: 2025-03-19T09:55:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks in API gateway
-- checksum: d2514b9db1ae9edf4c776117398c7dfe091fba7690cd82cc1ca231354a185ac9
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel (#8258)
+- checksum: b7ade8a3403c095cbbf107081fc4706208d2403e1e8b64339d6a297923621e21
