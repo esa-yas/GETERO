@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25265
-- when: 2025-03-19T14:13:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25266
+- when: 2025-03-19T14:38:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 6625b9c291b77efd3944dd9eb2ad0b4686a21b04ddf248a098d08262866ad3bc
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: b45139267ae1f980df92f1b3954ac52f205ec82b2088e3944ce365d6c03a7d40
