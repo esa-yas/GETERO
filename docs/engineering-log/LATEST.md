@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25261
-- when: 2025-03-19T12:01:39Z
+- commit_index: 25262
+- when: 2025-03-19T12:23:01Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 6ae019bb55433cc3ccc1d56dc2337001eaa762e2087f23a337b4358cb631c28d
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: 6604198a1182ff4ae61b8e0919cf45de02500b262b840cc4e5462a90c541fdf5
