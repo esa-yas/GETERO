@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25283
-- when: 2025-03-20T00:24:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25284
+- when: 2025-03-20T00:53:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: 6624092a4144b8f6c49024b386efea2ae3e204dcc570283056684a39b5488057
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 21f7692cea67fb9666e38c8b047064a9e5a221a0aff2208db10a95d935c28eef
