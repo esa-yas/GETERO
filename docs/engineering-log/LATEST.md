@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25290
-- when: 2025-03-20T09:25:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25291
+- when: 2025-03-20T10:13:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI behind feature flag
-- checksum: 06432885f29552cdfe0b2fbb7d9357c9c9e9d38a02cfa0bef4b6fcf2a377262d
+- kind: chore
+- message: Align compose healthchecks across services in API gateway
+- checksum: 192305718b335846fcd3fce9ea6a44918dc9569f6aa3d4323a4e7a8246464bd3
