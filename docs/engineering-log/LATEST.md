@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25288
-- when: 2025-03-20T08:03:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25289
+- when: 2025-03-20T08:24:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: dcd883df811dbce9e2b8062e35c9098490c30eb513fa740746f578814284e6e5
+- kind: feat
+- message: Add Prometheus metrics exposition (#8289)
+- checksum: 49fa6f00cecfd94ab97bcb83e85cbb0e4d4f5e037ae11fb2d88342b721f1d372
