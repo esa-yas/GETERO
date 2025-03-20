@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25284
-- when: 2025-03-20T00:53:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25285
+- when: 2025-03-20T02:53:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: 21f7692cea67fb9666e38c8b047064a9e5a221a0aff2208db10a95d935c28eef
+- kind: security
+- message: Isolate vector namespaces per organization after incident review
+- checksum: 8c610a58cf91f2fd5acfea5866701fabecd16680a7b125065651c0f9d2c01b6e
