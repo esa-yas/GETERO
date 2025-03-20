@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25294
-- when: 2025-03-20T13:09:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25295
+- when: 2025-03-20T14:04:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API (#8294)
-- checksum: dd00521feb955765bd5951f99e55cf5b5e01e34650bb0e27dc823529884ba97c
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: 50752530b748915a1f6128c785e3b027d2d9d99a2c576f2438308114eb315637
