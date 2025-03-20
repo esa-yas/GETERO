@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25286
-- when: 2025-03-20T05:44:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25287
+- when: 2025-03-20T05:53:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 3c66bcedd325ef75b363b24e03cb1e901601d3edc4d53c9714d9106ebd04e0c4
+- kind: feat
+- message: Add read-replica routing guidance in docs after incident review
+- checksum: c602f4ca9cf73461f96676437e070f549038700640035bcf549b08eaade78e88

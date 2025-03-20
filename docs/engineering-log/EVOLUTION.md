@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25286 / 37897
+Progress: 25287 / 37897
 
-- `2025-03-19T00:41:15Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests in API gateway
 - `2025-03-19T00:52:14Z` — **Marcus Webb**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-03-19T01:27:30Z` — **Amira Hassan**: Add workflow runner failure-path tests
 - `2025-03-19T03:15:11Z` — **Ava Chen**: Extract AI client gateway from API modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 25286 / 37897
 - `2025-03-20T00:53:01Z` — **Sofia Park**: refactor: Refactor authentication service architecture
 - `2025-03-20T02:53:59Z` — **Theo Martin**: Isolate vector namespaces per organization after incident review
 - `2025-03-20T05:44:36Z` — **Elena Rossi**: fix: Fix analytics timezone bucket edges
+- `2025-03-20T05:53:01Z` — **Hannah Lind**: Add read-replica routing guidance in docs after incident review
