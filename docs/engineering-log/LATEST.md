@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25285
-- when: 2025-03-20T02:53:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25286
+- when: 2025-03-20T05:44:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization after incident review
-- checksum: 8c610a58cf91f2fd5acfea5866701fabecd16680a7b125065651c0f9d2c01b6e
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: 3c66bcedd325ef75b363b24e03cb1e901601d3edc4d53c9714d9106ebd04e0c4
