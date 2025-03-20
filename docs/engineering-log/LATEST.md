@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25282
-- when: 2025-03-19T22:09:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25283
+- when: 2025-03-20T00:24:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks
-- checksum: 1c0bbcda07fbe18a85f107bf533a32729698d714eb297ca7ff461d83d55125c2
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 6624092a4144b8f6c49024b386efea2ae3e204dcc570283056684a39b5488057
