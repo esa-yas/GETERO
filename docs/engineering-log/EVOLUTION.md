@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25302 / 37897
+Progress: 25303 / 37897
 
-- `2025-03-19T12:26:07Z` — **Leo Petrov**: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-03-19T12:42:30Z` — **Leo Petrov**: fix: Fix RAG retriever empty corpus fallback (#8264)
 - `2025-03-19T14:13:54Z` — **Amira Hassan**: refactor: Extract AI client gateway from API modules
 - `2025-03-19T14:38:09Z` — **Diego Alvarez**: Fix k8s probe path mismatch for AI service
@@ -44,3 +43,4 @@ Progress: 25302 / 37897
 - `2025-03-20T16:01:09Z` — **Grace Osei**: Reduce AI cold-start with model warm pool notes
 - `2025-03-20T17:15:17Z` — **Jonah Blake**: Bump Next.js to patched security release
 - `2025-03-20T17:27:20Z` — **Ava Chen**: refactor: Refactor authentication service architecture in API gateway
+- `2025-03-20T17:29:30Z` — **Grace Osei**: Fix workflow run stuck in running state behind feature flag
