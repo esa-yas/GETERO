@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25295
-- when: 2025-03-20T14:04:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25296
+- when: 2025-03-20T14:42:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release with better error codes
-- checksum: 50752530b748915a1f6128c785e3b027d2d9d99a2c576f2438308114eb315637
+- kind: docs
+- message: docs: Document Kubernetes capacity planning (#8296)
+- checksum: 9e0443fdd8bf2ecdebf13b30c53c724447efb914b1881f5c491b95dd8a060035
