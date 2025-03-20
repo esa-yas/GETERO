@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25287 / 37897
+Progress: 25288 / 37897
 
-- `2025-03-19T00:52:14Z` — **Marcus Webb**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-03-19T01:27:30Z` — **Amira Hassan**: Add workflow runner failure-path tests
 - `2025-03-19T03:15:11Z` — **Ava Chen**: Extract AI client gateway from API modules behind feature flag
 - `2025-03-19T05:39:16Z` — **Amira Hassan**: security: Isolate vector namespaces per organization across packages
@@ -44,3 +43,4 @@ Progress: 25287 / 37897
 - `2025-03-20T02:53:59Z` — **Theo Martin**: Isolate vector namespaces per organization after incident review
 - `2025-03-20T05:44:36Z` — **Elena Rossi**: fix: Fix analytics timezone bucket edges
 - `2025-03-20T05:53:01Z` — **Hannah Lind**: Add read-replica routing guidance in docs after incident review
+- `2025-03-20T08:03:33Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim

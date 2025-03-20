@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25287
-- when: 2025-03-20T05:53:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25288
+- when: 2025-03-20T08:03:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs after incident review
-- checksum: c602f4ca9cf73461f96676437e070f549038700640035bcf549b08eaade78e88
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: dcd883df811dbce9e2b8062e35c9098490c30eb513fa740746f578814284e6e5
