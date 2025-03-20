@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25304
-- when: 2025-03-20T17:52:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25305
+- when: 2025-03-20T18:13:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: 9677152583f9a19ade7cf19d1123a53595cbf382e35359c2d078edcf0875787c
+- kind: feat
+- message: feat: Add employee analytics retention metrics
+- checksum: b6dffa22db5dc99021f9cea9e18fb5b5e4edd4f55ad2188e20889248d630821a
