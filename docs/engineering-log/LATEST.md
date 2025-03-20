@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25301
-- when: 2025-03-20T17:15:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25302
+- when: 2025-03-20T17:27:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 88cce959a4c91120e230b7b3bf5ddac883ddc3bbdf8fdd61173d52dd0b579e0c
+- kind: refactor
+- message: refactor: Refactor authentication service architecture in API gateway
+- checksum: 2ab6774e2484e20a83b70779f429d6ab59c248ad6327ee11f1c1dd028250d419
