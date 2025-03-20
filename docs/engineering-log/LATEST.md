@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25303
-- when: 2025-03-20T17:29:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25304
+- when: 2025-03-20T17:52:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix workflow run stuck in running state behind feature flag
-- checksum: 380835cb8cc5dd7962b4e27a7cd4d85da96f9efa54aee3593d7ee5910747e618
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 9677152583f9a19ade7cf19d1123a53595cbf382e35359c2d078edcf0875787c
