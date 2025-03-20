@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25289 / 37897
+Progress: 25290 / 37897
 
-- `2025-03-19T03:15:11Z` — **Ava Chen**: Extract AI client gateway from API modules behind feature flag
 - `2025-03-19T05:39:16Z` — **Amira Hassan**: security: Isolate vector namespaces per organization across packages
 - `2025-03-19T07:28:30Z` — **Hannah Lind**: feat: Add company knowledge assistant chat API after incident review
 - `2025-03-19T07:46:44Z` — **Diego Alvarez**: docs: Document AI microservice threat model behind feature flag
@@ -44,3 +43,4 @@ Progress: 25289 / 37897
 - `2025-03-20T05:53:01Z` — **Hannah Lind**: Add read-replica routing guidance in docs after incident review
 - `2025-03-20T08:03:33Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim
 - `2025-03-20T08:24:06Z` — **Riley Brooks**: Add Prometheus metrics exposition (#8289)
+- `2025-03-20T09:25:52Z` — **Riley Brooks**: test: Expand e2e coverage for AI assistant UI behind feature flag
