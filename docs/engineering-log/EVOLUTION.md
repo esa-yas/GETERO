@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25309 / 37897
+Progress: 25310 / 37897
 
-- `2025-03-19T16:14:28Z` — **Jonah Blake**: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-03-19T16:20:20Z` — **Theo Martin**: Fix k8s probe path mismatch for AI service
 - `2025-03-19T17:45:41Z` — **Jonah Blake**: security: Isolate vector namespaces per organization
 - `2025-03-19T17:53:36Z` — **Leo Petrov**: perf: Tune Postgres work_mem for report queries with better error codes
@@ -44,3 +43,4 @@ Progress: 25309 / 37897
 - `2025-03-20T19:23:04Z` — **Grace Osei**: Cache embedding results for duplicate chunks for multi-tenant path
 - `2025-03-20T19:30:28Z` — **Grace Osei**: Add LangGraph assistant state machine in API gateway
 - `2025-03-20T20:59:15Z` — **Grace Osei**: Add analytics aggregation integration tests
+- `2025-03-20T22:45:55Z` — **Jonah Blake**: docs: Update ADR for vector database choice

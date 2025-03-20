@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25309
-- when: 2025-03-20T20:59:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25310
+- when: 2025-03-20T22:45:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 87d66cde8bd249ec22ca93d403e50bc6bde9142f1eb770bd9608db211dbc9ec6
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 9cd08b2845cd8c448a96543d8854cc18462f26d23aa725542a9e87f21c6b1978
