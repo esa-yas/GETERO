@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25334
-- when: 2025-03-21T13:23:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25335
+- when: 2025-03-21T13:29:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder
-- checksum: 084e89184f729d6e37065feb75cc4174fcd692704482222702ff4c8bed918a48
+- kind: test
+- message: test: Add workflow runner failure-path tests with better error codes
+- checksum: e03c3106e1416ea54fc369aae8dee3b9ed015127f86003119ad42e6a7a884b98
