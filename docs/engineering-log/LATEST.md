@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25325
-- when: 2025-03-21T08:44:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25326
+- when: 2025-03-21T08:59:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 8f217437f488704c14fd6f839870744671f14014d330dc6d7a2bcc1abd83eaa8
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations for multi-tenant path
+- checksum: 21d0a87c6c3c06911716c3f9e451b6ba56b6fcaf09628ce8567267ad762154c3
