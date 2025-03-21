@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25314
-- when: 2025-03-21T01:04:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25315
+- when: 2025-03-21T03:27:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: 74d8a5de983e9affd667d960b474f77ca19dcace167d2104728df07d92abe2fc
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes
+- checksum: 2b6dbded7499be824d49530a5855ab71a6531452323a382aa1d20337d3909d0f
