@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25317
-- when: 2025-03-21T06:35:16Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25318
+- when: 2025-03-21T07:03:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 0ae27f3e33ef453c538d5adaa3a5bd750aee24cf80b1f5a1afef99ebfd00baf2
+- kind: chore
+- message: chore: Update CI to build AI docker image after incident review
+- checksum: 80159ff48aaf7618269abce4d7fd1e5adccb5d390bd8820ab83f91dcdbd03513
