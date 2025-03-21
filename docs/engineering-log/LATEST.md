@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25322
-- when: 2025-03-21T07:39:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25323
+- when: 2025-03-21T08:14:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model behind feature flag
-- checksum: 9e542038a52312cfb4b28fcc41426c95c16d51bea9e6d219658d1c6caafde644
+- kind: chore
+- message: chore: Update CI to build AI docker image behind feature flag
+- checksum: 651f7291566716f3dd4fa0a005ea118f97aaacfc0e4b3c1ba54bc829561a8fe3
