@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25340
-- when: 2025-03-21T15:42:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25341
+- when: 2025-03-21T15:52:42Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks with better error codes
-- checksum: 2915dce50291d4cbaec609cb9640176021dc74a2d59c37198ea45893801bdc45
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons behind feature flag
+- checksum: 37659a9c6946dd56b754cfeecd42dd4823043c4dad271f2122c7157fd4e236f4
