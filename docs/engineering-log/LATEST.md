@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25318
-- when: 2025-03-21T07:03:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25319
+- when: 2025-03-21T07:12:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image after incident review
-- checksum: 80159ff48aaf7618269abce4d7fd1e5adccb5d390bd8820ab83f91dcdbd03513
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback with better error codes
+- checksum: 1a798e2c49d2aef36c3084c2d738886d9a73ad6bdaaeed0e8dd7bb901508cebc
