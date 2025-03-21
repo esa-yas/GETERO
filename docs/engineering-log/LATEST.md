@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25323
-- when: 2025-03-21T08:14:03Z
+- commit_index: 25324
+- when: 2025-03-21T08:37:20Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image behind feature flag
-- checksum: 651f7291566716f3dd4fa0a005ea118f97aaacfc0e4b3c1ba54bc829561a8fe3
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 2ef3a9e6fec8b48375398a810062f9d1336c10f72d84d9b9d367332d2f5c7813
