@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25332 / 37897
+Progress: 25333 / 37897
 
-- `2025-03-20T10:30:03Z` — **Leo Petrov**: feat: Add analytics dashboards and widgets schema
 - `2025-03-20T13:09:34Z` — **Leo Petrov**: feat: Add company knowledge assistant chat API (#8294)
 - `2025-03-20T14:04:03Z` — **Hannah Lind**: chore: Bump Next.js to patched security release with better error codes
 - `2025-03-20T14:42:09Z` — **Priya Nair**: docs: Document Kubernetes capacity planning (#8296)
@@ -44,3 +43,4 @@ Progress: 25332 / 37897
 - `2025-03-21T11:11:44Z` — **Hannah Lind**: test: Add load test fixtures for KPI endpoints
 - `2025-03-21T11:34:31Z` — **Hannah Lind**: fix: Fix Grafana dashboard JSON invalid panel in API gateway
 - `2025-03-21T12:39:27Z` — **Sofia Park**: Fix RAG retriever empty corpus fallback
+- `2025-03-21T12:44:10Z` — **Leo Petrov**: feat: Add LangGraph assistant state machine behind feature flag
