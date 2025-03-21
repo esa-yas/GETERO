@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25311
-- when: 2025-03-20T23:58:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25312
+- when: 2025-03-21T00:07:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state behind feature flag
-- checksum: 495e9ad707afd1c46b7504b2adb0cd937a3f81599d7e581fd91f14c5a7ce9afc
+- kind: test
+- message: test: Add workflow runner failure-path tests (#8312)
+- checksum: 4bac07d92f9907b870c2c80659e4955099e89eac912eb8b9c47b5fa0231bae88
