@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25348
-- when: 2025-03-21T19:34:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25349
+- when: 2025-03-21T19:37:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: refactor
-- message: Simplify vector metadata schema mapping (#8348)
-- checksum: 6cb18115717348ab1ba0e754200993e9c8e37019d7a6087177539bcdbb3336cb
+- message: refactor: Refactor authentication service architecture (#8349)
+- checksum: e04654be4bca7b7d61a836ad557cea360cd58b169bdf189000cd9a67f1a5e0ef
