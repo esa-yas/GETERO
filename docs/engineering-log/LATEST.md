@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25346
-- when: 2025-03-21T18:27:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25347
+- when: 2025-03-21T19:21:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 237d8d1c20d2f2e7a36ec63829793f13405358fbdd29150e2f1eb0de9f9ace2e
+- message: chore: Align compose healthchecks across services with better error codes
+- checksum: 97b6b6f03625c87ab28f61a592fd34e57c979e9f2be9b3fe90fe46062a8efe55
