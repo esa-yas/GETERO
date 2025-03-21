@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25343
-- when: 2025-03-21T17:16:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25344
+- when: 2025-03-21T17:19:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 152a16cb12b404262c01b42e6476c6c5c476f381ae4d8df090bfd744b37c6094
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: 5e4337f45442a3b09d8a9f07bb90984d96d2eb5d8a37a9712c9fcffa4e6c11d6
