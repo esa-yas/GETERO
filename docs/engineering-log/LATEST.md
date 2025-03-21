@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25329
-- when: 2025-03-21T10:02:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25330
+- when: 2025-03-21T11:11:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs behind feature flag
-- checksum: 037697c193188680c61c1b2a5afd2700b3f864a7f332850711c72733b0a040d3
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: ae0b8da44765ff843bef3441f507602aaea2012822497ece26897dbb39dedd84
