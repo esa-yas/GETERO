@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25327 / 37897
+Progress: 25328 / 37897
 
-- `2025-03-20T08:03:33Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim
 - `2025-03-20T08:24:06Z` — **Riley Brooks**: Add Prometheus metrics exposition (#8289)
 - `2025-03-20T09:25:52Z` — **Riley Brooks**: test: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-03-20T10:13:48Z` — **Leo Petrov**: Align compose healthchecks across services in API gateway
@@ -44,3 +43,4 @@ Progress: 25327 / 37897
 - `2025-03-21T08:44:23Z` — **Priya Nair**: Fix workflow run stuck in running state
 - `2025-03-21T08:59:06Z` — **Diego Alvarez**: refactor: Modularize LangChain tool registrations for multi-tenant path
 - `2025-03-21T09:06:28Z` — **Noah Okonkwo**: security: Redact PII from AI prompt logging with better error codes
+- `2025-03-21T09:52:54Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
