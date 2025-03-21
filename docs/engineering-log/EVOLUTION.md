@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25347 / 37897
+Progress: 25348 / 37897
 
-- `2025-03-20T19:30:28Z` — **Grace Osei**: Add LangGraph assistant state machine in API gateway
 - `2025-03-20T20:59:15Z` — **Grace Osei**: Add analytics aggregation integration tests
 - `2025-03-20T22:45:55Z` — **Jonah Blake**: docs: Update ADR for vector database choice
 - `2025-03-20T23:58:27Z` — **Sofia Park**: fix: Fix workflow run stuck in running state behind feature flag
@@ -44,3 +43,4 @@ Progress: 25347 / 37897
 - `2025-03-21T17:39:54Z` — **Diego Alvarez**: test: Add load test fixtures for KPI endpoints behind feature flag
 - `2025-03-21T18:27:45Z` — **Amira Hassan**: Bump Next.js to patched security release
 - `2025-03-21T19:21:08Z` — **Elena Rossi**: chore: Align compose healthchecks across services with better error codes
+- `2025-03-21T19:34:21Z` — **Leo Petrov**: Simplify vector metadata schema mapping (#8348)
