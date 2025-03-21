@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25316
-- when: 2025-03-21T03:41:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25317
+- when: 2025-03-21T06:35:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent across packages
-- checksum: f11ef3274cf349290212a5ed98a763e5a2a0fbf868746998d30aeb7f8df1586c
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 0ae27f3e33ef453c538d5adaa3a5bd750aee24cf80b1f5a1afef99ebfd00baf2
