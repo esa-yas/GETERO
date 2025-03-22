@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25361 / 37897
+Progress: 25362 / 37897
 
-- `2025-03-21T07:39:50Z` — **Amira Hassan**: docs: Document AI microservice threat model behind feature flag
 - `2025-03-21T08:14:03Z` — **Hannah Lind**: chore: Update CI to build AI docker image behind feature flag
 - `2025-03-21T08:37:20Z` — **Hannah Lind**: refactor: Extract AI client gateway from API modules
 - `2025-03-21T08:44:23Z` — **Priya Nair**: Fix workflow run stuck in running state
@@ -44,3 +43,4 @@ Progress: 25361 / 37897
 - `2025-03-22T13:45:51Z` — **Marcus Webb**: test: Expand e2e coverage for AI assistant UI
 - `2025-03-22T14:03:07Z` — **Ava Chen**: Document AI microservice threat model with better error codes
 - `2025-03-22T14:39:58Z` — **Marcus Webb**: Add runbook for RAG reindex operations
+- `2025-03-22T15:16:37Z` — **Marcus Webb**: Extract AI client gateway from API modules
