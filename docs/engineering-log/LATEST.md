@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25353
-- when: 2025-03-22T07:30:41Z
+- commit_index: 25354
+- when: 2025-03-22T07:35:56Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping in API gateway
-- checksum: bf0a08b90795386b3aaa59719025c620a1d0131f08ec880ae5765139df9df830
+- kind: feat
+- message: Add custom saved report builder for multi-tenant path
+- checksum: 451ff93015ae0803a42db676d34b3a461bc91042cd8c0ed3d9d188b20bb8f210
