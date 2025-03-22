@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25364
-- when: 2025-03-22T18:02:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25365
+- when: 2025-03-22T19:21:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: dae6a382df1002c27c4e7011824019928f687c6abf88ee65db3b0b4cb2bc7774
+- kind: feat
+- message: Add distributed tracing hooks after incident review
+- checksum: 7d8ca2da245da9c4866974af161baaf81a25e12f4f39794bc4d42d9232189049
