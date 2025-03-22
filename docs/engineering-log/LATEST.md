@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25359
-- when: 2025-03-22T13:45:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25360
+- when: 2025-03-22T14:03:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: 1f371fb1f7fd601c0fd5eee86e078ff88765df7695e7c767fdbf5cde498df954
+- kind: docs
+- message: Document AI microservice threat model with better error codes
+- checksum: edfed35d16dadf9dae207e6a90e6487783737796f5f2e9cd1e79b4cf667db33a
