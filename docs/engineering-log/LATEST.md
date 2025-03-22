@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25354
-- when: 2025-03-22T07:35:56Z
+- commit_index: 25355
+- when: 2025-03-22T08:25:13Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder for multi-tenant path
-- checksum: 451ff93015ae0803a42db676d34b3a461bc91042cd8c0ed3d9d188b20bb8f210
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: ab87735aad4b2e57f215d000d4d7a5df1bc0e2338e230b3d7dc24fdb7c394a91
