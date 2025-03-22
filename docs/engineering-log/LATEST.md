@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25352
-- when: 2025-03-22T03:53:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25353
+- when: 2025-03-22T07:30:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint with better error codes
-- checksum: 0da6407a769e1751e88091e8902a45e0a058263c93cd6f05264b282970a699d2
+- kind: refactor
+- message: Simplify vector metadata schema mapping in API gateway
+- checksum: bf0a08b90795386b3aaa59719025c620a1d0131f08ec880ae5765139df9df830
