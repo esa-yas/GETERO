@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25363
-- when: 2025-03-22T17:20:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25364
+- when: 2025-03-22T18:02:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics behind feature flag
-- checksum: e73237a6ad1a50f9f39b67f06d8219baeddd09d653de18b7d81d5dd82b3d1332
+- kind: chore
+- message: Align compose healthchecks across services
+- checksum: dae6a382df1002c27c4e7011824019928f687c6abf88ee65db3b0b4cb2bc7774
