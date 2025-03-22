@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25356
-- when: 2025-03-22T09:24:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25357
+- when: 2025-03-22T12:19:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: 16ad480ddb989af4a6a37b451ce42042f850b7ef119a6ab883d440fb0f9c45ee
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: 6f0952317c07997cfde6bbec76feea5cb6f4001f39e8be78b5174a5c50997f8d
