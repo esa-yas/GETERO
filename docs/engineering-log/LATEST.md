@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25371
-- when: 2025-03-23T12:55:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25372
+- when: 2025-03-23T14:02:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: test
-- message: test: Add analytics aggregation integration tests for multi-tenant path
-- checksum: 0f85ba8d8ae98b191ed9e2dd37d0d9ee5f6a569f7c634daeecffbbbc8c3c5b04
+- message: Add analytics aggregation integration tests
+- checksum: f31727bb99e54817dfff6277e6cd7202940267a0e331b353ef8ad7d4df82098b
