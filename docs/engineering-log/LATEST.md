@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25374
-- when: 2025-03-23T14:45:39Z
+- commit_index: 25375
+- when: 2025-03-23T15:24:35Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs
-- checksum: 075e9bd9b6250cf0c9f395aca155a7f8989a142b6971dc0e7429cda700f0531d
+- kind: security
+- message: security: Isolate vector namespaces per organization in API gateway
+- checksum: 44f62928d13817557323b3a19cd160ce4cc05e344599bb682a8b693b0c3a36d4
