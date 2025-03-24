@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25391
-- when: 2025-03-24T13:46:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25392
+- when: 2025-03-24T13:49:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests behind feature flag
-- checksum: 838e6df9be66a397ae66787fd433baa0e7ac1e6c3c7c24c2c5dd84a4eaa70bc1
+- kind: docs
+- message: Add runbook for RAG reindex operations with better error codes
+- checksum: cdbb80bb767ed820dc056897cec30c8925cfab9e22aac4443fd75b6514ebaf87
