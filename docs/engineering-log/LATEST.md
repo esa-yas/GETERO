@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25398
-- when: 2025-03-24T14:40:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25399
+- when: 2025-03-24T14:45:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services behind feature flag
-- checksum: fc8ea703a98621bf872c1a91fb1d79f93ccf142e04a50d80246f6992f5d3b16b
+- kind: perf
+- message: Tune Postgres work_mem for report queries after incident review
+- checksum: ba3daacd80e280c34bf915b077d7c97c3c042e876c4337363faa94e9df105290
