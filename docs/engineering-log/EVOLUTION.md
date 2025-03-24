@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25400 / 37897
+Progress: 25401 / 37897
 
-- `2025-03-22T14:39:58Z` — **Marcus Webb**: Add runbook for RAG reindex operations
 - `2025-03-22T15:16:37Z` — **Marcus Webb**: Extract AI client gateway from API modules
 - `2025-03-22T17:20:24Z` — **Marcus Webb**: feat: Add employee analytics retention metrics behind feature flag
 - `2025-03-22T18:02:37Z` — **Amira Hassan**: Align compose healthchecks across services
@@ -44,3 +43,4 @@ Progress: 25400 / 37897
 - `2025-03-24T14:40:42Z` — **Priya Nair**: chore: Align compose healthchecks across services behind feature flag
 - `2025-03-24T14:45:06Z` — **Jonah Blake**: Tune Postgres work_mem for report queries after incident review
 - `2025-03-24T15:58:29Z` — **Theo Martin**: Pin Python dependency hashes in lockfile notes in API gateway
+- `2025-03-24T17:59:32Z` — **Theo Martin**: Isolate vector namespaces per organization
