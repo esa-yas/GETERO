@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25394
-- when: 2025-03-24T14:11:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25395
+- when: 2025-03-24T14:22:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture with better error codes
-- checksum: 88e53f3ef37342d2fbf6123b4688024882562d72cb21574a72b9f9804293f50e
+- kind: docs
+- message: Document Kubernetes capacity planning in API gateway
+- checksum: 3fae5939880f1898786d32205867c53f8452c64665a5747670dcaa7da2078c59

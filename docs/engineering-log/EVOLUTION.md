@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25394 / 37897
+Progress: 25395 / 37897
 
-- `2025-03-22T08:25:13Z` — **Noah Okonkwo**: Fix embedding batch size overflow
 - `2025-03-22T09:24:58Z` — **Hannah Lind**: feat: Add distributed tracing hooks
 - `2025-03-22T12:19:21Z` — **Jonah Blake**: Fix analytics timezone bucket edges
 - `2025-03-22T13:21:05Z` — **Hannah Lind**: Fix Redis cache stampede on KPI endpoints across packages
@@ -44,3 +43,4 @@ Progress: 25394 / 37897
 - `2025-03-24T13:49:25Z` — **Noah Okonkwo**: Add runbook for RAG reindex operations with better error codes
 - `2025-03-24T14:01:45Z` — **Hannah Lind**: feat: Add Kubernetes deployment manifests (#8393)
 - `2025-03-24T14:11:35Z` — **Jonah Blake**: Refactor authentication service architecture with better error codes
+- `2025-03-24T14:22:41Z` — **Theo Martin**: Document Kubernetes capacity planning in API gateway
