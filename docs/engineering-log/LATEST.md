@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25384
-- when: 2025-03-24T08:19:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25385
+- when: 2025-03-24T08:20:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: 3b624deda81be249e519cb2e2604cab89fe44b5b6d99772d14f7cebfa3834a41
+- kind: test
+- message: Expand e2e coverage for AI assistant UI after incident review
+- checksum: 05fbae235dd000a30e4277107030705d703a74c9d7c914ef88de784dd5f31101
