@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25403 / 37897
+Progress: 25404 / 37897
 
-- `2025-03-22T18:02:37Z` — **Amira Hassan**: Align compose healthchecks across services
 - `2025-03-22T19:21:42Z` — **Diego Alvarez**: Add distributed tracing hooks after incident review
 - `2025-03-22T19:44:10Z` — **Hannah Lind**: perf: Optimize vector similarity search filters by org across packages
 - `2025-03-22T22:37:23Z` — **Grace Osei**: Add AI health and rag unit tests after incident review
@@ -44,3 +43,4 @@ Progress: 25403 / 37897
 - `2025-03-24T17:59:32Z` — **Theo Martin**: Isolate vector namespaces per organization
 - `2025-03-24T18:15:19Z` — **Leo Petrov**: Split analytics compute from presentation APIs with better error codes
 - `2025-03-24T19:06:52Z` — **Riley Brooks**: Add distributed tracing hooks
+- `2025-03-24T19:23:51Z` — **Theo Martin**: Fix AI JWT forwarding tenant claim
