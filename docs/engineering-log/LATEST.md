@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25397
-- when: 2025-03-24T14:35:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25398
+- when: 2025-03-24T14:40:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 3441d5801de1b9c991b91673214757433d6dd8a237f1b0916757c4bfa4d34c9f
+- kind: chore
+- message: chore: Align compose healthchecks across services behind feature flag
+- checksum: fc8ea703a98621bf872c1a91fb1d79f93ccf142e04a50d80246f6992f5d3b16b
