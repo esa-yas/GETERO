@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25383
-- when: 2025-03-24T07:52:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25384
+- when: 2025-03-24T08:19:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI across packages
-- checksum: 81811bf77a651472a8b65443c4d4258375cee06d0e8196c83ba27ec92eaf0717
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: 3b624deda81be249e519cb2e2604cab89fe44b5b6d99772d14f7cebfa3834a41
