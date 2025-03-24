@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25401
-- when: 2025-03-24T17:59:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25402
+- when: 2025-03-24T18:15:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization
-- checksum: 366a0e4a839a9e49885fd8e835a37dea196ce80c34692e06077d8a9cba2ce490
+- kind: refactor
+- message: Split analytics compute from presentation APIs with better error codes
+- checksum: c6000e4834173612d14ed85821462f75d3773ad3d7b6456f26b950c651606fcc

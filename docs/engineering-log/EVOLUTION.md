@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25401 / 37897
+Progress: 25402 / 37897
 
-- `2025-03-22T15:16:37Z` — **Marcus Webb**: Extract AI client gateway from API modules
 - `2025-03-22T17:20:24Z` — **Marcus Webb**: feat: Add employee analytics retention metrics behind feature flag
 - `2025-03-22T18:02:37Z` — **Amira Hassan**: Align compose healthchecks across services
 - `2025-03-22T19:21:42Z` — **Diego Alvarez**: Add distributed tracing hooks after incident review
@@ -44,3 +43,4 @@ Progress: 25401 / 37897
 - `2025-03-24T14:45:06Z` — **Jonah Blake**: Tune Postgres work_mem for report queries after incident review
 - `2025-03-24T15:58:29Z` — **Theo Martin**: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-03-24T17:59:32Z` — **Theo Martin**: Isolate vector namespaces per organization
+- `2025-03-24T18:15:19Z` — **Leo Petrov**: Split analytics compute from presentation APIs with better error codes
