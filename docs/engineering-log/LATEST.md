@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25413
-- when: 2025-03-25T08:41:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25414
+- when: 2025-03-25T09:26:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges for multi-tenant path
-- checksum: 323de5ba9fe8e2fdbe2c539bf176b73b089c0ff2356d45fb873e6bce2e9e9535
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 181ebc29055ff4193bb6a29b00e59f40c33d6679710f6af1fdb8e3edcaa1fbf4
