@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25430
-- when: 2025-03-25T18:42:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25431
+- when: 2025-03-25T21:27:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice (#8430)
-- checksum: 5965bfea8c56e5703a8b68d7243a459de239ee671b57d2207d0ff385ed8cf340
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations after incident review
+- checksum: 12863b42b82ff391ec8617f70e04f8f79295a2eff4a4831fc242d8dd1c3817d7
