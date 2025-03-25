@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25421
-- when: 2025-03-25T15:31:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25422
+- when: 2025-03-25T15:42:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model (#8421)
-- checksum: d67cb09ecf9c714f687a51c361717db31e9904835b36c498ac1d086bd1d29604
+- kind: test
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: 36b655fa2f205385ef0d3d3416724d4a37f2253672fedc57d6b70fc49ab3352f
