@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25406
-- when: 2025-03-24T22:59:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25407
+- when: 2025-03-25T01:02:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints with better error codes
-- checksum: 47c406e4ef4e6b32c7d5c8134c24057bb063d754d7d3a74baa6cf94d601d43d7
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org for multi-tenant path
+- checksum: 20681afa69700749419d9701069b70b781fd14c557466dc27ca111945e5ccb14
