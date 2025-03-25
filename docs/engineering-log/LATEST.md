@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25429
-- when: 2025-03-25T17:26:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25430
+- when: 2025-03-25T18:42:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 7a14b0de8d327b9b80d411b9d61418987212014882b8bf9e7be80aa60c02ed26
+- kind: docs
+- message: docs: Update ADR for vector database choice (#8430)
+- checksum: 5965bfea8c56e5703a8b68d7243a459de239ee671b57d2207d0ff385ed8cf340

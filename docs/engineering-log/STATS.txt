@@ -1,5 +1,5 @@
-commits=25429
+commits=25430
 era=2
 year=2025
-kind=perf
-hash=7a14b0de8d327b9b
+kind=docs
+hash=5965bfea8c56e570
