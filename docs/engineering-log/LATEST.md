@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25411
-- when: 2025-03-25T07:49:33Z
+- commit_index: 25412
+- when: 2025-03-25T08:39:42Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: 369e97c4d162fdc84834abf1bbc243f5c618ff0a6e69351d1e6534926a4b3d7f
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons for multi-tenant path
+- checksum: 453726f5cb9a6e5f653f3701304c11029f67e8f60ba14efdf76f1c564f116918
