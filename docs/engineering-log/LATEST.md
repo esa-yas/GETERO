@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25410
-- when: 2025-03-25T06:00:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25411
+- when: 2025-03-25T07:49:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model for multi-tenant path
-- checksum: 35bbde87c79a811d05bafd441309237f43606186ef21b07b97e01fb94b874456
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: 369e97c4d162fdc84834abf1bbc243f5c618ff0a6e69351d1e6534926a4b3d7f
