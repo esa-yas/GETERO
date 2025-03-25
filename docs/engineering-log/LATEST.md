@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25407
-- when: 2025-03-25T01:02:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25408
+- when: 2025-03-25T02:02:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Optimize vector similarity search filters by org for multi-tenant path
-- checksum: 20681afa69700749419d9701069b70b781fd14c557466dc27ca111945e5ccb14
+- message: perf: Parallelize analytics snapshot workers behind feature flag
+- checksum: bb52d7324ab9598226be6be337bd392e15ebd3ef0fd2cf88ae93604c3bf906e5
