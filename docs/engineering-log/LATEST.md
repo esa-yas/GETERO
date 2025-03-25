@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25409
-- when: 2025-03-25T03:31:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25410
+- when: 2025-03-25T06:00:22Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow for multi-tenant path
-- checksum: 1bac9d71841345deeb12f53f7246b43e90ad56affdd68a5a5bec238247f7b430
+- kind: docs
+- message: Document AI microservice threat model for multi-tenant path
+- checksum: 35bbde87c79a811d05bafd441309237f43606186ef21b07b97e01fb94b874456
