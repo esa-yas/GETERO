@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25417
-- when: 2025-03-25T11:56:44Z
+- commit_index: 25418
+- when: 2025-03-25T13:31:49Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: f46779a0badecaf34bc9a67389e00be3c61bf973a5d37e76618f1aad99feb5a6
+- message: security: Isolate vector namespaces per organization across packages
+- checksum: bf0e57f4b007a91cf8b92bde1158ac0b1f5e2b534425214fbb15b6afc5dfa117
