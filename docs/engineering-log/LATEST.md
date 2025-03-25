@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25428
-- when: 2025-03-25T17:22:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25429
+- when: 2025-03-25T17:26:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots after incident review
-- checksum: 3e49e4164f74477ecc893d8987cb1829b358d260a6aa9ba54d48e8745c4f63bc
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: 7a14b0de8d327b9b80d411b9d61418987212014882b8bf9e7be80aa60c02ed26
