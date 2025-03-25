@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25425
-- when: 2025-03-25T15:58:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25426
+- when: 2025-03-25T16:57:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons after incident review
-- checksum: b20209046ae6376034df45643baf3a8423c51bddbe854132828c8ce3d013db08
+- kind: test
+- message: Add AI health and rag unit tests (#8426)
+- checksum: 6ba7301da68c51441d52ca724bee4b4e9b7754d5593a1ae4c82ee437f66bd7b0
