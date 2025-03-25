@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25408
-- when: 2025-03-25T02:02:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25409
+- when: 2025-03-25T03:31:43Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers behind feature flag
-- checksum: bb52d7324ab9598226be6be337bd392e15ebd3ef0fd2cf88ae93604c3bf906e5
+- kind: fix
+- message: fix: Fix embedding batch size overflow for multi-tenant path
+- checksum: 1bac9d71841345deeb12f53f7246b43e90ad56affdd68a5a5bec238247f7b430
