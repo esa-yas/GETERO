@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25433
-- when: 2025-03-25T22:39:07Z
+- commit_index: 25434
+- when: 2025-03-26T02:37:37Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: Add company knowledge assistant chat API
-- checksum: 6dee702ee93706d2cc273404c2f07bfa4d9ca3e99cc96be5f8e0551fc12ea127
+- message: Add analytics dashboards and widgets schema
+- checksum: 6a66ea2219178efa1574a3ecdca0f32c8a5b180fe657776e26c29d5b5b38577b
