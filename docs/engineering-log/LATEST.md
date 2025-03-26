@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25457
-- when: 2025-03-26T21:30:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25458
+- when: 2025-03-26T22:16:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs across packages
-- checksum: 123c58597878cfae7a7ec8a4f51b9ab08962434dd2e377f1acfffc88b789bbda
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: b7375745d973f38809487eaade175c024032cc1fcfcc0d9fb9f846a29d0cecd2
