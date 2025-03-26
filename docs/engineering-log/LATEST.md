@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25436
-- when: 2025-03-26T03:32:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25437
+- when: 2025-03-26T03:39:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: 031d4fc462a54d7f03b79b9f8894551b56ea63360200ccdd603b38d63b803a98
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 130be7847a1c65be9f65a5455351650cb58be71e1fbceee117ebd32c41612cc8
