@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25450
-- when: 2025-03-26T17:01:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25451
+- when: 2025-03-26T17:25:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model
-- checksum: d48b01f4d5c15cf94a47bcd63abd572d41bacaf56c679149842b00239e84dedd
+- kind: refactor
+- message: Simplify vector metadata schema mapping (#8451)
+- checksum: 6bbfeb1832bf9c5a94ae78ff60d71a9c54ec9326eb9063d5a7e4d2af5f4481f9
