@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25437 / 37897
+Progress: 25438 / 37897
 
-- `2025-03-24T14:40:42Z` — **Priya Nair**: chore: Align compose healthchecks across services behind feature flag
 - `2025-03-24T14:45:06Z` — **Jonah Blake**: Tune Postgres work_mem for report queries after incident review
 - `2025-03-24T15:58:29Z` — **Theo Martin**: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-03-24T17:59:32Z` — **Theo Martin**: Isolate vector namespaces per organization
@@ -44,3 +43,4 @@ Progress: 25437 / 37897
 - `2025-03-26T02:54:34Z` — **Amira Hassan**: Add company knowledge assistant chat API in API gateway
 - `2025-03-26T03:32:19Z` — **Jonah Blake**: test: Add AI health and rag unit tests
 - `2025-03-26T03:39:46Z` — **Diego Alvarez**: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- `2025-03-26T08:42:39Z` — **Ava Chen**: feat: Add company knowledge assistant chat API for multi-tenant path
