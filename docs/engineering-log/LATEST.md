@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25441
-- when: 2025-03-26T11:52:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25442
+- when: 2025-03-26T12:13:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs behind feature flag
-- checksum: 2b50cd8004144e50087ff55362203a6897ea89d359eb89c8245e8def22b051f1
+- kind: test
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: f111b6bc0b0b1279efc508cf1d64f8585298fe9910b51968ae30378a24d03f5f
