@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25451
-- when: 2025-03-26T17:25:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25452
+- when: 2025-03-26T18:14:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping (#8451)
-- checksum: 6bbfeb1832bf9c5a94ae78ff60d71a9c54ec9326eb9063d5a7e4d2af5f4481f9
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: 4ba7e0ee0ec99faf81968da83df574baedff589831a57874d09d7e48bcf05b7e
