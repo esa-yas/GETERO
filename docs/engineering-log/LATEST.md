@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25449
-- when: 2025-03-26T16:56:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25450
+- when: 2025-03-26T17:01:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 6594b2ca55bfb828024cd0af80cf8895dcdd84a3a959e3dd34242ba8ca505e44
+- message: Document AI microservice threat model
+- checksum: d48b01f4d5c15cf94a47bcd63abd572d41bacaf56c679149842b00239e84dedd
