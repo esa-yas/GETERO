@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25453
-- when: 2025-03-26T19:23:07Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25454
+- when: 2025-03-26T19:27:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls (#8453)
-- checksum: 0b66da84265da33442c1eefda80a176c8be2d1a1665013374ddd1bbd445a34b3
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: dbb1e7c48d04f9915911f6205d893858056380d112f3a410796a5eaa566d6720

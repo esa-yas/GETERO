@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25453 / 37897
+Progress: 25454 / 37897
 
-- `2025-03-25T09:26:45Z` — **Hannah Lind**: feat: Add project analytics burndown endpoints
 - `2025-03-25T10:45:25Z` — **Hannah Lind**: Update CI to build AI docker image
 - `2025-03-25T11:50:15Z` — **Kai Nakamura**: chore: Pin Python dependency hashes in lockfile notes (#8416)
 - `2025-03-25T11:56:44Z` — **Jonah Blake**: security: Enforce SSO session policy scaffolding
@@ -44,3 +43,4 @@ Progress: 25453 / 37897
 - `2025-03-26T17:25:12Z` — **Kai Nakamura**: Simplify vector metadata schema mapping (#8451)
 - `2025-03-26T18:14:09Z` — **Hannah Lind**: Update ADR for vector database choice
 - `2025-03-26T19:23:07Z` — **Amira Hassan**: security: Add allowlist for outbound AI tool calls (#8453)
+- `2025-03-26T19:27:03Z` — **Hannah Lind**: fix: Fix k8s probe path mismatch for AI service in API gateway
