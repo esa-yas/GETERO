@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25469 / 37897
+Progress: 25470 / 37897
 
-- `2025-03-25T18:42:37Z` — **Diego Alvarez**: docs: Update ADR for vector database choice (#8430)
 - `2025-03-25T21:27:50Z` — **Priya Nair**: refactor: Modularize LangChain tool registrations after incident review
 - `2025-03-25T21:50:22Z` — **Ava Chen**: Simplify vector metadata schema mapping
 - `2025-03-25T22:39:07Z` — **Noah Okonkwo**: Add company knowledge assistant chat API
@@ -44,3 +43,4 @@ Progress: 25469 / 37897
 - `2025-03-27T09:02:51Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations
 - `2025-03-27T09:16:17Z` — **Leo Petrov**: Enforce SSO session policy scaffolding across packages
 - `2025-03-27T09:43:04Z` — **Grace Osei**: feat: Add LangGraph assistant state machine
+- `2025-03-27T10:13:14Z` — **Grace Osei**: Pin Python dependency hashes in lockfile notes behind feature flag
