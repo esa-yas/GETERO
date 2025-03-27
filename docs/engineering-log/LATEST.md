@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25470
-- when: 2025-03-27T10:13:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25471
+- when: 2025-03-27T10:55:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes behind feature flag
-- checksum: 904c9cbb826029f8a2e68e7af234dfffb27e8939532d07b9b8f48832546e4582
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: 2a243d34a45a084ea88b429e8f8460830f865bc611b20306a46399d3be68bd62
