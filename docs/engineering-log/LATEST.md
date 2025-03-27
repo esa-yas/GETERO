@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25458
-- when: 2025-03-26T22:16:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25459
+- when: 2025-03-27T05:00:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim across packages
-- checksum: b7375745d973f38809487eaade175c024032cc1fcfcc0d9fb9f846a29d0cecd2
+- kind: test
+- message: Expand e2e coverage for AI assistant UI across packages
+- checksum: 5ae13f8cdc9e7412f225aaf9213a85a70c7c8e32c2ff4ee340ec6a608d3ad043
