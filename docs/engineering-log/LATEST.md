@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25462
-- when: 2025-03-27T06:43:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25463
+- when: 2025-03-27T07:26:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state for multi-tenant path
-- checksum: 9dc5ec18424649fce3492567a85ca6d3b9768ed0bd273a38c7ffe53cc25ac9ed
+- kind: docs
+- message: docs: Document Kubernetes capacity planning behind feature flag
+- checksum: 6599b00a61733aa38471815678a6403f21d953c25f8e1b62a7eab64a75fc098d

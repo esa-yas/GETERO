@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25462 / 37897
+Progress: 25463 / 37897
 
-- `2025-03-25T15:49:29Z` — **Theo Martin**: feat: Add employee analytics retention metrics
 - `2025-03-25T15:57:26Z` — **Kai Nakamura**: Add Redis cache layer for analytics snapshots after incident review
 - `2025-03-25T15:58:28Z` — **Hannah Lind**: Add AI tutoring agent for LMS lessons after incident review
 - `2025-03-25T16:57:00Z` — **Marcus Webb**: Add AI health and rag unit tests (#8426)
@@ -44,3 +43,4 @@ Progress: 25462 / 37897
 - `2025-03-27T06:27:06Z` — **Leo Petrov**: fix: Fix analytics timezone bucket edges
 - `2025-03-27T06:34:43Z` — **Riley Brooks**: Add company knowledge assistant chat API in API gateway
 - `2025-03-27T06:43:43Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state for multi-tenant path
+- `2025-03-27T07:26:33Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning behind feature flag
