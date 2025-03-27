@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25473
-- when: 2025-03-27T12:32:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25474
+- when: 2025-03-27T13:01:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI across packages
-- checksum: a594d5e18ca79d0c323e267d518a51c2a49402fdaa11ec3414dee0d5a10b1719
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 81fb8fb8bf15b1f2da57621484537ad42e7fa9e8fb79cbe20eac83aef3d924c1
