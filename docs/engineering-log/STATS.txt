@@ -1,5 +1,5 @@
-commits=25479
+commits=25480
 era=2
 year=2025
-kind=chore
-hash=5dc8a19efa946df5
+kind=security
+hash=fa9aa395d2de70dd
