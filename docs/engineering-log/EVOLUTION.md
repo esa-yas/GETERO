@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25486 / 37897
+Progress: 25487 / 37897
 
-- `2025-03-26T16:38:51Z` — **Leo Petrov**: Upgrade LangChain and FastAPI dependencies (#8447)
 - `2025-03-26T16:42:27Z` — **Leo Petrov**: perf: Cache embedding results for duplicate chunks across packages
 - `2025-03-26T16:56:02Z` — **Elena Rossi**: docs: Publish analytics metric catalog
 - `2025-03-26T17:01:25Z` — **Grace Osei**: Document AI microservice threat model
@@ -44,3 +43,4 @@ Progress: 25486 / 37897
 - `2025-03-27T17:49:59Z` — **Hannah Lind**: chore: Pin Python dependency hashes in lockfile notes with better error codes
 - `2025-03-27T18:41:48Z` — **Noah Okonkwo**: Cache embedding results for duplicate chunks
 - `2025-03-27T18:57:32Z` — **Elena Rossi**: Add Kubernetes deployment manifests across packages
+- `2025-03-27T20:28:41Z` — **Elena Rossi**: Update CI to build AI docker image after incident review
