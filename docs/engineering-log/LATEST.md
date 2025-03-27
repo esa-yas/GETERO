@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25481
-- when: 2025-03-27T17:01:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25482
+- when: 2025-03-27T17:01:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services with better error codes
-- checksum: de727899013cc123ee9336d2f285dec9663b4faea9f4d5deedb7c82ea2e89970
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 185d21fbd95ca6fd13435ef1cd608e135404990107aa80a14d490737e9b23cfb
