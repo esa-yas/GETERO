@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25476 / 37897
+Progress: 25477 / 37897
 
-- `2025-03-26T03:39:46Z` — **Diego Alvarez**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2025-03-26T08:42:39Z` — **Ava Chen**: feat: Add company knowledge assistant chat API for multi-tenant path
 - `2025-03-26T08:46:49Z` — **Ava Chen**: Simplify vector metadata schema mapping in API gateway
 - `2025-03-26T09:03:35Z` — **Amira Hassan**: perf: Tune Postgres work_mem for report queries with better error codes
@@ -44,3 +43,4 @@ Progress: 25476 / 37897
 - `2025-03-27T13:01:04Z` — **Hannah Lind**: fix: Fix RAG retriever empty corpus fallback
 - `2025-03-27T13:29:52Z` — **Hannah Lind**: feat: Add analytics dashboards and widgets schema for multi-tenant path
 - `2025-03-27T14:07:17Z` — **Priya Nair**: fix: Fix embedding batch size overflow with better error codes
+- `2025-03-27T14:08:53Z` — **Jonah Blake**: docs: Update ADR for vector database choice

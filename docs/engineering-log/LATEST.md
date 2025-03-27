@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25476
-- when: 2025-03-27T14:07:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25477
+- when: 2025-03-27T14:08:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow with better error codes
-- checksum: abd3a5747cd3587cca724bf9c8a05c47a21953f82c850c2cc2e3dcff1b1595bb
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: be887e8899cc41ed5f17472c4209e8de8198341961eeb3b992334a63a95298ec
