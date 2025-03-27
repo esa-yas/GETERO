@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25484
-- when: 2025-03-27T17:49:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25485
+- when: 2025-03-27T18:41:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes with better error codes
-- checksum: 75ffb562003744732e33171a7313a9bfed0063c992c940baa3afb3fbed2ac593
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 0b68b6bd8b374b6c7ca77b1bfa300bf1c45c6c4b9e4f30225efa9af3d1a53e66
