@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25475
-- when: 2025-03-27T13:29:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25476
+- when: 2025-03-27T14:07:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema for multi-tenant path
-- checksum: 66a3893052f9f13cfba5dd779c059ede9ff0a45258083d49c3aaa5fcf8412134
+- kind: fix
+- message: fix: Fix embedding batch size overflow with better error codes
+- checksum: abd3a5747cd3587cca724bf9c8a05c47a21953f82c850c2cc2e3dcff1b1595bb
