@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25464
-- when: 2025-03-27T08:05:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25465
+- when: 2025-03-27T08:12:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests across packages
-- checksum: dd44add684d3da125ccd3e9d3e08f588323ca90d1719babaf6633b9df5ad1eec
+- kind: chore
+- message: Update CI to build AI docker image (#8465)
+- checksum: fba84086a035ddf10948357db7cc7a2f54e27b7c8c54dc3a98fd52c66fc977c2
