@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25465
-- when: 2025-03-27T08:12:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25466
+- when: 2025-03-27T09:01:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image (#8465)
-- checksum: fba84086a035ddf10948357db7cc7a2f54e27b7c8c54dc3a98fd52c66fc977c2
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: 7ab9552cf1ea059617086f184d02e49273562d84ad61b512448a015f4839ef7a
