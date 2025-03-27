@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25463
-- when: 2025-03-27T07:26:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25464
+- when: 2025-03-27T08:05:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning behind feature flag
-- checksum: 6599b00a61733aa38471815678a6403f21d953c25f8e1b62a7eab64a75fc098d
+- kind: test
+- message: test: Add workflow runner failure-path tests across packages
+- checksum: dd44add684d3da125ccd3e9d3e08f588323ca90d1719babaf6633b9df5ad1eec
