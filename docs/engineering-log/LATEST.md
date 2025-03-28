@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25500
-- when: 2025-03-28T08:42:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25501
+- when: 2025-03-28T10:07:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema (#8500)
-- checksum: dc4e1824960f9f9f6bc4ef3e352f86c8ce18fef8a9775bab834d38316995110d
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 43ca2decbd8c3a9b283788e69fa6e46ffc09e160f7c8b0e38c63f8df06d35330

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25500 / 37897
+Progress: 25501 / 37897
 
-- `2025-03-27T06:34:43Z` — **Riley Brooks**: Add company knowledge assistant chat API in API gateway
 - `2025-03-27T06:43:43Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state for multi-tenant path
 - `2025-03-27T07:26:33Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning behind feature flag
 - `2025-03-27T08:05:41Z` — **Amira Hassan**: test: Add workflow runner failure-path tests across packages
@@ -44,3 +43,4 @@ Progress: 25500 / 37897
 - `2025-03-28T07:36:14Z` — **Hannah Lind**: Update CI to build AI docker image (#8498)
 - `2025-03-28T07:53:01Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim
 - `2025-03-28T08:42:10Z` — **Marcus Webb**: feat: Add analytics dashboards and widgets schema (#8500)
+- `2025-03-28T10:07:13Z` — **Kai Nakamura**: fix: Fix Redis cache stampede on KPI endpoints across packages
