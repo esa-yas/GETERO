@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25492 / 37897
+Progress: 25493 / 37897
 
-- `2025-03-26T19:23:07Z` — **Amira Hassan**: security: Add allowlist for outbound AI tool calls (#8453)
 - `2025-03-26T19:27:03Z` — **Hannah Lind**: fix: Fix k8s probe path mismatch for AI service in API gateway
 - `2025-03-26T20:34:17Z` — **Ava Chen**: refactor: Modularize LangChain tool registrations in API gateway
 - `2025-03-26T21:23:29Z` — **Hannah Lind**: refactor: Modularize LangChain tool registrations in API gateway
@@ -44,3 +43,4 @@ Progress: 25492 / 37897
 - `2025-03-27T21:31:48Z` — **Marcus Webb**: chore: Update CI to build AI docker image after incident review
 - `2025-03-28T01:06:49Z` — **Grace Osei**: refactor: Simplify vector metadata schema mapping in API gateway
 - `2025-03-28T02:05:19Z` — **Leo Petrov**: feat: Add Prometheus metrics exposition
+- `2025-03-28T02:35:19Z` — **Ava Chen**: Add Prometheus metrics exposition with better error codes
