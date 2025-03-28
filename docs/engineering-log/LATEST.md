@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25496
-- when: 2025-03-28T07:28:48Z
+- commit_index: 25497
+- when: 2025-03-28T07:29:55Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice for multi-tenant path
-- checksum: 35c574130fff967376e7f6dea741fd4edcb1613cabd532758ed682707e7ed279
+- kind: feat
+- message: feat: Add automated workflow definition model across packages
+- checksum: c1bf6010c6be6678fdf3b31b8a904689609e2b21107303491755995deac5dd91
