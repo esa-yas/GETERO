@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25509
-- when: 2025-03-28T13:56:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25510
+- when: 2025-03-28T14:04:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging with better error codes
-- checksum: 1bee3bb21282770a36322d87b259b3ae1fc980c3a597351c9803738bf805fa95
+- kind: feat
+- message: Add read-replica routing guidance in docs behind feature flag
+- checksum: f6c3b711502e0ba9f0fc9f830303899470a110b693ea495ab887702e192c14a9
