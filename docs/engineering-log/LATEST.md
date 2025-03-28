@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25522
-- when: 2025-03-28T23:16:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25523
+- when: 2025-03-28T23:35:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls (#8522)
-- checksum: 8b742543d9e0c2bb132ed121dcbc04612577a91fd3459977004622e77e64e775
+- kind: feat
+- message: Add LangGraph assistant state machine behind feature flag
+- checksum: a7214b44d5dcaa2ca0323951d994de8ff97460f87cae0220f5af0cc37bb615d7

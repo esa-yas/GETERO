@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25522 / 37897
+Progress: 25523 / 37897
 
-- `2025-03-27T17:47:55Z` — **Kai Nakamura**: Redact PII from AI prompt logging
 - `2025-03-27T17:49:59Z` — **Hannah Lind**: chore: Pin Python dependency hashes in lockfile notes with better error codes
 - `2025-03-27T18:41:48Z` — **Noah Okonkwo**: Cache embedding results for duplicate chunks
 - `2025-03-27T18:57:32Z` — **Elena Rossi**: Add Kubernetes deployment manifests across packages
@@ -44,3 +43,4 @@ Progress: 25522 / 37897
 - `2025-03-28T20:33:39Z` — **Leo Petrov**: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2025-03-28T20:39:23Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state in API gateway
 - `2025-03-28T23:16:09Z` — **Sofia Park**: Add allowlist for outbound AI tool calls (#8522)
+- `2025-03-28T23:35:02Z` — **Elena Rossi**: Add LangGraph assistant state machine behind feature flag
