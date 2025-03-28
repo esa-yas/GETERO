@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25498 / 37897
+Progress: 25499 / 37897
 
-- `2025-03-27T05:00:09Z` — **Priya Nair**: Expand e2e coverage for AI assistant UI across packages
 - `2025-03-27T06:27:06Z` — **Leo Petrov**: fix: Fix analytics timezone bucket edges
 - `2025-03-27T06:34:43Z` — **Riley Brooks**: Add company knowledge assistant chat API in API gateway
 - `2025-03-27T06:43:43Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 25498 / 37897
 - `2025-03-28T07:28:48Z` — **Diego Alvarez**: Update ADR for vector database choice for multi-tenant path
 - `2025-03-28T07:29:55Z` — **Diego Alvarez**: feat: Add automated workflow definition model across packages
 - `2025-03-28T07:36:14Z` — **Hannah Lind**: Update CI to build AI docker image (#8498)
+- `2025-03-28T07:53:01Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim

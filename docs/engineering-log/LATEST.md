@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25498
-- when: 2025-03-28T07:36:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25499
+- when: 2025-03-28T07:53:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image (#8498)
-- checksum: 62614a0d6abaf79030250d3303e7198b0a53d27c7a8827fa13021017fe2d3858
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 62d138837702e505b30f569c6912b2b3103572a326aa9a0902f1f2e59ac783a3
