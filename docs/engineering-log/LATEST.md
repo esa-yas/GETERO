@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25506
-- when: 2025-03-28T13:19:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25507
+- when: 2025-03-28T13:35:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold
-- checksum: c871541b83accd9b865b096be07f6771d5399a67e4e7a80f784bc8b4101adc9f
+- message: Add distributed tracing hooks across packages
+- checksum: dbfa3b9b879a245f5f9d12a80402297e5810b6adf2ff8648adbe87db1aa42b0f
