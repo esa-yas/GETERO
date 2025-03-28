@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25504 / 37897
+Progress: 25505 / 37897
 
-- `2025-03-27T08:12:17Z` — **Priya Nair**: Update CI to build AI docker image (#8465)
 - `2025-03-27T09:01:53Z` — **Marcus Webb**: test: Add analytics aggregation integration tests with better error codes
 - `2025-03-27T09:02:51Z` — **Leo Petrov**: docs: Add runbook for RAG reindex operations
 - `2025-03-27T09:16:17Z` — **Leo Petrov**: Enforce SSO session policy scaffolding across packages
@@ -44,3 +43,4 @@ Progress: 25504 / 37897
 - `2025-03-28T10:21:03Z` — **Hannah Lind**: Redact PII from AI prompt logging
 - `2025-03-28T10:43:06Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints
 - `2025-03-28T11:17:16Z` — **Diego Alvarez**: test: Add AI health and rag unit tests for multi-tenant path
+- `2025-03-28T12:56:39Z` — **Jonah Blake**: Add meeting summary generation workflow for multi-tenant path
