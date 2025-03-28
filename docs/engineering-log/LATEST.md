@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25502
-- when: 2025-03-28T10:21:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25503
+- when: 2025-03-28T10:43:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging
-- checksum: b85516edda6eea57f227c1b344369733760b49cb4ee683b490f1a3b719a354de
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints
+- checksum: 42732c461921ee184d0384c0077ed6c8f3c100e919a9cf497e56b41a56873029
