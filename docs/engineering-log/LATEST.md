@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25495
-- when: 2025-03-28T06:41:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25496
+- when: 2025-03-28T07:28:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations for multi-tenant path
-- checksum: 07dd4bab33d437197ebcb06e417881e475267b280ee51137b1992ca2a82efe57
+- kind: docs
+- message: Update ADR for vector database choice for multi-tenant path
+- checksum: 35c574130fff967376e7f6dea741fd4edcb1613cabd532758ed682707e7ed279
