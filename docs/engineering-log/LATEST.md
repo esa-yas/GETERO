@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25508
-- when: 2025-03-28T13:44:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25509
+- when: 2025-03-28T13:56:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add company knowledge assistant chat API in API gateway
-- checksum: 5d1a32fe81371cf5b3c0958f8b2dd5cc98d3ad4361003a47d749fc862e5a8b47
+- kind: security
+- message: Redact PII from AI prompt logging with better error codes
+- checksum: 1bee3bb21282770a36322d87b259b3ae1fc980c3a597351c9803738bf805fa95
