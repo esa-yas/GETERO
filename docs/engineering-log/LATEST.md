@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25497
-- when: 2025-03-28T07:29:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25498
+- when: 2025-03-28T07:36:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model across packages
-- checksum: c1bf6010c6be6678fdf3b31b8a904689609e2b21107303491755995deac5dd91
+- kind: chore
+- message: Update CI to build AI docker image (#8498)
+- checksum: 62614a0d6abaf79030250d3303e7198b0a53d27c7a8827fa13021017fe2d3858

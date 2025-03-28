@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25497 / 37897
+Progress: 25498 / 37897
 
-- `2025-03-26T22:16:51Z` — **Grace Osei**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-03-27T05:00:09Z` — **Priya Nair**: Expand e2e coverage for AI assistant UI across packages
 - `2025-03-27T06:27:06Z` — **Leo Petrov**: fix: Fix analytics timezone bucket edges
 - `2025-03-27T06:34:43Z` — **Riley Brooks**: Add company knowledge assistant chat API in API gateway
@@ -44,3 +43,4 @@ Progress: 25497 / 37897
 - `2025-03-28T06:41:44Z` — **Noah Okonkwo**: Modularize LangChain tool registrations for multi-tenant path
 - `2025-03-28T07:28:48Z` — **Diego Alvarez**: Update ADR for vector database choice for multi-tenant path
 - `2025-03-28T07:29:55Z` — **Diego Alvarez**: feat: Add automated workflow definition model across packages
+- `2025-03-28T07:36:14Z` — **Hannah Lind**: Update CI to build AI docker image (#8498)
