@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25512
-- when: 2025-03-28T14:32:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25513
+- when: 2025-03-28T14:39:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: b76360fa30605aef2deffff3a7a1ebcdd046eacf9b35b1ee2e8f442bdfd16507
+- kind: feat
+- message: feat: Add employee analytics retention metrics
+- checksum: a24a49fb55b68f04aaefad9d9522dd7fe84f8c9870b791864769085621cc54ac
