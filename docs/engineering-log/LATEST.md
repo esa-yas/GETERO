@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25499
-- when: 2025-03-28T07:53:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25500
+- when: 2025-03-28T08:42:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: 62d138837702e505b30f569c6912b2b3103572a326aa9a0902f1f2e59ac783a3
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema (#8500)
+- checksum: dc4e1824960f9f9f6bc4ef3e352f86c8ce18fef8a9775bab834d38316995110d
