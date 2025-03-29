@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25524
-- when: 2025-03-29T01:37:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25525
+- when: 2025-03-29T03:17:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics
-- checksum: a2f2c17351f817383e10c81f054c3043171885f07223703b393f9d00169c4b46
+- kind: security
+- message: Redact PII from AI prompt logging across packages
+- checksum: 3d39271d2e12f428b637752c4cf64cb80993a9f957c1d81dc19526bb0fcf990f
