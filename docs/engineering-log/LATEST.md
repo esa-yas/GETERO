@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25527
-- when: 2025-03-29T06:41:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25528
+- when: 2025-03-29T08:43:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold
-- checksum: 091deace6d88be318746ffdaaea1b19abdc083c7ecc7d451f9f5ef8b00c1f097
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 327c615d0aafdf112e70cb7eaab4ee48c8014308e3870f81f056e346a067af6d
