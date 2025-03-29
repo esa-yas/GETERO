@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25523
-- when: 2025-03-28T23:35:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25524
+- when: 2025-03-29T01:37:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine behind feature flag
-- checksum: a7214b44d5dcaa2ca0323951d994de8ff97460f87cae0220f5af0cc37bb615d7
+- message: feat: Add employee analytics retention metrics
+- checksum: a2f2c17351f817383e10c81f054c3043171885f07223703b393f9d00169c4b46
