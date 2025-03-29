@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25533
-- when: 2025-03-29T14:40:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25534
+- when: 2025-03-29T15:49:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes after incident review
-- checksum: db65f295099bfb54cb0e9c02c3270d8cfb784d7393a2b86624b6fb77fa3ba3db
+- kind: feat
+- message: feat: Add distributed tracing hooks with better error codes
+- checksum: 2476f54c075c9a3e96047c8d3d781030939838edde2f2233773b0e8af87001b1
