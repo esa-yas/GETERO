@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25537 / 37897
+Progress: 25538 / 37897
 
-- `2025-03-28T07:36:14Z` — **Hannah Lind**: Update CI to build AI docker image (#8498)
 - `2025-03-28T07:53:01Z` — **Amira Hassan**: Fix AI JWT forwarding tenant claim
 - `2025-03-28T08:42:10Z` — **Marcus Webb**: feat: Add analytics dashboards and widgets schema (#8500)
 - `2025-03-28T10:07:13Z` — **Kai Nakamura**: fix: Fix Redis cache stampede on KPI endpoints across packages
@@ -44,3 +43,4 @@ Progress: 25537 / 37897
 - `2025-03-29T16:39:26Z` — **Theo Martin**: Add read-replica routing guidance in docs
 - `2025-03-29T17:01:09Z` — **Priya Nair**: Add workflow runner failure-path tests across packages
 - `2025-03-29T17:16:44Z` — **Diego Alvarez**: test: Add analytics aggregation integration tests across packages
+- `2025-03-29T20:02:21Z` — **Diego Alvarez**: test: Add load test fixtures for KPI endpoints behind feature flag
