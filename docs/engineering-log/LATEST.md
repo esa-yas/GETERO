@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25544
-- when: 2025-03-30T12:54:10Z
+- commit_index: 25545
+- when: 2025-03-30T13:20:33Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add meeting summary generation workflow in API gateway
-- checksum: 8e38e5c887fe8571dcad94ca92110da67f7368e06bd0bce0c6145c1f4521fc53
+- message: Add chroma vector service to compose stack behind feature flag
+- checksum: 647746a9cfb355b2f12a6c51ce46f53534cb20ed636c835b8504de1716e2d56d
