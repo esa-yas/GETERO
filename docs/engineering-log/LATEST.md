@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25547
-- when: 2025-03-30T18:17:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25548
+- when: 2025-03-30T19:34:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges (#8547)
-- checksum: d79055537f1a84d25b7783e23c25368cd80be41c2f83e050279f2657dd3d0286
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints with better error codes
+- checksum: 9728666d4040f1c2e2486b9020edf01790cb7a6ab5acec37f4f81a5bdf032faa
