@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25546
-- when: 2025-03-30T17:54:23Z
+- commit_index: 25547
+- when: 2025-03-30T18:17:56Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes across packages
-- checksum: a919f4f4a59ab816872944aa64831871570078cb8e9e5b434595e95a10e51f02
+- kind: fix
+- message: Fix analytics timezone bucket edges (#8547)
+- checksum: d79055537f1a84d25b7783e23c25368cd80be41c2f83e050279f2657dd3d0286
