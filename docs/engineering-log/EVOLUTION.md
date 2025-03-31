@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25559 / 37897
+Progress: 25560 / 37897
 
-- `2025-03-28T20:33:39Z` — **Leo Petrov**: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2025-03-28T20:39:23Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state in API gateway
 - `2025-03-28T23:16:09Z` — **Sofia Park**: Add allowlist for outbound AI tool calls (#8522)
 - `2025-03-28T23:35:02Z` — **Elena Rossi**: Add LangGraph assistant state machine behind feature flag
@@ -44,3 +43,4 @@ Progress: 25559 / 37897
 - `2025-03-31T08:38:17Z` — **Theo Martin**: fix: Fix workflow run stuck in running state after incident review
 - `2025-03-31T08:38:35Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim after incident review
 - `2025-03-31T08:54:14Z` — **Marcus Webb**: Harden service-to-service mTLS documentation across packages
+- `2025-03-31T09:36:41Z` — **Amira Hassan**: perf: Optimize vector similarity search filters by org (#8560)

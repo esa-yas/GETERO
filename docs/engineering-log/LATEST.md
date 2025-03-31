@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25559
-- when: 2025-03-31T08:54:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25560
+- when: 2025-03-31T09:36:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation across packages
-- checksum: cdd28c2ba6ad070830e97413e226a8d892a95411359594d247d4e9e1d1473b89
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org (#8560)
+- checksum: b5aa9a1cc34796664161e104d93f2015f30ca81896e5e09d7296837c3c306c5c
