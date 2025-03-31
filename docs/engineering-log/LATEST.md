@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25551
-- when: 2025-03-31T06:49:29Z
+- commit_index: 25552
+- when: 2025-03-31T07:17:23Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema after incident review
-- checksum: 9efd0b00f812ad987fa72528c05d5c837105397e9cb12ce181bbc5d34dfe6de7
+- kind: security
+- message: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: fd75f63da60f8f8327f117fb17c79900b39c31fea3e70a0f0fecf6ba5e7283ea
