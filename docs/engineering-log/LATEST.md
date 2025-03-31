@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25566
-- when: 2025-03-31T11:06:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25567
+- when: 2025-03-31T11:13:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: test
-- message: Add load test fixtures for KPI endpoints in API gateway
-- checksum: 24c13bdc0a950629a2046106c9b60605024eccb9b73c023d365ef7c23d10f810
+- message: Add workflow runner failure-path tests
+- checksum: 5c7ac17b02c73739d2dd5ed7ed389a136d611b6b13b2d9cc3d023738ef6c7784
