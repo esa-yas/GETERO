@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25557 / 37897
+Progress: 25558 / 37897
 
-- `2025-03-28T19:15:42Z` — **Hannah Lind**: Extract AI client gateway from API modules in API gateway
 - `2025-03-28T20:07:15Z` — **Grace Osei**: feat: Add project analytics burndown endpoints for multi-tenant path
 - `2025-03-28T20:33:39Z` — **Leo Petrov**: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2025-03-28T20:39:23Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state in API gateway
@@ -44,3 +43,4 @@ Progress: 25557 / 37897
 - `2025-03-31T08:19:20Z` — **Hannah Lind**: chore: Pin Python dependency hashes in lockfile notes with better error codes
 - `2025-03-31T08:35:58Z` — **Priya Nair**: Split analytics compute from presentation APIs behind feature flag
 - `2025-03-31T08:38:17Z` — **Theo Martin**: fix: Fix workflow run stuck in running state after incident review
+- `2025-03-31T08:38:35Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim after incident review
