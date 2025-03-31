@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25552
-- when: 2025-03-31T07:17:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25553
+- when: 2025-03-31T07:30:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls behind feature flag
-- checksum: fd75f63da60f8f8327f117fb17c79900b39c31fea3e70a0f0fecf6ba5e7283ea
+- kind: feat
+- message: feat: Add LangGraph assistant state machine in API gateway
+- checksum: acc85dc9e3dae4108ac1de3b8d4cccec7b8d55f9876cfed6af9bd94ac9c56dbc
