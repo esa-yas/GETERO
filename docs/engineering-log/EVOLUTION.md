@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25570 / 37897
+Progress: 25571 / 37897
 
-- `2025-03-29T11:29:04Z` — **Diego Alvarez**: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-03-29T13:48:00Z` — **Riley Brooks**: Add workflow runner failure-path tests across packages
 - `2025-03-29T14:40:10Z` — **Ava Chen**: Reduce AI cold-start with model warm pool notes after incident review
 - `2025-03-29T15:49:35Z` — **Jonah Blake**: feat: Add distributed tracing hooks with better error codes
@@ -44,3 +43,4 @@ Progress: 25570 / 37897
 - `2025-03-31T11:15:32Z` — **Riley Brooks**: Add learning analytics completion funnels across packages
 - `2025-03-31T12:35:50Z` — **Riley Brooks**: feat: Add automated workflow definition model
 - `2025-03-31T13:16:45Z` — **Riley Brooks**: chore: Bump Next.js to patched security release
+- `2025-03-31T13:41:35Z` — **Marcus Webb**: Upgrade LangChain and FastAPI dependencies
