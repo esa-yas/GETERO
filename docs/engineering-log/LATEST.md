@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25578
-- when: 2025-03-31T16:48:37Z
+- commit_index: 25579
+- when: 2025-03-31T16:53:41Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent with better error codes
-- checksum: 949e3cf1a5767a3a041babdd926235167aeb020031349b1cbfb7b3f189f66781
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers for multi-tenant path
+- checksum: 69b6c889d8288d38b7179a7dc2e987f4923eb201c8292673876da11fae27034b
