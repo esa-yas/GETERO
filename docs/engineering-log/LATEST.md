@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25587
-- when: 2025-03-31T19:53:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25588
+- when: 2025-03-31T20:30:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine across packages
-- checksum: 09c7bc70d1528e13b3ac7c43be13e6263007125475ddf8d432a36dcdf5b6e50a
+- kind: test
+- message: Add workflow runner failure-path tests in API gateway
+- checksum: 1bf8651fa6d4ca75a39992b31c920252366cb11956bb828b2bb42bc93f2ff0ce
