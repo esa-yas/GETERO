@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25582
-- when: 2025-03-31T19:04:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25583
+- when: 2025-03-31T19:31:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping with better error codes
-- checksum: 419566a80b45c65a9f0a8b87c4ec471bc3a79b380e73c4103e43b26d1d264151
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies behind feature flag
+- checksum: 8a63586413e81570efc3e68d351364573eee3b85657c99bade873a890e790748
