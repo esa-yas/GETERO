@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25550
-- when: 2025-03-31T05:54:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25551
+- when: 2025-03-31T06:49:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers for multi-tenant path
-- checksum: d466ff3d97fcf3d3baa7c8d63628b93496de912d42522390e95bd1433d2fc7ba
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema after incident review
+- checksum: 9efd0b00f812ad987fa72528c05d5c837105397e9cb12ce181bbc5d34dfe6de7
