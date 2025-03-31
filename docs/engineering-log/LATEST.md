@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25574
-- when: 2025-03-31T14:36:56Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25575
+- when: 2025-03-31T15:46:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine across packages
-- checksum: 0851df560cf4ed71d428c51ac80d095ec666e35ce2778e84df5bab230c0ee31c
+- message: feat: Add natural language analytics query agent (#8575)
+- checksum: 84211cd505dd63c9cb823e4775ddbc85d410e4facd324f69e87211075fb7b386

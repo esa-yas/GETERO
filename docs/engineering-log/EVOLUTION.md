@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25574 / 37897
+Progress: 25575 / 37897
 
-- `2025-03-29T16:39:26Z` — **Theo Martin**: Add read-replica routing guidance in docs
 - `2025-03-29T17:01:09Z` — **Priya Nair**: Add workflow runner failure-path tests across packages
 - `2025-03-29T17:16:44Z` — **Diego Alvarez**: test: Add analytics aggregation integration tests across packages
 - `2025-03-29T20:02:21Z` — **Diego Alvarez**: test: Add load test fixtures for KPI endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 25574 / 37897
 - `2025-03-31T13:55:19Z` — **Grace Osei**: fix: Fix embedding batch size overflow
 - `2025-03-31T14:31:08Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine
 - `2025-03-31T14:36:56Z` — **Diego Alvarez**: Add LangGraph assistant state machine across packages
+- `2025-03-31T15:46:43Z` — **Kai Nakamura**: feat: Add natural language analytics query agent (#8575)
