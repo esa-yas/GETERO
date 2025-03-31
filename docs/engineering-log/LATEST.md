@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25560
-- when: 2025-03-31T09:36:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25561
+- when: 2025-03-31T09:57:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org (#8560)
-- checksum: b5aa9a1cc34796664161e104d93f2015f30ca81896e5e09d7296837c3c306c5c
+- kind: docs
+- message: Publish analytics metric catalog with better error codes
+- checksum: 6c2b6231ee9eb1190f7bf565657d3401a819c7c36a3cac6403dbb7912d01ebcd
