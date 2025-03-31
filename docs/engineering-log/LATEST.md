@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25569
-- when: 2025-03-31T12:35:50Z
+- commit_index: 25570
+- when: 2025-03-31T13:16:45Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model
-- checksum: 7c8768e92b9cd1448e401492ec1f7b2ca0a73f601f20fea09c3909b2a69c4779
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: 5f7d7f38b4631c1bc6dbb9e4fadfe89ad9c8f522bdc927181361571c58fd2aa7
