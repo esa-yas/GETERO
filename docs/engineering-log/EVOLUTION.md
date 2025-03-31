@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25584 / 37897
+Progress: 25585 / 37897
 
-- `2025-03-30T13:20:33Z` — **Riley Brooks**: Add chroma vector service to compose stack behind feature flag
 - `2025-03-30T17:54:23Z` — **Leo Petrov**: chore: Pin Python dependency hashes in lockfile notes across packages
 - `2025-03-30T18:17:56Z` — **Leo Petrov**: Fix analytics timezone bucket edges (#8547)
 - `2025-03-30T19:34:08Z` — **Hannah Lind**: test: Add load test fixtures for KPI endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 25584 / 37897
 - `2025-03-31T19:04:08Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping with better error codes
 - `2025-03-31T19:31:40Z` — **Sofia Park**: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-03-31T19:39:17Z` — **Ava Chen**: fix: Fix RAG retriever empty corpus fallback across packages
+- `2025-03-31T19:48:03Z` — **Priya Nair**: feat: Add analytics dashboards and widgets schema across packages
