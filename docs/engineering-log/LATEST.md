@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25561
-- when: 2025-03-31T09:57:59Z
+- commit_index: 25562
+- when: 2025-03-31T10:01:36Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog with better error codes
-- checksum: 6c2b6231ee9eb1190f7bf565657d3401a819c7c36a3cac6403dbb7912d01ebcd
+- kind: test
+- message: Add load test fixtures for KPI endpoints after incident review
+- checksum: 033a257d9d64384f0bc6a6118c592f5858398aa1b2f5e97739fa871f4bf1ba62
