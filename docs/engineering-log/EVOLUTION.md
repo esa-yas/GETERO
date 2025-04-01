@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25590 / 37897
+Progress: 25591 / 37897
 
-- `2025-03-31T06:49:29Z` — **Diego Alvarez**: feat: Add analytics dashboards and widgets schema after incident review
 - `2025-03-31T07:17:23Z` — **Diego Alvarez**: Add allowlist for outbound AI tool calls behind feature flag
 - `2025-03-31T07:30:37Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine in API gateway
 - `2025-03-31T07:40:50Z` — **Diego Alvarez**: Add automated workflow definition model behind feature flag
@@ -44,3 +43,4 @@ Progress: 25590 / 37897
 - `2025-03-31T20:30:46Z` — **Sofia Park**: Add workflow runner failure-path tests in API gateway
 - `2025-03-31T21:07:10Z` — **Sofia Park**: Expand e2e coverage for AI assistant UI
 - `2025-04-01T01:09:53Z` — **Amira Hassan**: Tune Postgres work_mem for report queries across packages
+- `2025-04-01T03:13:33Z` — **Priya Nair**: Fix embedding batch size overflow for multi-tenant path
