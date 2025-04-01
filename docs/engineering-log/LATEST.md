@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25595
-- when: 2025-04-01T08:03:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25596
+- when: 2025-04-01T08:13:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests behind feature flag
-- checksum: c087cbf6084d6400e6fd75a692fa8898b1a5517387e60f65d39412bb42a8e4cc
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges for multi-tenant path
+- checksum: bb873c5f5813b8279a612ab8cc2b2a4cb3390d973e22db845695322d2cb3e535
