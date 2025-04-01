@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25606
-- when: 2025-04-01T11:30:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25607
+- when: 2025-04-01T11:32:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: 83d1e790fcfbae8117dfbd7ea0a7a97c75854bc3223f3b94e399808b3d3920b7
+- kind: perf
+- message: Parallelize analytics snapshot workers in API gateway
+- checksum: 2d575580659b466dc8d067a513d7380ecead7f1e574bcafed21729ab344cc5dc
