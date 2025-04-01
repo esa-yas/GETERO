@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25589
-- when: 2025-03-31T21:07:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25590
+- when: 2025-04-01T01:09:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: 91e7da875aed86405d8e942d3058ac079d2195ee873b9c080c6d050a68054362
+- kind: perf
+- message: Tune Postgres work_mem for report queries across packages
+- checksum: 09cac1d6f6f27095b592ba9f74b9ead453272675840da5c4fe6e430338e24861
