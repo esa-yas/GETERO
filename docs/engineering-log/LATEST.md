@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25597
-- when: 2025-04-01T08:25:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25598
+- when: 2025-04-01T08:25:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: 17c2d60eed1c9e00c7d33ac9e7c108cc96b696650cccc38501e717779e670035
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: c305819998c2e1ab3447dc62206f68b72b82c8e464b5131d867e6e8fee3059e8
