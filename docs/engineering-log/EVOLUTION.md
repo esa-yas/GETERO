@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25592 / 37897
+Progress: 25593 / 37897
 
-- `2025-03-31T07:30:37Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine in API gateway
 - `2025-03-31T07:40:50Z` — **Diego Alvarez**: Add automated workflow definition model behind feature flag
 - `2025-03-31T08:19:20Z` — **Hannah Lind**: chore: Pin Python dependency hashes in lockfile notes with better error codes
 - `2025-03-31T08:35:58Z` — **Priya Nair**: Split analytics compute from presentation APIs behind feature flag
@@ -44,3 +43,4 @@ Progress: 25592 / 37897
 - `2025-04-01T01:09:53Z` — **Amira Hassan**: Tune Postgres work_mem for report queries across packages
 - `2025-04-01T03:13:33Z` — **Priya Nair**: Fix embedding batch size overflow for multi-tenant path
 - `2025-04-01T03:55:05Z` — **Hannah Lind**: security: Isolate vector namespaces per organization with better error codes
+- `2025-04-01T04:25:24Z` — **Leo Petrov**: test: Expand e2e coverage for AI assistant UI in API gateway
