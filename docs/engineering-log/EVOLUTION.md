@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25596 / 37897
+Progress: 25597 / 37897
 
-- `2025-03-31T08:38:17Z` — **Theo Martin**: fix: Fix workflow run stuck in running state after incident review
 - `2025-03-31T08:38:35Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim after incident review
 - `2025-03-31T08:54:14Z` — **Marcus Webb**: Harden service-to-service mTLS documentation across packages
 - `2025-03-31T09:36:41Z` — **Amira Hassan**: perf: Optimize vector similarity search filters by org (#8560)
@@ -44,3 +43,4 @@ Progress: 25596 / 37897
 - `2025-04-01T05:04:50Z` — **Hannah Lind**: docs: Publish analytics metric catalog behind feature flag
 - `2025-04-01T08:03:31Z` — **Riley Brooks**: Add Kubernetes deployment manifests behind feature flag
 - `2025-04-01T08:13:32Z` — **Kai Nakamura**: fix: Fix analytics timezone bucket edges for multi-tenant path
+- `2025-04-01T08:25:49Z` — **Elena Rossi**: docs: Update ADR for vector database choice after incident review

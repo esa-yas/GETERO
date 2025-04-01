@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25596
-- when: 2025-04-01T08:13:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25597
+- when: 2025-04-01T08:25:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges for multi-tenant path
-- checksum: bb873c5f5813b8279a612ab8cc2b2a4cb3390d973e22db845695322d2cb3e535
+- kind: docs
+- message: docs: Update ADR for vector database choice after incident review
+- checksum: 17c2d60eed1c9e00c7d33ac9e7c108cc96b696650cccc38501e717779e670035
