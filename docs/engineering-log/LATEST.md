@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25628
-- when: 2025-04-02T09:00:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25629
+- when: 2025-04-02T09:50:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs behind feature flag
-- checksum: c3c992547f5805ef9c3e999933f56695df6609a1cbf08e053b337b3092843e83
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: f054c17d82914dbbcba6851be150e2486d918cb5bdf84feb8b0223c23c267cc1
