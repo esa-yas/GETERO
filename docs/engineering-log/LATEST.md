@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25638
-- when: 2025-04-02T15:53:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25639
+- when: 2025-04-02T16:12:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding after incident review
-- checksum: 4b834d71e0d33eb1b65668936d6a663504a616bb0c5f3411ac1228ae73344119
+- kind: perf
+- message: Cache embedding results for duplicate chunks for multi-tenant path
+- checksum: 251ac7281a616124956886a35f731e223334f1d7f819ed99aa8193f7a11f9265
