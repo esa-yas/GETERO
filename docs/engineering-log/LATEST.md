@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25637
-- when: 2025-04-02T15:30:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25638
+- when: 2025-04-02T15:53:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 2bc57c0a809d80041beca441a96b2b921cb1a40cdbfb04856af967d5204c76cc
+- kind: security
+- message: security: Enforce SSO session policy scaffolding after incident review
+- checksum: 4b834d71e0d33eb1b65668936d6a663504a616bb0c5f3411ac1228ae73344119
