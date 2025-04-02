@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25627
-- when: 2025-04-02T08:49:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25628
+- when: 2025-04-02T09:00:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies with better error codes
-- checksum: f1ffda6e94c8beffe05c612a9a78994250ee7d7b275c8832c5e5d32934a63703
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs behind feature flag
+- checksum: c3c992547f5805ef9c3e999933f56695df6609a1cbf08e053b337b3092843e83
