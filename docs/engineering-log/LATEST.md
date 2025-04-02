@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25639
-- when: 2025-04-02T16:12:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25640
+- when: 2025-04-02T17:35:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks for multi-tenant path
-- checksum: 251ac7281a616124956886a35f731e223334f1d7f819ed99aa8193f7a11f9265
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: a57890086ec690a811987ba7491c6286733ca8e0babbacbd3a23b412f5f688e7
