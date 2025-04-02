@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25626 / 37897
+Progress: 25627 / 37897
 
-- `2025-03-31T19:53:42Z` — **Ava Chen**: Add LangGraph assistant state machine across packages
 - `2025-03-31T20:30:46Z` — **Sofia Park**: Add workflow runner failure-path tests in API gateway
 - `2025-03-31T21:07:10Z` — **Sofia Park**: Expand e2e coverage for AI assistant UI
 - `2025-04-01T01:09:53Z` — **Amira Hassan**: Tune Postgres work_mem for report queries across packages
@@ -44,3 +43,4 @@ Progress: 25626 / 37897
 - `2025-04-02T08:16:10Z` — **Priya Nair**: Add Prometheus metrics exposition (#8624)
 - `2025-04-02T08:29:39Z` — **Diego Alvarez**: Document Kubernetes capacity planning with better error codes
 - `2025-04-02T08:42:47Z` — **Priya Nair**: feat: Add custom saved report builder behind feature flag
+- `2025-04-02T08:49:20Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
