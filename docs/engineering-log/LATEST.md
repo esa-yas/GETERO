@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25636
-- when: 2025-04-02T14:19:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25637
+- when: 2025-04-02T15:30:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: perf
-- message: Optimize vector similarity search filters by org with better error codes
-- checksum: 29690ca0531cd25b8ce3ad73421dc154ccf9a0406afd581e4283d1d52f60d0dc
+- message: Reduce AI cold-start with model warm pool notes
+- checksum: 2bc57c0a809d80041beca441a96b2b921cb1a40cdbfb04856af967d5204c76cc
