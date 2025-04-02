@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25621
-- when: 2025-04-02T03:47:37Z
+- commit_index: 25622
+- when: 2025-04-02T07:10:57Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine with better error codes
-- checksum: f35b25108528c4bda74ed032515478d38f5bafc3fc1a0366b18d6d8df0e5f483
+- message: feat: Add analytics dashboards and widgets schema after incident review
+- checksum: d340a4508b694abd7c5f6ab678d3b4851efbdf607eee5deaaa5a3d0bf99db16d
