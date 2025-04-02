@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25646
-- when: 2025-04-02T23:27:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25647
+- when: 2025-04-02T23:56:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback (#8646)
-- checksum: 277f2672e85eaa8e94b1fc2def7e798f45aba9e8d0966f3fbb095609e84112ab
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 43a8b5110d10fbc0824ced16e8b011e80dc595346186a6890f0d6fc1f8fe6a45
