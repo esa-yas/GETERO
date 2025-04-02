@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25624
-- when: 2025-04-02T08:16:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25625
+- when: 2025-04-02T08:29:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition (#8624)
-- checksum: 842661bc87977251f1e0505609f42577cc3ced151810186befd4ff055915c4a4
+- kind: docs
+- message: Document Kubernetes capacity planning with better error codes
+- checksum: 498d02c114774e8d0554224bfb0757f8b0db6cc83b41faca52fa0f94a55e7ddf
