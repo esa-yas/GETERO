@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25635
-- when: 2025-04-02T13:51:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25636
+- when: 2025-04-02T14:19:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics across packages
-- checksum: 4b091045e3468c4428cc6706f88a93bfd421ba56ae3cce1860b19fe4afbd29d2
+- kind: perf
+- message: Optimize vector similarity search filters by org with better error codes
+- checksum: 29690ca0531cd25b8ce3ad73421dc154ccf9a0406afd581e4283d1d52f60d0dc
