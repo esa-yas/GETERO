@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25620
-- when: 2025-04-02T00:43:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25621
+- when: 2025-04-02T03:47:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service behind feature flag
-- checksum: fdbb617823d382f66ef51fccafa5f22ca3a05fc8ccf04fb82def80aeaf76ee92
+- kind: feat
+- message: Add LangGraph assistant state machine with better error codes
+- checksum: f35b25108528c4bda74ed032515478d38f5bafc3fc1a0366b18d6d8df0e5f483
