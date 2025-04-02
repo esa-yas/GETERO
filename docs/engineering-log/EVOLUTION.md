@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25629 / 37897
+Progress: 25630 / 37897
 
-- `2025-04-01T01:09:53Z` — **Amira Hassan**: Tune Postgres work_mem for report queries across packages
 - `2025-04-01T03:13:33Z` — **Priya Nair**: Fix embedding batch size overflow for multi-tenant path
 - `2025-04-01T03:55:05Z` — **Hannah Lind**: security: Isolate vector namespaces per organization with better error codes
 - `2025-04-01T04:25:24Z` — **Leo Petrov**: test: Expand e2e coverage for AI assistant UI in API gateway
@@ -44,3 +43,4 @@ Progress: 25629 / 37897
 - `2025-04-02T08:49:20Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
 - `2025-04-02T09:00:30Z` — **Kai Nakamura**: feat: Add vector store abstraction for knowledge docs behind feature flag
 - `2025-04-02T09:50:20Z` — **Riley Brooks**: Document Kubernetes capacity planning
+- `2025-04-02T10:08:10Z` — **Leo Petrov**: Add project analytics burndown endpoints behind feature flag
