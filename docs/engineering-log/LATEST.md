@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25645
-- when: 2025-04-02T23:21:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25646
+- when: 2025-04-02T23:27:40Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
-- checksum: cc7e0501d80225020a9d8d8625eb4f5c1f965a5f6a531b631c0b1f3225d9eb7e
+- message: Fix RAG retriever empty corpus fallback (#8646)
+- checksum: 277f2672e85eaa8e94b1fc2def7e798f45aba9e8d0966f3fbb095609e84112ab
