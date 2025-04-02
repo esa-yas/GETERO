@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25630
-- when: 2025-04-02T10:08:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25631
+- when: 2025-04-02T12:02:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints behind feature flag
-- checksum: e943d39c0b20a2cb01db79a6786bc034209351c76527d570dc2ea22ec82f9402
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 56a68e2dd6883e4ff85637749c37934ecd8be184f34c734bd191982f0d43a24b
