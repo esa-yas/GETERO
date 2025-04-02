@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25623
-- when: 2025-04-02T07:21:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25624
+- when: 2025-04-02T08:16:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints for multi-tenant path
-- checksum: a85c82310707365d42d19ad7d17bc7723ff62a8614bbd70b5d9ac95e2db090c4
+- kind: feat
+- message: Add Prometheus metrics exposition (#8624)
+- checksum: 842661bc87977251f1e0505609f42577cc3ced151810186befd4ff055915c4a4
