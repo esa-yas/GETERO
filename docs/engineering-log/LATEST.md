@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25634
-- when: 2025-04-02T12:38:08Z
+- commit_index: 25635
+- when: 2025-04-02T13:51:52Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI-generated executive report endpoint
-- checksum: 44c42d486c1b91d66b4a73eba2566c1c65dca2ea55cd2d65154a6d16f3f9d573
+- message: Add employee analytics retention metrics across packages
+- checksum: 4b091045e3468c4428cc6706f88a93bfd421ba56ae3cce1860b19fe4afbd29d2
