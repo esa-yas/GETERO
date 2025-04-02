@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25641
-- when: 2025-04-02T19:34:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25642
+- when: 2025-04-02T20:49:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add distributed tracing hooks in API gateway
-- checksum: dc8b85fdbb1eb21b8198a7be029d33c9b93ead947c647ef5c73ba05d933e57b1
+- message: Add Kubernetes deployment manifests behind feature flag
+- checksum: a7187cd6ef848721106b8246c65a35034a0bac903b282a3b062f7e287af69279
