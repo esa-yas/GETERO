@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25640
-- when: 2025-04-02T17:35:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25641
+- when: 2025-04-02T19:34:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
-- checksum: a57890086ec690a811987ba7491c6286733ca8e0babbacbd3a23b412f5f688e7
+- kind: feat
+- message: feat: Add distributed tracing hooks in API gateway
+- checksum: dc8b85fdbb1eb21b8198a7be029d33c9b93ead947c647ef5c73ba05d933e57b1
