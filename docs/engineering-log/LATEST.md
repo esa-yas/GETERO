@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25647
-- when: 2025-04-02T23:56:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25648
+- when: 2025-04-03T00:37:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 43a8b5110d10fbc0824ced16e8b011e80dc595346186a6890f0d6fc1f8fe6a45
+- kind: feat
+- message: feat: Add custom saved report builder behind feature flag
+- checksum: 0901ed9b4152a1e3c416fa6960d99d6744b203a631482fe5ac7de25fd5fd2570
