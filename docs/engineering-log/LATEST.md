@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25667
-- when: 2025-04-03T15:50:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25668
+- when: 2025-04-03T16:04:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: 976e0fb67aec7d1a5a13ce90ea653ae0bcf1483159e9c2cfa94b3dc778088d79
+- kind: security
+- message: Harden service-to-service mTLS documentation with better error codes
+- checksum: 7ebc763fb7633d0d41aec0a4fcc8a8bc172b1acf8fadf7e82c9977ee008966d3
