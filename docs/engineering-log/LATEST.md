@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25673
-- when: 2025-04-03T18:29:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25674
+- when: 2025-04-03T21:49:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 9c7cc4226f34cd85a46a47c434e1e4fa2dacda65f0762d59b6cc91862e635ae4
+- kind: perf
+- message: Tune Postgres work_mem for report queries (#8674)
+- checksum: 4fb7e5983421eb49b21ddef2d71aeb49592f50589f182d04053f31a62daa68a4
