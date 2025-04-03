@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25661
-- when: 2025-04-03T11:46:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25662
+- when: 2025-04-03T12:17:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI (#8661)
-- checksum: 99fa0baadf70a37761eedb66470cfae30352200dd974bf482a645ebd1392cd7b
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 362e41caf380a15c945a91bf77b05030c2b00949c0ce5d563583d8caf2389c53
