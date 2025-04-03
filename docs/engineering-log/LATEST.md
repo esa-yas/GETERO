@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25653
-- when: 2025-04-03T07:50:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25654
+- when: 2025-04-03T08:43:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers in API gateway
-- checksum: 2e8c876e3c65381b020ad942bb7d13a8505597a7524f98c75f541aee764727d1
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: 9e5c492b39f5f491600e2a4597f2801885e85eb3f487aa95fa5f016127b4d766
