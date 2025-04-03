@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25656
-- when: 2025-04-03T09:24:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25657
+- when: 2025-04-03T09:37:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack (#8656)
-- checksum: eae63cad069e13b0c15184bf249f35abd281312d1b3b49fe45f1e3e14343d4c1
+- kind: refactor
+- message: Extract AI client gateway from API modules behind feature flag
+- checksum: 381cb7e56c30f7d1f5af4bb3556b4963dfa6461d376018bad1565940d223fb35
