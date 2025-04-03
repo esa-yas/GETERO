@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25674 / 37897
+Progress: 25675 / 37897
 
-- `2025-04-02T13:51:52Z` — **Diego Alvarez**: Add employee analytics retention metrics across packages
 - `2025-04-02T14:19:09Z` — **Jonah Blake**: Optimize vector similarity search filters by org with better error codes
 - `2025-04-02T15:30:11Z` — **Theo Martin**: Reduce AI cold-start with model warm pool notes
 - `2025-04-02T15:53:49Z` — **Elena Rossi**: security: Enforce SSO session policy scaffolding after incident review
@@ -44,3 +43,4 @@ Progress: 25674 / 37897
 - `2025-04-03T18:27:42Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state
 - `2025-04-03T18:29:57Z` — **Marcus Webb**: test: Add workflow runner failure-path tests
 - `2025-04-03T21:49:44Z` — **Riley Brooks**: Tune Postgres work_mem for report queries (#8674)
+- `2025-04-03T22:53:10Z` — **Leo Petrov**: Fix embedding batch size overflow behind feature flag

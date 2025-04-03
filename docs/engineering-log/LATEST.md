@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25674
-- when: 2025-04-03T21:49:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25675
+- when: 2025-04-03T22:53:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries (#8674)
-- checksum: 4fb7e5983421eb49b21ddef2d71aeb49592f50589f182d04053f31a62daa68a4
+- kind: fix
+- message: Fix embedding batch size overflow behind feature flag
+- checksum: 343ea5f2363ee0d9d584e60fc1d5c688a7a310ce66279dfcc36562542d9ba813
