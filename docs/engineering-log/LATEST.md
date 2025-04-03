@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25663
-- when: 2025-04-03T12:17:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25664
+- when: 2025-04-03T12:49:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests for multi-tenant path
-- checksum: 04381c6ffc3dbef081e1144a64a4868bbcce2e305aa588dcaf5ee69ce47bdccf
+- kind: fix
+- message: Fix embedding batch size overflow behind feature flag
+- checksum: 39f4a04dc8a8c13e17f48b4ac1b553a59364da38afe6f10679fcc27b1f3ac81e

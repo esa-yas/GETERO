@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25663 / 37897
+Progress: 25664 / 37897
 
-- `2025-04-02T08:16:10Z` — **Priya Nair**: Add Prometheus metrics exposition (#8624)
 - `2025-04-02T08:29:39Z` — **Diego Alvarez**: Document Kubernetes capacity planning with better error codes
 - `2025-04-02T08:42:47Z` — **Priya Nair**: feat: Add custom saved report builder behind feature flag
 - `2025-04-02T08:49:20Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
@@ -44,3 +43,4 @@ Progress: 25663 / 37897
 - `2025-04-03T11:46:49Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI (#8661)
 - `2025-04-03T12:17:44Z` — **Priya Nair**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-04-03T12:17:44Z` — **Elena Rossi**: Add workflow runner failure-path tests for multi-tenant path
+- `2025-04-03T12:49:07Z` — **Ava Chen**: Fix embedding batch size overflow behind feature flag
