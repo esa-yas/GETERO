@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25651
-- when: 2025-04-03T05:39:10Z
+- commit_index: 25652
+- when: 2025-04-03T07:49:35Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice after incident review
-- checksum: 45e4222e8e3c981290e9bbff9b73ae47f01adc2fcc475ff808f5f91ff9d473a5
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: b1478a14f5f31b2302c885c8c596f1806112dfe6e6819caf6dbcda136f621643
