@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25669 / 37897
+Progress: 25670 / 37897
 
-- `2025-04-02T10:08:10Z` — **Leo Petrov**: Add project analytics burndown endpoints behind feature flag
 - `2025-04-02T12:02:59Z` — **Grace Osei**: Add load test fixtures for KPI endpoints
 - `2025-04-02T12:10:20Z` — **Ava Chen**: Bump Next.js to patched security release after incident review
 - `2025-04-02T12:21:03Z` — **Riley Brooks**: Add AI-generated executive report endpoint
@@ -44,3 +43,4 @@ Progress: 25669 / 37897
 - `2025-04-03T15:50:24Z` — **Priya Nair**: fix: Fix RAG retriever empty corpus fallback
 - `2025-04-03T16:04:34Z` — **Kai Nakamura**: Harden service-to-service mTLS documentation with better error codes
 - `2025-04-03T16:59:15Z` — **Diego Alvarez**: refactor: Simplify vector metadata schema mapping in API gateway
+- `2025-04-03T18:15:08Z` — **Priya Nair**: feat: Add company knowledge assistant chat API
