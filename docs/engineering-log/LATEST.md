@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25675
-- when: 2025-04-03T22:53:10Z
+- commit_index: 25676
+- when: 2025-04-04T01:06:51Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow behind feature flag
-- checksum: 343ea5f2363ee0d9d584e60fc1d5c688a7a310ce66279dfcc36562542d9ba813
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls (#8676)
+- checksum: d70f1fe568ba098ea92c4e90a906663e9370a1ca1ca3a4583f6766729ca24e76
