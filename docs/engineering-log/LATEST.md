@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25695
-- when: 2025-04-04T17:17:45Z
+- commit_index: 25696
+- when: 2025-04-04T17:26:44Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state in API gateway
-- checksum: dce2c335836b726e33d3ef8e0a629147273b6819529e6eadeba5245a15867926
+- kind: feat
+- message: feat: Add Redis cache layer for analytics snapshots after incident review
+- checksum: 52c078f3c43e6f76c6e605e140a14fca56a93ffc79557762d163748fe260e533
