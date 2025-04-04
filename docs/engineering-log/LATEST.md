@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25681
-- when: 2025-04-04T07:25:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25682
+- when: 2025-04-04T07:38:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls across packages
-- checksum: 41aa6a738a0cb7a304d6d6b704c75acb43269483fc082310ff38cc0f6b3b2204
+- kind: test
+- message: Add AI health and rag unit tests
+- checksum: 4c11caa052c599dec0d398d477a27003cdde99601a58fef77076db394a2e6a31
