@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25693 / 37897
+Progress: 25694 / 37897
 
-- `2025-04-03T08:43:58Z` — **Kai Nakamura**: Add meeting summary generation workflow
 - `2025-04-03T09:24:45Z` — **Diego Alvarez**: test: Expand e2e coverage for AI assistant UI in API gateway
 - `2025-04-03T09:24:48Z` — **Priya Nair**: feat: Add chroma vector service to compose stack (#8656)
 - `2025-04-03T09:37:17Z` — **Elena Rossi**: Extract AI client gateway from API modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 25693 / 37897
 - `2025-04-04T15:21:56Z` — **Sofia Park**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-04-04T15:22:48Z` — **Elena Rossi**: test: Add workflow runner failure-path tests
 - `2025-04-04T15:34:39Z` — **Priya Nair**: feat: Add LangGraph assistant state machine
+- `2025-04-04T17:15:49Z` — **Theo Martin**: test: Add workflow runner failure-path tests across packages
