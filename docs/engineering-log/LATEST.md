@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25679
-- when: 2025-04-04T06:26:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25680
+- when: 2025-04-04T07:11:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: refactor
-- message: Simplify vector metadata schema mapping behind feature flag
-- checksum: 6bf82a8cf50ef26124d0881409082e8f0be19f89292a7b16d4c7a9a37044fbae
+- message: refactor: Modularize LangChain tool registrations for multi-tenant path
+- checksum: 4fca7bcb406f435b6093578dfed96e23fab7f76b1b72923a199917201b03782a
