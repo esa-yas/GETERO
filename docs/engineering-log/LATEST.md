@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25699
-- when: 2025-04-04T18:54:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25700
+- when: 2025-04-04T19:24:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs across packages
-- checksum: d443bf1c77b5b58769d835e561c6358eb8727657cd721700e32aefd9c3e6144a
+- kind: test
+- message: test: Add AI health and rag unit tests with better error codes
+- checksum: d4832418d52551ebbd7d2e06be36cee584fa632b241ba2e0f0b53a865084ecfb
