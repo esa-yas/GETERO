@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25700
-- when: 2025-04-04T19:24:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25701
+- when: 2025-04-04T20:36:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests with better error codes
-- checksum: d4832418d52551ebbd7d2e06be36cee584fa632b241ba2e0f0b53a865084ecfb
+- kind: chore
+- message: Update CI to build AI docker image after incident review
+- checksum: 813e6eab5eabdcba07474f0edfb4b6cd528812222d01a9b7e11b04c49b9d5aba
