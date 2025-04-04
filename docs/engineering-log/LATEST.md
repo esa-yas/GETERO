@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25697
-- when: 2025-04-04T17:32:32Z
+- commit_index: 25698
+- when: 2025-04-04T18:31:49Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release across packages
-- checksum: 7a032b04e53da0179ed110e0a7d56853ea77898efd6d97436bf9ec73e8162744
+- kind: feat
+- message: feat: Add custom saved report builder (#8698)
+- checksum: 84fc9aae7e84446f2e7b680051b1598419f808b02b498aa0a327de91488f3cdf
