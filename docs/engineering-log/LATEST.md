@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25680
-- when: 2025-04-04T07:11:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25681
+- when: 2025-04-04T07:25:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations for multi-tenant path
-- checksum: 4fca7bcb406f435b6093578dfed96e23fab7f76b1b72923a199917201b03782a
+- kind: security
+- message: Add allowlist for outbound AI tool calls across packages
+- checksum: 41aa6a738a0cb7a304d6d6b704c75acb43269483fc082310ff38cc0f6b3b2204
