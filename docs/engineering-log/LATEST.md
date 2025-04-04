@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25678
-- when: 2025-04-04T02:03:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25679
+- when: 2025-04-04T06:26:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints with better error codes
-- checksum: 0003d147083fd63a765f99783854f1454ab8bf79b2e24ef62c1ad98b73c9dd64
+- kind: refactor
+- message: Simplify vector metadata schema mapping behind feature flag
+- checksum: 6bf82a8cf50ef26124d0881409082e8f0be19f89292a7b16d4c7a9a37044fbae
