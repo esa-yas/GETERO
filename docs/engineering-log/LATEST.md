@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25694
-- when: 2025-04-04T17:15:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25695
+- when: 2025-04-04T17:17:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests across packages
-- checksum: a27afe7b913f8c1cc46401f38b18c7ca482ba202bf23236ce5d0b0f5b6182508
+- kind: fix
+- message: fix: Fix workflow run stuck in running state in API gateway
+- checksum: dce2c335836b726e33d3ef8e0a629147273b6819529e6eadeba5245a15867926
