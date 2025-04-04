@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25684 / 37897
+Progress: 25685 / 37897
 
-- `2025-04-02T23:21:51Z` — **Jonah Blake**: fix: Fix Redis cache stampede on KPI endpoints in API gateway
 - `2025-04-02T23:27:40Z` — **Hannah Lind**: Fix RAG retriever empty corpus fallback (#8646)
 - `2025-04-02T23:56:28Z` — **Amira Hassan**: refactor: Extract AI client gateway from API modules
 - `2025-04-03T00:37:29Z` — **Theo Martin**: feat: Add custom saved report builder behind feature flag
@@ -44,3 +43,4 @@ Progress: 25684 / 37897
 - `2025-04-04T07:38:03Z` — **Riley Brooks**: Add AI health and rag unit tests
 - `2025-04-04T08:05:38Z` — **Noah Okonkwo**: Add learning analytics completion funnels behind feature flag
 - `2025-04-04T08:51:39Z` — **Riley Brooks**: Add analytics aggregation integration tests
+- `2025-04-04T09:25:02Z` — **Riley Brooks**: feat: Add project analytics burndown endpoints
