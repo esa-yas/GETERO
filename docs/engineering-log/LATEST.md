@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25687
-- when: 2025-04-04T11:41:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25688
+- when: 2025-04-04T13:36:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint for multi-tenant path
-- checksum: cdb183f5d02043f3b115e00c719ea8c28719ba0034215e8f42c42dc7ab502aa5
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: aaeda32de78835d71a4f208c11d14e58fbc97683dcd43f38f23bc21d78daf0ff
