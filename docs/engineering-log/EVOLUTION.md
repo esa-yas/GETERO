@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25701 / 37897
+Progress: 25702 / 37897
 
-- `2025-04-03T12:17:44Z` — **Priya Nair**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-04-03T12:17:44Z` — **Elena Rossi**: Add workflow runner failure-path tests for multi-tenant path
 - `2025-04-03T12:49:07Z` — **Ava Chen**: Fix embedding batch size overflow behind feature flag
 - `2025-04-03T14:20:14Z` — **Elena Rossi**: Add AI health and rag unit tests across packages
@@ -44,3 +43,4 @@ Progress: 25701 / 37897
 - `2025-04-04T18:54:38Z` — **Jonah Blake**: Split analytics compute from presentation APIs across packages
 - `2025-04-04T19:24:17Z` — **Marcus Webb**: test: Add AI health and rag unit tests with better error codes
 - `2025-04-04T20:36:35Z` — **Noah Okonkwo**: Update CI to build AI docker image after incident review
+- `2025-04-04T21:58:28Z` — **Theo Martin**: fix: Fix embedding batch size overflow across packages
