@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25698
-- when: 2025-04-04T18:31:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25699
+- when: 2025-04-04T18:54:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder (#8698)
-- checksum: 84fc9aae7e84446f2e7b680051b1598419f808b02b498aa0a327de91488f3cdf
+- kind: refactor
+- message: Split analytics compute from presentation APIs across packages
+- checksum: d443bf1c77b5b58769d835e561c6358eb8727657cd721700e32aefd9c3e6144a
