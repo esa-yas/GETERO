@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25708
-- when: 2025-04-05T15:35:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25709
+- when: 2025-04-05T15:49:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules (#8708)
-- checksum: 9a3fffb2e672452fda63a4a45c6dea1699ec6d7e09e998e8f6fac98824d8be1f
+- kind: feat
+- message: feat: Add RAG document ingest pipeline
+- checksum: d98a0f961f516c0ae32271e7c06fa168491a10731cf9fcd3a9730a11b8c98ab9
