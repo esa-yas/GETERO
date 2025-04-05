@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25707 / 37897
+Progress: 25708 / 37897
 
-- `2025-04-03T16:04:34Z` — **Kai Nakamura**: Harden service-to-service mTLS documentation with better error codes
 - `2025-04-03T16:59:15Z` — **Diego Alvarez**: refactor: Simplify vector metadata schema mapping in API gateway
 - `2025-04-03T18:15:08Z` — **Priya Nair**: feat: Add company knowledge assistant chat API
 - `2025-04-03T18:25:26Z` — **Amira Hassan**: Add employee analytics retention metrics for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 25707 / 37897
 - `2025-04-05T12:35:15Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs
 - `2025-04-05T12:55:19Z` — **Theo Martin**: refactor: Modularize LangChain tool registrations behind feature flag
 - `2025-04-05T13:32:51Z` — **Jonah Blake**: Fix Grafana dashboard JSON invalid panel across packages
+- `2025-04-05T15:35:42Z` — **Grace Osei**: Extract AI client gateway from API modules (#8708)

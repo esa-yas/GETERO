@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25707
-- when: 2025-04-05T13:32:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25708
+- when: 2025-04-05T15:35:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel across packages
-- checksum: a290223327655ba74ea15fbb63209206ed88a4c97718bc02cd13ccadf935c798
+- kind: refactor
+- message: Extract AI client gateway from API modules (#8708)
+- checksum: 9a3fffb2e672452fda63a4a45c6dea1699ec6d7e09e998e8f6fac98824d8be1f
