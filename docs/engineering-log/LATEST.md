@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25702
-- when: 2025-04-04T21:58:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25703
+- when: 2025-04-05T05:38:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow across packages
-- checksum: 41ead00f2694a3db694ae70c11cf1701cfaa63eec90fe6194a3f75014516dc89
+- kind: chore
+- message: chore: Align compose healthchecks across services for multi-tenant path
+- checksum: c6b15fa6786f7e1e956f54dacea61d11c68528aa06fc16b6b0b90cfb5eec9a02
