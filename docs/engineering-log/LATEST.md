@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25711
-- when: 2025-04-05T16:19:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25712
+- when: 2025-04-05T18:40:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model
-- checksum: 40fe036edd1e2631d15dbd6ab900a4d7ca82e41255972a2b1bba9a09ee94e7b1
+- kind: test
+- message: test: Add analytics aggregation integration tests after incident review
+- checksum: 7cc2d52fc23aa78673105f37eebe652cb612e359f7ecb041b18e3a5995df8869
