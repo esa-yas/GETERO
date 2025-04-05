@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25703
-- when: 2025-04-05T05:38:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25704
+- when: 2025-04-05T09:17:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services for multi-tenant path
-- checksum: c6b15fa6786f7e1e956f54dacea61d11c68528aa06fc16b6b0b90cfb5eec9a02
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 929ce4dfcf092d6dee6cfa466906703115cccad9f12db98325f5790bd1d08a1d
