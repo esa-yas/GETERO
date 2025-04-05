@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25709
-- when: 2025-04-05T15:49:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25710
+- when: 2025-04-05T16:17:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: d98a0f961f516c0ae32271e7c06fa168491a10731cf9fcd3a9730a11b8c98ab9
+- kind: chore
+- message: chore: Bump Next.js to patched security release after incident review
+- checksum: 5d293f071c3e19c74a12c4de22aec9649ea1413bffb5297d44a66921cfb2d52e
