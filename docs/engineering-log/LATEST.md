@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25706
-- when: 2025-04-05T12:55:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25707
+- when: 2025-04-05T13:32:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations behind feature flag
-- checksum: 2d27748868e66b8e895f62e9f827142797ca5f8465f3917be7ef36ec5a0be0f6
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel across packages
+- checksum: a290223327655ba74ea15fbb63209206ed88a4c97718bc02cd13ccadf935c798
