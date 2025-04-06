@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25715 / 37897
+Progress: 25716 / 37897
 
-- `2025-04-04T01:06:51Z` — **Leo Petrov**: security: Add allowlist for outbound AI tool calls (#8676)
 - `2025-04-04T01:41:08Z` — **Noah Okonkwo**: feat: Add learning analytics completion funnels behind feature flag
 - `2025-04-04T02:03:47Z` — **Theo Martin**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-04-04T06:26:11Z` — **Ava Chen**: Simplify vector metadata schema mapping behind feature flag
@@ -44,3 +43,4 @@ Progress: 25715 / 37897
 - `2025-04-05T19:54:17Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping after incident review
 - `2025-04-06T08:22:55Z` — **Hannah Lind**: Split analytics compute from presentation APIs after incident review
 - `2025-04-06T10:37:24Z` — **Amira Hassan**: refactor: Split analytics compute from presentation APIs in API gateway
+- `2025-04-06T10:58:53Z` — **Amira Hassan**: feat: Add company knowledge assistant chat API for multi-tenant path
