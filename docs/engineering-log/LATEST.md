@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25717
-- when: 2025-04-06T11:02:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25718
+- when: 2025-04-06T12:02:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
-- checksum: 3797273104db520fddb139a9bb23af70b965d18800d09bb6a15152508e59c115
+- message: fix: Fix k8s probe path mismatch for AI service with better error codes
+- checksum: 368e4cad75847065ccf31208730463026814ac85ec89b75481f333e05d3b489a
