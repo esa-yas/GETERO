@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25721
-- when: 2025-04-06T14:54:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25722
+- when: 2025-04-06T18:17:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests in API gateway
-- checksum: 2c5e09ecd956ad5fc85a93bbfa11f70d004e653e8363a0d79f0f2886ca10bac9
+- kind: perf
+- message: Tune Postgres work_mem for report queries for multi-tenant path
+- checksum: 25863a1b9e381082637060173c87060e93463a5768e8547e4972f1b29a2ae9a2
