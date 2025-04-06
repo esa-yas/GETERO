@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25720
-- when: 2025-04-06T13:47:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25721
+- when: 2025-04-06T14:54:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: c493dc086618616222effb62b547900d8eb1a54a297cfa0b662bbdcf9eb1afb3
+- kind: test
+- message: Add analytics aggregation integration tests in API gateway
+- checksum: 2c5e09ecd956ad5fc85a93bbfa11f70d004e653e8363a0d79f0f2886ca10bac9
