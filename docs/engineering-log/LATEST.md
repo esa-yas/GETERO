@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25719
-- when: 2025-04-06T13:07:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25720
+- when: 2025-04-06T13:47:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging
-- checksum: 5e7ea67c0ceade073c78e63323a8efdd974304a9ac0e645f2aa2732bb6f7ed34
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: c493dc086618616222effb62b547900d8eb1a54a297cfa0b662bbdcf9eb1afb3
