@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25722
-- when: 2025-04-06T18:17:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25723
+- when: 2025-04-06T18:19:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: perf
-- message: Tune Postgres work_mem for report queries for multi-tenant path
-- checksum: 25863a1b9e381082637060173c87060e93463a5768e8547e4972f1b29a2ae9a2
+- message: Cache embedding results for duplicate chunks
+- checksum: bd6f57e8518bf04046c96c79c43fa36eb3a0773cc7a415dabd57e159b51433cc
