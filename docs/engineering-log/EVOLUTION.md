@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25753 / 37897
+Progress: 25754 / 37897
 
-- `2025-04-06T08:22:55Z` — **Hannah Lind**: Split analytics compute from presentation APIs after incident review
 - `2025-04-06T10:37:24Z` — **Amira Hassan**: refactor: Split analytics compute from presentation APIs in API gateway
 - `2025-04-06T10:58:53Z` — **Amira Hassan**: feat: Add company knowledge assistant chat API for multi-tenant path
 - `2025-04-06T11:02:45Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 25753 / 37897
 - `2025-04-07T14:58:18Z` — **Noah Okonkwo**: feat: Introduce AI microservice FastAPI scaffold (#8751)
 - `2025-04-07T15:14:10Z` — **Noah Okonkwo**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-04-07T15:35:51Z` — **Noah Okonkwo**: fix: Fix RAG retriever empty corpus fallback in API gateway
+- `2025-04-07T15:40:51Z` — **Grace Osei**: Add analytics aggregation integration tests behind feature flag
