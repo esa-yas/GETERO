@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25755
-- when: 2025-04-07T16:24:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25756
+- when: 2025-04-07T16:48:39Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine across packages
-- checksum: 9a29d50e6fa6b35f257d776e9f56b0cc971f2ddcdac974268a116f064b78705f
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 3f681c23303376709863b4c235eb34885e6483ee69af4c3a534eedd9d198c4a2
