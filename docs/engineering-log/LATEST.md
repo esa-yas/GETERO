@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25730
-- when: 2025-04-07T06:21:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25731
+- when: 2025-04-07T07:38:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests behind feature flag
-- checksum: 2947d350bc03871d4bff1c13561c475ff62eb7ae283414039d6226125cbac852
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: 08b1a05caaafb516398fe08904e72c26a88f914590f82ebf9f8aa684e8bd9144
