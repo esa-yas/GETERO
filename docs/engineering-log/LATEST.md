@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25763
-- when: 2025-04-07T20:53:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25764
+- when: 2025-04-07T20:53:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: a51a83bf38c3a7d9208d15269579caf9773eea30cf99806202b0c0fe5dad63eb
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes
+- checksum: e6e03f3f82e659a936db1d91fb804976539e0b5de42cd7c96cf7ea3308141eb6
