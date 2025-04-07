@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25764
-- when: 2025-04-07T20:53:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25765
+- when: 2025-04-07T23:17:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: e6e03f3f82e659a936db1d91fb804976539e0b5de42cd7c96cf7ea3308141eb6
+- kind: docs
+- message: docs: Document Kubernetes capacity planning (#8765)
+- checksum: 4a4296cd266c4a1bf11ec6fbde046155dda1c60ce5d50e7749871385e185dc70
