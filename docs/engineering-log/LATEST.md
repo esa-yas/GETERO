@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25737
-- when: 2025-04-07T10:11:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25738
+- when: 2025-04-07T10:22:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs in API gateway
-- checksum: 5ec466a9badb894e4b2f256d6e1c768ef38589a724dd85029556d83c3cf5baf2
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: f41da576e4091799ec8f6eed726e05ea292bb6aec9d263d296e65164123c0ac6
