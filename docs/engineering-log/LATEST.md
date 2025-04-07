@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25746
-- when: 2025-04-07T13:51:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25747
+- when: 2025-04-07T14:10:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: e840cace19a7ea4a0755c5b9f3bdf9c7c861769522ffc12a055737139c2bf098
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs after incident review
+- checksum: bf2d7aac81145470d76d495d0d43afb6ccc085cd3f94aa83c3193fabcc518015
