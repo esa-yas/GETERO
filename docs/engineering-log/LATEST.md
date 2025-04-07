@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25725
-- when: 2025-04-07T01:42:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25726
+- when: 2025-04-07T01:43:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: ffcf2d2785eebeda4ddda28b90788a459ec1c362564f31defa133dc0c3a79131
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes across packages
+- checksum: 0fbd98bba5794e2f6405ed59eb18d299b4ab573488cbcb3f250bfdc6799573d7
