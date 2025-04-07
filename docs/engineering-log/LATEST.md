@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25751
-- when: 2025-04-07T14:58:18Z
+- commit_index: 25752
+- when: 2025-04-07T15:14:10Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold (#8751)
-- checksum: 2112b2df96fba204f17400a086cf8d7d982021157cf9dda7ffc8481355e88123
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: c7214d97da55dd02629a0e89f8b094ed57f3f1babdc0c26504ca39c890ed65e4
