@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25747 / 37897
+Progress: 25748 / 37897
 
-- `2025-04-05T15:35:42Z` — **Grace Osei**: Extract AI client gateway from API modules (#8708)
 - `2025-04-05T15:49:47Z` — **Leo Petrov**: feat: Add RAG document ingest pipeline
 - `2025-04-05T16:17:02Z` — **Elena Rossi**: chore: Bump Next.js to patched security release after incident review
 - `2025-04-05T16:19:34Z` — **Sofia Park**: Document AI microservice threat model
@@ -44,3 +43,4 @@ Progress: 25747 / 37897
 - `2025-04-07T13:44:18Z` — **Amira Hassan**: test: Add workflow runner failure-path tests
 - `2025-04-07T13:51:51Z` — **Ava Chen**: Bump Next.js to patched security release
 - `2025-04-07T14:10:21Z` — **Theo Martin**: feat: Add vector store abstraction for knowledge docs after incident review
+- `2025-04-07T14:16:17Z` — **Diego Alvarez**: docs: Add runbook for RAG reindex operations in API gateway

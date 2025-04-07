@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25747
-- when: 2025-04-07T14:10:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25748
+- when: 2025-04-07T14:16:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs after incident review
-- checksum: bf2d7aac81145470d76d495d0d43afb6ccc085cd3f94aa83c3193fabcc518015
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations in API gateway
+- checksum: 098e856ba422d1c9692db778999136ae0d9a240f1e08c7a0d38ea5df9c3b204d
