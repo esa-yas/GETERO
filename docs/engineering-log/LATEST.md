@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25742
-- when: 2025-04-07T12:16:42Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25743
+- when: 2025-04-07T12:39:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: a5f86022f59aa096dee784b04b745e3ee6d96f8afd710f51711158aeb31d1e75
+- kind: feat
+- message: feat: Add meeting summary generation workflow
+- checksum: d5f32bf1433dacb6af1067457251b0d061adabd6f4d17017c5231f151f3f8fb5
