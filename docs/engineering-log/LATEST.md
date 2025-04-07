@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25760
-- when: 2025-04-07T19:28:06Z
+- commit_index: 25761
+- when: 2025-04-07T20:10:12Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 3e84477477d32427d1fc52f1fd11364c5e26ddb48076fdf3d0d1b77076bc67e9
+- kind: test
+- message: test: Add analytics aggregation integration tests
+- checksum: ae547b14081bb731c5d546c1b756339c9333445fe05be5c3c05fbe35766d7492
