@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25743
-- when: 2025-04-07T12:39:29Z
+- commit_index: 25744
+- when: 2025-04-07T12:40:46Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow
-- checksum: d5f32bf1433dacb6af1067457251b0d061adabd6f4d17017c5231f151f3f8fb5
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: b713c5910e3a145efcbd92acbf1994261367b2743e4cf07e23f413e98c82ec27
