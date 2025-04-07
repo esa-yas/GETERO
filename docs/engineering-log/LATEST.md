@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25756
-- when: 2025-04-07T16:48:39Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25757
+- when: 2025-04-07T17:24:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 3f681c23303376709863b4c235eb34885e6483ee69af4c3a534eedd9d198c4a2
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations after incident review
+- checksum: bcf563b9c02837ec8bfbf43aa6c489b070a04efb79edabefed80578b2472fdcd
