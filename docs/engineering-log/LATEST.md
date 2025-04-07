@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25741
-- when: 2025-04-07T11:55:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25742
+- when: 2025-04-07T12:16:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks across packages
-- checksum: 4d79e661e22711701c8aa46f119fb8c453ce8927f98ae6cb8a52f9d2c63a615b
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: a5f86022f59aa096dee784b04b745e3ee6d96f8afd710f51711158aeb31d1e75

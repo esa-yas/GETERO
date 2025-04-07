@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25741 / 37897
+Progress: 25742 / 37897
 
-- `2025-04-04T21:58:28Z` — **Theo Martin**: fix: Fix embedding batch size overflow across packages
 - `2025-04-05T05:38:22Z` — **Ava Chen**: chore: Align compose healthchecks across services for multi-tenant path
 - `2025-04-05T09:17:58Z` — **Jonah Blake**: Fix RAG retriever empty corpus fallback
 - `2025-04-05T12:35:15Z` — **Sofia Park**: refactor: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 25741 / 37897
 - `2025-04-07T11:14:06Z` — **Amira Hassan**: Fix embedding batch size overflow
 - `2025-04-07T11:25:33Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org (#8740)
 - `2025-04-07T11:55:44Z` — **Grace Osei**: perf: Cache embedding results for duplicate chunks across packages
+- `2025-04-07T12:16:42Z` — **Leo Petrov**: fix: Fix k8s probe path mismatch for AI service
