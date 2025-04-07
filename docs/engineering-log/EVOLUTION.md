@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25736 / 37897
+Progress: 25737 / 37897
 
-- `2025-04-04T17:32:32Z` — **Diego Alvarez**: chore: Bump Next.js to patched security release across packages
 - `2025-04-04T18:31:49Z` — **Diego Alvarez**: feat: Add custom saved report builder (#8698)
 - `2025-04-04T18:54:38Z` — **Jonah Blake**: Split analytics compute from presentation APIs across packages
 - `2025-04-04T19:24:17Z` — **Marcus Webb**: test: Add AI health and rag unit tests with better error codes
@@ -44,3 +43,4 @@ Progress: 25736 / 37897
 - `2025-04-07T09:15:38Z` — **Sofia Park**: Add analytics dashboards and widgets schema
 - `2025-04-07T09:59:33Z` — **Ava Chen**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2025-04-07T10:05:09Z` — **Diego Alvarez**: Document Kubernetes capacity planning after incident review
+- `2025-04-07T10:11:05Z` — **Amira Hassan**: refactor: Split analytics compute from presentation APIs in API gateway

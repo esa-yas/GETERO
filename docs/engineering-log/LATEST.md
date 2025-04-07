@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25736
-- when: 2025-04-07T10:05:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25737
+- when: 2025-04-07T10:11:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning after incident review
-- checksum: 3551acb21e76f9632ee3c86140092723a4f07059e2969811a1d698854c3758b1
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs in API gateway
+- checksum: 5ec466a9badb894e4b2f256d6e1c768ef38589a724dd85029556d83c3cf5baf2
