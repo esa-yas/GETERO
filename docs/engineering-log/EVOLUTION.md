@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25732 / 37897
+Progress: 25733 / 37897
 
-- `2025-04-04T15:34:39Z` — **Priya Nair**: feat: Add LangGraph assistant state machine
 - `2025-04-04T17:15:49Z` — **Theo Martin**: test: Add workflow runner failure-path tests across packages
 - `2025-04-04T17:17:45Z` — **Riley Brooks**: fix: Fix workflow run stuck in running state in API gateway
 - `2025-04-04T17:26:44Z` — **Riley Brooks**: feat: Add Redis cache layer for analytics snapshots after incident review
@@ -44,3 +43,4 @@ Progress: 25732 / 37897
 - `2025-04-07T06:21:58Z` — **Marcus Webb**: test: Add workflow runner failure-path tests behind feature flag
 - `2025-04-07T07:38:21Z` — **Grace Osei**: Add meeting summary generation workflow
 - `2025-04-07T08:32:57Z` — **Sofia Park**: security: Enforce SSO session policy scaffolding
+- `2025-04-07T08:52:38Z` — **Jonah Blake**: feat: Add vector store abstraction for knowledge docs

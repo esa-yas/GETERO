@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25732
-- when: 2025-04-07T08:32:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25733
+- when: 2025-04-07T08:52:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: a3a27aa5edccae4955f74b307b5605dc72339fd10791ce2f65bf5f368813a134
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs
+- checksum: 9d06f2c203f0c676b20f08af2f7b084d63a6ba8d93fbf44726b6e0923fee5cff
