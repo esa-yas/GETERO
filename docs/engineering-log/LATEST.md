@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25748
-- when: 2025-04-07T14:16:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25749
+- when: 2025-04-07T14:48:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations in API gateway
-- checksum: 098e856ba422d1c9692db778999136ae0d9a240f1e08c7a0d38ea5df9c3b204d
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 42c9f370ed89954ad9d39dff9b0f0dd6a6451764272d0068ee8d7accd6f7e4b0
