@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25728
-- when: 2025-04-07T04:22:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25729
+- when: 2025-04-07T04:44:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: ad143c55b920466a372d74aa320e6774ace28868e39b5ce506ecae61c0ad4701
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: a6659002cfd4dadaea7c77c34c058d8c28c7c3b38c7499fa016c4724b455fb35
