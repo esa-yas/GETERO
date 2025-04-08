@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25791
-- when: 2025-04-08T17:27:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25792
+- when: 2025-04-08T17:27:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs behind feature flag
-- checksum: e2e261bfce8772ac864f50b62ff51fae5d1d9a162341bbfb96618615af794d9e
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 51181960beb6cec83f6c4be64f4de123777ca22db42ef37004b2c9124b043098
