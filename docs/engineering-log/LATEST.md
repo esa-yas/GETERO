@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25789
-- when: 2025-04-08T16:56:10Z
+- commit_index: 25790
+- when: 2025-04-08T17:03:05Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries across packages
-- checksum: a0bf7b98864456f10e3e5d4aea4ba6a72b45e32cef8513a09ed51d3652b9d9f1
+- kind: docs
+- message: docs: Document AI microservice threat model for multi-tenant path
+- checksum: c623be11311ba56b9f8bbf593943b15db8c557fe49dc32c0227f38ae90c43145
