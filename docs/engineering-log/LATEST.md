@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25793
-- when: 2025-04-08T17:45:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25794
+- when: 2025-04-08T19:14:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org with better error codes
-- checksum: b3b3bd878281035c022285ed15b4ec57ae58d36a68c464fee427f1f01b535515
+- kind: test
+- message: Add analytics aggregation integration tests for multi-tenant path
+- checksum: afa066b2e9c17cf67186dbb35aff2a45509c9c235c7de36891e5f6bb2cdec25d
