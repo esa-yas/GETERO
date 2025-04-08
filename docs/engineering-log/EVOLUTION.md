@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25777 / 37897
+Progress: 25778 / 37897
 
-- `2025-04-07T10:22:32Z` — **Marcus Webb**: Fix embedding batch size overflow
 - `2025-04-07T11:14:06Z` — **Amira Hassan**: Fix embedding batch size overflow
 - `2025-04-07T11:25:33Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org (#8740)
 - `2025-04-07T11:55:44Z` — **Grace Osei**: perf: Cache embedding results for duplicate chunks across packages
@@ -44,3 +43,4 @@ Progress: 25777 / 37897
 - `2025-04-08T11:29:35Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow
 - `2025-04-08T11:29:39Z` — **Sofia Park**: Fix Grafana dashboard JSON invalid panel (#8776)
 - `2025-04-08T12:02:31Z` — **Amira Hassan**: feat: Add custom saved report builder across packages
+- `2025-04-08T12:09:11Z` — **Hannah Lind**: refactor: Split analytics compute from presentation APIs
