@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25782
-- when: 2025-04-08T13:45:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25783
+- when: 2025-04-08T14:29:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: efbe276197c916910862f29985f0f13577587bc844c9b4e533bebe793489ca89
+- kind: feat
+- message: Add analytics dashboards and widgets schema across packages
+- checksum: 4fd6ede52471ef48d0afe9647bcfdaf5aecf383e398b1b1264313025e4a762bb
