@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25795
-- when: 2025-04-08T19:53:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25796
+- when: 2025-04-08T20:05:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: ccb52bc70693866167ed385162674e02897c40976b6462ed79eac9ba5c90cd24
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback with better error codes
+- checksum: 8443dc032c25bad5b288ad29fd1f058e032d0ca1d350eda744a0d52b80d706a2
