@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25780
-- when: 2025-04-08T12:35:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25781
+- when: 2025-04-08T13:09:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: ba6fd365e17ca586ab571e85c1b9116d4a1c9c3f93982aff5cf14e607d97b69e
+- kind: security
+- message: security: Redact PII from AI prompt logging behind feature flag
+- checksum: 0c203ce5d4eb7467d08fc1a2ac0243d51e70d5dc89db0a2c872f942ad6e02797
