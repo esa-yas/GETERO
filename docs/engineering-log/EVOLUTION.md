@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25790 / 37897
+Progress: 25791 / 37897
 
-- `2025-04-07T14:58:18Z` — **Noah Okonkwo**: feat: Introduce AI microservice FastAPI scaffold (#8751)
 - `2025-04-07T15:14:10Z` — **Noah Okonkwo**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-04-07T15:35:51Z` — **Noah Okonkwo**: fix: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-04-07T15:40:51Z` — **Grace Osei**: Add analytics aggregation integration tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 25790 / 37897
 - `2025-04-08T16:35:23Z` — **Elena Rossi**: Add load test fixtures for KPI endpoints
 - `2025-04-08T16:56:10Z` — **Ava Chen**: Tune Postgres work_mem for report queries across packages
 - `2025-04-08T17:03:05Z` — **Ava Chen**: docs: Document AI microservice threat model for multi-tenant path
+- `2025-04-08T17:27:27Z` — **Sofia Park**: feat: Add read-replica routing guidance in docs behind feature flag
