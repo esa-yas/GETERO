@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25796
-- when: 2025-04-08T20:05:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25797
+- when: 2025-04-08T20:47:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback with better error codes
-- checksum: 8443dc032c25bad5b288ad29fd1f058e032d0ca1d350eda744a0d52b80d706a2
+- message: Fix analytics timezone bucket edges in API gateway
+- checksum: 0f522c81d8ab716b9e4138c77777350e339a0012877cedeb87a1561ac8b4fe25
