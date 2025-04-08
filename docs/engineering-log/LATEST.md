@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25797
-- when: 2025-04-08T20:47:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25798
+- when: 2025-04-08T20:56:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix analytics timezone bucket edges in API gateway
-- checksum: 0f522c81d8ab716b9e4138c77777350e339a0012877cedeb87a1561ac8b4fe25
+- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: f873c57e3f80acbd0c689c2f0c5986024c9817e0a2861ef0704dd9255b8bd69e
