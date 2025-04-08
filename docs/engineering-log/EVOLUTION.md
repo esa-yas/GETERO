@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25772 / 37897
+Progress: 25773 / 37897
 
-- `2025-04-07T08:52:38Z` — **Jonah Blake**: feat: Add vector store abstraction for knowledge docs
 - `2025-04-07T09:15:38Z` — **Sofia Park**: Add analytics dashboards and widgets schema
 - `2025-04-07T09:59:33Z` — **Ava Chen**: test: Add workflow runner failure-path tests for multi-tenant path
 - `2025-04-07T10:05:09Z` — **Diego Alvarez**: Document Kubernetes capacity planning after incident review
@@ -44,3 +43,4 @@ Progress: 25772 / 37897
 - `2025-04-08T07:42:42Z` — **Riley Brooks**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-04-08T08:50:12Z` — **Riley Brooks**: perf: Optimize vector similarity search filters by org (#8771)
 - `2025-04-08T09:03:03Z` — **Hannah Lind**: fix: Fix k8s probe path mismatch for AI service in API gateway
+- `2025-04-08T09:45:17Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback
