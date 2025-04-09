@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25824
-- when: 2025-04-09T19:53:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25825
+- when: 2025-04-09T19:57:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries for multi-tenant path
-- checksum: c5ac854e7c90fbb98353ea43ec2b663f9d2977a40927ccaf19b0e717967a0b34
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: ae58a358891706caf698e73a8f61e9d783429c56f2397e26191a4451ee29b81a
