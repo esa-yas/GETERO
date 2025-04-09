@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25822
-- when: 2025-04-09T18:55:33Z
+- commit_index: 25823
+- when: 2025-04-09T18:57:32Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 71d171d8d2298ab7a1b35fd5fd0320b190e9871817ee7f26edad2acb0b9bacdb
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: c959f3f7a10ad7c7f71a4c6f82d6b480a24db5b72a040721f0e7257aeb479f59
