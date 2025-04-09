@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25805 / 37897
+Progress: 25806 / 37897
 
-- `2025-04-08T01:11:21Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs
 - `2025-04-08T03:53:00Z` — **Riley Brooks**: fix: Fix embedding batch size overflow after incident review
 - `2025-04-08T05:39:55Z` — **Ava Chen**: Add Kubernetes deployment manifests
 - `2025-04-08T07:02:59Z` — **Elena Rossi**: feat: Add natural language analytics query agent in API gateway
@@ -44,3 +43,4 @@ Progress: 25805 / 37897
 - `2025-04-09T07:10:42Z` — **Diego Alvarez**: Fix Redis cache stampede on KPI endpoints
 - `2025-04-09T07:25:47Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2025-04-09T08:51:00Z` — **Jonah Blake**: Expand e2e coverage for AI assistant UI across packages
+- `2025-04-09T09:21:26Z` — **Riley Brooks**: perf: Optimize vector similarity search filters by org behind feature flag
