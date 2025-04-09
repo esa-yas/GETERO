@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25816
-- when: 2025-04-09T15:32:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25817
+- when: 2025-04-09T16:04:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice behind feature flag
-- checksum: 4d69ed457d9607ed58a45c02a67758961c7a2c22728fc437324cd71c975581d0
+- kind: refactor
+- message: Modularize LangChain tool registrations in API gateway
+- checksum: 489646fab7c6b602021bbfa9c0b9abe100ae23fe8b82d346d356d05036acf306
