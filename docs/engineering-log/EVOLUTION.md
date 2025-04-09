@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25827 / 37897
+Progress: 25828 / 37897
 
-- `2025-04-08T16:35:23Z` — **Elena Rossi**: Add load test fixtures for KPI endpoints
 - `2025-04-08T16:56:10Z` — **Ava Chen**: Tune Postgres work_mem for report queries across packages
 - `2025-04-08T17:03:05Z` — **Ava Chen**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-04-08T17:27:27Z` — **Sofia Park**: feat: Add read-replica routing guidance in docs behind feature flag
@@ -44,3 +43,4 @@ Progress: 25827 / 37897
 - `2025-04-09T19:57:34Z` — **Noah Okonkwo**: Fix embedding batch size overflow
 - `2025-04-09T20:01:54Z` — **Hannah Lind**: Update CI to build AI docker image
 - `2025-04-09T20:31:38Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline (#8827)
+- `2025-04-09T20:49:54Z` — **Elena Rossi**: Add Kubernetes deployment manifests for multi-tenant path

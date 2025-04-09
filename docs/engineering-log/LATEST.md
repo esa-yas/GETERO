@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25827
-- when: 2025-04-09T20:31:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25828
+- when: 2025-04-09T20:49:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline (#8827)
-- checksum: 6ddbc7613e600fcdd445bc69998b7d70e3003b9014704a859f3234d69cc750ac
+- message: Add Kubernetes deployment manifests for multi-tenant path
+- checksum: 46ae65214d934f685001df5262bd0e154dd3bba30c8020d189f466395b87256f
