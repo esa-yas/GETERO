@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25825 / 37897
+Progress: 25826 / 37897
 
-- `2025-04-08T16:28:04Z` — **Leo Petrov**: feat: Add revenue analytics aggregation jobs behind feature flag
 - `2025-04-08T16:30:54Z` — **Riley Brooks**: Add LangGraph assistant state machine (#8787)
 - `2025-04-08T16:35:23Z` — **Elena Rossi**: Add load test fixtures for KPI endpoints
 - `2025-04-08T16:56:10Z` — **Ava Chen**: Tune Postgres work_mem for report queries across packages
@@ -44,3 +43,4 @@ Progress: 25825 / 37897
 - `2025-04-09T18:57:32Z` — **Priya Nair**: Cache embedding results for duplicate chunks
 - `2025-04-09T19:53:38Z` — **Amira Hassan**: Tune Postgres work_mem for report queries for multi-tenant path
 - `2025-04-09T19:57:34Z` — **Noah Okonkwo**: Fix embedding batch size overflow
+- `2025-04-09T20:01:54Z` — **Hannah Lind**: Update CI to build AI docker image
