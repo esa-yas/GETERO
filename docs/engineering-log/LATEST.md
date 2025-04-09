@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25808
-- when: 2025-04-09T11:43:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25809
+- when: 2025-04-09T12:15:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 0cd8e9b8d79a446c674301535577dbbf8118173f5f3f693c481691ba75867ede
+- kind: perf
+- message: Cache embedding results for duplicate chunks behind feature flag
+- checksum: f1e64934f45209ac85e796cd0ae3326342848d877c1bebd7a3123c76aef412cb
