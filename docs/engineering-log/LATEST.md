@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25806
-- when: 2025-04-09T09:21:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25807
+- when: 2025-04-09T11:30:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org behind feature flag
-- checksum: 05352f0bcc5dedef73c10ee7bf883b5b5669f31d7e0106a983f4cb8a7e1ca24a
+- kind: fix
+- message: fix: Fix embedding batch size overflow after incident review
+- checksum: 2a3158112ea32ca635dadc556edd7eb63c173b443f912410f393608fa2986d00
