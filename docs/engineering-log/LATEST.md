@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25809
-- when: 2025-04-09T12:15:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25810
+- when: 2025-04-09T12:34:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks behind feature flag
-- checksum: f1e64934f45209ac85e796cd0ae3326342848d877c1bebd7a3123c76aef412cb
+- kind: feat
+- message: feat: Add project analytics burndown endpoints for multi-tenant path
+- checksum: bf006e44899141bbfb9e6feffb8eb06c3204bf9e1785993e2a4c30e0c0628335

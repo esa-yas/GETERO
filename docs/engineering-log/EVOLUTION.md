@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25809 / 37897
+Progress: 25810 / 37897
 
-- `2025-04-08T07:42:42Z` — **Riley Brooks**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-04-08T08:50:12Z` — **Riley Brooks**: perf: Optimize vector similarity search filters by org (#8771)
 - `2025-04-08T09:03:03Z` — **Hannah Lind**: fix: Fix k8s probe path mismatch for AI service in API gateway
 - `2025-04-08T09:45:17Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback
@@ -44,3 +43,4 @@ Progress: 25809 / 37897
 - `2025-04-09T11:30:23Z` — **Elena Rossi**: fix: Fix embedding batch size overflow after incident review
 - `2025-04-09T11:43:13Z` — **Theo Martin**: fix: Fix Grafana dashboard JSON invalid panel
 - `2025-04-09T12:15:09Z` — **Amira Hassan**: Cache embedding results for duplicate chunks behind feature flag
+- `2025-04-09T12:34:35Z` — **Noah Okonkwo**: feat: Add project analytics burndown endpoints for multi-tenant path
