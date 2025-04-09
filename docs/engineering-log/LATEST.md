@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25799
-- when: 2025-04-09T00:48:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25800
+- when: 2025-04-09T01:14:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 273ea601bcf73216767e649f1a291a8e80653b01b3bda6d4b4b7ef823e59edbc
+- kind: docs
+- message: Publish analytics metric catalog (#8800)
+- checksum: 38db87c6d76cb8a0afc532dd1e3edbc2230867cb64d9211ab06ab61452571e74
