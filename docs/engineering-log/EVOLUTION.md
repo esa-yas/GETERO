@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25800 / 37897
+Progress: 25801 / 37897
 
-- `2025-04-07T20:10:12Z` — **Kai Nakamura**: test: Add analytics aggregation integration tests
 - `2025-04-07T20:31:59Z` — **Kai Nakamura**: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-04-07T20:53:06Z` — **Diego Alvarez**: Fix k8s probe path mismatch for AI service
 - `2025-04-07T20:53:42Z` — **Theo Martin**: Pin Python dependency hashes in lockfile notes
@@ -44,3 +43,4 @@ Progress: 25800 / 37897
 - `2025-04-08T20:56:25Z` — **Marcus Webb**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2025-04-09T00:48:08Z` — **Noah Okonkwo**: Fix embedding batch size overflow
 - `2025-04-09T01:14:46Z` — **Sofia Park**: Publish analytics metric catalog (#8800)
+- `2025-04-09T02:31:27Z` — **Theo Martin**: Add read-replica routing guidance in docs
