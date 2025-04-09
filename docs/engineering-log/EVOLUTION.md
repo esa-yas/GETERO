@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25811 / 37897
+Progress: 25812 / 37897
 
-- `2025-04-08T09:03:03Z` — **Hannah Lind**: fix: Fix k8s probe path mismatch for AI service in API gateway
 - `2025-04-08T09:45:17Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback
 - `2025-04-08T10:21:28Z` — **Grace Osei**: Align compose healthchecks across services for multi-tenant path
 - `2025-04-08T11:29:35Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 25811 / 37897
 - `2025-04-09T12:15:09Z` — **Amira Hassan**: Cache embedding results for duplicate chunks behind feature flag
 - `2025-04-09T12:34:35Z` — **Noah Okonkwo**: feat: Add project analytics burndown endpoints for multi-tenant path
 - `2025-04-09T13:43:06Z` — **Leo Petrov**: chore: Bump Next.js to patched security release across packages
+- `2025-04-09T14:00:02Z` — **Riley Brooks**: feat: Add Prometheus metrics exposition for multi-tenant path

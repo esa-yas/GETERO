@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25811
-- when: 2025-04-09T13:43:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25812
+- when: 2025-04-09T14:00:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release across packages
-- checksum: 246b83425042432da9eef88b3f1fbbf8eea5b36bc761bcc14ba1c47f6577ba3a
+- kind: feat
+- message: feat: Add Prometheus metrics exposition for multi-tenant path
+- checksum: e3bf5fcf1983a6baf90dd29454c63db73b9c4b38fc0791d82fbbfad96544c345
