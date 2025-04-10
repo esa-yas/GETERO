@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25858
-- when: 2025-04-10T18:57:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25859
+- when: 2025-04-10T20:08:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice
-- checksum: 4edcf2e1b59f4f96c08db8e74d139d61971e1713376ebecdeb77a3a27a61f2e5
+- kind: test
+- message: Add load test fixtures for KPI endpoints in API gateway
+- checksum: 95edae40e2d3cc85a5d1f014d5c5a16f1bb283501a41e97891b3eff5009eab37
