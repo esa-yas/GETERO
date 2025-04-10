@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25861
-- when: 2025-04-10T21:37:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25862
+- when: 2025-04-10T21:53:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture behind feature flag
-- checksum: 3cf0316f7ffe16bb16c2cabf273350e1dd3f6b50aa51e9afa1591dacc2c769d1
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 4501740bbdb14524b5b8393b50cb8754855e8e0b75b526f703b844c42a1df408
