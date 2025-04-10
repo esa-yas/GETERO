@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25838
-- when: 2025-04-10T09:13:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25839
+- when: 2025-04-10T10:09:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service (#8838)
-- checksum: e03d2d6280a953420ce02940f65cb595ce53b8e87b0cfc1b7d334208dd8cb6dd
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: abff65aeec5e24b7726defb73fa7a42c963775ad840537727b8dbf5ab45b14ec
