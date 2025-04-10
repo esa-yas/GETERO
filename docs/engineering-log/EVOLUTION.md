@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25844 / 37897
+Progress: 25845 / 37897
 
-- `2025-04-09T08:51:00Z` — **Jonah Blake**: Expand e2e coverage for AI assistant UI across packages
 - `2025-04-09T09:21:26Z` — **Riley Brooks**: perf: Optimize vector similarity search filters by org behind feature flag
 - `2025-04-09T11:30:23Z` — **Elena Rossi**: fix: Fix embedding batch size overflow after incident review
 - `2025-04-09T11:43:13Z` — **Theo Martin**: fix: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 25844 / 37897
 - `2025-04-10T10:38:16Z` — **Leo Petrov**: test: Add analytics aggregation integration tests behind feature flag
 - `2025-04-10T10:44:23Z` — **Elena Rossi**: feat: Add natural language analytics query agent
 - `2025-04-10T11:20:25Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs in API gateway
+- `2025-04-10T11:58:12Z` — **Diego Alvarez**: Add read-replica routing guidance in docs behind feature flag
