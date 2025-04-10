@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25855 / 37897
+Progress: 25856 / 37897
 
-- `2025-04-09T15:32:36Z` — **Grace Osei**: Update ADR for vector database choice behind feature flag
 - `2025-04-09T16:04:37Z` — **Hannah Lind**: Modularize LangChain tool registrations in API gateway
 - `2025-04-09T16:23:19Z` — **Kai Nakamura**: security: Isolate vector namespaces per organization after incident review
 - `2025-04-09T16:34:40Z` — **Ava Chen**: Harden service-to-service mTLS documentation
@@ -44,3 +43,4 @@ Progress: 25855 / 37897
 - `2025-04-10T16:58:34Z` — **Ava Chen**: Harden service-to-service mTLS documentation after incident review
 - `2025-04-10T17:09:26Z` — **Amira Hassan**: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-04-10T17:26:57Z` — **Ava Chen**: Enforce SSO session policy scaffolding
+- `2025-04-10T17:32:25Z` — **Ava Chen**: docs: Document AI microservice threat model for multi-tenant path
