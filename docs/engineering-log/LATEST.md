@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25857
-- when: 2025-04-10T18:25:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25858
+- when: 2025-04-10T18:57:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints in API gateway
-- checksum: c6b528adb36c10d84e3d11c883704a305373f6dc0cad7d042493039aa3507f01
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 4edcf2e1b59f4f96c08db8e74d139d61971e1713376ebecdeb77a3a27a61f2e5

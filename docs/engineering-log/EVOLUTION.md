@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25857 / 37897
+Progress: 25858 / 37897
 
-- `2025-04-09T16:23:19Z` — **Kai Nakamura**: security: Isolate vector namespaces per organization after incident review
 - `2025-04-09T16:34:40Z` — **Ava Chen**: Harden service-to-service mTLS documentation
 - `2025-04-09T16:41:30Z` — **Amira Hassan**: test: Add AI health and rag unit tests across packages
 - `2025-04-09T17:55:57Z` — **Grace Osei**: perf: Parallelize analytics snapshot workers across packages
@@ -44,3 +43,4 @@ Progress: 25857 / 37897
 - `2025-04-10T17:26:57Z` — **Ava Chen**: Enforce SSO session policy scaffolding
 - `2025-04-10T17:32:25Z` — **Ava Chen**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-04-10T18:25:03Z` — **Noah Okonkwo**: test: Add load test fixtures for KPI endpoints in API gateway
+- `2025-04-10T18:57:34Z` — **Riley Brooks**: docs: Update ADR for vector database choice
