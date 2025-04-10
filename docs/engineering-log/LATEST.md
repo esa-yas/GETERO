@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25850
-- when: 2025-04-10T15:03:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25851
+- when: 2025-04-10T15:14:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs behind feature flag
-- checksum: b4d0373117c0a56c1fe06da4739b5de11c2f842c64c9dae874c54a3b6ab5de55
+- kind: refactor
+- message: Refactor authentication service architecture after incident review
+- checksum: d824d3a66863892dccb2347ff386ce6b3119a816adfa2f618aafeb11a05ee455
