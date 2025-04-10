@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25835
-- when: 2025-04-10T05:45:37Z
+- commit_index: 25836
+- when: 2025-04-10T07:32:54Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image in API gateway
-- checksum: 2df3ecd882fa59dc966191d514d4a333a48b75d4dd54af478c444aa3a88f21b3
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 13d0eea97576a798bc0a0f261b34b91a17906e797e03dc8ac435dc93da4096ad
