@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25831
-- when: 2025-04-10T01:38:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25832
+- when: 2025-04-10T02:53:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: e482311c8adc2ff8a91b614c4af2c43c2321d865bd049d1aa03ce76e4fde1a34
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: 51994d29c5d031236d1dbe79e7d0b9dfb706f826289129340be72414380ab797
