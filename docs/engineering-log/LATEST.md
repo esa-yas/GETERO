@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25832
-- when: 2025-04-10T02:53:44Z
+- commit_index: 25833
+- when: 2025-04-10T03:51:51Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: 51994d29c5d031236d1dbe79e7d0b9dfb706f826289129340be72414380ab797
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 8787efd4fa2c2d37dab9178f8313e6000ab8c077671504264f91212492c68c78
