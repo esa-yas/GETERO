@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25853
-- when: 2025-04-10T16:58:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25854
+- when: 2025-04-10T17:09:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation after incident review
-- checksum: 19c38720ecf5abba2c288bdeb8b2dd8b3872e1724d742a185cb03c0242afed6b
+- kind: refactor
+- message: Split analytics compute from presentation APIs for multi-tenant path
+- checksum: cf047f91c9000cabc06110c856ac6515e5a946208c348c038060e6b23cb5ce53
