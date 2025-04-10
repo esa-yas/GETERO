@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25856
-- when: 2025-04-10T17:32:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25857
+- when: 2025-04-10T18:25:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model for multi-tenant path
-- checksum: e95fa27b1c9f94bf18b5b29841fc8adadcf033f956cf645f385c9077790fb5a3
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints in API gateway
+- checksum: c6b528adb36c10d84e3d11c883704a305373f6dc0cad7d042493039aa3507f01
