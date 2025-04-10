@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25830
-- when: 2025-04-10T01:10:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25831
+- when: 2025-04-10T01:38:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels (#8830)
-- checksum: 01847bd35c84b39ba5af044a9bddb68955a60211c96494b9886c825457cc14d9
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: e482311c8adc2ff8a91b614c4af2c43c2321d865bd049d1aa03ce76e4fde1a34
