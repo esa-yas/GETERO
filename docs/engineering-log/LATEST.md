@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25843
-- when: 2025-04-10T10:44:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25844
+- when: 2025-04-10T11:20:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: e3867c898cf52a6b9ba80d2ad8e1396f7cb2d4e714a6a2f54932ea7e5b61d917
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs in API gateway
+- checksum: d9724a38c22145bd09d5f63d849969ae46924223e242b312a7eea61d2b5db3b9
