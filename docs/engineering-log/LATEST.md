@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25849
-- when: 2025-04-10T14:24:58Z
+- commit_index: 25850
+- when: 2025-04-10T15:03:49Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning (#8849)
-- checksum: 87a49a8020f3f89a9218932d35a72fd368dd5c8369d7cf94c974fa212d655753
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs behind feature flag
+- checksum: b4d0373117c0a56c1fe06da4739b5de11c2f842c64c9dae874c54a3b6ab5de55
