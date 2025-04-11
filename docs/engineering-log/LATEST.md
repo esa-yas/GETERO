@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25871
-- when: 2025-04-11T09:22:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25872
+- when: 2025-04-11T10:59:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema (#8871)
-- checksum: 1fb3aa7b72166f1c948f7712f092bc4df7b4cc5feddc96fb8c1a8bf9f446c25c
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: dc5ed4dc4489039808ecbbc49107e315c51b1b399d6c3c6ce063626e1b436018
