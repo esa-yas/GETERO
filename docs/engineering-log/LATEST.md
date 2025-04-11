@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25885
-- when: 2025-04-11T21:54:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25886
+- when: 2025-04-11T22:15:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model across packages
-- checksum: 0ad40e59b3626dfb1c834854184dbf882ef5c97d3bd9644d94717b55e9a0328f
+- kind: feat
+- message: Add Redis cache layer for analytics snapshots
+- checksum: 3f04f0740670eb96d69c8424f2ed7640a9ddd246fd66a3a2ad850050ac77606a
