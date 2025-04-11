@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25863
-- when: 2025-04-10T22:38:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25864
+- when: 2025-04-11T03:03:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests in API gateway
-- checksum: 83c673334637c533465051cb13ce0f86f0fedf8928d8f628d4a7d965b3dc8f62
+- kind: feat
+- message: Add meeting summary generation workflow with better error codes
+- checksum: 3ab55536fd0ba66079f1e7195660db9fae50ea6cbe92e5a094f1cfabd7cb067b
