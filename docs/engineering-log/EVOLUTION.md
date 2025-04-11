@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25881 / 37897
+Progress: 25882 / 37897
 
-- `2025-04-10T10:38:16Z` — **Leo Petrov**: test: Add analytics aggregation integration tests behind feature flag
 - `2025-04-10T10:44:23Z` — **Elena Rossi**: feat: Add natural language analytics query agent
 - `2025-04-10T11:20:25Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs in API gateway
 - `2025-04-10T11:58:12Z` — **Diego Alvarez**: Add read-replica routing guidance in docs behind feature flag
@@ -44,3 +43,4 @@ Progress: 25881 / 37897
 - `2025-04-11T14:42:17Z` — **Marcus Webb**: security: Harden service-to-service mTLS documentation
 - `2025-04-11T15:34:10Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries (#8880)
 - `2025-04-11T18:11:15Z` — **Noah Okonkwo**: refactor: Simplify vector metadata schema mapping in API gateway
+- `2025-04-11T19:05:53Z` — **Grace Osei**: Add project analytics burndown endpoints with better error codes

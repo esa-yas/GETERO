@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25881
-- when: 2025-04-11T18:11:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25882
+- when: 2025-04-11T19:05:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping in API gateway
-- checksum: 394b94c5219a8c923c41b0a6315ab3486b727da4474e1eec0350f6fab3ad1090
+- kind: feat
+- message: Add project analytics burndown endpoints with better error codes
+- checksum: 880e828e376a16bd66e06e76f00e1d31ec3fa357cdbca6bc71445b1197fe27c2
