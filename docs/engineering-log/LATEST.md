@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25874
-- when: 2025-04-11T11:14:58Z
+- commit_index: 25875
+- when: 2025-04-11T11:17:04Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: 91c65eee53bf9e23293050a51427a56e5519d05d887fbfc1287b78ca1b532feb
+- kind: refactor
+- message: refactor: Refactor authentication service architecture (#8875)
+- checksum: 7142d13694d713cfecbd21c0bd263b17f1beedab9b92bef3547fe34f6b8909d2
