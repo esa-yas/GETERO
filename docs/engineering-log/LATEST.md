@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25869
-- when: 2025-04-11T09:12:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 25870
+- when: 2025-04-11T09:18:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests (#8869)
-- checksum: c55dec110abb267a72e966ebac6b41ecdb4628fe387042b243ddf36b5a4402fd
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: 01ed667041b82cff317229b7970242330c3d2bf403ef0df2e6e01abcf5678aea
