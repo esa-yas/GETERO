@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25872
-- when: 2025-04-11T10:59:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25873
+- when: 2025-04-11T10:59:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: dc5ed4dc4489039808ecbbc49107e315c51b1b399d6c3c6ce063626e1b436018
+- kind: feat
+- message: feat: Add meeting summary generation workflow for multi-tenant path
+- checksum: 6b23ca74ed8be1a72c5ab404597db1da35d80b3904a06571dce2a79b9377823b
