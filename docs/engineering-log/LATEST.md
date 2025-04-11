@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25873
-- when: 2025-04-11T10:59:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25874
+- when: 2025-04-11T11:14:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow for multi-tenant path
-- checksum: 6b23ca74ed8be1a72c5ab404597db1da35d80b3904a06571dce2a79b9377823b
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 91c65eee53bf9e23293050a51427a56e5519d05d887fbfc1287b78ca1b532feb
