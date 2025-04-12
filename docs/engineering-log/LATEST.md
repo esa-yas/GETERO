@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25889
-- when: 2025-04-12T09:30:38Z
+- commit_index: 25890
+- when: 2025-04-12T12:53:24Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: 6101627364461f9409cafdd19bbba9389031ded403f8287befdc2825e03785b2
+- kind: refactor
+- message: Refactor authentication service architecture for multi-tenant path
+- checksum: 888f88a833ee13d5765eef4f8b30d71a5e553fc719da4ef76a17556cad85cdb2
