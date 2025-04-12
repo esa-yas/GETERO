@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25895 / 37897
+Progress: 25896 / 37897
 
-- `2025-04-10T17:32:25Z` — **Ava Chen**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-04-10T18:25:03Z` — **Noah Okonkwo**: test: Add load test fixtures for KPI endpoints in API gateway
 - `2025-04-10T18:57:34Z` — **Riley Brooks**: docs: Update ADR for vector database choice
 - `2025-04-10T20:08:58Z` — **Kai Nakamura**: Add load test fixtures for KPI endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 25895 / 37897
 - `2025-04-12T17:00:22Z` — **Kai Nakamura**: Publish analytics metric catalog
 - `2025-04-12T17:57:33Z` — **Diego Alvarez**: Document Kubernetes capacity planning
 - `2025-04-12T19:14:06Z` — **Sofia Park**: test: Add workflow runner failure-path tests
+- `2025-04-12T19:56:56Z` — **Priya Nair**: fix: Fix k8s probe path mismatch for AI service in API gateway

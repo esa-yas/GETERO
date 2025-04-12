@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25895
-- when: 2025-04-12T19:14:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25896
+- when: 2025-04-12T19:56:56Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: b94543c738f3040de5d0746096cac7426d811f11c97c456eae85aac5834d80c4
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: 84822afa31a7723fddb2af5062c6362f399634eed1dd38802f4a0819578cbd0c
