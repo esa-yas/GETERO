@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25894
-- when: 2025-04-12T17:57:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25895
+- when: 2025-04-12T19:14:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 178b69090f2a4a240c2dfab06bee0c59f9fbe4a6680ef38a2da7d4f107b64d35
+- kind: test
+- message: test: Add workflow runner failure-path tests
+- checksum: b94543c738f3040de5d0746096cac7426d811f11c97c456eae85aac5834d80c4
