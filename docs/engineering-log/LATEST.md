@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25897
-- when: 2025-04-12T20:27:08Z
+- commit_index: 25898
+- when: 2025-04-13T08:19:18Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: 478b8c987c1b8f6f9c1eb2db43a2e8532768d57842217ccb370af6b5406abdf9
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: f91db292c6547602ff5cdc4a6424e76ddff78bbf1f664010fdfbd0ca26891b58
