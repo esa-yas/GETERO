@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25907
-- when: 2025-04-13T20:17:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 25908
+- when: 2025-04-13T22:29:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 583c47041e711dbb3bf5487b9602c8cede57bb7b71a26e334d1c4c8897e7bd76
+- message: fix: Fix embedding batch size overflow with better error codes
+- checksum: 30b3238ae1577de8ea4a21f9ab2b48fdd00dc2c69a6d3c5f81829cb83477ef7d
