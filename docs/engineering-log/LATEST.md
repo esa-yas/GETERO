@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25898
-- when: 2025-04-13T08:19:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25899
+- when: 2025-04-13T09:30:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: f91db292c6547602ff5cdc4a6424e76ddff78bbf1f664010fdfbd0ca26891b58
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: e39fa7576c9fb0e91f764ae0c981503158082bb7466d9265627c8bfe2d1dfefc
