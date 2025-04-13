@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25901
-- when: 2025-04-13T12:20:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 25902
+- when: 2025-04-13T12:51:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 6df7dd7ec3a261610f65a087c87f7a62414ca565fb6e2320e45281ce98b04fd0
+- message: feat: Add custom saved report builder across packages
+- checksum: 4ad8fa11681e23cab881222da18c01e283b3bed4a4f029da672957625bf1d0fe
