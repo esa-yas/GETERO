@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25902
-- when: 2025-04-13T12:51:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25903
+- when: 2025-04-13T12:57:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder across packages
-- checksum: 4ad8fa11681e23cab881222da18c01e283b3bed4a4f029da672957625bf1d0fe
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 74a5acd51337c7094c0cf528a99107af775fd465dd682b8bd6a65c45ee954fa8
