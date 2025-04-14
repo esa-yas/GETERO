@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25926 / 37897
+Progress: 25927 / 37897
 
-- `2025-04-11T22:21:23Z` — **Leo Petrov**: refactor: Simplify vector metadata schema mapping behind feature flag
 - `2025-04-12T06:10:26Z` — **Kai Nakamura**: Pin Python dependency hashes in lockfile notes behind feature flag
 - `2025-04-12T09:30:38Z` — **Hannah Lind**: Pin Python dependency hashes in lockfile notes
 - `2025-04-12T12:53:24Z` — **Hannah Lind**: Refactor authentication service architecture for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 25926 / 37897
 - `2025-04-14T14:31:11Z` — **Grace Osei**: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-04-14T14:34:26Z` — **Marcus Webb**: chore: Bump Next.js to patched security release behind feature flag
 - `2025-04-14T14:47:48Z` — **Amira Hassan**: Update CI to build AI docker image
+- `2025-04-14T16:17:21Z` — **Leo Petrov**: security: Isolate vector namespaces per organization behind feature flag

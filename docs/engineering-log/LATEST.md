@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25926
-- when: 2025-04-14T14:47:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25927
+- when: 2025-04-14T16:17:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image
-- checksum: f1cc53ae13f2f5337a5350104c8d3a9d5d7549341078790dfc468a7f9c947c12
+- kind: security
+- message: security: Isolate vector namespaces per organization behind feature flag
+- checksum: ee9575c12ee66c0f5122773f86d84b4ca2b850da4f8defe20b4d79bdecf250c7
