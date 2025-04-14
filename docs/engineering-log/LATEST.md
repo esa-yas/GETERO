@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25929
-- when: 2025-04-14T17:11:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25930
+- when: 2025-04-14T17:52:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: e5b3367d5d3491b969cdf009ceeffd7bc2a102a1f31ffe9e2841f678dfa93dc3
+- message: Harden service-to-service mTLS documentation behind feature flag
+- checksum: f7026b92a85bb74e2e7bf4c1d450052d32613796c96c3b84f78f9eb1a2f0323d
