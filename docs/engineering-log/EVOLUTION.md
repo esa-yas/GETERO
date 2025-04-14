@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25932 / 37897
+Progress: 25933 / 37897
 
-- `2025-04-12T17:00:22Z` — **Kai Nakamura**: Publish analytics metric catalog
 - `2025-04-12T17:57:33Z` — **Diego Alvarez**: Document Kubernetes capacity planning
 - `2025-04-12T19:14:06Z` — **Sofia Park**: test: Add workflow runner failure-path tests
 - `2025-04-12T19:56:56Z` — **Priya Nair**: fix: Fix k8s probe path mismatch for AI service in API gateway
@@ -44,3 +43,4 @@ Progress: 25932 / 37897
 - `2025-04-14T17:52:01Z` — **Diego Alvarez**: Harden service-to-service mTLS documentation behind feature flag
 - `2025-04-14T18:16:24Z` — **Grace Osei**: Document Kubernetes capacity planning (#8931)
 - `2025-04-14T18:53:26Z` — **Noah Okonkwo**: Fix workflow run stuck in running state in API gateway
+- `2025-04-14T20:45:28Z` — **Amira Hassan**: Fix embedding batch size overflow
