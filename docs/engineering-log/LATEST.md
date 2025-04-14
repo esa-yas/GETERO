@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25928
-- when: 2025-04-14T16:48:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25929
+- when: 2025-04-14T17:11:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition
-- checksum: a1fa80a6492f87b8e60b63eddb2b941be7ce1f67d202c72eff3a8f41385c359b
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: e5b3367d5d3491b969cdf009ceeffd7bc2a102a1f31ffe9e2841f678dfa93dc3
