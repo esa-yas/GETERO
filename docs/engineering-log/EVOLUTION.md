@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25921 / 37897
+Progress: 25922 / 37897
 
-- `2025-04-11T19:05:53Z` — **Grace Osei**: Add project analytics burndown endpoints with better error codes
 - `2025-04-11T20:18:44Z` — **Grace Osei**: fix: Fix k8s probe path mismatch for AI service
 - `2025-04-11T21:38:41Z` — **Noah Okonkwo**: refactor: Extract AI client gateway from API modules
 - `2025-04-11T21:54:31Z` — **Noah Okonkwo**: docs: Document AI microservice threat model across packages
@@ -44,3 +43,4 @@ Progress: 25921 / 37897
 - `2025-04-14T11:34:42Z` — **Elena Rossi**: docs: Document AI microservice threat model
 - `2025-04-14T12:24:45Z` — **Sofia Park**: Document AI microservice threat model (#8920)
 - `2025-04-14T13:27:19Z` — **Jonah Blake**: test: Add analytics aggregation integration tests after incident review
+- `2025-04-14T14:06:40Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim behind feature flag
