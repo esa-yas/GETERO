@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25931
-- when: 2025-04-14T18:16:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25932
+- when: 2025-04-14T18:53:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning (#8931)
-- checksum: 7e9bb8f5cc2334aad8a539e81f2aef673b188bc25c8f8560a7e34aa574fc51c4
+- kind: fix
+- message: Fix workflow run stuck in running state in API gateway
+- checksum: 32ba89090b29a4184760255977bbea864e116e1fdaf62b1e794cf41a5e29bc8e
