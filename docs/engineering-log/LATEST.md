@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25911
-- when: 2025-04-14T02:06:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25912
+- when: 2025-04-14T06:40:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries behind feature flag
-- checksum: 8cdfa5f860e6d918ac0a89a36a3b9ee7cc6aa418ceae4bf26ade1606bb77b109
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests
+- checksum: a25ccd37211c1f6406b6ce099073b7b68a5a441b34f743a1fd4f0c1842e5fc6f

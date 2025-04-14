@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25911 / 37897
+Progress: 25912 / 37897
 
-- `2025-04-11T10:59:09Z` — **Grace Osei**: fix: Fix k8s probe path mismatch for AI service
 - `2025-04-11T10:59:59Z` — **Riley Brooks**: feat: Add meeting summary generation workflow for multi-tenant path
 - `2025-04-11T11:14:58Z` — **Theo Martin**: fix: Fix RAG retriever empty corpus fallback
 - `2025-04-11T11:17:04Z` — **Theo Martin**: refactor: Refactor authentication service architecture (#8875)
@@ -44,3 +43,4 @@ Progress: 25911 / 37897
 - `2025-04-14T00:51:12Z` — **Priya Nair**: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-04-14T01:23:20Z` — **Priya Nair**: chore: Update CI to build AI docker image
 - `2025-04-14T02:06:27Z` — **Grace Osei**: Tune Postgres work_mem for report queries behind feature flag
+- `2025-04-14T06:40:17Z` — **Riley Brooks**: feat: Add Kubernetes deployment manifests
