@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25924 / 37897
+Progress: 25925 / 37897
 
-- `2025-04-11T21:54:31Z` — **Noah Okonkwo**: docs: Document AI microservice threat model across packages
 - `2025-04-11T22:15:32Z` — **Theo Martin**: Add Redis cache layer for analytics snapshots
 - `2025-04-11T22:21:23Z` — **Leo Petrov**: refactor: Simplify vector metadata schema mapping behind feature flag
 - `2025-04-12T06:10:26Z` — **Kai Nakamura**: Pin Python dependency hashes in lockfile notes behind feature flag
@@ -44,3 +43,4 @@ Progress: 25924 / 37897
 - `2025-04-14T14:06:40Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-04-14T14:25:59Z` — **Jonah Blake**: docs: Publish analytics metric catalog
 - `2025-04-14T14:31:11Z` — **Grace Osei**: Split analytics compute from presentation APIs for multi-tenant path
+- `2025-04-14T14:34:26Z` — **Marcus Webb**: chore: Bump Next.js to patched security release behind feature flag
