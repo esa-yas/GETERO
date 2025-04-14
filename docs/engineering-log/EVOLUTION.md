@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25917 / 37897
+Progress: 25918 / 37897
 
-- `2025-04-11T12:33:20Z` — **Amira Hassan**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-04-11T14:42:17Z` — **Marcus Webb**: security: Harden service-to-service mTLS documentation
 - `2025-04-11T15:34:10Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries (#8880)
 - `2025-04-11T18:11:15Z` — **Noah Okonkwo**: refactor: Simplify vector metadata schema mapping in API gateway
@@ -44,3 +43,4 @@ Progress: 25917 / 37897
 - `2025-04-14T09:34:59Z` — **Elena Rossi**: Publish analytics metric catalog for multi-tenant path
 - `2025-04-14T09:37:37Z` — **Elena Rossi**: Publish analytics metric catalog
 - `2025-04-14T10:40:32Z` — **Elena Rossi**: Simplify vector metadata schema mapping
+- `2025-04-14T11:29:43Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations behind feature flag
