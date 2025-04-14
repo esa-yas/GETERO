@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25925
-- when: 2025-04-14T14:34:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 25926
+- when: 2025-04-14T14:47:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Bump Next.js to patched security release behind feature flag
-- checksum: 2c4a13dadd3cd6d721475ca4d62430b79e417747b39cba393d3f59bdf4753938
+- message: Update CI to build AI docker image
+- checksum: f1cc53ae13f2f5337a5350104c8d3a9d5d7549341078790dfc468a7f9c947c12
