@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25908
-- when: 2025-04-13T22:29:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25909
+- when: 2025-04-14T00:51:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow with better error codes
-- checksum: 30b3238ae1577de8ea4a21f9ab2b48fdd00dc2c69a6d3c5f81829cb83477ef7d
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes in API gateway
+- checksum: 4a3d7cd586e9f136de42a99d56e2dd4fa66d9c22b7221c2dd10585300a393ac3
