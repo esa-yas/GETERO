@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25910
-- when: 2025-04-14T01:23:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25911
+- when: 2025-04-14T02:06:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: e1c9ee5f036b85c922275baafac5e4faab7227025a00050e44fe515771529915
+- kind: perf
+- message: Tune Postgres work_mem for report queries behind feature flag
+- checksum: 8cdfa5f860e6d918ac0a89a36a3b9ee7cc6aa418ceae4bf26ade1606bb77b109
