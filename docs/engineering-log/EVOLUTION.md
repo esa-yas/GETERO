@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25923 / 37897
+Progress: 25924 / 37897
 
-- `2025-04-11T21:38:41Z` — **Noah Okonkwo**: refactor: Extract AI client gateway from API modules
 - `2025-04-11T21:54:31Z` — **Noah Okonkwo**: docs: Document AI microservice threat model across packages
 - `2025-04-11T22:15:32Z` — **Theo Martin**: Add Redis cache layer for analytics snapshots
 - `2025-04-11T22:21:23Z` — **Leo Petrov**: refactor: Simplify vector metadata schema mapping behind feature flag
@@ -44,3 +43,4 @@ Progress: 25923 / 37897
 - `2025-04-14T13:27:19Z` — **Jonah Blake**: test: Add analytics aggregation integration tests after incident review
 - `2025-04-14T14:06:40Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-04-14T14:25:59Z` — **Jonah Blake**: docs: Publish analytics metric catalog
+- `2025-04-14T14:31:11Z` — **Grace Osei**: Split analytics compute from presentation APIs for multi-tenant path

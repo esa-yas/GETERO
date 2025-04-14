@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25923
-- when: 2025-04-14T14:25:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 25924
+- when: 2025-04-14T14:31:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog
-- checksum: 5c6af523c5bf53ec8009309e4ea04554b8c01425acb8ff27aa4a983a3a88d01d
+- kind: refactor
+- message: Split analytics compute from presentation APIs for multi-tenant path
+- checksum: 9f1639cf8f3b9cefd2ab50f6a74e23dfa2be5b5bbfb63aa6774a1dfb7734b8e0
