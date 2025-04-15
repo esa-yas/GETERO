@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25955
-- when: 2025-04-15T19:56:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25956
+- when: 2025-04-15T21:31:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 1696c561dbfce783f460d7eb7841fd0b21345a8a573032c3ae70f67034d0e82c
+- kind: fix
+- message: Fix embedding batch size overflow with better error codes
+- checksum: f66fae2b6024f54f88f1a9a2df689845c442d4ec7f36454bde73bf5810c93fd5
