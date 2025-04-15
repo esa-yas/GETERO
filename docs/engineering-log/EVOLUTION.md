@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25956 / 37897
+Progress: 25957 / 37897
 
-- `2025-04-14T10:40:32Z` — **Elena Rossi**: Simplify vector metadata schema mapping
 - `2025-04-14T11:29:43Z` — **Elena Rossi**: docs: Add runbook for RAG reindex operations behind feature flag
 - `2025-04-14T11:34:42Z` — **Elena Rossi**: docs: Document AI microservice threat model
 - `2025-04-14T12:24:45Z` — **Sofia Park**: Document AI microservice threat model (#8920)
@@ -44,3 +43,4 @@ Progress: 25956 / 37897
 - `2025-04-15T19:28:23Z` — **Amira Hassan**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-04-15T19:56:23Z` — **Sofia Park**: Publish analytics metric catalog
 - `2025-04-15T21:31:52Z` — **Diego Alvarez**: Fix embedding batch size overflow with better error codes
+- `2025-04-15T21:34:12Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
