@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25936
-- when: 2025-04-15T04:35:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25937
+- when: 2025-04-15T05:13:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations
-- checksum: aca5f1ea1092b848c6922bb74cdf898284cdbc16cfd599129721785b2bae16a7
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: b439b74ae1adf0db719a7e6cf4489c6cd5195de2ac5c851e574db7f2cb373332
