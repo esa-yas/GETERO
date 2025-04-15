@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25946
-- when: 2025-04-15T13:19:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25947
+- when: 2025-04-15T14:20:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: acd46ffd119ed3226546a5001dced2e09cf81ca16a598e59c53c5871954f2f77
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback after incident review
+- checksum: b3e550164c68bdcf6b1e137ca71a1f97bbf569c95ed58333fe3b038c30db9d6e
