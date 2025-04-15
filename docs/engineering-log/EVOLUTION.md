@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25942 / 37897
+Progress: 25943 / 37897
 
-- `2025-04-13T12:57:17Z` — **Amira Hassan**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-04-13T15:24:11Z` — **Kai Nakamura**: Add workflow runner failure-path tests
 - `2025-04-13T15:38:44Z` — **Theo Martin**: Extract AI client gateway from API modules in API gateway
 - `2025-04-13T15:50:59Z` — **Diego Alvarez**: Add AI health and rag unit tests after incident review
@@ -44,3 +43,4 @@ Progress: 25942 / 37897
 - `2025-04-15T07:25:47Z` — **Noah Okonkwo**: Redact PII from AI prompt logging after incident review
 - `2025-04-15T09:59:52Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim
 - `2025-04-15T10:47:11Z` — **Kai Nakamura**: test: Add AI health and rag unit tests
+- `2025-04-15T11:42:53Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim with better error codes
