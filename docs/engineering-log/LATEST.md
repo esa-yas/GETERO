@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25944
-- when: 2025-04-15T11:53:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 25945
+- when: 2025-04-15T12:26:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: ccfb0f0b48ad618b1bcca8d32a2590721f00454cf78a91cf9aa1f4304f1e71df
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: e56f95d5bc2b88846416f74dbb2ade8b78f384d888193516a570c134625ddc0e
