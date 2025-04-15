@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25937 / 37897
+Progress: 25938 / 37897
 
-- `2025-04-13T08:19:18Z` — **Grace Osei**: security: Add allowlist for outbound AI tool calls
 - `2025-04-13T09:30:25Z` — **Amira Hassan**: docs: Update ADR for vector database choice
 - `2025-04-13T11:07:30Z` — **Priya Nair**: fix: Fix workflow run stuck in running state across packages
 - `2025-04-13T12:20:37Z` — **Hannah Lind**: feat: Add read-replica routing guidance in docs
@@ -44,3 +43,4 @@ Progress: 25937 / 37897
 - `2025-04-15T04:25:21Z` — **Priya Nair**: feat: Add employee analytics retention metrics
 - `2025-04-15T04:35:01Z` — **Amira Hassan**: Modularize LangChain tool registrations
 - `2025-04-15T05:13:31Z` — **Riley Brooks**: Add runbook for RAG reindex operations
+- `2025-04-15T06:16:29Z` — **Elena Rossi**: Simplify vector metadata schema mapping (#8938)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25937
-- when: 2025-04-15T05:13:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 25938
+- when: 2025-04-15T06:16:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: b439b74ae1adf0db719a7e6cf4489c6cd5195de2ac5c851e574db7f2cb373332
+- kind: refactor
+- message: Simplify vector metadata schema mapping (#8938)
+- checksum: 24a73583fbc61a0438c142f90bf940fa25345e8903ec5162f500f3e247a0e8f1
