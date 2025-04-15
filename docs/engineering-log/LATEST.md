@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25938
-- when: 2025-04-15T06:16:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25939
+- when: 2025-04-15T07:20:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: refactor
-- message: Simplify vector metadata schema mapping (#8938)
-- checksum: 24a73583fbc61a0438c142f90bf940fa25345e8903ec5162f500f3e247a0e8f1
+- message: refactor: Modularize LangChain tool registrations across packages
+- checksum: 01bc435c822620af66b773b78d3109e5e05a363805f8633d1b27ccf5a777d6b6
