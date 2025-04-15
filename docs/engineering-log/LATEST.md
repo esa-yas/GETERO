@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25935
-- when: 2025-04-15T04:25:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25936
+- when: 2025-04-15T04:35:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics
-- checksum: 8279ad8c37a04e6568052c227649884d765713058c6c6beda4fe7b166a026008
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: aca5f1ea1092b848c6922bb74cdf898284cdbc16cfd599129721785b2bae16a7
