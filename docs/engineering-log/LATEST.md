@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25952
-- when: 2025-04-15T18:52:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 25953
+- when: 2025-04-15T18:57:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image after incident review
-- checksum: 1ae315bdff9c41e09409797324c0cc4aa54d5eb7e9abca3efb54c88c0db1ed48
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers behind feature flag
+- checksum: 0ad8ce061a019b56c009d34164e27a290a46b8bcc752af9824fc713a947bbf8d
