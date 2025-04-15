@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25950
-- when: 2025-04-15T17:15:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 25951
+- when: 2025-04-15T18:29:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping behind feature flag
-- checksum: c04b69b71bdc305891a85e0ab0fe746cbead2050fe91a4c37ca71c994ad477ac
+- kind: test
+- message: test: Add analytics aggregation integration tests behind feature flag
+- checksum: 9410ce2adbe467f32d28709665c90d1b355a046f7aebbfb87b9ad1146d989401
