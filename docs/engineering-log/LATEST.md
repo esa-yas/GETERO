@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25945
-- when: 2025-04-15T12:26:00Z
+- commit_index: 25946
+- when: 2025-04-15T13:19:09Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: e56f95d5bc2b88846416f74dbb2ade8b78f384d888193516a570c134625ddc0e
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: acd46ffd119ed3226546a5001dced2e09cf81ca16a598e59c53c5871954f2f77
