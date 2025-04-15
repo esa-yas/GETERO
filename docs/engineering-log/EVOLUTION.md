@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25947 / 37897
+Progress: 25948 / 37897
 
-- `2025-04-13T22:29:19Z` — **Diego Alvarez**: fix: Fix embedding batch size overflow with better error codes
 - `2025-04-14T00:51:12Z` — **Priya Nair**: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-04-14T01:23:20Z` — **Priya Nair**: chore: Update CI to build AI docker image
 - `2025-04-14T02:06:27Z` — **Grace Osei**: Tune Postgres work_mem for report queries behind feature flag
@@ -44,3 +43,4 @@ Progress: 25947 / 37897
 - `2025-04-15T12:26:00Z` — **Kai Nakamura**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-04-15T13:19:09Z` — **Kai Nakamura**: security: Enforce SSO session policy scaffolding
 - `2025-04-15T14:20:19Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback after incident review
+- `2025-04-15T14:42:43Z` — **Ava Chen**: feat: Add Kubernetes deployment manifests in API gateway
