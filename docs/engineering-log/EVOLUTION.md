@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25958 / 37897
+Progress: 25959 / 37897
 
-- `2025-04-14T11:34:42Z` — **Elena Rossi**: docs: Document AI microservice threat model
 - `2025-04-14T12:24:45Z` — **Sofia Park**: Document AI microservice threat model (#8920)
 - `2025-04-14T13:27:19Z` — **Jonah Blake**: test: Add analytics aggregation integration tests after incident review
 - `2025-04-14T14:06:40Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim behind feature flag
@@ -44,3 +43,4 @@ Progress: 25958 / 37897
 - `2025-04-15T21:31:52Z` — **Diego Alvarez**: Fix embedding batch size overflow with better error codes
 - `2025-04-15T21:34:12Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
 - `2025-04-15T21:39:48Z` — **Priya Nair**: refactor: Split analytics compute from presentation APIs for multi-tenant path
+- `2025-04-15T22:54:07Z` — **Riley Brooks**: Fix k8s probe path mismatch for AI service

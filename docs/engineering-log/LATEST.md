@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25958
-- when: 2025-04-15T21:39:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 25959
+- when: 2025-04-15T22:54:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs for multi-tenant path
-- checksum: 90aa7311959fae539d53386ed4d46d0660d88087b482b79563760c05dac86acc
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: e8e066d7618eb4a36e1e68e5c6d5494e0de340b16d059960163e59ac1246d4bb
