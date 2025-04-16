@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25979 / 37897
+Progress: 25980 / 37897
 
-- `2025-04-15T07:25:47Z` — **Noah Okonkwo**: Redact PII from AI prompt logging after incident review
 - `2025-04-15T09:59:52Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim
 - `2025-04-15T10:47:11Z` — **Kai Nakamura**: test: Add AI health and rag unit tests
 - `2025-04-15T11:42:53Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim with better error codes
@@ -44,3 +43,4 @@ Progress: 25979 / 37897
 - `2025-04-16T09:50:03Z` — **Kai Nakamura**: docs: Publish analytics metric catalog
 - `2025-04-16T09:54:09Z` — **Noah Okonkwo**: Add AI tutoring agent for LMS lessons in API gateway
 - `2025-04-16T09:59:12Z` — **Leo Petrov**: Add LangGraph assistant state machine behind feature flag
+- `2025-04-16T10:13:43Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls with better error codes
