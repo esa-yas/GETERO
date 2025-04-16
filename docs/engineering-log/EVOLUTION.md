@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25998 / 37897
+Progress: 25999 / 37897
 
-- `2025-04-15T22:54:07Z` — **Riley Brooks**: Fix k8s probe path mismatch for AI service
 - `2025-04-15T23:56:20Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping (#8960)
 - `2025-04-16T01:00:40Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-04-16T01:08:43Z` — **Priya Nair**: Optimize vector similarity search filters by org with better error codes
@@ -44,3 +43,4 @@ Progress: 25998 / 37897
 - `2025-04-16T15:39:07Z` — **Theo Martin**: Add load test fixtures for KPI endpoints
 - `2025-04-16T15:39:31Z` — **Theo Martin**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-04-16T16:34:28Z` — **Noah Okonkwo**: Fix embedding batch size overflow in API gateway
+- `2025-04-16T17:19:31Z` — **Riley Brooks**: feat: Add Kubernetes deployment manifests
