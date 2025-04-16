@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25992
-- when: 2025-04-16T15:15:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 25993
+- when: 2025-04-16T15:24:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests for multi-tenant path
-- checksum: 56380a579791128a00b57f67ef7e84d190d094ce9ed6096a5c63cfb964152b31
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 4393dd1f1a67d35b2f40963d5a8223a725bb1cec828d8ef3054c67b0c6bfb4ae
