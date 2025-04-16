@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25972
-- when: 2025-04-16T08:55:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25973
+- when: 2025-04-16T08:55:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image (#8972)
-- checksum: ec61ed6b79087725ca4c7db38d51610735898d0699b300e8db0bfb66fec6c4cd
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 762007d94350b7c8e3223fa743c6d4dac13cdac7a68ae89e6894cdc0aa887c22
