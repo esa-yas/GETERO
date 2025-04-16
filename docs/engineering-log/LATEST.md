@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25960
-- when: 2025-04-15T23:56:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 25961
+- when: 2025-04-16T01:00:40Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping (#8960)
-- checksum: 324d7f2a36ebf1beb0f7544634b85daa89843e253412273cc1d24f9b0bc45610
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: 784e71b4924583232a0032d5755df0e3d565ec68e13516bea2b153df83f8176e
