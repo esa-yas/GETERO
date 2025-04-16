@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26000
-- when: 2025-04-16T17:57:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26001
+- when: 2025-04-16T18:27:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels after incident review
-- checksum: ef8348de6e31734e2c6703c69c6d12c508f2560dc5e5bd047a7e84d9f4df23a7
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 16acc3882acc6dfa0a341a150966164042e71c8f9292d36e6c8e11ccdbc88be8
