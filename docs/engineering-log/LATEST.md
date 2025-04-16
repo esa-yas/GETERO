@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25974
-- when: 2025-04-16T09:26:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 25975
+- when: 2025-04-16T09:37:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints
-- checksum: 8239abf3ccf27b5b446b1fb7c92361f2ae95d86cb47d796cf9da17f00da66f06
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 91c9ab034a4612cd6360fd1117565faffefaf200a988a455d3926a2c0180de11
