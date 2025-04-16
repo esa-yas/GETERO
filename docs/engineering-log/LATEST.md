@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25981
-- when: 2025-04-16T10:30:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 25982
+- when: 2025-04-16T10:58:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs
-- checksum: 14b2c8e5a22515a0bcb8462ab45d9546d41d96427419f19a5f16fed4c9b39b41
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: e9635af98ba85e07df5883362107b0c8f559e76b8bda8663875b6b1aa1fdc770

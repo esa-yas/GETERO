@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25981 / 37897
+Progress: 25982 / 37897
 
-- `2025-04-15T10:47:11Z` — **Kai Nakamura**: test: Add AI health and rag unit tests
 - `2025-04-15T11:42:53Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-04-15T11:53:22Z` — **Diego Alvarez**: test: Add AI health and rag unit tests
 - `2025-04-15T12:26:00Z` — **Kai Nakamura**: fix: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 25981 / 37897
 - `2025-04-16T09:59:12Z` — **Leo Petrov**: Add LangGraph assistant state machine behind feature flag
 - `2025-04-16T10:13:43Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2025-04-16T10:30:10Z` — **Noah Okonkwo**: feat: Add vector store abstraction for knowledge docs
+- `2025-04-16T10:58:52Z` — **Riley Brooks**: Optimize vector similarity search filters by org
