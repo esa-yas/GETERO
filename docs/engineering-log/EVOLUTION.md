@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25961 / 37897
+Progress: 25962 / 37897
 
-- `2025-04-14T14:06:40Z` — **Jonah Blake**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-04-14T14:25:59Z` — **Jonah Blake**: docs: Publish analytics metric catalog
 - `2025-04-14T14:31:11Z` — **Grace Osei**: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-04-14T14:34:26Z` — **Marcus Webb**: chore: Bump Next.js to patched security release behind feature flag
@@ -44,3 +43,4 @@ Progress: 25961 / 37897
 - `2025-04-15T22:54:07Z` — **Riley Brooks**: Fix k8s probe path mismatch for AI service
 - `2025-04-15T23:56:20Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping (#8960)
 - `2025-04-16T01:00:40Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies
+- `2025-04-16T01:08:43Z` — **Priya Nair**: Optimize vector similarity search filters by org with better error codes
