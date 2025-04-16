@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26004 / 37897
+Progress: 26005 / 37897
 
-- `2025-04-16T02:17:51Z` — **Noah Okonkwo**: Add distributed tracing hooks
 - `2025-04-16T03:54:41Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-04-16T07:05:20Z` — **Elena Rossi**: Simplify vector metadata schema mapping across packages
 - `2025-04-16T07:32:52Z` — **Riley Brooks**: Align compose healthchecks across services
@@ -44,3 +43,4 @@ Progress: 26004 / 37897
 - `2025-04-16T18:54:54Z` — **Diego Alvarez**: Add AI-generated executive report endpoint across packages
 - `2025-04-16T19:18:47Z` — **Grace Osei**: Add RAG document ingest pipeline behind feature flag
 - `2025-04-16T19:29:46Z` — **Grace Osei**: Document AI microservice threat model in API gateway
+- `2025-04-16T19:50:16Z` — **Leo Petrov**: test: Add workflow runner failure-path tests in API gateway
