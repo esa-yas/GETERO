@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25975
-- when: 2025-04-16T09:37:20Z
+- commit_index: 25976
+- when: 2025-04-16T09:38:20Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 91c9ab034a4612cd6360fd1117565faffefaf200a988a455d3926a2c0180de11
+- kind: test
+- message: test: Add AI health and rag unit tests after incident review
+- checksum: 6f986df3c499273c13c5c2bfe53686a91bf4bee426a3289e62cf8287605548ee
