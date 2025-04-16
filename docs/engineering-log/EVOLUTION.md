@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25970 / 37897
+Progress: 25971 / 37897
 
-- `2025-04-14T18:16:24Z` — **Grace Osei**: Document Kubernetes capacity planning (#8931)
 - `2025-04-14T18:53:26Z` — **Noah Okonkwo**: Fix workflow run stuck in running state in API gateway
 - `2025-04-14T20:45:28Z` — **Amira Hassan**: Fix embedding batch size overflow
 - `2025-04-15T00:29:55Z` — **Marcus Webb**: perf: Tune Postgres work_mem for report queries
@@ -44,3 +43,4 @@ Progress: 25970 / 37897
 - `2025-04-16T07:32:52Z` — **Riley Brooks**: Align compose healthchecks across services
 - `2025-04-16T07:43:53Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback (#8969)
 - `2025-04-16T08:00:16Z` — **Noah Okonkwo**: feat: Add vector store abstraction for knowledge docs across packages
+- `2025-04-16T08:24:02Z` — **Hannah Lind**: chore: Update CI to build AI docker image
