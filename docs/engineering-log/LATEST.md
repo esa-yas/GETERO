@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25963
-- when: 2025-04-16T01:48:40Z
+- commit_index: 25964
+- when: 2025-04-16T01:59:28Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow in API gateway
-- checksum: 90a95f989c3f8644976f565c92b612cd0113bf8ad40240bb73005bfaa8db3da6
+- kind: docs
+- message: Document Kubernetes capacity planning with better error codes
+- checksum: 8a109f8fb6d9e0da9b0599c051be152c6b9f5be7d282a7141aedd630fe7dbed3
