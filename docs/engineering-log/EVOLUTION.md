@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25996 / 37897
+Progress: 25997 / 37897
 
-- `2025-04-15T21:34:12Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
 - `2025-04-15T21:39:48Z` — **Priya Nair**: refactor: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-04-15T22:54:07Z` — **Riley Brooks**: Fix k8s probe path mismatch for AI service
 - `2025-04-15T23:56:20Z` — **Sofia Park**: refactor: Simplify vector metadata schema mapping (#8960)
@@ -44,3 +43,4 @@ Progress: 25996 / 37897
 - `2025-04-16T15:24:45Z` — **Marcus Webb**: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2025-04-16T15:34:36Z` — **Ava Chen**: fix: Fix embedding batch size overflow
 - `2025-04-16T15:39:07Z` — **Theo Martin**: Add load test fixtures for KPI endpoints
+- `2025-04-16T15:39:31Z` — **Theo Martin**: docs: Document AI microservice threat model for multi-tenant path

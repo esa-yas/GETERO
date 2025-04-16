@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25996
-- when: 2025-04-16T15:39:07Z
+- commit_index: 25997
+- when: 2025-04-16T15:39:31Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 3561b596a3b4d20f36da41bddac097388001325861361d43f5cb54c6edb488ac
+- kind: docs
+- message: docs: Document AI microservice threat model for multi-tenant path
+- checksum: 177278516481716ce10bde24cd86cb23c721c8e8b1e802724001bea6dbfa26cf
