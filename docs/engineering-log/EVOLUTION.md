@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26005 / 37897
+Progress: 26006 / 37897
 
-- `2025-04-16T03:54:41Z` — **Amira Hassan**: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-04-16T07:05:20Z` — **Elena Rossi**: Simplify vector metadata schema mapping across packages
 - `2025-04-16T07:32:52Z` — **Riley Brooks**: Align compose healthchecks across services
 - `2025-04-16T07:43:53Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback (#8969)
@@ -44,3 +43,4 @@ Progress: 26005 / 37897
 - `2025-04-16T19:18:47Z` — **Grace Osei**: Add RAG document ingest pipeline behind feature flag
 - `2025-04-16T19:29:46Z` — **Grace Osei**: Document AI microservice threat model in API gateway
 - `2025-04-16T19:50:16Z` — **Leo Petrov**: test: Add workflow runner failure-path tests in API gateway
+- `2025-04-16T23:31:51Z` — **Marcus Webb**: perf: Optimize vector similarity search filters by org after incident review

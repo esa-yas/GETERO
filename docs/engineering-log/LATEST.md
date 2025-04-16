@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26005
-- when: 2025-04-16T19:50:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26006
+- when: 2025-04-16T23:31:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests in API gateway
-- checksum: bb2d17befd29e9a66a63704ad373481f5f863a386faca187b7520d3c18d7b863
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org after incident review
+- checksum: f614d8bee9f7f6d015487d4c6c573258b0bf4920a5d5c7c9af299c8d1e3748ec
