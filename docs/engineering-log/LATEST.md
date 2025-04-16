@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25966
-- when: 2025-04-16T03:54:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 25967
+- when: 2025-04-16T07:05:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: a6115aa5e516c6548350b6a1d62164d61fbee6bb6b766ca1f7e92e43a424c39d
+- kind: refactor
+- message: Simplify vector metadata schema mapping across packages
+- checksum: 896894ef7ad9533ed790b94b728815ed23bfeae2e0dc56445764da57325b950b
