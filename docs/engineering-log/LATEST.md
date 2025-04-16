@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 25993
-- when: 2025-04-16T15:24:18Z
+- commit_index: 25994
+- when: 2025-04-16T15:24:45Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 4393dd1f1a67d35b2f40963d5a8223a725bb1cec828d8ef3054c67b0c6bfb4ae
+- message: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: 2a3d8dc930115e1bb4efaf4d5b80dea4aee8dd92f79a9ee1deb6c1568c04022b

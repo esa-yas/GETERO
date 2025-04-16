@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 25993 / 37897
+Progress: 25994 / 37897
 
-- `2025-04-15T19:28:23Z` — **Amira Hassan**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-04-15T19:56:23Z` — **Sofia Park**: Publish analytics metric catalog
 - `2025-04-15T21:31:52Z` — **Diego Alvarez**: Fix embedding batch size overflow with better error codes
 - `2025-04-15T21:34:12Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
@@ -44,3 +43,4 @@ Progress: 25993 / 37897
 - `2025-04-16T15:00:44Z` — **Priya Nair**: Add AI health and rag unit tests after incident review
 - `2025-04-16T15:15:30Z` — **Kai Nakamura**: Add workflow runner failure-path tests for multi-tenant path
 - `2025-04-16T15:24:18Z` — **Marcus Webb**: fix: Fix Redis cache stampede on KPI endpoints
+- `2025-04-16T15:24:45Z` — **Marcus Webb**: Fix k8s probe path mismatch for AI service for multi-tenant path
