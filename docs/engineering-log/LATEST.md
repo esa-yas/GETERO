@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26012
-- when: 2025-04-17T05:13:16Z
+- commit_index: 26013
+- when: 2025-04-17T07:25:55Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs across packages
-- checksum: da2592f2df11d82e2af00568fecd316dc6ed08a490ea4e2461b1652ed1262080
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: f8bbd7eeff6eeb8480ab03d28d78496023f9749b28be0569176849da795f2f8d
