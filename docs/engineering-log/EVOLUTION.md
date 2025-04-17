@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26033 / 37897
+Progress: 26034 / 37897
 
-- `2025-04-16T15:24:45Z` — **Marcus Webb**: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2025-04-16T15:34:36Z` — **Ava Chen**: fix: Fix embedding batch size overflow
 - `2025-04-16T15:39:07Z` — **Theo Martin**: Add load test fixtures for KPI endpoints
 - `2025-04-16T15:39:31Z` — **Theo Martin**: docs: Document AI microservice threat model for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26033 / 37897
 - `2025-04-17T17:39:21Z` — **Sofia Park**: Isolate vector namespaces per organization with better error codes
 - `2025-04-17T18:11:33Z` — **Marcus Webb**: security: Redact PII from AI prompt logging
 - `2025-04-17T18:31:36Z` — **Jonah Blake**: Add AI tutoring agent for LMS lessons
+- `2025-04-17T18:39:44Z` — **Diego Alvarez**: Fix embedding batch size overflow with better error codes

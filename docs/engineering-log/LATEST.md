@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26033
-- when: 2025-04-17T18:31:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26034
+- when: 2025-04-17T18:39:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons
-- checksum: f58804c9eeece4c9d9a41e286f4185dc9b18157c52c44f570c4cbbc76ab34907
+- kind: fix
+- message: Fix embedding batch size overflow with better error codes
+- checksum: 0acb64d8f8a74df359f7fe67391f34f91a81cf9e6dcb776744305ffbf3f32bcd
