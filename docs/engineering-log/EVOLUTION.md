@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26029 / 37897
+Progress: 26030 / 37897
 
-- `2025-04-16T14:52:58Z` — **Diego Alvarez**: Add Redis cache layer for analytics snapshots (#8990)
 - `2025-04-16T15:00:44Z` — **Priya Nair**: Add AI health and rag unit tests after incident review
 - `2025-04-16T15:15:30Z` — **Kai Nakamura**: Add workflow runner failure-path tests for multi-tenant path
 - `2025-04-16T15:24:18Z` — **Marcus Webb**: fix: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 26029 / 37897
 - `2025-04-17T15:10:08Z` — **Sofia Park**: docs: Document Kubernetes capacity planning with better error codes
 - `2025-04-17T15:34:27Z` — **Riley Brooks**: perf: Tune Postgres work_mem for report queries after incident review
 - `2025-04-17T16:55:36Z` — **Marcus Webb**: refactor: Extract AI client gateway from API modules after incident review
+- `2025-04-17T17:26:18Z` — **Marcus Webb**: docs: Add runbook for RAG reindex operations
