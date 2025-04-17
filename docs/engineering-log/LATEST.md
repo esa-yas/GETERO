@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26007
-- when: 2025-04-17T01:42:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26008
+- when: 2025-04-17T02:27:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline (#9007)
-- checksum: 4b39af757db195edc82ea3ae8cbfc3121c4441e696e326a1f3f61eb87cf8918a
+- kind: test
+- message: test: Add analytics aggregation integration tests
+- checksum: ce8ab10e58e1bedc0a421cd0d3e9e23c737e53fd33c2078ddb44fe4c545b2a4b
