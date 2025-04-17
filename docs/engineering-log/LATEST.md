@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26022
-- when: 2025-04-17T11:29:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26023
+- when: 2025-04-17T12:15:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: fd9a0c1d247a359029e1ef84f5d800032814335bf242ca7ab480ded1e551a674
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: bb32f24823a2a30be215e3a239feab08fa37d23cfdab5d292a905ccf42e6dd92
