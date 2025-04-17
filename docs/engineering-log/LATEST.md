@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26027
-- when: 2025-04-17T15:10:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26028
+- when: 2025-04-17T15:34:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning with better error codes
-- checksum: 34abb49bec36839c66a64099b52e8a95b3e4a7d573ca1f89cb4b0de5f90023d0
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries after incident review
+- checksum: 4199872b13d8b82b8f7d5abf5cbf31ec11296cedab3de704b191a63f86423a3c
