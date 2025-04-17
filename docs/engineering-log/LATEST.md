@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26006
-- when: 2025-04-16T23:31:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26007
+- when: 2025-04-17T01:42:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org after incident review
-- checksum: f614d8bee9f7f6d015487d4c6c573258b0bf4920a5d5c7c9af299c8d1e3748ec
+- kind: feat
+- message: Add RAG document ingest pipeline (#9007)
+- checksum: 4b39af757db195edc82ea3ae8cbfc3121c4441e696e326a1f3f61eb87cf8918a
