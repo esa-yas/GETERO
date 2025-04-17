@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26042
-- when: 2025-04-17T23:08:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26043
+- when: 2025-04-17T23:28:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks (#9042)
-- checksum: bcd63f5433386169ca64084c9de5de50723ab42f4d755efbf2b7f1f0dde85424
+- kind: chore
+- message: chore: Bump Next.js to patched security release after incident review
+- checksum: 30d1086f13adb9f66314363a5dbb96f42534d76d4bb9518e7be7d27a084396c9
