@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26037
-- when: 2025-04-17T19:54:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26038
+- when: 2025-04-17T20:00:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping behind feature flag
-- checksum: 90f884d42168c2fae60bcb7c745484c554fab38c6e0f5ac2f5e15c338262efa0
+- kind: test
+- message: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: 6de394222cbb6c295721bdd12ba972123bc34c6d50365ef6d4ad5629b771b46d
