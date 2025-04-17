@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26019
-- when: 2025-04-17T10:51:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26020
+- when: 2025-04-17T11:02:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: 31ac8a1096d5f290ee80c697e0f23ca21f8587729ac4570d2332758db9ebf633
+- kind: test
+- message: test: Add AI health and rag unit tests across packages
+- checksum: d00315cd925d74c0b246f7856ebd049542a0dda03b23617f00054dfb6eb7a582
