@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26036 / 37897
+Progress: 26037 / 37897
 
-- `2025-04-16T15:39:31Z` — **Theo Martin**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-04-16T16:34:28Z` — **Noah Okonkwo**: Fix embedding batch size overflow in API gateway
 - `2025-04-16T17:19:31Z` — **Riley Brooks**: feat: Add Kubernetes deployment manifests
 - `2025-04-16T17:57:40Z` — **Grace Osei**: Add learning analytics completion funnels after incident review
@@ -44,3 +43,4 @@ Progress: 26036 / 37897
 - `2025-04-17T18:39:44Z` — **Diego Alvarez**: Fix embedding batch size overflow with better error codes
 - `2025-04-17T19:19:36Z` — **Priya Nair**: Add AI health and rag unit tests
 - `2025-04-17T19:34:17Z` — **Diego Alvarez**: Fix k8s probe path mismatch for AI service for multi-tenant path
+- `2025-04-17T19:54:56Z` — **Amira Hassan**: refactor: Simplify vector metadata schema mapping behind feature flag

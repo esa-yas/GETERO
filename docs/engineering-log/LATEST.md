@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26036
-- when: 2025-04-17T19:34:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26037
+- when: 2025-04-17T19:54:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service for multi-tenant path
-- checksum: 5be88ea21435f327c968857a7f5f418e8f6383744b0f76b63bd83f91eaf1162f
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping behind feature flag
+- checksum: 90f884d42168c2fae60bcb7c745484c554fab38c6e0f5ac2f5e15c338262efa0
