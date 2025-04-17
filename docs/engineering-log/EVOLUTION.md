@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26020 / 37897
+Progress: 26021 / 37897
 
-- `2025-04-16T10:30:10Z` — **Noah Okonkwo**: feat: Add vector store abstraction for knowledge docs
 - `2025-04-16T10:58:52Z` — **Riley Brooks**: Optimize vector similarity search filters by org
 - `2025-04-16T11:18:34Z` — **Priya Nair**: Update ADR for vector database choice for multi-tenant path
 - `2025-04-16T12:18:45Z` — **Priya Nair**: Refactor authentication service architecture after incident review
@@ -44,3 +43,4 @@ Progress: 26020 / 37897
 - `2025-04-17T09:48:22Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service
 - `2025-04-17T10:51:31Z` — **Leo Petrov**: Align compose healthchecks across services
 - `2025-04-17T11:02:38Z` — **Jonah Blake**: test: Add AI health and rag unit tests across packages
+- `2025-04-17T11:13:20Z` — **Jonah Blake**: chore: Update CI to build AI docker image

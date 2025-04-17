@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26020
-- when: 2025-04-17T11:02:38Z
+- commit_index: 26021
+- when: 2025-04-17T11:13:20Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests across packages
-- checksum: d00315cd925d74c0b246f7856ebd049542a0dda03b23617f00054dfb6eb7a582
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: ce00406964dee8d0b0591b33a311e8d218bc619f3cc2ba939cd41c47d2ea911d
