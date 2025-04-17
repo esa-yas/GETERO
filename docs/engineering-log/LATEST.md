@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26030
-- when: 2025-04-17T17:26:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26031
+- when: 2025-04-17T17:39:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 4456ac709f87148404592c8f4e8be72001c7b9845ec0c816fa991048ceefe15f
+- kind: security
+- message: Isolate vector namespaces per organization with better error codes
+- checksum: 6efcfef30fc4599fae028f8570a4e3ab1bb39ac875b4aa223db9db4313bae401
