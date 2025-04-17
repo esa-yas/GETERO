@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26032
-- when: 2025-04-17T18:11:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26033
+- when: 2025-04-17T18:31:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging
-- checksum: 23d1bf5a315f63e6ae51b8a4a99da332d4e1415525cb0471c7a738563644ecd6
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons
+- checksum: f58804c9eeece4c9d9a41e286f4185dc9b18157c52c44f570c4cbbc76ab34907
