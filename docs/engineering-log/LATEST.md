@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26011
-- when: 2025-04-17T04:40:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26012
+- when: 2025-04-17T05:13:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service in API gateway
-- checksum: 6168f698d05ce7f3693a96a6303fb3ce0e32364c4ecf08c35fda80a74ea037f7
+- kind: feat
+- message: Add read-replica routing guidance in docs across packages
+- checksum: da2592f2df11d82e2af00568fecd316dc6ed08a490ea4e2461b1652ed1262080

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26011 / 37897
+Progress: 26012 / 37897
 
-- `2025-04-16T08:55:35Z` — **Sofia Park**: chore: Update CI to build AI docker image (#8972)
 - `2025-04-16T08:55:45Z` — **Elena Rossi**: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-04-16T09:26:34Z` — **Leo Petrov**: Add project analytics burndown endpoints
 - `2025-04-16T09:37:20Z` — **Jonah Blake**: Bump Next.js to patched security release
@@ -44,3 +43,4 @@ Progress: 26011 / 37897
 - `2025-04-17T02:38:09Z` — **Grace Osei**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2025-04-17T02:59:43Z` — **Sofia Park**: feat: Add LangGraph assistant state machine
 - `2025-04-17T04:40:48Z` — **Amira Hassan**: fix: Fix k8s probe path mismatch for AI service in API gateway
+- `2025-04-17T05:13:16Z` — **Elena Rossi**: Add read-replica routing guidance in docs across packages
