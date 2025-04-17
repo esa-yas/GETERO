@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26021
-- when: 2025-04-17T11:13:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26022
+- when: 2025-04-17T11:29:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: ce00406964dee8d0b0591b33a311e8d218bc619f3cc2ba939cd41c47d2ea911d
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: fd9a0c1d247a359029e1ef84f5d800032814335bf242ca7ab480ded1e551a674
