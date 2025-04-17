@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26018 / 37897
+Progress: 26019 / 37897
 
-- `2025-04-16T09:59:12Z` — **Leo Petrov**: Add LangGraph assistant state machine behind feature flag
 - `2025-04-16T10:13:43Z` — **Jonah Blake**: security: Add allowlist for outbound AI tool calls with better error codes
 - `2025-04-16T10:30:10Z` — **Noah Okonkwo**: feat: Add vector store abstraction for knowledge docs
 - `2025-04-16T10:58:52Z` — **Riley Brooks**: Optimize vector similarity search filters by org
@@ -44,3 +43,4 @@ Progress: 26018 / 37897
 - `2025-04-17T08:11:09Z` — **Grace Osei**: Update CI to build AI docker image
 - `2025-04-17T09:18:16Z` — **Grace Osei**: docs: Publish analytics metric catalog
 - `2025-04-17T09:48:22Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service
+- `2025-04-17T10:51:31Z` — **Leo Petrov**: Align compose healthchecks across services
