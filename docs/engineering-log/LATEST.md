@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26059
-- when: 2025-04-18T11:14:34Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26060
+- when: 2025-04-18T11:49:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: e9dd4e2e8c8a99ebf2c3f2608edd2b539a6c99508e413b61d8d5d96cfe4616d3
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service in API gateway
+- checksum: f28079b52de616c00dae60d22220cc5d0eaff7461b98d0d65ca5c11722b02c13
