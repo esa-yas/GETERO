@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26073
-- when: 2025-04-18T18:13:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26074
+- when: 2025-04-18T20:06:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release in API gateway
-- checksum: 4aecfb215bbdfa8b75a90cc7506c5c4ffbacae3a72bf94480ecf942b06a186c4
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: 8fba8a764d63b7abbaa5c1bfe76840c866ff676fde62985e52cdd25d95178f1f
