@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26055
-- when: 2025-04-18T09:51:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26056
+- when: 2025-04-18T10:06:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback (#9055)
-- checksum: 27d60505d5125526d55a7dedbbbbad11b5039c7d2449d828ae711ecbd30e3844
+- kind: refactor
+- message: Extract AI client gateway from API modules behind feature flag
+- checksum: d94c44f329c921c5749d8612d4340c2d8e736b452f54c244a4a7eec8853879fe
