@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26058
-- when: 2025-04-18T11:14:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26059
+- when: 2025-04-18T11:14:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: security
-- message: security: Redact PII from AI prompt logging across packages
-- checksum: 9417c69a84c722967d8f7d3fe2176ff705d0f7187fed43b9a812bb550135c069
+- message: Harden service-to-service mTLS documentation
+- checksum: e9dd4e2e8c8a99ebf2c3f2608edd2b539a6c99508e413b61d8d5d96cfe4616d3
