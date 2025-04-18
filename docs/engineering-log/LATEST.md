@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26057
-- when: 2025-04-18T11:05:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26058
+- when: 2025-04-18T11:14:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold with better error codes
-- checksum: 7ae2add2eee7593b6409d712d059c91b5cbd335e8798578bca30b0ed0d706cd6
+- kind: security
+- message: security: Redact PII from AI prompt logging across packages
+- checksum: 9417c69a84c722967d8f7d3fe2176ff705d0f7187fed43b9a812bb550135c069
