@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26061
-- when: 2025-04-18T12:13:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26062
+- when: 2025-04-18T13:37:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack (#9061)
-- checksum: f3a6919fcd59b7e5a212c2720e49f23f0c316c3db3c3899f1c1b53c09e326b48
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 97704837fdaff608dcbe800daca5d77d41c93b7d60a552ab549c0dcfc3c4c3bd
