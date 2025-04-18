@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26076
-- when: 2025-04-18T21:54:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26077
+- when: 2025-04-18T23:40:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 258217db4e0ff587924b0e485eeab40e688260bb349ac8eabbdb89ba659a9e0e
+- kind: test
+- message: test: Add workflow runner failure-path tests across packages
+- checksum: 6aa766c02c6b4f599381b037788faf94240f471390c6ab39984e3a330401bb3e
