@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26064
-- when: 2025-04-18T14:29:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26065
+- when: 2025-04-18T14:46:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 608518acd4c177ba08a662321aba38784a955fdca926d1cdc6e382beb8d45c6b
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: d8c995706418d3b8f0196d0bdd7cb5083601cb1642ded5e90a271985c128b840
