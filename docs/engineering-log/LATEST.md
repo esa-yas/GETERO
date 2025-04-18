@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26044
-- when: 2025-04-18T00:13:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26045
+- when: 2025-04-18T00:45:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs after incident review
-- checksum: 9681148c9d72441efee9f8c331d83082bfe8b778733e3343f52631c7743528af
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes across packages
+- checksum: 4e022ea262f7cf83f3062a1bb66a0683c8a6fccd722d484e650ebc3cd55de3b4
