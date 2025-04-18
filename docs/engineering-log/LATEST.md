@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26072
-- when: 2025-04-18T18:03:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26073
+- when: 2025-04-18T18:13:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture after incident review
-- checksum: f9a739c1b577c8c81a4f3250a8cfa127cd4c22531a530410d64423dbae3d2886
+- kind: chore
+- message: Bump Next.js to patched security release in API gateway
+- checksum: 4aecfb215bbdfa8b75a90cc7506c5c4ffbacae3a72bf94480ecf942b06a186c4
