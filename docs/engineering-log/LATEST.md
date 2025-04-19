@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26082
-- when: 2025-04-19T17:40:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26083
+- when: 2025-04-19T18:55:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 8eac0ab07cdc979e2a61d435c82c6f7cbc31d407aa982ad337f508cdd0db3a89
+- message: fix: Fix AI JWT forwarding tenant claim (#9083)
+- checksum: 23925ba9a4dd70895d942afff56bc34dbefc792957646af361a03018e83da8df
