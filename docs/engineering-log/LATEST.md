@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26085
-- when: 2025-04-19T20:59:16Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26086
+- when: 2025-04-19T23:12:30Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: feat
-- message: Add employee analytics retention metrics after incident review
-- checksum: fd7d1152c69c2817ff22e57b1c6557467efdfe0fae284d7dd6c86f388d40483d
+- message: feat: Add chroma vector service to compose stack
+- checksum: 035bae652f266092f4ccbef90b1737fe7b2f206b7c8c8fce3697bf205b66b1f0
