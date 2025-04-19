@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26081
-- when: 2025-04-19T14:00:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26082
+- when: 2025-04-19T17:40:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs after incident review
-- checksum: 4bbff5d5fdb2ec8b421a49e505643ee9cc90a71a502b7d477303c972abc4dd54
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 8eac0ab07cdc979e2a61d435c82c6f7cbc31d407aa982ad337f508cdd0db3a89
