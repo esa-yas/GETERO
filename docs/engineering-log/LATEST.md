@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26083
-- when: 2025-04-19T18:55:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26084
+- when: 2025-04-19T19:33:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim (#9083)
-- checksum: 23925ba9a4dd70895d942afff56bc34dbefc792957646af361a03018e83da8df
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: 2ac4c6c6b1fa70add8bad9720b1f625f0fce9ddfc44e64c9e7437a9eca60adff
