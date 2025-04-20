@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26093
-- when: 2025-04-20T12:19:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26094
+- when: 2025-04-20T12:24:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add learning analytics completion funnels across packages
-- checksum: 4b9e63dc02d2452c1bb1b7f694110ded9e612abffe23da309f94dc283e3672e7
+- message: feat: Add meeting summary generation workflow
+- checksum: 9237a6854c5faa8fb25edb62d8b2366939c40a84ea3ccf61a68923b838e8a68a
