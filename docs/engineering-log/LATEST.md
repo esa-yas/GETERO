@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26092
-- when: 2025-04-20T11:27:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26093
+- when: 2025-04-20T12:19:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture (#9092)
-- checksum: 92732b72cf75019e1bfa7607ba1eb974a1a51ba35ffcadb4c64d7ea1a7c3c991
+- kind: feat
+- message: feat: Add learning analytics completion funnels across packages
+- checksum: 4b9e63dc02d2452c1bb1b7f694110ded9e612abffe23da309f94dc283e3672e7
