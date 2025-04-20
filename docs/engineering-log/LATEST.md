@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26095
-- when: 2025-04-20T13:23:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26096
+- when: 2025-04-20T16:06:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: Add meeting summary generation workflow behind feature flag
-- checksum: 91addefe96f4aa2f8eb20b8b43397782db02aed344cfa4ce4582954ecb7254fc
+- message: Add Prometheus metrics exposition
+- checksum: 055102f9925b03d332ce722ab1e6f5e8ec63ffa2d576207c1af6fa6479f70519
