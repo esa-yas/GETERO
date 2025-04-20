@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26097 / 37897
+Progress: 26098 / 37897
 
-- `2025-04-18T11:14:14Z` — **Hannah Lind**: security: Redact PII from AI prompt logging across packages
 - `2025-04-18T11:14:34Z` — **Noah Okonkwo**: Harden service-to-service mTLS documentation
 - `2025-04-18T11:49:52Z` — **Ava Chen**: Fix k8s probe path mismatch for AI service in API gateway
 - `2025-04-18T12:13:46Z` — **Riley Brooks**: Add chroma vector service to compose stack (#9061)
@@ -44,3 +43,4 @@ Progress: 26097 / 37897
 - `2025-04-20T13:23:23Z` — **Elena Rossi**: Add meeting summary generation workflow behind feature flag
 - `2025-04-20T16:06:53Z` — **Noah Okonkwo**: Add Prometheus metrics exposition
 - `2025-04-20T16:09:05Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies (#9097)
+- `2025-04-20T20:21:46Z` — **Jonah Blake**: fix: Fix Grafana dashboard JSON invalid panel (#9098)
