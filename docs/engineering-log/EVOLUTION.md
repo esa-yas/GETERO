@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26096 / 37897
+Progress: 26097 / 37897
 
-- `2025-04-18T11:05:45Z` — **Leo Petrov**: Introduce AI microservice FastAPI scaffold with better error codes
 - `2025-04-18T11:14:14Z` — **Hannah Lind**: security: Redact PII from AI prompt logging across packages
 - `2025-04-18T11:14:34Z` — **Noah Okonkwo**: Harden service-to-service mTLS documentation
 - `2025-04-18T11:49:52Z` — **Ava Chen**: Fix k8s probe path mismatch for AI service in API gateway
@@ -44,3 +43,4 @@ Progress: 26096 / 37897
 - `2025-04-20T12:24:43Z` — **Jonah Blake**: feat: Add meeting summary generation workflow
 - `2025-04-20T13:23:23Z` — **Elena Rossi**: Add meeting summary generation workflow behind feature flag
 - `2025-04-20T16:06:53Z` — **Noah Okonkwo**: Add Prometheus metrics exposition
+- `2025-04-20T16:09:05Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies (#9097)
