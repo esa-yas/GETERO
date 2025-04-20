@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26089
-- when: 2025-04-20T10:00:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26090
+- when: 2025-04-20T11:19:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests behind feature flag
-- checksum: 7de55dec475a1428d20cf6da79f03b92a702dbf429738f020f9f022b7c90555b
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations for multi-tenant path
+- checksum: cfb61cc55903a1f88d0c57a7dc9d84b1ad2cf25af97af17933ae38fb4440e818
