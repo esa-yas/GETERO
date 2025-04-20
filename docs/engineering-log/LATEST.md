@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26091
-- when: 2025-04-20T11:22:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26092
+- when: 2025-04-20T11:27:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: e98bd45ec87896b223596d70e37b2c9cd52c5286d7c73c7ad320bd2cd0ba68f8
+- kind: refactor
+- message: refactor: Refactor authentication service architecture (#9092)
+- checksum: 92732b72cf75019e1bfa7607ba1eb974a1a51ba35ffcadb4c64d7ea1a7c3c991
