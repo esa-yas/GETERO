@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26118
-- when: 2025-04-21T11:05:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26119
+- when: 2025-04-21T11:22:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model
-- checksum: f626cc810a6d857497094f081b5fc30422f37b28af439700fce097cb30a68af5
+- kind: refactor
+- message: Modularize LangChain tool registrations with better error codes
+- checksum: e870bac6eb1e42de1fb3e6b0c9e0b26eab40909819bf289f135946c90f5ac5ce
