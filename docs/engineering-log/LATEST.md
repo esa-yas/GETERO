@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26103
-- when: 2025-04-21T05:54:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26104
+- when: 2025-04-21T05:57:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: 3a27293e14856190209d90693b1429ba3794395ae6aa436a0f3ea97b687293d8
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: 1ee81b1ff34f37653479a1bb56933e6f201c034739bae4836ef5bc139da17e36
