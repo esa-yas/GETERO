@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26130
-- when: 2025-04-21T19:18:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26131
+- when: 2025-04-21T19:30:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 0198ed49864482d22cb84a77f5c96116785edb37d8fa2fa5584e62c0b1ed3194
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: a029e414065574f87bae7067acdc2aa80097958023b7127509aaf39daeb5ff37
