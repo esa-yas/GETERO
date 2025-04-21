@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26101
-- when: 2025-04-21T03:24:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26102
+- when: 2025-04-21T05:34:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow behind feature flag
-- checksum: a9fbb309523d4d7f3b5b0ddcdb30b27bf7cc2e242cb0323c3225253cf41ef4c9
+- message: fix: Fix embedding batch size overflow in API gateway
+- checksum: c33cf92bfa4ca05820e0bbf5eca46a1cf0a6adb28fcfbce0ead1ee95cc401828
