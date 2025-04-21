@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26124
-- when: 2025-04-21T17:41:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26125
+- when: 2025-04-21T17:56:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls after incident review
-- checksum: edc4bf501bd13dcfec339a3bef0cb548d19f265df43cfd81482366ff1c52f8ea
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 9c1f885ada08dea3d5e3a24f7dd3743bd86cf8133981a75d29f93430fd99d1c2
