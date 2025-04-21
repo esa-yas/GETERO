@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26128
-- when: 2025-04-21T18:18:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26129
+- when: 2025-04-21T18:49:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: f5901ff37267f943c7368e1d8a192123fb8cb401049dd80ba3db87e235670382
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: d6829aa60dcf63ae425fe5fc1fc4d91f0a48340b58448723a0d07178345d0590
