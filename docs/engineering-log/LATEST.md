@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26102
-- when: 2025-04-21T05:34:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26103
+- when: 2025-04-21T05:54:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow in API gateway
-- checksum: c33cf92bfa4ca05820e0bbf5eca46a1cf0a6adb28fcfbce0ead1ee95cc401828
+- message: Fix embedding batch size overflow in API gateway
+- checksum: 3a27293e14856190209d90693b1429ba3794395ae6aa436a0f3ea97b687293d8
