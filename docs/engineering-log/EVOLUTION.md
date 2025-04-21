@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26122 / 37897
+Progress: 26123 / 37897
 
-- `2025-04-19T18:55:19Z` — **Elena Rossi**: fix: Fix AI JWT forwarding tenant claim (#9083)
 - `2025-04-19T19:33:32Z` — **Priya Nair**: refactor: Split analytics compute from presentation APIs
 - `2025-04-19T20:59:16Z` — **Leo Petrov**: Add employee analytics retention metrics after incident review
 - `2025-04-19T23:12:30Z` — **Ava Chen**: feat: Add chroma vector service to compose stack
@@ -44,3 +43,4 @@ Progress: 26122 / 37897
 - `2025-04-21T11:55:47Z` — **Hannah Lind**: fix: Fix analytics timezone bucket edges after incident review
 - `2025-04-21T12:24:17Z` — **Hannah Lind**: perf: Reduce AI cold-start with model warm pool notes
 - `2025-04-21T13:39:51Z` — **Grace Osei**: Modularize LangChain tool registrations
+- `2025-04-21T16:08:32Z` — **Elena Rossi**: refactor: Extract AI client gateway from API modules with better error codes

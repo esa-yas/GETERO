@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26122
-- when: 2025-04-21T13:39:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26123
+- when: 2025-04-21T16:08:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: refactor
-- message: Modularize LangChain tool registrations
-- checksum: c329b99985775349516ac11345a54056b9dc1fd4cc4efbb2c428a773ad563a0e
+- message: refactor: Extract AI client gateway from API modules with better error codes
+- checksum: fa9435ff22f395bf6f95f06d7d6a17c6e7d316a531aa7cf0857843dd0f703cb2
