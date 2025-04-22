@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26141
-- when: 2025-04-22T10:48:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26142
+- when: 2025-04-22T11:00:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests across packages
-- checksum: c6f0cf0754ac303fb225916dd6134e5911f15a33c1a1e3e53ca464fa8654aa15
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: 50d0a322956ffbdceec6c7d506f44f2b58649219846f22eb6bb8ddf0b8e8ee53
