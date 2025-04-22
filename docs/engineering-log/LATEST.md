@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26145
-- when: 2025-04-22T11:52:38Z
+- commit_index: 26146
+- when: 2025-04-22T11:54:56Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: 74a9ea80a1726d959e2b595bf0ca42df445eefa8d4c034aefaf5c769f7ae2dc5
+- kind: feat
+- message: feat: Add custom saved report builder in API gateway
+- checksum: 0d1b8ff19e364462e7492f51bdfb3334b93ffd3c75746aefac3fc361a78d5e18
