@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26146
-- when: 2025-04-22T11:54:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26147
+- when: 2025-04-22T12:34:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder in API gateway
-- checksum: 0d1b8ff19e364462e7492f51bdfb3334b93ffd3c75746aefac3fc361a78d5e18
+- kind: security
+- message: Enforce SSO session policy scaffolding
+- checksum: 7d11c635fae63f9e14fd0a72bff9593d96b1f35f630764ab74e100d474b2e438
