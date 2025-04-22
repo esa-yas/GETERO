@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26132
-- when: 2025-04-21T20:09:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26133
+- when: 2025-04-22T00:13:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints (#9132)
-- checksum: bb9f84f9dc245819f10940859d97ccfdf717cd2f78c3b01e1e8c27d976f5e468
+- kind: security
+- message: Isolate vector namespaces per organization after incident review
+- checksum: 49e9c78541beeaa577d8f8ce448d3f14e07e3301a7d31b4ab82e1904f5d0c274
