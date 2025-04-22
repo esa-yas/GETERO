@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26151
-- when: 2025-04-22T15:03:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26152
+- when: 2025-04-22T17:15:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state after incident review
-- checksum: d5a52298d1e8a6ed83427aa43fc959a1174bb6d1a594b9e813007d6f27bb7f65
+- kind: feat
+- message: Add company knowledge assistant chat API after incident review
+- checksum: ce1a46b9ef11d677c047ff4933c7a713432e04596609ee6f7e98c8d953b8097f
