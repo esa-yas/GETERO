@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26149
-- when: 2025-04-22T13:24:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26150
+- when: 2025-04-22T13:27:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold
-- checksum: 457e3dd4502c9cb84d4df79ec99859ed0c4cac0ccd1b248282b2a2bc129045d0
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping across packages
+- checksum: 6ca959096189190b8e29f1788809782646436185b5829ab70ec3d4a0428fd3bc
