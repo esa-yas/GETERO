@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26143
-- when: 2025-04-22T11:09:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26144
+- when: 2025-04-22T11:33:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack
-- checksum: 12265034b25212c662bbbec82be77847697528787d936e2ab1de0254f7d681a9
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: ece9f1fd267913016d535e1be055c93d203537a5352e062ebe717b27e67f2ec5
