@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26134
-- when: 2025-04-22T01:09:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26135
+- when: 2025-04-22T05:54:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: fe51f09fd0adb255b2a8e91b6e73286a38c018e828709731387535a00521decd
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: 8463aacf5f70f7df5a9596223c5a46b69a54268c86efe288b238023cb165f867
