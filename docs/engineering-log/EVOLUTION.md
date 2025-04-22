@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26138 / 37897
+Progress: 26139 / 37897
 
-- `2025-04-21T01:12:06Z` — **Sofia Park**: security: Enforce SSO session policy scaffolding
 - `2025-04-21T03:12:44Z` — **Marcus Webb**: Add chroma vector service to compose stack across packages
 - `2025-04-21T03:24:12Z` — **Grace Osei**: fix: Fix embedding batch size overflow behind feature flag
 - `2025-04-21T05:34:01Z` — **Kai Nakamura**: fix: Fix embedding batch size overflow in API gateway
@@ -44,3 +43,4 @@ Progress: 26138 / 37897
 - `2025-04-22T06:22:26Z` — **Diego Alvarez**: Add analytics aggregation integration tests for multi-tenant path
 - `2025-04-22T09:00:18Z` — **Marcus Webb**: security: Harden service-to-service mTLS documentation (#9137)
 - `2025-04-22T09:04:36Z` — **Marcus Webb**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
+- `2025-04-22T09:43:08Z` — **Jonah Blake**: refactor: Simplify vector metadata schema mapping (#9139)
