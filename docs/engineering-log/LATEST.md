@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26159
-- when: 2025-04-22T19:26:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26160
+- when: 2025-04-22T19:37:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image (#9159)
-- checksum: 7376c057140a4850438373b40b8e7f2fcd7276677d15d0458f3f43526eda8118
+- kind: feat
+- message: feat: Add RAG document ingest pipeline
+- checksum: cc9f5dcab6c0d2a31abd1f0d42815228af3e7f8f8cfcb3ff0e2d9adbd6b0578c
