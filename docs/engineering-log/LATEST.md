@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26161
-- when: 2025-04-22T19:49:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26162
+- when: 2025-04-22T22:27:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: d2d2589d058ee53aa43c973f9a6743c1e566400937b64319e49652f58e9fad22
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 472a07dd5af246dc69ce90845df14e549aa87606628a3586115eecd32e680b66
