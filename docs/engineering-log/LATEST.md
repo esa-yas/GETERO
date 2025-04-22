@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26150
-- when: 2025-04-22T13:27:08Z
+- commit_index: 26151
+- when: 2025-04-22T15:03:24Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 6ca959096189190b8e29f1788809782646436185b5829ab70ec3d4a0428fd3bc
+- kind: fix
+- message: fix: Fix workflow run stuck in running state after incident review
+- checksum: d5a52298d1e8a6ed83427aa43fc959a1174bb6d1a594b9e813007d6f27bb7f65
