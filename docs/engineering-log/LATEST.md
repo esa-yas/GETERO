@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26189
-- when: 2025-04-23T18:34:10Z
+- commit_index: 26190
+- when: 2025-04-23T18:36:53Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add LangGraph assistant state machine in API gateway
-- checksum: caa0cfdb710549e05d938f44e2c3b69699c6c19e3bf4d1472dd70856d379b222
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service after incident review
+- checksum: f3e743fc9f008c169967239129ff501c7182eb59a00303bc759d943ebfa444bb
