@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26173
-- when: 2025-04-23T10:38:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26174
+- when: 2025-04-23T11:15:01Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes for multi-tenant path
-- checksum: 0127295c6435526abecb2610ec8a59d5528dbf3f698cbcb4ab4edfb74cb124d8
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: 6a124ec72eb23b397e64f977dd01ee9687ff9a4922b9d71883e699be414989f0
