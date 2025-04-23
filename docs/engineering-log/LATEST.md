@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26181
-- when: 2025-04-23T14:24:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26182
+- when: 2025-04-23T15:41:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes across packages
-- checksum: c288ee3375fe1100e262d03a9e3475f4acc7cc05809e3d93375e5bac3f775747
+- kind: docs
+- message: Update ADR for vector database choice with better error codes
+- checksum: 0a089eb1134d0eae146e141e3082513e39a39103cad6f3780cd4758e6cebe6b6
