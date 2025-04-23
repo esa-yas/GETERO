@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26167
-- when: 2025-04-23T07:59:54Z
+- commit_index: 26168
+- when: 2025-04-23T08:34:25Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: c0066cea98ff7f1edd7a597bb821abdaf0959f9d561c4b32294dd5f9008d286d
+- message: feat: Add learning analytics completion funnels in API gateway
+- checksum: 1585218c0c365fd5e56bc4b9059fd77107d24ebe687d35d5eb7a62c3ece8acbb
