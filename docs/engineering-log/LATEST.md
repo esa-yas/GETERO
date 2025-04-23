@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26186
-- when: 2025-04-23T17:40:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26187
+- when: 2025-04-23T17:42:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels
-- checksum: e32fa052db11ad94c7708faf2730fc169a7a2eb1703c6afc1590773b1a55b9d7
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 89d016db1c9cd710176b6b7bf1a50cb553d351930afebdefbdfb99c21425d95d
