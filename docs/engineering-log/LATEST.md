@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26196
-- when: 2025-04-23T20:50:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26197
+- when: 2025-04-23T22:21:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: 5c8eb3b799701f865ace202cb671149f8a09c4c66906d9c051e2203a55a7c691
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations across packages
+- checksum: 62af391391fda0674c4885c964a0f94b29455b9eae8642a2060c4442a797904c
