@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26193
-- when: 2025-04-23T19:38:38Z
+- commit_index: 26194
+- when: 2025-04-23T20:10:24Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations across packages
-- checksum: 1026ba58fa62d3417ab8150c54bbfe77793e5a7291b9bb7c212da19f8180b53f
+- kind: security
+- message: security: Enforce SSO session policy scaffolding with better error codes
+- checksum: 1f50100b6bb685a5570e04f66574415ef94476fd51c11fb83dfee698d63f6274
