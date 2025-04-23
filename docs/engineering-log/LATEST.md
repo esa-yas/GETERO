@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26197
-- when: 2025-04-23T22:21:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26198
+- when: 2025-04-23T22:32:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations across packages
-- checksum: 62af391391fda0674c4885c964a0f94b29455b9eae8642a2060c4442a797904c
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 7ad19fe96a76cfc9410efbe3f15ed12bda4f88a890baecf32e8c8599ffc8b8ef
