@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26187
-- when: 2025-04-23T17:42:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26188
+- when: 2025-04-23T18:02:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: 89d016db1c9cd710176b6b7bf1a50cb553d351930afebdefbdfb99c21425d95d
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: 62f71b34c1d4559b7bb79a0da8ba2144a4cee76b52ec8a1b6c03a4e24345c744
