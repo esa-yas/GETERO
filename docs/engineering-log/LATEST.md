@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26177
-- when: 2025-04-23T12:19:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26178
+- when: 2025-04-23T12:31:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding for multi-tenant path
-- checksum: ae1a2ce45531140be09cc774f7180f3e617d976d22fa619e074709aa139dd5ca
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: 15fe02f79945c9432447256c176db99f7ee6ba3f51423b482e22d52e90d75929
