@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26184
-- when: 2025-04-23T17:08:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26185
+- when: 2025-04-23T17:28:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers
-- checksum: 31b2fc8e2b1e11a944bd84015c7bdadfb2db143efd1ba5492d6ede0d977d46df
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: 00210d51dcdd1e034df03d7c52e5f4aed8bbe1925632870feec605ac8a5d30a4
