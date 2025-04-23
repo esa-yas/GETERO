@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26172
-- when: 2025-04-23T09:52:16Z
+- commit_index: 26173
+- when: 2025-04-23T10:38:34Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: b26b96d8a55da8e3be217be34c73d1ef4430ce77e1389debdace28fa853493d7
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes for multi-tenant path
+- checksum: 0127295c6435526abecb2610ec8a59d5528dbf3f698cbcb4ab4edfb74cb124d8
