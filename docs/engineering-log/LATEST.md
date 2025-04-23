@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26169
-- when: 2025-04-23T09:21:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26170
+- when: 2025-04-23T09:42:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics in API gateway
-- checksum: f520c30cb5677063bd04283b3d3bf2272e23ec63d4a3cace0faf660cda148945
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: b0eb532ce3f64ccc204d6759910ee865d735dcb2a2e2d4c621f5295b17d4292d
