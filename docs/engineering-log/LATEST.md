@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26182
-- when: 2025-04-23T15:41:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26183
+- when: 2025-04-23T15:44:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice with better error codes
-- checksum: 0a089eb1134d0eae146e141e3082513e39a39103cad6f3780cd4758e6cebe6b6
+- kind: chore
+- message: Update CI to build AI docker image (#9183)
+- checksum: 768220ac4635e90860a9ed33e9808d8299366a2c9110cac97450996754b07020
