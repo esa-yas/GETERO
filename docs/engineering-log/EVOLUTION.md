@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26163 / 37897
+Progress: 26164 / 37897
 
-- `2025-04-21T17:41:26Z` — **Theo Martin**: Add allowlist for outbound AI tool calls after incident review
 - `2025-04-21T17:56:08Z` — **Marcus Webb**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-04-21T18:08:07Z` — **Leo Petrov**: chore: Upgrade LangChain and FastAPI dependencies (#9126)
 - `2025-04-21T18:08:46Z` — **Leo Petrov**: Update CI to build AI docker image
@@ -44,3 +43,4 @@ Progress: 26163 / 37897
 - `2025-04-22T19:49:02Z` — **Grace Osei**: Pin Python dependency hashes in lockfile notes
 - `2025-04-22T22:27:06Z` — **Marcus Webb**: fix: Fix Grafana dashboard JSON invalid panel
 - `2025-04-23T02:01:45Z` — **Amira Hassan**: chore: Align compose healthchecks across services
+- `2025-04-23T02:54:35Z` — **Kai Nakamura**: refactor: Simplify vector metadata schema mapping
