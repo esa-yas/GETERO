@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26175
-- when: 2025-04-23T11:34:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26176
+- when: 2025-04-23T11:54:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints after incident review
-- checksum: bd28a57c1e6d07381b52cea903216b4ca8a1029c854622940805bc3af8dca8c0
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 81c16f0e8066ba2e8087fa6f5b04ecf50b1ffe0e4d2cab564b5a9fdc9fba2a35
