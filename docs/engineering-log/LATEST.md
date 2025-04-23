@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26191
-- when: 2025-04-23T18:48:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26192
+- when: 2025-04-23T19:03:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers (#9191)
-- checksum: 304ac400fbf07458367ff3193ad12576234301acfc96c173e26f2365c6e2fcac
+- kind: refactor
+- message: Simplify vector metadata schema mapping in API gateway
+- checksum: 2e0d3e7412b537d9a68ff014146a986b91406eb0c24612d045ebf8330d91f21d
