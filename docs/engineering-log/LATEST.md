@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26207
-- when: 2025-04-24T07:18:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26208
+- when: 2025-04-24T07:28:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine across packages
-- checksum: c6986a675295fef557572cf869044314b5c4464b38dce9b6d374bed0167ccf55
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: 4495b8c8a6ca2f9a303f62966e24c270c9e83bec68f9162d05c879ffe7030df3
