@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26214
-- when: 2025-04-24T10:01:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26215
+- when: 2025-04-24T11:29:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow
-- checksum: 840cbc343335ababba005274ca157b308f9b36293f253e3f498e3be23efcd554
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints in API gateway
+- checksum: a64163619867bdf61fed6a6a10abafc7d34fdbdd30deb867e2e731c8e5ba3664
