@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26219
-- when: 2025-04-24T13:35:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26220
+- when: 2025-04-24T13:36:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints after incident review
-- checksum: 3b1399717b4f5ec325f6e1844f2990350e3894191ad2ff990ae52950794c4b56
+- message: Add learning analytics completion funnels behind feature flag
+- checksum: f52ac8e2099b348dc0c87909b811a7dcc4bf5f0a14439ace8505309e73ffcc4d
