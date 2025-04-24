@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26199
-- when: 2025-04-23T23:06:19Z
+- commit_index: 26200
+- when: 2025-04-24T03:10:00Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 927f7cc9fafa3de1558ddf8c4153aabc34fdd46ea89df2e4fe8bfba580e2cd56
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: e67dee75fe0dfe5f0d4600a066bf16463cd214de76ab5e0945e483b39c9d7dd5
