@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26216
-- when: 2025-04-24T11:53:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26217
+- when: 2025-04-24T12:53:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests in API gateway
-- checksum: 5340c64ae1a402c2ff5bc6de8dc1a012882fa1b34816aa3f00de4a823dadf28c
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback
+- checksum: 1c5087a790779dba48b8323d6c98293dba6d9c9f3af41bb2b60b71304d48aeb1
