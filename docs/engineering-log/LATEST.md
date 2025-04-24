@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26209
-- when: 2025-04-24T07:34:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26210
+- when: 2025-04-24T07:43:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning across packages
-- checksum: d9867e835f7d6ac3e6416c77eaf62670594619e8a650c92813a2799a1340bb34
+- kind: fix
+- message: fix: Fix workflow run stuck in running state with better error codes
+- checksum: 75e8b2abeeec697f037698a1b7af7747ebf805837ad7fed728dfd411247e4da0
