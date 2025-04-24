@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26229
-- when: 2025-04-24T16:00:18Z
+- commit_index: 26230
+- when: 2025-04-24T17:47:12Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers (#9229)
-- checksum: 68793033d82b3e8b2caaae99970070689a7954e0b5954fb18ec7b882fbb47117
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs
+- checksum: 73a78a30effdf87864cde5c4269374eb1200cb24fe3439268b071bd1111ece35
