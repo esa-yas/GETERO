@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26225
-- when: 2025-04-24T14:35:44Z
+- commit_index: 26226
+- when: 2025-04-24T14:45:22Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition across packages
-- checksum: 8fca6c8f2df752ac642ebe61ae1c3ded5be5c6902a6ed2650e49a9c86e940a94
+- kind: security
+- message: Add allowlist for outbound AI tool calls across packages
+- checksum: f19ac5842c1d7881d36b1962d674defeb6056aacd8d81dc5f48b27efe4dba654
