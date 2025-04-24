@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26208
-- when: 2025-04-24T07:28:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26209
+- when: 2025-04-24T07:34:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: 4495b8c8a6ca2f9a303f62966e24c270c9e83bec68f9162d05c879ffe7030df3
+- kind: docs
+- message: docs: Document Kubernetes capacity planning across packages
+- checksum: d9867e835f7d6ac3e6416c77eaf62670594619e8a650c92813a2799a1340bb34
