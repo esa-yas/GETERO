@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26233 / 37897
+Progress: 26234 / 37897
 
-- `2025-04-23T20:10:24Z` — **Jonah Blake**: security: Enforce SSO session policy scaffolding with better error codes
 - `2025-04-23T20:24:02Z` — **Sofia Park**: chore: Update CI to build AI docker image
 - `2025-04-23T20:50:08Z` — **Elena Rossi**: Align compose healthchecks across services
 - `2025-04-23T22:21:09Z` — **Diego Alvarez**: docs: Add runbook for RAG reindex operations across packages
@@ -44,3 +43,4 @@ Progress: 26233 / 37897
 - `2025-04-24T18:24:44Z` — **Hannah Lind**: fix: Fix k8s probe path mismatch for AI service behind feature flag
 - `2025-04-24T19:07:07Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests with better error codes
 - `2025-04-24T19:24:58Z` — **Riley Brooks**: Add read-replica routing guidance in docs behind feature flag
+- `2025-04-24T19:49:24Z` — **Riley Brooks**: fix: Fix Redis cache stampede on KPI endpoints across packages
