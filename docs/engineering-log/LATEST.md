@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26203
-- when: 2025-04-24T05:13:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26204
+- when: 2025-04-24T06:04:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: security
-- message: security: Enforce SSO session policy scaffolding with better error codes
-- checksum: 9d1d7607804e23e232aee33d4e4f1340f736426e926881f2cf7a43040ecd435e
+- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
+- checksum: 12cfb4f1a51e7956a7b2a53d8132b854a94c12da6ad162bdbd28e870df43f0e6
