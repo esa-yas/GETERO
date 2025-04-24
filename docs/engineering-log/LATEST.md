@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26211
-- when: 2025-04-24T09:03:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26212
+- when: 2025-04-24T09:12:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots with better error codes
-- checksum: 50e27d827b804ddc7d2ec7cb38369c2afbf5a38f174e68b98d6dca7d45106819
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: 2d467ecbff2eb372e6b09d2d4aa030bd05d910cbc1e6754d8374960d407632fc
