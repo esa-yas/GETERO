@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26204
-- when: 2025-04-24T06:04:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26205
+- when: 2025-04-24T06:30:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls for multi-tenant path
-- checksum: 12cfb4f1a51e7956a7b2a53d8132b854a94c12da6ad162bdbd28e870df43f0e6
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries behind feature flag
+- checksum: beccbca0eb3ed8f1bf5585209976c318d4a114ba7a48346833ba5237a8b0f2bc
