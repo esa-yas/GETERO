@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26252
-- when: 2025-04-25T10:28:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26253
+- when: 2025-04-25T11:16:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks behind feature flag
-- checksum: bfb1a8b6a6fd5e249c992f527b6f1d3f22fdfa7a033c46938070b416d4cfea47
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes (#9253)
+- checksum: 33a596129151a213bfabb5b0ea7777dc0fc3a0050d5414530a0a5e952baf1880
