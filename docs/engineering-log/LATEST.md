@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26262
-- when: 2025-04-25T15:11:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26263
+- when: 2025-04-25T16:10:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack after incident review
-- checksum: eb6326986e315b28047307b4f21eeeb2286019b1ca0dcfbaeebef7b99830dd07
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes (#9263)
+- checksum: a439075d21058b424d202a5ac761f183ce82feab9a37147caa43b8d03222e360
