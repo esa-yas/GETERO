@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26238
-- when: 2025-04-24T22:58:06Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26239
+- when: 2025-04-25T00:12:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder across packages
-- checksum: a225f4c282e99ac23e11357b545e21b79af0c9bcf073682c36f09bcf2c905f33
+- kind: refactor
+- message: Modularize LangChain tool registrations with better error codes
+- checksum: a30261b81882300b3b4c648a626c780173ad1718a8856be1f127bbf911a757f7
