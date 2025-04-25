@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26270 / 37897
+Progress: 26271 / 37897
 
-- `2025-04-24T18:24:44Z` — **Hannah Lind**: fix: Fix k8s probe path mismatch for AI service behind feature flag
 - `2025-04-24T19:07:07Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests with better error codes
 - `2025-04-24T19:24:58Z` — **Riley Brooks**: Add read-replica routing guidance in docs behind feature flag
 - `2025-04-24T19:49:24Z` — **Riley Brooks**: fix: Fix Redis cache stampede on KPI endpoints across packages
@@ -44,3 +43,4 @@ Progress: 26270 / 37897
 - `2025-04-25T18:31:38Z` — **Priya Nair**: security: Redact PII from AI prompt logging
 - `2025-04-25T19:49:35Z` — **Kai Nakamura**: Add AI tutoring agent for LMS lessons (#9269)
 - `2025-04-25T20:24:14Z` — **Noah Okonkwo**: Fix workflow run stuck in running state
+- `2025-04-25T20:29:28Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback with better error codes
