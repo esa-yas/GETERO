@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26257
-- when: 2025-04-25T13:09:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26258
+- when: 2025-04-25T13:29:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints behind feature flag
-- checksum: 6bee915dbdd431e855874fad4225500cfe020f226398264101bc4509645ee287
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: 7ee261b06b5d6f9f1ef6f2dcfce2fb0d4c7294a9b07c8637d557fe4bd2103466
