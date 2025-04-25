@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26267
-- when: 2025-04-25T17:18:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26268
+- when: 2025-04-25T18:31:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 46d67b6df1e784ca1d72fb784d61bac9f325ef87d2ae748f3ed98dbba83b17a3
+- kind: security
+- message: security: Redact PII from AI prompt logging
+- checksum: 27ca0b8e426ba76ce9e4f98788399ab7c0f51dabc07ab2330dd1929d0038378d
