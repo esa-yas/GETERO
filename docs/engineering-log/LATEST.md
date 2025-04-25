@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26240
-- when: 2025-04-25T00:13:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26241
+- when: 2025-04-25T03:00:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model behind feature flag
-- checksum: 8e5287a28bcdebf4a35de7f1512a671120e9bdffbc646d2b6099f2202c44f54e
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: e002636e084164ae989ec347c191b41544f358287c70b79d0083a5408bc25590
