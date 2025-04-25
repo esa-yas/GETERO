@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26253
-- when: 2025-04-25T11:16:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26254
+- when: 2025-04-25T12:53:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes (#9253)
-- checksum: 33a596129151a213bfabb5b0ea7777dc0fc3a0050d5414530a0a5e952baf1880
+- kind: docs
+- message: docs: Document Kubernetes capacity planning
+- checksum: b4f160b92cb357eba8b15b9711459f6742a75518ad663433c5bdee101d5fd011
