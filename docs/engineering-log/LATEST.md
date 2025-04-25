@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26266
-- when: 2025-04-25T16:50:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26267
+- when: 2025-04-25T17:18:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: e3bfa0706a1ed8b242f3453b8323378ea80dc6b54c6ef98c55ef68d7174e6b05
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: 46d67b6df1e784ca1d72fb784d61bac9f325ef87d2ae748f3ed98dbba83b17a3
