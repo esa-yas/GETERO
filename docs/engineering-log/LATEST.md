@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26247
-- when: 2025-04-25T08:19:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26248
+- when: 2025-04-25T08:41:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping (#9247)
-- checksum: 48d27706df85156bd2f1a1b905f42fa2086cc95b805e68302e723a99351b3ef3
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: b9f216bf61319df6c2de781235c9f30b81cffe33b256d7c1deaa54ab2238e878
