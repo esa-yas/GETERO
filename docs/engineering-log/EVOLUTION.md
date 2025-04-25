@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26261 / 37897
+Progress: 26262 / 37897
 
-- `2025-04-24T14:01:26Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-04-24T14:13:41Z` — **Noah Okonkwo**: Add distributed tracing hooks
 - `2025-04-24T14:19:51Z` — **Hannah Lind**: test: Add AI health and rag unit tests behind feature flag
 - `2025-04-24T14:35:44Z` — **Jonah Blake**: Add Prometheus metrics exposition across packages
@@ -44,3 +43,4 @@ Progress: 26261 / 37897
 - `2025-04-25T13:55:14Z` — **Elena Rossi**: feat: Add vector store abstraction for knowledge docs
 - `2025-04-25T14:10:53Z` — **Riley Brooks**: Add company knowledge assistant chat API
 - `2025-04-25T14:27:45Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning
+- `2025-04-25T15:11:03Z` — **Ava Chen**: feat: Add chroma vector service to compose stack after incident review
