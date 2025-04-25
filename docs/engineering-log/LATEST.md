@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26251
-- when: 2025-04-25T10:23:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26252
+- when: 2025-04-25T10:28:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add natural language analytics query agent behind feature flag
-- checksum: f5e3dbc85481abf90f1196b85eca00c381ba4fbaa974e43ff6f66680e8152658
+- message: feat: Add distributed tracing hooks behind feature flag
+- checksum: bfb1a8b6a6fd5e249c992f527b6f1d3f22fdfa7a033c46938070b416d4cfea47
