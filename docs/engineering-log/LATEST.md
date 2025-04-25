@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26256
-- when: 2025-04-25T13:09:19Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26257
+- when: 2025-04-25T13:09:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots after incident review
-- checksum: de1b878ca8696ac23d12a38e74114fd1bd4cfe12e8cca163bf9c9d004835e6dc
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints behind feature flag
+- checksum: 6bee915dbdd431e855874fad4225500cfe020f226398264101bc4509645ee287
