@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26242
-- when: 2025-04-25T04:26:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26243
+- when: 2025-04-25T06:02:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls
-- checksum: d670204c4ec7d350047c25de9d1afc1a77db48c9cd1a50398b1b05b44533c838
+- kind: test
+- message: Add workflow runner failure-path tests after incident review
+- checksum: 43c0be174e185723e352f9768a1cd4ac075aa04fc1165c49a6e44357db3da3ff
