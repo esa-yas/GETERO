@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26272
-- when: 2025-04-25T20:49:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26273
+- when: 2025-04-26T07:32:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema in API gateway
-- checksum: 3fb8b61007a8b012829e70cc1edcbef132d0be6a01ec4543c1d6fa59dd50697e
+- kind: security
+- message: Redact PII from AI prompt logging
+- checksum: dd2f777e6bba3b70797c88d6151be8de8be4da8febc4b44c0004a2db8210658b
