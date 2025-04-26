@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26275
-- when: 2025-04-26T14:41:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26276
+- when: 2025-04-26T16:23:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: b348d2a16cabd0ca3d6df197c2f6fb0a88f5ffbbdec24097b1809940ba703893
+- kind: security
+- message: Redact PII from AI prompt logging after incident review
+- checksum: 3c12ab2f12859e42a867a03d70f6f39fd30ee25e5478fc5b0985ab6cbc0f8088
