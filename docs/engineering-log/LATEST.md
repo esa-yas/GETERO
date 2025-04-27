@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26285
-- when: 2025-04-27T16:07:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26286
+- when: 2025-04-27T16:10:30Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: feat
-- message: Add chroma vector service to compose stack
-- checksum: 092ee979f8f1a53b4d862d5795bc079675c0f6d3e011d10d510ed44ed50720aa
+- message: Add AI tutoring agent for LMS lessons after incident review
+- checksum: 9e94bd15e7262185614056e19e0ab2cac7f1011297486a03ddd581408f860f47
