@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26287
-- when: 2025-04-27T18:52:15Z
+- commit_index: 26288
+- when: 2025-04-27T21:14:38Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers after incident review
-- checksum: 3fe176d1598d595a52bda1bc95fabbbf51080b635cadb4a7407ca793480d22af
+- kind: test
+- message: Add load test fixtures for KPI endpoints for multi-tenant path
+- checksum: c3764c832de3710b4caddea343ce639d31400212a6aede270a9d8714806c4bd9
