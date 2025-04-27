@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26286
-- when: 2025-04-27T16:10:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26287
+- when: 2025-04-27T18:52:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons after incident review
-- checksum: 9e94bd15e7262185614056e19e0ab2cac7f1011297486a03ddd581408f860f47
+- kind: perf
+- message: Parallelize analytics snapshot workers after incident review
+- checksum: 3fe176d1598d595a52bda1bc95fabbbf51080b635cadb4a7407ca793480d22af
