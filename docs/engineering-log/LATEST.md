@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26315
-- when: 2025-04-28T17:41:25Z
+- commit_index: 26316
+- when: 2025-04-28T18:03:37Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: 99643186f3a483a7adf36c41f711def02e852139cc839bdaaacc8a591d6b2657
+- message: Pin Python dependency hashes in lockfile notes
+- checksum: cbe0093814c4c5d5cb1b109f740135252a083ddc4a297636e1e4d9c54d511316
