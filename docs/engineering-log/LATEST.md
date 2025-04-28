@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26294
-- when: 2025-04-28T08:58:09Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26295
+- when: 2025-04-28T09:00:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: 6b331fa2ddc0485bf4ac313b52fd3ce3a1e3d38392b101bd4b9c2f202ef705b0
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org (#9295)
+- checksum: e7b8cd4452987696adbad1d49667bb48507209f7fbd7c03d054d333526e14d04
