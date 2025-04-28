@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26312 / 37897
+Progress: 26313 / 37897
 
-- `2025-04-26T07:32:03Z` — **Marcus Webb**: Redact PII from AI prompt logging
 - `2025-04-26T14:32:44Z` — **Theo Martin**: Fix embedding batch size overflow
 - `2025-04-26T14:41:51Z` — **Elena Rossi**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-04-26T16:23:05Z` — **Theo Martin**: Redact PII from AI prompt logging after incident review
@@ -44,3 +43,4 @@ Progress: 26312 / 37897
 - `2025-04-28T15:11:54Z` — **Diego Alvarez**: Add AI health and rag unit tests in API gateway
 - `2025-04-28T16:02:19Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI for multi-tenant path
 - `2025-04-28T16:10:07Z` — **Jonah Blake**: Upgrade LangChain and FastAPI dependencies
+- `2025-04-28T17:26:01Z` — **Priya Nair**: chore: Align compose healthchecks across services in API gateway
