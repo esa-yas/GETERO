@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26300 / 37897
+Progress: 26301 / 37897
 
-- `2025-04-25T14:27:45Z` — **Riley Brooks**: docs: Document Kubernetes capacity planning
 - `2025-04-25T15:11:03Z` — **Ava Chen**: feat: Add chroma vector service to compose stack after incident review
 - `2025-04-25T16:10:36Z` — **Theo Martin**: Reduce AI cold-start with model warm pool notes (#9263)
 - `2025-04-25T16:39:18Z` — **Marcus Webb**: Fix Redis cache stampede on KPI endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26300 / 37897
 - `2025-04-28T10:27:06Z` — **Ava Chen**: security: Enforce SSO session policy scaffolding with better error codes
 - `2025-04-28T11:18:05Z` — **Riley Brooks**: Add Prometheus metrics exposition
 - `2025-04-28T11:56:12Z` — **Priya Nair**: Reduce AI cold-start with model warm pool notes with better error codes
+- `2025-04-28T12:02:41Z` — **Hannah Lind**: chore: Align compose healthchecks across services behind feature flag
