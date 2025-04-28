@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26313
-- when: 2025-04-28T17:26:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26314
+- when: 2025-04-28T17:27:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services in API gateway
-- checksum: 5f83369f02745d00e0babc92fb483fdc4b5bbddfea151f0a973dafb1fe3efbf0
+- kind: feat
+- message: Add distributed tracing hooks with better error codes
+- checksum: 3c887a4ad354777ca26597eb9063a141c7f4a6c7792130aa1e67efabda7720aa
