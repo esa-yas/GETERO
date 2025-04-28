@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26291
-- when: 2025-04-28T07:12:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26292
+- when: 2025-04-28T08:35:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#9291)
-- checksum: 42d4300ca4abc1544307aa2c1c6fe7c7d7210b75c487ce26d49428b087856d68
+- kind: refactor
+- message: Refactor authentication service architecture in API gateway
+- checksum: 33a2de5867c9acc09d80ceb02e1a84f299560fe5a3a79770750034788d658da1
