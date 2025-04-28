@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26323 / 37897
+Progress: 26324 / 37897
 
-- `2025-04-27T15:32:56Z` — **Kai Nakamura**: refactor: Modularize LangChain tool registrations with better error codes
 - `2025-04-27T16:07:15Z` — **Hannah Lind**: Add chroma vector service to compose stack
 - `2025-04-27T16:10:30Z` — **Theo Martin**: Add AI tutoring agent for LMS lessons after incident review
 - `2025-04-27T18:52:15Z` — **Priya Nair**: Parallelize analytics snapshot workers after incident review
@@ -44,3 +43,4 @@ Progress: 26323 / 37897
 - `2025-04-28T19:03:56Z` — **Noah Okonkwo**: Add AI tutoring agent for LMS lessons for multi-tenant path
 - `2025-04-28T19:36:36Z` — **Grace Osei**: Add employee analytics retention metrics
 - `2025-04-28T20:00:49Z` — **Hannah Lind**: Fix k8s probe path mismatch for AI service behind feature flag
+- `2025-04-28T20:14:41Z` — **Hannah Lind**: docs: Document AI microservice threat model
