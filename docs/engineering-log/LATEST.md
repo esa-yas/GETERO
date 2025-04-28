@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26310
-- when: 2025-04-28T15:11:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26311
+- when: 2025-04-28T16:02:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: test
-- message: Add AI health and rag unit tests in API gateway
-- checksum: 6c4abc1af6daa5e1134c04f29fcddc0ddcd57966eb5426681e6166c7b7824e82
+- message: test: Expand e2e coverage for AI assistant UI for multi-tenant path
+- checksum: 48ad936aeead81269be1d3caf9617bf12d27d8f130cf4562052ca1833869d4a4
