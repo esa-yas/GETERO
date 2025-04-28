@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26307
-- when: 2025-04-28T14:02:46Z
+- commit_index: 26308
+- when: 2025-04-28T14:44:43Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image behind feature flag
-- checksum: 744986a7421556b126a5f12b3202bc8e44809a9ca055dd02149dcab5df3d156d
+- kind: feat
+- message: Add vector store abstraction for knowledge docs (#9308)
+- checksum: 090f5d43c6b0e93999009a6d1f066b42399aca69807bd08a9b28374980400671
