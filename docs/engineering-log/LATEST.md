@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26322
-- when: 2025-04-28T19:36:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26323
+- when: 2025-04-28T20:00:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics
-- checksum: df6b966a67fd435eac8805716db925099c4bbc2c8bcb8498322c37b6c3a61ad4
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service behind feature flag
+- checksum: 2ad8125e400d9fbfa910a37bdbb1fdf41687e55c0311ea4eca18228cf07e5959
