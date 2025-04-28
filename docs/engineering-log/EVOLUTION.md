@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26325 / 37897
+Progress: 26326 / 37897
 
-- `2025-04-27T16:10:30Z` — **Theo Martin**: Add AI tutoring agent for LMS lessons after incident review
 - `2025-04-27T18:52:15Z` — **Priya Nair**: Parallelize analytics snapshot workers after incident review
 - `2025-04-27T21:14:38Z` — **Priya Nair**: Add load test fixtures for KPI endpoints for multi-tenant path
 - `2025-04-28T00:10:47Z` — **Ava Chen**: chore: Update CI to build AI docker image behind feature flag
@@ -44,3 +43,4 @@ Progress: 26325 / 37897
 - `2025-04-28T20:00:49Z` — **Hannah Lind**: Fix k8s probe path mismatch for AI service behind feature flag
 - `2025-04-28T20:14:41Z` — **Hannah Lind**: docs: Document AI microservice threat model
 - `2025-04-28T22:44:30Z` — **Theo Martin**: Add AI health and rag unit tests with better error codes
+- `2025-04-28T23:05:35Z` — **Riley Brooks**: Enforce SSO session policy scaffolding in API gateway
