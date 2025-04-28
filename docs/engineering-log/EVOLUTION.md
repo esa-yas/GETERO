@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26324 / 37897
+Progress: 26325 / 37897
 
-- `2025-04-27T16:07:15Z` — **Hannah Lind**: Add chroma vector service to compose stack
 - `2025-04-27T16:10:30Z` — **Theo Martin**: Add AI tutoring agent for LMS lessons after incident review
 - `2025-04-27T18:52:15Z` — **Priya Nair**: Parallelize analytics snapshot workers after incident review
 - `2025-04-27T21:14:38Z` — **Priya Nair**: Add load test fixtures for KPI endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26324 / 37897
 - `2025-04-28T19:36:36Z` — **Grace Osei**: Add employee analytics retention metrics
 - `2025-04-28T20:00:49Z` — **Hannah Lind**: Fix k8s probe path mismatch for AI service behind feature flag
 - `2025-04-28T20:14:41Z` — **Hannah Lind**: docs: Document AI microservice threat model
+- `2025-04-28T22:44:30Z` — **Theo Martin**: Add AI health and rag unit tests with better error codes
