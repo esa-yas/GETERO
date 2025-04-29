@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26338
-- when: 2025-04-29T12:38:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26339
+- when: 2025-04-29T12:49:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add revenue analytics aggregation jobs for multi-tenant path
-- checksum: 7f6633549ab2d9b4220d1079250f7f3e0ad38d5e4311801d743aaafc572f8d79
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 3041fe7de1192e8143511a23e74a6cd19b36cd88727b825d38fcf3cb7dbe22ed

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26338 / 37897
+Progress: 26339 / 37897
 
-- `2025-04-28T11:18:05Z` — **Riley Brooks**: Add Prometheus metrics exposition
 - `2025-04-28T11:56:12Z` — **Priya Nair**: Reduce AI cold-start with model warm pool notes with better error codes
 - `2025-04-28T12:02:41Z` — **Hannah Lind**: chore: Align compose healthchecks across services behind feature flag
 - `2025-04-28T12:31:25Z` — **Grace Osei**: fix: Fix Grafana dashboard JSON invalid panel across packages
@@ -44,3 +43,4 @@ Progress: 26338 / 37897
 - `2025-04-29T11:21:54Z` — **Grace Osei**: test: Expand e2e coverage for AI assistant UI in API gateway
 - `2025-04-29T12:33:38Z` — **Leo Petrov**: fix: Fix AI JWT forwarding tenant claim
 - `2025-04-29T12:38:51Z` — **Jonah Blake**: Add revenue analytics aggregation jobs for multi-tenant path
+- `2025-04-29T12:49:17Z` — **Kai Nakamura**: feat: Add read-replica routing guidance in docs
