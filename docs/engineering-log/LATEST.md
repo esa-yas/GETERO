@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26336
-- when: 2025-04-29T11:21:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26337
+- when: 2025-04-29T12:33:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI in API gateway
-- checksum: 99c92f81d29253b1e0382519537305a955d9b44be6964b7b9dde1affaa030f84
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 0d9470b351b308a5004b0d66e7ceca3a447f51273a4a8dc62f581a9f2a22ffc8

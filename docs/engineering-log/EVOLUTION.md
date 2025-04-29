@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26336 / 37897
+Progress: 26337 / 37897
 
-- `2025-04-28T09:57:24Z` — **Diego Alvarez**: refactor: Refactor authentication service architecture across packages
 - `2025-04-28T10:27:06Z` — **Ava Chen**: security: Enforce SSO session policy scaffolding with better error codes
 - `2025-04-28T11:18:05Z` — **Riley Brooks**: Add Prometheus metrics exposition
 - `2025-04-28T11:56:12Z` — **Priya Nair**: Reduce AI cold-start with model warm pool notes with better error codes
@@ -44,3 +43,4 @@ Progress: 26336 / 37897
 - `2025-04-29T10:05:18Z` — **Sofia Park**: Add load test fixtures for KPI endpoints with better error codes
 - `2025-04-29T10:31:06Z` — **Riley Brooks**: Add AI tutoring agent for LMS lessons
 - `2025-04-29T11:21:54Z` — **Grace Osei**: test: Expand e2e coverage for AI assistant UI in API gateway
+- `2025-04-29T12:33:38Z` — **Leo Petrov**: fix: Fix AI JWT forwarding tenant claim
