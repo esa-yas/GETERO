@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26333
-- when: 2025-04-29T09:03:08Z
+- commit_index: 26334
+- when: 2025-04-29T10:05:18Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint across packages
-- checksum: 6fe7d7cbf526cd16aa92c9e7c0696187fc829c7e903ce461f7a5d4fb0ba19195
+- kind: test
+- message: Add load test fixtures for KPI endpoints with better error codes
+- checksum: 62298288186229900676841ed1d8a3a09e0c473a1454e2a97f9ac0414cf84696
