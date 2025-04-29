@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26337
-- when: 2025-04-29T12:33:38Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26338
+- when: 2025-04-29T12:38:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 0d9470b351b308a5004b0d66e7ceca3a447f51273a4a8dc62f581a9f2a22ffc8
+- kind: feat
+- message: Add revenue analytics aggregation jobs for multi-tenant path
+- checksum: 7f6633549ab2d9b4220d1079250f7f3e0ad38d5e4311801d743aaafc572f8d79
