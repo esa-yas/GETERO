@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26345
-- when: 2025-04-29T15:15:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26346
+- when: 2025-04-29T15:47:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: 4d274766eb32f8b1c4e0d256b2b664f0671ea93c58a2a3a846516d42265049dc
+- kind: security
+- message: Isolate vector namespaces per organization behind feature flag
+- checksum: f50d96c6514906cda1281f1a4da6d6f38edec4e3b768a966c34e0e74b4f86c16
