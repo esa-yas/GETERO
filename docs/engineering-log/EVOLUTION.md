@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26328 / 37897
+Progress: 26329 / 37897
 
-- `2025-04-28T00:10:47Z` — **Ava Chen**: chore: Update CI to build AI docker image behind feature flag
 - `2025-04-28T06:10:10Z` — **Riley Brooks**: fix: Fix workflow run stuck in running state
 - `2025-04-28T07:12:02Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies (#9291)
 - `2025-04-28T08:35:46Z` — **Jonah Blake**: Refactor authentication service architecture in API gateway
@@ -44,3 +43,4 @@ Progress: 26328 / 37897
 - `2025-04-28T23:05:35Z` — **Riley Brooks**: Enforce SSO session policy scaffolding in API gateway
 - `2025-04-29T01:28:21Z` — **Grace Osei**: feat: Add distributed tracing hooks
 - `2025-04-29T03:41:02Z` — **Kai Nakamura**: fix: Fix AI JWT forwarding tenant claim behind feature flag
+- `2025-04-29T03:48:26Z` — **Priya Nair**: Add runbook for RAG reindex operations (#9329)

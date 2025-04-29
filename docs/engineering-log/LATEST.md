@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26328
-- when: 2025-04-29T03:41:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26329
+- when: 2025-04-29T03:48:26Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim behind feature flag
-- checksum: 694b119ae39d409adc7cafa82555876efd15344690310d884af90325e5e93424
+- kind: docs
+- message: Add runbook for RAG reindex operations (#9329)
+- checksum: 882efbde665fc6e336900688db19ee94cd55b14231d84b6738ba918208d80f4e
