@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26352 / 37897
+Progress: 26353 / 37897
 
-- `2025-04-28T17:26:01Z` — **Priya Nair**: chore: Align compose healthchecks across services in API gateway
 - `2025-04-28T17:27:18Z` — **Theo Martin**: Add distributed tracing hooks with better error codes
 - `2025-04-28T17:41:25Z` — **Marcus Webb**: chore: Bump Next.js to patched security release
 - `2025-04-28T18:03:37Z` — **Marcus Webb**: Pin Python dependency hashes in lockfile notes
@@ -44,3 +43,4 @@ Progress: 26352 / 37897
 - `2025-04-29T18:42:56Z` — **Grace Osei**: Fix RAG retriever empty corpus fallback (#9350)
 - `2025-04-29T19:45:21Z` — **Noah Okonkwo**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2025-04-29T20:28:51Z` — **Leo Petrov**: test: Add AI health and rag unit tests (#9352)
+- `2025-04-29T23:18:39Z` — **Leo Petrov**: feat: Add meeting summary generation workflow behind feature flag
