@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26339
-- when: 2025-04-29T12:49:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26340
+- when: 2025-04-29T13:09:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 3041fe7de1192e8143511a23e74a6cd19b36cd88727b825d38fcf3cb7dbe22ed
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: 898c03fef69f9c1c64e918ba103a5e37ba7354a660b3c5770ef098603a6b5a3d
