@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26340
-- when: 2025-04-29T13:09:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26341
+- when: 2025-04-29T13:16:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes after incident review
-- checksum: 898c03fef69f9c1c64e918ba103a5e37ba7354a660b3c5770ef098603a6b5a3d
+- message: perf: Reduce AI cold-start with model warm pool notes with better error codes
+- checksum: 0e8b2be5ef85d4af7189dcf645035eee13a823fb5048639d4488316b870e4fab
