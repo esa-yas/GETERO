@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26348
-- when: 2025-04-29T17:23:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26349
+- when: 2025-04-29T18:05:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: 030e4580146f3b2146c710d4fca876d1eae8b8b13bf52f667ae526decfd34a05
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- checksum: 1b6ccf797ab88a0e411f783c96efd83c64137faa34906f9596813131c151df2d
