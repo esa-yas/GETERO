@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26347 / 37897
+Progress: 26348 / 37897
 
-- `2025-04-28T14:44:43Z` — **Sofia Park**: Add vector store abstraction for knowledge docs (#9308)
 - `2025-04-28T15:04:33Z` — **Riley Brooks**: Add automated workflow definition model across packages
 - `2025-04-28T15:11:54Z` — **Diego Alvarez**: Add AI health and rag unit tests in API gateway
 - `2025-04-28T16:02:19Z` — **Theo Martin**: test: Expand e2e coverage for AI assistant UI for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26347 / 37897
 - `2025-04-29T15:15:26Z` — **Marcus Webb**: Add load test fixtures for KPI endpoints with better error codes
 - `2025-04-29T15:47:08Z` — **Diego Alvarez**: Isolate vector namespaces per organization behind feature flag
 - `2025-04-29T16:26:30Z` — **Priya Nair**: test: Add load test fixtures for KPI endpoints
+- `2025-04-29T17:23:37Z` — **Diego Alvarez**: fix: Fix AI JWT forwarding tenant claim
