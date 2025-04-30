@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26385
-- when: 2025-04-30T20:19:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26386
+- when: 2025-04-30T20:21:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests
-- checksum: 7baf3bd4050a6df26649c409ffc4305bb46315db801797ca0d9dbb401d645c47
+- kind: fix
+- message: Fix embedding batch size overflow with better error codes
+- checksum: bb9e9ee241a2bb7ead5a37f72ae38eed666c26f325e3a6ce0a82559e37defcd6
