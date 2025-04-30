@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26356
-- when: 2025-04-30T01:22:42Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26357
+- when: 2025-04-30T03:58:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 26d557d01863f1834d7ff2731e9cac2e89d1af280858427ff85cb9d7c44356cb
+- kind: feat
+- message: Add company knowledge assistant chat API
+- checksum: 4031e0422d3b024fbf2b7c3f920142f9716d253fc66418b6d5e18fe8ce795a8d
