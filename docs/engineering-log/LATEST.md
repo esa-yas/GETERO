@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26375
-- when: 2025-04-30T17:11:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26376
+- when: 2025-04-30T17:34:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics
-- checksum: 1ad64cba22d713b4f80665babd547eff644f3c8d2a45f88fee107dc56ececbea
+- kind: fix
+- message: fix: Fix embedding batch size overflow behind feature flag
+- checksum: 6bb908fdef4f0d87dcd848d35d3ae27158ffe8d012717e9d4bb68fc6e2d92511
