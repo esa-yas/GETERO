@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26379 / 37897
+Progress: 26380 / 37897
 
-- `2025-04-29T13:09:56Z` — **Leo Petrov**: perf: Reduce AI cold-start with model warm pool notes after incident review
 - `2025-04-29T13:16:40Z` — **Jonah Blake**: perf: Reduce AI cold-start with model warm pool notes with better error codes
 - `2025-04-29T13:36:08Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons behind feature flag
 - `2025-04-29T13:51:47Z` — **Diego Alvarez**: Add vector store abstraction for knowledge docs
@@ -44,3 +43,4 @@ Progress: 26379 / 37897
 - `2025-04-30T17:41:30Z` — **Amira Hassan**: fix: Fix workflow run stuck in running state across packages
 - `2025-04-30T18:02:44Z` — **Kai Nakamura**: fix: Fix AI JWT forwarding tenant claim
 - `2025-04-30T18:09:08Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI after incident review
+- `2025-04-30T18:48:29Z` — **Marcus Webb**: feat: Add project analytics burndown endpoints with better error codes
