@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26354
-- when: 2025-04-29T23:24:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26355
+- when: 2025-04-30T00:19:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI after incident review
-- checksum: bc4f4aef2cd8bdc49c0962dc63a7db41232a823e0e1ff4ccb0c7ef7a1345f12c
+- kind: feat
+- message: feat: Add Prometheus metrics exposition after incident review
+- checksum: 57c0be999a12d323da83d45448b16bef97aae171f4bc5a8509bd077667bf92e0
