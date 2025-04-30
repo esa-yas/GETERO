@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26377
-- when: 2025-04-30T17:41:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26378
+- when: 2025-04-30T18:02:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix workflow run stuck in running state across packages
-- checksum: 8b3a84af6b9d0f89f6cba0c366356c0508bb626089671b0c1b0d0d7b584408dc
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: ee4ea25abcb6bf8cb9a8f4ca46dd8923b1396062d02ae1d556efd5b4232031e2
