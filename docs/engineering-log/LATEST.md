@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26368
-- when: 2025-04-30T12:11:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26369
+- when: 2025-04-30T13:54:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs after incident review
-- checksum: 7b1ec3c5456e54bbe94174e8c3994f95c7ad5013e102421385789536dd9cc48b
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: 5c65fc8a6ced15ec7ae8d4f46655b8b23d3245660b2a36867581a0a4e0104b46
