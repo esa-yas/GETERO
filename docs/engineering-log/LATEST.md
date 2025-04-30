@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26363
-- when: 2025-04-30T09:18:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26364
+- when: 2025-04-30T09:41:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests with better error codes
-- checksum: 93953305b64404626876be8c97db9ff4adb6354e73d8529d8694242120dd982a
+- kind: feat
+- message: feat: Add RAG document ingest pipeline with better error codes
+- checksum: 28d5f4b6725f66c16239d7bbcb7d87b22da9d47fe037942dff9fc16d83d56da8
