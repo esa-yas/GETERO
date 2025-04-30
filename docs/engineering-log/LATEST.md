@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26383
-- when: 2025-04-30T19:30:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26384
+- when: 2025-04-30T19:53:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: b2ed9b63b04fdd36a7271b7cfd2647182681eb3c268daffb447e78fd0fbea063
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons
+- checksum: 645f04cccc83363860bfeedc09db2096350b20aed608aa225936de48e9ce7031
