@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26378
-- when: 2025-04-30T18:02:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26379
+- when: 2025-04-30T18:09:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: ee4ea25abcb6bf8cb9a8f4ca46dd8923b1396062d02ae1d556efd5b4232031e2
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI after incident review
+- checksum: 0e34aeafc53d9585a093724cf1a7885b8d65f6cecd1079bb0969f10bdca3a8f7
