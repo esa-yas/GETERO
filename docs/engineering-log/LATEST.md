@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26369
-- when: 2025-04-30T13:54:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26370
+- when: 2025-04-30T14:24:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 5c65fc8a6ced15ec7ae8d4f46655b8b23d3245660b2a36867581a0a4e0104b46
+- message: test: Add workflow runner failure-path tests after incident review
+- checksum: 9ce6987b69dada8b8911ba9c291612accfe03efc2646a17e66bd394ad31d80f2
