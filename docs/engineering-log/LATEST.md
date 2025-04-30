@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26361
-- when: 2025-04-30T08:06:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26362
+- when: 2025-04-30T08:13:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 1155007abbfdc58d009edbb446abc03be62ee38803a52b6fa5b9b84fb3cc5070
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: d012601de0d6982ccc13ca136659b84f637dce3e99c5fe0013a42c47671ff5d1
