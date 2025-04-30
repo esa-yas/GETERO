@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26360
-- when: 2025-04-30T07:52:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26361
+- when: 2025-04-30T08:06:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 7eaea5e42a03543e0b43321d7963bf30922a0123badf7054dffba85f2ecc3d7d
+- kind: refactor
+- message: Refactor authentication service architecture
+- checksum: 1155007abbfdc58d009edbb446abc03be62ee38803a52b6fa5b9b84fb3cc5070
