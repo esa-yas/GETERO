@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26367 / 37897
+Progress: 26368 / 37897
 
-- `2025-04-29T03:41:02Z` — **Kai Nakamura**: fix: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-04-29T03:48:26Z` — **Priya Nair**: Add runbook for RAG reindex operations (#9329)
 - `2025-04-29T07:07:42Z` — **Sofia Park**: fix: Fix workflow run stuck in running state
 - `2025-04-29T07:14:27Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state after incident review
@@ -44,3 +43,4 @@ Progress: 26367 / 37897
 - `2025-04-30T10:57:07Z` — **Amira Hassan**: feat: Introduce AI microservice FastAPI scaffold behind feature flag
 - `2025-04-30T11:29:35Z` — **Amira Hassan**: Add automated workflow definition model
 - `2025-04-30T12:02:38Z` — **Jonah Blake**: feat: Add vector store abstraction for knowledge docs in API gateway
+- `2025-04-30T12:11:59Z` — **Hannah Lind**: Add read-replica routing guidance in docs after incident review
