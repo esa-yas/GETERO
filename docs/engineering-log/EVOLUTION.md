@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26381 / 37897
+Progress: 26382 / 37897
 
-- `2025-04-29T13:36:08Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons behind feature flag
 - `2025-04-29T13:51:47Z` — **Diego Alvarez**: Add vector store abstraction for knowledge docs
 - `2025-04-29T14:41:35Z` — **Leo Petrov**: Align compose healthchecks across services
 - `2025-04-29T15:15:26Z` — **Marcus Webb**: Add load test fixtures for KPI endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 26381 / 37897
 - `2025-04-30T18:09:08Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI after incident review
 - `2025-04-30T18:48:29Z` — **Marcus Webb**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-04-30T19:11:42Z` — **Marcus Webb**: Parallelize analytics snapshot workers
+- `2025-04-30T19:27:25Z` — **Noah Okonkwo**: Add project analytics burndown endpoints across packages
