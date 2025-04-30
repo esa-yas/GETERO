@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26376
-- when: 2025-04-30T17:34:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26377
+- when: 2025-04-30T17:41:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow behind feature flag
-- checksum: 6bb908fdef4f0d87dcd848d35d3ae27158ffe8d012717e9d4bb68fc6e2d92511
+- message: fix: Fix workflow run stuck in running state across packages
+- checksum: 8b3a84af6b9d0f89f6cba0c366356c0508bb626089671b0c1b0d0d7b584408dc
