@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26392
-- when: 2025-05-01T06:21:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26393
+- when: 2025-05-01T06:46:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: ba31490d56bd373fe86ccf8356a0f7ca183e6779eeb82038a4388b2b57f0ec64
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges for multi-tenant path
+- checksum: d970834a28ee7dddfc7284701dbb6e57a13d30369906fa5feb4e54159c135021
