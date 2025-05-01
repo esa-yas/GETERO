@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26404 / 37897
+Progress: 26405 / 37897
 
-- `2025-04-30T10:57:07Z` — **Amira Hassan**: feat: Introduce AI microservice FastAPI scaffold behind feature flag
 - `2025-04-30T11:29:35Z` — **Amira Hassan**: Add automated workflow definition model
 - `2025-04-30T12:02:38Z` — **Jonah Blake**: feat: Add vector store abstraction for knowledge docs in API gateway
 - `2025-04-30T12:11:59Z` — **Hannah Lind**: Add read-replica routing guidance in docs after incident review
@@ -44,3 +43,4 @@ Progress: 26404 / 37897
 - `2025-05-01T11:01:09Z` — **Sofia Park**: test: Add AI health and rag unit tests for multi-tenant path
 - `2025-05-01T11:06:55Z` — **Riley Brooks**: Tune Postgres work_mem for report queries
 - `2025-05-01T11:20:36Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs behind feature flag
+- `2025-05-01T11:23:40Z` — **Riley Brooks**: feat: Add meeting summary generation workflow across packages

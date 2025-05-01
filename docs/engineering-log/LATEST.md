@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26404
-- when: 2025-05-01T11:20:36Z
+- commit_index: 26405
+- when: 2025-05-01T11:23:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: Add vector store abstraction for knowledge docs behind feature flag
-- checksum: 8d61372dc8d03b65302c2b559314ce189817e23f5d42b9956a591721ccc244bd
+- message: feat: Add meeting summary generation workflow across packages
+- checksum: e3109988770bfaf7c634d6553a8e4a07f472a8e93aeb689b2d6584f412154765
