@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26403
-- when: 2025-05-01T11:06:55Z
+- commit_index: 26404
+- when: 2025-05-01T11:20:36Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: f7f297be00f86cb13c1a3208a917a69a68c7c2614c9fad4fb84946327e6e6ada
+- kind: feat
+- message: Add vector store abstraction for knowledge docs behind feature flag
+- checksum: 8d61372dc8d03b65302c2b559314ce189817e23f5d42b9956a591721ccc244bd
