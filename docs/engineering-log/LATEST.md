@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26425
-- when: 2025-05-01T18:59:06Z
+- commit_index: 26426
+- when: 2025-05-01T20:04:50Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes after incident review
-- checksum: 47f1ecd39193587686b7b446dceff5a29bf5aa7ad20e98086d94a9d4dc75f538
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service after incident review
+- checksum: 39ff2640aaf9ada7d2b8e16fc1a5cf55e3f91425b5478a42feaab6458bfb3bdd
