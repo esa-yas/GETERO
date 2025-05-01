@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26405
-- when: 2025-05-01T11:23:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26406
+- when: 2025-05-01T11:36:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow across packages
-- checksum: e3109988770bfaf7c634d6553a8e4a07f472a8e93aeb689b2d6584f412154765
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs after incident review
+- checksum: 998e33da1c8b06eaa8e8fa6be1ee109008c6f42f14c9094fb76b62fce2f1408c

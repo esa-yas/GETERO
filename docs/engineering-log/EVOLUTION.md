@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26405 / 37897
+Progress: 26406 / 37897
 
-- `2025-04-30T11:29:35Z` — **Amira Hassan**: Add automated workflow definition model
 - `2025-04-30T12:02:38Z` — **Jonah Blake**: feat: Add vector store abstraction for knowledge docs in API gateway
 - `2025-04-30T12:11:59Z` — **Hannah Lind**: Add read-replica routing guidance in docs after incident review
 - `2025-04-30T13:54:46Z` — **Jonah Blake**: Add analytics aggregation integration tests
@@ -44,3 +43,4 @@ Progress: 26405 / 37897
 - `2025-05-01T11:06:55Z` — **Riley Brooks**: Tune Postgres work_mem for report queries
 - `2025-05-01T11:20:36Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs behind feature flag
 - `2025-05-01T11:23:40Z` — **Riley Brooks**: feat: Add meeting summary generation workflow across packages
+- `2025-05-01T11:36:02Z` — **Hannah Lind**: refactor: Split analytics compute from presentation APIs after incident review
