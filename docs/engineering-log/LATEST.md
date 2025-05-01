@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26427
-- when: 2025-05-01T20:17:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26428
+- when: 2025-05-01T20:49:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations (#9427)
-- checksum: 36cf1eb9e48cecd75eaa02314fdbfb9ca630b61eee69c7cc6b82e55aeff328c2
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests
+- checksum: 3e385181d9d8c7c9b3e4e61bd1023d00a5e34b5b743235f44a3823c181fa299f

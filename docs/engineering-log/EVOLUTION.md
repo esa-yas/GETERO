@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26427 / 37897
+Progress: 26428 / 37897
 
-- `2025-04-30T20:47:04Z` — **Elena Rossi**: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-04-30T22:42:43Z` — **Elena Rossi**: Harden service-to-service mTLS documentation after incident review
 - `2025-05-01T02:57:58Z` — **Theo Martin**: Fix workflow run stuck in running state behind feature flag
 - `2025-05-01T05:02:37Z` — **Elena Rossi**: Add read-replica routing guidance in docs
@@ -44,3 +43,4 @@ Progress: 26427 / 37897
 - `2025-05-01T18:59:06Z` — **Grace Osei**: perf: Reduce AI cold-start with model warm pool notes after incident review
 - `2025-05-01T20:04:50Z` — **Grace Osei**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2025-05-01T20:17:33Z` — **Marcus Webb**: Add runbook for RAG reindex operations (#9427)
+- `2025-05-01T20:49:33Z` — **Grace Osei**: feat: Add Kubernetes deployment manifests
