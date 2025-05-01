@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26417
-- when: 2025-05-01T15:33:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26418
+- when: 2025-05-01T15:51:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: test
-- message: Add workflow runner failure-path tests after incident review
-- checksum: 0b52767eabbc431389525a03f50ea4d3de1375f1596a9a130faa8ca5716767bf
+- message: test: Add workflow runner failure-path tests
+- checksum: dcf33415a674421c4b4dd2d61a70aff20edb97aa84ed52ee2259e1a7812ade05

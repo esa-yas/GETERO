@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26417 / 37897
+Progress: 26418 / 37897
 
-- `2025-04-30T18:02:44Z` — **Kai Nakamura**: fix: Fix AI JWT forwarding tenant claim
 - `2025-04-30T18:09:08Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI after incident review
 - `2025-04-30T18:48:29Z` — **Marcus Webb**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-04-30T19:11:42Z` — **Marcus Webb**: Parallelize analytics snapshot workers
@@ -44,3 +43,4 @@ Progress: 26417 / 37897
 - `2025-05-01T15:07:22Z` — **Kai Nakamura**: Add workflow runner failure-path tests (#9415)
 - `2025-05-01T15:08:05Z` — **Elena Rossi**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-05-01T15:33:32Z` — **Jonah Blake**: Add workflow runner failure-path tests after incident review
+- `2025-05-01T15:51:48Z` — **Riley Brooks**: test: Add workflow runner failure-path tests
