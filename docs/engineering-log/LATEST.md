@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26408
-- when: 2025-05-01T12:35:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26409
+- when: 2025-05-01T12:47:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: 3924fcdf199eaf27e45e97847ceda6dfc30b808664928f2aae72af2a47515ce5
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 83ad0a92e7c03a9af3ddde044640d707e998dcab07144091ddb4bd1226cdec95
