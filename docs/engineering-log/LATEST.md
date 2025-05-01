@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26402
-- when: 2025-05-01T11:01:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26403
+- when: 2025-05-01T11:06:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests for multi-tenant path
-- checksum: 6e55002a936de06cc54e148eb82f03913574da11c9239afd553e73c6757cd84b
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: f7f297be00f86cb13c1a3208a917a69a68c7c2614c9fad4fb84946327e6e6ada
