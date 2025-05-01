@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26393
-- when: 2025-05-01T06:46:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26394
+- when: 2025-05-01T07:04:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges for multi-tenant path
-- checksum: d970834a28ee7dddfc7284701dbb6e57a13d30369906fa5feb4e54159c135021
+- kind: refactor
+- message: refactor: Refactor authentication service architecture across packages
+- checksum: 61e056890ed30727174854bc68db178f88a3a2a0c2244a003cf22af120f185e2
