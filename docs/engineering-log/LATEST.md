@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26400
-- when: 2025-05-01T09:44:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26401
+- when: 2025-05-01T10:44:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: test
-- message: test: Expand e2e coverage for AI assistant UI across packages
-- checksum: 3b0c05450cc0bcb6dd2ab2872a563218c76af2f5f3ff85a19e3d80034da9f0b7
+- message: Add workflow runner failure-path tests with better error codes
+- checksum: 64272ee7107c3c9d990c08b0d5628a613b8a8ba6e9d4f378fe1201d497d19e8d
