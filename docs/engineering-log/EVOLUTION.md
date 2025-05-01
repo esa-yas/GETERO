@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26419 / 37897
+Progress: 26420 / 37897
 
-- `2025-04-30T18:48:29Z` — **Marcus Webb**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-04-30T19:11:42Z` — **Marcus Webb**: Parallelize analytics snapshot workers
 - `2025-04-30T19:27:25Z` — **Noah Okonkwo**: Add project analytics burndown endpoints across packages
 - `2025-04-30T19:30:21Z` — **Noah Okonkwo**: Fix k8s probe path mismatch for AI service
@@ -44,3 +43,4 @@ Progress: 26419 / 37897
 - `2025-05-01T15:33:32Z` — **Jonah Blake**: Add workflow runner failure-path tests after incident review
 - `2025-05-01T15:51:48Z` — **Riley Brooks**: test: Add workflow runner failure-path tests
 - `2025-05-01T16:16:46Z` — **Elena Rossi**: test: Add load test fixtures for KPI endpoints
+- `2025-05-01T16:24:03Z` — **Jonah Blake**: test: Add workflow runner failure-path tests
