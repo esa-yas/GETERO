@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26390
-- when: 2025-05-01T02:57:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26391
+- when: 2025-05-01T05:02:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state behind feature flag
-- checksum: 04acc893b01e54a740ba9e3d5906ec70d97100603d507c00e87668aca5925f08
+- kind: feat
+- message: Add read-replica routing guidance in docs
+- checksum: 3ce7cb0a2969c731dfee7239c8fd65d16e7a7c712c6743dc3eaae44377b60354
