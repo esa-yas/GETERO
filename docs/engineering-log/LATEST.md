@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26414
-- when: 2025-05-01T14:53:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26415
+- when: 2025-05-01T15:07:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image after incident review
-- checksum: f28738d5413f91381431be0c217b19f8d90cb9fe6534641ee34bc1769dc5682b
+- kind: test
+- message: Add workflow runner failure-path tests (#9415)
+- checksum: 6048af64d1f749fe4920b0507d61481f60a339d170c92f3d96de1ce14c3d03a3
