@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26411
-- when: 2025-05-01T14:29:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26412
+- when: 2025-05-01T14:42:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning behind feature flag
-- checksum: 8bd8ed331b4d4ad81f92ba9ccc6457811b9bdc60efb4ff97cb9ffc08afdbae19
+- kind: test
+- message: Add AI health and rag unit tests across packages
+- checksum: a0ab088baded25ec296dd45fd8ce127804958d446cb05ecd3ea554f4b64d68c3
