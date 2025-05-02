@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26445
-- when: 2025-05-02T15:28:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26446
+- when: 2025-05-02T15:53:06Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: a4ac759d15d276410c0dc7e24f939121594ea94f2fa3c00bce3b322305b14c97
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: b0a0ed6f915499b1aebb247422ecc64b9b9694803ea79095ef3eb4ddb872b569

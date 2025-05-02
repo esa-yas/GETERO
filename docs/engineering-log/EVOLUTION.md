@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26445 / 37897
+Progress: 26446 / 37897
 
-- `2025-05-01T11:36:02Z` — **Hannah Lind**: refactor: Split analytics compute from presentation APIs after incident review
 - `2025-05-01T11:53:24Z` — **Hannah Lind**: feat: Add Prometheus metrics exposition across packages
 - `2025-05-01T12:35:12Z` — **Hannah Lind**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-05-01T12:47:21Z` — **Kai Nakamura**: docs: Add runbook for RAG reindex operations
@@ -44,3 +43,4 @@ Progress: 26445 / 37897
 - `2025-05-02T15:04:39Z` — **Jonah Blake**: Update CI to build AI docker image (#9443)
 - `2025-05-02T15:06:05Z` — **Sofia Park**: Refactor authentication service architecture in API gateway
 - `2025-05-02T15:28:48Z` — **Ava Chen**: Fix analytics timezone bucket edges
+- `2025-05-02T15:53:06Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies
