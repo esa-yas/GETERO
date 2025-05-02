@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26452
-- when: 2025-05-02T17:31:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26453
+- when: 2025-05-02T17:43:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline with better error codes
-- checksum: 607715bbe0e9c7c3f209ae752ec20ca4831088dc1c865d69629243ccf55ff71c
+- message: feat: Add custom saved report builder behind feature flag
+- checksum: 376df62a47fe645430afda5e08744d22e46ea98cdaa7112d185165389ccbc27b
