@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26439
-- when: 2025-05-02T09:24:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26440
+- when: 2025-05-02T10:35:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel with better error codes
-- checksum: 0182a3c90b051e3f48b2e554ef278be0df8ed7c5d3624853fe94ead098aae076
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: b06efbff3ad2150bea6ed8017a792b2a73d594a620f3438b91939e7e8b3b7c33
