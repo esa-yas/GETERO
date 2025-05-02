@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26453
-- when: 2025-05-02T17:43:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26454
+- when: 2025-05-02T17:55:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder behind feature flag
-- checksum: 376df62a47fe645430afda5e08744d22e46ea98cdaa7112d185165389ccbc27b
+- message: Add vector store abstraction for knowledge docs
+- checksum: 6d7a10147a4ee70c80f58c40bbc667fc3b031ca3e8fe9ae66fc1e08cda712efa
