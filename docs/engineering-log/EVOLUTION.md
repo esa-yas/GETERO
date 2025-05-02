@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26450 / 37897
+Progress: 26451 / 37897
 
-- `2025-05-01T14:29:26Z` — **Grace Osei**: docs: Document Kubernetes capacity planning behind feature flag
 - `2025-05-01T14:42:08Z` — **Riley Brooks**: Add AI health and rag unit tests across packages
 - `2025-05-01T14:48:14Z` — **Diego Alvarez**: chore: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-05-01T14:53:13Z` — **Ava Chen**: Update CI to build AI docker image after incident review
@@ -44,3 +43,4 @@ Progress: 26450 / 37897
 - `2025-05-02T16:33:13Z` — **Jonah Blake**: Enforce SSO session policy scaffolding
 - `2025-05-02T16:34:45Z` — **Jonah Blake**: Fix k8s probe path mismatch for AI service across packages
 - `2025-05-02T17:16:22Z` — **Marcus Webb**: feat: Add Kubernetes deployment manifests with better error codes
+- `2025-05-02T17:27:39Z` — **Priya Nair**: Simplify vector metadata schema mapping

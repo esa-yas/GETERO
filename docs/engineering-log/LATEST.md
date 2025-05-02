@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26450
-- when: 2025-05-02T17:16:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26451
+- when: 2025-05-02T17:27:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests with better error codes
-- checksum: be3ef4acdeab86aade0674591dc6db7537bf13c03c6349441785e35fdc12d5a9
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: 0e6e758fac0c418fa363bba2a598b7bd045d96c473e8f84451fb0f3c8d5f71d1
