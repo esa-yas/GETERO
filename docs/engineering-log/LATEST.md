@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26442
-- when: 2025-05-02T14:57:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26443
+- when: 2025-05-02T15:04:39Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add vector store abstraction for knowledge docs in API gateway
-- checksum: c9398c9193ec0e887ef90bb0a760e385a02aad3c17d61ed9fc5fe4b3f5f925c0
+- kind: chore
+- message: Update CI to build AI docker image (#9443)
+- checksum: d53b6f333cb79305fc34a596f103da88cdd6c00b0288f4e6b38035ced936e0a2

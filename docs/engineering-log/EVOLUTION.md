@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26442 / 37897
+Progress: 26443 / 37897
 
-- `2025-05-01T11:06:55Z` — **Riley Brooks**: Tune Postgres work_mem for report queries
 - `2025-05-01T11:20:36Z` — **Riley Brooks**: Add vector store abstraction for knowledge docs behind feature flag
 - `2025-05-01T11:23:40Z` — **Riley Brooks**: feat: Add meeting summary generation workflow across packages
 - `2025-05-01T11:36:02Z` — **Hannah Lind**: refactor: Split analytics compute from presentation APIs after incident review
@@ -44,3 +43,4 @@ Progress: 26442 / 37897
 - `2025-05-02T10:35:50Z` — **Riley Brooks**: test: Add load test fixtures for KPI endpoints
 - `2025-05-02T11:12:51Z` — **Ava Chen**: Align compose healthchecks across services behind feature flag
 - `2025-05-02T14:57:53Z` — **Leo Petrov**: Add vector store abstraction for knowledge docs in API gateway
+- `2025-05-02T15:04:39Z` — **Jonah Blake**: Update CI to build AI docker image (#9443)
