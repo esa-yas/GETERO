@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26436
-- when: 2025-05-02T08:59:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26437
+- when: 2025-05-02T08:59:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: 600a3619a4e70f40fd6e9c294ad14b8c8085741c2393931b659d40ea5e99784c
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints with better error codes
+- checksum: a11eb814bf8133bbc4d57507273d7ed3be6de853c9e4064138fe1bb7375a18d1
