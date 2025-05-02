@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26457
-- when: 2025-05-02T20:39:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26458
+- when: 2025-05-02T22:31:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: test
-- message: Add analytics aggregation integration tests
-- checksum: d3882785b455c1605f864c5574c3246a5e73cba665f5347357279d5d13747e0f
+- message: Add workflow runner failure-path tests after incident review
+- checksum: b811b5999f2e65a64ec35eeee98738cef2c8e4c0d33009da2a07abfd5ebb37a3
