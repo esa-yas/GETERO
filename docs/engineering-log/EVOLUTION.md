@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26435 / 37897
+Progress: 26436 / 37897
 
-- `2025-05-01T07:20:10Z` — **Elena Rossi**: fix: Fix embedding batch size overflow with better error codes
 - `2025-05-01T07:57:00Z` — **Priya Nair**: feat: Add RAG document ingest pipeline
 - `2025-05-01T09:01:34Z` — **Ava Chen**: feat: Add Prometheus metrics exposition in API gateway
 - `2025-05-01T09:29:24Z` — **Priya Nair**: perf: Parallelize analytics snapshot workers
@@ -44,3 +43,4 @@ Progress: 26435 / 37897
 - `2025-05-02T05:52:12Z` — **Sofia Park**: docs: Publish analytics metric catalog
 - `2025-05-02T07:07:29Z` — **Sofia Park**: Expand e2e coverage for AI assistant UI
 - `2025-05-02T07:17:20Z` — **Elena Rossi**: test: Expand e2e coverage for AI assistant UI
+- `2025-05-02T08:59:04Z` — **Jonah Blake**: Upgrade LangChain and FastAPI dependencies
