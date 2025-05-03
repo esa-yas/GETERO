@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26463
-- when: 2025-05-03T12:35:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26464
+- when: 2025-05-03T12:43:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: e4a94f5f2ef577176049c0ad42705721cae5c556bf5099920588fe393d8a6ac0
+- kind: docs
+- message: docs: Document AI microservice threat model across packages
+- checksum: aeed31c46faed75f162789c61d02ab1062e736630bf4d226f32ec46a606c5e62
