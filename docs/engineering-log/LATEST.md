@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26466
-- when: 2025-05-03T15:15:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26467
+- when: 2025-05-03T18:36:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes
-- checksum: 05e500a82336a74f089b1f80079633b3f850c517123a14a802d333966f22ed5d
+- kind: security
+- message: Isolate vector namespaces per organization for multi-tenant path
+- checksum: 7956d4563d9f673a9f9219297b9ccd50beb741fce4c8fbe7a75368f1d29e0b2f
