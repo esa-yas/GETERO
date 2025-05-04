@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26475
-- when: 2025-05-04T17:48:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26476
+- when: 2025-05-04T19:10:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: fcd418973cc2d57bf467ba5bc273906a20f885dd281ca2dc045dec0559be4ccb
+- kind: feat
+- message: Add Kubernetes deployment manifests after incident review
+- checksum: f2702e46ab9d3cec54177eb511f8f6db112680a951b42828e32223773c05e503
