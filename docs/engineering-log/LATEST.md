@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26502
-- when: 2025-05-05T15:31:49Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26503
+- when: 2025-05-05T16:40:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: docs
-- message: Add runbook for RAG reindex operations with better error codes
-- checksum: bcd9c0bbe7f12fb391923a3fe7068ebaafffea4667673c0f7c9c3799dce500cb
+- message: Document AI microservice threat model across packages
+- checksum: bec8364a833b118c85ef8896b017748dbe22ada09e287b6ab86a034d8af404e9
