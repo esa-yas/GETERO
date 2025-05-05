@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26486
-- when: 2025-05-05T08:19:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26487
+- when: 2025-05-05T08:26:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels behind feature flag
-- checksum: ab9f43c56f21f9b194a8f457c8aace0af1396b69e706dcd789cbe5875ef8eb5c
+- kind: test
+- message: test: Add AI health and rag unit tests
+- checksum: 5ad6321deba228a73c813e2ff0691dae55662da6a45163d2379fbce88b650071
