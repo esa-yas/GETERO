@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26501
-- when: 2025-05-05T15:19:40Z
+- commit_index: 26502
+- when: 2025-05-05T15:31:49Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI in API gateway
-- checksum: 4d388709b754b535fe75250ec21c1f354b40e480244131c0b38e522a71063e4a
+- kind: docs
+- message: Add runbook for RAG reindex operations with better error codes
+- checksum: bcd9c0bbe7f12fb391923a3fe7068ebaafffea4667673c0f7c9c3799dce500cb
