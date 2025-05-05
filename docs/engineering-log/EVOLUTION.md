@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26488 / 37897
+Progress: 26489 / 37897
 
-- `2025-05-02T16:34:45Z` — **Jonah Blake**: Fix k8s probe path mismatch for AI service across packages
 - `2025-05-02T17:16:22Z` — **Marcus Webb**: feat: Add Kubernetes deployment manifests with better error codes
 - `2025-05-02T17:27:39Z` — **Priya Nair**: Simplify vector metadata schema mapping
 - `2025-05-02T17:31:15Z` — **Priya Nair**: feat: Add RAG document ingest pipeline with better error codes
@@ -44,3 +43,4 @@ Progress: 26488 / 37897
 - `2025-05-05T08:19:26Z` — **Theo Martin**: feat: Add learning analytics completion funnels behind feature flag
 - `2025-05-05T08:26:58Z` — **Marcus Webb**: test: Add AI health and rag unit tests
 - `2025-05-05T09:02:05Z` — **Elena Rossi**: fix: Fix embedding batch size overflow
+- `2025-05-05T09:29:53Z` — **Leo Petrov**: fix: Fix k8s probe path mismatch for AI service (#9489)
