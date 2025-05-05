@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26490
-- when: 2025-05-05T09:46:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26491
+- when: 2025-05-05T10:04:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow after incident review
-- checksum: 4c867ba81f5836cff0fd61843fc2b99026a003c816fbedd7644644515d3ab347
+- kind: docs
+- message: docs: Document Kubernetes capacity planning after incident review
+- checksum: 99018bd1807d4b9d96d34888781a10fe27553c5cf417078957e87d9587f67df2

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26490 / 37897
+Progress: 26491 / 37897
 
-- `2025-05-02T17:27:39Z` — **Priya Nair**: Simplify vector metadata schema mapping
 - `2025-05-02T17:31:15Z` — **Priya Nair**: feat: Add RAG document ingest pipeline with better error codes
 - `2025-05-02T17:43:56Z` — **Sofia Park**: feat: Add custom saved report builder behind feature flag
 - `2025-05-02T17:55:58Z` — **Leo Petrov**: Add vector store abstraction for knowledge docs
@@ -44,3 +43,4 @@ Progress: 26490 / 37897
 - `2025-05-05T09:02:05Z` — **Elena Rossi**: fix: Fix embedding batch size overflow
 - `2025-05-05T09:29:53Z` — **Leo Petrov**: fix: Fix k8s probe path mismatch for AI service (#9489)
 - `2025-05-05T09:46:39Z` — **Hannah Lind**: feat: Add meeting summary generation workflow after incident review
+- `2025-05-05T10:04:49Z` — **Priya Nair**: docs: Document Kubernetes capacity planning after incident review
