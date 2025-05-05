@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26498
-- when: 2025-05-05T13:13:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26499
+- when: 2025-05-05T13:40:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: 8724dd001f3b89177e0028f55a4d6fea5383bb16f75d3a874edeb1e32b43ee2a
+- message: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: 1277662890e2b1a40c61e35aaa93d9f11fb12a9aff381d2b8b368ff835395600
