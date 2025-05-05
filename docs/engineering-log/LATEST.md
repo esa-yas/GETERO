@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26504
-- when: 2025-05-05T18:22:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26505
+- when: 2025-05-05T18:40:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 58f2de2d98666e479dfb0ef0b2e789ac1199a650b7ae51ce65225315f6ce19e5
+- kind: perf
+- message: Optimize vector similarity search filters by org
+- checksum: f4530d0e63b95b6d24428e8b609f61bbae1334e4eb6d5763a19f86c47005959b

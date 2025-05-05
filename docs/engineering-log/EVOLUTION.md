@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26504 / 37897
+Progress: 26505 / 37897
 
-- `2025-05-03T14:22:33Z` — **Jonah Blake**: feat: Add Kubernetes deployment manifests
 - `2025-05-03T15:15:27Z` — **Elena Rossi**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-05-03T18:36:56Z` — **Noah Okonkwo**: Isolate vector namespaces per organization for multi-tenant path
 - `2025-05-04T00:46:02Z` — **Hannah Lind**: security: Isolate vector namespaces per organization (#9468)
@@ -44,3 +43,4 @@ Progress: 26504 / 37897
 - `2025-05-05T15:31:49Z` — **Noah Okonkwo**: Add runbook for RAG reindex operations with better error codes
 - `2025-05-05T16:40:37Z` — **Amira Hassan**: Document AI microservice threat model across packages
 - `2025-05-05T18:22:06Z` — **Hannah Lind**: Bump Next.js to patched security release
+- `2025-05-05T18:40:25Z` — **Ava Chen**: Optimize vector similarity search filters by org
