@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26507
-- when: 2025-05-05T20:25:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26508
+- when: 2025-05-05T20:51:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges across packages
-- checksum: 91a994e3eab9c149914a7ce780ddf1fdbdc4f3f5e438f369dcb6763474889db2
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 716b1d75a062f2709e88a6fc783dba8f4c72521e631cb098ebb859e3014cf1ec
