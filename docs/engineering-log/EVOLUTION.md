@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26495 / 37897
+Progress: 26496 / 37897
 
-- `2025-05-02T19:15:11Z` — **Diego Alvarez**: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2025-05-02T20:39:39Z` — **Diego Alvarez**: Add analytics aggregation integration tests
 - `2025-05-02T22:31:00Z` — **Noah Okonkwo**: Add workflow runner failure-path tests after incident review
 - `2025-05-03T07:27:51Z` — **Grace Osei**: Upgrade LangChain and FastAPI dependencies across packages
@@ -44,3 +43,4 @@ Progress: 26495 / 37897
 - `2025-05-05T10:40:48Z` — **Sofia Park**: Update CI to build AI docker image
 - `2025-05-05T11:08:22Z` — **Leo Petrov**: Add AI-generated executive report endpoint
 - `2025-05-05T11:17:26Z` — **Grace Osei**: Add custom saved report builder
+- `2025-05-05T12:03:10Z` — **Leo Petrov**: Add chroma vector service to compose stack
