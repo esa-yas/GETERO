@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26478
-- when: 2025-05-04T22:30:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26479
+- when: 2025-05-05T01:31:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests behind feature flag
-- checksum: b051ff806d11113d40b0c89f8e9287857aa7e4562bf6a28d51b27e30b815d118
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs in API gateway
+- checksum: 99f21d95d6d55f2a87485e001fa6d0757b2a5728a94128c3ad74ae0690764df4
