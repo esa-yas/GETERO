@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26503
-- when: 2025-05-05T16:40:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26504
+- when: 2025-05-05T18:22:06Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model across packages
-- checksum: bec8364a833b118c85ef8896b017748dbe22ada09e287b6ab86a034d8af404e9
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 58f2de2d98666e479dfb0ef0b2e789ac1199a650b7ae51ce65225315f6ce19e5
