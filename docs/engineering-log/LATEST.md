@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26491
-- when: 2025-05-05T10:04:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26492
+- when: 2025-05-05T10:08:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning after incident review
-- checksum: 99018bd1807d4b9d96d34888781a10fe27553c5cf417078957e87d9587f67df2
+- kind: test
+- message: Add load test fixtures for KPI endpoints after incident review
+- checksum: 51eb3b30e03ada3e4b3f2584b747c80ac83e0c0121fdad14953b2e2406b400d1
