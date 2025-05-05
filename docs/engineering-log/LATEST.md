@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26487
-- when: 2025-05-05T08:26:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26488
+- when: 2025-05-05T09:02:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: 5ad6321deba228a73c813e2ff0691dae55662da6a45163d2379fbce88b650071
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: b2c0fed99e8b550c2777568ff6139b1935f73ee2369f11a80fc2437255f3492b
