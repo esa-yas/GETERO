@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26509
-- when: 2025-05-05T21:25:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26510
+- when: 2025-05-05T22:14:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack behind feature flag
-- checksum: 47c7dec0cdc1aba49dd82eb9d941e5af688b3a977ca70d042a7ed3673e597df6
+- kind: docs
+- message: Add runbook for RAG reindex operations behind feature flag
+- checksum: 7356e3a5546aed4b1f00c27e34d8663855111c3aebc2828a85c9832169c60553
