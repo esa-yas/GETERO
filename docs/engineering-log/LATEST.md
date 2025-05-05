@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26511
-- when: 2025-05-05T23:03:11Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26512
+- when: 2025-05-05T23:15:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: d27c1481fe6175811d24cde125080b6fc2a26ebc1068c545120f55da1cfe8d85
+- kind: security
+- message: security: Isolate vector namespaces per organization in API gateway
+- checksum: 3594883de762443771628229cc5ea3bca7c72acccbaa4d15de78c7f488d8978f
