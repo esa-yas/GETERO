@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26481
-- when: 2025-05-05T03:06:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26482
+- when: 2025-05-05T05:07:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add LangGraph assistant state machine (#9481)
-- checksum: 3d87a8b24466e74b77a52f36d47d26f6609db826bb17285faabd263ed08d5a43
+- message: Add company knowledge assistant chat API for multi-tenant path
+- checksum: d94e45a9f4d6081025a3aded7505bf33ffff970285d36e7fd61274a9d1d36707
