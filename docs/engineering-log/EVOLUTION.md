@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26482 / 37897
+Progress: 26483 / 37897
 
-- `2025-05-02T15:04:39Z` — **Jonah Blake**: Update CI to build AI docker image (#9443)
 - `2025-05-02T15:06:05Z` — **Sofia Park**: Refactor authentication service architecture in API gateway
 - `2025-05-02T15:28:48Z` — **Ava Chen**: Fix analytics timezone bucket edges
 - `2025-05-02T15:53:06Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 26482 / 37897
 - `2025-05-05T01:36:49Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API behind feature flag
 - `2025-05-05T03:06:30Z` — **Marcus Webb**: feat: Add LangGraph assistant state machine (#9481)
 - `2025-05-05T05:07:47Z` — **Jonah Blake**: Add company knowledge assistant chat API for multi-tenant path
+- `2025-05-05T07:37:55Z` — **Amira Hassan**: docs: Update ADR for vector database choice with better error codes

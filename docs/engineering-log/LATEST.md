@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26482
-- when: 2025-05-05T05:07:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26483
+- when: 2025-05-05T07:37:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API for multi-tenant path
-- checksum: d94e45a9f4d6081025a3aded7505bf33ffff970285d36e7fd61274a9d1d36707
+- kind: docs
+- message: docs: Update ADR for vector database choice with better error codes
+- checksum: 3c9577863ee1b83b20920df27d5ae1888468f87bb0ed1bf55db123e0b40d14a2
