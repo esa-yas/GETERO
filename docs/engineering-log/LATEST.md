@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26539
-- when: 2025-05-06T23:04:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26540
+- when: 2025-05-06T23:21:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests for multi-tenant path
-- checksum: 86f40c8704196620f00466e484f8cb65bb3213370ebc2c0147cd8f2f8bea3083
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: 2fd079b1ac4c0ca9bebad8aea0299eb52aa507c4379cd489223af81789a39899
