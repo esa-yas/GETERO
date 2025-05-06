@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26512
-- when: 2025-05-05T23:15:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26513
+- when: 2025-05-06T00:37:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization in API gateway
-- checksum: 3594883de762443771628229cc5ea3bca7c72acccbaa4d15de78c7f488d8978f
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 8007686a03798530fbd20f511c368f1a7d166cdd17e367ff03bc30d8fd2a61ac
