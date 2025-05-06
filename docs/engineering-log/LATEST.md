@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26529
-- when: 2025-05-06T15:21:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26530
+- when: 2025-05-06T16:17:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: 3a7ba35d3126d95fdfc5baab6d1c82adcba0e9b0a6ef31ea614fcbad3559bce2
+- message: feat: Add meeting summary generation workflow
+- checksum: f96f0fa4866b215062a8e2898326d9256e26937f78cbbfa9d69ecd06d06f9b53
