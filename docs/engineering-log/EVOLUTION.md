@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26519 / 37897
+Progress: 26520 / 37897
 
-- `2025-05-05T01:36:49Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API behind feature flag
 - `2025-05-05T03:06:30Z` — **Marcus Webb**: feat: Add LangGraph assistant state machine (#9481)
 - `2025-05-05T05:07:47Z` — **Jonah Blake**: Add company knowledge assistant chat API for multi-tenant path
 - `2025-05-05T07:37:55Z` — **Amira Hassan**: docs: Update ADR for vector database choice with better error codes
@@ -44,3 +43,4 @@ Progress: 26519 / 37897
 - `2025-05-06T08:44:14Z` — **Elena Rossi**: test: Expand e2e coverage for AI assistant UI
 - `2025-05-06T09:12:16Z` — **Sofia Park**: feat: Add project analytics burndown endpoints
 - `2025-05-06T09:59:17Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API
+- `2025-05-06T10:32:36Z` — **Riley Brooks**: Split analytics compute from presentation APIs after incident review
