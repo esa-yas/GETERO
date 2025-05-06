@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26513
-- when: 2025-05-06T00:37:52Z
+- commit_index: 26514
+- when: 2025-05-06T06:09:50Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: 8007686a03798530fbd20f511c368f1a7d166cdd17e367ff03bc30d8fd2a61ac
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls across packages
+- checksum: 6ebd7c1678647586d705921cbc0091aa46d724f8b7f1b9d672dfdc231b713802
