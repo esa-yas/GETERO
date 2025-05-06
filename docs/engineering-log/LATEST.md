@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26534
-- when: 2025-05-06T19:15:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26535
+- when: 2025-05-06T19:56:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes in API gateway
-- checksum: eb203740c498a3706e78af8ba2ab320958f59a3701fe9af2ed063a0db1f9c510
+- kind: docs
+- message: docs: Document AI microservice threat model
+- checksum: 0ba0c18b9644f17f7b638cb6b4445898ffae386d2e43051d0d96c6d79f49be36
