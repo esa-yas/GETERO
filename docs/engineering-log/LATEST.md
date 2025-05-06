@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26536
-- when: 2025-05-06T20:27:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26537
+- when: 2025-05-06T20:31:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model behind feature flag
-- checksum: 932259ff514f0917f39a8c5f993e91388dc624d2b06df5f49947071fd090ba06
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: e01aff279e9d6697c2bc145af26c952634eeec03e8a458867c5ff1748a7fe233
