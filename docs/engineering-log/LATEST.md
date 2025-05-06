@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26538
-- when: 2025-05-06T21:28:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26539
+- when: 2025-05-06T23:04:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks after incident review
-- checksum: efbdb0b4d78aa4aa5531b53521fdea76036961e3b8fb33771a2c6250cbddb3ae
+- kind: test
+- message: test: Add workflow runner failure-path tests for multi-tenant path
+- checksum: 86f40c8704196620f00466e484f8cb65bb3213370ebc2c0147cd8f2f8bea3083
