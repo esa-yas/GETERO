@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26532
-- when: 2025-05-06T17:32:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26533
+- when: 2025-05-06T17:50:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI-generated executive report endpoint
-- checksum: ddae799f27a834b80c8ac043c2e05d6294cbd5e5fa3a5b6bd0ce281517cfed43
+- message: Add AI tutoring agent for LMS lessons
+- checksum: 2629b0e338a3673b1ab12b8f93dbb3198280437a6f3a61fc6dc28263fa41b963
