@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26518
-- when: 2025-05-06T09:12:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26519
+- when: 2025-05-06T09:59:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: 4b9116eb707f64a0a4e03e6184e6930fc1ffcc2169e520dfb52cd2e7b76e7568
+- message: feat: Add company knowledge assistant chat API
+- checksum: 290e70d067f85b04beb938ff3ee1664a25a7354419f052acf65f1e1bb0016a41

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26518 / 37897
+Progress: 26519 / 37897
 
-- `2025-05-05T01:31:29Z` — **Jonah Blake**: refactor: Split analytics compute from presentation APIs in API gateway
 - `2025-05-05T01:36:49Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API behind feature flag
 - `2025-05-05T03:06:30Z` — **Marcus Webb**: feat: Add LangGraph assistant state machine (#9481)
 - `2025-05-05T05:07:47Z` — **Jonah Blake**: Add company knowledge assistant chat API for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26518 / 37897
 - `2025-05-06T08:32:48Z` — **Elena Rossi**: Add natural language analytics query agent with better error codes
 - `2025-05-06T08:44:14Z` — **Elena Rossi**: test: Expand e2e coverage for AI assistant UI
 - `2025-05-06T09:12:16Z` — **Sofia Park**: feat: Add project analytics burndown endpoints
+- `2025-05-06T09:59:17Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API
