@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26514 / 37897
+Progress: 26515 / 37897
 
-- `2025-05-04T17:48:48Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service
 - `2025-05-04T19:10:35Z` — **Hannah Lind**: Add Kubernetes deployment manifests after incident review
 - `2025-05-04T19:48:21Z` — **Hannah Lind**: feat: Add AI-generated executive report endpoint
 - `2025-05-04T22:30:09Z` — **Amira Hassan**: test: Add AI health and rag unit tests behind feature flag
@@ -44,3 +43,4 @@ Progress: 26514 / 37897
 - `2025-05-05T23:15:18Z` — **Marcus Webb**: security: Isolate vector namespaces per organization in API gateway
 - `2025-05-06T00:37:52Z` — **Kai Nakamura**: chore: Update CI to build AI docker image
 - `2025-05-06T06:09:50Z` — **Kai Nakamura**: security: Add allowlist for outbound AI tool calls across packages
+- `2025-05-06T07:35:08Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests behind feature flag
