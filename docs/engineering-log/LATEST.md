@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26547
-- when: 2025-05-07T09:58:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26548
+- when: 2025-05-07T10:38:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: e1ec7635bd712245aab1766c6df268876cb912a9de6580edd269d230d08d0056
+- kind: feat
+- message: feat: Add project analytics burndown endpoints after incident review
+- checksum: 26ad2dbde4816fbf3bae55bbf321b107ce665ff54456748d1e5c4b2ff2d8e61c
