@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26569
-- when: 2025-05-07T19:06:57Z
+- commit_index: 26570
+- when: 2025-05-07T19:13:23Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: da0681d54a39e84b467fc629c5e25729a5ad5d62c24022709a6a0d9470177e08
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback (#9570)
+- checksum: 7698506f178782a78bb906dbbe9919b4898a194e0b893e185588804220261541
