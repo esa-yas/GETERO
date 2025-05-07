@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26552
-- when: 2025-05-07T12:13:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26553
+- when: 2025-05-07T12:55:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: 3acc4e7527783e82636d6cb8b7e3a4bc1e753ce97bad554b474ef167dd8a5777
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls behind feature flag
+- checksum: 75fd79112e755c9e1238da7db057dca5551b04f8e8b0bc8d2190686164fc1d87
