@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26567
-- when: 2025-05-07T18:10:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26568
+- when: 2025-05-07T18:52:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint (#9567)
-- checksum: eb410d431515f461c1217b2b0df08abf504c5aa20077cb234311e4681931713c
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 57479e36c48bdf42d3efb86e2a5ce575860e4dffe40030a0288a3403f8118003
