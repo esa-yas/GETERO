@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26546
-- when: 2025-05-07T08:55:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26547
+- when: 2025-05-07T09:58:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules
-- checksum: e092e3a321ec620d183deb37ac747bef4203a0d84b401f4a6b4fbc028edc0ad8
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: e1ec7635bd712245aab1766c6df268876cb912a9de6580edd269d230d08d0056

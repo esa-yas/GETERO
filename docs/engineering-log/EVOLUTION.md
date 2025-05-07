@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26546 / 37897
+Progress: 26547 / 37897
 
-- `2025-05-05T20:25:02Z` — **Jonah Blake**: Fix analytics timezone bucket edges across packages
 - `2025-05-05T20:51:32Z` — **Marcus Webb**: Add allowlist for outbound AI tool calls
 - `2025-05-05T21:25:51Z` — **Ava Chen**: feat: Add chroma vector service to compose stack behind feature flag
 - `2025-05-05T22:14:02Z` — **Jonah Blake**: Add runbook for RAG reindex operations behind feature flag
@@ -44,3 +43,4 @@ Progress: 26546 / 37897
 - `2025-05-07T07:15:28Z` — **Ava Chen**: Expand e2e coverage for AI assistant UI
 - `2025-05-07T08:42:06Z` — **Marcus Webb**: feat: Add employee analytics retention metrics across packages
 - `2025-05-07T08:55:37Z` — **Grace Osei**: Extract AI client gateway from API modules
+- `2025-05-07T09:58:39Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
