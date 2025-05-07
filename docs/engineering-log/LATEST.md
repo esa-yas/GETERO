@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26558
-- when: 2025-05-07T14:53:07Z
+- commit_index: 26559
+- when: 2025-05-07T15:18:17Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim across packages
-- checksum: 1b85252e9211e066ad5e38f1a29c7aadf8b26a188ac00964251dbdfa21b9576d
+- kind: docs
+- message: Update ADR for vector database choice in API gateway
+- checksum: bdd4a4617f7e6c3b908e26a4b3b6f5cbd63d71689b5e27b136223b99e56a3953

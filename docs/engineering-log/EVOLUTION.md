@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26558 / 37897
+Progress: 26559 / 37897
 
-- `2025-05-06T09:59:17Z` — **Jonah Blake**: feat: Add company knowledge assistant chat API
 - `2025-05-06T10:32:36Z` — **Riley Brooks**: Split analytics compute from presentation APIs after incident review
 - `2025-05-06T10:36:35Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI across packages
 - `2025-05-06T11:36:04Z` — **Marcus Webb**: Align compose healthchecks across services
@@ -44,3 +43,4 @@ Progress: 26558 / 37897
 - `2025-05-07T14:37:42Z` — **Diego Alvarez**: Add AI health and rag unit tests
 - `2025-05-07T14:42:42Z` — **Priya Nair**: Add workflow runner failure-path tests
 - `2025-05-07T14:53:07Z` — **Diego Alvarez**: fix: Fix AI JWT forwarding tenant claim across packages
+- `2025-05-07T15:18:17Z` — **Diego Alvarez**: Update ADR for vector database choice in API gateway
