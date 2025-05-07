@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26570
-- when: 2025-05-07T19:13:23Z
+- commit_index: 26571
+- when: 2025-05-07T19:17:59Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback (#9570)
-- checksum: 7698506f178782a78bb906dbbe9919b4898a194e0b893e185588804220261541
+- kind: chore
+- message: chore: Update CI to build AI docker image (#9571)
+- checksum: 0b312827c7dc6c4b79df0d2c880ad33c76b8beba8c9258a6d4dd6beed2eefac2
