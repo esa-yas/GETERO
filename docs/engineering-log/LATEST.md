@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26550
-- when: 2025-05-07T11:29:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26551
+- when: 2025-05-07T12:10:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests with better error codes
-- checksum: 5bc0ef7da8852a166af04aac72f58ee2b35e07d86c7b3e7b609dde0bf4f11949
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: c2f72328ccc165fd54e38d6499c84cabe6fb069ed5f3b10bf8d4e3e03bef8080
