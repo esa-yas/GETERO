@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26575
-- when: 2025-05-07T20:01:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26576
+- when: 2025-05-07T20:54:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests in API gateway
-- checksum: 0dd636836222d240229d11fd482cab8b722b8343d3cb617da8d99b16ab6989c2
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org behind feature flag
+- checksum: bff0fd7b520881cbd652ac78030a90fa258310c3130ef045549c8039a83e1223

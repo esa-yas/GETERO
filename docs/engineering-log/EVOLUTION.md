@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26575 / 37897
+Progress: 26576 / 37897
 
-- `2025-05-06T20:27:27Z` — **Jonah Blake**: Document AI microservice threat model behind feature flag
 - `2025-05-06T20:31:36Z` — **Grace Osei**: security: Add allowlist for outbound AI tool calls
 - `2025-05-06T21:28:16Z` — **Theo Martin**: perf: Cache embedding results for duplicate chunks after incident review
 - `2025-05-06T23:04:40Z` — **Grace Osei**: test: Add workflow runner failure-path tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26575 / 37897
 - `2025-05-07T19:33:09Z` — **Sofia Park**: security: Isolate vector namespaces per organization with better error codes
 - `2025-05-07T19:48:59Z` — **Amira Hassan**: Fix RAG retriever empty corpus fallback
 - `2025-05-07T20:01:01Z` — **Elena Rossi**: Add analytics aggregation integration tests in API gateway
+- `2025-05-07T20:54:13Z` — **Theo Martin**: perf: Optimize vector similarity search filters by org behind feature flag
