@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26554
-- when: 2025-05-07T13:34:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26555
+- when: 2025-05-07T14:13:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests in API gateway
-- checksum: 6d47d3643bc03464fe5f44986849ef0e5dcda5d3bc1b71ae331eb19a137bff92
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: 082753860f69874a1ab71b2abf45c5c926e8ace195a4ee68118325bd52f0ea49
