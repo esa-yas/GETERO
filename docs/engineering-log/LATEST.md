@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26573
-- when: 2025-05-07T19:33:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26574
+- when: 2025-05-07T19:48:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization with better error codes
-- checksum: 0049eab4a12983eb4cb2852aa21696414f30ea1f15179ba15e48af2d17c57dce
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 1c3fcc05f24bd2e3c12562584210f53eb7b68a510b4d2f2c9bdf2f6f101b8aa5
