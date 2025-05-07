@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26541
-- when: 2025-05-07T00:09:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26542
+- when: 2025-05-07T01:07:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding
-- checksum: c7d29556ced48cd06c576f4f21f7e375d3b9d8ae3abad0bb25e59aa715a96c7f
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies across packages
+- checksum: 91a382fe1c486f21cc11249fa02635daaa071699359aaa3f206734809b2ab8e6
