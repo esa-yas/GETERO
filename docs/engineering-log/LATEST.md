@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26551
-- when: 2025-05-07T12:10:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26552
+- when: 2025-05-07T12:13:49Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: c2f72328ccc165fd54e38d6499c84cabe6fb069ed5f3b10bf8d4e3e03bef8080
+- kind: test
+- message: test: Add analytics aggregation integration tests with better error codes
+- checksum: 3acc4e7527783e82636d6cb8b7e3a4bc1e753ce97bad554b474ef167dd8a5777
