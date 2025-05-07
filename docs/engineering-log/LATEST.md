@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26576
-- when: 2025-05-07T20:54:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26577
+- when: 2025-05-07T21:54:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Optimize vector similarity search filters by org behind feature flag
-- checksum: bff0fd7b520881cbd652ac78030a90fa258310c3130ef045549c8039a83e1223
+- message: perf: Cache embedding results for duplicate chunks
+- checksum: f0cdf81d1e22532cdf0994fe27c15decc941926a729a6a286d9284a570d94f63
