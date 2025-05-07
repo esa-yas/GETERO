@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26549
-- when: 2025-05-07T11:19:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26550
+- when: 2025-05-07T11:29:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add analytics dashboards and widgets schema for multi-tenant path
-- checksum: 8ef16931f454ca14f15c02dfe28193022d8fa2b691d52cbed390d38151a40644
+- kind: test
+- message: test: Add workflow runner failure-path tests with better error codes
+- checksum: 5bc0ef7da8852a166af04aac72f58ee2b35e07d86c7b3e7b609dde0bf4f11949
