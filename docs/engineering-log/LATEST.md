@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26593
-- when: 2025-05-08T13:08:29Z
+- commit_index: 26594
+- when: 2025-05-08T13:55:34Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services for multi-tenant path
-- checksum: 444628685cc5d0d218125a9ceaabfc3777c68e5a0ebc970691153b0ae5e5e209
+- kind: feat
+- message: Add Redis cache layer for analytics snapshots for multi-tenant path
+- checksum: 5bb9c1d0f800ba3d50f5e1bf2e2f09de05f074cd7a6b58a6d48986a6039bacd1
