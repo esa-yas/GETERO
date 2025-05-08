@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26580 / 37897
+Progress: 26581 / 37897
 
-- `2025-05-07T00:09:57Z` — **Hannah Lind**: security: Enforce SSO session policy scaffolding
 - `2025-05-07T01:07:23Z` — **Sofia Park**: Upgrade LangChain and FastAPI dependencies across packages
 - `2025-05-07T02:10:06Z` — **Noah Okonkwo**: fix: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-05-07T07:15:28Z` — **Ava Chen**: Expand e2e coverage for AI assistant UI
@@ -44,3 +43,4 @@ Progress: 26580 / 37897
 - `2025-05-08T01:12:51Z` — **Elena Rossi**: Add load test fixtures for KPI endpoints after incident review
 - `2025-05-08T05:26:30Z` — **Jonah Blake**: Document AI microservice threat model
 - `2025-05-08T08:38:01Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping
+- `2025-05-08T08:49:37Z` — **Amira Hassan**: docs: Update ADR for vector database choice

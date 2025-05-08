@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26580
-- when: 2025-05-08T08:38:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26581
+- when: 2025-05-08T08:49:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 22b74009c65581a97c44181da98b3414002c09390385ecdbe75ebc07478cba31
+- kind: docs
+- message: docs: Update ADR for vector database choice
+- checksum: ab4766226b59ac7f5821c10d3cc5699e51559a6145e819364d417982793eaf7e
