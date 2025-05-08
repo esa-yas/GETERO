@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26599
-- when: 2025-05-08T17:33:19Z
+- commit_index: 26600
+- when: 2025-05-08T18:00:45Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping with better error codes
-- checksum: 225d7bee1304480c62498b9bccef615776899cf38a8829a92cff6df60761128e
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 49a6b09d14f9b5d976b214781c79d4a463d8696944ca035903c86869224f2750
