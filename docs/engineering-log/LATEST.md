@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26597
-- when: 2025-05-08T15:37:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26598
+- when: 2025-05-08T15:39:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add automated workflow definition model behind feature flag
-- checksum: 31e340f10acb4bf59ffeeea1f467361e7ff61a34d33c3ffa17233604d6a59460
+- message: Add vector store abstraction for knowledge docs in API gateway
+- checksum: 7e80fa15a3bf595ba36e5affd9994a7a0af0a8b44e0185c1797339e53fa38e80
