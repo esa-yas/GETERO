@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26587
-- when: 2025-05-08T10:16:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26588
+- when: 2025-05-08T11:11:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons
-- checksum: 6ea47d0aa60f042ed6ba655bcaac4ed0debb2bcbce519fa49f2529e3120a8227
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: cb4218f8beb1ff354212aca82a0fbd0ecf98a1b5d7b9156e75e6a48e3a2158e5
