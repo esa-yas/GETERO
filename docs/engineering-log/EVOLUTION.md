@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26595 / 37897
+Progress: 26596 / 37897
 
-- `2025-05-07T14:37:42Z` — **Diego Alvarez**: Add AI health and rag unit tests
 - `2025-05-07T14:42:42Z` — **Priya Nair**: Add workflow runner failure-path tests
 - `2025-05-07T14:53:07Z` — **Diego Alvarez**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-05-07T15:18:17Z` — **Diego Alvarez**: Update ADR for vector database choice in API gateway
@@ -44,3 +43,4 @@ Progress: 26595 / 37897
 - `2025-05-08T13:08:29Z` — **Jonah Blake**: chore: Align compose healthchecks across services for multi-tenant path
 - `2025-05-08T13:55:34Z` — **Jonah Blake**: Add Redis cache layer for analytics snapshots for multi-tenant path
 - `2025-05-08T14:56:08Z` — **Amira Hassan**: fix: Fix embedding batch size overflow with better error codes
+- `2025-05-08T15:20:02Z` — **Amira Hassan**: perf: Reduce AI cold-start with model warm pool notes in API gateway
