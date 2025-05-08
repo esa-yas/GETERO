@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26601
-- when: 2025-05-08T18:34:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26602
+- when: 2025-05-08T18:51:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests (#9601)
-- checksum: 0319057b15fc03d7a3c365fac963e41dd41d8f0871d85df916dc2097e20692f0
+- kind: refactor
+- message: Extract AI client gateway from API modules across packages
+- checksum: 09fe2c29bb5adc10ab6bd936580bb4487b103cb9df701e631e9c66255687c6c4
