@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26603
-- when: 2025-05-08T20:15:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26604
+- when: 2025-05-08T20:44:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs after incident review
-- checksum: 43758fc3798b8585fceecfb5b703f95f310da5f3931d0e99388fd63b959add86
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org after incident review
+- checksum: 43174406dbef5d58e617cb52baf33d71d8f56ff2b32064b3ab398b2e439b758f
