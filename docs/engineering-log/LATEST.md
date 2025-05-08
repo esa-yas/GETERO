@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26586
-- when: 2025-05-08T10:07:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26587
+- when: 2025-05-08T10:16:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: 886cba7fe858179e006367da84735192821e3f2ccc434142ddddf31c70b79704
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons
+- checksum: 6ea47d0aa60f042ed6ba655bcaac4ed0debb2bcbce519fa49f2529e3120a8227
