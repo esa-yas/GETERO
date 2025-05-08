@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26592
-- when: 2025-05-08T13:06:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26593
+- when: 2025-05-08T13:08:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes after incident review
-- checksum: 1adb401d33aa6daf28d19f7b08ff2280ec7e073ce6ec9f6e4c1605f5bdf004ae
+- kind: chore
+- message: chore: Align compose healthchecks across services for multi-tenant path
+- checksum: 444628685cc5d0d218125a9ceaabfc3777c68e5a0ebc970691153b0ae5e5e209
