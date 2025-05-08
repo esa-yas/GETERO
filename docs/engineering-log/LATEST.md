@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26604
-- when: 2025-05-08T20:44:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26605
+- when: 2025-05-08T21:13:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org after incident review
-- checksum: 43174406dbef5d58e617cb52baf33d71d8f56ff2b32064b3ab398b2e439b758f
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI with better error codes
+- checksum: 077c2b0e8a630c5f8989e7fb2888910c6ba0df3c068e42d1826a157fbf025992
