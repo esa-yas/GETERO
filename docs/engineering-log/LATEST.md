@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26579
-- when: 2025-05-08T05:26:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26580
+- when: 2025-05-08T08:38:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model
-- checksum: 5d757cbddf876501d36d4da04378a92e84c7e9279fbf58615dffcc60915f7824
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 22b74009c65581a97c44181da98b3414002c09390385ecdbe75ebc07478cba31
