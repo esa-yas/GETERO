@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26623
-- when: 2025-05-09T11:16:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26624
+- when: 2025-05-09T11:27:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics
-- checksum: 3692938a3c6e153b0edb73d4a518e03f6a0464c242490448cad38c40f78cb3ad
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: 5e599057d3d08dedca5854c27548e0e8c28d59638202a70da323f9317f449432
