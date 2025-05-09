@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26607 / 37897
+Progress: 26608 / 37897
 
-- `2025-05-07T18:52:46Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping
 - `2025-05-07T19:06:57Z` — **Diego Alvarez**: perf: Reduce AI cold-start with model warm pool notes
 - `2025-05-07T19:13:23Z` — **Diego Alvarez**: fix: Fix RAG retriever empty corpus fallback (#9570)
 - `2025-05-07T19:17:59Z` — **Diego Alvarez**: chore: Update CI to build AI docker image (#9571)
@@ -44,3 +43,4 @@ Progress: 26607 / 37897
 - `2025-05-08T21:13:13Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2025-05-09T04:13:59Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2025-05-09T05:21:11Z` — **Elena Rossi**: Add chroma vector service to compose stack with better error codes
+- `2025-05-09T05:22:32Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack

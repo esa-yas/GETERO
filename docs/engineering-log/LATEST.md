@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26607
-- when: 2025-05-09T05:21:11Z
+- commit_index: 26608
+- when: 2025-05-09T05:22:32Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Add chroma vector service to compose stack with better error codes
-- checksum: b6fbb65fbe1991b0ae923fd7d8d90b8231bd3ceb174c5df30cf17336a367d899
+- message: feat: Add chroma vector service to compose stack
+- checksum: 916781871a4146287c39a817535b23ae37f2eaabcb0c7228c3fa7348221d9a86
