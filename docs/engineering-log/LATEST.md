@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26622
-- when: 2025-05-09T11:00:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26623
+- when: 2025-05-09T11:16:22Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: eb975b8b8eff4b53f4c6639e546d5dc502ccac6d498e9b4d31efd62291daef26
+- kind: feat
+- message: feat: Add employee analytics retention metrics
+- checksum: 3692938a3c6e153b0edb73d4a518e03f6a0464c242490448cad38c40f78cb3ad
