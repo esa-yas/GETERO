@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26624
-- when: 2025-05-09T11:27:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26625
+- when: 2025-05-09T12:33:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 5e599057d3d08dedca5854c27548e0e8c28d59638202a70da323f9317f449432
+- kind: feat
+- message: Add RAG document ingest pipeline for multi-tenant path
+- checksum: 013ce03c8534657414b74aa68f35cdc122334a38bcabebbb8584de869fe5a997
