@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26605
-- when: 2025-05-08T21:13:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26606
+- when: 2025-05-09T04:13:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI with better error codes
-- checksum: 077c2b0e8a630c5f8989e7fb2888910c6ba0df3c068e42d1826a157fbf025992
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback for multi-tenant path
+- checksum: d93c2d6d4919a0cd9e6450cf9ca7510c5b7e5e24c0a450f1f5c1964bd57562e8
