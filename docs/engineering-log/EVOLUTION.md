@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26628 / 37897
+Progress: 26629 / 37897
 
-- `2025-05-08T11:27:22Z` — **Diego Alvarez**: Add custom saved report builder behind feature flag
 - `2025-05-08T12:46:38Z` — **Theo Martin**: Enforce SSO session policy scaffolding behind feature flag
 - `2025-05-08T12:48:03Z` — **Theo Martin**: Fix Grafana dashboard JSON invalid panel (#9591)
 - `2025-05-08T13:06:27Z` — **Hannah Lind**: Reduce AI cold-start with model warm pool notes after incident review
@@ -44,3 +43,4 @@ Progress: 26628 / 37897
 - `2025-05-09T12:35:33Z` — **Kai Nakamura**: Add chroma vector service to compose stack (#9626)
 - `2025-05-09T13:00:51Z` — **Ava Chen**: Add learning analytics completion funnels (#9627)
 - `2025-05-09T14:08:11Z` — **Diego Alvarez**: test: Add AI health and rag unit tests
+- `2025-05-09T14:36:22Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs
