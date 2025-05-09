@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26635
-- when: 2025-05-09T18:13:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26636
+- when: 2025-05-09T18:29:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition with better error codes
-- checksum: e9c34a39b1342178d3b14964ef5207715ac7b33bd53e154e103418507cb810bb
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 696dee9567c71943d205dda845c1e055c504f8ff663af36c7c5683b18ecf2864
