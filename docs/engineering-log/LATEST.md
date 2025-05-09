@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26613
-- when: 2025-05-09T08:20:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26614
+- when: 2025-05-09T08:36:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent
-- checksum: cef28ab813f4956c0a59e51b4e1aa34f9600653c33c5e019541b1d00d98ca7f8
+- kind: security
+- message: security: Harden service-to-service mTLS documentation across packages
+- checksum: 6afc61ea3a4a22e84a4a95164038a02dfe31da7f577d2305083cd529e9e9502d
