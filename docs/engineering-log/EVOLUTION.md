@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26642 / 37897
+Progress: 26643 / 37897
 
-- `2025-05-08T20:15:14Z` — **Leo Petrov**: feat: Add vector store abstraction for knowledge docs after incident review
 - `2025-05-08T20:44:09Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org after incident review
 - `2025-05-08T21:13:13Z` — **Amira Hassan**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2025-05-09T04:13:59Z` — **Ava Chen**: Fix RAG retriever empty corpus fallback for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26642 / 37897
 - `2025-05-09T21:32:09Z` — **Riley Brooks**: Upgrade LangChain and FastAPI dependencies
 - `2025-05-09T22:19:54Z` — **Leo Petrov**: feat: Add distributed tracing hooks
 - `2025-05-09T23:26:57Z` — **Hannah Lind**: chore: Bump Next.js to patched security release (#9642)
+- `2025-05-09T23:33:08Z` — **Hannah Lind**: Add allowlist for outbound AI tool calls across packages

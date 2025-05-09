@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26642
-- when: 2025-05-09T23:26:57Z
+- commit_index: 26643
+- when: 2025-05-09T23:33:08Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release (#9642)
-- checksum: 77ee2b857e5b40de7ef8ec74e7e8749fb983df37cc7b0f7de7671973877c6e34
+- kind: security
+- message: Add allowlist for outbound AI tool calls across packages
+- checksum: 132b3d5e668a2da03676cd09ceef41a5d53388c9abb17579bf5828bb03de3852
