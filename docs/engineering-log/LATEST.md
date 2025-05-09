@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26621
-- when: 2025-05-09T10:53:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26622
+- when: 2025-05-09T11:00:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries across packages
-- checksum: 1d5d0c7d9f49f5388bf60c98891ac4877f22f6ba52304d784a077d7ca296767d
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: eb975b8b8eff4b53f4c6639e546d5dc502ccac6d498e9b4d31efd62291daef26
