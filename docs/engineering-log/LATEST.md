@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26616
-- when: 2025-05-09T09:39:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26617
+- when: 2025-05-09T09:52:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image for multi-tenant path
-- checksum: adcb45ad59c435c87ad94eda7e58ef4ed3f8c98043d6171c559715b2c6ca8e81
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 9b354f2eff5da7a8d9b9306f4af366aa6bce1e4692564e4358f4861b81a116cf

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26616 / 37897
+Progress: 26617 / 37897
 
-- `2025-05-07T21:54:40Z` — **Leo Petrov**: perf: Cache embedding results for duplicate chunks
 - `2025-05-08T01:12:51Z` — **Elena Rossi**: Add load test fixtures for KPI endpoints after incident review
 - `2025-05-08T05:26:30Z` — **Jonah Blake**: Document AI microservice threat model
 - `2025-05-08T08:38:01Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping
@@ -44,3 +43,4 @@ Progress: 26616 / 37897
 - `2025-05-09T08:36:28Z` — **Leo Petrov**: security: Harden service-to-service mTLS documentation across packages
 - `2025-05-09T08:58:55Z` — **Jonah Blake**: Fix RAG retriever empty corpus fallback
 - `2025-05-09T09:39:38Z` — **Jonah Blake**: chore: Update CI to build AI docker image for multi-tenant path
+- `2025-05-09T09:52:33Z` — **Theo Martin**: docs: Add runbook for RAG reindex operations
