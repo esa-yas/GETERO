@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26611
-- when: 2025-05-09T07:09:14Z
+- commit_index: 26612
+- when: 2025-05-09T07:11:59Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback (#9611)
-- checksum: 23962eeead3e56c536974ece62d7766d7642689bf8721ed8321ee7a71f4e70a8
+- kind: test
+- message: Add analytics aggregation integration tests in API gateway
+- checksum: 98f9755d75db2b3987bb489c2a0c665c4c1b2898bf7ae1dbe2432a148830a23a
