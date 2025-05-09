@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26641
-- when: 2025-05-09T22:19:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26642
+- when: 2025-05-09T23:26:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks
-- checksum: c71154650c482bf29ef049e4e0d51bfc5d5dcc4c9242bd8a23241a48eb51df08
+- kind: chore
+- message: chore: Bump Next.js to patched security release (#9642)
+- checksum: 77ee2b857e5b40de7ef8ec74e7e8749fb983df37cc7b0f7de7671973877c6e34
