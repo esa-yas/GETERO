@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26625 / 37897
+Progress: 26626 / 37897
 
-- `2025-05-08T10:07:13Z` — **Marcus Webb**: docs: Document AI microservice threat model
 - `2025-05-08T10:16:27Z` — **Kai Nakamura**: Add AI tutoring agent for LMS lessons
 - `2025-05-08T11:11:19Z` — **Noah Okonkwo**: Fix analytics timezone bucket edges
 - `2025-05-08T11:27:22Z` — **Diego Alvarez**: Add custom saved report builder behind feature flag
@@ -44,3 +43,4 @@ Progress: 26625 / 37897
 - `2025-05-09T11:16:22Z` — **Elena Rossi**: feat: Add employee analytics retention metrics
 - `2025-05-09T11:27:07Z` — **Jonah Blake**: fix: Fix workflow run stuck in running state
 - `2025-05-09T12:33:39Z` — **Marcus Webb**: Add RAG document ingest pipeline for multi-tenant path
+- `2025-05-09T12:35:33Z` — **Kai Nakamura**: Add chroma vector service to compose stack (#9626)
