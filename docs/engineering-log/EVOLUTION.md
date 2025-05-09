@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26637 / 37897
+Progress: 26638 / 37897
 
-- `2025-05-08T15:39:07Z` — **Grace Osei**: Add vector store abstraction for knowledge docs in API gateway
 - `2025-05-08T17:33:19Z` — **Leo Petrov**: refactor: Simplify vector metadata schema mapping with better error codes
 - `2025-05-08T18:00:45Z` — **Leo Petrov**: Cache embedding results for duplicate chunks
 - `2025-05-08T18:34:10Z` — **Jonah Blake**: Add Kubernetes deployment manifests (#9601)
@@ -44,3 +43,4 @@ Progress: 26637 / 37897
 - `2025-05-09T18:13:39Z` — **Amira Hassan**: feat: Add Prometheus metrics exposition with better error codes
 - `2025-05-09T18:29:15Z` — **Leo Petrov**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2025-05-09T18:31:37Z` — **Theo Martin**: security: Harden service-to-service mTLS documentation (#9637)
+- `2025-05-09T19:32:17Z` — **Riley Brooks**: fix: Fix embedding batch size overflow

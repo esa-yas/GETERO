@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26637
-- when: 2025-05-09T18:31:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26638
+- when: 2025-05-09T19:32:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation (#9637)
-- checksum: d1998ac70e6ccafb138f2acc6fd13d4e1f2a047464ae0beab6aaa14abf2536f9
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: b92c8547a4d7021c5a2bdd1363c904fc9b3f2e04022e4ac295bf0f9405c901b8
