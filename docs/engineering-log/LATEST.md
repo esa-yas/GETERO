@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26653
-- when: 2025-05-10T18:43:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26654
+- when: 2025-05-10T20:40:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI after incident review
-- checksum: 494ccc47eb530e01ce7ce30fbf2f105e28a04b9ab822009fb9ba031318aabbab
+- kind: feat
+- message: feat: Add Prometheus metrics exposition
+- checksum: 573fd71db43ca254e1720cc7e2229334d9698c90514e6e543c5efbad9b462452
