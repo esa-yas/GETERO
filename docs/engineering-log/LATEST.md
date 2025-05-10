@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26650
-- when: 2025-05-10T14:54:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26651
+- when: 2025-05-10T15:38:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 27e3292eb71d04dc0201343f499fe6ac66d09379fafc2a0e768a27a108b0decb
+- kind: chore
+- message: Bump Next.js to patched security release in API gateway
+- checksum: 2a139ea7d1bb185bdfd83be2aacc790a16a806a36b7787d9d2c531df5b308345
