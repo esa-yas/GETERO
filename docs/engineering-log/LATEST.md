@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26648
-- when: 2025-05-10T11:22:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26649
+- when: 2025-05-10T12:06:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: ecbfd8aa9960b7ea109bbfa7735db967482333d20e741c9faa6454de00b3e1ea
+- kind: feat
+- message: feat: Add automated workflow definition model behind feature flag
+- checksum: 191d51ff442a2c5fee7038ff4b2fd2bb46d973cc7a195ac8efab217e97d1369f
