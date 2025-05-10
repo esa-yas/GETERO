@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26643
-- when: 2025-05-09T23:33:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26644
+- when: 2025-05-10T02:21:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls across packages
-- checksum: 132b3d5e668a2da03676cd09ceef41a5d53388c9abb17579bf5828bb03de3852
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema with better error codes
+- checksum: e7330737f1adb30fe17f11a5331fffcf2367f175a48bdc31715d4bdb070d948b
