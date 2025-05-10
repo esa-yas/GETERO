@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26647
-- when: 2025-05-10T10:39:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26648
+- when: 2025-05-10T11:22:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules (#9647)
-- checksum: 4099e9e4dae28dda798ca92dfdcb78a4edf9b2a61e2b3af5ceaa6c552deaa081
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: ecbfd8aa9960b7ea109bbfa7735db967482333d20e741c9faa6454de00b3e1ea

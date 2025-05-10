@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26647 / 37897
+Progress: 26648 / 37897
 
-- `2025-05-09T05:22:32Z` — **Elena Rossi**: feat: Add chroma vector service to compose stack
 - `2025-05-09T05:45:43Z` — **Leo Petrov**: Add RAG document ingest pipeline across packages
 - `2025-05-09T07:00:17Z` — **Amira Hassan**: Add AI tutoring agent for LMS lessons (#9610)
 - `2025-05-09T07:09:14Z` — **Amira Hassan**: Fix RAG retriever empty corpus fallback (#9611)
@@ -44,3 +43,4 @@ Progress: 26647 / 37897
 - `2025-05-10T07:29:38Z` — **Marcus Webb**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2025-05-10T10:01:06Z` — **Sofia Park**: refactor: Modularize LangChain tool registrations in API gateway
 - `2025-05-10T10:39:02Z` — **Elena Rossi**: refactor: Extract AI client gateway from API modules (#9647)
+- `2025-05-10T11:22:22Z` — **Ava Chen**: perf: Reduce AI cold-start with model warm pool notes
