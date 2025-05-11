@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26658 / 37897
+Progress: 26659 / 37897
 
-- `2025-05-09T10:09:30Z` — **Ava Chen**: feat: Add project analytics burndown endpoints in API gateway
 - `2025-05-09T10:20:56Z` — **Riley Brooks**: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-05-09T10:53:03Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries across packages
 - `2025-05-09T11:00:35Z` — **Ava Chen**: docs: Add runbook for RAG reindex operations
@@ -44,3 +43,4 @@ Progress: 26658 / 37897
 - `2025-05-11T04:05:36Z` — **Elena Rossi**: Add read-replica routing guidance in docs across packages
 - `2025-05-11T04:19:57Z` — **Leo Petrov**: Add AI health and rag unit tests
 - `2025-05-11T09:35:43Z` — **Hannah Lind**: Parallelize analytics snapshot workers (#9658)
+- `2025-05-11T11:25:38Z` — **Hannah Lind**: Optimize vector similarity search filters by org across packages
