@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26654
-- when: 2025-05-10T20:40:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26655
+- when: 2025-05-11T00:57:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Prometheus metrics exposition
-- checksum: 573fd71db43ca254e1720cc7e2229334d9698c90514e6e543c5efbad9b462452
+- message: feat: Add read-replica routing guidance in docs across packages
+- checksum: 3ed00449d4ff19e088bf6d0224bc3c371ffa9d97eb47ed7a715a2f40ed190081
