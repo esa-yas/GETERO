@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26673
-- when: 2025-05-12T11:25:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26674
+- when: 2025-05-12T13:01:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: a9d2df9edfeeba6bb4a20ae378ed37d8c2a4386a1cdd4218dcda1445caf57199
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
+- checksum: 2808c7d01d484a310a9d49c07b37b213d2710171dd6969a232210eab77865aa0
