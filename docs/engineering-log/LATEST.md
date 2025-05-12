@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26683
-- when: 2025-05-12T17:22:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26684
+- when: 2025-05-12T18:45:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
 - kind: feat
-- message: Add employee analytics retention metrics with better error codes
-- checksum: 1226ebf464cf4141127a1b38b570f38ebe7aec9e2a6e652beb3eb9115a4356e5
+- message: Add read-replica routing guidance in docs in API gateway
+- checksum: 3066e0dda865f989282d5cf46cb5fe3a11dd433b4ded69cb5ea265af6b9f53bb
