@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26674 / 37897
+Progress: 26675 / 37897
 
-- `2025-05-09T18:13:39Z` — **Amira Hassan**: feat: Add Prometheus metrics exposition with better error codes
 - `2025-05-09T18:29:15Z` — **Leo Petrov**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2025-05-09T18:31:37Z` — **Theo Martin**: security: Harden service-to-service mTLS documentation (#9637)
 - `2025-05-09T19:32:17Z` — **Riley Brooks**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 26674 / 37897
 - `2025-05-12T11:14:07Z` — **Amira Hassan**: docs: Update ADR for vector database choice
 - `2025-05-12T11:25:52Z` — **Kai Nakamura**: Add load test fixtures for KPI endpoints
 - `2025-05-12T13:01:12Z` — **Leo Petrov**: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
+- `2025-05-12T13:07:27Z` — **Elena Rossi**: feat: Add RAG document ingest pipeline

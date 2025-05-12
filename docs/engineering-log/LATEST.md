@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26674
-- when: 2025-05-12T13:01:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26675
+- when: 2025-05-12T13:07:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
-- checksum: 2808c7d01d484a310a9d49c07b37b213d2710171dd6969a232210eab77865aa0
+- kind: feat
+- message: feat: Add RAG document ingest pipeline
+- checksum: 2cc84bfc4a349cfc89c1d792b5f621397b5072da58465c4fed6acb4e951b52c2
