@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26664
-- when: 2025-05-12T04:35:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26665
+- when: 2025-05-12T09:23:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice (#9664)
-- checksum: 7f93c1b210907ea314e4778a5cc315713558bd61c3eaffe47ae83aaba86cbffa
+- kind: feat
+- message: Add company knowledge assistant chat API for multi-tenant path
+- checksum: 4e4dcf3e5bab09059bed2ab218baa35009ab081f21af1ac531a6b29f99c0932f
