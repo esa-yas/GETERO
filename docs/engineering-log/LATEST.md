@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26687
-- when: 2025-05-12T19:11:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26688
+- when: 2025-05-12T20:25:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: 8400c8d82214d4d10fb0d770f5b50fc023a7367d4c923596d64d2aaae79d85d1
+- kind: feat
+- message: feat: Add meeting summary generation workflow across packages
+- checksum: 92f004ff4d415264db5f43d8df553dc3e875c069e62cb5181ae17d904d9621c7
