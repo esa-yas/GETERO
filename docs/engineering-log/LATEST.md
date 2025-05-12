@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26666
-- when: 2025-05-12T09:41:12Z
+- commit_index: 26667
+- when: 2025-05-12T10:01:49Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: 68484b0b9eba673f97356ae1f45666ab80d0f3d626f1ee6faf5995986a2b08f2
+- kind: test
+- message: test: Add AI health and rag unit tests after incident review
+- checksum: e9b918025a6d951c44def742b2e7eefd00bf17720e4a47617e5e8dd7dc7084a0
