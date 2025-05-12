@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26678
-- when: 2025-05-12T15:08:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26679
+- when: 2025-05-12T15:22:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: 6f1d7371e7b0a63cf394bff1e628bdfc26e51fc8abc20a3711a1079f37aed0e4
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: 7ffc7664a522d334879bebdf6eabc08a066b243d27fbefe389918b644bdeba13
