@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26688
-- when: 2025-05-12T20:25:41Z
+- commit_index: 26689
+- when: 2025-05-12T20:32:33Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow across packages
-- checksum: 92f004ff4d415264db5f43d8df553dc3e875c069e62cb5181ae17d904d9621c7
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
+- checksum: cfb1e74d08147720a8ab3ddc45b1e1afdc2d1da14c30a55550e2d31af6043bf6
