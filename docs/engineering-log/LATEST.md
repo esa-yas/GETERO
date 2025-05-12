@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26667
-- when: 2025-05-12T10:01:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26668
+- when: 2025-05-12T10:08:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests after incident review
-- checksum: e9b918025a6d951c44def742b2e7eefd00bf17720e4a47617e5e8dd7dc7084a0
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: 577dbc251858d89f4552d21a38b5ea8f861abdb683666c257e9910b3d72b82b8
