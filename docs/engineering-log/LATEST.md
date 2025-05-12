@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26668
-- when: 2025-05-12T10:08:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26669
+- when: 2025-05-12T10:23:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: 577dbc251858d89f4552d21a38b5ea8f861abdb683666c257e9910b3d72b82b8
+- message: Parallelize analytics snapshot workers behind feature flag
+- checksum: b466c8d5ab72e6a100c55331828ea77fc59f3582b64c46b288e8ec208e541cc7
