@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26663
-- when: 2025-05-12T03:00:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26664
+- when: 2025-05-12T04:35:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks with better error codes
-- checksum: 1b8f8a2552d53d0cf41e6fe9c07a31b92764dfc30df6a726c7b329ca99270d51
+- kind: docs
+- message: docs: Update ADR for vector database choice (#9664)
+- checksum: 7f93c1b210907ea314e4778a5cc315713558bd61c3eaffe47ae83aaba86cbffa
