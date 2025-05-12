@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26681
-- when: 2025-05-12T16:06:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26682
+- when: 2025-05-12T16:23:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks with better error codes
-- checksum: fe23009a9951c1e50a5f045378a6eab1a080ebc68a494d5b03c5093651e0f126
+- kind: chore
+- message: chore: Bump Next.js to patched security release (#9682)
+- checksum: 9da5cae811f7e703f10f017849f7b772a03739f4c3a52af4a0cdf872d4a60dc5
