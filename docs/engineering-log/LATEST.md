@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26669
-- when: 2025-05-12T10:23:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26670
+- when: 2025-05-12T10:52:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers behind feature flag
-- checksum: b466c8d5ab72e6a100c55331828ea77fc59f3582b64c46b288e8ec208e541cc7
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints across packages
+- checksum: 52f893a9fbaaadf93abbca82a5f88a4a1cbf9fd0963aaab380291a23eba4a957
