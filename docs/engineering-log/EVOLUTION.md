@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26665 / 37897
+Progress: 26666 / 37897
 
-- `2025-05-09T12:35:33Z` — **Kai Nakamura**: Add chroma vector service to compose stack (#9626)
 - `2025-05-09T13:00:51Z` — **Ava Chen**: Add learning analytics completion funnels (#9627)
 - `2025-05-09T14:08:11Z` — **Diego Alvarez**: test: Add AI health and rag unit tests
 - `2025-05-09T14:36:22Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 26665 / 37897
 - `2025-05-12T03:00:17Z` — **Hannah Lind**: Add distributed tracing hooks with better error codes
 - `2025-05-12T04:35:17Z` — **Marcus Webb**: docs: Update ADR for vector database choice (#9664)
 - `2025-05-12T09:23:11Z` — **Leo Petrov**: Add company knowledge assistant chat API for multi-tenant path
+- `2025-05-12T09:41:12Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies

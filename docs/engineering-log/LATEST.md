@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26665
-- when: 2025-05-12T09:23:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26666
+- when: 2025-05-12T09:41:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API for multi-tenant path
-- checksum: 4e4dcf3e5bab09059bed2ab218baa35009ab081f21af1ac531a6b29f99c0932f
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: 68484b0b9eba673f97356ae1f45666ab80d0f3d626f1ee6faf5995986a2b08f2
