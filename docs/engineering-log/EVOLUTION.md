@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26677 / 37897
+Progress: 26678 / 37897
 
-- `2025-05-09T19:32:17Z` — **Riley Brooks**: fix: Fix embedding batch size overflow
 - `2025-05-09T21:08:23Z` — **Theo Martin**: test: Add AI health and rag unit tests
 - `2025-05-09T21:32:09Z` — **Riley Brooks**: Upgrade LangChain and FastAPI dependencies
 - `2025-05-09T22:19:54Z` — **Leo Petrov**: feat: Add distributed tracing hooks
@@ -44,3 +43,4 @@ Progress: 26677 / 37897
 - `2025-05-12T13:07:27Z` — **Elena Rossi**: feat: Add RAG document ingest pipeline
 - `2025-05-12T13:46:18Z` — **Elena Rossi**: Optimize vector similarity search filters by org in API gateway
 - `2025-05-12T14:24:36Z` — **Diego Alvarez**: chore: Pin Python dependency hashes in lockfile notes (#9677)
+- `2025-05-12T15:08:42Z` — **Priya Nair**: refactor: Modularize LangChain tool registrations
