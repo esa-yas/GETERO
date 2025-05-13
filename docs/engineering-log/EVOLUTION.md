@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26704 / 37897
+Progress: 26705 / 37897
 
-- `2025-05-12T09:23:11Z` — **Leo Petrov**: Add company knowledge assistant chat API for multi-tenant path
 - `2025-05-12T09:41:12Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies
 - `2025-05-12T10:01:49Z` — **Theo Martin**: test: Add AI health and rag unit tests after incident review
 - `2025-05-12T10:08:08Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries
@@ -44,3 +43,4 @@ Progress: 26704 / 37897
 - `2025-05-13T12:04:06Z` — **Ava Chen**: Add LangGraph assistant state machine
 - `2025-05-13T12:39:52Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping after incident review
 - `2025-05-13T13:25:53Z` — **Riley Brooks**: Split analytics compute from presentation APIs for multi-tenant path
+- `2025-05-13T13:50:01Z` — **Riley Brooks**: Add chroma vector service to compose stack
