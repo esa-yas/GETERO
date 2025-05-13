@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26703
-- when: 2025-05-13T12:39:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26704
+- when: 2025-05-13T13:25:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping after incident review
-- checksum: ef2ee32e6a3ecb1f7824e929dfd9f827d8e7d581c5ac78fabaeb4949f19521b3
+- message: Split analytics compute from presentation APIs for multi-tenant path
+- checksum: cd22f63d97775ad9193789bbe4925c1e089b89816f5b3e9bd9fb96ba9a1c751c
