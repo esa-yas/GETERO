@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26706 / 37897
+Progress: 26707 / 37897
 
-- `2025-05-12T10:01:49Z` — **Theo Martin**: test: Add AI health and rag unit tests after incident review
 - `2025-05-12T10:08:08Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries
 - `2025-05-12T10:23:22Z` — **Priya Nair**: Parallelize analytics snapshot workers behind feature flag
 - `2025-05-12T10:52:28Z` — **Hannah Lind**: Fix Redis cache stampede on KPI endpoints across packages
@@ -44,3 +43,4 @@ Progress: 26706 / 37897
 - `2025-05-13T13:25:53Z` — **Riley Brooks**: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-05-13T13:50:01Z` — **Riley Brooks**: Add chroma vector service to compose stack
 - `2025-05-13T14:53:05Z` — **Amira Hassan**: feat: Introduce AI microservice FastAPI scaffold in API gateway
+- `2025-05-13T15:06:32Z` — **Sofia Park**: feat: Add project analytics burndown endpoints (#9707)
