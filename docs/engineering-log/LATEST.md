@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26714
-- when: 2025-05-13T20:04:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26715
+- when: 2025-05-13T20:24:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs across packages
-- checksum: 3dfbb2fe2dca333f4b7b737ffefb7e715606c47524ff356ae3a31260bd22be8c
+- kind: feat
+- message: Add read-replica routing guidance in docs behind feature flag
+- checksum: 3edfe0f56fce6f97d0fb34cbc07aec349a28e5bd591015464a21fcb7d0edbc4c
