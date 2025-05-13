@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26699
-- when: 2025-05-13T10:26:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26700
+- when: 2025-05-13T10:37:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix embedding batch size overflow in API gateway
-- checksum: 6b326286a431125e4cc8b019de27d4659faa87c4832f2676e667609ce8ef6e72
+- message: Fix workflow run stuck in running state in API gateway
+- checksum: 62dc5dcc356a8d8dd291e4dbbfc801876ae3ecfbd7d243270dce72021b302f69
