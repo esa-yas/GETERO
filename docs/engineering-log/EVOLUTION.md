@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26702 / 37897
+Progress: 26703 / 37897
 
-- `2025-05-12T03:00:17Z` — **Hannah Lind**: Add distributed tracing hooks with better error codes
 - `2025-05-12T04:35:17Z` — **Marcus Webb**: docs: Update ADR for vector database choice (#9664)
 - `2025-05-12T09:23:11Z` — **Leo Petrov**: Add company knowledge assistant chat API for multi-tenant path
 - `2025-05-12T09:41:12Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 26702 / 37897
 - `2025-05-13T10:37:43Z` — **Sofia Park**: Fix workflow run stuck in running state in API gateway
 - `2025-05-13T10:56:42Z` — **Kai Nakamura**: perf: Parallelize analytics snapshot workers
 - `2025-05-13T12:04:06Z` — **Ava Chen**: Add LangGraph assistant state machine
+- `2025-05-13T12:39:52Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping after incident review
