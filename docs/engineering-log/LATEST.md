@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26715
-- when: 2025-05-13T20:24:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26716
+- when: 2025-05-13T20:37:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add read-replica routing guidance in docs behind feature flag
-- checksum: 3edfe0f56fce6f97d0fb34cbc07aec349a28e5bd591015464a21fcb7d0edbc4c
+- message: feat: Add automated workflow definition model across packages
+- checksum: 276ce36601318c2012cb09de73fa1894248e8a06d954ba39f781b883192e6168
