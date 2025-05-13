@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26693
-- when: 2025-05-13T08:46:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26694
+- when: 2025-05-13T09:26:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs with better error codes
-- checksum: 69c3042145a9e3c114a8c5c03db014ee493a99a4a4cae83c3e88830e3109471f
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: b99a2655def2837648bf90d19e21ae1df8905303aee70c5bbe4a7de539df38e0
