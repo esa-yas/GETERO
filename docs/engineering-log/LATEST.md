@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26700
-- when: 2025-05-13T10:37:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26701
+- when: 2025-05-13T10:56:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state in API gateway
-- checksum: 62dc5dcc356a8d8dd291e4dbbfc801876ae3ecfbd7d243270dce72021b302f69
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers
+- checksum: c9ddf4a903e3f725a488a853cad93226dd29abf0f68e877efd6524825e0186b2
