@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26717
-- when: 2025-05-13T20:51:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26718
+- when: 2025-05-13T21:46:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: 058c746c2ac11347124cd7931a56cd06ea355018bd086d702421d06ef9a7194e
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges across packages
+- checksum: b1d0c6519147ee0bf0f453667bfc5c3e71eaacbed5ce5be487f1ae25be215972
