@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26753
-- when: 2025-05-14T20:25:04Z
+- commit_index: 26754
+- when: 2025-05-14T22:14:17Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations after incident review
-- checksum: 81984193aebf1ec0e16ef4a8e32dd297b0a155dcc104405199be65fac31fb7a6
+- kind: docs
+- message: docs: Update ADR for vector database choice across packages
+- checksum: f4c431caad7acefcc6c5e46b77c0e46dc6b010f11fc337c4100a45f835726145
