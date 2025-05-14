@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26733 / 37897
+Progress: 26734 / 37897
 
-- `2025-05-13T09:26:21Z` — **Riley Brooks**: chore: Update CI to build AI docker image
 - `2025-05-13T09:49:28Z` — **Marcus Webb**: Add analytics dashboards and widgets schema for multi-tenant path
 - `2025-05-13T10:09:31Z` — **Hannah Lind**: refactor: Split analytics compute from presentation APIs with better error codes
 - `2025-05-13T10:21:26Z` — **Marcus Webb**: refactor: Refactor authentication service architecture after incident review
@@ -44,3 +43,4 @@ Progress: 26733 / 37897
 - `2025-05-14T11:27:16Z` — **Hannah Lind**: Add runbook for RAG reindex operations with better error codes
 - `2025-05-14T11:34:36Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints
 - `2025-05-14T12:09:32Z` — **Diego Alvarez**: security: Isolate vector namespaces per organization behind feature flag
+- `2025-05-14T12:47:07Z` — **Noah Okonkwo**: Add workflow runner failure-path tests in API gateway

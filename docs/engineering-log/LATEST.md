@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26733
-- when: 2025-05-14T12:09:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26734
+- when: 2025-05-14T12:47:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization behind feature flag
-- checksum: 02eed1d43f3f547992f506c3035239a419f853595e2650f000a5802f29099151
+- kind: test
+- message: Add workflow runner failure-path tests in API gateway
+- checksum: c8531e1fb3cbd5b19bfdd73cdb699e90f31e0b3536fe7ac0f90d20eb98409ae0
