@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26754
-- when: 2025-05-14T22:14:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26755
+- when: 2025-05-14T23:50:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice across packages
-- checksum: f4c431caad7acefcc6c5e46b77c0e46dc6b010f11fc337c4100a45f835726145
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs
+- checksum: f05febb588c7b8402c00eef8c2efb0db35927b3893170ff356a765d2e6695a46
