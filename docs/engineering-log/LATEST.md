@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26748
-- when: 2025-05-14T17:58:15Z
+- commit_index: 26749
+- when: 2025-05-14T18:09:41Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
-- checksum: 9f1eb834b4442201babf2840e38d5554df5f2729b86a10ee531100dc94a29c3d
+- message: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 11ded46e96e1599089a5ed5ef4c1c39486261795b9de66b53da35c92d03c11b5
