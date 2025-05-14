@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26741 / 37897
+Progress: 26742 / 37897
 
-- `2025-05-13T12:04:06Z` — **Ava Chen**: Add LangGraph assistant state machine
 - `2025-05-13T12:39:52Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping after incident review
 - `2025-05-13T13:25:53Z` — **Riley Brooks**: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-05-13T13:50:01Z` — **Riley Brooks**: Add chroma vector service to compose stack
@@ -44,3 +43,4 @@ Progress: 26741 / 37897
 - `2025-05-14T15:21:07Z` — **Theo Martin**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2025-05-14T15:52:27Z` — **Jonah Blake**: Align compose healthchecks across services for multi-tenant path
 - `2025-05-14T16:16:30Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- `2025-05-14T16:19:17Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries behind feature flag
