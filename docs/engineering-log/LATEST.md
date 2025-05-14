@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26725
-- when: 2025-05-14T08:35:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26726
+- when: 2025-05-14T08:36:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture
-- checksum: 5d1144b7bfdf5d218e87c61ea4aeb8db3c780b820fdbaad50a0472fde3955d27
+- kind: feat
+- message: Add read-replica routing guidance in docs after incident review
+- checksum: a09acaf8e214b95badf84a7bbdbac8f05084c206a20bd435c502441c3897045b
