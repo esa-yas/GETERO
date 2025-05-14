@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26729
-- when: 2025-05-14T10:24:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26730
+- when: 2025-05-14T10:45:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: d2cf7429d9628ab1a8fa163519bce6ebba7945d436ac9e848b42f0de4cf2c99b
+- kind: refactor
+- message: Extract AI client gateway from API modules in API gateway
+- checksum: 6ed0c26fe0e63823bf8f94035d667d77bad9ea88d620c34c2f6ae4d2f7c53193
