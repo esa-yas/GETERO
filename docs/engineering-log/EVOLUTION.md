@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26742 / 37897
+Progress: 26743 / 37897
 
-- `2025-05-13T12:39:52Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping after incident review
 - `2025-05-13T13:25:53Z` — **Riley Brooks**: Split analytics compute from presentation APIs for multi-tenant path
 - `2025-05-13T13:50:01Z` — **Riley Brooks**: Add chroma vector service to compose stack
 - `2025-05-13T14:53:05Z` — **Amira Hassan**: feat: Introduce AI microservice FastAPI scaffold in API gateway
@@ -44,3 +43,4 @@ Progress: 26742 / 37897
 - `2025-05-14T15:52:27Z` — **Jonah Blake**: Align compose healthchecks across services for multi-tenant path
 - `2025-05-14T16:16:30Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2025-05-14T16:19:17Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries behind feature flag
+- `2025-05-14T16:24:50Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback (#9743)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26742
-- when: 2025-05-14T16:19:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26743
+- when: 2025-05-14T16:24:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries behind feature flag
-- checksum: 0a999ce49ce1ec94f7638867e5b6a07419cc95fedae5b0e0c745615f4fec363a
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback (#9743)
+- checksum: 5a2e8810094b1ead6c5467f4db2c6c3b39a2068d598a51541ecd388021c093f4
