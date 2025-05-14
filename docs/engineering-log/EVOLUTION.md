@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26736 / 37897
+Progress: 26737 / 37897
 
-- `2025-05-13T10:21:26Z` — **Marcus Webb**: refactor: Refactor authentication service architecture after incident review
 - `2025-05-13T10:21:43Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state in API gateway
 - `2025-05-13T10:26:28Z` — **Kai Nakamura**: fix: Fix embedding batch size overflow in API gateway
 - `2025-05-13T10:37:43Z` — **Sofia Park**: Fix workflow run stuck in running state in API gateway
@@ -44,3 +43,4 @@ Progress: 26736 / 37897
 - `2025-05-14T12:47:07Z` — **Noah Okonkwo**: Add workflow runner failure-path tests in API gateway
 - `2025-05-14T12:53:10Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
 - `2025-05-14T12:57:13Z` — **Noah Okonkwo**: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- `2025-05-14T13:27:26Z` — **Leo Petrov**: fix: Fix Redis cache stampede on KPI endpoints in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26736
-- when: 2025-05-14T12:57:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26737
+- when: 2025-05-14T13:27:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: cfe4932755f5b626469b72d251c88d9c4fa9be7c6f27290b6af6d69b6f611379
+- message: fix: Fix Redis cache stampede on KPI endpoints in API gateway
+- checksum: ef619430d64167df83b74982fcaf9e4d5cb2eedece96b9eb67a6b976faf167e5
