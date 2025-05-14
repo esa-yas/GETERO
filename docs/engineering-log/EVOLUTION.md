@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26723 / 37897
+Progress: 26724 / 37897
 
-- `2025-05-12T18:45:44Z` — **Theo Martin**: Add read-replica routing guidance in docs in API gateway
 - `2025-05-12T18:51:12Z` — **Amira Hassan**: Add AI health and rag unit tests (#9685)
 - `2025-05-12T18:54:32Z` — **Grace Osei**: feat: Add RAG document ingest pipeline
 - `2025-05-12T19:11:15Z` — **Kai Nakamura**: perf: Reduce AI cold-start with model warm pool notes
@@ -44,3 +43,4 @@ Progress: 26723 / 37897
 - `2025-05-14T07:06:47Z` — **Kai Nakamura**: feat: Add AI tutoring agent for LMS lessons across packages
 - `2025-05-14T07:25:42Z` — **Ava Chen**: Add learning analytics completion funnels after incident review
 - `2025-05-14T08:05:38Z` — **Leo Petrov**: Simplify vector metadata schema mapping behind feature flag
+- `2025-05-14T08:26:07Z` — **Leo Petrov**: Add runbook for RAG reindex operations across packages
