@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26739
-- when: 2025-05-14T15:21:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26740
+- when: 2025-05-14T15:52:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
-- checksum: 0e8e94478225c048c1ed814e41c3567a6f5489743266e6ae9382a3277d95c8bd
+- kind: chore
+- message: Align compose healthchecks across services for multi-tenant path
+- checksum: 83c15e7f60e06d43a932256082bf09ddb81586bcbac65464eb882fb36089f64f
