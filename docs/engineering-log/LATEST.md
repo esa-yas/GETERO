@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26719
-- when: 2025-05-13T23:37:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26720
+- when: 2025-05-14T03:32:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations across packages
-- checksum: 756a6973ec6d86ae20b8c79decc8bc1b8f0def1712126e669c21d3aa3c84d617
+- kind: feat
+- message: Add employee analytics retention metrics
+- checksum: f59a0a122d9a5f6c390b82882575fd4e38bf24880058c92b85dc25fd7e009aff
