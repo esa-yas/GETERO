@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26746
-- when: 2025-05-14T17:43:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26747
+- when: 2025-05-14T17:54:00Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 9c7343c5285f414781d39826979919db086202375a921b27bcf6d96e1dc52f05
+- kind: docs
+- message: docs: Document AI microservice threat model for multi-tenant path
+- checksum: 317f8211f0cf77642b98ab6756fb2e08087e033ab9a32e30e80ef5fc7e2a07d5
