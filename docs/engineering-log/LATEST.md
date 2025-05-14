@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26720
-- when: 2025-05-14T03:32:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26721
+- when: 2025-05-14T07:06:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add employee analytics retention metrics
-- checksum: f59a0a122d9a5f6c390b82882575fd4e38bf24880058c92b85dc25fd7e009aff
+- message: feat: Add AI tutoring agent for LMS lessons across packages
+- checksum: f1e23e2af7de40265823f4d7e03f5d4ce76a73f94486379030fad78473f491bc
