@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26734 / 37897
+Progress: 26735 / 37897
 
-- `2025-05-13T09:49:28Z` — **Marcus Webb**: Add analytics dashboards and widgets schema for multi-tenant path
 - `2025-05-13T10:09:31Z` — **Hannah Lind**: refactor: Split analytics compute from presentation APIs with better error codes
 - `2025-05-13T10:21:26Z` — **Marcus Webb**: refactor: Refactor authentication service architecture after incident review
 - `2025-05-13T10:21:43Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state in API gateway
@@ -44,3 +43,4 @@ Progress: 26734 / 37897
 - `2025-05-14T11:34:36Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints
 - `2025-05-14T12:09:32Z` — **Diego Alvarez**: security: Isolate vector namespaces per organization behind feature flag
 - `2025-05-14T12:47:07Z` — **Noah Okonkwo**: Add workflow runner failure-path tests in API gateway
+- `2025-05-14T12:53:10Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim
