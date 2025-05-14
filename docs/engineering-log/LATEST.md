@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26727
-- when: 2025-05-14T09:44:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26728
+- when: 2025-05-14T10:11:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation
-- checksum: e6c9cde62f42c1a028ff92a619b84b7ccd1107bac403b9ffd1a7081f4e4bf508
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: 692925e75491792769966341a4badd5d8fdefb8c5c6044e264aac076b51757b5
