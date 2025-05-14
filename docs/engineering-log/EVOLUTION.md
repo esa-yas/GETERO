@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26744 / 37897
+Progress: 26745 / 37897
 
-- `2025-05-13T13:50:01Z` — **Riley Brooks**: Add chroma vector service to compose stack
 - `2025-05-13T14:53:05Z` — **Amira Hassan**: feat: Introduce AI microservice FastAPI scaffold in API gateway
 - `2025-05-13T15:06:32Z` — **Sofia Park**: feat: Add project analytics burndown endpoints (#9707)
 - `2025-05-13T15:08:19Z` — **Amira Hassan**: chore: Bump Next.js to patched security release across packages
@@ -44,3 +43,4 @@ Progress: 26744 / 37897
 - `2025-05-14T16:19:17Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries behind feature flag
 - `2025-05-14T16:24:50Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback (#9743)
 - `2025-05-14T16:39:37Z` — **Jonah Blake**: feat: Introduce AI microservice FastAPI scaffold in API gateway
+- `2025-05-14T16:52:08Z` — **Amira Hassan**: feat: Add project analytics burndown endpoints for multi-tenant path
