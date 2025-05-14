@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26747
-- when: 2025-05-14T17:54:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26748
+- when: 2025-05-14T17:58:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model for multi-tenant path
-- checksum: 317f8211f0cf77642b98ab6756fb2e08087e033ab9a32e30e80ef5fc7e2a07d5
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: 9f1eb834b4442201babf2840e38d5554df5f2729b86a10ee531100dc94a29c3d
