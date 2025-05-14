@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26750
-- when: 2025-05-14T18:19:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26751
+- when: 2025-05-14T18:56:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges with better error codes
-- checksum: df1cc5e050d95a0605fd67e740f099bf7fba0d1c86bbdaa2a90ff61f0b1722f4
+- kind: test
+- message: Add workflow runner failure-path tests (#9751)
+- checksum: 501d4c6c5be8d4996fded6a60acbe38fc4cefc66646c169c9b6ac978a8cb9553

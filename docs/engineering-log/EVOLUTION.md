@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26750 / 37897
+Progress: 26751 / 37897
 
-- `2025-05-13T18:00:23Z` — **Priya Nair**: Add learning analytics completion funnels in API gateway
 - `2025-05-13T18:33:23Z` — **Marcus Webb**: chore: Align compose healthchecks across services behind feature flag
 - `2025-05-13T19:18:40Z` — **Elena Rossi**: Modularize LangChain tool registrations
 - `2025-05-13T20:04:41Z` — **Noah Okonkwo**: refactor: Split analytics compute from presentation APIs across packages
@@ -44,3 +43,4 @@ Progress: 26750 / 37897
 - `2025-05-14T17:58:15Z` — **Sofia Park**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-05-14T18:09:41Z` — **Sofia Park**: Fix RAG retriever empty corpus fallback behind feature flag
 - `2025-05-14T18:19:02Z` — **Marcus Webb**: fix: Fix analytics timezone bucket edges with better error codes
+- `2025-05-14T18:56:03Z` — **Grace Osei**: Add workflow runner failure-path tests (#9751)
