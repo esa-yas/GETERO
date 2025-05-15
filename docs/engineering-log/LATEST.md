@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26762
-- when: 2025-05-15T08:24:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26763
+- when: 2025-05-15T10:50:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes across packages
-- checksum: 0e6154e3aa7966f53d871da9c04c421bddec9201a8e10b40e1e6e49adcdedae3
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs
+- checksum: bf1bf13da03caff1f398249d204d5f53d3872e1bdddf0dd3ed2265570d34c414
