@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26781
-- when: 2025-05-15T18:38:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26782
+- when: 2025-05-15T20:18:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies
-- checksum: c16f00cc7fd99ae1207b071d54c205ac2ad949b8ba6af4352451dc6eadad55f8
+- message: Align compose healthchecks across services behind feature flag
+- checksum: 60946b78e4b4320d6ebde9a5ef094b191eaeb7b99527b37306e536a9941f0e41

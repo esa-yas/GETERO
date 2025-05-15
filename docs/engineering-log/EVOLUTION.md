@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26781 / 37897
+Progress: 26782 / 37897
 
-- `2025-05-14T16:19:17Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries behind feature flag
 - `2025-05-14T16:24:50Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback (#9743)
 - `2025-05-14T16:39:37Z` — **Jonah Blake**: feat: Introduce AI microservice FastAPI scaffold in API gateway
 - `2025-05-14T16:52:08Z` — **Amira Hassan**: feat: Add project analytics burndown endpoints for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26781 / 37897
 - `2025-05-15T18:20:30Z` — **Riley Brooks**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-05-15T18:31:15Z` — **Diego Alvarez**: Simplify vector metadata schema mapping with better error codes
 - `2025-05-15T18:38:27Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies
+- `2025-05-15T20:18:55Z` — **Priya Nair**: Align compose healthchecks across services behind feature flag
