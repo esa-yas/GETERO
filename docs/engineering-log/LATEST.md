@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26778
-- when: 2025-05-15T18:11:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26779
+- when: 2025-05-15T18:20:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping (#9778)
-- checksum: b3db8506a35bd89c1f798c119a7010b647798ee4577973006eeb16c654f621d9
+- kind: feat
+- message: feat: Add project analytics burndown endpoints with better error codes
+- checksum: 74c27c9d7e84344c65dcf31bb738962f17a357ab6afc40c4095103a01c0972cf

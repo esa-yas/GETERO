@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26778 / 37897
+Progress: 26779 / 37897
 
-- `2025-05-14T15:21:07Z` — **Theo Martin**: fix: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2025-05-14T15:52:27Z` — **Jonah Blake**: Align compose healthchecks across services for multi-tenant path
 - `2025-05-14T16:16:30Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2025-05-14T16:19:17Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries behind feature flag
@@ -44,3 +43,4 @@ Progress: 26778 / 37897
 - `2025-05-15T17:03:41Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-05-15T17:13:14Z` — **Grace Osei**: feat: Add natural language analytics query agent
 - `2025-05-15T18:11:02Z` — **Marcus Webb**: Simplify vector metadata schema mapping (#9778)
+- `2025-05-15T18:20:30Z` — **Riley Brooks**: feat: Add project analytics burndown endpoints with better error codes
