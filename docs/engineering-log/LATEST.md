@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26755
-- when: 2025-05-14T23:50:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26756
+- when: 2025-05-15T01:22:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: f05febb588c7b8402c00eef8c2efb0db35927b3893170ff356a765d2e6695a46
+- message: feat: Add revenue analytics aggregation jobs for multi-tenant path
+- checksum: 61cc7fb350962a0f9bf16b421c5464436ef60db74757340dd35bd6cdd5b1f874
