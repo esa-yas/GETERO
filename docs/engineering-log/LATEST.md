@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26783
-- when: 2025-05-15T20:22:59Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26784
+- when: 2025-05-15T20:28:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies with better error codes
-- checksum: 1247c7f3fc0044070d35429a2122f5d642e86e351100dca1defdca0d9b412f0d
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: ac01db027a4e8dc366f4fb2522f8ad6041dd55a24fe48ea9ee59103c6e5d8651
