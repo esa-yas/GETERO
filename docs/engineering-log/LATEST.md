@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26780
-- when: 2025-05-15T18:31:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26781
+- when: 2025-05-15T18:38:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping with better error codes
-- checksum: c26602af1b8a82c2a5151ae8b606b9353ec272e9a8ed007a036b480766e1a5d8
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: c16f00cc7fd99ae1207b071d54c205ac2ad949b8ba6af4352451dc6eadad55f8

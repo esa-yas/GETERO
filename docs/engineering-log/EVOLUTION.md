@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26780 / 37897
+Progress: 26781 / 37897
 
-- `2025-05-14T16:16:30Z` — **Kai Nakamura**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2025-05-14T16:19:17Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries behind feature flag
 - `2025-05-14T16:24:50Z` — **Riley Brooks**: fix: Fix RAG retriever empty corpus fallback (#9743)
 - `2025-05-14T16:39:37Z` — **Jonah Blake**: feat: Introduce AI microservice FastAPI scaffold in API gateway
@@ -44,3 +43,4 @@ Progress: 26780 / 37897
 - `2025-05-15T18:11:02Z` — **Marcus Webb**: Simplify vector metadata schema mapping (#9778)
 - `2025-05-15T18:20:30Z` — **Riley Brooks**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-05-15T18:31:15Z` — **Diego Alvarez**: Simplify vector metadata schema mapping with better error codes
+- `2025-05-15T18:38:27Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies
