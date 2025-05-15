@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26768 / 37897
+Progress: 26769 / 37897
 
-- `2025-05-14T10:24:27Z` — **Grace Osei**: feat: Add RAG document ingest pipeline
 - `2025-05-14T10:45:04Z` — **Hannah Lind**: Extract AI client gateway from API modules in API gateway
 - `2025-05-14T11:27:16Z` — **Hannah Lind**: Add runbook for RAG reindex operations with better error codes
 - `2025-05-14T11:34:36Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints
@@ -44,3 +43,4 @@ Progress: 26768 / 37897
 - `2025-05-15T12:14:48Z` — **Hannah Lind**: feat: Add natural language analytics query agent with better error codes
 - `2025-05-15T12:38:02Z` — **Diego Alvarez**: fix: Fix workflow run stuck in running state in API gateway
 - `2025-05-15T12:53:00Z` — **Elena Rossi**: perf: Reduce AI cold-start with model warm pool notes in API gateway
+- `2025-05-15T14:35:28Z` — **Riley Brooks**: Split analytics compute from presentation APIs
