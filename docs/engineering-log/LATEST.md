@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26757
-- when: 2025-05-15T02:53:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26758
+- when: 2025-05-15T05:25:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: 3e22849e0c6d9e88a63e03d2f3acd0c9d3dc2520f0fbbad502029405bd0f71cb
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: becdc8ad1625f6de9098f89d5c3fb5e134c11063c57869958a2e2c7e790f469d
