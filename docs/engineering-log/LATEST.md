@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26775
-- when: 2025-05-15T16:46:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26776
+- when: 2025-05-15T17:03:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes after incident review
-- checksum: 229e8baa91dd23bdea90f3e7c252c5cbbf240bb9ebaca3171a5087c0cff979d9
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback in API gateway
+- checksum: 84e9efbd2b24af11e5d273372ca9729094ec059636f137f93ec7fece96180f88
