@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26777
-- when: 2025-05-15T17:13:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26778
+- when: 2025-05-15T18:11:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add natural language analytics query agent
-- checksum: 6f303300a47cd533b841d7333db575f85b0ffea27efe98ac67dfb825cf717a01
+- kind: refactor
+- message: Simplify vector metadata schema mapping (#9778)
+- checksum: b3db8506a35bd89c1f798c119a7010b647798ee4577973006eeb16c654f621d9
