@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26774
-- when: 2025-05-15T15:57:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26775
+- when: 2025-05-15T16:46:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: 263ac4b419ea7a2d3bddb6865e8de17d5b7373bad8be6d8ee73f5971688a6af8
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes after incident review
+- checksum: 229e8baa91dd23bdea90f3e7c252c5cbbf240bb9ebaca3171a5087c0cff979d9
