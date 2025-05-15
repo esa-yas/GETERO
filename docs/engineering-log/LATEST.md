@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26764
-- when: 2025-05-15T11:06:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26765
+- when: 2025-05-15T11:19:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding with better error codes
-- checksum: 7dbd5004d87847ae125cf338512dc15801e84774b20983df80b6f5bc4de40b7f
+- kind: feat
+- message: Add Kubernetes deployment manifests
+- checksum: 40235bbd26915c4dc803f4682b9097d0fa33005c153c24e8abf1fc46c4cf4da4
