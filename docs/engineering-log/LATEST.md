@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26792
-- when: 2025-05-16T15:45:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26793
+- when: 2025-05-16T16:25:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: ab2e8bc069569d929d242016c7d66c38646da8b7de97cfccbac3f10d67fb7640
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 7a844375ad18ad52133330007f4c2c57791ae8358c439c9efc60eb08434ca82a
