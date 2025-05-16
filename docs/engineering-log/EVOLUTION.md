@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26785 / 37897
+Progress: 26786 / 37897
 
-- `2025-05-14T17:43:21Z` — **Noah Okonkwo**: perf: Optimize vector similarity search filters by org
 - `2025-05-14T17:54:00Z` — **Priya Nair**: docs: Document AI microservice threat model for multi-tenant path
 - `2025-05-14T17:58:15Z` — **Sofia Park**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-05-14T18:09:41Z` — **Sofia Park**: Fix RAG retriever empty corpus fallback behind feature flag
@@ -44,3 +43,4 @@ Progress: 26785 / 37897
 - `2025-05-15T20:22:59Z` — **Diego Alvarez**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
 - `2025-05-15T20:28:22Z` — **Hannah Lind**: Modularize LangChain tool registrations
 - `2025-05-16T04:56:24Z` — **Hannah Lind**: security: Harden service-to-service mTLS documentation after incident review
+- `2025-05-16T07:04:29Z` — **Riley Brooks**: Refactor authentication service architecture for multi-tenant path
