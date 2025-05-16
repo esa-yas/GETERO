@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26797
-- when: 2025-05-16T18:22:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26798
+- when: 2025-05-16T18:46:10Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests for multi-tenant path
-- checksum: ec309b37f04e984ba509efa941b255e08e92a161d7c75281d1b9c8deca3c53ea
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: cc4f8b2bc7b8d86c19b0a370c42fcb4a4e9e10ae5e77be2aa64a27046c9b3706
