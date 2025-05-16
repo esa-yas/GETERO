@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26802
-- when: 2025-05-16T20:09:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26803
+- when: 2025-05-16T20:30:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks after incident review
-- checksum: e1baf6f6562227fb916cc946c7f0c2fece99a1fbb3d6975cd568d6f5c8b22e94
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback for multi-tenant path
+- checksum: 1acaafbf5a8d524e2adad1eaa7eb2f93fdd2d58a5004792c1e4711aa4810530d
