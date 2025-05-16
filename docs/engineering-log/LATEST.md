@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26798
-- when: 2025-05-16T18:46:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26799
+- when: 2025-05-16T19:41:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow
-- checksum: cc4f8b2bc7b8d86c19b0a370c42fcb4a4e9e10ae5e77be2aa64a27046c9b3706
+- kind: docs
+- message: Publish analytics metric catalog
+- checksum: 6e160a971f1df97c1baf6a5556ad5a6f62793e2a2da11b83c70384bb06f49644
