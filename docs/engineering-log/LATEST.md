@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26788
-- when: 2025-05-16T08:36:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26789
+- when: 2025-05-16T09:31:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: e47ec0017afbacd388caccde9f1a2d8d7d0e814f841bbe79078b5161c206d5e3
+- message: feat: Add distributed tracing hooks for multi-tenant path
+- checksum: dbeb35dbb18d7ae99080bf545ee5b617e5b923b17f2e90d6b40cd0eb969188a5
