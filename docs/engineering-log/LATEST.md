@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26787
-- when: 2025-05-16T07:37:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26788
+- when: 2025-05-16T08:36:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI after incident review
-- checksum: f94e238669f5c5c2321ec1d011c4a11c5af4191c2470d035cbeba3535340ce24
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: e47ec0017afbacd388caccde9f1a2d8d7d0e814f841bbe79078b5161c206d5e3
