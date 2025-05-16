@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26801
-- when: 2025-05-16T20:02:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26802
+- when: 2025-05-16T20:09:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: Add LangGraph assistant state machine (#9801)
-- checksum: 78d49688a2bc40666020d5915fc79a949a77bf881b8cb9deb9c45fc9321bef26
+- message: Add distributed tracing hooks after incident review
+- checksum: e1baf6f6562227fb916cc946c7f0c2fece99a1fbb3d6975cd568d6f5c8b22e94
