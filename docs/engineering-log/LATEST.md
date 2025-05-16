@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26791
-- when: 2025-05-16T15:23:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26792
+- when: 2025-05-16T15:45:20Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI after incident review
-- checksum: 06b58fc630bd751f46d1a0edbe93327202b296c3aae30fab2df0cc91ab963f3e
+- kind: fix
+- message: Fix embedding batch size overflow in API gateway
+- checksum: ab2e8bc069569d929d242016c7d66c38646da8b7de97cfccbac3f10d67fb7640
