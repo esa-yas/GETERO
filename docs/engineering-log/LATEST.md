@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26793
-- when: 2025-05-16T16:25:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26794
+- when: 2025-05-16T16:30:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 7a844375ad18ad52133330007f4c2c57791ae8358c439c9efc60eb08434ca82a
+- kind: feat
+- message: Add employee analytics retention metrics behind feature flag
+- checksum: 68f49d05854830657fae291b0c2fd87d21e2953aaae6360e226576c91dde3899
