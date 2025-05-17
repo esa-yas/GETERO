@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26812
-- when: 2025-05-17T17:18:24Z
+- commit_index: 26813
+- when: 2025-05-17T19:06:54Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add LangGraph assistant state machine across packages
-- checksum: a20344fdaf103c0463bde1a7473d07290448dda5930b085855d40d568a18e929
+- message: feat: Add read-replica routing guidance in docs
+- checksum: 1527b414d2ea9659bea1d714d098c67ecb887b07ff787f88bc933f441ad15962
