@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26805 / 37897
+Progress: 26806 / 37897
 
-- `2025-05-15T12:14:48Z` — **Hannah Lind**: feat: Add natural language analytics query agent with better error codes
 - `2025-05-15T12:38:02Z` — **Diego Alvarez**: fix: Fix workflow run stuck in running state in API gateway
 - `2025-05-15T12:53:00Z` — **Elena Rossi**: perf: Reduce AI cold-start with model warm pool notes in API gateway
 - `2025-05-15T14:35:28Z` — **Riley Brooks**: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 26805 / 37897
 - `2025-05-16T20:30:26Z` — **Grace Osei**: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2025-05-16T21:12:20Z` — **Elena Rossi**: Add natural language analytics query agent with better error codes
 - `2025-05-16T21:45:01Z` — **Leo Petrov**: test: Add AI health and rag unit tests
+- `2025-05-17T00:08:07Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim behind feature flag

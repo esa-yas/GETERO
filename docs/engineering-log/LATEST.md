@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26805
-- when: 2025-05-16T21:45:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26806
+- when: 2025-05-17T00:08:07Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: 72e87bbce7cacb14c2ff17e2ca3436850825e2d690efc155d1f9dc12fee511b5
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim behind feature flag
+- checksum: d57dc942f1ab7a3a8f895c3fdc5ec959dec1f7808a4ce4260baf40cc2f3e1ed4
