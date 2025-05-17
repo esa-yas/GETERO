@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26811
-- when: 2025-05-17T11:11:03Z
+- commit_index: 26812
+- when: 2025-05-17T17:18:24Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add automated workflow definition model (#9811)
-- checksum: a7ffe01a1f45a6368bb9334aa42164c737e07142c7b08f9cde13536a50727cfc
+- message: feat: Add LangGraph assistant state machine across packages
+- checksum: a20344fdaf103c0463bde1a7473d07290448dda5930b085855d40d568a18e929
