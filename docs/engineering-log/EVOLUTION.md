@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26821 / 37897
+Progress: 26822 / 37897
 
-- `2025-05-15T20:18:55Z` — **Priya Nair**: Align compose healthchecks across services behind feature flag
 - `2025-05-15T20:22:59Z` — **Diego Alvarez**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
 - `2025-05-15T20:28:22Z` — **Hannah Lind**: Modularize LangChain tool registrations
 - `2025-05-16T04:56:24Z` — **Hannah Lind**: security: Harden service-to-service mTLS documentation after incident review
@@ -44,3 +43,4 @@ Progress: 26821 / 37897
 - `2025-05-18T14:55:36Z` — **Marcus Webb**: feat: Add distributed tracing hooks
 - `2025-05-18T16:46:01Z` — **Grace Osei**: Update CI to build AI docker image in API gateway
 - `2025-05-18T16:59:00Z` — **Hannah Lind**: Fix RAG retriever empty corpus fallback in API gateway
+- `2025-05-18T17:12:00Z` — **Noah Okonkwo**: Modularize LangChain tool registrations
