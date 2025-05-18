@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26813
-- when: 2025-05-17T19:06:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26814
+- when: 2025-05-18T05:53:47Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add read-replica routing guidance in docs
-- checksum: 1527b414d2ea9659bea1d714d098c67ecb887b07ff787f88bc933f441ad15962
+- message: feat: Add employee analytics retention metrics
+- checksum: d9387f40c4037a9c0a15a141aeeb989ab5c882ac9d482e69fe60c87d91624c86
