@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26814
-- when: 2025-05-18T05:53:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26815
+- when: 2025-05-18T09:23:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add employee analytics retention metrics
-- checksum: d9387f40c4037a9c0a15a141aeeb989ab5c882ac9d482e69fe60c87d91624c86
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 24107962bb39c90a7a6cd0f4d7d622a9356321845be53884fa4c8794b97aa9d8
