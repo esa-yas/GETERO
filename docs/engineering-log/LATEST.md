@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26816
-- when: 2025-05-18T12:56:03Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26817
+- when: 2025-05-18T13:18:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries across packages
-- checksum: a11b048b6b703493ae4ea14ff5a35246e47530879583e5648f8b6c39f4b96bc4
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: cab5e9cf5c49629f3d14959c02faf72a135040def575d57f12d325012c1fec4b
