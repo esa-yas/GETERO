@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26819 / 37897
+Progress: 26820 / 37897
 
-- `2025-05-15T18:31:15Z` — **Diego Alvarez**: Simplify vector metadata schema mapping with better error codes
 - `2025-05-15T18:38:27Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies
 - `2025-05-15T20:18:55Z` — **Priya Nair**: Align compose healthchecks across services behind feature flag
 - `2025-05-15T20:22:59Z` — **Diego Alvarez**: chore: Upgrade LangChain and FastAPI dependencies with better error codes
@@ -44,3 +43,4 @@ Progress: 26819 / 37897
 - `2025-05-18T13:18:08Z` — **Leo Petrov**: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-05-18T13:47:00Z` — **Riley Brooks**: Redact PII from AI prompt logging after incident review
 - `2025-05-18T14:55:36Z` — **Marcus Webb**: feat: Add distributed tracing hooks
+- `2025-05-18T16:46:01Z` — **Grace Osei**: Update CI to build AI docker image in API gateway
