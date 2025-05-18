@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26817 / 37897
+Progress: 26818 / 37897
 
-- `2025-05-15T18:11:02Z` — **Marcus Webb**: Simplify vector metadata schema mapping (#9778)
 - `2025-05-15T18:20:30Z` — **Riley Brooks**: feat: Add project analytics burndown endpoints with better error codes
 - `2025-05-15T18:31:15Z` — **Diego Alvarez**: Simplify vector metadata schema mapping with better error codes
 - `2025-05-15T18:38:27Z` — **Noah Okonkwo**: chore: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 26817 / 37897
 - `2025-05-18T09:23:33Z` — **Kai Nakamura**: Cache embedding results for duplicate chunks
 - `2025-05-18T12:56:03Z` — **Kai Nakamura**: perf: Tune Postgres work_mem for report queries across packages
 - `2025-05-18T13:18:08Z` — **Leo Petrov**: Fix Redis cache stampede on KPI endpoints with better error codes
+- `2025-05-18T13:47:00Z` — **Riley Brooks**: Redact PII from AI prompt logging after incident review
