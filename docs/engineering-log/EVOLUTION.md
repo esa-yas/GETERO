@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26815 / 37897
+Progress: 26816 / 37897
 
-- `2025-05-15T17:03:41Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-05-15T17:13:14Z` — **Grace Osei**: feat: Add natural language analytics query agent
 - `2025-05-15T18:11:02Z` — **Marcus Webb**: Simplify vector metadata schema mapping (#9778)
 - `2025-05-15T18:20:30Z` — **Riley Brooks**: feat: Add project analytics burndown endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 26815 / 37897
 - `2025-05-17T19:06:54Z` — **Kai Nakamura**: feat: Add read-replica routing guidance in docs
 - `2025-05-18T05:53:47Z` — **Noah Okonkwo**: feat: Add employee analytics retention metrics
 - `2025-05-18T09:23:33Z` — **Kai Nakamura**: Cache embedding results for duplicate chunks
+- `2025-05-18T12:56:03Z` — **Kai Nakamura**: perf: Tune Postgres work_mem for report queries across packages
