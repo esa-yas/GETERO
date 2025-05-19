@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26848
-- when: 2025-05-19T19:21:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26849
+- when: 2025-05-19T22:24:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: d1411ab9fc1bf691c3da671b4193d5e2eb7fc005cfda2c9eac1c2a3348190bd1
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes behind feature flag
+- checksum: b99b72816ddb6943cb98d7bb406467428cfa0b8c52232fd5abbd54df534fa29b
