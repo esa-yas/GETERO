@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26827
-- when: 2025-05-19T05:57:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26828
+- when: 2025-05-19T07:56:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold across packages
-- checksum: 327ca0e04db6b91972f8dfa4fc64fe47b0ef0f780e4456f77b314d273b33b4b6
+- kind: security
+- message: security: Harden service-to-service mTLS documentation with better error codes
+- checksum: e8332769f18cc64e89a73e7730169db29872ded2bf48bdd40c19a47ab73b8467
