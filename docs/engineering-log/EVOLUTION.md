@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26847 / 37897
+Progress: 26848 / 37897
 
-- `2025-05-17T02:25:54Z` — **Grace Osei**: security: Redact PII from AI prompt logging (#9808)
 - `2025-05-17T09:37:51Z` — **Grace Osei**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-05-17T09:44:11Z` — **Sofia Park**: chore: Pin Python dependency hashes in lockfile notes across packages
 - `2025-05-17T11:11:03Z` — **Kai Nakamura**: Add automated workflow definition model (#9811)
@@ -44,3 +43,4 @@ Progress: 26847 / 37897
 - `2025-05-19T16:31:47Z` — **Sofia Park**: feat: Add AI tutoring agent for LMS lessons
 - `2025-05-19T16:38:16Z` — **Priya Nair**: Fix embedding batch size overflow (#9846)
 - `2025-05-19T17:44:04Z` — **Grace Osei**: Add workflow runner failure-path tests after incident review
+- `2025-05-19T19:21:25Z` — **Marcus Webb**: refactor: Extract AI client gateway from API modules
