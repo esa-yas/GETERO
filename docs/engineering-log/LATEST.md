@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26832
-- when: 2025-05-19T09:29:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26833
+- when: 2025-05-19T09:41:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: ca2ceb6d6e182637587638956868682f5f7183b42b0c79f29b59910569d7ddce
+- kind: feat
+- message: feat: Introduce AI microservice FastAPI scaffold across packages
+- checksum: bdcccd93b0757980b1addc6f7c46ff1c93f62db348a72165b1c1d2f12a827565
