@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26846
-- when: 2025-05-19T16:38:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26847
+- when: 2025-05-19T17:44:04Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow (#9846)
-- checksum: b22b8890491772995471bffda712d1321c4ff4c9e8f3d4d16ea36315b085edb2
+- kind: test
+- message: Add workflow runner failure-path tests after incident review
+- checksum: 24ed467cab5728b572ddd9671ab1e9285b6f5a202a54bf14466b0a21fb090de6
