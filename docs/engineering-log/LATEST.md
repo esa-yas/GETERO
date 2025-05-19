@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26843
-- when: 2025-05-19T15:53:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26844
+- when: 2025-05-19T16:09:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests behind feature flag
-- checksum: 4d80008599742c5232abfb033f92d0a479fc039ea9b3df4bf554ca4d24a9b006
+- kind: refactor
+- message: Refactor authentication service architecture
+- checksum: 5748124ace781e9247f30e66746728015f96f321683ab57c33bf4fbf4bb4832b
