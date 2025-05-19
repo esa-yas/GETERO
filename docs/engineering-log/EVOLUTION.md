@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26845 / 37897
+Progress: 26846 / 37897
 
-- `2025-05-17T00:08:07Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-05-17T02:24:36Z` — **Jonah Blake**: docs: Add runbook for RAG reindex operations
 - `2025-05-17T02:25:54Z` — **Grace Osei**: security: Redact PII from AI prompt logging (#9808)
 - `2025-05-17T09:37:51Z` — **Grace Osei**: chore: Pin Python dependency hashes in lockfile notes
@@ -44,3 +43,4 @@ Progress: 26845 / 37897
 - `2025-05-19T15:53:29Z` — **Diego Alvarez**: Add workflow runner failure-path tests behind feature flag
 - `2025-05-19T16:09:20Z` — **Grace Osei**: Refactor authentication service architecture
 - `2025-05-19T16:31:47Z` — **Sofia Park**: feat: Add AI tutoring agent for LMS lessons
+- `2025-05-19T16:38:16Z` — **Priya Nair**: Fix embedding batch size overflow (#9846)
