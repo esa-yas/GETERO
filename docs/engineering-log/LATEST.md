@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26824
-- when: 2025-05-18T18:13:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26825
+- when: 2025-05-19T00:15:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model behind feature flag
-- checksum: 866aa202f941df9a43fc03c28eb0797064433481e72cdd8e1d2eae15a25e6a4c
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: f2024d1253fafec0a1b8da17213417cdd82ed6d6ecb23bb05085278ea36fab66
