@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26828 / 37897
+Progress: 26829 / 37897
 
-- `2025-05-16T09:31:53Z` — **Hannah Lind**: feat: Add distributed tracing hooks for multi-tenant path
 - `2025-05-16T13:01:14Z` — **Priya Nair**: Add custom saved report builder across packages
 - `2025-05-16T15:23:58Z` — **Leo Petrov**: test: Expand e2e coverage for AI assistant UI after incident review
 - `2025-05-16T15:45:20Z` — **Diego Alvarez**: Fix embedding batch size overflow in API gateway
@@ -44,3 +43,4 @@ Progress: 26828 / 37897
 - `2025-05-19T00:34:47Z` — **Amira Hassan**: docs: Document AI microservice threat model with better error codes
 - `2025-05-19T05:57:40Z` — **Jonah Blake**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2025-05-19T07:56:51Z` — **Leo Petrov**: security: Harden service-to-service mTLS documentation with better error codes
+- `2025-05-19T07:57:57Z` — **Theo Martin**: Add Prometheus metrics exposition across packages
