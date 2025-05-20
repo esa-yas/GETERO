@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26860
-- when: 2025-05-20T12:08:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26861
+- when: 2025-05-20T12:33:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 192854934d72cf28c87077830e0044764bdbdd89b912c1b1abd4d4c0badb2c5a
+- kind: feat
+- message: feat: Introduce AI microservice FastAPI scaffold (#9861)
+- checksum: da5fc1d4987a40d6fbf540ce71d88389a921a8b644f858d4b0460eff6730967b
