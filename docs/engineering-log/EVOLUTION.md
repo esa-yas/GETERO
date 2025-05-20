@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26854 / 37897
+Progress: 26855 / 37897
 
-- `2025-05-18T09:23:33Z` — **Kai Nakamura**: Cache embedding results for duplicate chunks
 - `2025-05-18T12:56:03Z` — **Kai Nakamura**: perf: Tune Postgres work_mem for report queries across packages
 - `2025-05-18T13:18:08Z` — **Leo Petrov**: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-05-18T13:47:00Z` — **Riley Brooks**: Redact PII from AI prompt logging after incident review
@@ -44,3 +43,4 @@ Progress: 26854 / 37897
 - `2025-05-20T07:30:16Z` — **Leo Petrov**: Add company knowledge assistant chat API
 - `2025-05-20T07:58:44Z` — **Leo Petrov**: Tune Postgres work_mem for report queries
 - `2025-05-20T08:39:36Z` — **Kai Nakamura**: feat: Add Redis cache layer for analytics snapshots for multi-tenant path
+- `2025-05-20T08:49:18Z` — **Leo Petrov**: fix: Fix k8s probe path mismatch for AI service in API gateway
