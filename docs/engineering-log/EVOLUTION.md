@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26877 / 37897
+Progress: 26878 / 37897
 
-- `2025-05-19T12:45:17Z` — **Ava Chen**: Add allowlist for outbound AI tool calls in API gateway
 - `2025-05-19T12:59:02Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service with better error codes
 - `2025-05-19T14:13:15Z` — **Leo Petrov**: test: Add AI health and rag unit tests
 - `2025-05-19T14:24:27Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation
@@ -44,3 +43,4 @@ Progress: 26877 / 37897
 - `2025-05-20T20:13:55Z` — **Sofia Park**: Isolate vector namespaces per organization across packages
 - `2025-05-20T20:24:22Z` — **Priya Nair**: Add vector store abstraction for knowledge docs
 - `2025-05-20T20:32:52Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI with better error codes
+- `2025-05-20T21:14:48Z` — **Hannah Lind**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
