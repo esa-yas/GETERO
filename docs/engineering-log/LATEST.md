@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26865
-- when: 2025-05-20T14:31:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 26866
+- when: 2025-05-20T15:08:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules behind feature flag
-- checksum: aea7a9e3184c35ceb93a72e6ae6a5416999c068268026a3ae0f2a9bf17a4539c
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: 19c2f5755d9003c945c0577781ea71801c2babb20bc36bebe02bcc6a4490224f
