@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26864 / 37897
+Progress: 26865 / 37897
 
-- `2025-05-19T00:15:53Z` — **Amira Hassan**: Split analytics compute from presentation APIs
 - `2025-05-19T00:34:47Z` — **Amira Hassan**: docs: Document AI microservice threat model with better error codes
 - `2025-05-19T05:57:40Z` — **Jonah Blake**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2025-05-19T07:56:51Z` — **Leo Petrov**: security: Harden service-to-service mTLS documentation with better error codes
@@ -44,3 +43,4 @@ Progress: 26864 / 37897
 - `2025-05-20T12:55:21Z` — **Grace Osei**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2025-05-20T13:17:34Z` — **Amira Hassan**: Add Prometheus metrics exposition (#9863)
 - `2025-05-20T13:35:22Z` — **Priya Nair**: Add read-replica routing guidance in docs with better error codes
+- `2025-05-20T14:31:48Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules behind feature flag
