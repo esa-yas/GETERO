@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26871 / 37897
+Progress: 26872 / 37897
 
-- `2025-05-19T09:29:53Z` — **Grace Osei**: Add runbook for RAG reindex operations
 - `2025-05-19T09:41:27Z` — **Amira Hassan**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2025-05-19T10:51:02Z` — **Amira Hassan**: security: Add allowlist for outbound AI tool calls after incident review
 - `2025-05-19T11:15:59Z` — **Amira Hassan**: chore: Upgrade LangChain and FastAPI dependencies for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26871 / 37897
 - `2025-05-20T15:55:53Z` — **Amira Hassan**: security: Redact PII from AI prompt logging in API gateway
 - `2025-05-20T16:27:44Z` — **Amira Hassan**: fix: Fix AI JWT forwarding tenant claim after incident review
 - `2025-05-20T18:29:11Z` — **Elena Rossi**: perf: Cache embedding results for duplicate chunks
+- `2025-05-20T18:50:19Z` — **Kai Nakamura**: Reduce AI cold-start with model warm pool notes
