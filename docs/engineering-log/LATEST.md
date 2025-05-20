@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26875
-- when: 2025-05-20T20:13:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26876
+- when: 2025-05-20T20:24:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization across packages
-- checksum: c0d308d9827ba02d9e69ec3da05e5fe6637e60be81db91e4bc74beca09c3f6f5
+- kind: feat
+- message: Add vector store abstraction for knowledge docs
+- checksum: e54c298750de1d4da7d6b86cf71333cd80617e4ab34836f184e0eb9b6c170ade

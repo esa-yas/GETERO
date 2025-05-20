@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26875 / 37897
+Progress: 26876 / 37897
 
-- `2025-05-19T11:22:39Z` — **Leo Petrov**: security: Redact PII from AI prompt logging in API gateway
 - `2025-05-19T11:50:58Z` — **Noah Okonkwo**: chore: Bump Next.js to patched security release
 - `2025-05-19T12:45:17Z` — **Ava Chen**: Add allowlist for outbound AI tool calls in API gateway
 - `2025-05-19T12:59:02Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service with better error codes
@@ -44,3 +43,4 @@ Progress: 26875 / 37897
 - `2025-05-20T18:58:08Z` — **Noah Okonkwo**: Simplify vector metadata schema mapping behind feature flag
 - `2025-05-20T19:15:38Z` — **Leo Petrov**: Document AI microservice threat model for multi-tenant path
 - `2025-05-20T20:13:55Z` — **Sofia Park**: Isolate vector namespaces per organization across packages
+- `2025-05-20T20:24:22Z` — **Priya Nair**: Add vector store abstraction for knowledge docs
