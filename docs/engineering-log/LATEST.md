@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26855
-- when: 2025-05-20T08:49:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26856
+- when: 2025-05-20T09:47:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service in API gateway
-- checksum: 140979d952e30af030c8c543c80389597aa712fcf299ed26728f8eec49f783f8
+- kind: chore
+- message: Pin Python dependency hashes in lockfile notes (#9856)
+- checksum: 06f28ec895557206e52ae0f088ece677374e80a8822b49290ef0136075c6e261
