@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26866
-- when: 2025-05-20T15:08:45Z
+- commit_index: 26867
+- when: 2025-05-20T15:39:46Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: 19c2f5755d9003c945c0577781ea71801c2babb20bc36bebe02bcc6a4490224f
+- kind: feat
+- message: Add read-replica routing guidance in docs (#9867)
+- checksum: 89eb68b1097f94c81d3dde9c21c9d53b2957c52c1e2dcfb630dd166bf7830dd7

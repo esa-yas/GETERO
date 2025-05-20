@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26866 / 37897
+Progress: 26867 / 37897
 
-- `2025-05-19T05:57:40Z` — **Jonah Blake**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2025-05-19T07:56:51Z` — **Leo Petrov**: security: Harden service-to-service mTLS documentation with better error codes
 - `2025-05-19T07:57:57Z` — **Theo Martin**: Add Prometheus metrics exposition across packages
 - `2025-05-19T08:05:39Z` — **Theo Martin**: Add RAG document ingest pipeline in API gateway
@@ -44,3 +43,4 @@ Progress: 26866 / 37897
 - `2025-05-20T13:35:22Z` — **Priya Nair**: Add read-replica routing guidance in docs with better error codes
 - `2025-05-20T14:31:48Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules behind feature flag
 - `2025-05-20T15:08:45Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
+- `2025-05-20T15:39:46Z` — **Grace Osei**: Add read-replica routing guidance in docs (#9867)
