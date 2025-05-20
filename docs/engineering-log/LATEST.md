@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26862
-- when: 2025-05-20T12:55:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26863
+- when: 2025-05-20T13:17:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls in API gateway
-- checksum: 3747d672978a367cec2731c2aff2d40ed75235bdff5a1c739b454f3dac52b789
+- kind: feat
+- message: Add Prometheus metrics exposition (#9863)
+- checksum: 5aad93ebff69be169d484e34b3ba7fede205e96633acfba1ac7b69826c8abd61
