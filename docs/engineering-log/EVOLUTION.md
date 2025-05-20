@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26878 / 37897
+Progress: 26879 / 37897
 
-- `2025-05-19T12:59:02Z` — **Elena Rossi**: fix: Fix k8s probe path mismatch for AI service with better error codes
 - `2025-05-19T14:13:15Z` — **Leo Petrov**: test: Add AI health and rag unit tests
 - `2025-05-19T14:24:27Z` — **Diego Alvarez**: security: Harden service-to-service mTLS documentation
 - `2025-05-19T14:55:39Z` — **Diego Alvarez**: feat: Add analytics dashboards and widgets schema in API gateway
@@ -44,3 +43,4 @@ Progress: 26878 / 37897
 - `2025-05-20T20:24:22Z` — **Priya Nair**: Add vector store abstraction for knowledge docs
 - `2025-05-20T20:32:52Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2025-05-20T21:14:48Z` — **Hannah Lind**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
+- `2025-05-20T21:58:39Z` — **Ava Chen**: Simplify vector metadata schema mapping after incident review
