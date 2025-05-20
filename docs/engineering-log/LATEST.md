@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26873
-- when: 2025-05-20T18:58:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 26874
+- when: 2025-05-20T19:15:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping behind feature flag
-- checksum: 3e44b0818d3422b33d722f164fbcd1c1f14a944d34b03f2fda02517a61c801c8
+- kind: docs
+- message: Document AI microservice threat model for multi-tenant path
+- checksum: 40cb87f698b8e5b9659aada02e17a942905514399faa659ecc6704160fb36cba
