@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26859
-- when: 2025-05-20T11:44:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26860
+- when: 2025-05-20T12:08:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema after incident review
-- checksum: 0e42a072eb98dcc3a6e54b8862bd0a8f4fa2395e90c5a334ec0258f3dab8bc09
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 192854934d72cf28c87077830e0044764bdbdd89b912c1b1abd4d4c0badb2c5a
