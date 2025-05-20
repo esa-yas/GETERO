@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26858
-- when: 2025-05-20T10:54:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26859
+- when: 2025-05-20T11:44:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers in API gateway
-- checksum: 60ff3f6483b3a75b20df2924542c0fe3215b8aa1cb53435ae65e0bb8be8c1c6e
+- kind: feat
+- message: Add analytics dashboards and widgets schema after incident review
+- checksum: 0e42a072eb98dcc3a6e54b8862bd0a8f4fa2395e90c5a334ec0258f3dab8bc09
