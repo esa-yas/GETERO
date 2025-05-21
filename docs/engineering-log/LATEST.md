@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26910
-- when: 2025-05-21T19:34:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26911
+- when: 2025-05-21T19:48:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services
-- checksum: a10c77eb0cc7c6a7fa594ea56668682acbdad25b918191334832a02676d3b265
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges behind feature flag
+- checksum: 3ea0ce487e6acde3b94f3631fb2f338f870c9071917681ed43b23e5797c6bbbe
