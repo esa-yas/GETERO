@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26906 / 37897
+Progress: 26907 / 37897
 
-- `2025-05-20T15:39:46Z` — **Grace Osei**: Add read-replica routing guidance in docs (#9867)
 - `2025-05-20T15:42:55Z` — **Grace Osei**: fix: Fix RAG retriever empty corpus fallback
 - `2025-05-20T15:55:53Z` — **Amira Hassan**: security: Redact PII from AI prompt logging in API gateway
 - `2025-05-20T16:27:44Z` — **Amira Hassan**: fix: Fix AI JWT forwarding tenant claim after incident review
@@ -44,3 +43,4 @@ Progress: 26906 / 37897
 - `2025-05-21T17:24:35Z` — **Grace Osei**: feat: Add revenue analytics aggregation jobs
 - `2025-05-21T17:51:22Z` — **Marcus Webb**: Add distributed tracing hooks with better error codes
 - `2025-05-21T17:59:59Z` — **Diego Alvarez**: feat: Add RAG document ingest pipeline behind feature flag
+- `2025-05-21T18:47:42Z` — **Diego Alvarez**: Add runbook for RAG reindex operations
