@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26888
-- when: 2025-05-21T09:55:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26889
+- when: 2025-05-21T10:00:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: d700820744af5eca454fb7af3370900b811f5edc56216cfe99b9383dba21e7b4
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: c671c3171951b485f9c4d0266be1965b8f0b7ce12fa08f773552347af7c2934e
