@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26883
-- when: 2025-05-21T05:57:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26884
+- when: 2025-05-21T07:53:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine with better error codes
-- checksum: 47b94beb30166cfe66036f1e7c3996ba202e545c4f1406d308c0a975bb7139e5
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 134f4b1207e7423ddd6264869d24ff9bdac87ac38638d6cbdc625fb55ab5fa7e
