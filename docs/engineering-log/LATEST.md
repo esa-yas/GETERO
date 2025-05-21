@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26893
-- when: 2025-05-21T11:50:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26894
+- when: 2025-05-21T12:42:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 299699ec131ffcb5de7b44733eb01d8b4b2ff6907c86c2aeaa735c04bc1ce4c7
+- kind: feat
+- message: Add Prometheus metrics exposition across packages
+- checksum: 98a6965ef4f7e4391afc3c90bb322c6d4b9d559c5ce24824b530bdfe7de1d7c8
