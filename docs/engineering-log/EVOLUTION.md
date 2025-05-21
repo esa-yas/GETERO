@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26891 / 37897
+Progress: 26892 / 37897
 
-- `2025-05-20T07:30:16Z` — **Leo Petrov**: Add company knowledge assistant chat API
 - `2025-05-20T07:58:44Z` — **Leo Petrov**: Tune Postgres work_mem for report queries
 - `2025-05-20T08:39:36Z` — **Kai Nakamura**: feat: Add Redis cache layer for analytics snapshots for multi-tenant path
 - `2025-05-20T08:49:18Z` — **Leo Petrov**: fix: Fix k8s probe path mismatch for AI service in API gateway
@@ -44,3 +43,4 @@ Progress: 26891 / 37897
 - `2025-05-21T10:00:27Z` — **Amira Hassan**: Add workflow runner failure-path tests
 - `2025-05-21T10:56:45Z` — **Jonah Blake**: Document AI microservice threat model (#9890)
 - `2025-05-21T11:08:19Z` — **Hannah Lind**: chore: Align compose healthchecks across services
+- `2025-05-21T11:18:11Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies
