@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26884 / 37897
+Progress: 26885 / 37897
 
-- `2025-05-19T16:31:47Z` — **Sofia Park**: feat: Add AI tutoring agent for LMS lessons
 - `2025-05-19T16:38:16Z` — **Priya Nair**: Fix embedding batch size overflow (#9846)
 - `2025-05-19T17:44:04Z` — **Grace Osei**: Add workflow runner failure-path tests after incident review
 - `2025-05-19T19:21:25Z` — **Marcus Webb**: refactor: Extract AI client gateway from API modules
@@ -44,3 +43,4 @@ Progress: 26884 / 37897
 - `2025-05-21T05:13:24Z` — **Noah Okonkwo**: perf: Optimize vector similarity search filters by org across packages
 - `2025-05-21T05:57:25Z` — **Ava Chen**: Add LangGraph assistant state machine with better error codes
 - `2025-05-21T07:53:34Z` — **Theo Martin**: Fix embedding batch size overflow
+- `2025-05-21T08:25:42Z` — **Theo Martin**: Add RAG document ingest pipeline after incident review
