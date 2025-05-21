@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26912
-- when: 2025-05-21T19:53:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 26913
+- when: 2025-05-21T20:15:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging across packages
-- checksum: 4e164c7f24b6b331e4cef578aa7fade21560e193d35bddad9485ef74fc75a8c3
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback (#9913)
+- checksum: 19d0c325bf812cf71dc5c1d604a4db19ccfc28256014d112fb40d53eec4e26b6

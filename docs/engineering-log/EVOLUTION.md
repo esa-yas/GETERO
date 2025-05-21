@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26912 / 37897
+Progress: 26913 / 37897
 
-- `2025-05-20T18:58:08Z` — **Noah Okonkwo**: Simplify vector metadata schema mapping behind feature flag
 - `2025-05-20T19:15:38Z` — **Leo Petrov**: Document AI microservice threat model for multi-tenant path
 - `2025-05-20T20:13:55Z` — **Sofia Park**: Isolate vector namespaces per organization across packages
 - `2025-05-20T20:24:22Z` — **Priya Nair**: Add vector store abstraction for knowledge docs
@@ -44,3 +43,4 @@ Progress: 26912 / 37897
 - `2025-05-21T19:34:08Z` — **Jonah Blake**: Align compose healthchecks across services
 - `2025-05-21T19:48:51Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges behind feature flag
 - `2025-05-21T19:53:13Z` — **Kai Nakamura**: security: Redact PII from AI prompt logging across packages
+- `2025-05-21T20:15:40Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback (#9913)
