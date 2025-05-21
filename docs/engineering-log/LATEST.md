@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26886
-- when: 2025-05-21T09:31:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26887
+- when: 2025-05-21T09:46:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture in API gateway
-- checksum: 3a361bf419039e08b8e21cc421559643492130bcefddf1f283663054960e9a17
+- kind: test
+- message: Add load test fixtures for KPI endpoints in API gateway
+- checksum: 7dc3bc037883f71a0802f0eb72b5fd319f704d9917dccf467abeba17835242b4
