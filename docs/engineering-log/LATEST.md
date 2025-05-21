@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26911
-- when: 2025-05-21T19:48:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26912
+- when: 2025-05-21T19:53:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges behind feature flag
-- checksum: 3ea0ce487e6acde3b94f3631fb2f338f870c9071917681ed43b23e5797c6bbbe
+- kind: security
+- message: security: Redact PII from AI prompt logging across packages
+- checksum: 4e164c7f24b6b331e4cef578aa7fade21560e193d35bddad9485ef74fc75a8c3
