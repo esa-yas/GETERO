@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26902
-- when: 2025-05-21T16:54:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26903
+- when: 2025-05-21T17:12:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: a21d876e62b73840ecd7b773308f05e91c2e67886f1c9a1831277ef046e4f4f9
+- message: feat: Add analytics dashboards and widgets schema
+- checksum: c71f647ba634a72037a397e69213ea329ea80cf53cc5863efa4e4bf3ce907424
