@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26904
-- when: 2025-05-21T17:24:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26905
+- when: 2025-05-21T17:51:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: 04f65476539c1be395a3d2ae20c8484707e59a7abdc7a0c5c808e288c08066da
+- message: Add distributed tracing hooks with better error codes
+- checksum: 284e4ae3650f433247d3bce7b9a00c5d94a41cfee0d94e4f34f8a4fa44ee73ca
