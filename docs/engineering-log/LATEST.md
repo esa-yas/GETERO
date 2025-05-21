@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26897
-- when: 2025-05-21T14:02:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26898
+- when: 2025-05-21T15:27:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: 10c9a1fa595e62419aad54afeb719984f2141a060c1f732713887915f381e7c9
+- kind: refactor
+- message: Refactor authentication service architecture behind feature flag
+- checksum: 2a5a6800099171ba6e6d5b7c8a9ddc0b4684416940532506e50e1963c8dcd830
