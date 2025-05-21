@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26901
-- when: 2025-05-21T16:49:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26902
+- when: 2025-05-21T16:54:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Kubernetes deployment manifests in API gateway
-- checksum: efa189761220fb41701a859e04d26f4ffcf924d76cde5d3dd5fe25f75fdf45ca
+- message: feat: Add RAG document ingest pipeline
+- checksum: a21d876e62b73840ecd7b773308f05e91c2e67886f1c9a1831277ef046e4f4f9

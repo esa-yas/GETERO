@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26901 / 37897
+Progress: 26902 / 37897
 
-- `2025-05-20T12:55:21Z` — **Grace Osei**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2025-05-20T13:17:34Z` — **Amira Hassan**: Add Prometheus metrics exposition (#9863)
 - `2025-05-20T13:35:22Z` — **Priya Nair**: Add read-replica routing guidance in docs with better error codes
 - `2025-05-20T14:31:48Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 26901 / 37897
 - `2025-05-21T16:10:22Z` — **Leo Petrov**: Expand e2e coverage for AI assistant UI
 - `2025-05-21T16:35:38Z` — **Priya Nair**: feat: Introduce AI microservice FastAPI scaffold (#9900)
 - `2025-05-21T16:49:08Z` — **Ava Chen**: feat: Add Kubernetes deployment manifests in API gateway
+- `2025-05-21T16:54:00Z` — **Leo Petrov**: feat: Add RAG document ingest pipeline
