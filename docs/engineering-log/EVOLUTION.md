@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26885 / 37897
+Progress: 26886 / 37897
 
-- `2025-05-19T16:38:16Z` — **Priya Nair**: Fix embedding batch size overflow (#9846)
 - `2025-05-19T17:44:04Z` — **Grace Osei**: Add workflow runner failure-path tests after incident review
 - `2025-05-19T19:21:25Z` — **Marcus Webb**: refactor: Extract AI client gateway from API modules
 - `2025-05-19T22:24:42Z` — **Sofia Park**: Reduce AI cold-start with model warm pool notes behind feature flag
@@ -44,3 +43,4 @@ Progress: 26885 / 37897
 - `2025-05-21T05:57:25Z` — **Ava Chen**: Add LangGraph assistant state machine with better error codes
 - `2025-05-21T07:53:34Z` — **Theo Martin**: Fix embedding batch size overflow
 - `2025-05-21T08:25:42Z` — **Theo Martin**: Add RAG document ingest pipeline after incident review
+- `2025-05-21T09:31:52Z` — **Diego Alvarez**: refactor: Refactor authentication service architecture in API gateway
