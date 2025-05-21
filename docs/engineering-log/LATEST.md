@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26890
-- when: 2025-05-21T10:56:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26891
+- when: 2025-05-21T11:08:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model (#9890)
-- checksum: 8067fbcb48c82b1b1e6b308395be7acbc81c5836b969071da22c5f810e7f3fb6
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: 9253de5e155daaf934c54aaa2c6b80205dfd37762604305cd962ee89216ae1cd
