@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26920
-- when: 2025-05-22T07:18:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26921
+- when: 2025-05-22T08:34:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons in API gateway
-- checksum: 8964e1abce3bd3a52511f320efe7de1d07f145676c9815063de339a59354ae0a
+- kind: fix
+- message: fix: Fix workflow run stuck in running state across packages
+- checksum: d79449ff1cb52b66f4af018cb9dc7f4d8c9ba45172dbe1caaee617447acce75f
