@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26942
-- when: 2025-05-22T17:59:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26943
+- when: 2025-05-22T19:15:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: f5b86c8bddef575a3b21d7f47970552d197250d7a1f5be8d15a1a3446d9b3761
+- kind: test
+- message: test: Add analytics aggregation integration tests
+- checksum: 15292a244a1f726e6b59e1832f366fba9e989ec82061ffa94c7599f745708f5c
