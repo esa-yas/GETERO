@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26936
-- when: 2025-05-22T13:53:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26937
+- when: 2025-05-22T15:32:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent
-- checksum: 427d61882cff2848da4bd34cbb3475f3f06697a8eaab224dc66652fcfb2f964b
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 5b2b229cf04bd8319742c61ec8f970bd4475cf97e172327e6c2a7c42544ff4fb
