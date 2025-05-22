@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26933 / 37897
+Progress: 26934 / 37897
 
-- `2025-05-21T12:42:10Z` — **Theo Martin**: Add Prometheus metrics exposition across packages
 - `2025-05-21T13:10:14Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules behind feature flag
 - `2025-05-21T13:42:23Z` — **Elena Rossi**: test: Expand e2e coverage for AI assistant UI behind feature flag
 - `2025-05-21T14:02:19Z` — **Hannah Lind**: perf: Optimize vector similarity search filters by org
@@ -44,3 +43,4 @@ Progress: 26933 / 37897
 - `2025-05-22T12:51:13Z` — **Riley Brooks**: test: Expand e2e coverage for AI assistant UI in API gateway
 - `2025-05-22T12:51:16Z` — **Diego Alvarez**: Split analytics compute from presentation APIs
 - `2025-05-22T12:59:15Z` — **Diego Alvarez**: Add analytics aggregation integration tests after incident review
+- `2025-05-22T13:22:49Z` — **Diego Alvarez**: Document Kubernetes capacity planning
