@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26946
-- when: 2025-05-22T20:12:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26947
+- when: 2025-05-22T20:23:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add distributed tracing hooks
-- checksum: 2e1fed36d7d2dbcf15b70c199f54cb17d5226369f9e1b060a698b984e4158786
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: 278844848d0a2fe8472baf289fde7c0c8c08f8f4d1968e4b9a5b571f5cf7e791
