@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26934
-- when: 2025-05-22T13:22:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26935
+- when: 2025-05-22T13:27:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 68557d4069451b5d200e52dc3f352d7090c9481182460f57bc8f2c5a215f5351
+- kind: perf
+- message: Parallelize analytics snapshot workers across packages
+- checksum: 7555f54bb1c60645b6e15d8b44609d4f076cd64f751b7dd3dd3c521caf200dc1
