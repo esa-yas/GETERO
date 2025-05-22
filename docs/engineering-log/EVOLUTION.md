@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26915 / 37897
+Progress: 26916 / 37897
 
-- `2025-05-20T20:24:22Z` — **Priya Nair**: Add vector store abstraction for knowledge docs
 - `2025-05-20T20:32:52Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2025-05-20T21:14:48Z` — **Hannah Lind**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-05-20T21:58:39Z` — **Ava Chen**: Simplify vector metadata schema mapping after incident review
@@ -44,3 +43,4 @@ Progress: 26915 / 37897
 - `2025-05-21T20:15:40Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback (#9913)
 - `2025-05-21T21:32:52Z` — **Jonah Blake**: Add AI tutoring agent for LMS lessons after incident review
 - `2025-05-22T00:45:07Z` — **Grace Osei**: feat: Add Prometheus metrics exposition (#9915)
+- `2025-05-22T02:59:17Z` — **Grace Osei**: Fix k8s probe path mismatch for AI service
