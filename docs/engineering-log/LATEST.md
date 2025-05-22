@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26944
-- when: 2025-05-22T19:47:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26945
+- when: 2025-05-22T20:01:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints
-- checksum: a414faf61969d1d98ea3ef6f8260bd1e32a93874649dcdb4fb6ba8daa7d5f924
+- kind: test
+- message: Expand e2e coverage for AI assistant UI across packages
+- checksum: ff2b74bafeac787600ccb5830757fa5e5532c0f60292393b7e62ade14f8f26a0
