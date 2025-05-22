@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26928
-- when: 2025-05-22T12:18:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26929
+- when: 2025-05-22T12:29:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release for multi-tenant path
-- checksum: 2d4135de8fdf118d81259b6b9770aaa98a107d92bff2865eaaa744c142f0ab7d
+- kind: docs
+- message: Add runbook for RAG reindex operations in API gateway
+- checksum: c744fa20c7da38a64993041fdd855f24173085a3e18ee26a4ec74c106cdd1620
