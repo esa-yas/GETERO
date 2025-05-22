@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26914 / 37897
+Progress: 26915 / 37897
 
-- `2025-05-20T20:13:55Z` — **Sofia Park**: Isolate vector namespaces per organization across packages
 - `2025-05-20T20:24:22Z` — **Priya Nair**: Add vector store abstraction for knowledge docs
 - `2025-05-20T20:32:52Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI with better error codes
 - `2025-05-20T21:14:48Z` — **Hannah Lind**: Fix Grafana dashboard JSON invalid panel for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26914 / 37897
 - `2025-05-21T19:53:13Z` — **Kai Nakamura**: security: Redact PII from AI prompt logging across packages
 - `2025-05-21T20:15:40Z` — **Marcus Webb**: fix: Fix RAG retriever empty corpus fallback (#9913)
 - `2025-05-21T21:32:52Z` — **Jonah Blake**: Add AI tutoring agent for LMS lessons after incident review
+- `2025-05-22T00:45:07Z` — **Grace Osei**: feat: Add Prometheus metrics exposition (#9915)
