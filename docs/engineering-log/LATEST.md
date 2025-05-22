@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26926
-- when: 2025-05-22T10:47:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26927
+- when: 2025-05-22T11:41:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests across packages
-- checksum: d6679e4c5a8a9187e612b62ce37fce0641b9a946b6519355bc36538041407dcd
+- kind: security
+- message: security: Harden service-to-service mTLS documentation (#9927)
+- checksum: 1aa1e48eeea7b50535e0fcc884a52b82c26bc319ee7ade6e425360397aa3bb61
