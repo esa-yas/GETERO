@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26931 / 37897
+Progress: 26932 / 37897
 
-- `2025-05-21T11:18:11Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies
 - `2025-05-21T11:50:03Z` — **Marcus Webb**: fix: Fix workflow run stuck in running state
 - `2025-05-21T12:42:10Z` — **Theo Martin**: Add Prometheus metrics exposition across packages
 - `2025-05-21T13:10:14Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules behind feature flag
@@ -44,3 +43,4 @@ Progress: 26931 / 37897
 - `2025-05-22T12:29:33Z` — **Jonah Blake**: Add runbook for RAG reindex operations in API gateway
 - `2025-05-22T12:40:51Z` — **Jonah Blake**: feat: Add RAG document ingest pipeline
 - `2025-05-22T12:51:13Z` — **Riley Brooks**: test: Expand e2e coverage for AI assistant UI in API gateway
+- `2025-05-22T12:51:16Z` — **Diego Alvarez**: Split analytics compute from presentation APIs
