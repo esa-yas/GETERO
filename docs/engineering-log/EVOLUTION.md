@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26948 / 37897
+Progress: 26949 / 37897
 
-- `2025-05-21T19:32:05Z` — **Priya Nair**: fix: Fix workflow run stuck in running state
 - `2025-05-21T19:34:08Z` — **Jonah Blake**: Align compose healthchecks across services
 - `2025-05-21T19:48:51Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges behind feature flag
 - `2025-05-21T19:53:13Z` — **Kai Nakamura**: security: Redact PII from AI prompt logging across packages
@@ -44,3 +43,4 @@ Progress: 26948 / 37897
 - `2025-05-22T20:12:19Z` — **Jonah Blake**: Add distributed tracing hooks
 - `2025-05-22T20:23:39Z` — **Marcus Webb**: security: Add allowlist for outbound AI tool calls
 - `2025-05-22T22:12:40Z` — **Marcus Webb**: Modularize LangChain tool registrations
+- `2025-05-22T23:00:30Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine
