@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26935
-- when: 2025-05-22T13:27:37Z
+- commit_index: 26936
+- when: 2025-05-22T13:53:18Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers across packages
-- checksum: 7555f54bb1c60645b6e15d8b44609d4f076cd64f751b7dd3dd3c521caf200dc1
+- kind: feat
+- message: Add natural language analytics query agent
+- checksum: 427d61882cff2848da4bd34cbb3475f3f06697a8eaab224dc66652fcfb2f964b
