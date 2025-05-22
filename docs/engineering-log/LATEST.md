@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26927
-- when: 2025-05-22T11:41:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 26928
+- when: 2025-05-22T12:18:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: security: Harden service-to-service mTLS documentation (#9927)
-- checksum: 1aa1e48eeea7b50535e0fcc884a52b82c26bc319ee7ade6e425360397aa3bb61
+- kind: chore
+- message: Bump Next.js to patched security release for multi-tenant path
+- checksum: 2d4135de8fdf118d81259b6b9770aaa98a107d92bff2865eaaa744c142f0ab7d
