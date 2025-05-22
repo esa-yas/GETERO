@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26929 / 37897
+Progress: 26930 / 37897
 
-- `2025-05-21T10:56:45Z` — **Jonah Blake**: Document AI microservice threat model (#9890)
 - `2025-05-21T11:08:19Z` — **Hannah Lind**: chore: Align compose healthchecks across services
 - `2025-05-21T11:18:11Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies
 - `2025-05-21T11:50:03Z` — **Marcus Webb**: fix: Fix workflow run stuck in running state
@@ -44,3 +43,4 @@ Progress: 26929 / 37897
 - `2025-05-22T11:41:48Z` — **Ava Chen**: security: Harden service-to-service mTLS documentation (#9927)
 - `2025-05-22T12:18:08Z` — **Grace Osei**: Bump Next.js to patched security release for multi-tenant path
 - `2025-05-22T12:29:33Z` — **Jonah Blake**: Add runbook for RAG reindex operations in API gateway
+- `2025-05-22T12:40:51Z` — **Jonah Blake**: feat: Add RAG document ingest pipeline
