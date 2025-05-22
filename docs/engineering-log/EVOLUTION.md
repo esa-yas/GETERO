@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26945 / 37897
+Progress: 26946 / 37897
 
-- `2025-05-21T17:59:59Z` — **Diego Alvarez**: feat: Add RAG document ingest pipeline behind feature flag
 - `2025-05-21T18:47:42Z` — **Diego Alvarez**: Add runbook for RAG reindex operations
 - `2025-05-21T19:10:32Z` — **Priya Nair**: feat: Add learning analytics completion funnels
 - `2025-05-21T19:32:05Z` — **Priya Nair**: fix: Fix workflow run stuck in running state
@@ -44,3 +43,4 @@ Progress: 26945 / 37897
 - `2025-05-22T19:15:33Z` — **Hannah Lind**: test: Add analytics aggregation integration tests
 - `2025-05-22T19:47:06Z` — **Sofia Park**: feat: Add project analytics burndown endpoints
 - `2025-05-22T20:01:54Z` — **Marcus Webb**: Expand e2e coverage for AI assistant UI across packages
+- `2025-05-22T20:12:19Z` — **Jonah Blake**: Add distributed tracing hooks
