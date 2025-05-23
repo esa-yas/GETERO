@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26973
-- when: 2025-05-23T18:57:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26974
+- when: 2025-05-23T19:14:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: 852ae9bf6cbae4742d90df64901660d3c94cf1d760e75ae912574e6db4b14b13
+- message: Fix embedding batch size overflow
+- checksum: 07ef4209b93af8753c6d9e2544b349ad9540dfa2d0a340de075371482b17c8f1
