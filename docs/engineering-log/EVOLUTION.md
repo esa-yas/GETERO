@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26977 / 37897
+Progress: 26978 / 37897
 
-- `2025-05-22T15:51:00Z` — **Kai Nakamura**: feat: Add project analytics burndown endpoints behind feature flag
 - `2025-05-22T16:12:41Z` — **Grace Osei**: feat: Add automated workflow definition model with better error codes
 - `2025-05-22T16:46:13Z` — **Grace Osei**: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-05-22T16:52:18Z` — **Amira Hassan**: fix: Fix Redis cache stampede on KPI endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 26977 / 37897
 - `2025-05-23T19:15:17Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI across packages
 - `2025-05-23T20:17:30Z` — **Kai Nakamura**: Bump Next.js to patched security release
 - `2025-05-23T20:39:32Z` — **Grace Osei**: Pin Python dependency hashes in lockfile notes
+- `2025-05-23T23:35:17Z` — **Jonah Blake**: docs: Add runbook for RAG reindex operations with better error codes

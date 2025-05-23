@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26977
-- when: 2025-05-23T20:39:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26978
+- when: 2025-05-23T23:35:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes
-- checksum: 49f2c1e2c1b211bb1b579e09df584582ad8f2314b6989905dac61b4f6e0e4dee
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations with better error codes
+- checksum: 935d2eb77a5ff72cf94ecc4be0f9ab36314aaca975d054ad1aea4f08407f6104
