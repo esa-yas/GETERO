@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26965
-- when: 2025-05-23T13:05:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 26966
+- when: 2025-05-23T15:40:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges
-- checksum: 94d2b2ef1f0832244376db798a47df51cf381df79189236136240e07fa025283
+- kind: feat
+- message: feat: Add chroma vector service to compose stack
+- checksum: 6712de44a9e16b30901bd5d869c5414006f1401e9fb71e82654c882c1e999ee4
