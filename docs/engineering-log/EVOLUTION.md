@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26966 / 37897
+Progress: 26967 / 37897
 
-- `2025-05-22T11:41:48Z` — **Ava Chen**: security: Harden service-to-service mTLS documentation (#9927)
 - `2025-05-22T12:18:08Z` — **Grace Osei**: Bump Next.js to patched security release for multi-tenant path
 - `2025-05-22T12:29:33Z` — **Jonah Blake**: Add runbook for RAG reindex operations in API gateway
 - `2025-05-22T12:40:51Z` — **Jonah Blake**: feat: Add RAG document ingest pipeline
@@ -44,3 +43,4 @@ Progress: 26966 / 37897
 - `2025-05-23T12:38:01Z` — **Amira Hassan**: Add revenue analytics aggregation jobs
 - `2025-05-23T13:05:45Z` — **Amira Hassan**: Fix analytics timezone bucket edges
 - `2025-05-23T15:40:13Z` — **Kai Nakamura**: feat: Add chroma vector service to compose stack
+- `2025-05-23T16:50:56Z` — **Noah Okonkwo**: Document Kubernetes capacity planning behind feature flag
