@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26968
-- when: 2025-05-23T17:11:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 26969
+- when: 2025-05-23T17:14:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: 1ffdb16725218be83299e6204b5ad1bbe9c191ee64705475812193fde78912f5
+- message: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: 5cc0328681ffa98868f5876dc94c88d4f14d4f2882d9dbc465c275e7168fde09
