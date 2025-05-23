@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26952
-- when: 2025-05-23T01:06:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 26953
+- when: 2025-05-23T04:01:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging
-- checksum: 70749b8c44961f6b2ff815ba409fee57fa91b3528dd455598b4ce7c94c7977f9
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping with better error codes
+- checksum: 6efcac8b6c579bf31021a366c537c0c79450f3c4f503f197fc1344b3991a63fc
