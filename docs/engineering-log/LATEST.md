@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26961
-- when: 2025-05-23T10:33:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26962
+- when: 2025-05-23T10:51:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state after incident review
-- checksum: adb31195af85d714cfe3955bd7a5e0c0d98b79db13c8452fe82ff296529b8222
+- kind: security
+- message: security: Enforce SSO session policy scaffolding
+- checksum: 6daaf8f0b692e047f4250b5b0056344e617e1d7c46cbd113821770dc9c200f57
