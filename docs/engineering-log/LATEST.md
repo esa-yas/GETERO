@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26955
-- when: 2025-05-23T06:34:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26956
+- when: 2025-05-23T07:54:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model with better error codes
-- checksum: 292b12ee5d3e2d4b6e72f5eb09a46652e32a6e01de782531c43c8a0ac09dd09c
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: f01cec67ff65cf784132a028539ef1d546740637b67007eb05a0e729187fd959
