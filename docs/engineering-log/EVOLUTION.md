@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26954 / 37897
+Progress: 26955 / 37897
 
-- `2025-05-22T00:45:07Z` — **Grace Osei**: feat: Add Prometheus metrics exposition (#9915)
 - `2025-05-22T02:59:17Z` — **Grace Osei**: Fix k8s probe path mismatch for AI service
 - `2025-05-22T03:51:08Z` — **Priya Nair**: Bump Next.js to patched security release
 - `2025-05-22T04:20:37Z` — **Kai Nakamura**: Bump Next.js to patched security release
@@ -44,3 +43,4 @@ Progress: 26954 / 37897
 - `2025-05-23T01:06:16Z` — **Diego Alvarez**: Redact PII from AI prompt logging
 - `2025-05-23T04:01:35Z` — **Theo Martin**: refactor: Simplify vector metadata schema mapping with better error codes
 - `2025-05-23T06:13:32Z` — **Theo Martin**: fix: Fix k8s probe path mismatch for AI service behind feature flag
+- `2025-05-23T06:34:18Z` — **Priya Nair**: Document AI microservice threat model with better error codes
