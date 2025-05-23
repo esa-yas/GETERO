@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26957
-- when: 2025-05-23T08:06:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 26958
+- when: 2025-05-23T08:26:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests across packages
-- checksum: a59fc0cc827aec914065e3ad58bcbf9f42281d5d2a669a33d562f18420d49af1
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping behind feature flag
+- checksum: 4349c8db2fe9013970612b8aba18ce1f9dd686f80dbda38f0683cdcf40077de1
