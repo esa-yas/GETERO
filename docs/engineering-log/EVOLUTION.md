@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26971 / 37897
+Progress: 26972 / 37897
 
-- `2025-05-22T12:51:16Z` — **Diego Alvarez**: Split analytics compute from presentation APIs
 - `2025-05-22T12:59:15Z` — **Diego Alvarez**: Add analytics aggregation integration tests after incident review
 - `2025-05-22T13:22:49Z` — **Diego Alvarez**: Document Kubernetes capacity planning
 - `2025-05-22T13:27:37Z` — **Hannah Lind**: Parallelize analytics snapshot workers across packages
@@ -44,3 +43,4 @@ Progress: 26971 / 37897
 - `2025-05-23T17:14:39Z` — **Elena Rossi**: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-05-23T17:37:07Z` — **Ava Chen**: feat: Add chroma vector service to compose stack
 - `2025-05-23T18:14:42Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping (#9971)
+- `2025-05-23T18:46:16Z` — **Elena Rossi**: refactor: Simplify vector metadata schema mapping in API gateway
