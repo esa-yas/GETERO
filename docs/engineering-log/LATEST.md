@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26956
-- when: 2025-05-23T07:54:42Z
+- commit_index: 26957
+- when: 2025-05-23T08:06:31Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: f01cec67ff65cf784132a028539ef1d546740637b67007eb05a0e729187fd959
+- kind: test
+- message: Add AI health and rag unit tests across packages
+- checksum: a59fc0cc827aec914065e3ad58bcbf9f42281d5d2a669a33d562f18420d49af1
