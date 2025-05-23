@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26963
-- when: 2025-05-23T11:07:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 26964
+- when: 2025-05-23T12:38:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: 7ad1eea790e3e8a0c6cbe8c9124aa748542c00d66fc66ac854c526f57c657a91
+- kind: feat
+- message: Add revenue analytics aggregation jobs
+- checksum: 91a72854dd3998078d72ef9f6274951244bf0e1dfd236ec6a7fa1def53406678
