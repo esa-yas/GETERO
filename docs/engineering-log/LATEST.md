@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26978
-- when: 2025-05-23T23:35:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 26979
+- when: 2025-05-24T08:36:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations with better error codes
-- checksum: 935d2eb77a5ff72cf94ecc4be0f9ab36314aaca975d054ad1aea4f08407f6104
+- kind: feat
+- message: Add custom saved report builder
+- checksum: 4c96ce4fd2ab4f5ebfeca2ef2d158828c2c73a0c3c5d5b085d9c1ecceb46424d
