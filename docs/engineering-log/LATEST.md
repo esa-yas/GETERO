@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26987
-- when: 2025-05-25T10:41:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 26988
+- when: 2025-05-25T10:59:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture behind feature flag
-- checksum: 8c2b6824ff288d512173013f979d0a18c6501eb818cf94c479843438fc5cd617
+- kind: security
+- message: Enforce SSO session policy scaffolding behind feature flag
+- checksum: 12c7f7565b0cb5468b170bbea48da0092c241162c06fb7bb0df6de569b9fecc6
