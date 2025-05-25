@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26998
-- when: 2025-05-25T20:02:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 26999
+- when: 2025-05-25T20:56:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state with better error codes
-- checksum: 0be75c7788adba3ffb6d95697a80fc092d22386fbc143826bbb9d9876fcee8cb
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules in API gateway
+- checksum: 69877a44adfe6e95cb8fdbc6843f22585a31d8b3467f5521a6496e076d5af803
