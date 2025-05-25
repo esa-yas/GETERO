@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26989 / 37897
+Progress: 26990 / 37897
 
-- `2025-05-23T00:17:32Z` — **Jonah Blake**: Pin Python dependency hashes in lockfile notes for multi-tenant path
 - `2025-05-23T00:23:16Z` — **Diego Alvarez**: Add LangGraph assistant state machine for multi-tenant path
 - `2025-05-23T01:06:16Z` — **Diego Alvarez**: Redact PII from AI prompt logging
 - `2025-05-23T04:01:35Z` — **Theo Martin**: refactor: Simplify vector metadata schema mapping with better error codes
@@ -44,3 +43,4 @@ Progress: 26989 / 37897
 - `2025-05-25T10:41:48Z` — **Marcus Webb**: Refactor authentication service architecture behind feature flag
 - `2025-05-25T10:59:22Z` — **Priya Nair**: Enforce SSO session policy scaffolding behind feature flag
 - `2025-05-25T11:36:22Z` — **Riley Brooks**: refactor: Modularize LangChain tool registrations (#9989)
+- `2025-05-25T13:07:00Z` — **Riley Brooks**: feat: Add company knowledge assistant chat API in API gateway
