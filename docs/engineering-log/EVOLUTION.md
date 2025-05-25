@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26988 / 37897
+Progress: 26989 / 37897
 
-- `2025-05-22T23:00:30Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine
 - `2025-05-23T00:17:32Z` — **Jonah Blake**: Pin Python dependency hashes in lockfile notes for multi-tenant path
 - `2025-05-23T00:23:16Z` — **Diego Alvarez**: Add LangGraph assistant state machine for multi-tenant path
 - `2025-05-23T01:06:16Z` — **Diego Alvarez**: Redact PII from AI prompt logging
@@ -44,3 +43,4 @@ Progress: 26988 / 37897
 - `2025-05-25T09:14:54Z` — **Marcus Webb**: Add workflow runner failure-path tests (#9986)
 - `2025-05-25T10:41:48Z` — **Marcus Webb**: Refactor authentication service architecture behind feature flag
 - `2025-05-25T10:59:22Z` — **Priya Nair**: Enforce SSO session policy scaffolding behind feature flag
+- `2025-05-25T11:36:22Z` — **Riley Brooks**: refactor: Modularize LangChain tool registrations (#9989)

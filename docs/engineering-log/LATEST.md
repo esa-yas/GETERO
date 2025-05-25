@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26988
-- when: 2025-05-25T10:59:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 26989
+- when: 2025-05-25T11:36:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding behind feature flag
-- checksum: 12c7f7565b0cb5468b170bbea48da0092c241162c06fb7bb0df6de569b9fecc6
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations (#9989)
+- checksum: 23dbbc9f55d6ee99a792394190e29f9720d5a32d0bc97eb8fac541cd17ea452f
