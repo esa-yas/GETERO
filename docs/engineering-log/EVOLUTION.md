@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26997 / 37897
+Progress: 26998 / 37897
 
-- `2025-05-23T08:26:50Z` — **Amira Hassan**: refactor: Simplify vector metadata schema mapping behind feature flag
 - `2025-05-23T08:29:44Z` — **Grace Osei**: docs: Add runbook for RAG reindex operations
 - `2025-05-23T08:32:47Z` — **Riley Brooks**: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-05-23T10:33:42Z` — **Riley Brooks**: fix: Fix workflow run stuck in running state after incident review
@@ -44,3 +43,4 @@ Progress: 26997 / 37897
 - `2025-05-25T17:12:52Z` — **Grace Osei**: security: Enforce SSO session policy scaffolding
 - `2025-05-25T17:13:03Z` — **Grace Osei**: Add AI health and rag unit tests in API gateway
 - `2025-05-25T19:39:50Z` — **Leo Petrov**: Update ADR for vector database choice across packages
+- `2025-05-25T20:02:51Z` — **Hannah Lind**: Fix workflow run stuck in running state with better error codes

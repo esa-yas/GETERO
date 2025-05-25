@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26997
-- when: 2025-05-25T19:39:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 26998
+- when: 2025-05-25T20:02:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice across packages
-- checksum: 11c26b68c344423b6cad136d5a34ede566254000a307c1572c31b3de69950a6e
+- kind: fix
+- message: Fix workflow run stuck in running state with better error codes
+- checksum: 0be75c7788adba3ffb6d95697a80fc092d22386fbc143826bbb9d9876fcee8cb
