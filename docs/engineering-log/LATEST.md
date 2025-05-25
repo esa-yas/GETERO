@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26999
-- when: 2025-05-25T20:56:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27000
+- when: 2025-05-25T22:48:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules in API gateway
-- checksum: 69877a44adfe6e95cb8fdbc6843f22585a31d8b3467f5521a6496e076d5af803
+- kind: fix
+- message: Fix embedding batch size overflow after incident review
+- checksum: aa165f17be21dd9e2c0e01217aedb5f93c7a2decc497230e89b6e6e331d62843
