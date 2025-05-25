@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 26996
-- when: 2025-05-25T17:13:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 26997
+- when: 2025-05-25T19:39:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests in API gateway
-- checksum: bfbf2c5368a8547308b9b36a74ef88c67e92e3d641e44e34e2dff737638e7c8b
+- kind: docs
+- message: Update ADR for vector database choice across packages
+- checksum: 11c26b68c344423b6cad136d5a34ede566254000a307c1572c31b3de69950a6e
