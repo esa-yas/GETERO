@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 26986 / 37897
+Progress: 26987 / 37897
 
-- `2025-05-22T20:23:39Z` — **Marcus Webb**: security: Add allowlist for outbound AI tool calls
 - `2025-05-22T22:12:40Z` — **Marcus Webb**: Modularize LangChain tool registrations
 - `2025-05-22T23:00:30Z` — **Jonah Blake**: feat: Add LangGraph assistant state machine
 - `2025-05-23T00:17:32Z` — **Jonah Blake**: Pin Python dependency hashes in lockfile notes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 26986 / 37897
 - `2025-05-24T17:02:23Z` — **Leo Petrov**: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-05-25T07:56:07Z` — **Marcus Webb**: Add workflow runner failure-path tests for multi-tenant path
 - `2025-05-25T09:14:54Z` — **Marcus Webb**: Add workflow runner failure-path tests (#9986)
+- `2025-05-25T10:41:48Z` — **Marcus Webb**: Refactor authentication service architecture behind feature flag
