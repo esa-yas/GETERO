@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27010 / 37897
+Progress: 27011 / 37897
 
-- `2025-05-23T18:14:42Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping (#9971)
 - `2025-05-23T18:46:16Z` — **Elena Rossi**: refactor: Simplify vector metadata schema mapping in API gateway
 - `2025-05-23T18:57:28Z` — **Hannah Lind**: fix: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-05-23T19:14:28Z` — **Priya Nair**: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 27010 / 37897
 - `2025-05-26T07:14:43Z` — **Marcus Webb**: test: Add analytics aggregation integration tests behind feature flag
 - `2025-05-26T07:16:40Z` — **Kai Nakamura**: fix: Fix workflow run stuck in running state in API gateway
 - `2025-05-26T07:32:32Z` — **Ava Chen**: feat: Add project analytics burndown endpoints in API gateway
+- `2025-05-26T07:45:02Z` — **Priya Nair**: Add allowlist for outbound AI tool calls in API gateway
