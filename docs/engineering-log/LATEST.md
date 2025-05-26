@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27011
-- when: 2025-05-26T07:45:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27012
+- when: 2025-05-26T08:40:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls in API gateway
-- checksum: b1a742263d0da1761c3efe51307f7169cf99b32bba268ea4a2a1543c6661d6aa
+- kind: perf
+- message: perf: Cache embedding results for duplicate chunks for multi-tenant path
+- checksum: 1707a3f34318b9b765e1b3797dba6ff9cd24d529a3a45f90f0d7b78947e05ae0
