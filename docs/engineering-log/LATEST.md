@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27025
-- when: 2025-05-26T16:56:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27026
+- when: 2025-05-26T17:02:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release after incident review
-- checksum: 42f7ac0291c7a8e45aa9f8148593478f79d73be2c423e159082724eeb1b6cc5b
+- kind: feat
+- message: Add revenue analytics aggregation jobs across packages
+- checksum: e3ba578ae1ede6cfde848115733b7c9caadc9bbca638b1b61707cf0e9f0c8bf1
