@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27027
-- when: 2025-05-26T17:11:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27028
+- when: 2025-05-26T17:41:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add chroma vector service to compose stack with better error codes
-- checksum: fdcbeff35833af8f1f29542489135be5da5354d33b1f273953fe30d4bfde4a00
+- message: Add Prometheus metrics exposition (#1028)
+- checksum: 49280f5b9dabcf8bdd3d2e29714fbc3cf7d4bf4a4ee87ea903e29017971a682d
