@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27007
-- when: 2025-05-26T07:08:26Z
+- commit_index: 27008
+- when: 2025-05-26T07:14:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: ac2e51c61e7a504360a65095c46e6f8bca808e9c6d7b7c6fdcf2a2d19dff3fa1
+- kind: test
+- message: test: Add analytics aggregation integration tests behind feature flag
+- checksum: 5b94d974ebd96d4cfb53bbe5d166c70db40f379fec7815602ba3acd24d88651a
