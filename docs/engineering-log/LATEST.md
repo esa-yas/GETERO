@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27024
-- when: 2025-05-26T16:47:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27025
+- when: 2025-05-26T16:56:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons with better error codes
-- checksum: 2eccf0567ff9822e31fdbc89b6312568ed2a98982f006cd309e83dc43388c84b
+- kind: chore
+- message: chore: Bump Next.js to patched security release after incident review
+- checksum: 42f7ac0291c7a8e45aa9f8148593478f79d73be2c423e159082724eeb1b6cc5b
