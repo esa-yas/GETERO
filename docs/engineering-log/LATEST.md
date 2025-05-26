@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27020
-- when: 2025-05-26T13:55:19Z
+- commit_index: 27021
+- when: 2025-05-26T15:11:05Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow with better error codes
-- checksum: a86b1009417bec6a447b52af8f7e097bcaf1e08c7424ca1eb3bde929f58bc2ba
+- kind: feat
+- message: Add AI-generated executive report endpoint after incident review
+- checksum: eeea874be92d6e5d2ae304704761a9a06b201214770322530a9c7db1df299d3a
