@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27001
-- when: 2025-05-26T02:46:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27002
+- when: 2025-05-26T02:54:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model in API gateway
-- checksum: 5a5593e2ce3d7a64863d99aca0d89be93e27ab8b6705b5fe88127dac86a2793d
+- kind: feat
+- message: Add meeting summary generation workflow after incident review
+- checksum: 54eba0960c98a406cff2c5ef614c50b35f3f36edef5f4ca54c02ac9c53b3bebf
