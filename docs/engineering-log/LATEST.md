@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27018
-- when: 2025-05-26T11:40:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27019
+- when: 2025-05-26T13:32:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: feat
-- message: Introduce AI microservice FastAPI scaffold
-- checksum: 74adda2b5ad317a09737d0e9dcd0897d74b6bbf33947c108688e2438f7626323
+- message: feat: Add Prometheus metrics exposition across packages
+- checksum: 64a93952ae671cf231b4b5db6035099e0f06f1600f334c4e2f47bda9b702c10b
