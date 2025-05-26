@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27012
-- when: 2025-05-26T08:40:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27013
+- when: 2025-05-26T08:52:26Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks for multi-tenant path
-- checksum: 1707a3f34318b9b765e1b3797dba6ff9cd24d529a3a45f90f0d7b78947e05ae0
+- kind: test
+- message: Add analytics aggregation integration tests for multi-tenant path
+- checksum: 493a636f8203ef074727cfb0c02ff03e02e3cc7e515d33c17f560d92ed2cf19e
