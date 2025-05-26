@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27000
-- when: 2025-05-25T22:48:56Z
+- commit_index: 27001
+- when: 2025-05-26T02:46:35Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow after incident review
-- checksum: aa165f17be21dd9e2c0e01217aedb5f93c7a2decc497230e89b6e6e331d62843
+- kind: docs
+- message: docs: Document AI microservice threat model in API gateway
+- checksum: 5a5593e2ce3d7a64863d99aca0d89be93e27ab8b6705b5fe88127dac86a2793d
