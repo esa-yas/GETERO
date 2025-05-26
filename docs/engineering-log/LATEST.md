@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27008
-- when: 2025-05-26T07:14:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27009
+- when: 2025-05-26T07:16:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests behind feature flag
-- checksum: 5b94d974ebd96d4cfb53bbe5d166c70db40f379fec7815602ba3acd24d88651a
+- kind: fix
+- message: fix: Fix workflow run stuck in running state in API gateway
+- checksum: bfe352b143ccfa3294ce1a12a3ad544235eedf84e2378f9f39a2baa45e8139ee
