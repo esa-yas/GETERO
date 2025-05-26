@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27026
-- when: 2025-05-26T17:02:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27027
+- when: 2025-05-26T17:11:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: Add revenue analytics aggregation jobs across packages
-- checksum: e3ba578ae1ede6cfde848115733b7c9caadc9bbca638b1b61707cf0e9f0c8bf1
+- message: feat: Add chroma vector service to compose stack with better error codes
+- checksum: fdcbeff35833af8f1f29542489135be5da5354d33b1f273953fe30d4bfde4a00
