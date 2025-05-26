@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27028
-- when: 2025-05-26T17:41:15Z
+- commit_index: 27029
+- when: 2025-05-26T17:48:51Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition (#1028)
-- checksum: 49280f5b9dabcf8bdd3d2e29714fbc3cf7d4bf4a4ee87ea903e29017971a682d
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls in API gateway
+- checksum: bfe972baa324fd10853313fb328c42026ff7adf2a46839f8eac459acf0b2486a
