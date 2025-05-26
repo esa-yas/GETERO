@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27014
-- when: 2025-05-26T09:57:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27015
+- when: 2025-05-26T10:38:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: b787a76e82aece2c6f6121cfff5a13b887f8c3870bc5588c1ee67363145e8752
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls
+- checksum: de0bdb8bfc55da9a335f9449e199277495adb7de6a97de0ad3b6fc69ffc938e1
