@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27019
-- when: 2025-05-26T13:32:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27020
+- when: 2025-05-26T13:55:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition across packages
-- checksum: 64a93952ae671cf231b4b5db6035099e0f06f1600f334c4e2f47bda9b702c10b
+- kind: fix
+- message: Fix embedding batch size overflow with better error codes
+- checksum: a86b1009417bec6a447b52af8f7e097bcaf1e08c7424ca1eb3bde929f58bc2ba
