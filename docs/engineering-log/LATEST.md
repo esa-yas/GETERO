@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27006
-- when: 2025-05-26T05:26:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27007
+- when: 2025-05-26T07:08:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints for multi-tenant path
-- checksum: 8c6ab659da425781b2d6f033c05527ff20eee790d47db54dd4993e791279b76d
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations
+- checksum: ac2e51c61e7a504360a65095c46e6f8bca808e9c6d7b7c6fdcf2a2d19dff3fa1
