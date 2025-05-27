@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27041
-- when: 2025-05-27T06:17:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27042
+- when: 2025-05-27T08:56:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies in API gateway
-- checksum: 3f92f1ab88bafc96c9e72bee3bb955ca9019f64c3c5b4bfeff5b2da43eb36d1b
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations (#1042)
+- checksum: a10f0ef499194b56ddf32041b1555f3f39dfd454b134deb8babd8f599a96b7eb
