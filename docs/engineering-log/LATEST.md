@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27050
-- when: 2025-05-27T14:46:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27051
+- when: 2025-05-27T15:20:12Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints
-- checksum: 5fe6d49c2b2384164efa23e7c9f337bc0ad8676fab6dd003c23efc597e3f355d
+- kind: security
+- message: Enforce SSO session policy scaffolding
+- checksum: d25f9d01e96c0934de40a70982561b0c70eb5b65915e0d1fefcf37da7d0fcf91
