@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27037
-- when: 2025-05-27T00:46:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27038
+- when: 2025-05-27T01:31:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: Add Prometheus metrics exposition for multi-tenant path
-- checksum: 8e94a30d09af07dbd5bdabcf3fe4233660084facb3b6be1f6e2bb0def5e57d50
+- message: feat: Add AI tutoring agent for LMS lessons
+- checksum: a5b31406b79a91b0fa27d61da1c6d591625cf43ed04c483d06c6cd2f766cb982

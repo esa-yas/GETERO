@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27037 / 37897
+Progress: 27038 / 37897
 
-- `2025-05-25T20:02:51Z` — **Hannah Lind**: Fix workflow run stuck in running state with better error codes
 - `2025-05-25T20:56:05Z` — **Theo Martin**: refactor: Extract AI client gateway from API modules in API gateway
 - `2025-05-25T22:48:56Z` — **Hannah Lind**: Fix embedding batch size overflow after incident review
 - `2025-05-26T02:46:35Z` — **Hannah Lind**: docs: Document AI microservice threat model in API gateway
@@ -44,3 +43,4 @@ Progress: 27037 / 37897
 - `2025-05-26T21:42:02Z` — **Ava Chen**: Simplify vector metadata schema mapping
 - `2025-05-26T23:19:45Z` — **Grace Osei**: feat: Add automated workflow definition model across packages
 - `2025-05-27T00:46:05Z` — **Jonah Blake**: Add Prometheus metrics exposition for multi-tenant path
+- `2025-05-27T01:31:59Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons
