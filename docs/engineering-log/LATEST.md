@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27054
-- when: 2025-05-27T18:27:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27055
+- when: 2025-05-27T19:01:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs
-- checksum: 66cf40cab595cf53525a6dd82408e09f43ed0cb3d6f613522725ec7c80564468
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: cf6a7c45b614572f3b7ff4e94e7bab8e34819480381a7eb6da243c861b189812
