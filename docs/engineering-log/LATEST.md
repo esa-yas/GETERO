@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27049
-- when: 2025-05-27T14:36:47Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27050
+- when: 2025-05-27T14:46:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges in API gateway
-- checksum: fa0e41a8a14e2587f929ecca84fb61833db6cd32ce73267f8927f5f4dca67765
+- kind: feat
+- message: Add project analytics burndown endpoints
+- checksum: 5fe6d49c2b2384164efa23e7c9f337bc0ad8676fab6dd003c23efc597e3f355d
