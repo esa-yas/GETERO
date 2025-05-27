@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27048
-- when: 2025-05-27T14:08:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27049
+- when: 2025-05-27T14:36:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline across packages
-- checksum: de5980fd14bda8a704702575e855668d23aeba2d992f2f903f45238dc646bb34
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges in API gateway
+- checksum: fa0e41a8a14e2587f929ecca84fb61833db6cd32ce73267f8927f5f4dca67765
