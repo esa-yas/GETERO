@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27039
-- when: 2025-05-27T01:51:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27040
+- when: 2025-05-27T06:15:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Redis cache stampede on KPI endpoints
-- checksum: 36d7696b1514272511b662a7e4194f16c77943f03e2666207d013530d41aba6e
+- kind: feat
+- message: Add AI tutoring agent for LMS lessons after incident review
+- checksum: 337c99ee87c969d2d0d9b1b64a73d865f92398807cde839f08cf9f9afdb5fd77
