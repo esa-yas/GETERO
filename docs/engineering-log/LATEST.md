@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27044
-- when: 2025-05-27T10:07:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27045
+- when: 2025-05-27T10:56:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 4dfe497fefaf9ccd203c8628c7fdadd7273c2616058110b0c996626d9f058a3f
+- kind: security
+- message: Enforce SSO session policy scaffolding (#1045)
+- checksum: 3c1b9fe88f32dc71e2a79ad6379e5c91222151a0bbfae37d89f5d82b65a798ce
