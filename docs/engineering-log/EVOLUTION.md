@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27055 / 37897
+Progress: 27056 / 37897
 
-- `2025-05-26T11:35:36Z` — **Riley Brooks**: Parallelize analytics snapshot workers
 - `2025-05-26T11:37:06Z` — **Sofia Park**: Harden service-to-service mTLS documentation with better error codes
 - `2025-05-26T11:40:11Z` — **Sofia Park**: Introduce AI microservice FastAPI scaffold
 - `2025-05-26T13:32:18Z` — **Elena Rossi**: feat: Add Prometheus metrics exposition across packages
@@ -44,3 +43,4 @@ Progress: 27055 / 37897
 - `2025-05-27T17:31:12Z` — **Elena Rossi**: perf: Optimize vector similarity search filters by org
 - `2025-05-27T18:27:12Z` — **Riley Brooks**: Add read-replica routing guidance in docs
 - `2025-05-27T19:01:02Z` — **Marcus Webb**: fix: Fix analytics timezone bucket edges
+- `2025-05-27T20:52:55Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
