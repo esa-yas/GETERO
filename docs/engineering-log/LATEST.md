@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27086
-- when: 2025-05-28T20:53:53Z
+- commit_index: 27087
+- when: 2025-05-28T22:28:38Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add company knowledge assistant chat API
-- checksum: bd4fbb6fee76150e528dba8c2250e7f9a64360c79d349d1c4cdb51418e6fa17f
+- message: Add AI-generated executive report endpoint behind feature flag
+- checksum: 7e6651bfaaf19ac72294ef2ace57abdb050913b6ce89a74d1dc61833496a0e89
