@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27067
-- when: 2025-05-28T10:21:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27068
+- when: 2025-05-28T10:39:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services with better error codes
-- checksum: f36d3cd471c91a7ecf72ac818b04694fc6bed3bbf7b337fb6c7ef730a28e040c
+- kind: refactor
+- message: Simplify vector metadata schema mapping for multi-tenant path
+- checksum: 03859aaa82abf906f3f611e2b37b2567e2abe3f351f16dae94b951a467f4200c
