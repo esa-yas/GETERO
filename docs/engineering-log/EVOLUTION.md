@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27061 / 37897
+Progress: 27062 / 37897
 
-- `2025-05-26T15:37:41Z` — **Theo Martin**: Isolate vector namespaces per organization
 - `2025-05-26T15:45:35Z` — **Sofia Park**: Add AI health and rag unit tests
 - `2025-05-26T16:47:30Z` — **Elena Rossi**: Add AI tutoring agent for LMS lessons with better error codes
 - `2025-05-26T16:56:55Z` — **Ava Chen**: chore: Bump Next.js to patched security release after incident review
@@ -44,3 +43,4 @@ Progress: 27061 / 37897
 - `2025-05-28T01:47:18Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state with better error codes
 - `2025-05-28T02:28:36Z` — **Noah Okonkwo**: docs: Add runbook for RAG reindex operations behind feature flag
 - `2025-05-28T03:35:01Z` — **Elena Rossi**: security: Redact PII from AI prompt logging across packages
+- `2025-05-28T07:13:26Z` — **Ava Chen**: Fix embedding batch size overflow

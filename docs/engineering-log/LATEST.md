@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27061
-- when: 2025-05-28T03:35:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27062
+- when: 2025-05-28T07:13:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging across packages
-- checksum: ccdbced7061564f6c9c27c3239ac3fcf62ed2a5bb617221a5c1913179f813022
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 9845c747a40a32bc95b1e25f54feaf62bdb45d4815b9fe0196045bbd72f0a623
