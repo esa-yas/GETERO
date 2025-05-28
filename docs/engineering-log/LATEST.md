@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27064
-- when: 2025-05-28T08:47:00Z
+- commit_index: 27065
+- when: 2025-05-28T09:32:10Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim
-- checksum: c0fcb6509d218c2ba0895709f169adf1e3005c36207297fc0c4a4e1efbe2de95
+- kind: feat
+- message: feat: Add analytics dashboards and widgets schema for multi-tenant path
+- checksum: ba2f1c291c1b6b245bcbd7d1c6c9d6a9eb41de04d25f80a4060e4f4d96a357b7
