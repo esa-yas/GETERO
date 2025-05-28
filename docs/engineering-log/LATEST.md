@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27062
-- when: 2025-05-28T07:13:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27063
+- when: 2025-05-28T08:30:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 9845c747a40a32bc95b1e25f54feaf62bdb45d4815b9fe0196045bbd72f0a623
+- kind: docs
+- message: Add runbook for RAG reindex operations with better error codes
+- checksum: 1f5ec941d250fbd206d5ea32daf31c5093588d4b3dd2e4b8fb3df1ffa79214cc
