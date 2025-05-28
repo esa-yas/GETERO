@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27083
-- when: 2025-05-28T19:20:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27084
+- when: 2025-05-28T19:31:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: 8b53c50639261ca5dcc2711e575254b75f18552dbc2f30c38527be728fc900bf
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
+- checksum: a60e1a68d4ff9ed133d4dee6b507c870422b3ae3cab5172eebe79f1b14880b2a
