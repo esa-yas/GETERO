@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27085 / 37897
+Progress: 27086 / 37897
 
-- `2025-05-27T12:56:17Z` — **Theo Martin**: fix: Fix analytics timezone bucket edges for multi-tenant path
 - `2025-05-27T13:48:03Z` — **Kai Nakamura**: chore: Update CI to build AI docker image behind feature flag
 - `2025-05-27T14:08:38Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline across packages
 - `2025-05-27T14:36:47Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges in API gateway
@@ -44,3 +43,4 @@ Progress: 27085 / 37897
 - `2025-05-28T19:20:16Z` — **Elena Rossi**: Tune Postgres work_mem for report queries
 - `2025-05-28T19:31:52Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel after incident review
 - `2025-05-28T19:44:21Z` — **Ava Chen**: chore: Pin Python dependency hashes in lockfile notes
+- `2025-05-28T20:53:53Z` — **Riley Brooks**: feat: Add company knowledge assistant chat API
