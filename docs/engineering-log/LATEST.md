@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27056
-- when: 2025-05-27T20:52:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27057
+- when: 2025-05-28T00:01:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 679b5630bdf956f95053464038993509458c8c811fecaf70454ad1967db2ff6b
+- kind: test
+- message: test: Add AI health and rag unit tests
+- checksum: 9b9ad6226a93697f79b074485ead40c97c9857f2c1e938937ff64ed50198756b
