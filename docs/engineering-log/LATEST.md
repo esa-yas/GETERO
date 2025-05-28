@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27081
-- when: 2025-05-28T17:59:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27082
+- when: 2025-05-28T18:36:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline
-- checksum: 36b61e47bc49f4b86095e4a28e4cd89cc7d99dc4d81d091f694525ad18132333
+- kind: test
+- message: Add AI health and rag unit tests with better error codes
+- checksum: d31b8b5231d3c1f2447d379293c5b9496807611bd5db12c000599100430b6a7a
