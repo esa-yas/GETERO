@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27078
-- when: 2025-05-28T14:26:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27079
+- when: 2025-05-28T16:54:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: 8df6b9f70ed61a15bcafd5f50b154caf7f892a26292c77e3d6f3c1adeada5335
+- kind: test
+- message: test: Add workflow runner failure-path tests after incident review
+- checksum: c06ea8a8082a9ff77db52336545f6ae6d44fadbfda5cceb9947c5d8d57b35ca7
