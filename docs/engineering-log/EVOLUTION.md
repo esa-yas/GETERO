@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27080 / 37897
+Progress: 27081 / 37897
 
-- `2025-05-27T06:17:53Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2025-05-27T08:56:56Z` — **Riley Brooks**: refactor: Modularize LangChain tool registrations (#1042)
 - `2025-05-27T09:41:46Z` — **Amira Hassan**: feat: Add RAG document ingest pipeline for multi-tenant path
 - `2025-05-27T10:07:17Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 27080 / 37897
 - `2025-05-28T14:26:37Z` — **Kai Nakamura**: fix: Fix RAG retriever empty corpus fallback
 - `2025-05-28T16:54:04Z` — **Elena Rossi**: test: Add workflow runner failure-path tests after incident review
 - `2025-05-28T17:11:21Z` — **Amira Hassan**: feat: Add company knowledge assistant chat API after incident review
+- `2025-05-28T17:59:25Z` — **Leo Petrov**: Add RAG document ingest pipeline
