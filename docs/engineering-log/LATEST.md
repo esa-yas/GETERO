@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27070
-- when: 2025-05-28T11:10:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27071
+- when: 2025-05-28T11:13:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog behind feature flag
-- checksum: 80093a8c12f810c7c78995ece96715171eb37ff17b606d704c3dd25e0e65ea9c
+- kind: security
+- message: Enforce SSO session policy scaffolding
+- checksum: 785a4996679e3c98bfa5bc90406df935bc083223ea020290815a648bf1da824c
