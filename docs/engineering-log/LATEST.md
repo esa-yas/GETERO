@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27057
-- when: 2025-05-28T00:01:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27058
+- when: 2025-05-28T00:20:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: 9b9ad6226a93697f79b074485ead40c97c9857f2c1e938937ff64ed50198756b
+- kind: feat
+- message: Add project analytics burndown endpoints in API gateway
+- checksum: 6bdd8b2952c6eae3685d0545ae4a9031e090d78cfe732d7371006b370c5c3789
