@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27082
-- when: 2025-05-28T18:36:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27083
+- when: 2025-05-28T19:20:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests with better error codes
-- checksum: d31b8b5231d3c1f2447d379293c5b9496807611bd5db12c000599100430b6a7a
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: 8b53c50639261ca5dcc2711e575254b75f18552dbc2f30c38527be728fc900bf
