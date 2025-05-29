@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27111
-- when: 2025-05-29T19:23:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27112
+- when: 2025-05-29T20:18:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints
-- checksum: 3ef4d30623a0d5f138e342e413a3c2a16b215d3b77e2b942e9105295e1bb6c22
+- kind: docs
+- message: Publish analytics metric catalog across packages
+- checksum: f0fdf9200b5979e74826881fcf0bf83d5814098aaff471059a90c72de9a99acd
