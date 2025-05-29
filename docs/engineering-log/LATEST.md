@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27109
-- when: 2025-05-29T18:26:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27110
+- when: 2025-05-29T19:19:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints (#1109)
-- checksum: 3490564180573b982541fb058ac837b9a2ba3744008d5e6e10cb82c5b495ad2e
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs with better error codes
+- checksum: 7a830536984837d33000fe55e41066f07b2cb5c4449c87b7393292978d149ff0
