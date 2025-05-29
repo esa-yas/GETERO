@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27090
-- when: 2025-05-29T05:35:41Z
+- commit_index: 27091
+- when: 2025-05-29T07:23:41Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules across packages
-- checksum: e4abe5547d56563e3f7d3713b8f5fa20fd07be7b1f144080eb81026b72e129bc
+- kind: docs
+- message: docs: Update ADR for vector database choice with better error codes
+- checksum: cff8419e4f73efa9217429919b42997974daf45c6afc6ae039be23eeaf387ee8
