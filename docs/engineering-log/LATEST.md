@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27092
-- when: 2025-05-29T08:24:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27093
+- when: 2025-05-29T08:40:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: c8a4738656545cadc1ed0ab95919358d16a5a22c9ff4aa76e0630e4872d44daf
+- kind: refactor
+- message: Extract AI client gateway from API modules
+- checksum: f0ebf18ccd60b15f774b93687eda180f66f7f2061e804861ab8030d78e86f017
