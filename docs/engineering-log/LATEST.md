@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27097
-- when: 2025-05-29T13:14:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27098
+- when: 2025-05-29T13:14:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent in API gateway
-- checksum: 235378013f36650b83fb57e96a062f58a80f0e91e75989eb6d80466ce1d11066
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs
+- checksum: e3a52a6ed91c6a836d27b9e8d9ac31afeb8375cc0e5676aae8b330a72741cdf4

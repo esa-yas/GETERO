@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27097 / 37897
+Progress: 27098 / 37897
 
-- `2025-05-28T00:20:43Z` — **Theo Martin**: Add project analytics burndown endpoints in API gateway
 - `2025-05-28T01:47:18Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state with better error codes
 - `2025-05-28T02:28:36Z` — **Noah Okonkwo**: docs: Add runbook for RAG reindex operations behind feature flag
 - `2025-05-28T03:35:01Z` — **Elena Rossi**: security: Redact PII from AI prompt logging across packages
@@ -44,3 +43,4 @@ Progress: 27097 / 37897
 - `2025-05-29T12:39:34Z` — **Hannah Lind**: security: Isolate vector namespaces per organization
 - `2025-05-29T13:12:28Z` — **Diego Alvarez**: feat: Add RAG document ingest pipeline with better error codes
 - `2025-05-29T13:14:36Z` — **Theo Martin**: Add natural language analytics query agent in API gateway
+- `2025-05-29T13:14:43Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs
