@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27113
-- when: 2025-05-29T20:35:02Z
+- commit_index: 27114
+- when: 2025-05-29T20:39:51Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release for multi-tenant path
-- checksum: 40d94f07f576cd2d0131092bc0b88f533001f5c172bbb1b0f5d607de65813466
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim after incident review
+- checksum: 53caa95b5dbfcc643fd7272c252dc1d4a83e67a2e16c2be7a4582eeeeafe11fd
