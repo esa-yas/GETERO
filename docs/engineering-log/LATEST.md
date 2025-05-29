@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27112
-- when: 2025-05-29T20:18:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27113
+- when: 2025-05-29T20:35:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog across packages
-- checksum: f0fdf9200b5979e74826881fcf0bf83d5814098aaff471059a90c72de9a99acd
+- kind: chore
+- message: chore: Bump Next.js to patched security release for multi-tenant path
+- checksum: 40d94f07f576cd2d0131092bc0b88f533001f5c172bbb1b0f5d607de65813466
