@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27101 / 37897
+Progress: 27102 / 37897
 
-- `2025-05-28T07:13:26Z` — **Ava Chen**: Fix embedding batch size overflow
 - `2025-05-28T08:30:58Z` — **Theo Martin**: Add runbook for RAG reindex operations with better error codes
 - `2025-05-28T08:47:00Z` — **Hannah Lind**: fix: Fix AI JWT forwarding tenant claim
 - `2025-05-28T09:32:10Z` — **Hannah Lind**: feat: Add analytics dashboards and widgets schema for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27101 / 37897
 - `2025-05-29T15:21:26Z` — **Hannah Lind**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-05-29T15:51:43Z` — **Ava Chen**: refactor: Extract AI client gateway from API modules across packages
 - `2025-05-29T16:08:48Z` — **Elena Rossi**: Fix k8s probe path mismatch for AI service with better error codes
+- `2025-05-29T16:35:32Z` — **Elena Rossi**: Document AI microservice threat model behind feature flag
