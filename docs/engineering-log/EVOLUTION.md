@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27087 / 37897
+Progress: 27088 / 37897
 
-- `2025-05-27T14:08:38Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline across packages
 - `2025-05-27T14:36:47Z` — **Riley Brooks**: fix: Fix analytics timezone bucket edges in API gateway
 - `2025-05-27T14:46:59Z` — **Sofia Park**: Add project analytics burndown endpoints
 - `2025-05-27T15:20:12Z` — **Marcus Webb**: Enforce SSO session policy scaffolding
@@ -44,3 +43,4 @@ Progress: 27087 / 37897
 - `2025-05-28T19:44:21Z` — **Ava Chen**: chore: Pin Python dependency hashes in lockfile notes
 - `2025-05-28T20:53:53Z` — **Riley Brooks**: feat: Add company knowledge assistant chat API
 - `2025-05-28T22:28:38Z` — **Riley Brooks**: Add AI-generated executive report endpoint behind feature flag
+- `2025-05-29T00:48:00Z` — **Elena Rossi**: Split analytics compute from presentation APIs behind feature flag

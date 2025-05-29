@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27087
-- when: 2025-05-28T22:28:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27088
+- when: 2025-05-29T00:48:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint behind feature flag
-- checksum: 7e6651bfaaf19ac72294ef2ace57abdb050913b6ce89a74d1dc61833496a0e89
+- kind: refactor
+- message: Split analytics compute from presentation APIs behind feature flag
+- checksum: b6561aa2388da1b4b4cc7d3e56fdd6ec2387e4891b629dbc50ed83ca15c54c12
