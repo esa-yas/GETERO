@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27106
-- when: 2025-05-29T17:20:06Z
+- commit_index: 27107
+- when: 2025-05-29T17:33:17Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog across packages
-- checksum: 4f76bc748f8e2161a72060fc2e0b9562fb1440dd577429d9d1ee193b102e7992
+- kind: fix
+- message: fix: Fix embedding batch size overflow in API gateway
+- checksum: 0d4cd8bd8a7b16ac6b1790cf671d1fa964a9105166d26b31b70b376eff022ec9
