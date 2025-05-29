@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27093 / 37897
+Progress: 27094 / 37897
 
-- `2025-05-27T18:27:12Z` — **Riley Brooks**: Add read-replica routing guidance in docs
 - `2025-05-27T19:01:02Z` — **Marcus Webb**: fix: Fix analytics timezone bucket edges
 - `2025-05-27T20:52:55Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
 - `2025-05-28T00:01:25Z` — **Leo Petrov**: test: Add AI health and rag unit tests
@@ -44,3 +43,4 @@ Progress: 27093 / 37897
 - `2025-05-29T07:23:41Z` — **Jonah Blake**: docs: Update ADR for vector database choice with better error codes
 - `2025-05-29T08:24:07Z` — **Jonah Blake**: test: Expand e2e coverage for AI assistant UI
 - `2025-05-29T08:40:20Z` — **Hannah Lind**: Extract AI client gateway from API modules
+- `2025-05-29T09:15:48Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
