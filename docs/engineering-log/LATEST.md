@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27104
-- when: 2025-05-29T17:07:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27105
+- when: 2025-05-29T17:17:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model (#1104)
-- checksum: 30d9704696d4dad0ce9d52078c635a8da142b9f048d0bb865b2a5bbdf0b079ad
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim (#1105)
+- checksum: f7df88ce07e6b8602cac23a40ec9f72238b26871b3d191d2b156bd8134b04d1a
