@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27095
-- when: 2025-05-29T12:39:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27096
+- when: 2025-05-29T13:12:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization
-- checksum: b3d388e430b9739c469bc75b82044f39ddfd30d1117d1bfbe9790f2e1cfe7232
+- kind: feat
+- message: feat: Add RAG document ingest pipeline with better error codes
+- checksum: 85ac0b811583bae747c9f0d0c08ee285997d2d8f95d78d4ffcb2aa26602bebcd

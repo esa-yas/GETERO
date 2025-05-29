@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27095 / 37897
+Progress: 27096 / 37897
 
-- `2025-05-27T20:52:55Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
 - `2025-05-28T00:01:25Z` — **Leo Petrov**: test: Add AI health and rag unit tests
 - `2025-05-28T00:20:43Z` — **Theo Martin**: Add project analytics burndown endpoints in API gateway
 - `2025-05-28T01:47:18Z` — **Noah Okonkwo**: fix: Fix workflow run stuck in running state with better error codes
@@ -44,3 +43,4 @@ Progress: 27095 / 37897
 - `2025-05-29T08:40:20Z` — **Hannah Lind**: Extract AI client gateway from API modules
 - `2025-05-29T09:15:48Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
 - `2025-05-29T12:39:34Z` — **Hannah Lind**: security: Isolate vector namespaces per organization
+- `2025-05-29T13:12:28Z` — **Diego Alvarez**: feat: Add RAG document ingest pipeline with better error codes
