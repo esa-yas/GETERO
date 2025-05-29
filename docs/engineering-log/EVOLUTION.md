@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27116 / 37897
+Progress: 27117 / 37897
 
-- `2025-05-28T13:50:36Z` — **Grace Osei**: feat: Add Kubernetes deployment manifests behind feature flag
 - `2025-05-28T14:26:37Z` — **Kai Nakamura**: fix: Fix RAG retriever empty corpus fallback
 - `2025-05-28T16:54:04Z` — **Elena Rossi**: test: Add workflow runner failure-path tests after incident review
 - `2025-05-28T17:11:21Z` — **Amira Hassan**: feat: Add company knowledge assistant chat API after incident review
@@ -44,3 +43,4 @@ Progress: 27116 / 37897
 - `2025-05-29T20:39:51Z` — **Sofia Park**: fix: Fix AI JWT forwarding tenant claim after incident review
 - `2025-05-29T22:24:06Z` — **Grace Osei**: Add automated workflow definition model for multi-tenant path
 - `2025-05-29T22:24:25Z` — **Elena Rossi**: fix: Fix analytics timezone bucket edges after incident review
+- `2025-05-29T22:56:31Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state for multi-tenant path
