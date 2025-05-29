@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27108
-- when: 2025-05-29T18:00:04Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27109
+- when: 2025-05-29T18:26:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges (#1108)
-- checksum: 4b0a45ac0eab58dc3c05967159224c4d150e5c74ead256895c44d031db6dba0f
+- kind: test
+- message: Add load test fixtures for KPI endpoints (#1109)
+- checksum: 3490564180573b982541fb058ac837b9a2ba3744008d5e6e10cb82c5b495ad2e
