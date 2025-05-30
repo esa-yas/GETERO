@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27137
-- when: 2025-05-30T15:58:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27138
+- when: 2025-05-30T16:13:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: 7d0e410581456c5d3be4f88049da5e5fad107a3979a02ebf2cc85028966b403c
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests across packages
+- checksum: 04bfadfa70dcf477a85778b70aac5db10292b076ca37cdab055b4f6905fdd6c7
