@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27143
-- when: 2025-05-30T19:06:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27144
+- when: 2025-05-30T19:54:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges for multi-tenant path
-- checksum: 8ccbbdf78e332c1e1cc4e35ab76ac07a6e63ae75eb3287df267855f34dffde3d
+- kind: feat
+- message: feat: Add chroma vector service to compose stack across packages
+- checksum: bf172aec71c15cc3ce338a7a02621aa7c252bc1881369d30cbcbb18cb036ce86
