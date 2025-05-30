@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27133
-- when: 2025-05-30T14:32:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27134
+- when: 2025-05-30T14:45:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 9adf892c42de7118178308bda9d83da3ff709a20330ab99fd2e22f72675df84a
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges for multi-tenant path
+- checksum: 2420beae60ebe3b688a6e6f69becd0a47578aba3fd2c008f0ac0545e6bbbbd8f
