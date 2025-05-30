@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27141
-- when: 2025-05-30T17:43:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27142
+- when: 2025-05-30T18:47:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add project analytics burndown endpoints after incident review
-- checksum: cc94525073c668bda2f4ebbcdc7ff9a316ea668bee44b139888f32f7a0422142
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel across packages
+- checksum: 7eeba7c3875ffb223608aaf3699818e407a9f18a498c0db7bdb68cbea902e14c
