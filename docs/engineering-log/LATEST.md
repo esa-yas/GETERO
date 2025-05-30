@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27128
-- when: 2025-05-30T11:28:19Z
+- commit_index: 27129
+- when: 2025-05-30T12:01:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization
-- checksum: 752de0eb2dc00a99f1d15dca9eb3c16288ddf83577dd830243f46c9feaae9b62
+- kind: feat
+- message: feat: Add distributed tracing hooks for multi-tenant path
+- checksum: 893290911478ce1ba00a8dde4b204bf669547eb27c0eede7426fb3a658bd066e
