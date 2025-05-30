@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27124
-- when: 2025-05-30T09:07:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27125
+- when: 2025-05-30T09:36:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service behind feature flag
-- checksum: f4d0891a6f0aa640c8ada17b354f4f6170671fbc9a8ab8479b541455d07e21e9
+- kind: feat
+- message: feat: Add learning analytics completion funnels
+- checksum: 4cdcdf376ec69ad2d5ea532ca3d0451d88d27ef4275329da304716e04d1dea2f
