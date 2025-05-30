@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27130
-- when: 2025-05-30T12:09:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27131
+- when: 2025-05-30T13:36:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: test
-- message: Add workflow runner failure-path tests
-- checksum: ab0abf6d93d6c335d7c1d6ba1f32db06bcf10dd7d2ea10f21e85f73c0a679885
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: ef7c49b856876ed0196f8cb17f946f372a4670a3d7ca045cebcee5d1b4b4c6f5
