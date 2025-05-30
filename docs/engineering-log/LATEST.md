@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27140
-- when: 2025-05-30T17:03:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27141
+- when: 2025-05-30T17:43:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: 91d0210ea9285b2960d58a07c1036a399a30263b8de0923c8a75316bcb8eacad
+- kind: feat
+- message: Add project analytics burndown endpoints after incident review
+- checksum: cc94525073c668bda2f4ebbcdc7ff9a316ea668bee44b139888f32f7a0422142
