@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27127 / 37897
+Progress: 27128 / 37897
 
-- `2025-05-29T00:48:00Z` — **Elena Rossi**: Split analytics compute from presentation APIs behind feature flag
 - `2025-05-29T03:35:04Z` — **Riley Brooks**: Add workflow runner failure-path tests
 - `2025-05-29T05:35:41Z` — **Jonah Blake**: Extract AI client gateway from API modules across packages
 - `2025-05-29T07:23:41Z` — **Jonah Blake**: docs: Update ADR for vector database choice with better error codes
@@ -44,3 +43,4 @@ Progress: 27127 / 37897
 - `2025-05-30T09:36:36Z` — **Theo Martin**: feat: Add learning analytics completion funnels
 - `2025-05-30T09:56:07Z` — **Ava Chen**: test: Expand e2e coverage for AI assistant UI
 - `2025-05-30T10:28:59Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
+- `2025-05-30T11:28:19Z` — **Marcus Webb**: security: Isolate vector namespaces per organization
