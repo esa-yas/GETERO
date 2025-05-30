@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27121
-- when: 2025-05-30T04:08:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27122
+- when: 2025-05-30T07:02:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix analytics timezone bucket edges (#1121)
-- checksum: ab5d848f147b9bc54d6fd8281891277b60b10861980950ea6b991116eba45594
+- kind: feat
+- message: Add AI-generated executive report endpoint
+- checksum: e9b9fec08c59785be94f60d2d916ace829d8444868b209ef3e8a83ec4efa505e
