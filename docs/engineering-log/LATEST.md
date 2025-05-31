@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27152
-- when: 2025-05-31T12:02:18Z
+- commit_index: 27153
+- when: 2025-05-31T12:46:46Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Redis cache layer for analytics snapshots after incident review
-- checksum: 17ed50daa20fca81dce2d1ee051051510a3065e547d1f070067f900cb7e46390
+- kind: fix
+- message: Fix analytics timezone bucket edges in API gateway
+- checksum: 14b122b27da0796e2060a87980e55dd2dec3b900642b1f0f6f0c1cacef81744d
