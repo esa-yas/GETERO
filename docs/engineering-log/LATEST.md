@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27161
-- when: 2025-05-31T21:11:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27162
+- when: 2025-05-31T21:39:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons
-- checksum: 7460b1367bb52ddb14d41e71017e004906e9eb041adc6b3bc6bf3bcd8968255d
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: d9b164f8e3434a5b7738d5673319b068dc31ffcf7bd97624fc82fed96af6a872
