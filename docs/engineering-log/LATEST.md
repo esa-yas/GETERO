@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27148
-- when: 2025-05-31T06:04:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27149
+- when: 2025-05-31T06:26:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization across packages
-- checksum: 49b9f6e60c82d324262fefe85a956f5f8ee08cbe2df6bd50431cf5e3feeadbab
+- kind: chore
+- message: chore: Align compose healthchecks across services behind feature flag
+- checksum: dd33a82f41dd7b260a846f19efb092a1cd8313428929616c16811fa00e070b0b
