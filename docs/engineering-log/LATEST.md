@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27159
-- when: 2025-05-31T20:04:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27160
+- when: 2025-05-31T20:55:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies behind feature flag
-- checksum: c29ac9347527206cf72f7062da67b2ccc4bfc7075467a4c4a6dac626dc651578
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations
+- checksum: d02960d9077a6e7ac2bf8646d23706e1923c0913a19a86ee8daa26b142da9113
