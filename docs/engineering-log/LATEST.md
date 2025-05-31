@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27157
-- when: 2025-05-31T18:54:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27158
+- when: 2025-05-31T18:59:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI
-- checksum: 759c8c9731ccfb459e7dcd01a7ec8532c93a83028b0fe20ff41fc3a852b59354
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: f4a9d5abbe2865ade0834c54b10dae9a109a880b615bf006ef71f0bb0eb742c5

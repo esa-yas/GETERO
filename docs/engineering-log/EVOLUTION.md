@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27157 / 37897
+Progress: 27158 / 37897
 
-- `2025-05-29T23:02:49Z` — **Ava Chen**: Add RAG document ingest pipeline across packages
 - `2025-05-30T00:33:23Z` — **Riley Brooks**: security: Redact PII from AI prompt logging (#1119)
 - `2025-05-30T02:50:29Z` — **Theo Martin**: docs: Publish analytics metric catalog across packages
 - `2025-05-30T04:08:53Z` — **Marcus Webb**: Fix analytics timezone bucket edges (#1121)
@@ -44,3 +43,4 @@ Progress: 27157 / 37897
 - `2025-05-31T16:47:31Z` — **Amira Hassan**: fix: Fix Grafana dashboard JSON invalid panel
 - `2025-05-31T17:39:02Z` — **Leo Petrov**: Add company knowledge assistant chat API behind feature flag
 - `2025-05-31T18:54:01Z` — **Kai Nakamura**: test: Expand e2e coverage for AI assistant UI
+- `2025-05-31T18:59:52Z` — **Marcus Webb**: Upgrade LangChain and FastAPI dependencies
