@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27160
-- when: 2025-05-31T20:55:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27161
+- when: 2025-05-31T21:11:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: d02960d9077a6e7ac2bf8646d23706e1923c0913a19a86ee8daa26b142da9113
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons
+- checksum: 7460b1367bb52ddb14d41e71017e004906e9eb041adc6b3bc6bf3bcd8968255d
