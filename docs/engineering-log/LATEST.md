@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27154
-- when: 2025-05-31T14:00:43Z
+- commit_index: 27155
+- when: 2025-05-31T16:47:31Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: b66a2ed3943933553a9421caff14226f60244157c745369b4aa6c32db7afe6b1
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: fbf4fd1b54adfddb11f53b9643252c60458968f23ea73631cfeb01688432cf59
