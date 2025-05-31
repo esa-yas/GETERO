@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27146
-- when: 2025-05-31T04:25:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27147
+- when: 2025-05-31T04:39:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization in API gateway
-- checksum: 2afade684b24682e15b769cba511a06a72e9658901308c5bea77af51434b5c2f
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: f4e939bdfe10d7d2c030850e8689ded62fc881b00fcf4e3d970177890e47aa2b
