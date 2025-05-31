@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27158 / 37897
+Progress: 27159 / 37897
 
-- `2025-05-30T00:33:23Z` — **Riley Brooks**: security: Redact PII from AI prompt logging (#1119)
 - `2025-05-30T02:50:29Z` — **Theo Martin**: docs: Publish analytics metric catalog across packages
 - `2025-05-30T04:08:53Z` — **Marcus Webb**: Fix analytics timezone bucket edges (#1121)
 - `2025-05-30T07:02:41Z` — **Theo Martin**: Add AI-generated executive report endpoint
@@ -44,3 +43,4 @@ Progress: 27158 / 37897
 - `2025-05-31T17:39:02Z` — **Leo Petrov**: Add company knowledge assistant chat API behind feature flag
 - `2025-05-31T18:54:01Z` — **Kai Nakamura**: test: Expand e2e coverage for AI assistant UI
 - `2025-05-31T18:59:52Z` — **Marcus Webb**: Upgrade LangChain and FastAPI dependencies
+- `2025-05-31T20:04:26Z` — **Kai Nakamura**: Upgrade LangChain and FastAPI dependencies behind feature flag
