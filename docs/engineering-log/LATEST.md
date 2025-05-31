@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27147
-- when: 2025-05-31T04:39:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27148
+- when: 2025-05-31T06:04:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: f4e939bdfe10d7d2c030850e8689ded62fc881b00fcf4e3d970177890e47aa2b
+- kind: security
+- message: security: Isolate vector namespaces per organization across packages
+- checksum: 49b9f6e60c82d324262fefe85a956f5f8ee08cbe2df6bd50431cf5e3feeadbab
