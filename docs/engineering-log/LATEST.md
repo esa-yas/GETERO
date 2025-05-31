@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27156
-- when: 2025-05-31T17:39:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27157
+- when: 2025-05-31T18:54:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add company knowledge assistant chat API behind feature flag
-- checksum: 445e61450d0d8b2bc565cbd98dd37cdc92cc486a9a55cb36d9d95981168df273
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI
+- checksum: 759c8c9731ccfb459e7dcd01a7ec8532c93a83028b0fe20ff41fc3a852b59354
