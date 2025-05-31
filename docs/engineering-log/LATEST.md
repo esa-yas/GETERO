@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27145
-- when: 2025-05-30T20:50:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27146
+- when: 2025-05-31T04:25:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image
-- checksum: fd47d59ddf42d867a2eb545728c5e3cc019f7b77657bf30858b470b18344ad3f
+- kind: security
+- message: security: Isolate vector namespaces per organization in API gateway
+- checksum: 2afade684b24682e15b769cba511a06a72e9658901308c5bea77af51434b5c2f
