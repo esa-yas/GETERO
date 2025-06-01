@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27164
-- when: 2025-06-01T08:04:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27165
+- when: 2025-06-01T10:23:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels for multi-tenant path
-- checksum: 89a23356bf49ba5feb0ea6243a5e002d6e3d7a35ec39e2141548ae640930b6e2
+- kind: chore
+- message: Bump Next.js to patched security release behind feature flag
+- checksum: b4487e2413f72bf561d45e3e98c115345e03058663a1951a9eb053322bfb8568
