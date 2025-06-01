@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27168 / 37897
+Progress: 27169 / 37897
 
-- `2025-05-30T12:01:43Z` — **Marcus Webb**: feat: Add distributed tracing hooks for multi-tenant path
 - `2025-05-30T12:09:37Z` — **Hannah Lind**: Add workflow runner failure-path tests
 - `2025-05-30T13:36:09Z` — **Priya Nair**: Add meeting summary generation workflow
 - `2025-05-30T14:16:55Z` — **Theo Martin**: fix: Fix Grafana dashboard JSON invalid panel across packages
@@ -44,3 +43,4 @@ Progress: 27168 / 37897
 - `2025-06-01T12:24:43Z` — **Priya Nair**: Add employee analytics retention metrics in API gateway
 - `2025-06-01T16:01:05Z` — **Riley Brooks**: feat: Add distributed tracing hooks for multi-tenant path
 - `2025-06-01T20:59:13Z` — **Riley Brooks**: refactor: Extract AI client gateway from API modules (#1168)
+- `2025-06-01T21:01:47Z` — **Leo Petrov**: Update CI to build AI docker image in API gateway
