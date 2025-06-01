@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27166 / 37897
+Progress: 27167 / 37897
 
-- `2025-05-30T10:28:59Z` — **Marcus Webb**: refactor: Split analytics compute from presentation APIs
 - `2025-05-30T11:28:19Z` — **Marcus Webb**: security: Isolate vector namespaces per organization
 - `2025-05-30T12:01:43Z` — **Marcus Webb**: feat: Add distributed tracing hooks for multi-tenant path
 - `2025-05-30T12:09:37Z` — **Hannah Lind**: Add workflow runner failure-path tests
@@ -44,3 +43,4 @@ Progress: 27166 / 37897
 - `2025-06-01T08:04:07Z` — **Elena Rossi**: feat: Add learning analytics completion funnels for multi-tenant path
 - `2025-06-01T10:23:36Z` — **Hannah Lind**: Bump Next.js to patched security release behind feature flag
 - `2025-06-01T12:24:43Z` — **Priya Nair**: Add employee analytics retention metrics in API gateway
+- `2025-06-01T16:01:05Z` — **Riley Brooks**: feat: Add distributed tracing hooks for multi-tenant path
