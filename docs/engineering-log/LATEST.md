@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27179
-- when: 2025-06-02T08:20:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27180
+- when: 2025-06-02T09:44:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint
-- checksum: 73835ac61b3d43319b206ecbb88cb736bb942591d996392d714d818e15c9c4b4
+- kind: chore
+- message: Bump Next.js to patched security release after incident review
+- checksum: ce1c0fca605433a29c9ebda7671284a026ae1b1d2447c4b830e42e8aa302504a
