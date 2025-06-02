@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27190
-- when: 2025-06-02T12:34:46Z
+- commit_index: 27191
+- when: 2025-06-02T13:39:11Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 643e51ecaf11325529aa0a74943136f842402758f1591b0fe10ef6a5490402f3
+- kind: feat
+- message: Add automated workflow definition model for multi-tenant path
+- checksum: ac320eb392d387973c08cb80a5a16a1276945c2ca42959b1443f3c399fbb3a90
