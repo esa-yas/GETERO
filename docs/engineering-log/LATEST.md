@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27204
-- when: 2025-06-02T19:58:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27205
+- when: 2025-06-02T20:24:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons after incident review
-- checksum: e6e2ed4580911222affe24c0a9ffdde2d958781be76612a7c1631ea9452b7511
+- kind: chore
+- message: Bump Next.js to patched security release with better error codes
+- checksum: ffd7121eb66000f113436737bdf7317dfbfb2b08ac4b7fe003c8f1362c7104eb
