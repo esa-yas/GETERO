@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27170 / 37897
+Progress: 27171 / 37897
 
-- `2025-05-30T13:36:09Z` — **Priya Nair**: Add meeting summary generation workflow
 - `2025-05-30T14:16:55Z` — **Theo Martin**: fix: Fix Grafana dashboard JSON invalid panel across packages
 - `2025-05-30T14:32:40Z` — **Noah Okonkwo**: Add load test fixtures for KPI endpoints
 - `2025-05-30T14:45:28Z` — **Priya Nair**: fix: Fix analytics timezone bucket edges for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27170 / 37897
 - `2025-06-01T20:59:13Z` — **Riley Brooks**: refactor: Extract AI client gateway from API modules (#1168)
 - `2025-06-01T21:01:47Z` — **Leo Petrov**: Update CI to build AI docker image in API gateway
 - `2025-06-02T00:47:12Z` — **Sofia Park**: feat: Add natural language analytics query agent with better error codes
+- `2025-06-02T01:27:37Z` — **Sofia Park**: Simplify vector metadata schema mapping (#1171)
