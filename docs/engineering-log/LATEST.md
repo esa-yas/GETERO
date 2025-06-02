@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27182
-- when: 2025-06-02T10:37:50Z
+- commit_index: 27183
+- when: 2025-06-02T10:38:29Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: security
-- message: security: Enforce SSO session policy scaffolding (#1182)
-- checksum: acc15548078af851e8104a29fda467884c533898145b86d420a1df526faf34ec
+- kind: feat
+- message: feat: Add LangGraph assistant state machine
+- checksum: 75b91482a238bcda4b76f07a0c0097af62a3768ee22e1dad2daf240ce6fbed52
