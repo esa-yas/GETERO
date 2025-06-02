@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27199
-- when: 2025-06-02T17:16:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27200
+- when: 2025-06-02T17:24:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim for multi-tenant path
-- checksum: 5f4801d905c69baad6ae10f870ad7d385aa94b03a8aee6b1679bd5e7af43bc1a
+- kind: docs
+- message: Document AI microservice threat model in API gateway
+- checksum: 8d0a31475d3d14b9ed940dad2717022e114d721b8348557756a8ab73b8be5d34

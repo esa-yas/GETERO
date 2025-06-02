@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27199 / 37897
+Progress: 27200 / 37897
 
-- `2025-05-31T20:55:33Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations
 - `2025-05-31T21:11:54Z` — **Kai Nakamura**: feat: Add AI tutoring agent for LMS lessons
 - `2025-05-31T21:39:43Z` — **Sofia Park**: chore: Bump Next.js to patched security release
 - `2025-06-01T07:46:02Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
@@ -44,3 +43,4 @@ Progress: 27199 / 37897
 - `2025-06-02T16:18:00Z` — **Grace Osei**: Expand e2e coverage for AI assistant UI
 - `2025-06-02T16:21:51Z` — **Leo Petrov**: Add runbook for RAG reindex operations after incident review
 - `2025-06-02T17:16:00Z` — **Ava Chen**: Fix AI JWT forwarding tenant claim for multi-tenant path
+- `2025-06-02T17:24:10Z` — **Riley Brooks**: Document AI microservice threat model in API gateway
