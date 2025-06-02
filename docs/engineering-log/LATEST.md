@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27197
-- when: 2025-06-02T16:18:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27198
+- when: 2025-06-02T16:21:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI
-- checksum: 7c95f4f820d5d7879de0cafd1a2000b7b2b45d99b2b42c86be6907224fad64c8
+- kind: docs
+- message: Add runbook for RAG reindex operations after incident review
+- checksum: a613516a0315c8eff7217032f0eb44bd2f42467cc563e7a13b563fb2e71e5b53

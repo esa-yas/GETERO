@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27197 / 37897
+Progress: 27198 / 37897
 
-- `2025-05-31T18:59:52Z` — **Marcus Webb**: Upgrade LangChain and FastAPI dependencies
 - `2025-05-31T20:04:26Z` — **Kai Nakamura**: Upgrade LangChain and FastAPI dependencies behind feature flag
 - `2025-05-31T20:55:33Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations
 - `2025-05-31T21:11:54Z` — **Kai Nakamura**: feat: Add AI tutoring agent for LMS lessons
@@ -44,3 +43,4 @@ Progress: 27197 / 37897
 - `2025-06-02T15:31:21Z` — **Grace Osei**: Align compose healthchecks across services for multi-tenant path
 - `2025-06-02T15:35:19Z` — **Kai Nakamura**: Add Prometheus metrics exposition
 - `2025-06-02T16:18:00Z` — **Grace Osei**: Expand e2e coverage for AI assistant UI
+- `2025-06-02T16:21:51Z` — **Leo Petrov**: Add runbook for RAG reindex operations after incident review
