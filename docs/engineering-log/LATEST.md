@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27176
-- when: 2025-06-02T07:55:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27177
+- when: 2025-06-02T08:00:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints across packages
-- checksum: dd78d02c6f45c66054d76539a7741754f32e0cac1321a8d38c1f2beaa63568da
+- kind: chore
+- message: Update CI to build AI docker image across packages
+- checksum: 099e6da66780acfbbd2a7990cb7d2e5dcc4e7d6a564bdd6350a5b8d5b9c5683a
