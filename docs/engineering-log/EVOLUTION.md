@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27177 / 37897
+Progress: 27178 / 37897
 
-- `2025-05-30T16:13:47Z` — **Theo Martin**: feat: Add Kubernetes deployment manifests across packages
 - `2025-05-30T16:19:04Z` — **Theo Martin**: docs: Add runbook for RAG reindex operations
 - `2025-05-30T17:03:11Z` — **Marcus Webb**: docs: Update ADR for vector database choice after incident review
 - `2025-05-30T17:43:16Z` — **Grace Osei**: Add project analytics burndown endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 27177 / 37897
 - `2025-06-02T07:19:26Z` — **Jonah Blake**: perf: Tune Postgres work_mem for report queries
 - `2025-06-02T07:55:54Z` — **Jonah Blake**: fix: Fix Redis cache stampede on KPI endpoints across packages
 - `2025-06-02T08:00:16Z` — **Riley Brooks**: Update CI to build AI docker image across packages
+- `2025-06-02T08:09:27Z` — **Riley Brooks**: Extract AI client gateway from API modules behind feature flag
