@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27171
-- when: 2025-06-02T01:27:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27172
+- when: 2025-06-02T02:34:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping (#1171)
-- checksum: 81a45c45d57befc80c7270c93a4f5be80a3b944a18d877e7edd697e2a4d347c0
+- kind: feat
+- message: feat: Add learning analytics completion funnels for multi-tenant path
+- checksum: 0e092064eb6e0878f3ff9d0740362a43c31eb2ebc24298d57e499932fae878ef
