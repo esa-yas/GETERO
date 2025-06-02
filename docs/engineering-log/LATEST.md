@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27173
-- when: 2025-06-02T04:00:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27174
+- when: 2025-06-02T05:38:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Cache embedding results for duplicate chunks
-- checksum: c0597d485aa60529f0d9ee3ef1872b2c843625357589cab6f96ef7472f8aad83
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints
+- checksum: 51d9317ccce7a0142ebf6e39157cc7b255d85e6156c7ac1d9260208ea823384f
