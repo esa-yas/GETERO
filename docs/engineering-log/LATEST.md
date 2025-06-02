@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27195
-- when: 2025-06-02T15:31:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27196
+- when: 2025-06-02T15:35:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services for multi-tenant path
-- checksum: b05c0cb0daa8361d95ac56c3f343b3c6f47d38e32e210deaba4b1205ddc85991
+- kind: feat
+- message: Add Prometheus metrics exposition
+- checksum: a30d001b40110afb0e1fe41ee185c881271243218bcf6f2477f6e24faad6e3b5

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27195 / 37897
+Progress: 27196 / 37897
 
-- `2025-05-31T17:39:02Z` — **Leo Petrov**: Add company knowledge assistant chat API behind feature flag
 - `2025-05-31T18:54:01Z` — **Kai Nakamura**: test: Expand e2e coverage for AI assistant UI
 - `2025-05-31T18:59:52Z` — **Marcus Webb**: Upgrade LangChain and FastAPI dependencies
 - `2025-05-31T20:04:26Z` — **Kai Nakamura**: Upgrade LangChain and FastAPI dependencies behind feature flag
@@ -44,3 +43,4 @@ Progress: 27195 / 37897
 - `2025-06-02T14:20:42Z` — **Amira Hassan**: Add AI health and rag unit tests behind feature flag
 - `2025-06-02T15:04:04Z` — **Noah Okonkwo**: test: Add load test fixtures for KPI endpoints for multi-tenant path
 - `2025-06-02T15:31:21Z` — **Grace Osei**: Align compose healthchecks across services for multi-tenant path
+- `2025-06-02T15:35:19Z` — **Kai Nakamura**: Add Prometheus metrics exposition
