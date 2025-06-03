@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27232
-- when: 2025-06-03T19:16:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27233
+- when: 2025-06-03T20:42:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers across packages
-- checksum: 35f8e45a69e450aaa524d635ff14b3890c503819a97b917274fa8cbd6c0a8c36
+- kind: chore
+- message: chore: Bump Next.js to patched security release across packages
+- checksum: b342c0f0d0bbdb14d120ea1e3d51cb2b21ce38503c2fcb527878f64669d3fab3
