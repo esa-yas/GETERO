@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27208
-- when: 2025-06-03T07:08:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27209
+- when: 2025-06-03T07:11:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release
-- checksum: f4e8e72d13f08e34eebfb481b7b7da952ab69413c7fa6b9dd812ce09a92210a3
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges after incident review
+- checksum: e650c0f4b57102aeb3615bc568ec7d387b17b6fc4add7913e3c9f34e6cefaa27
