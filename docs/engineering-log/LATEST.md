@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27210
-- when: 2025-06-03T07:17:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27211
+- when: 2025-06-03T07:56:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Publish analytics metric catalog
-- checksum: 6ec2705a7d3d51b0a8c5eac96c135e734d874227d9aed7bd84c361302ff55eb9
+- kind: chore
+- message: Bump Next.js to patched security release behind feature flag
+- checksum: 546dd2b02bfeb0cee42d7c95c7d120cd4e09c230e940a160d4fa5d8d96febca4
