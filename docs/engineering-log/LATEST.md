@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27213
-- when: 2025-06-03T09:54:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27214
+- when: 2025-06-03T10:07:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: 4eff995c6f41756e72c1058562876c5b353fff634ac6896bdba008c66cb4c96f
+- kind: feat
+- message: feat: Add Redis cache layer for analytics snapshots behind feature flag
+- checksum: 7d594fdbbf67b2ba8561fec55893ab0b57cc0680d02e353d7130293c9b38617f
