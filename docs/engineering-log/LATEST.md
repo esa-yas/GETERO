@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27229
-- when: 2025-06-03T15:17:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27230
+- when: 2025-06-03T16:16:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: refactor
-- message: Modularize LangChain tool registrations across packages
-- checksum: 93ad59c6c545a9953da001344e03710d6ef9aa7b21e666bd1441401a275c9610
+- message: Simplify vector metadata schema mapping
+- checksum: ac529c8d4f429c3501a6a6eea811b11b4d97ef34a51ea8d2861c07f036081f8c
