@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27207
-- when: 2025-06-03T03:02:48Z
+- commit_index: 27208
+- when: 2025-06-03T07:08:35Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix workflow run stuck in running state (#1207)
-- checksum: 1ab9b4bc2cb669a3a3357976dc57d4faa3663b72598db2817a9b33e6eebf4b05
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: f4e8e72d13f08e34eebfb481b7b7da952ab69413c7fa6b9dd812ce09a92210a3
