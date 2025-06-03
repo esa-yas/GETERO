@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27225
-- when: 2025-06-03T14:17:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27226
+- when: 2025-06-03T14:51:05Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Simplify vector metadata schema mapping
-- checksum: 75299f2b61c08c6e36c12168bc490a011e30abf952f518175042935cead31276
+- message: refactor: Extract AI client gateway from API modules with better error codes
+- checksum: d0cb1b64daa29a2f6789a3beede18e2274a2b221f71962678299368716352b74
