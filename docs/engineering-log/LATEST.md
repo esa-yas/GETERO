@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27228
-- when: 2025-06-03T15:14:19Z
+- commit_index: 27229
+- when: 2025-06-03T15:17:56Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 90560fac44ab4d27c05b2350c653ffa0c696c5aa3bb05fbf6d3cdc1d39acd638
+- kind: refactor
+- message: Modularize LangChain tool registrations across packages
+- checksum: 93ad59c6c545a9953da001344e03710d6ef9aa7b21e666bd1441401a275c9610
