@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27216
-- when: 2025-06-03T10:28:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27217
+- when: 2025-06-03T10:39:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization behind feature flag
-- checksum: b5f069e49f5fbf1c84649741e2f0395da334e100ecf3fc550cf564f69a3e241c
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: e4a371c0cfe1ecb50ff69fbc1d978166ba220bf6131d3d69aa256aa5e597a7b2
