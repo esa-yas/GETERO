@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27231
-- when: 2025-06-03T17:11:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27232
+- when: 2025-06-03T19:16:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add analytics dashboards and widgets schema
-- checksum: 71c2610982445fe3f35d0a126f142df6358213b7d40b8e76e60936c67b72c946
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers across packages
+- checksum: 35f8e45a69e450aaa524d635ff14b3890c503819a97b917274fa8cbd6c0a8c36
