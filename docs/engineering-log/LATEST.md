@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27211
-- when: 2025-06-03T07:56:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27212
+- when: 2025-06-03T09:16:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release behind feature flag
-- checksum: 546dd2b02bfeb0cee42d7c95c7d120cd4e09c230e940a160d4fa5d8d96febca4
+- kind: security
+- message: security: Add allowlist for outbound AI tool calls after incident review
+- checksum: 67d5fd189a9fa3c1d26f8d55ae05bfdca10dc1303b531295e9e542aa9bda3eb2
