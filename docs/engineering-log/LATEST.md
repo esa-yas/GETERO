@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27214
-- when: 2025-06-03T10:07:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27215
+- when: 2025-06-03T10:23:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Redis cache layer for analytics snapshots behind feature flag
-- checksum: 7d594fdbbf67b2ba8561fec55893ab0b57cc0680d02e353d7130293c9b38617f
+- message: feat: Add meeting summary generation workflow after incident review
+- checksum: 7211027c64f9eb19c7c5b6a3cd6e3d8d0414ad2f82b43deda3f7dbe98ca240c6
