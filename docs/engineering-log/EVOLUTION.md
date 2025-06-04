@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27234 / 37897
+Progress: 27235 / 37897
 
-- `2025-06-02T15:31:21Z` — **Grace Osei**: Align compose healthchecks across services for multi-tenant path
 - `2025-06-02T15:35:19Z` — **Kai Nakamura**: Add Prometheus metrics exposition
 - `2025-06-02T16:18:00Z` — **Grace Osei**: Expand e2e coverage for AI assistant UI
 - `2025-06-02T16:21:51Z` — **Leo Petrov**: Add runbook for RAG reindex operations after incident review
@@ -44,3 +43,4 @@ Progress: 27234 / 37897
 - `2025-06-03T19:16:47Z` — **Theo Martin**: perf: Parallelize analytics snapshot workers across packages
 - `2025-06-03T20:42:35Z` — **Elena Rossi**: chore: Bump Next.js to patched security release across packages
 - `2025-06-04T01:49:58Z` — **Theo Martin**: Align compose healthchecks across services (#1234)
+- `2025-06-04T02:54:11Z` — **Diego Alvarez**: feat: Add read-replica routing guidance in docs across packages
