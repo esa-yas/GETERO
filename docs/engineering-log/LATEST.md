@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27257
-- when: 2025-06-04T19:56:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27258
+- when: 2025-06-04T20:03:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels for multi-tenant path
-- checksum: a7199a1513f4ca5503bc10904307458b2227ac8a7b4b728076009f6a8634ac9c
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: e96ca150e146e21beedcc46d1d47a7bc635ce08ba1a70a8bcc05f4ecb871664b
