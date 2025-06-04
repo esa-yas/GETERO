@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27241
-- when: 2025-06-04T15:11:12Z
+- commit_index: 27242
+- when: 2025-06-04T15:53:10Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model for multi-tenant path
-- checksum: 860366829987cf54dc4741c9160146fc4b1051ef4edd6192c835e76b5ccae2c9
+- kind: docs
+- message: docs: Document Kubernetes capacity planning in API gateway
+- checksum: ce2320731bea8375d9ed3dc6a53d365ea612cf6a9446fa8aedfbacf5c9f1a6ca
