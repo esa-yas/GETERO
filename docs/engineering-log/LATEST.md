@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27251
-- when: 2025-06-04T17:37:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27252
+- when: 2025-06-04T17:45:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs after incident review
-- checksum: 1a531fe15bc2fb968859dfdc37352c687b7c11788e1a4f0bf65ace319e646a3d
+- kind: test
+- message: Add analytics aggregation integration tests for multi-tenant path
+- checksum: 0a0890f4dd34e16d101e828554a482f3104bbd6fcad2c5ddfc2c28a8a30f7ff1
