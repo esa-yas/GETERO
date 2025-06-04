@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27249
-- when: 2025-06-04T16:40:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27250
+- when: 2025-06-04T17:25:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 7eac5385137db9f09d0a4e562b35045d8956589c8860429aa4c4fe11993a00fb
+- kind: docs
+- message: Document Kubernetes capacity planning
+- checksum: 69bfa4db00fc1c86bb7905e3c26f0d0af2b4e636e2d4a1c2636f8de825343088
