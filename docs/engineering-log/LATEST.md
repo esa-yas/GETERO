@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27247
-- when: 2025-06-04T16:29:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27248
+- when: 2025-06-04T16:40:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 4afcc58e27a8601b273b1ba429721ff7ef8028d2f8a06eb5ef8b225cfe8b0d86
+- kind: feat
+- message: feat: Add LangGraph assistant state machine across packages
+- checksum: 6cd8e47b4128395d10626811431dafa92e6111db89d3f82ac54a9d46b0b8f259
