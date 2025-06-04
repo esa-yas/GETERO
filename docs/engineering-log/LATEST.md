@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27250
-- when: 2025-06-04T17:25:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27251
+- when: 2025-06-04T17:37:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Document Kubernetes capacity planning
-- checksum: 69bfa4db00fc1c86bb7905e3c26f0d0af2b4e636e2d4a1c2636f8de825343088
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs after incident review
+- checksum: 1a531fe15bc2fb968859dfdc37352c687b7c11788e1a4f0bf65ace319e646a3d
