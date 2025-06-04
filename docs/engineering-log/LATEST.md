@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27236
-- when: 2025-06-04T04:31:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27237
+- when: 2025-06-04T07:00:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: chore
-- message: Align compose healthchecks across services behind feature flag
-- checksum: 35abda2319ccbeef06e78c5765130c12133cbd6e4d52cbbd94306f475076517d
+- message: chore: Update CI to build AI docker image across packages
+- checksum: 645cbc2d0e3053da26885cfa7d02916bfeaa52ebf366ed163f394d3739b71023
