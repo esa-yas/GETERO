@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27259 / 37897
+Progress: 27260 / 37897
 
-- `2025-06-03T12:22:11Z` — **Theo Martin**: feat: Add employee analytics retention metrics behind feature flag
 - `2025-06-03T12:51:42Z` — **Theo Martin**: Fix Grafana dashboard JSON invalid panel
 - `2025-06-03T13:19:24Z` — **Diego Alvarez**: Add learning analytics completion funnels after incident review
 - `2025-06-03T13:26:07Z` — **Noah Okonkwo**: chore: Pin Python dependency hashes in lockfile notes
@@ -44,3 +43,4 @@ Progress: 27259 / 37897
 - `2025-06-04T19:56:10Z` — **Riley Brooks**: feat: Add learning analytics completion funnels for multi-tenant path
 - `2025-06-04T20:03:29Z` — **Theo Martin**: test: Add load test fixtures for KPI endpoints
 - `2025-06-04T20:17:36Z` — **Priya Nair**: Add AI health and rag unit tests
+- `2025-06-04T20:41:30Z` — **Kai Nakamura**: chore: Update CI to build AI docker image in API gateway

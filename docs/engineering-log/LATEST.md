@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27259
-- when: 2025-06-04T20:17:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27260
+- when: 2025-06-04T20:41:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: 402833072cb171159f727c54d4fc94eec59a73ae013b9f3374b58983b44d652d
+- kind: chore
+- message: chore: Update CI to build AI docker image in API gateway
+- checksum: 5789822f1c1f17be72a1671c78fe1765d381f879621814c6a414975d7727e136
