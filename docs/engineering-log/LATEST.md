@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27237
-- when: 2025-06-04T07:00:35Z
+- commit_index: 27238
+- when: 2025-06-04T09:25:38Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image across packages
-- checksum: 645cbc2d0e3053da26885cfa7d02916bfeaa52ebf366ed163f394d3739b71023
+- kind: test
+- message: test: Add AI health and rag unit tests
+- checksum: cee265eff9b6f79ec74973d0251b7eadb58b1fca5d9e3392143b91ade8c540e5
