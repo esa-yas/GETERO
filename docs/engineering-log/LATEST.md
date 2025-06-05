@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27269
-- when: 2025-06-05T09:56:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27270
+- when: 2025-06-05T10:17:22Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests with better error codes
-- checksum: 5607272c8b0030fbdad451b805b56b91594dbbd4abcf372cba5706766e2531a2
+- kind: feat
+- message: feat: Add custom saved report builder for multi-tenant path
+- checksum: 4ac0489b70863f45ff89a7cc1bcbf65e18c0b8acdfe97c34c4b2df0441c9ab8f
