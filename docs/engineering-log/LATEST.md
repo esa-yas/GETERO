@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27273
-- when: 2025-06-05T11:29:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27274
+- when: 2025-06-05T11:29:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: feat
-- message: Add learning analytics completion funnels behind feature flag
-- checksum: b5f4f14c8e6e75a81af2ec64a3520351d4031caf44ac06caf9405f6f1dbd0de4
+- message: Add employee analytics retention metrics for multi-tenant path
+- checksum: 748d83415d814f526d371135c5afbb03592a9e7d8510662e4ae3e0baee41beb4
