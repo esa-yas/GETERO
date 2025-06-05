@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27279
-- when: 2025-06-05T13:23:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27280
+- when: 2025-06-05T13:28:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: 793ea882c6e115e45aa96b8cdd0f30da39d832ec43086e642d2b7ee0f0bdf97e
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs with better error codes
+- checksum: 1b4a1f356ca6d92261dc8902a8d1f8db9a5693eb715461b272ae8cfa77d412e4
