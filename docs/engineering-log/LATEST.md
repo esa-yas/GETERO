@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27292
-- when: 2025-06-05T21:01:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27293
+- when: 2025-06-05T22:16:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization with better error codes
-- checksum: c332abb34920db3af065fa30a5a94b28f346073db630b020d571451c82199d63
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: b1a44240204b362d44a4d6465e702ec892684a3dc5e284a18815d2f239e7cf97
