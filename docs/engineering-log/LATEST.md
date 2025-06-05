@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27290
-- when: 2025-06-05T20:18:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27291
+- when: 2025-06-05T20:37:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix Redis cache stampede on KPI endpoints after incident review
-- checksum: 5ec1455e2498762b41b095671c4c1e3c92d46b0d4033dfc85021a07cfb5cecdc
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: 493393cd0c1048d7517079189adcec5bfceda985eac36ef6b19d181bed5c14d5
