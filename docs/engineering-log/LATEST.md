@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27282
-- when: 2025-06-05T15:42:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27283
+- when: 2025-06-05T15:45:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers for multi-tenant path
-- checksum: 01383077e61463e94e232ac3613f4a733d4df5da962b60ad3c249d840e8e7f59
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: cc693ce3c29cd0f810ac011a3fae5f0f393c049fa628cf34e1ba55500075e492
