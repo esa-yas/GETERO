@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27265
-- when: 2025-06-05T07:52:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27266
+- when: 2025-06-05T08:07:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: security
-- message: security: Redact PII from AI prompt logging in API gateway
-- checksum: c22a22708f1e6f187c2a006f56c44c149b4b1e10e172ab575628189739945787
+- message: Redact PII from AI prompt logging
+- checksum: 522715643d1566d89699ccf28d82fc518b227f05dfb14b6d6d18b2ce1ce33f68
