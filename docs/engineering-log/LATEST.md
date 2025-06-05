@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27280
-- when: 2025-06-05T13:28:26Z
+- commit_index: 27281
+- when: 2025-06-05T14:11:18Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add vector store abstraction for knowledge docs with better error codes
-- checksum: 1b4a1f356ca6d92261dc8902a8d1f8db9a5693eb715461b272ae8cfa77d412e4
+- kind: chore
+- message: Align compose healthchecks across services with better error codes
+- checksum: d4c54f5817beaf120a25143424bb72529b0fac9fba9b17e152ab9862c60d2bce
