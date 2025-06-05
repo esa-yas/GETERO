@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27270
-- when: 2025-06-05T10:17:22Z
+- commit_index: 27271
+- when: 2025-06-05T10:26:27Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder for multi-tenant path
-- checksum: 4ac0489b70863f45ff89a7cc1bcbf65e18c0b8acdfe97c34c4b2df0441c9ab8f
+- kind: test
+- message: Expand e2e coverage for AI assistant UI across packages
+- checksum: 67aefc5eba011c6dec1f2cf339d03a19aa6f1dbb05da5d3861803541325862ee
