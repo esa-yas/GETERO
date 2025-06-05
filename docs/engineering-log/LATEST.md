@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27274
-- when: 2025-06-05T11:29:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27275
+- when: 2025-06-05T12:05:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics for multi-tenant path
-- checksum: 748d83415d814f526d371135c5afbb03592a9e7d8510662e4ae3e0baee41beb4
+- kind: chore
+- message: Update CI to build AI docker image in API gateway
+- checksum: 7787437f4536143d4e66a126839d43f30da5fd072fbf796384cdd6421cb00aeb

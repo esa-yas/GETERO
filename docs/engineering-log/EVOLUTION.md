@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27274 / 37897
+Progress: 27275 / 37897
 
-- `2025-06-04T02:54:11Z` — **Diego Alvarez**: feat: Add read-replica routing guidance in docs across packages
 - `2025-06-04T04:31:19Z` — **Diego Alvarez**: Align compose healthchecks across services behind feature flag
 - `2025-06-04T07:00:35Z` — **Amira Hassan**: chore: Update CI to build AI docker image across packages
 - `2025-06-04T09:25:38Z` — **Amira Hassan**: test: Add AI health and rag unit tests
@@ -44,3 +43,4 @@ Progress: 27274 / 37897
 - `2025-06-05T11:26:57Z` — **Kai Nakamura**: fix: Fix analytics timezone bucket edges
 - `2025-06-05T11:29:03Z` — **Sofia Park**: Add learning analytics completion funnels behind feature flag
 - `2025-06-05T11:29:26Z` — **Diego Alvarez**: Add employee analytics retention metrics for multi-tenant path
+- `2025-06-05T12:05:05Z` — **Riley Brooks**: Update CI to build AI docker image in API gateway
