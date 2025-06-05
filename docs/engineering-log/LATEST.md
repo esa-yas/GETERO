@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27264
-- when: 2025-06-05T07:36:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27265
+- when: 2025-06-05T07:52:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies with better error codes
-- checksum: 157dc3357043a232cc104b51ed8e2ec721131b7d32f012c107013df47c5ab26f
+- kind: security
+- message: security: Redact PII from AI prompt logging in API gateway
+- checksum: c22a22708f1e6f187c2a006f56c44c149b4b1e10e172ab575628189739945787
