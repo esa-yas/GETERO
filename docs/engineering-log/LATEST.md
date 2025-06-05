@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27289
-- when: 2025-06-05T20:08:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27290
+- when: 2025-06-05T20:18:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add RAG document ingest pipeline in API gateway
-- checksum: 5e1512b985cbb2456ec2204a4c31b76fa12fe85affa516b4ad0fcfd8c1c56515
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: 5ec1455e2498762b41b095671c4c1e3c92d46b0d4033dfc85021a07cfb5cecdc
