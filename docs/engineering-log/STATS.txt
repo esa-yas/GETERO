@@ -1,5 +1,5 @@
-commits=27299
+commits=27300
 era=2
 year=2025
-kind=feat
-hash=5ba9fe8738dee189
+kind=security
+hash=221f86329e691bc9
