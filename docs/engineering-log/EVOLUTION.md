@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27312 / 37897
+Progress: 27313 / 37897
 
-- `2025-06-05T11:29:03Z` — **Sofia Park**: Add learning analytics completion funnels behind feature flag
 - `2025-06-05T11:29:26Z` — **Diego Alvarez**: Add employee analytics retention metrics for multi-tenant path
 - `2025-06-05T12:05:05Z` — **Riley Brooks**: Update CI to build AI docker image in API gateway
 - `2025-06-05T12:29:06Z` — **Theo Martin**: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27312 / 37897
 - `2025-06-06T11:52:34Z` — **Priya Nair**: Add load test fixtures for KPI endpoints
 - `2025-06-06T12:09:55Z` — **Leo Petrov**: feat: Add project analytics burndown endpoints
 - `2025-06-06T12:14:52Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations after incident review
+- `2025-06-06T12:18:24Z` — **Hannah Lind**: docs: Document AI microservice threat model across packages
