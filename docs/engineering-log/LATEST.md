@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27302
-- when: 2025-06-06T09:41:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27303
+- when: 2025-06-06T10:04:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow
-- checksum: b953d33475109c21434d5155225710ab6fe1a7296d0f6ad894dd3476d6e71498
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: 169c347a583bb43576e833147fe2682321d9723f7f086f588d98509de8c8aa1d
