@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27318
-- when: 2025-06-06T14:44:18Z
+- commit_index: 27319
+- when: 2025-06-06T14:54:42Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping in API gateway
-- checksum: e481200316e28b210964b5ad368417cdbdaab0bd6803ce1384d62a0c432b7617
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: 620dced25d4a9533f8a87f9c1ad60c5d65d4cd8e905068002cee1ec3693f807d
