@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27296
-- when: 2025-06-06T05:16:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27297
+- when: 2025-06-06T06:21:46Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations across packages
-- checksum: 92924933e801cf2b25e9de28c281b0c696d5921964c65ecf4bc8c756db446a3f
+- kind: security
+- message: security: Redact PII from AI prompt logging for multi-tenant path
+- checksum: 5a3ed9c81ff523720cc9acd9345d3023ff9cf54cc419a9f08883108c6fa3f708
