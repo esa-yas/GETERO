@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27322
-- when: 2025-06-06T18:33:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27323
+- when: 2025-06-06T19:05:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 8506ab81047fdfbd79ff4868ad1fa524e19d1fd06bbce8d95a8815a80c0175cb
+- kind: test
+- message: test: Add workflow runner failure-path tests behind feature flag
+- checksum: 9cacbab3c2dcabc3cdaf0bad09c7cdb7b303c389b83cd0dbf120359f22e42eb7
