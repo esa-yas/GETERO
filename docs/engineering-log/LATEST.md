@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27306
-- when: 2025-06-06T11:10:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27307
+- when: 2025-06-06T11:16:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Update ADR for vector database choice after incident review
-- checksum: bf6715c12d8ecbf33093e4250e95eaddb76e1ea4a3536ac8b56e5754dbeb992b
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: 24e2d44d1799c8b3066835e10fad9fab9ab970d70cc0bdfc30f84577babf6d40
