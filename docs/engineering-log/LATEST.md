@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27310
-- when: 2025-06-06T11:52:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27311
+- when: 2025-06-06T12:09:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 25b75c2961a5de51a040dd442c42ec04e8ea155cc0df2847f6a8ebcb0fad1169
+- kind: feat
+- message: feat: Add project analytics burndown endpoints
+- checksum: a742be00650f77113442d47f836faf2cd5c6e654397a4ccf857165677a9b80c7
