@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27300
-- when: 2025-06-06T07:50:16Z
+- commit_index: 27301
+- when: 2025-06-06T09:05:29Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls across packages
-- checksum: 221f86329e691bc97e6d1af1b0a8d48121fc66afeff115a92d6041286956f074
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: fa1c53aba20f8ca0b1fb3020b29b7eae1147c547c94349a2b5f07d66c110ec9b
