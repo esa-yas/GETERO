@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27325
-- when: 2025-06-06T20:09:33Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27326
+- when: 2025-06-06T20:26:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations
-- checksum: 364cdb484ef365e4fc98ca9df64396b429626753ed0066bdafcdf408c8c2b6af
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- checksum: e8f0a4c3b84cad6c1eba3dc253885b326645b566bc2aaea246f2d4f7ca028596
