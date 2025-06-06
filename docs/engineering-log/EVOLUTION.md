@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27326 / 37897
+Progress: 27327 / 37897
 
-- `2025-06-05T19:04:59Z` — **Grace Osei**: fix: Fix k8s probe path mismatch for AI service behind feature flag
 - `2025-06-05T19:48:03Z` — **Kai Nakamura**: test: Add workflow runner failure-path tests behind feature flag
 - `2025-06-05T20:08:56Z` — **Riley Brooks**: feat: Add RAG document ingest pipeline in API gateway
 - `2025-06-05T20:18:29Z` — **Kai Nakamura**: Fix Redis cache stampede on KPI endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 27326 / 37897
 - `2025-06-06T19:44:00Z` — **Sofia Park**: refactor: Extract AI client gateway from API modules with better error codes
 - `2025-06-06T20:09:33Z` — **Leo Petrov**: refactor: Modularize LangChain tool registrations
 - `2025-06-06T20:26:14Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies for multi-tenant path
+- `2025-06-06T20:31:19Z` — **Hannah Lind**: Update CI to build AI docker image
