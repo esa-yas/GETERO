@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27313
-- when: 2025-06-06T12:18:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27314
+- when: 2025-06-06T12:26:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model across packages
-- checksum: 0940d94e19aae76e9817b091e01f48c724eee1ea2cacda1a95758a3d4e940d5a
+- kind: fix
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: cf9cb5acc236e1fb952d8147de7a613c516ec5e6bb22ed5034d6ff6fdc97467e
