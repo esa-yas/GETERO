@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27331
-- when: 2025-06-07T03:06:04Z
+- commit_index: 27332
+- when: 2025-06-07T07:46:10Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding for multi-tenant path
-- checksum: ee3f307bb8ed26501c27c457cc7145a2385e8bbc86c9f0aa200411d5d2d92dba
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: ab0ba69afda5d9687a10a4fd54d1229f5c77c826673affe7907f4f96e2c6bd2e
