@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27336 / 37897
+Progress: 27337 / 37897
 
-- `2025-06-06T06:21:46Z` — **Grace Osei**: security: Redact PII from AI prompt logging for multi-tenant path
 - `2025-06-06T06:41:53Z` — **Theo Martin**: feat: Add employee analytics retention metrics
 - `2025-06-06T07:08:59Z` — **Theo Martin**: Add revenue analytics aggregation jobs (#1299)
 - `2025-06-06T07:50:16Z` — **Sofia Park**: security: Add allowlist for outbound AI tool calls across packages
@@ -44,3 +43,4 @@ Progress: 27336 / 37897
 - `2025-06-07T10:00:48Z` — **Elena Rossi**: test: Add analytics aggregation integration tests in API gateway
 - `2025-06-07T13:35:34Z` — **Jonah Blake**: Add AI health and rag unit tests behind feature flag
 - `2025-06-07T13:45:42Z` — **Diego Alvarez**: fix: Fix analytics timezone bucket edges behind feature flag
+- `2025-06-07T18:33:49Z` — **Diego Alvarez**: docs: Update ADR for vector database choice
