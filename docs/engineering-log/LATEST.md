@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27333
-- when: 2025-06-07T08:55:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27334
+- when: 2025-06-07T10:00:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition behind feature flag
-- checksum: 1f63a87de4ee1e148130594e6a0c0971d783727f9b2edeed460d3a8475b2fa9b
+- kind: test
+- message: test: Add analytics aggregation integration tests in API gateway
+- checksum: 7f482027e19b3ba3824ccf683ffa461120c234a44bb1071f994a6acf5f5e680d
