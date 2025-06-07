@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27335
-- when: 2025-06-07T13:35:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27336
+- when: 2025-06-07T13:45:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests behind feature flag
-- checksum: 590c246ea5904f8e46b06c2b499422a803be0d70c8d431f02d69e276d100d22c
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges behind feature flag
+- checksum: 8db3d16908241438f1e0082f2744519988f4fe84c247710483c86ecb18434e5c
