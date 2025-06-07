@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27330
-- when: 2025-06-06T23:30:45Z
+- commit_index: 27331
+- when: 2025-06-07T03:06:04Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: c8ca12e7a943ec405a7da93a721c6b9839d707db0c6e25a205c1d459b0fa4418
+- kind: security
+- message: Enforce SSO session policy scaffolding for multi-tenant path
+- checksum: ee3f307bb8ed26501c27c457cc7145a2385e8bbc86c9f0aa200411d5d2d92dba
