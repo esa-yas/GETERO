@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27332
-- when: 2025-06-07T07:46:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27333
+- when: 2025-06-07T08:55:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix RAG retriever empty corpus fallback
-- checksum: ab0ba69afda5d9687a10a4fd54d1229f5c77c826673affe7907f4f96e2c6bd2e
+- kind: feat
+- message: feat: Add Prometheus metrics exposition behind feature flag
+- checksum: 1f63a87de4ee1e148130594e6a0c0971d783727f9b2edeed460d3a8475b2fa9b
