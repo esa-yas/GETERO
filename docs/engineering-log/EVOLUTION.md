@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27348 / 37897
+Progress: 27349 / 37897
 
-- `2025-06-06T11:30:22Z` — **Kai Nakamura**: chore: Update CI to build AI docker image
 - `2025-06-06T11:52:34Z` — **Priya Nair**: Add load test fixtures for KPI endpoints
 - `2025-06-06T12:09:55Z` — **Leo Petrov**: feat: Add project analytics burndown endpoints
 - `2025-06-06T12:14:52Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations after incident review
@@ -44,3 +43,4 @@ Progress: 27348 / 37897
 - `2025-06-08T14:58:18Z` — **Amira Hassan**: Simplify vector metadata schema mapping
 - `2025-06-08T16:23:39Z` — **Elena Rossi**: perf: Cache embedding results for duplicate chunks
 - `2025-06-08T16:26:49Z` — **Ava Chen**: Fix embedding batch size overflow in API gateway
+- `2025-06-08T19:14:53Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim after incident review
