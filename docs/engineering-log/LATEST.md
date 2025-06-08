@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27345
-- when: 2025-06-08T14:28:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27346
+- when: 2025-06-08T14:58:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations across packages
-- checksum: 8fbd09aceb6036075f296585d45c1bbde15226aa301f1eb0a1d1687aadbc2ee6
+- kind: refactor
+- message: Simplify vector metadata schema mapping
+- checksum: 7cafc6e9bb885b43422829517e84d915ee51ea019aba170446a53332bd2ce360
