@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27342
-- when: 2025-06-08T10:49:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27343
+- when: 2025-06-08T11:53:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow in API gateway
-- checksum: 03c1a0fa2e4c7185a5b1bd3d0ea748bb67962783063ec9c107eee64587167d82
+- kind: feat
+- message: feat: Add company knowledge assistant chat API behind feature flag
+- checksum: e9040be5688bec6724c40723810aaed89966bb06d38730b707cdd4086fb03383
