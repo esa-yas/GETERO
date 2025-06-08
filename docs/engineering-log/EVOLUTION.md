@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27338 / 37897
+Progress: 27339 / 37897
 
-- `2025-06-06T07:08:59Z` — **Theo Martin**: Add revenue analytics aggregation jobs (#1299)
 - `2025-06-06T07:50:16Z` — **Sofia Park**: security: Add allowlist for outbound AI tool calls across packages
 - `2025-06-06T09:05:29Z` — **Sofia Park**: Fix analytics timezone bucket edges
 - `2025-06-06T09:41:20Z` — **Kai Nakamura**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 27338 / 37897
 - `2025-06-07T13:45:42Z` — **Diego Alvarez**: fix: Fix analytics timezone bucket edges behind feature flag
 - `2025-06-07T18:33:49Z` — **Diego Alvarez**: docs: Update ADR for vector database choice
 - `2025-06-07T22:02:47Z` — **Priya Nair**: Add chroma vector service to compose stack behind feature flag
+- `2025-06-08T04:36:36Z` — **Priya Nair**: Refactor authentication service architecture across packages
