@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27349
-- when: 2025-06-08T19:14:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27350
+- when: 2025-06-08T19:42:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim after incident review
-- checksum: bbf166700d6e93a7f7a5ce50d9fe90f6450f37ad1b8787886f106dc951e6a53c
+- kind: feat
+- message: feat: Add LangGraph assistant state machine in API gateway
+- checksum: de95d59bf67554930acbfe4c4a59c2125491726dff419c0fae09df84a244fbdf

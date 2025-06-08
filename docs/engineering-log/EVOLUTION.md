@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27349 / 37897
+Progress: 27350 / 37897
 
-- `2025-06-06T11:52:34Z` — **Priya Nair**: Add load test fixtures for KPI endpoints
 - `2025-06-06T12:09:55Z` — **Leo Petrov**: feat: Add project analytics burndown endpoints
 - `2025-06-06T12:14:52Z` — **Amira Hassan**: refactor: Modularize LangChain tool registrations after incident review
 - `2025-06-06T12:18:24Z` — **Hannah Lind**: docs: Document AI microservice threat model across packages
@@ -44,3 +43,4 @@ Progress: 27349 / 37897
 - `2025-06-08T16:23:39Z` — **Elena Rossi**: perf: Cache embedding results for duplicate chunks
 - `2025-06-08T16:26:49Z` — **Ava Chen**: Fix embedding batch size overflow in API gateway
 - `2025-06-08T19:14:53Z` — **Hannah Lind**: Fix AI JWT forwarding tenant claim after incident review
+- `2025-06-08T19:42:34Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine in API gateway
