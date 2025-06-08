@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27344
-- when: 2025-06-08T14:21:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27345
+- when: 2025-06-08T14:28:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs
-- checksum: b5b9dc5f40083eb3fa1248b831ae8fd6cae0c95ddc07a8872025ccbef91bbca5
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations across packages
+- checksum: 8fbd09aceb6036075f296585d45c1bbde15226aa301f1eb0a1d1687aadbc2ee6
