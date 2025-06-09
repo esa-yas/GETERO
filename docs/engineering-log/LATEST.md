@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27351
-- when: 2025-06-09T00:58:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27352
+- when: 2025-06-09T03:01:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix analytics timezone bucket edges in API gateway
-- checksum: 5c3fcbee06757ced93c7fa4f7949808b19ffe0574c1d774865f7dfa8bca9bd7a
+- message: Fix AI JWT forwarding tenant claim across packages
+- checksum: d24c7653572368c5d59e102cb10a1fc52c3c546a217eeca0a958583883c9a8a4
