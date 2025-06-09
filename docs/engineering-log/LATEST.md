@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27373
-- when: 2025-06-09T16:10:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27374
+- when: 2025-06-09T16:22:10Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add chroma vector service to compose stack across packages
-- checksum: 6635061ddfc03667cb41d1631ed33ebe8e7dd20438b6893f78c3a6e15109a2a4
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org with better error codes
+- checksum: 2ae01cb65ccdffc7f7031bf063bafd057cf18bf6b088d7e29ae0a6167b10880b
