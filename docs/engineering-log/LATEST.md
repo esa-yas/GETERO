@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27369
-- when: 2025-06-09T13:55:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27370
+- when: 2025-06-09T14:02:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#1369)
-- checksum: 707557bb7c65f16f2abd4b3dcd3893ee9834a31817cd7c6c07cbd14a994ed734
+- kind: feat
+- message: Introduce AI microservice FastAPI scaffold behind feature flag
+- checksum: 8b9f08699d9b6c213e5efcd4cbd1348f8fb71b5510b12676d047a10e7aa70484
