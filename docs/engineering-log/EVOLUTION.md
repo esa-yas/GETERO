@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27364 / 37897
+Progress: 27365 / 37897
 
-- `2025-06-06T20:09:33Z` — **Leo Petrov**: refactor: Modularize LangChain tool registrations
 - `2025-06-06T20:26:14Z` — **Hannah Lind**: Upgrade LangChain and FastAPI dependencies for multi-tenant path
 - `2025-06-06T20:31:19Z` — **Hannah Lind**: Update CI to build AI docker image
 - `2025-06-06T20:34:05Z` — **Hannah Lind**: refactor: Simplify vector metadata schema mapping with better error codes
@@ -44,3 +43,4 @@ Progress: 27364 / 37897
 - `2025-06-09T10:32:10Z` — **Riley Brooks**: security: Redact PII from AI prompt logging (#1362)
 - `2025-06-09T11:06:13Z` — **Ava Chen**: test: Add load test fixtures for KPI endpoints after incident review
 - `2025-06-09T11:18:05Z` — **Hannah Lind**: feat: Add Redis cache layer for analytics snapshots behind feature flag
+- `2025-06-09T12:09:28Z` — **Jonah Blake**: docs: Document AI microservice threat model (#1365)
