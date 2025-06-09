@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27381 / 37897
+Progress: 27382 / 37897
 
-- `2025-06-08T10:49:42Z` — **Marcus Webb**: Fix embedding batch size overflow in API gateway
 - `2025-06-08T11:53:20Z` — **Kai Nakamura**: feat: Add company knowledge assistant chat API behind feature flag
 - `2025-06-08T14:21:09Z` — **Hannah Lind**: feat: Add revenue analytics aggregation jobs
 - `2025-06-08T14:28:24Z` — **Grace Osei**: docs: Add runbook for RAG reindex operations across packages
@@ -44,3 +43,4 @@ Progress: 27381 / 37897
 - `2025-06-09T20:50:09Z` — **Jonah Blake**: Fix analytics timezone bucket edges
 - `2025-06-09T21:04:25Z` — **Jonah Blake**: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-06-09T22:00:32Z` — **Ava Chen**: perf: Tune Postgres work_mem for report queries
+- `2025-06-09T23:14:10Z` — **Jonah Blake**: docs: Document Kubernetes capacity planning

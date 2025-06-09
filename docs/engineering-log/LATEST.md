@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27381
-- when: 2025-06-09T22:00:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27382
+- when: 2025-06-09T23:14:10Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Tune Postgres work_mem for report queries
-- checksum: e1dca1d6ee343098df02bc860014c3bc59730470f465b029dd2bdf7cb2f722c6
+- kind: docs
+- message: docs: Document Kubernetes capacity planning
+- checksum: a26fac292ce85ae26bf0b02ae1be6c3bf01f9917727189b74f71aec1739da538
