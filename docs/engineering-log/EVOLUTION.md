@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27368 / 37897
+Progress: 27369 / 37897
 
-- `2025-06-06T21:05:53Z` — **Kai Nakamura**: feat: Add custom saved report builder
 - `2025-06-06T23:30:45Z` — **Kai Nakamura**: Split analytics compute from presentation APIs
 - `2025-06-07T03:06:04Z` — **Kai Nakamura**: Enforce SSO session policy scaffolding for multi-tenant path
 - `2025-06-07T07:46:10Z` — **Kai Nakamura**: Fix RAG retriever empty corpus fallback
@@ -44,3 +43,4 @@ Progress: 27368 / 37897
 - `2025-06-09T13:01:09Z` — **Hannah Lind**: feat: Add learning analytics completion funnels (#1366)
 - `2025-06-09T13:30:18Z` — **Hannah Lind**: security: Redact PII from AI prompt logging behind feature flag
 - `2025-06-09T13:33:38Z` — **Diego Alvarez**: feat: Add meeting summary generation workflow with better error codes
+- `2025-06-09T13:55:42Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies (#1369)
