@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27353
-- when: 2025-06-09T06:45:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27354
+- when: 2025-06-09T07:21:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Upgrade LangChain and FastAPI dependencies (#1353)
-- checksum: f09ad11c773ff4d8ac4729bd04641bbbcc2d2c3ae0aa0ccbdb4f0472349750ad
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 9612c66f86c26a04c511570984e1a7c5c8dad37f88b26de11819fe30514da050
