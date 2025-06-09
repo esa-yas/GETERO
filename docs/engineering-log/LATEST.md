@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27354
-- when: 2025-06-09T07:21:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27355
+- when: 2025-06-09T08:03:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules
-- checksum: 9612c66f86c26a04c511570984e1a7c5c8dad37f88b26de11819fe30514da050
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 680b9e7ab5d62fb160370b1a7f6839dfda4017a20c043d48be848256daaad608
