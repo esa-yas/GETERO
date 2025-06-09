@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27365
-- when: 2025-06-09T12:09:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27366
+- when: 2025-06-09T13:01:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model (#1365)
-- checksum: 1dde32cd2e11a951fb7bb6c7f1c0ac43b37c0413d5b1584bdbd9c12aa964f85f
+- kind: feat
+- message: feat: Add learning analytics completion funnels (#1366)
+- checksum: ff06b193d2216101c5f4fce20b699e0ace716f2fb817b533199451b940afe970
