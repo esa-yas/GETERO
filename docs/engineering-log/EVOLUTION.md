@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27379 / 37897
+Progress: 27380 / 37897
 
-- `2025-06-08T05:37:01Z` — **Diego Alvarez**: Add AI health and rag unit tests
 - `2025-06-08T09:14:46Z` — **Jonah Blake**: chore: Align compose healthchecks across services behind feature flag
 - `2025-06-08T10:49:42Z` — **Marcus Webb**: Fix embedding batch size overflow in API gateway
 - `2025-06-08T11:53:20Z` — **Kai Nakamura**: feat: Add company knowledge assistant chat API behind feature flag
@@ -44,3 +43,4 @@ Progress: 27379 / 37897
 - `2025-06-09T20:03:44Z` — **Noah Okonkwo**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-06-09T20:34:49Z` — **Noah Okonkwo**: Optimize vector similarity search filters by org for multi-tenant path
 - `2025-06-09T20:50:09Z` — **Jonah Blake**: Fix analytics timezone bucket edges
+- `2025-06-09T21:04:25Z` — **Jonah Blake**: Fix AI JWT forwarding tenant claim with better error codes
