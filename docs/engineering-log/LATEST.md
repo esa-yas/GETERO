@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27376
-- when: 2025-06-09T19:31:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27377
+- when: 2025-06-09T20:03:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping (#1376)
-- checksum: 4828b1e76e469d67c1545087192d957b5d16760b84058505ece0c719c45f07cb
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: 5ab1e238f606b7748b563d4156a342ac60dd33fc200b37663c25c0928870c9ac
