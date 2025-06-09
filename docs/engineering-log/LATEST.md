@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27357
-- when: 2025-06-09T09:05:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27358
+- when: 2025-06-09T09:05:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add revenue analytics aggregation jobs across packages
-- checksum: 98d226bf44d46682a1ed8be569d8aef8562664797695d3b568bd7191f713d209
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback
+- checksum: 3829c6fa3635d6e4ceb486b3c81243f05819b25a1bf80b4df193ca87e72d7780
