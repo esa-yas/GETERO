@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27380
-- when: 2025-06-09T21:04:25Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27381
+- when: 2025-06-09T22:00:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim with better error codes
-- checksum: d912ddbd9f308f5a53a57f82960170d7ddca1f86769602dd6d575931e1923080
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: e1dca1d6ee343098df02bc860014c3bc59730470f465b029dd2bdf7cb2f722c6
