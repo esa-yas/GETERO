@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27374
-- when: 2025-06-09T16:22:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27375
+- when: 2025-06-09T16:50:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org with better error codes
-- checksum: 2ae01cb65ccdffc7f7031bf063bafd057cf18bf6b088d7e29ae0a6167b10880b
+- kind: refactor
+- message: Modularize LangChain tool registrations in API gateway
+- checksum: 7ab3c13f8922dd802cfb45515bc93ee00f039c17ce2506ba52351ea7ddef4e01
