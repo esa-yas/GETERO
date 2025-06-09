@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27352
-- when: 2025-06-09T03:01:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27353
+- when: 2025-06-09T06:45:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim across packages
-- checksum: d24c7653572368c5d59e102cb10a1fc52c3c546a217eeca0a958583883c9a8a4
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies (#1353)
+- checksum: f09ad11c773ff4d8ac4729bd04641bbbcc2d2c3ae0aa0ccbdb4f0472349750ad

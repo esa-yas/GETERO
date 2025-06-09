@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27352 / 37897
+Progress: 27353 / 37897
 
-- `2025-06-06T12:18:24Z` — **Hannah Lind**: docs: Document AI microservice threat model across packages
 - `2025-06-06T12:26:15Z` — **Priya Nair**: fix: Fix Grafana dashboard JSON invalid panel
 - `2025-06-06T12:37:59Z` — **Ava Chen**: feat: Add vector store abstraction for knowledge docs after incident review
 - `2025-06-06T13:15:50Z` — **Hannah Lind**: security: Enforce SSO session policy scaffolding in API gateway
@@ -44,3 +43,4 @@ Progress: 27352 / 37897
 - `2025-06-08T19:42:34Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine in API gateway
 - `2025-06-09T00:58:12Z` — **Amira Hassan**: fix: Fix analytics timezone bucket edges in API gateway
 - `2025-06-09T03:01:18Z` — **Leo Petrov**: Fix AI JWT forwarding tenant claim across packages
+- `2025-06-09T06:45:36Z` — **Grace Osei**: chore: Upgrade LangChain and FastAPI dependencies (#1353)
