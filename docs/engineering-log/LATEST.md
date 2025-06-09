@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27370
-- when: 2025-06-09T14:02:12Z
+- commit_index: 27371
+- when: 2025-06-09T15:54:48Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Introduce AI microservice FastAPI scaffold behind feature flag
-- checksum: 8b9f08699d9b6c213e5efcd4cbd1348f8fb71b5510b12676d047a10e7aa70484
+- kind: perf
+- message: perf: Parallelize analytics snapshot workers (#1371)
+- checksum: aba04ce9925f7a7bb12a62e1224bb8cdf693f0f49201c7a4ef5c8f31d8c7dc57
