@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27398
-- when: 2025-06-10T14:55:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27399
+- when: 2025-06-10T15:38:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent in API gateway
-- checksum: 7f21893b7962db8336671ab6cd0424599d344de76f24ee7cb8687b016bca645c
+- kind: security
+- message: Harden service-to-service mTLS documentation after incident review
+- checksum: 86e20542fc720967aa054d6839165eea78a85d6d51ee8c85ac10a3e27b29c8e0
