@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27391
-- when: 2025-06-10T08:54:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27392
+- when: 2025-06-10T08:58:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
 - kind: refactor
-- message: Modularize LangChain tool registrations
-- checksum: 8cddedc8fa4df6d0c0e6a4f2823dfd568903241d467ab10c2b143e0a7f2d67f2
+- message: refactor: Refactor authentication service architecture in API gateway
+- checksum: 90a9851253b2a656656d891e9b261c4665ee8f17e1dc8fd19c0579d1e43e7a62
