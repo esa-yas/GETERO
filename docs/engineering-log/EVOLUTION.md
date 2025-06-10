@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27382 / 37897
+Progress: 27383 / 37897
 
-- `2025-06-08T11:53:20Z` — **Kai Nakamura**: feat: Add company knowledge assistant chat API behind feature flag
 - `2025-06-08T14:21:09Z` — **Hannah Lind**: feat: Add revenue analytics aggregation jobs
 - `2025-06-08T14:28:24Z` — **Grace Osei**: docs: Add runbook for RAG reindex operations across packages
 - `2025-06-08T14:58:18Z` — **Amira Hassan**: Simplify vector metadata schema mapping
@@ -44,3 +43,4 @@ Progress: 27382 / 37897
 - `2025-06-09T21:04:25Z` — **Jonah Blake**: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-06-09T22:00:32Z` — **Ava Chen**: perf: Tune Postgres work_mem for report queries
 - `2025-06-09T23:14:10Z` — **Jonah Blake**: docs: Document Kubernetes capacity planning
+- `2025-06-10T01:06:29Z` — **Jonah Blake**: chore: Upgrade LangChain and FastAPI dependencies
