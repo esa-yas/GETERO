@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27394
-- when: 2025-06-10T10:39:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27395
+- when: 2025-06-10T11:46:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests
-- checksum: 0cadc8f7ff8891856ad33a9e27c21f3ad78b4e2c4a5d9eb32b7aee8785bf8282
+- kind: chore
+- message: Align compose healthchecks across services
+- checksum: 9e2c14bbe66cd4e0bab8eab4db0a478befd89e05264f866a81a07f863f5c7699
