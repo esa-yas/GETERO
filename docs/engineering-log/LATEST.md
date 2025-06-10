@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27385
-- when: 2025-06-10T05:28:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27386
+- when: 2025-06-10T07:36:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI tutoring agent for LMS lessons in API gateway
-- checksum: fd5554f74076a0541b6ebf7a9eda5f3c8e3da04d99af5c2043d0f9aa583b9a6e
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries behind feature flag
+- checksum: b0a19d97887848158faf05be733abcd479eefc675d07444307a17290d70714cb
