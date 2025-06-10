@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27396
-- when: 2025-06-10T11:55:35Z
+- commit_index: 27397
+- when: 2025-06-10T13:26:35Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim with better error codes
-- checksum: 667de1f3b9e000d767ad79ad4ec974ca5d58c460dc4d412de1568fc1ac08764f
+- kind: test
+- message: test: Expand e2e coverage for AI assistant UI in API gateway
+- checksum: b93f7fce5d64fea07778864e9f24c5af6d4e661864911cefe49807a95f2116b8
