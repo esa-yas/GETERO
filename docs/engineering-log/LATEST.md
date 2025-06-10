@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27388
-- when: 2025-06-10T08:50:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27389
+- when: 2025-06-10T08:51:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Extract AI client gateway from API modules with better error codes
-- checksum: 870f78c25c7a743e5e3d832443e218f0355f2f6d52f3296e7025c0187e767479
+- kind: feat
+- message: feat: Add RAG document ingest pipeline
+- checksum: 88ad461fdbecf6f55843d137a1143498eaa406b4b19dd2b03fbdca411cd133cd
