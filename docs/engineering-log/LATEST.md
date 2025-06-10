@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27413
-- when: 2025-06-10T22:50:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27414
+- when: 2025-06-10T23:06:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Split analytics compute from presentation APIs after incident review
-- checksum: 172a1e80d741e80d781ecc9d349fb1f01c8605f9626ea3fb0543f99abe695cc0
+- message: refactor: Split analytics compute from presentation APIs (#1414)
+- checksum: 2ad92af0ed0916f89fa306716829358f1916f6174a1c779585c15c02a65a696f
