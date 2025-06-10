@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27404
-- when: 2025-06-10T18:21:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27405
+- when: 2025-06-10T18:26:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs behind feature flag
-- checksum: 82601c44d75faf7adbe042ed923fc594a4f1660ee7b634ce9b1163050ca1d784
+- kind: test
+- message: Add analytics aggregation integration tests
+- checksum: fb7fbfa8d853fe53bb4a6f564d652b9329da467fd8648c88b2cb7d8010704f44
