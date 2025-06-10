@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27406 / 37897
+Progress: 27407 / 37897
 
-- `2025-06-09T13:30:18Z` — **Hannah Lind**: security: Redact PII from AI prompt logging behind feature flag
 - `2025-06-09T13:33:38Z` — **Diego Alvarez**: feat: Add meeting summary generation workflow with better error codes
 - `2025-06-09T13:55:42Z` — **Kai Nakamura**: chore: Upgrade LangChain and FastAPI dependencies (#1369)
 - `2025-06-09T14:02:12Z` — **Riley Brooks**: Introduce AI microservice FastAPI scaffold behind feature flag
@@ -44,3 +43,4 @@ Progress: 27406 / 37897
 - `2025-06-10T18:21:44Z` — **Priya Nair**: Add read-replica routing guidance in docs behind feature flag
 - `2025-06-10T18:26:52Z` — **Noah Okonkwo**: Add analytics aggregation integration tests
 - `2025-06-10T18:33:21Z` — **Elena Rossi**: Add AI health and rag unit tests
+- `2025-06-10T18:47:43Z` — **Amira Hassan**: Update CI to build AI docker image
