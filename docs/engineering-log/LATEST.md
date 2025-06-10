@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27393
-- when: 2025-06-10T09:32:52Z
+- commit_index: 27394
+- when: 2025-06-10T10:39:21Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: Extract AI client gateway from API modules across packages
-- checksum: 4e8bb8ce6a2d487b475a32ee6f3a1c74efcd7112eb200e08949cf3d3d5de3475
+- kind: feat
+- message: Add Kubernetes deployment manifests
+- checksum: 0cadc8f7ff8891856ad33a9e27c21f3ad78b4e2c4a5d9eb32b7aee8785bf8282
