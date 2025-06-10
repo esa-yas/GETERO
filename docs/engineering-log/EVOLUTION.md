@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27403 / 37897
+Progress: 27404 / 37897
 
-- `2025-06-09T11:18:05Z` — **Hannah Lind**: feat: Add Redis cache layer for analytics snapshots behind feature flag
 - `2025-06-09T12:09:28Z` — **Jonah Blake**: docs: Document AI microservice threat model (#1365)
 - `2025-06-09T13:01:09Z` — **Hannah Lind**: feat: Add learning analytics completion funnels (#1366)
 - `2025-06-09T13:30:18Z` — **Hannah Lind**: security: Redact PII from AI prompt logging behind feature flag
@@ -44,3 +43,4 @@ Progress: 27403 / 37897
 - `2025-06-10T16:36:00Z` — **Riley Brooks**: test: Add workflow runner failure-path tests with better error codes
 - `2025-06-10T16:44:06Z` — **Noah Okonkwo**: fix: Fix k8s probe path mismatch for AI service (#1402)
 - `2025-06-10T17:06:38Z` — **Sofia Park**: chore: Align compose healthchecks across services for multi-tenant path
+- `2025-06-10T18:21:44Z` — **Priya Nair**: Add read-replica routing guidance in docs behind feature flag

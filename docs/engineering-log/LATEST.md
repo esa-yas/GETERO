@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27403
-- when: 2025-06-10T17:06:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27404
+- when: 2025-06-10T18:21:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services for multi-tenant path
-- checksum: 63137c7ce04ec091708280c093b6e74191642d31a070b60a4e36dc42cb4746a8
+- kind: feat
+- message: Add read-replica routing guidance in docs behind feature flag
+- checksum: 82601c44d75faf7adbe042ed923fc594a4f1660ee7b634ce9b1163050ca1d784
