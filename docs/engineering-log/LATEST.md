@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27425
-- when: 2025-06-11T14:40:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27426
+- when: 2025-06-11T15:29:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: bb0afad3557f26ed4a6c6582f452574e8e7664f8dbbdb04cd51bce655293794b
+- kind: test
+- message: Expand e2e coverage for AI assistant UI (#1426)
+- checksum: 0cfaf9ff9f6b04e22c249d0614c227c1fd8ff0d9cd64b44ba755c02fc55e602c
