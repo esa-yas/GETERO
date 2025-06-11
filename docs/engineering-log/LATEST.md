@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27428
-- when: 2025-06-11T16:48:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27429
+- when: 2025-06-11T17:06:20Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests in API gateway
-- checksum: c422c9b2a7d10fafd0c0b413a705575d773922d237a955e160e5acebcbd2cfe1
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: fda1a4e0e51478c124223b5a2bf4658c84835b5a2a4a4fcc81ccfe3b02649c32
