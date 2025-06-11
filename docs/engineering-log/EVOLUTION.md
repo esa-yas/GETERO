@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27433 / 37897
+Progress: 27434 / 37897
 
-- `2025-06-10T10:39:21Z` — **Amira Hassan**: Add Kubernetes deployment manifests
 - `2025-06-10T11:46:44Z` — **Theo Martin**: Align compose healthchecks across services
 - `2025-06-10T11:55:35Z` — **Elena Rossi**: Fix AI JWT forwarding tenant claim with better error codes
 - `2025-06-10T13:26:35Z` — **Elena Rossi**: test: Expand e2e coverage for AI assistant UI in API gateway
@@ -44,3 +43,4 @@ Progress: 27433 / 37897
 - `2025-06-11T17:55:00Z` — **Riley Brooks**: Cache embedding results for duplicate chunks behind feature flag
 - `2025-06-11T18:09:31Z` — **Ava Chen**: Expand e2e coverage for AI assistant UI (#1432)
 - `2025-06-11T18:33:22Z` — **Marcus Webb**: docs: Add runbook for RAG reindex operations (#1433)
+- `2025-06-11T19:39:25Z` — **Sofia Park**: fix: Fix RAG retriever empty corpus fallback behind feature flag
