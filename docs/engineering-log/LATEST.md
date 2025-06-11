@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27437
-- when: 2025-06-11T20:09:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27438
+- when: 2025-06-11T20:47:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow after incident review
-- checksum: 53e603876e2577ca2fcd123f0234f65427d1effce600a6a1490ac01c0cda2905
+- kind: refactor
+- message: Split analytics compute from presentation APIs in API gateway
+- checksum: 3a65b22ec6b5f8f329ccd2e8788836f7d6ca2d08e8126acccccf55313a4057ab
