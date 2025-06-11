@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27432
-- when: 2025-06-11T18:09:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27433
+- when: 2025-06-11T18:33:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI (#1432)
-- checksum: 6761bf4e6c6ac074d416a9cd5e51baa40a268c3c8733b0ae7153537782056904
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations (#1433)
+- checksum: e31ae597f4bd9a95fd03ae1b6abf502c726cab76a840a01d66ae04c977465265
