@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27418
-- when: 2025-06-11T08:32:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27419
+- when: 2025-06-11T09:25:37Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice
-- checksum: 725bbd53435cc38d63053ffdef7a47573f007a03215b95249039b4cc19410e7a
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service
+- checksum: 316bc87ba20325cabdeda84f62bb358217e6f8290e3c342e488562bd55464034
