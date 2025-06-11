@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27421
-- when: 2025-06-11T11:02:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27422
+- when: 2025-06-11T12:38:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add LangGraph assistant state machine with better error codes
-- checksum: 02fbf26e09a8e9d1a73b6a18e1c2e5bd012533882ac14c6034f8a621b4c0e13d
+- kind: security
+- message: Enforce SSO session policy scaffolding
+- checksum: 55fbed1ece29757fe6bc1adf293c67f5501e4bda15890c8dca657eb9e21994f9
