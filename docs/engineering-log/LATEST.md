@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27423
-- when: 2025-06-11T13:59:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27424
+- when: 2025-06-11T14:37:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: dc4c54627c0c0515ab92402d9e8b1fc0f841997b302bd14d52427952abd09574
+- kind: test
+- message: Expand e2e coverage for AI assistant UI
+- checksum: 194e07da811b6f8bc39560a05738622ce4c51dfedac502fb0c704c4fc48c5138
