@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27453
-- when: 2025-06-12T13:12:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27454
+- when: 2025-06-12T13:14:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state in API gateway
-- checksum: e7667c81e210f8d185e6d7ff4915ab32f6e1da387c51f7934dcac9bbe7bf9bb0
+- kind: security
+- message: Isolate vector namespaces per organization (#1454)
+- checksum: 8d4e907fdb16813631747f84606f4641abc43e85e518877570f2297c28db1c42
