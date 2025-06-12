@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27438
-- when: 2025-06-11T20:47:58Z
+- commit_index: 27439
+- when: 2025-06-12T01:34:01Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs in API gateway
-- checksum: 3a65b22ec6b5f8f329ccd2e8788836f7d6ca2d08e8126acccccf55313a4057ab
+- kind: docs
+- message: Document Kubernetes capacity planning for multi-tenant path
+- checksum: 28f8e9da165a3f6d6b6fe11b9be6b83ca4fb955383c9698ed571d9189a953c93
