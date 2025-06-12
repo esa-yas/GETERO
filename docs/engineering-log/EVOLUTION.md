@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27447 / 37897
+Progress: 27448 / 37897
 
-- `2025-06-10T19:30:08Z` — **Amira Hassan**: Redact PII from AI prompt logging for multi-tenant path
 - `2025-06-10T19:36:11Z` — **Ava Chen**: Add custom saved report builder
 - `2025-06-10T20:36:56Z` — **Diego Alvarez**: refactor: Split analytics compute from presentation APIs after incident review
 - `2025-06-10T21:58:41Z` — **Noah Okonkwo**: Fix Redis cache stampede on KPI endpoints
@@ -44,3 +43,4 @@ Progress: 27447 / 37897
 - `2025-06-12T07:45:30Z` — **Sofia Park**: test: Add AI health and rag unit tests behind feature flag
 - `2025-06-12T08:28:49Z` — **Grace Osei**: fix: Fix analytics timezone bucket edges behind feature flag
 - `2025-06-12T08:56:40Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine (#1447)
+- `2025-06-12T09:04:30Z` — **Marcus Webb**: perf: Optimize vector similarity search filters by org
