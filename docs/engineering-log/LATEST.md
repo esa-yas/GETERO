@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27443
-- when: 2025-06-12T05:43:54Z
+- commit_index: 27444
+- when: 2025-06-12T07:30:12Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add AI-generated executive report endpoint after incident review
-- checksum: b62e207a81ad8d4d3fb77d5e70b84eba45358dca5f977cb062d610411d81a030
+- message: Add analytics dashboards and widgets schema for multi-tenant path
+- checksum: 0b6c7f0540a6dc3e86ce3800743b46a7e1b1393c45412a66e3b33a686d627bf4
