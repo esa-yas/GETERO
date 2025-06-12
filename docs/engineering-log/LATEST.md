@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27449
-- when: 2025-06-12T09:18:53Z
+- commit_index: 27450
+- when: 2025-06-12T11:41:41Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations for multi-tenant path
-- checksum: f7675ec56f0d9c7bd4e6ed6bc80b3e68744b2eab61788eafbe7b13d3c7d98a52
+- kind: fix
+- message: fix: Fix workflow run stuck in running state (#1450)
+- checksum: 3c26502f2201d061cca97510c6bbbcaf36faa0f1afdd3a8a0d0a20078d1810a0
