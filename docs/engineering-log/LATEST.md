@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27448
-- when: 2025-06-12T09:04:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27449
+- when: 2025-06-12T09:18:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: b57bd3b513b231085017617db8bfc69e04ebaa3f3f296f9c17fcf97f97df140f
+- kind: docs
+- message: Add runbook for RAG reindex operations for multi-tenant path
+- checksum: f7675ec56f0d9c7bd4e6ed6bc80b3e68744b2eab61788eafbe7b13d3c7d98a52
