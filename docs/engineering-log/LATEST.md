@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27472
-- when: 2025-06-12T20:30:17Z
+- commit_index: 27473
+- when: 2025-06-12T20:56:32Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes for multi-tenant path
-- checksum: b5e5eaa74e906eba825bd6b9c8e4f5314f53e923996bb847294ca1192ec38fa6
+- kind: refactor
+- message: refactor: Refactor authentication service architecture in API gateway
+- checksum: 8ba2dbc1801c6d91542d7e74c888d814e4e180f7fa66d97252673ac06a0ea74d
