@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27440
-- when: 2025-06-12T02:19:07Z
+- commit_index: 27441
+- when: 2025-06-12T02:56:56Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state in API gateway
-- checksum: 50778585fac0bf7f58e127997c64b67761b9ccbae19ad301214d80e833aac311
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: ee1e9f19e9ac3d6da80b2d2aff0fe3f9b332839216069bfe7315e05507a0a28e
