@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27454
-- when: 2025-06-12T13:14:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27455
+- when: 2025-06-12T13:52:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization (#1454)
-- checksum: 8d4e907fdb16813631747f84606f4641abc43e85e518877570f2297c28db1c42
+- kind: feat
+- message: Add analytics dashboards and widgets schema (#1455)
+- checksum: 0fdb3c7359a96687a46e55582d96b0873ee6759b8420fe04c5949610177d615d
