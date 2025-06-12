@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27456
-- when: 2025-06-12T14:17:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27457
+- when: 2025-06-12T14:27:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels behind feature flag
-- checksum: ed9a77e054a2684e450afd484ec36fa78fe1a9b3d0ae365344f6c6a0cda0b1d2
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim across packages
+- checksum: 02d4cbefd90b8a38b0ca9f9c8c2094cd2484656c798a94a4989126a8dab3c6b9
