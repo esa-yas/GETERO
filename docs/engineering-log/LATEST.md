@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27465
-- when: 2025-06-12T16:46:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27466
+- when: 2025-06-12T16:53:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add meeting summary generation workflow in API gateway
-- checksum: 1c545201ff7d0e7d31701dc2d1ec8af1f4e28b54a86b47f7023ad6cd20ae7cbb
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: 95f734a0a16adb8776c107cd349287627496bf16f75d539d97d82c247e993594
