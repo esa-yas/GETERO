@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27479
-- when: 2025-06-13T08:03:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27480
+- when: 2025-06-13T08:08:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Bump Next.js to patched security release (#1479)
-- checksum: ad619721042a121691716b0eb68c2fefb09c3015df560ca468e62404431cc618
+- kind: fix
+- message: Fix analytics timezone bucket edges
+- checksum: 2262d24c277e9049df7ebc5cb078f4a776651d4578f221b1fdbcc0e0ca87bfaa
