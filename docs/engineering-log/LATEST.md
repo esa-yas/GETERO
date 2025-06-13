@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27487
-- when: 2025-06-13T13:11:57Z
+- commit_index: 27488
+- when: 2025-06-13T13:46:05Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Update CI to build AI docker image across packages
-- checksum: eae6e5f4f4932c52f6940d232c5fa9060b9b6c1b47ca80e9f89809a3372f0529
+- kind: refactor
+- message: Split analytics compute from presentation APIs
+- checksum: 695cf3f5e04871fd59507852eec0f4c6928ddfcb0725498010d4f93543e4a27a
