@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27496 / 37897
+Progress: 27497 / 37897
 
-- `2025-06-12T14:27:31Z` — **Marcus Webb**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-06-12T15:17:28Z` — **Marcus Webb**: Document Kubernetes capacity planning in API gateway
 - `2025-06-12T15:50:50Z` — **Diego Alvarez**: chore: Align compose healthchecks across services behind feature flag
 - `2025-06-12T15:56:40Z` — **Sofia Park**: feat: Add LangGraph assistant state machine
@@ -44,3 +43,4 @@ Progress: 27496 / 37897
 - `2025-06-13T19:26:41Z` — **Elena Rossi**: Add Kubernetes deployment manifests after incident review
 - `2025-06-13T19:29:43Z` — **Kai Nakamura**: Fix embedding batch size overflow
 - `2025-06-13T19:32:55Z` — **Jonah Blake**: Fix AI JWT forwarding tenant claim across packages
+- `2025-06-13T19:42:24Z` — **Jonah Blake**: docs: Document Kubernetes capacity planning
