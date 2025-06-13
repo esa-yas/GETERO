@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27489
-- when: 2025-06-13T15:34:25Z
+- commit_index: 27490
+- when: 2025-06-13T17:19:06Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 03b3a1f523dc194b770355ef81280eaeeb50699d8f0464be5139b0a88527b65b
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping (#1490)
+- checksum: 20afdfaa4a1fc07e24eac15be7e71925ef757274aab19ef0360621bcc59494b7
