@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27474
-- when: 2025-06-12T23:34:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27475
+- when: 2025-06-13T01:12:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture behind feature flag
-- checksum: 8b4905bd0b9276423c780ef161656f3c3c7ba91b58955f7e3758b2519a16b898
+- kind: docs
+- message: docs: Document AI microservice threat model behind feature flag
+- checksum: a2fadffc95431f5880e836011f85a67f6332c137d81e78ce467ecaa3df5851a4
