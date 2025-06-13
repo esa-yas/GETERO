@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27491
-- when: 2025-06-13T17:43:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27492
+- when: 2025-06-13T18:02:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs in API gateway
-- checksum: da4a626371f4b7430568066a018f1ec22d0b4d2eea0150d4d9dc2b663eb333c3
+- kind: security
+- message: security: Harden service-to-service mTLS documentation
+- checksum: d4ad308489a3131514135df0ae631a047b21a60fb05456bffdb0d0bbb5eaf779
