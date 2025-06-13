@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27494
-- when: 2025-06-13T19:26:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27495
+- when: 2025-06-13T19:29:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests after incident review
-- checksum: 8435ec1bdb55aab173b437bd5004a307c2103c52bbc140ee9eabc52f9d513fe2
+- kind: fix
+- message: Fix embedding batch size overflow
+- checksum: 18dd622d5537088a81e238eddb41600fbddd5a2c3cc4e6c330ecd1ad5697cbd8
