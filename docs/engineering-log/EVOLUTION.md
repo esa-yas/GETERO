@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27490 / 37897
+Progress: 27491 / 37897
 
-- `2025-06-12T12:02:19Z` — **Jonah Blake**: perf: Tune Postgres work_mem for report queries
 - `2025-06-12T12:11:50Z` — **Grace Osei**: Add distributed tracing hooks
 - `2025-06-12T13:12:13Z` — **Elena Rossi**: Fix workflow run stuck in running state in API gateway
 - `2025-06-12T13:14:44Z` — **Noah Okonkwo**: Isolate vector namespaces per organization (#1454)
@@ -44,3 +43,4 @@ Progress: 27490 / 37897
 - `2025-06-13T13:46:05Z` — **Grace Osei**: Split analytics compute from presentation APIs
 - `2025-06-13T15:34:25Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
 - `2025-06-13T17:19:06Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping (#1490)
+- `2025-06-13T17:43:28Z` — **Leo Petrov**: refactor: Split analytics compute from presentation APIs in API gateway
