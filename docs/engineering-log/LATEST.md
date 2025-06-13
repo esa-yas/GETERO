@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27493
-- when: 2025-06-13T18:41:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27494
+- when: 2025-06-13T19:26:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
-- checksum: 8b90573ceb3a735d8063495f89c553e1752c1047ae34768dc3aadbad414fe218
+- kind: feat
+- message: Add Kubernetes deployment manifests after incident review
+- checksum: 8435ec1bdb55aab173b437bd5004a307c2103c52bbc140ee9eabc52f9d513fe2
