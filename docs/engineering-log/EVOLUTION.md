@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27488 / 37897
+Progress: 27489 / 37897
 
-- `2025-06-12T09:18:53Z` — **Leo Petrov**: Add runbook for RAG reindex operations for multi-tenant path
 - `2025-06-12T11:41:41Z` — **Leo Petrov**: fix: Fix workflow run stuck in running state (#1450)
 - `2025-06-12T12:02:19Z` — **Jonah Blake**: perf: Tune Postgres work_mem for report queries
 - `2025-06-12T12:11:50Z` — **Grace Osei**: Add distributed tracing hooks
@@ -44,3 +43,4 @@ Progress: 27488 / 37897
 - `2025-06-13T12:39:35Z` — **Leo Petrov**: perf: Parallelize analytics snapshot workers after incident review
 - `2025-06-13T13:11:57Z` — **Grace Osei**: chore: Update CI to build AI docker image across packages
 - `2025-06-13T13:46:05Z` — **Grace Osei**: Split analytics compute from presentation APIs
+- `2025-06-13T15:34:25Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations

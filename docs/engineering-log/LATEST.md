@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27488
-- when: 2025-06-13T13:46:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27489
+- when: 2025-06-13T15:34:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: refactor
-- message: Split analytics compute from presentation APIs
-- checksum: 695cf3f5e04871fd59507852eec0f4c6928ddfcb0725498010d4f93543e4a27a
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 03b3a1f523dc194b770355ef81280eaeeb50699d8f0464be5139b0a88527b65b
