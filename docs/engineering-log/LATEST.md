@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27497
-- when: 2025-06-13T19:42:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27498
+- when: 2025-06-13T20:22:49Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: 966727a56103f42298edd2fb70d4e129fe0e3261c473cdbcac39ce7d0166bbc3
+- message: docs: Document Kubernetes capacity planning behind feature flag
+- checksum: ea24fa91cc9461754741e58f604fd34e5c809fecf7a305a74902e999f6fa38a9
