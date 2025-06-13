@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27486
-- when: 2025-06-13T12:39:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27487
+- when: 2025-06-13T13:11:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers after incident review
-- checksum: d8002c93716b84c4021214bee81b3f34113ad04e9ed23a4eb08cb5503897a653
+- kind: chore
+- message: chore: Update CI to build AI docker image across packages
+- checksum: eae6e5f4f4932c52f6940d232c5fa9060b9b6c1b47ca80e9f89809a3372f0529
