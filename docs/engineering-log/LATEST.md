@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27506
-- when: 2025-06-14T10:33:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27507
+- when: 2025-06-14T11:07:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add chroma vector service to compose stack across packages
-- checksum: 661eacc378ba5f4cb5f65d91e8d6aa50162234ba4911174af79c9112df9b662d
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: 6d9355d4ba652d6260b1958f709cd2b39721a664708312a0deccd9e71a94ec07
