@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27510
-- when: 2025-06-14T18:29:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27511
+- when: 2025-06-14T18:43:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition with better error codes
-- checksum: 2dc8ed08df74d4ef429391ba75326a96cb47f2812549db5036580cb9cbcc1148
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: dc58ece6ac899e8e89c32c4655d803e80fd15bb9e6f48b225bdd207f50d660a6
