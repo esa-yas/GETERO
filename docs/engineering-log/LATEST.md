@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27500
-- when: 2025-06-13T20:39:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27501
+- when: 2025-06-14T02:18:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests across packages
-- checksum: 40bfed8bf1913086c44b9b978f530ad0f80d9acf6463ce8bba7c57dbc019ae46
+- kind: feat
+- message: Add Redis cache layer for analytics snapshots behind feature flag
+- checksum: 7b492a3b6ac8ada5313c86d8ad5fcb56b33c7e4f114ef641eb44baa8049d6793
