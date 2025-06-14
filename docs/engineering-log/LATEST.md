@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27504
-- when: 2025-06-14T07:44:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27505
+- when: 2025-06-14T10:06:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add load test fixtures for KPI endpoints across packages
-- checksum: 1c3f4e63971f998dbe4ce83dfb67b4f59c5fc2470b5721d27f3d0e1b9db48f1d
+- kind: feat
+- message: Add Kubernetes deployment manifests across packages
+- checksum: 70ee37c5ffde959c73eabc22f8b497441654efd98088981f1e5772e0b444a665
