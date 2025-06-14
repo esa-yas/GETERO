@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27507 / 37897
+Progress: 27508 / 37897
 
-- `2025-06-12T17:27:41Z` — **Kai Nakamura**: refactor: Extract AI client gateway from API modules (#1468)
 - `2025-06-12T17:35:07Z` — **Amira Hassan**: test: Add AI health and rag unit tests for multi-tenant path
 - `2025-06-12T17:57:05Z` — **Priya Nair**: Add project analytics burndown endpoints in API gateway
 - `2025-06-12T18:12:08Z` — **Elena Rossi**: Add AI-generated executive report endpoint behind feature flag
@@ -44,3 +43,4 @@ Progress: 27507 / 37897
 - `2025-06-14T10:06:13Z` — **Amira Hassan**: Add Kubernetes deployment manifests across packages
 - `2025-06-14T10:33:54Z` — **Riley Brooks**: feat: Add chroma vector service to compose stack across packages
 - `2025-06-14T11:07:09Z` — **Diego Alvarez**: Fix Grafana dashboard JSON invalid panel
+- `2025-06-14T14:27:02Z` — **Diego Alvarez**: Split analytics compute from presentation APIs for multi-tenant path

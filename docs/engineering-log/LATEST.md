@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27507
-- when: 2025-06-14T11:07:09Z
+- commit_index: 27508
+- when: 2025-06-14T14:27:02Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: 6d9355d4ba652d6260b1958f709cd2b39721a664708312a0deccd9e71a94ec07
+- kind: refactor
+- message: Split analytics compute from presentation APIs for multi-tenant path
+- checksum: 6f1bb0fbe0cd0585ca0fc702efb1d8e0c3b23d8aa4c95dafdcf945f8f1fdbbbd
