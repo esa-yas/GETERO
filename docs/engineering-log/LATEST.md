@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27503
-- when: 2025-06-14T03:14:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27504
+- when: 2025-06-14T07:44:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs
-- checksum: 6e48266c9086ba776f0fda3b171fc40a4c6489dada1e197d9662c6618de9522d
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints across packages
+- checksum: 1c3f4e63971f998dbe4ce83dfb67b4f59c5fc2470b5721d27f3d0e1b9db48f1d
