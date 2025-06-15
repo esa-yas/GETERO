@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27517
-- when: 2025-06-15T14:01:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27518
+- when: 2025-06-15T17:54:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Prometheus metrics exposition in API gateway
-- checksum: d4c0c4ebdd599c37b11982fb89481f978ba04520425a5abbe24063d434905eb1
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: 0cf1947d4661b0edb1aee8352f2bfddd985f6ff07aee1daa04ecb1a1908e14b5
