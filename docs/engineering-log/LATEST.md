@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27513
-- when: 2025-06-15T08:07:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27514
+- when: 2025-06-15T08:44:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint across packages
-- checksum: 4cea0a277f2776b8013b08d45002b52cef748c9b8860ab87a5e9a2bbe24af709
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: 865d816bc01a2ac4cc468189967923a5703162996d3cc4f5e476c04e6d11a126
