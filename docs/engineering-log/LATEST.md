@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27519
-- when: 2025-06-15T18:16:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27520
+- when: 2025-06-15T19:28:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture behind feature flag
-- checksum: 9f926febafeb682ae89cc1e2320e77ad03a316305913a80c28fee709387764eb
+- kind: fix
+- message: Fix workflow run stuck in running state
+- checksum: a49801a13d8da31d406ff6e07d03d5d32c800cea3e5812a5388ddde2775016d1
