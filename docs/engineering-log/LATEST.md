@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27521
-- when: 2025-06-16T00:50:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27522
+- when: 2025-06-16T01:39:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers
-- checksum: 78fd5f86fa93749f91c4fa719a82460d715e395b071250078c20d88835dbaea1
+- kind: test
+- message: Add analytics aggregation integration tests in API gateway
+- checksum: f5846219dde122dd75afd742dee9f483ae5ba596ef4ca6d940da223457443b76
