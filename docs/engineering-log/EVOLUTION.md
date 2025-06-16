@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27536 / 37897
+Progress: 27537 / 37897
 
-- `2025-06-13T19:42:24Z` — **Jonah Blake**: docs: Document Kubernetes capacity planning
 - `2025-06-13T20:22:49Z` — **Ava Chen**: docs: Document Kubernetes capacity planning behind feature flag
 - `2025-06-13T20:23:26Z` — **Hannah Lind**: security: Add allowlist for outbound AI tool calls in API gateway
 - `2025-06-13T20:39:40Z` — **Riley Brooks**: test: Add workflow runner failure-path tests across packages
@@ -44,3 +43,4 @@ Progress: 27536 / 37897
 - `2025-06-16T10:15:58Z` — **Priya Nair**: chore: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-06-16T11:50:59Z` — **Priya Nair**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2025-06-16T12:06:25Z` — **Jonah Blake**: Add analytics aggregation integration tests across packages
+- `2025-06-16T12:32:12Z` — **Riley Brooks**: refactor: Split analytics compute from presentation APIs with better error codes
