@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27550
-- when: 2025-06-16T19:16:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27551
+- when: 2025-06-16T19:27:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Upgrade LangChain and FastAPI dependencies
-- checksum: 8e6ee0aa78277387d917f7c5945a2bd54b5728e649a4825dbe4f908611c8c410
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 96594f29260e8b74bcd9d6a82af74cf0226b3c7d8c9f88ed587a83e828298c8e
