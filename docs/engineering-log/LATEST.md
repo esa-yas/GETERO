@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27534
-- when: 2025-06-16T10:15:58Z
+- commit_index: 27535
+- when: 2025-06-16T11:50:59Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Pin Python dependency hashes in lockfile notes in API gateway
-- checksum: 1d07ddaeb885c0ffbbbee8f5bdd55e58ce6db514777c689e2c7b4130d0292a38
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
+- checksum: 9258a8358baa6573f7e9488498487962a6698656882fb45a828d46e3d362bcb9

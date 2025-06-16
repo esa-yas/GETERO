@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27534 / 37897
+Progress: 27535 / 37897
 
-- `2025-06-13T19:29:43Z` — **Kai Nakamura**: Fix embedding batch size overflow
 - `2025-06-13T19:32:55Z` — **Jonah Blake**: Fix AI JWT forwarding tenant claim across packages
 - `2025-06-13T19:42:24Z` — **Jonah Blake**: docs: Document Kubernetes capacity planning
 - `2025-06-13T20:22:49Z` — **Ava Chen**: docs: Document Kubernetes capacity planning behind feature flag
@@ -44,3 +43,4 @@ Progress: 27534 / 37897
 - `2025-06-16T10:09:22Z` — **Kai Nakamura**: Redact PII from AI prompt logging after incident review
 - `2025-06-16T10:10:34Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2025-06-16T10:15:58Z` — **Priya Nair**: chore: Pin Python dependency hashes in lockfile notes in API gateway
+- `2025-06-16T11:50:59Z` — **Priya Nair**: fix: Fix RAG retriever empty corpus fallback behind feature flag
