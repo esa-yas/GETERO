@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27538
-- when: 2025-06-16T13:15:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27539
+- when: 2025-06-16T13:27:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder behind feature flag
-- checksum: 640af6eefc0affb0d10c7845975e0f402caa3197ed79a63577d2235daca42267
+- message: Add AI-generated executive report endpoint in API gateway
+- checksum: dcdac83e85286bacd5e81e147f80fffa102afece7775d9b47fd5c2632701755e
