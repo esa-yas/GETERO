@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27549
-- when: 2025-06-16T18:05:07Z
+- commit_index: 27550
+- when: 2025-06-16T19:16:11Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Parallelize analytics snapshot workers in API gateway
-- checksum: e73e0359bb10413813029d4d9afc39eba8441e5d645eb754960308633f2a3d23
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: 8e6ee0aa78277387d917f7c5945a2bd54b5728e649a4825dbe4f908611c8c410
