@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27530
-- when: 2025-06-16T09:28:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27531
+- when: 2025-06-16T09:30:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: refactor
-- message: refactor: Split analytics compute from presentation APIs
-- checksum: 900c72262381a6077725be730fd3d5b24dfd6ed02c33d217a3b854041a4a9336
+- message: refactor: Simplify vector metadata schema mapping
+- checksum: bd73546aa92d11c87dcfd0386498ca97d6379a806b478401e58d7783b9c406a8
