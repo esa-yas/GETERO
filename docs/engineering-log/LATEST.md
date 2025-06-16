@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27546
-- when: 2025-06-16T16:02:39Z
+- commit_index: 27547
+- when: 2025-06-16T17:12:56Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add analytics aggregation integration tests after incident review
-- checksum: 6ca5248f2b74db1f2c63189b03943a2d2b40312abf3ab7907c87843bf12d1dcc
+- kind: refactor
+- message: Refactor authentication service architecture across packages
+- checksum: 0754c24b19ad8f945250264b9da06275e65876a325c57c211a1f11b335b0c56d
