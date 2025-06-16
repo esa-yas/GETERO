@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27535
-- when: 2025-06-16T11:50:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27536
+- when: 2025-06-16T12:06:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: 9258a8358baa6573f7e9488498487962a6698656882fb45a828d46e3d362bcb9
+- kind: test
+- message: Add analytics aggregation integration tests across packages
+- checksum: 9d861f21fb4ec47c3fff881f97b6238f2cae5aab323ef86ac8e406a0b04373bc
