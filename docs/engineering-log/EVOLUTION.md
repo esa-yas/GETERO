@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27529 / 37897
+Progress: 27530 / 37897
 
-- `2025-06-13T17:19:06Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping (#1490)
 - `2025-06-13T17:43:28Z` — **Leo Petrov**: refactor: Split analytics compute from presentation APIs in API gateway
 - `2025-06-13T18:02:48Z` — **Hannah Lind**: security: Harden service-to-service mTLS documentation
 - `2025-06-13T18:41:14Z` — **Hannah Lind**: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27529 / 37897
 - `2025-06-16T07:47:59Z` — **Jonah Blake**: Add AI health and rag unit tests
 - `2025-06-16T08:09:25Z` — **Jonah Blake**: fix: Fix analytics timezone bucket edges in API gateway
 - `2025-06-16T08:11:56Z` — **Sofia Park**: feat: Add natural language analytics query agent
+- `2025-06-16T09:28:30Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs
