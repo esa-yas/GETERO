@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27532 / 37897
+Progress: 27533 / 37897
 
-- `2025-06-13T18:41:14Z` — **Hannah Lind**: fix: Fix Grafana dashboard JSON invalid panel for multi-tenant path
 - `2025-06-13T19:26:41Z` — **Elena Rossi**: Add Kubernetes deployment manifests after incident review
 - `2025-06-13T19:29:43Z` — **Kai Nakamura**: Fix embedding batch size overflow
 - `2025-06-13T19:32:55Z` — **Jonah Blake**: Fix AI JWT forwarding tenant claim across packages
@@ -44,3 +43,4 @@ Progress: 27532 / 37897
 - `2025-06-16T09:28:30Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs
 - `2025-06-16T09:30:33Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping
 - `2025-06-16T10:09:22Z` — **Kai Nakamura**: Redact PII from AI prompt logging after incident review
+- `2025-06-16T10:10:34Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies in API gateway

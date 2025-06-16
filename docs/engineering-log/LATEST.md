@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27532
-- when: 2025-06-16T10:09:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27533
+- when: 2025-06-16T10:10:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging after incident review
-- checksum: d899234267bc42ed9e5205277f72e984c22d236c45ddd67863f8ad695d2c5314
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies in API gateway
+- checksum: c645a2a7400ec7a21c420039aba91a4d22301660a40232d2ee7be58f2fd492fa
