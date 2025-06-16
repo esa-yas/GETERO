@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27543
-- when: 2025-06-16T14:48:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27544
+- when: 2025-06-16T15:58:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service
-- checksum: 7d7464acfdbffcba38defa6b5cd8297cebb2f05c2278d082c80dee2a9a706a3d
+- kind: feat
+- message: Add meeting summary generation workflow
+- checksum: d908899b1583830a01a6f5e921cc7e734ae7ff6e7b8c243056e2fa8d5796588a
