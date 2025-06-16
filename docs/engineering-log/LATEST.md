@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27526
-- when: 2025-06-16T07:38:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27527
+- when: 2025-06-16T07:47:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Optimize vector similarity search filters by org
-- checksum: a75f474ace17b13e2fcd65c22de1d75b0866f728a922bd555b30d498a6fce34b
+- kind: test
+- message: Add AI health and rag unit tests
+- checksum: 2900ccf685161491ca638d8366c39ab813a869955b5084c711b389727adc57f0
