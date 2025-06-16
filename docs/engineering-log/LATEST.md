@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27527
-- when: 2025-06-16T07:47:59Z
+- commit_index: 27528
+- when: 2025-06-16T08:09:25Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: 2900ccf685161491ca638d8366c39ab813a869955b5084c711b389727adc57f0
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges in API gateway
+- checksum: 02ce546c9c1b6049c50a46e635980ac343246982ea4ad09617fa3bd3e1b2b476
