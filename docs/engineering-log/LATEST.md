@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27524
-- when: 2025-06-16T03:13:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27525
+- when: 2025-06-16T07:04:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI-generated executive report endpoint after incident review
-- checksum: adc8281d56bc75e862bc3eca6346eef14017b68b8e09b43dd2a1530742a7de50
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 42eedf611be440094dc6c4f99198e7a3035f146e7d5ef5ff6b863313ee387dba
