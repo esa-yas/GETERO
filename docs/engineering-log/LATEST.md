@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27525
-- when: 2025-06-16T07:04:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27526
+- when: 2025-06-16T07:38:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: 42eedf611be440094dc6c4f99198e7a3035f146e7d5ef5ff6b863313ee387dba
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: a75f474ace17b13e2fcd65c22de1d75b0866f728a922bd555b30d498a6fce34b
