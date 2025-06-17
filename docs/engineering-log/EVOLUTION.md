@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27569 / 37897
+Progress: 27570 / 37897
 
-- `2025-06-16T09:28:30Z` — **Theo Martin**: refactor: Split analytics compute from presentation APIs
 - `2025-06-16T09:30:33Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping
 - `2025-06-16T10:09:22Z` — **Kai Nakamura**: Redact PII from AI prompt logging after incident review
 - `2025-06-16T10:10:34Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies in API gateway
@@ -44,3 +43,4 @@ Progress: 27569 / 37897
 - `2025-06-17T14:01:34Z` — **Grace Osei**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2025-06-17T14:37:57Z` — **Jonah Blake**: Optimize vector similarity search filters by org
 - `2025-06-17T15:26:09Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping across packages
+- `2025-06-17T15:35:01Z` — **Riley Brooks**: Add Kubernetes deployment manifests after incident review

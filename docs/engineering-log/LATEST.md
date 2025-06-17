@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27569
-- when: 2025-06-17T15:26:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27570
+- when: 2025-06-17T15:35:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Simplify vector metadata schema mapping across packages
-- checksum: 5bc96700892694005a0fd9baa33a4846fa658d140273c2cc6d256442761d69f4
+- kind: feat
+- message: Add Kubernetes deployment manifests after incident review
+- checksum: f55d02589b8342ddb405c3c23f7a5b26166af9d58f45031d8083794fb1efcdaf
