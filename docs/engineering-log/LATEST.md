@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27582
-- when: 2025-06-17T19:21:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27583
+- when: 2025-06-17T19:27:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests (#1582)
-- checksum: 33b25ebd54a2d85b92cddc984e10b84811a24d848dce8f2163ca82be877785a1
+- kind: chore
+- message: Bump Next.js to patched security release
+- checksum: ffd12c5a0712ffa1f1ec8018f9db641298b893c0d40b7142e3968fe24f409bf4
