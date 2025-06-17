@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27564 / 37897
+Progress: 27565 / 37897
 
-- `2025-06-16T07:04:55Z` — **Priya Nair**: Add allowlist for outbound AI tool calls
 - `2025-06-16T07:38:36Z` — **Riley Brooks**: perf: Optimize vector similarity search filters by org
 - `2025-06-16T07:47:59Z` — **Jonah Blake**: Add AI health and rag unit tests
 - `2025-06-16T08:09:25Z` — **Jonah Blake**: fix: Fix analytics timezone bucket edges in API gateway
@@ -44,3 +43,4 @@ Progress: 27564 / 37897
 - `2025-06-17T11:14:56Z` — **Grace Osei**: feat: Add custom saved report builder (#1562)
 - `2025-06-17T12:52:44Z` — **Theo Martin**: security: Enforce SSO session policy scaffolding after incident review
 - `2025-06-17T13:11:57Z` — **Grace Osei**: test: Expand e2e coverage for AI assistant UI
+- `2025-06-17T13:43:03Z` — **Marcus Webb**: Add allowlist for outbound AI tool calls with better error codes
