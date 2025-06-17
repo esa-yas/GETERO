@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27584
-- when: 2025-06-17T20:28:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27585
+- when: 2025-06-17T21:08:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: daea7afe36511f10d6b311c9239c8684cdba5988defd53690a2019999d58a38b
+- kind: chore
+- message: chore: Align compose healthchecks across services
+- checksum: 6ca107d81d6bf3cda056f85e9bdf4fe60fad0dca08181c0c984d4ecaedb37431
