@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27560
-- when: 2025-06-17T10:15:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27561
+- when: 2025-06-17T11:12:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: 04acd2661672d5797b500b91658cee22f2eb0a8924faa3f513b7950e5893df0e
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org
+- checksum: 6cf79192faa13c86c3209ea89efdb8f4129eedd4caf081e93d5d9b71beb35706
