@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27568
-- when: 2025-06-17T14:37:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27569
+- when: 2025-06-17T15:26:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Optimize vector similarity search filters by org
-- checksum: 33aa4c8dcabc4560d5a8cf9d81dbfe37c2cd969cdb472119667507c1961f78b6
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping across packages
+- checksum: 5bc96700892694005a0fd9baa33a4846fa658d140273c2cc6d256442761d69f4
