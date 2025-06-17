@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27567
-- when: 2025-06-17T14:01:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27568
+- when: 2025-06-17T14:37:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: perf
-- message: perf: Optimize vector similarity search filters by org for multi-tenant path
-- checksum: fb3d251314f6e1d6af15ce520e43c290a11cdf51a907950dc8f5a0443b7a9bc2
+- message: Optimize vector similarity search filters by org
+- checksum: 33aa4c8dcabc4560d5a8cf9d81dbfe37c2cd969cdb472119667507c1961f78b6
