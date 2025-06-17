@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27572 / 37897
+Progress: 27573 / 37897
 
-- `2025-06-16T10:10:34Z` — **Theo Martin**: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2025-06-16T10:15:58Z` — **Priya Nair**: chore: Pin Python dependency hashes in lockfile notes in API gateway
 - `2025-06-16T11:50:59Z` — **Priya Nair**: fix: Fix RAG retriever empty corpus fallback behind feature flag
 - `2025-06-16T12:06:25Z` — **Jonah Blake**: Add analytics aggregation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 27572 / 37897
 - `2025-06-17T15:35:01Z` — **Riley Brooks**: Add Kubernetes deployment manifests after incident review
 - `2025-06-17T15:35:16Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim in API gateway
 - `2025-06-17T15:37:30Z` — **Kai Nakamura**: chore: Align compose healthchecks across services for multi-tenant path
+- `2025-06-17T15:42:57Z` — **Marcus Webb**: chore: Align compose healthchecks across services
