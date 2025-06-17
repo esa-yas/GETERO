@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27577
-- when: 2025-06-17T17:23:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27578
+- when: 2025-06-17T17:33:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints
-- checksum: 4969fd19b1d9a3ca32274430610b536aca15186bc2a27a42a0f3124a56d61444
+- message: Fix AI JWT forwarding tenant claim
+- checksum: 6256c8a23e649c28640d37701e4ee030f36836b38cf7e96170b30231d100a865
