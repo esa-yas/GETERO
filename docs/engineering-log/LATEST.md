@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27580
-- when: 2025-06-17T18:25:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27581
+- when: 2025-06-17T18:43:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations with better error codes
-- checksum: c853e29d39c069c13cc6df71dd832ea7057d4d9b033d30bddde713be6652cfd0
+- kind: test
+- message: Add workflow runner failure-path tests (#1581)
+- checksum: caeb485d37369a7ed0d8fabe0f669addbcc182e59693bfada4abbd5d2865acee
