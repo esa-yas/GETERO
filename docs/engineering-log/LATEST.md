@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27583
-- when: 2025-06-17T19:27:53Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27584
+- when: 2025-06-17T20:28:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: ffd12c5a0712ffa1f1ec8018f9db641298b893c0d40b7142e3968fe24f409bf4
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: daea7afe36511f10d6b311c9239c8684cdba5988defd53690a2019999d58a38b
