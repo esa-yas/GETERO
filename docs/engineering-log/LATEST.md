@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27562
-- when: 2025-06-17T11:14:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27563
+- when: 2025-06-17T12:52:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add custom saved report builder (#1562)
-- checksum: 2679f3aea69e64a852d7cc6f179aaf695f088f081c3352d06165ad72c363b6df
+- kind: security
+- message: security: Enforce SSO session policy scaffolding after incident review
+- checksum: 5aa2d21f48784624e15c937d18c82b4b1debda3621ad465d37fa52645c49361f
