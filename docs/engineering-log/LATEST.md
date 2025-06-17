@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27554
-- when: 2025-06-17T00:49:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27555
+- when: 2025-06-17T01:01:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons after incident review
-- checksum: 23e145be14ab27f931750332b01b2593bd52a1e5694c4b161bdcf59bc8ef582c
+- kind: chore
+- message: Align compose healthchecks across services after incident review
+- checksum: 99c200015e418cda5f4768e4a6f3ab9f1beb2a03338c6ada3290d661db48211f
