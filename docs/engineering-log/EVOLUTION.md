@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27553 / 37897
+Progress: 27554 / 37897
 
-- `2025-06-15T08:44:53Z` — **Marcus Webb**: Modularize LangChain tool registrations
 - `2025-06-15T11:30:18Z` — **Noah Okonkwo**: perf: Cache embedding results for duplicate chunks after incident review
 - `2025-06-15T13:08:00Z` — **Jonah Blake**: Fix k8s probe path mismatch for AI service for multi-tenant path
 - `2025-06-15T14:01:33Z` — **Diego Alvarez**: feat: Add Prometheus metrics exposition in API gateway
@@ -44,3 +43,4 @@ Progress: 27553 / 37897
 - `2025-06-16T19:27:48Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim
 - `2025-06-16T21:04:12Z` — **Priya Nair**: feat: Add AI tutoring agent for LMS lessons with better error codes
 - `2025-06-16T21:29:17Z` — **Jonah Blake**: Add vector store abstraction for knowledge docs behind feature flag
+- `2025-06-17T00:49:57Z` — **Sofia Park**: Add AI tutoring agent for LMS lessons after incident review
