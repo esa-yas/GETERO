@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27599
-- when: 2025-06-18T10:39:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27600
+- when: 2025-06-18T10:53:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests
-- checksum: 8cbc52a81ba792d133d80046ad425616a8dd4862b35d2d0fdcf91e5a416e1eaa
+- kind: fix
+- message: fix: Fix embedding batch size overflow
+- checksum: 37266f2010e07243fa37d3cbee0ec801c24d5edfc7e28c35fa0cf41b14eca2c8
