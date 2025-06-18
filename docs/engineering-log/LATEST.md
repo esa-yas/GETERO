@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27594
-- when: 2025-06-18T08:18:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27595
+- when: 2025-06-18T08:46:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: d72493a25f1ddf221e2008750e3d034e02e0c25783daa19639a73a87ab6836a0
+- kind: chore
+- message: chore: Bump Next.js to patched security release with better error codes
+- checksum: 3dc1f57437c51134b77a969492230bc3a44afbb93f2c45b583c258f182e1d897
