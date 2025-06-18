@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27608 / 37897
+Progress: 27609 / 37897
 
-- `2025-06-17T15:26:09Z` — **Marcus Webb**: refactor: Simplify vector metadata schema mapping across packages
 - `2025-06-17T15:35:01Z` — **Riley Brooks**: Add Kubernetes deployment manifests after incident review
 - `2025-06-17T15:35:16Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim in API gateway
 - `2025-06-17T15:37:30Z` — **Kai Nakamura**: chore: Align compose healthchecks across services for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27608 / 37897
 - `2025-06-18T14:32:46Z` — **Jonah Blake**: Tune Postgres work_mem for report queries across packages
 - `2025-06-18T15:18:01Z` — **Ava Chen**: Simplify vector metadata schema mapping
 - `2025-06-18T16:51:21Z` — **Elena Rossi**: Add custom saved report builder
+- `2025-06-18T17:26:38Z` — **Leo Petrov**: Add read-replica routing guidance in docs

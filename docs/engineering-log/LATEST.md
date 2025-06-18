@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27608
-- when: 2025-06-18T16:51:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27609
+- when: 2025-06-18T17:26:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: Add custom saved report builder
-- checksum: 8f7b4f1f85263bf5374b1af4f13ff213a3110f133bc54b75c0b032be9665abb5
+- message: Add read-replica routing guidance in docs
+- checksum: 29a4d1e0d254d7e500af047ddbe660df763a7f001f641240007d348ee7635f31
