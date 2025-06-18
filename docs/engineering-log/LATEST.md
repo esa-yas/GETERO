@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27605
-- when: 2025-06-18T13:56:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27606
+- when: 2025-06-18T14:32:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add workflow runner failure-path tests
-- checksum: 38a068a92e058270adc454a76d21dc5b0889b97a00628dfed7183e50d86af0a0
+- kind: perf
+- message: Tune Postgres work_mem for report queries across packages
+- checksum: 7f171b59a67e47790c1c1778f0e17f466cce2d894a3f3127329f746f8cf94dae
