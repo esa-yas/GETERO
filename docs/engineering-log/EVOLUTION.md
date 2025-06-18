@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27604 / 37897
+Progress: 27605 / 37897
 
-- `2025-06-17T13:43:03Z` — **Marcus Webb**: Add allowlist for outbound AI tool calls with better error codes
 - `2025-06-17T13:52:02Z` — **Marcus Webb**: Document Kubernetes capacity planning for multi-tenant path
 - `2025-06-17T14:01:34Z` — **Grace Osei**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2025-06-17T14:37:57Z` — **Jonah Blake**: Optimize vector similarity search filters by org
@@ -44,3 +43,4 @@ Progress: 27604 / 37897
 - `2025-06-18T11:27:06Z` — **Marcus Webb**: Add AI health and rag unit tests
 - `2025-06-18T12:09:57Z` — **Elena Rossi**: perf: Tune Postgres work_mem for report queries
 - `2025-06-18T13:09:55Z` — **Elena Rossi**: chore: Bump Next.js to patched security release
+- `2025-06-18T13:56:35Z` — **Theo Martin**: test: Add workflow runner failure-path tests
