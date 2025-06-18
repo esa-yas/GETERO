@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27602
-- when: 2025-06-18T11:27:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27603
+- when: 2025-06-18T12:09:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests
-- checksum: 8f816406eae55a21630d4da86b341b57e4b6fd3d75805d54b7b702ea0d8cb657
+- kind: perf
+- message: perf: Tune Postgres work_mem for report queries
+- checksum: c9a9eae3e8beb2aefee03c0d22c6e4b89a7d8098f57c00ebd5e6ca8f20d9180d
