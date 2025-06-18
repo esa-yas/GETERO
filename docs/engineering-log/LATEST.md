@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27611
-- when: 2025-06-18T18:01:13Z
+- commit_index: 27612
+- when: 2025-06-18T18:37:35Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add RAG document ingest pipeline after incident review
-- checksum: 506e5a3fc10ed564bedcc8d4ca751b074722caab89462011257d7f231aa83440
+- kind: chore
+- message: chore: Bump Next.js to patched security release in API gateway
+- checksum: 7ed70d42d0fb737d169564ca86eec4883ca7af1f6eb3869927014e85d5bb6037
