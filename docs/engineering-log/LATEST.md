@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27586
-- when: 2025-06-17T21:08:51Z
+- commit_index: 27587
+- when: 2025-06-18T01:01:04Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add AI tutoring agent for LMS lessons (#1586)
-- checksum: 31b2e8b9c8972bd86d80b8b05281c7a96487b3bf7adb40be8668920de2cfe418
+- kind: docs
+- message: docs: Add runbook for RAG reindex operations
+- checksum: 706216907ceeb14b853be3cca8389b63ef247caef4e41630b54116e4af5d1b2b

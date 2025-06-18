@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27586 / 37897
+Progress: 27587 / 37897
 
-- `2025-06-16T17:12:56Z` — **Ava Chen**: Refactor authentication service architecture across packages
 - `2025-06-16T17:28:19Z` — **Ava Chen**: chore: Upgrade LangChain and FastAPI dependencies in API gateway
 - `2025-06-16T18:05:07Z` — **Elena Rossi**: perf: Parallelize analytics snapshot workers in API gateway
 - `2025-06-16T19:16:11Z` — **Elena Rossi**: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 27586 / 37897
 - `2025-06-17T20:28:18Z` — **Elena Rossi**: Fix k8s probe path mismatch for AI service
 - `2025-06-17T21:08:47Z` — **Riley Brooks**: chore: Align compose healthchecks across services
 - `2025-06-17T21:08:51Z` — **Amira Hassan**: Add AI tutoring agent for LMS lessons (#1586)
+- `2025-06-18T01:01:04Z` — **Amira Hassan**: docs: Add runbook for RAG reindex operations
