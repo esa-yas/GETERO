@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27595 / 37897
+Progress: 27596 / 37897
 
-- `2025-06-17T01:36:50Z` — **Amira Hassan**: Modularize LangChain tool registrations in API gateway
 - `2025-06-17T07:05:04Z` — **Noah Okonkwo**: feat: Add vector store abstraction for knowledge docs
 - `2025-06-17T07:45:42Z` — **Noah Okonkwo**: Redact PII from AI prompt logging across packages
 - `2025-06-17T08:46:09Z` — **Amira Hassan**: Document AI microservice threat model
@@ -44,3 +43,4 @@ Progress: 27595 / 37897
 - `2025-06-18T08:02:26Z` — **Grace Osei**: perf: Reduce AI cold-start with model warm pool notes
 - `2025-06-18T08:18:06Z` — **Priya Nair**: Fix k8s probe path mismatch for AI service
 - `2025-06-18T08:46:50Z` — **Theo Martin**: chore: Bump Next.js to patched security release with better error codes
+- `2025-06-18T09:05:18Z` — **Kai Nakamura**: Update CI to build AI docker image with better error codes

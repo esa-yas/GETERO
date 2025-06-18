@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27595
-- when: 2025-06-18T08:46:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27596
+- when: 2025-06-18T09:05:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: chore
-- message: chore: Bump Next.js to patched security release with better error codes
-- checksum: 3dc1f57437c51134b77a969492230bc3a44afbb93f2c45b583c258f182e1d897
+- message: Update CI to build AI docker image with better error codes
+- checksum: f11721ff8a423cb217bae5158ef5393c52332d75e93ec3212eee0d1b53b5b7eb
