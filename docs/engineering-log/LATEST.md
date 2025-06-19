@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27615
-- when: 2025-06-19T03:23:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27616
+- when: 2025-06-19T07:12:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: Reduce AI cold-start with model warm pool notes
-- checksum: 129c9a930d05723da64aed92b26fe0a342dd3e231bb650b8f2bd35348e8c6c52
+- kind: feat
+- message: feat: Add AI tutoring agent for LMS lessons with better error codes
+- checksum: 504f8ff6f56dfafc362ed526f446ef5da081df40f52d6cdea9f8f68f910cedce

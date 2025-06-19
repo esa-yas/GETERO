@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27615 / 37897
+Progress: 27616 / 37897
 
-- `2025-06-17T17:08:42Z` — **Hannah Lind**: test: Add workflow runner failure-path tests with better error codes
 - `2025-06-17T17:23:56Z` — **Noah Okonkwo**: fix: Fix Redis cache stampede on KPI endpoints
 - `2025-06-17T17:33:08Z` — **Grace Osei**: Fix AI JWT forwarding tenant claim
 - `2025-06-17T17:33:40Z` — **Grace Osei**: feat: Add Prometheus metrics exposition in API gateway
@@ -44,3 +43,4 @@ Progress: 27615 / 37897
 - `2025-06-18T19:26:52Z` — **Grace Osei**: chore: Update CI to build AI docker image across packages
 - `2025-06-18T19:52:43Z` — **Sofia Park**: fix: Fix embedding batch size overflow across packages
 - `2025-06-19T03:23:08Z` — **Elena Rossi**: Reduce AI cold-start with model warm pool notes
+- `2025-06-19T07:12:34Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons with better error codes
