@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27630 / 37897
+Progress: 27631 / 37897
 
-- `2025-06-18T07:21:50Z` — **Priya Nair**: refactor: Split analytics compute from presentation APIs
 - `2025-06-18T07:22:36Z` — **Sofia Park**: chore: Align compose healthchecks across services
 - `2025-06-18T08:02:26Z` — **Grace Osei**: perf: Reduce AI cold-start with model warm pool notes
 - `2025-06-18T08:18:06Z` — **Priya Nair**: Fix k8s probe path mismatch for AI service
@@ -44,3 +43,4 @@ Progress: 27630 / 37897
 - `2025-06-19T19:27:17Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations
 - `2025-06-19T19:49:18Z` — **Grace Osei**: feat: Add read-replica routing guidance in docs behind feature flag
 - `2025-06-19T20:17:48Z` — **Diego Alvarez**: Publish analytics metric catalog
+- `2025-06-19T20:49:01Z` — **Kai Nakamura**: Add Prometheus metrics exposition
