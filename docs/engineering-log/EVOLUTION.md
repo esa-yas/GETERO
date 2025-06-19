@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27627 / 37897
+Progress: 27628 / 37897
 
-- `2025-06-18T02:44:38Z` — **Kai Nakamura**: Fix Grafana dashboard JSON invalid panel with better error codes
 - `2025-06-18T02:49:54Z` — **Riley Brooks**: feat: Add vector store abstraction for knowledge docs across packages
 - `2025-06-18T06:51:22Z` — **Priya Nair**: Add analytics dashboards and widgets schema
 - `2025-06-18T07:21:50Z` — **Priya Nair**: refactor: Split analytics compute from presentation APIs
@@ -44,3 +43,4 @@ Progress: 27627 / 37897
 - `2025-06-19T14:50:43Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel
 - `2025-06-19T15:57:47Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries
 - `2025-06-19T17:22:39Z` — **Diego Alvarez**: feat: Add custom saved report builder after incident review
+- `2025-06-19T19:27:17Z` — **Riley Brooks**: docs: Add runbook for RAG reindex operations
