@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27625 / 37897
+Progress: 27626 / 37897
 
-- `2025-06-17T21:08:51Z` — **Amira Hassan**: Add AI tutoring agent for LMS lessons (#1586)
 - `2025-06-18T01:01:04Z` — **Amira Hassan**: docs: Add runbook for RAG reindex operations
 - `2025-06-18T02:44:38Z` — **Kai Nakamura**: Fix Grafana dashboard JSON invalid panel with better error codes
 - `2025-06-18T02:49:54Z` — **Riley Brooks**: feat: Add vector store abstraction for knowledge docs across packages
@@ -44,3 +43,4 @@ Progress: 27625 / 37897
 - `2025-06-19T12:00:20Z` — **Sofia Park**: docs: Document Kubernetes capacity planning
 - `2025-06-19T13:05:44Z` — **Priya Nair**: chore: Upgrade LangChain and FastAPI dependencies after incident review
 - `2025-06-19T14:50:43Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel
+- `2025-06-19T15:57:47Z` — **Kai Nakamura**: Tune Postgres work_mem for report queries

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27625
-- when: 2025-06-19T14:50:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27626
+- when: 2025-06-19T15:57:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel
-- checksum: 21f00ffee0c6d1b6e4442407b6f7eb395ad97bec7f73e2dc0d40bf2ac4590da4
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: fbbf410ffcc232bc5301eef57e63cff542d4b417cf984a8ea0591d30a7c4871b
