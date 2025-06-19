@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27628
-- when: 2025-06-19T19:27:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27629
+- when: 2025-06-19T19:49:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: 8795d03a0a154abbdab121cc21cb3035b8de16c84b885ae15db423efcd316a86
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 5e211a8be7422c0e3935676eb8a8b3c4106aadcd52c5641c94d1b0977ac4f7da
