@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27632
-- when: 2025-06-19T20:59:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27633
+- when: 2025-06-19T22:25:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding
-- checksum: 99b30c88f49d8db6c44f1a4b76ac5f24b7af6566ae6be18d86fb5666f22de439
+- kind: feat
+- message: feat: Add vector store abstraction for knowledge docs for multi-tenant path
+- checksum: 9c312ca4d653db75ac74181e518ba37dc4678173261b55e9d8eefca6566be773
