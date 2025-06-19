@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27617 / 37897
+Progress: 27618 / 37897
 
-- `2025-06-17T17:33:08Z` — **Grace Osei**: Fix AI JWT forwarding tenant claim
 - `2025-06-17T17:33:40Z` — **Grace Osei**: feat: Add Prometheus metrics exposition in API gateway
 - `2025-06-17T18:25:06Z` — **Diego Alvarez**: Modularize LangChain tool registrations with better error codes
 - `2025-06-17T18:43:05Z` — **Kai Nakamura**: Add workflow runner failure-path tests (#1581)
@@ -44,3 +43,4 @@ Progress: 27617 / 37897
 - `2025-06-19T03:23:08Z` — **Elena Rossi**: Reduce AI cold-start with model warm pool notes
 - `2025-06-19T07:12:34Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons with better error codes
 - `2025-06-19T07:18:59Z` — **Priya Nair**: test: Expand e2e coverage for AI assistant UI
+- `2025-06-19T09:13:20Z` — **Priya Nair**: refactor: Modularize LangChain tool registrations for multi-tenant path
