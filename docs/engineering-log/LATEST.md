@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27619
-- when: 2025-06-19T09:28:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27620
+- when: 2025-06-19T09:32:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests (#1619)
-- checksum: ce00a723f7015d53c20396d822a2bc701f33cd2ad683e933c739ee14e8a98aed
+- kind: fix
+- message: fix: Fix embedding batch size overflow in API gateway
+- checksum: 18fac3bf59a4ae8a7a71effd0544dd7fc5413908e9a50d5620aefe711cb61785
