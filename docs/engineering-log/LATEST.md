@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27623
-- when: 2025-06-19T12:00:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27624
+- when: 2025-06-19T13:05:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document Kubernetes capacity planning
-- checksum: fa4ae9d7879a6ffe28205dd87d40560db60d36cb8b8017291c789a22e1c91558
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies after incident review
+- checksum: 85f8fe20d26ad9a2b621e043923849ae1633c7550ad01a6bdd9fa4138ef3d801
