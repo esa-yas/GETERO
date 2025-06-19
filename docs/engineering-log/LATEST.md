@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27634
-- when: 2025-06-19T22:45:44Z
+- commit_index: 27635
+- when: 2025-06-19T23:10:16Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel after incident review
-- checksum: b53a80fd0897190bc10e9e0725645e34c13e6aa339a53a7e8bc6b882270edfc5
+- kind: feat
+- message: Add Prometheus metrics exposition
+- checksum: d54d3e9784069c735c7acd29d66c20170df3a7554b569910ff8774176a54596a
