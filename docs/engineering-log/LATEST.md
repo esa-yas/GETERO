@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27614
-- when: 2025-06-18T19:52:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27615
+- when: 2025-06-19T03:23:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow across packages
-- checksum: 8c62171756438d6106cd90f0d6c0a8df5a4ea0a561e64fd8134112a465df3334
+- kind: perf
+- message: Reduce AI cold-start with model warm pool notes
+- checksum: 129c9a930d05723da64aed92b26fe0a342dd3e231bb650b8f2bd35348e8c6c52
