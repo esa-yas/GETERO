@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27638
-- when: 2025-06-20T04:47:35Z
+- commit_index: 27639
+- when: 2025-06-20T07:27:42Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Redact PII from AI prompt logging
-- checksum: 434b6e5d7403c93a1d29e646de82aa1cc3906b3bd748bc032157f7da9e528fc0
+- kind: test
+- message: Expand e2e coverage for AI assistant UI with better error codes
+- checksum: a8f5a6d72175560938364a7cd4ad188b8fdcf30e5e437f4727517a851bb4c511
