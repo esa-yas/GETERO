@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27657 / 37897
+Progress: 27658 / 37897
 
-- `2025-06-19T09:13:20Z` — **Priya Nair**: refactor: Modularize LangChain tool registrations for multi-tenant path
 - `2025-06-19T09:28:42Z` — **Priya Nair**: Add AI health and rag unit tests (#1619)
 - `2025-06-19T09:32:09Z` — **Amira Hassan**: fix: Fix embedding batch size overflow in API gateway
 - `2025-06-19T10:16:12Z` — **Elena Rossi**: docs: Document Kubernetes capacity planning after incident review
@@ -44,3 +43,4 @@ Progress: 27657 / 37897
 - `2025-06-20T15:55:44Z` — **Priya Nair**: security: Isolate vector namespaces per organization after incident review
 - `2025-06-20T17:04:33Z` — **Grace Osei**: Enforce SSO session policy scaffolding
 - `2025-06-20T17:37:36Z` — **Grace Osei**: fix: Fix RAG retriever empty corpus fallback
+- `2025-06-20T18:45:09Z` — **Marcus Webb**: security: Add allowlist for outbound AI tool calls
