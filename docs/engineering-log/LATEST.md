@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27637
-- when: 2025-06-20T01:40:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27638
+- when: 2025-06-20T04:47:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix AI JWT forwarding tenant claim with better error codes
-- checksum: 4615a3c9c5ff77e6e3e4e3f988c812ef4c724867085798a704123b1b3dc1cf74
+- kind: security
+- message: security: Redact PII from AI prompt logging
+- checksum: 434b6e5d7403c93a1d29e646de82aa1cc3906b3bd748bc032157f7da9e528fc0
