@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27635
-- when: 2025-06-19T23:10:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27636
+- when: 2025-06-20T00:56:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition
-- checksum: d54d3e9784069c735c7acd29d66c20170df3a7554b569910ff8774176a54596a
+- kind: chore
+- message: chore: Align compose healthchecks across services behind feature flag
+- checksum: 91241ee56bccc5ae27162e1a4a3f3b4574e86d98e0fa2c03bd7076fa08d4fc2d
