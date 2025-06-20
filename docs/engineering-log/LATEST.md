@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27640
-- when: 2025-06-20T07:36:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27641
+- when: 2025-06-20T07:52:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix embedding batch size overflow
-- checksum: 64119815878a3f77402ecf15990f3dfc8b5d7aaf301da29786609e8246ba95bf
+- kind: feat
+- message: feat: Add RAG document ingest pipeline in API gateway
+- checksum: ef9d9b982cf0fe5058b65555c415d104ace6c529c87a9e51e40a436b18af53ad
