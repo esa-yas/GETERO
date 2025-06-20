@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27636
-- when: 2025-06-20T00:56:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27637
+- when: 2025-06-20T01:40:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: chore
-- message: chore: Align compose healthchecks across services behind feature flag
-- checksum: 91241ee56bccc5ae27162e1a4a3f3b4574e86d98e0fa2c03bd7076fa08d4fc2d
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim with better error codes
+- checksum: 4615a3c9c5ff77e6e3e4e3f988c812ef4c724867085798a704123b1b3dc1cf74
