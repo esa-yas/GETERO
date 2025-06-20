@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27641
-- when: 2025-06-20T07:52:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27642
+- when: 2025-06-20T09:32:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline in API gateway
-- checksum: ef9d9b982cf0fe5058b65555c415d104ace6c529c87a9e51e40a436b18af53ad
+- message: feat: Add LangGraph assistant state machine across packages
+- checksum: fee8a10c7dbe468787cb2f13be4e7f372934ed3f7e59fe4a0315f1ed9c3a66c5
