@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27654
-- when: 2025-06-20T15:33:53Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27655
+- when: 2025-06-20T15:55:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: chore
-- message: Pin Python dependency hashes in lockfile notes behind feature flag
-- checksum: f74e0b72c1c45cd24deccda43778d9d7cf1a4f7de7f5d7c477b8e50b2484168b
+- kind: security
+- message: security: Isolate vector namespaces per organization after incident review
+- checksum: 710b3926d3bf923924e9bc4a3b0adbe4d66a8ab720e37f73451fa2d0b55b3a24
