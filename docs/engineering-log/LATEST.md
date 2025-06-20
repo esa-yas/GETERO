@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27659
-- when: 2025-06-20T19:36:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27660
+- when: 2025-06-20T19:55:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback behind feature flag
-- checksum: 6ce6bd4286db61aa1ae429034039ea3a3298b62a763a55b234db1c8d00e10ea4
+- kind: refactor
+- message: Refactor authentication service architecture across packages
+- checksum: c4dc12495a4cf56ac0382497582432f2c10ac2f38df46ab45f3e4d3597b84e0b
