@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27669 / 37897
+Progress: 27670 / 37897
 
-- `2025-06-19T20:17:48Z` — **Diego Alvarez**: Publish analytics metric catalog
 - `2025-06-19T20:49:01Z` — **Kai Nakamura**: Add Prometheus metrics exposition
 - `2025-06-19T20:59:37Z` — **Diego Alvarez**: Enforce SSO session policy scaffolding
 - `2025-06-19T22:25:15Z` — **Leo Petrov**: feat: Add vector store abstraction for knowledge docs for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27669 / 37897
 - `2025-06-21T18:05:49Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI (#1667)
 - `2025-06-21T18:32:43Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries
 - `2025-06-21T18:57:43Z` — **Diego Alvarez**: Bump Next.js to patched security release across packages
+- `2025-06-21T19:23:48Z` — **Diego Alvarez**: feat: Add project analytics burndown endpoints with better error codes
