@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27664
-- when: 2025-06-21T12:57:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27665
+- when: 2025-06-21T14:10:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs after incident review
-- checksum: d8c6c1b8f4bf1a968808ba5a39668b0b5c508f87b3273b118d143786f56f5a8e
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel
+- checksum: ee912ee737f88e22fa5e45efc62929c74ef674fa6ab356cabf06de095d96ea05
