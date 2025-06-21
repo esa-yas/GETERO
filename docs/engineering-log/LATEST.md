@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27668
-- when: 2025-06-21T18:32:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27669
+- when: 2025-06-21T18:57:43Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: ecc04d14f2e247a50814785afb812ea609c5d18027e64cc99986b1cb8027e9ae
+- kind: chore
+- message: Bump Next.js to patched security release across packages
+- checksum: 2af5b3457a965f49c4c40d194c6a185a80481309d7a8173c022e4115031bc39c
