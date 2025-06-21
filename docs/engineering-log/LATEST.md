@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27667
-- when: 2025-06-21T18:05:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27668
+- when: 2025-06-21T18:32:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: test: Expand e2e coverage for AI assistant UI (#1667)
-- checksum: 5dcc6734676dcaec2c36e270871f48024ad64bc54a14e3163a2d00d2316bfb5f
+- kind: perf
+- message: Tune Postgres work_mem for report queries
+- checksum: ecc04d14f2e247a50814785afb812ea609c5d18027e64cc99986b1cb8027e9ae
