@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27661
-- when: 2025-06-20T21:05:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27662
+- when: 2025-06-21T11:07:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add Prometheus metrics exposition for multi-tenant path
-- checksum: 93756121a68bbc1efa8e7536ce7a3451dfe1eb777493021b18d9d78b5b993beb
+- message: Add Kubernetes deployment manifests (#1662)
+- checksum: f6b6aab0e56d009481cba3028c74d8f15752e28e4c76e959a37b3d7ce4971afd
