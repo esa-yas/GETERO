@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27663
-- when: 2025-06-21T12:53:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27664
+- when: 2025-06-21T12:57:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
-- checksum: 93479ad9ee02aff2bee15162fb22730a6f7d4d1950c7b0a181c7b8f15ef0f4b9
+- kind: feat
+- message: feat: Add revenue analytics aggregation jobs after incident review
+- checksum: d8c6c1b8f4bf1a968808ba5a39668b0b5c508f87b3273b118d143786f56f5a8e
