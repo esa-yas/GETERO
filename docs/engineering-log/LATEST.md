@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27680
-- when: 2025-06-22T17:35:36Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27681
+- when: 2025-06-22T18:14:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks behind feature flag
-- checksum: 5b4c1f55aacc139924fb3a89a5ea406ec90b87b145056bc9d7e1736f6d6b674c
+- kind: fix
+- message: Fix RAG retriever empty corpus fallback after incident review
+- checksum: 5e5b7bfff1778dc700341f265a668efe7729bdf75958bc834852117972fe5e88
