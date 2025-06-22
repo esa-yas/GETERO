@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27671
-- when: 2025-06-22T00:52:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27672
+- when: 2025-06-22T07:05:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add AI-generated executive report endpoint
-- checksum: e365c87ec145f7c9506645750e3ac6333ce7fd1ed634ecc0cf03753a8fb204db
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints (#1672)
+- checksum: 701a8c561b13ec575f37bcddc1a29b660104af7f11df5fbbc279cecb940f48eb
