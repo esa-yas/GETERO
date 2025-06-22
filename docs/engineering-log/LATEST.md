@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27672
-- when: 2025-06-22T07:05:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27673
+- when: 2025-06-22T08:38:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Redis cache stampede on KPI endpoints (#1672)
-- checksum: 701a8c561b13ec575f37bcddc1a29b660104af7f11df5fbbc279cecb940f48eb
+- kind: refactor
+- message: Modularize LangChain tool registrations
+- checksum: c36e981a8caf64e9578c2e96e37ba8b68e43106cd49c80321ec86b9235be6fc8
