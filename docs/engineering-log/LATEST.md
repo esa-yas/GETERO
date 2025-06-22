@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27673
-- when: 2025-06-22T08:38:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27674
+- when: 2025-06-22T10:07:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations
-- checksum: c36e981a8caf64e9578c2e96e37ba8b68e43106cd49c80321ec86b9235be6fc8
+- kind: fix
+- message: fix: Fix workflow run stuck in running state
+- checksum: 426b15de0d9d9d5e67bc259f586f69def5b2ed05a5e81ada6e068449cb588f2b
