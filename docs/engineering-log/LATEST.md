@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27674
-- when: 2025-06-22T10:07:55Z
+- commit_index: 27675
+- when: 2025-06-22T10:29:00Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: fix
-- message: fix: Fix workflow run stuck in running state
-- checksum: 426b15de0d9d9d5e67bc259f586f69def5b2ed05a5e81ada6e068449cb588f2b
+- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: 2155e6ff2ddcb6c8f319ce537b9b0eea2a56b3153ab978010fe144da12c9e412
