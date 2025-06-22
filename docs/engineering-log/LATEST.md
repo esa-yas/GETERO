@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27676
-- when: 2025-06-22T11:26:49Z
+- commit_index: 27677
+- when: 2025-06-22T14:37:58Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
-- checksum: 1870f076aebd30b4bcbf953d1d3b4863afe4c8cffed7c9206766d0561553385b
+- kind: chore
+- message: chore: Update CI to build AI docker image
+- checksum: 74870f98bcd94c473fc1beb3deaedd8040548218a179ebb764ba3701d10db569
