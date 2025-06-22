@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27679
-- when: 2025-06-22T16:33:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27680
+- when: 2025-06-22T17:35:36Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 9fd50f0dfc3e7cb8fdd54dffdbfb4a8debe2f45eb4ca99f8a50e1777f2589021
+- kind: feat
+- message: feat: Add distributed tracing hooks behind feature flag
+- checksum: 5b4c1f55aacc139924fb3a89a5ea406ec90b87b145056bc9d7e1736f6d6b674c
