@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27708
-- when: 2025-06-23T18:12:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27709
+- when: 2025-06-23T18:45:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: Add meeting summary generation workflow with better error codes
-- checksum: 05e7b28049d35bfd5f787f722d2b72aa2c589687ba9c87c4ff57a72fa35cd313
+- kind: docs
+- message: Add runbook for RAG reindex operations
+- checksum: 29d317477d7f793061fb20ede0a9902e50015373a222f4aa8f1e47d6ab09a37b
