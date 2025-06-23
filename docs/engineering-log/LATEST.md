@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27693
-- when: 2025-06-23T10:27:54Z
+- commit_index: 27694
+- when: 2025-06-23T10:43:58Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Publish analytics metric catalog in API gateway
-- checksum: 06b49223ec729ea14e7ae7e9a6f03540e4990bd23e1c301fe7ba7d20e95113ed
+- kind: chore
+- message: chore: Align compose healthchecks across services after incident review
+- checksum: 89161eb579a0e3b910625246d7867eeb741d905257d1c0e5b0624f5c9b7361aa
