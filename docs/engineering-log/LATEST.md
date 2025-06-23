@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27698
-- when: 2025-06-23T12:52:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27699
+- when: 2025-06-23T12:54:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints
-- checksum: 5b9911b157ec26b612adf9318a13f1536a0bf087cb2f006e369dbb02ed6157ed
+- kind: fix
+- message: fix: Fix RAG retriever empty corpus fallback across packages
+- checksum: 48aa554b32183ed820f3df4a0ad4d5e786e7ecc320a01286f5be25fedaef585e
