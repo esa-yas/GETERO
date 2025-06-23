@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27697
-- when: 2025-06-23T11:52:30Z
+- commit_index: 27698
+- when: 2025-06-23T12:52:28Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls
-- checksum: c8bbd1d42b712ea2f2db1881769e09f965774251597c727a770c19f05d099f96
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 5b9911b157ec26b612adf9318a13f1536a0bf087cb2f006e369dbb02ed6157ed
