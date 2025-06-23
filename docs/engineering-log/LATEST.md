@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27709
-- when: 2025-06-23T18:45:48Z
+- commit_index: 27710
+- when: 2025-06-23T19:24:26Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: docs
-- message: Add runbook for RAG reindex operations
-- checksum: 29d317477d7f793061fb20ede0a9902e50015373a222f4aa8f1e47d6ab09a37b
+- kind: feat
+- message: Add Kubernetes deployment manifests with better error codes
+- checksum: 20a44d68074e9342c8a9506bd91c0757fb0f8ff6b566eaf4faf9ecd433db5bc8
