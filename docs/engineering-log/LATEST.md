@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27706
-- when: 2025-06-23T16:50:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27707
+- when: 2025-06-23T17:57:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests after incident review
-- checksum: 25743c662aaec41e69fafdb552353f6e2c3318f5a9a5585b3f480ca1e95aab8f
+- kind: fix
+- message: Fix Redis cache stampede on KPI endpoints after incident review
+- checksum: 99a11a3464d328fd575eaf962a848575950a5436d4ae05be43219f569fd44cf8
