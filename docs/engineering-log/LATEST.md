@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27691
-- when: 2025-06-23T10:05:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27692
+- when: 2025-06-23T10:26:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: docs
-- message: Update ADR for vector database choice for multi-tenant path
-- checksum: b9bf3d2b03b3b18f372baca73ba6c837d18d6d5e4a8cb0c1319e0e0e196ba043
+- kind: feat
+- message: feat: Add Kubernetes deployment manifests behind feature flag
+- checksum: 33277f97c2ea3bf9aad465b277c1955fed057253443d3b3a2d6ef01e16f65782

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27691 / 37897
+Progress: 27692 / 37897
 
-- `2025-06-20T15:26:30Z` — **Kai Nakamura**: test: Add workflow runner failure-path tests behind feature flag
 - `2025-06-20T15:33:34Z` — **Ava Chen**: Add Redis cache layer for analytics snapshots for multi-tenant path
 - `2025-06-20T15:33:53Z` — **Ava Chen**: Pin Python dependency hashes in lockfile notes behind feature flag
 - `2025-06-20T15:55:44Z` — **Priya Nair**: security: Isolate vector namespaces per organization after incident review
@@ -44,3 +43,4 @@ Progress: 27691 / 37897
 - `2025-06-23T09:11:18Z` — **Kai Nakamura**: feat: Add Kubernetes deployment manifests for multi-tenant path
 - `2025-06-23T09:57:02Z` — **Theo Martin**: Add runbook for RAG reindex operations for multi-tenant path
 - `2025-06-23T10:05:46Z` — **Marcus Webb**: Update ADR for vector database choice for multi-tenant path
+- `2025-06-23T10:26:01Z` — **Sofia Park**: feat: Add Kubernetes deployment manifests behind feature flag
