@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27682
-- when: 2025-06-22T19:29:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27683
+- when: 2025-06-23T03:36:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix workflow run stuck in running state
-- checksum: cd11946db61bcf2d96ba895375af68e08609f91bad7ae15b3dc4b8910add91e6
+- kind: feat
+- message: Add vector store abstraction for knowledge docs across packages
+- checksum: 2aeed6b47f9914f40d269e9a4cf04776b08a2183ff1255b8db233a5d86820378
