@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27695
-- when: 2025-06-23T11:14:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27696
+- when: 2025-06-23T11:22:36Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: Add custom saved report builder
-- checksum: dc22c2cc454951249c9f5370bef5c7045ac0207c49b5cc079c8f3beb1beb1d6c
+- kind: fix
+- message: Fix Grafana dashboard JSON invalid panel with better error codes
+- checksum: cce75ec2f675647998cfd9b9c87a84d38f1cecdb6db78d63134f9abd0e0cd0c6
