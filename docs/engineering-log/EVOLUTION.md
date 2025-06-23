@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27705 / 37897
+Progress: 27706 / 37897
 
-- `2025-06-21T17:07:16Z` — **Hannah Lind**: docs: Update ADR for vector database choice behind feature flag
 - `2025-06-21T18:05:49Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI (#1667)
 - `2025-06-21T18:32:43Z` — **Noah Okonkwo**: Tune Postgres work_mem for report queries
 - `2025-06-21T18:57:43Z` — **Diego Alvarez**: Bump Next.js to patched security release across packages
@@ -44,3 +43,4 @@ Progress: 27705 / 37897
 - `2025-06-23T14:30:13Z` — **Marcus Webb**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2025-06-23T14:48:27Z` — **Hannah Lind**: Optimize vector similarity search filters by org
 - `2025-06-23T15:10:12Z` — **Theo Martin**: docs: Update ADR for vector database choice for multi-tenant path
+- `2025-06-23T16:50:21Z` — **Diego Alvarez**: Add Kubernetes deployment manifests after incident review
