@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27700
-- when: 2025-06-23T12:56:14Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27701
+- when: 2025-06-23T13:57:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add custom saved report builder after incident review
-- checksum: a7fbf41d98d7209fdd5eb487be351bf22fe057638ab60c7b7289492a5abfc369
+- message: Add chroma vector service to compose stack
+- checksum: 3ecf4cca79d8d96289d3d5f8ccc2e50e6f7f83860d58c70fa7a5a8a545282af8
