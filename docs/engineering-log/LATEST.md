@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27692
-- when: 2025-06-23T10:26:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27693
+- when: 2025-06-23T10:27:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add Kubernetes deployment manifests behind feature flag
-- checksum: 33277f97c2ea3bf9aad465b277c1955fed057253443d3b3a2d6ef01e16f65782
+- kind: docs
+- message: docs: Publish analytics metric catalog in API gateway
+- checksum: 06b49223ec729ea14e7ae7e9a6f03540e4990bd23e1c301fe7ba7d20e95113ed
