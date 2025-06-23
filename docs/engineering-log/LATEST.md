@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27696
-- when: 2025-06-23T11:22:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27697
+- when: 2025-06-23T11:52:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix Grafana dashboard JSON invalid panel with better error codes
-- checksum: cce75ec2f675647998cfd9b9c87a84d38f1cecdb6db78d63134f9abd0e0cd0c6
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: c8bbd1d42b712ea2f2db1881769e09f965774251597c727a770c19f05d099f96
