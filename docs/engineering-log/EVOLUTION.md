@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27713 / 37897
+Progress: 27714 / 37897
 
-- `2025-06-22T10:07:55Z` — **Hannah Lind**: fix: Fix workflow run stuck in running state
 - `2025-06-22T10:29:00Z` — **Hannah Lind**: fix: Fix Redis cache stampede on KPI endpoints with better error codes
 - `2025-06-22T11:26:49Z` — **Ava Chen**: fix: Fix RAG retriever empty corpus fallback for multi-tenant path
 - `2025-06-22T14:37:58Z` — **Ava Chen**: chore: Update CI to build AI docker image
@@ -44,3 +43,4 @@ Progress: 27713 / 37897
 - `2025-06-23T19:55:30Z` — **Marcus Webb**: Add company knowledge assistant chat API behind feature flag
 - `2025-06-23T20:12:57Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel behind feature flag
 - `2025-06-23T20:18:30Z` — **Jonah Blake**: Add natural language analytics query agent (#1713)
+- `2025-06-23T20:23:26Z` — **Jonah Blake**: perf: Optimize vector similarity search filters by org with better error codes

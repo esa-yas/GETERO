@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27713
-- when: 2025-06-23T20:18:30Z
+- commit_index: 27714
+- when: 2025-06-23T20:23:26Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add natural language analytics query agent (#1713)
-- checksum: 5e2837877c0b70350706bbb2ac840d88278f474c7f98ed4630ea6f83fbaa32d2
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org with better error codes
+- checksum: 809d7c9e4e449b2f03816c7c71b9594302868e7300b0b34181e6c8a1085c40d7
