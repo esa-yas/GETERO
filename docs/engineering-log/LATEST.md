@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27710
-- when: 2025-06-23T19:24:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27711
+- when: 2025-06-23T19:55:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
 - kind: feat
-- message: Add Kubernetes deployment manifests with better error codes
-- checksum: 20a44d68074e9342c8a9506bd91c0757fb0f8ff6b566eaf4faf9ecd433db5bc8
+- message: Add company knowledge assistant chat API behind feature flag
+- checksum: dc61ec61eaa418890484a14245120c1676443a974d92f95af83197b4e041b23c
