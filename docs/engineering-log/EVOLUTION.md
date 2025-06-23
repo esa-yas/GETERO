@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27703 / 37897
+Progress: 27704 / 37897
 
-- `2025-06-21T12:57:46Z` — **Riley Brooks**: feat: Add revenue analytics aggregation jobs after incident review
 - `2025-06-21T14:10:43Z` — **Theo Martin**: Fix Grafana dashboard JSON invalid panel
 - `2025-06-21T17:07:16Z` — **Hannah Lind**: docs: Update ADR for vector database choice behind feature flag
 - `2025-06-21T18:05:49Z` — **Hannah Lind**: test: Expand e2e coverage for AI assistant UI (#1667)
@@ -44,3 +43,4 @@ Progress: 27703 / 37897
 - `2025-06-23T13:57:55Z` — **Hannah Lind**: Add chroma vector service to compose stack
 - `2025-06-23T14:26:45Z` — **Sofia Park**: feat: Add Redis cache layer for analytics snapshots
 - `2025-06-23T14:30:13Z` — **Marcus Webb**: perf: Optimize vector similarity search filters by org for multi-tenant path
+- `2025-06-23T14:48:27Z` — **Hannah Lind**: Optimize vector similarity search filters by org
