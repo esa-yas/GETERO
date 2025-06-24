@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27741
-- when: 2025-06-24T15:15:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27742
+- when: 2025-06-24T15:26:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add learning analytics completion funnels (#1741)
-- checksum: 750e44eeeafbb093b926d5114eece83635a9e47cda9ba0a4770d68b2194f72ee
+- kind: perf
+- message: Tune Postgres work_mem for report queries (#1742)
+- checksum: ef6ab32aacf0595e7b4904ad3cd97b6da7a0ff3c2ffc9e4a0d70add44d6b239f
