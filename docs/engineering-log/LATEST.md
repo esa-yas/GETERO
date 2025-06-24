@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27726
-- when: 2025-06-24T09:39:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27727
+- when: 2025-06-24T09:49:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: feat
-- message: Add learning analytics completion funnels
-- checksum: 5ea82da7bde44d7871fd66b1107eb47d070c5e2077effc28c0c1fdabbc9f0827
+- kind: test
+- message: Add workflow runner failure-path tests
+- checksum: a892077dfad7550c096de81d4cddd1a925c233544f63e3cade8c79c66042c7c0
