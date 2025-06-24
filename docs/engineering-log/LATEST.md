@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27721
-- when: 2025-06-24T07:18:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27722
+- when: 2025-06-24T07:52:29Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: chore
-- message: Align compose healthchecks across services across packages
-- checksum: dfb9cde4008985167e4f2b5b66ecc440dcb64a3d02b13cceb24b1fa44c836020
+- kind: security
+- message: Enforce SSO session policy scaffolding in API gateway
+- checksum: 04d4f88f494bb27b5d85f220a15ac69c1779e245214571c1bf99594e3d42bddd
