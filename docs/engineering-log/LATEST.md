@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27725
-- when: 2025-06-24T09:34:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27726
+- when: 2025-06-24T09:39:40Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add RAG document ingest pipeline
-- checksum: ce2e74da5762910a681257ebb5ed02c7b36f9024e6a4f9cce6553429d54b02d2
+- message: Add learning analytics completion funnels
+- checksum: 5ea82da7bde44d7871fd66b1107eb47d070c5e2077effc28c0c1fdabbc9f0827
