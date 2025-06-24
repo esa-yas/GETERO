@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27748 / 37897
+Progress: 27749 / 37897
 
-- `2025-06-23T18:45:48Z` — **Hannah Lind**: Add runbook for RAG reindex operations
 - `2025-06-23T19:24:26Z` — **Hannah Lind**: Add Kubernetes deployment manifests with better error codes
 - `2025-06-23T19:55:30Z` — **Marcus Webb**: Add company knowledge assistant chat API behind feature flag
 - `2025-06-23T20:12:57Z` — **Marcus Webb**: Fix Grafana dashboard JSON invalid panel behind feature flag
@@ -44,3 +43,4 @@ Progress: 27748 / 37897
 - `2025-06-24T16:27:05Z` — **Theo Martin**: Tune Postgres work_mem for report queries after incident review
 - `2025-06-24T16:33:52Z` — **Theo Martin**: Expand e2e coverage for AI assistant UI
 - `2025-06-24T16:59:06Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries
+- `2025-06-24T17:13:25Z` — **Sofia Park**: docs: Document AI microservice threat model
