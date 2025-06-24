@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27745
-- when: 2025-06-24T15:52:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27746
+- when: 2025-06-24T16:27:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: fix
-- message: Fix AI JWT forwarding tenant claim
-- checksum: bafe44cfd5831bb653efda3b02520e714510b075a7eaf078edcf311c8005ed4e
+- kind: perf
+- message: Tune Postgres work_mem for report queries after incident review
+- checksum: 28dbe84160b1b551af649f11ee3907b0668f32cfdc9db4f47b55e4cb4e70718f
