@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27718
-- when: 2025-06-24T02:06:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27719
+- when: 2025-06-24T04:39:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges
-- checksum: 1966f9da440efbc70a9aa8e4bc79a730c8b6ea6fba5d5b8fd516abddd1dd8f15
+- kind: refactor
+- message: refactor: Refactor authentication service architecture
+- checksum: 67c7fe89d7b2417bcddfd3013557ab203afd05636eb76418f0c96dc5ad62929f
