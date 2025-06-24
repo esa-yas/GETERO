@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27749
-- when: 2025-06-24T17:13:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27750
+- when: 2025-06-24T18:25:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Document AI microservice threat model
-- checksum: 670c81e9fc3a37c52979a1c83d34e90a789d672c7850a369d95cc3a8a379911f
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: c627acd357afa1286ae8bfd990a45dabcb628e7a9d439da3423e12497432ba1c
