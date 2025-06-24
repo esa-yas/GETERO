@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27746
-- when: 2025-06-24T16:27:05Z
+- commit_index: 27747
+- when: 2025-06-24T16:33:52Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries after incident review
-- checksum: 28dbe84160b1b551af649f11ee3907b0668f32cfdc9db4f47b55e4cb4e70718f
+- kind: test
+- message: Expand e2e coverage for AI assistant UI
+- checksum: cb84f3de264209c4d37fa02e8cb0f711e23020f236065729d0d1b58bd2cc896c
