@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27734
-- when: 2025-06-24T12:55:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27735
+- when: 2025-06-24T13:04:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Add allowlist for outbound AI tool calls across packages
-- checksum: fdcea1dab8b9e58e2ef4c47f4a6882fbdc1b6457cc3c4d55b5937f038df3fadb
+- kind: feat
+- message: Add natural language analytics query agent with better error codes
+- checksum: 10e40ac7382ba8ce689d08e40e4e497cd059365fcf2f775ad4942da394acd6b6
