@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27742
-- when: 2025-06-24T15:26:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27743
+- when: 2025-06-24T15:26:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: Tune Postgres work_mem for report queries (#1742)
-- checksum: ef6ab32aacf0595e7b4904ad3cd97b6da7a0ff3c2ffc9e4a0d70add44d6b239f
+- kind: security
+- message: Enforce SSO session policy scaffolding
+- checksum: 617de5e7c6aaa863668d5e5a331fa0fdd68ff7b88e60cf42461ed4326cd0c551
