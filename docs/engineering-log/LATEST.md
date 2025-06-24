@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27743
-- when: 2025-06-24T15:26:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27744
+- when: 2025-06-24T15:44:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: security
-- message: Enforce SSO session policy scaffolding
-- checksum: 617de5e7c6aaa863668d5e5a331fa0fdd68ff7b88e60cf42461ed4326cd0c551
+- kind: test
+- message: Add load test fixtures for KPI endpoints with better error codes
+- checksum: edf06b4120dde4c9c21bc316fa1cdf72e94d9cd52af5a3e65469d0430b03d1e7
