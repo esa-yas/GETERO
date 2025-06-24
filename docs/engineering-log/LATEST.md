@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27730
-- when: 2025-06-24T11:07:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27731
+- when: 2025-06-24T11:49:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 2
-- kind: feat
-- message: Add employee analytics retention metrics
-- checksum: c6d743c4e3b987378c42c53b316db57d9edd661b4d7dafb5463cb1a5d8efaa77
+- kind: chore
+- message: chore: Bump Next.js to patched security release for multi-tenant path
+- checksum: 3fbfb71c00b18ac7dd337d6416e75a21db4a1be96b8ecfe0c29053d09fc1b0b5
