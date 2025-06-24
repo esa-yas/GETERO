@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27719
-- when: 2025-06-24T04:39:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27720
+- when: 2025-06-24T07:10:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: 67c7fe89d7b2417bcddfd3013557ab203afd05636eb76418f0c96dc5ad62929f
+- kind: chore
+- message: chore: Upgrade LangChain and FastAPI dependencies
+- checksum: 7d37a19bfd0116fad4a3a48d4a4f3fd65cc640c1a2362896fe51b13449cf8899
