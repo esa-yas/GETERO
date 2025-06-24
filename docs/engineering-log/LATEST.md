@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27717
-- when: 2025-06-24T01:42:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27718
+- when: 2025-06-24T02:06:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations behind feature flag
-- checksum: 043ec6e769eb0827b304a0aec3f83d6d794fd74bd887da51f6a3979604129f7f
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges
+- checksum: 1966f9da440efbc70a9aa8e4bc79a730c8b6ea6fba5d5b8fd516abddd1dd8f15
