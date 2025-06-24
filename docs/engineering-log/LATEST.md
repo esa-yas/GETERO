@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27728
-- when: 2025-06-24T10:17:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27729
+- when: 2025-06-24T10:57:28Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model behind feature flag
-- checksum: 5af325306cd2c6015f99d10b02826a277ec87c451175132b5e2f3dfe83c4e649
+- kind: refactor
+- message: Simplify vector metadata schema mapping across packages
+- checksum: c72671504fbb5bf0c648cc05d4fd62fd75f7d5a3a2d3173c37ede2a2b29d1ff0
