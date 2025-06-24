@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27744
-- when: 2025-06-24T15:44:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27745
+- when: 2025-06-24T15:52:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: edf06b4120dde4c9c21bc316fa1cdf72e94d9cd52af5a3e65469d0430b03d1e7
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: bafe44cfd5831bb653efda3b02520e714510b075a7eaf078edcf311c8005ed4e
