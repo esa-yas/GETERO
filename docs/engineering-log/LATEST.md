@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27736
-- when: 2025-06-24T13:56:45Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 27737
+- when: 2025-06-24T13:59:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: Isolate vector namespaces per organization across packages
-- checksum: 1ee939c4b1a9e1d98ab4d6d90d688570a9eab45e4ba3e6a488fc17d38c006312
+- kind: chore
+- message: chore: Update CI to build AI docker image after incident review
+- checksum: 38f8d0a20c2cca4dc2d347b03dad04256817c42e3ddd55696b0728376cfa37e0
