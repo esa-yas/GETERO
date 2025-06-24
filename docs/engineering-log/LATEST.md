@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27754
-- when: 2025-06-24T21:56:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27755
+- when: 2025-06-24T22:17:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: refactor
-- message: Modularize LangChain tool registrations for multi-tenant path
-- checksum: b0b4431074ff7f5b9c4c112287db84125b4e16b4378b1bbd48b4dc49cdb30fd8
+- kind: chore
+- message: chore: Pin Python dependency hashes in lockfile notes for multi-tenant path
+- checksum: cd3b8276380be593498a791e4749dd0c8312738157c1f35c483b569ed80483d8
