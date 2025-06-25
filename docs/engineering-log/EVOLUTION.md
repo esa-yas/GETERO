@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27764 / 37897
+Progress: 27765 / 37897
 
-- `2025-06-24T09:34:30Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline
 - `2025-06-24T09:39:40Z` — **Noah Okonkwo**: Add learning analytics completion funnels
 - `2025-06-24T09:49:06Z` — **Jonah Blake**: Add workflow runner failure-path tests
 - `2025-06-24T10:17:54Z` — **Hannah Lind**: Document AI microservice threat model behind feature flag
@@ -44,3 +43,4 @@ Progress: 27764 / 37897
 - `2025-06-25T08:35:09Z` — **Noah Okonkwo**: Fix Grafana dashboard JSON invalid panel across packages
 - `2025-06-25T08:35:46Z` — **Noah Okonkwo**: Add automated workflow definition model across packages
 - `2025-06-25T08:50:24Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
+- `2025-06-25T10:34:38Z` — **Elena Rossi**: Simplify vector metadata schema mapping behind feature flag
