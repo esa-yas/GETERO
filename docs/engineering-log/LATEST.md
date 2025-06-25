@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27780
-- when: 2025-06-25T17:22:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27781
+- when: 2025-06-25T17:23:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Add company knowledge assistant chat API across packages
-- checksum: 5305015827a49ad404a3f579e5d2026710a062d5a24daca50f9d78af3a45cbef
+- message: feat: Add revenue analytics aggregation jobs (#1781)
+- checksum: e9d58ee26ce99c86bd9809db499285a5a52513000158513cd3fdaeba1e5bb7a4
