@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27785
-- when: 2025-06-25T18:54:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27786
+- when: 2025-06-25T19:04:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Bump Next.js to patched security release
-- checksum: 3a743c636df7029619fd5625b69d760b64dc3a36adf02610d75d6f8bb3d4a69e
+- kind: feat
+- message: Add read-replica routing guidance in docs
+- checksum: 783adaebc9f0987865167e2350d2bf4709f9224e956fcc1143c9d537f30cfdfc

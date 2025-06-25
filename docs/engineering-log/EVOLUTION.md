@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27785 / 37897
+Progress: 27786 / 37897
 
-- `2025-06-24T16:27:05Z` — **Theo Martin**: Tune Postgres work_mem for report queries after incident review
 - `2025-06-24T16:33:52Z` — **Theo Martin**: Expand e2e coverage for AI assistant UI
 - `2025-06-24T16:59:06Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries
 - `2025-06-24T17:13:25Z` — **Sofia Park**: docs: Document AI microservice threat model
@@ -44,3 +43,4 @@ Progress: 27785 / 37897
 - `2025-06-25T18:32:40Z` — **Grace Osei**: feat: Add revenue analytics aggregation jobs across packages
 - `2025-06-25T18:36:17Z` — **Jonah Blake**: test: Add analytics aggregation integration tests
 - `2025-06-25T18:54:03Z` — **Marcus Webb**: Bump Next.js to patched security release
+- `2025-06-25T19:04:05Z` — **Ava Chen**: Add read-replica routing guidance in docs
