@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27781
-- when: 2025-06-25T17:23:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27782
+- when: 2025-06-25T18:31:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add revenue analytics aggregation jobs (#1781)
-- checksum: e9d58ee26ce99c86bd9809db499285a5a52513000158513cd3fdaeba1e5bb7a4
+- kind: chore
+- message: Align compose healthchecks across services after incident review
+- checksum: 5570f2cc4b5b8e4bf5ba747a56d00bdf28aea88c4c484c612ae3fcf22dd35e32
