@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27756 / 37897
+Progress: 27757 / 37897
 
-- `2025-06-24T01:42:37Z` — **Marcus Webb**: Modularize LangChain tool registrations behind feature flag
 - `2025-06-24T02:06:57Z` — **Hannah Lind**: fix: Fix analytics timezone bucket edges
 - `2025-06-24T04:39:54Z` — **Kai Nakamura**: refactor: Refactor authentication service architecture
 - `2025-06-24T07:10:28Z` — **Hannah Lind**: chore: Upgrade LangChain and FastAPI dependencies
@@ -44,3 +43,4 @@ Progress: 27756 / 37897
 - `2025-06-24T21:56:49Z` — **Marcus Webb**: Modularize LangChain tool registrations for multi-tenant path
 - `2025-06-24T22:17:32Z` — **Leo Petrov**: chore: Pin Python dependency hashes in lockfile notes for multi-tenant path
 - `2025-06-24T23:17:16Z` — **Theo Martin**: test: Add analytics aggregation integration tests across packages
+- `2025-06-25T02:48:01Z` — **Theo Martin**: chore: Update CI to build AI docker image (#1757)
