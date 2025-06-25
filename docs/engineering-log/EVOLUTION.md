@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27772 / 37897
+Progress: 27773 / 37897
 
-- `2025-06-24T12:39:58Z` — **Noah Okonkwo**: Fix AI JWT forwarding tenant claim behind feature flag
 - `2025-06-24T12:55:21Z` — **Leo Petrov**: security: Add allowlist for outbound AI tool calls across packages
 - `2025-06-24T13:04:24Z` — **Marcus Webb**: Add natural language analytics query agent with better error codes
 - `2025-06-24T13:56:45Z` — **Diego Alvarez**: Isolate vector namespaces per organization across packages
@@ -44,3 +43,4 @@ Progress: 27772 / 37897
 - `2025-06-25T12:38:55Z` — **Priya Nair**: feat: Add Kubernetes deployment manifests (#1770)
 - `2025-06-25T13:04:20Z` — **Priya Nair**: feat: Add meeting summary generation workflow
 - `2025-06-25T13:17:33Z` — **Sofia Park**: Add learning analytics completion funnels (#1772)
+- `2025-06-25T13:24:27Z` — **Diego Alvarez**: feat: Add chroma vector service to compose stack
