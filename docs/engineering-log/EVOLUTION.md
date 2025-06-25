@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27776 / 37897
+Progress: 27777 / 37897
 
-- `2025-06-24T13:59:44Z` — **Hannah Lind**: chore: Update CI to build AI docker image after incident review
 - `2025-06-24T14:00:04Z` — **Priya Nair**: security: Add allowlist for outbound AI tool calls
 - `2025-06-24T14:07:04Z` — **Jonah Blake**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2025-06-24T14:46:38Z` — **Jonah Blake**: perf: Reduce AI cold-start with model warm pool notes
@@ -44,3 +43,4 @@ Progress: 27776 / 37897
 - `2025-06-25T13:30:38Z` — **Ava Chen**: Modularize LangChain tool registrations
 - `2025-06-25T13:36:55Z` — **Ava Chen**: docs: Update ADR for vector database choice behind feature flag
 - `2025-06-25T13:38:19Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline
+- `2025-06-25T15:48:08Z` — **Priya Nair**: feat: Add automated workflow definition model behind feature flag
