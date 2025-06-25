@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27779
-- when: 2025-06-25T17:11:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27780
+- when: 2025-06-25T17:22:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests for multi-tenant path
-- checksum: eb0aa8b45821eee2615d92e6e24842035fbd723691a7047eb0aebc088e651040
+- kind: feat
+- message: feat: Add company knowledge assistant chat API across packages
+- checksum: 5305015827a49ad404a3f579e5d2026710a062d5a24daca50f9d78af3a45cbef
