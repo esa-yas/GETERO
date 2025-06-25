@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27774 / 37897
+Progress: 27775 / 37897
 
-- `2025-06-24T13:04:24Z` — **Marcus Webb**: Add natural language analytics query agent with better error codes
 - `2025-06-24T13:56:45Z` — **Diego Alvarez**: Isolate vector namespaces per organization across packages
 - `2025-06-24T13:59:44Z` — **Hannah Lind**: chore: Update CI to build AI docker image after incident review
 - `2025-06-24T14:00:04Z` — **Priya Nair**: security: Add allowlist for outbound AI tool calls
@@ -44,3 +43,4 @@ Progress: 27774 / 37897
 - `2025-06-25T13:17:33Z` — **Sofia Park**: Add learning analytics completion funnels (#1772)
 - `2025-06-25T13:24:27Z` — **Diego Alvarez**: feat: Add chroma vector service to compose stack
 - `2025-06-25T13:30:38Z` — **Ava Chen**: Modularize LangChain tool registrations
+- `2025-06-25T13:36:55Z` — **Ava Chen**: docs: Update ADR for vector database choice behind feature flag
