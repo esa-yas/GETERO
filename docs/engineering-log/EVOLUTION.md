@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27790 / 37897
+Progress: 27791 / 37897
 
-- `2025-06-24T20:13:58Z` — **Noah Okonkwo**: Add AI-generated executive report endpoint
 - `2025-06-24T20:33:59Z` — **Theo Martin**: feat: Add Kubernetes deployment manifests (#1752)
 - `2025-06-24T21:14:10Z` — **Riley Brooks**: security: Harden service-to-service mTLS documentation in API gateway
 - `2025-06-24T21:56:49Z` — **Marcus Webb**: Modularize LangChain tool registrations for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27790 / 37897
 - `2025-06-25T20:11:07Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
 - `2025-06-25T20:22:23Z` — **Elena Rossi**: Add analytics aggregation integration tests (#1789)
 - `2025-06-25T21:09:24Z` — **Grace Osei**: Add allowlist for outbound AI tool calls (#1790)
+- `2025-06-25T21:24:21Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs behind feature flag

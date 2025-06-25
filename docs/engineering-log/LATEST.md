@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27790
-- when: 2025-06-25T21:09:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27791
+- when: 2025-06-25T21:24:21Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: security
-- message: Add allowlist for outbound AI tool calls (#1790)
-- checksum: 1d9f9a0c011b148564125638200b1048beccf05577aa5b07d1fa885d8a0639a4
+- kind: feat
+- message: feat: Add read-replica routing guidance in docs behind feature flag
+- checksum: 843f5a1148606e78d3b293f70a761cf70a51477ebb66f024746e26c456de9602
