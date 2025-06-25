@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27787 / 37897
+Progress: 27788 / 37897
 
-- `2025-06-24T16:59:06Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries
 - `2025-06-24T17:13:25Z` — **Sofia Park**: docs: Document AI microservice threat model
 - `2025-06-24T18:25:55Z` — **Diego Alvarez**: chore: Bump Next.js to patched security release
 - `2025-06-24T20:13:58Z` — **Noah Okonkwo**: Add AI-generated executive report endpoint
@@ -44,3 +43,4 @@ Progress: 27787 / 37897
 - `2025-06-25T18:54:03Z` — **Marcus Webb**: Bump Next.js to patched security release
 - `2025-06-25T19:04:05Z` — **Ava Chen**: Add read-replica routing guidance in docs
 - `2025-06-25T19:37:31Z` — **Theo Martin**: fix: Fix RAG retriever empty corpus fallback in API gateway
+- `2025-06-25T20:11:07Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
