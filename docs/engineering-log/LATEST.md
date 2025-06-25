@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27763
-- when: 2025-06-25T08:35:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27764
+- when: 2025-06-25T08:50:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: feat
-- message: Add automated workflow definition model across packages
-- checksum: b25480022ab4cfc48a113a39f4e76871f46bd82fcb6ada567f62a0634d38f799
+- kind: fix
+- message: fix: Fix AI JWT forwarding tenant claim
+- checksum: 50e7a568989b17bf902df8552dbcc4f2698eaf4e18e25405f079ae2188e556e4
