@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27768
-- when: 2025-06-25T11:17:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 27769
+- when: 2025-06-25T12:29:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: a8f294b2aaa79d2f46c97e993c3ef49a058e87ba02c59b43851476b354905638
+- kind: fix
+- message: fix: Fix workflow run stuck in running state across packages
+- checksum: 9839fe42a7c9885d80027f9aa7f84efb564a4e15479966068e25cabb0ffd98a4
