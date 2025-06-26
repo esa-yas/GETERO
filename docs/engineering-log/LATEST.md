@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27804
-- when: 2025-06-26T11:49:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27805
+- when: 2025-06-26T11:49:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: perf
-- message: Cache embedding results for duplicate chunks
-- checksum: 61caa23dcd8a9a6f70820f33c70edab90ccef046a3b8da03c2c054e798e09a11
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: dfa3358442de7d62458516b2a1b8dfffbd2e68d66e7d7be4aa85c5813b0679f8
