@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27792
-- when: 2025-06-26T01:06:01Z
+- commit_index: 27793
+- when: 2025-06-26T02:29:34Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: chore
-- message: Update CI to build AI docker image (#1792)
-- checksum: d75e0a2274698aaf9c53ae4e3a90d6a5a22bf6392553b0a6d0b887c28acf19e3
+- kind: perf
+- message: perf: Optimize vector similarity search filters by org across packages
+- checksum: 788649a8b7de62b35f31317aa3aa492a35e3af642430d62698e555df0a1b6a4a
