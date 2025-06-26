@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27826
-- when: 2025-06-26T20:31:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27827
+- when: 2025-06-26T21:05:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: refactor
-- message: Extract AI client gateway from API modules for multi-tenant path
-- checksum: 86bdd5f908c70109a32c1b5772fce8748deba3aff615d1d14e817e47c3b4a6c4
+- message: Simplify vector metadata schema mapping
+- checksum: 5db02bd8cc4de2afe8ddf9fcd2f0f0707ae1d6d902a758239834ca91244c01dd
