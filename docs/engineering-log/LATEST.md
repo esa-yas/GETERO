@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27820
-- when: 2025-06-26T18:07:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27821
+- when: 2025-06-26T19:00:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes after incident review
-- checksum: e5e55f5ed7be78967cae9ef0cbd2728b6a79c34ca0b84c5ad64d4cf347c10c6c
+- kind: test
+- message: Expand e2e coverage for AI assistant UI for multi-tenant path
+- checksum: 06151d191c7cb832cd3556926af4f7fb2d35e2da825cc519d8a1db432122d9e6
