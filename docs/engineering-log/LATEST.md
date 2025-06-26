@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27797
-- when: 2025-06-26T09:40:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27798
+- when: 2025-06-26T10:06:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix k8s probe path mismatch for AI service
-- checksum: 00c5bbe29ee45ae44b666e394a2c71f58a5744344c2dd71db8b8eed1516080fc
+- message: fix: Fix embedding batch size overflow behind feature flag
+- checksum: 71a41b6831368017b5459cf246800cff4e0b55c66da25d1aed645cc82810487c
