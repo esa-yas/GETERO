@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27794
-- when: 2025-06-26T02:39:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27795
+- when: 2025-06-26T03:17:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Refactor authentication service architecture
-- checksum: 977860d8a0d55672cfb46521373869b446ac35e6944ec1fa109e05dd92a6648d
+- kind: security
+- message: Add allowlist for outbound AI tool calls
+- checksum: 1cd57e6e203d2184eed5d8cb4c5fe27c218d5c8b177915c72f661774798b8bab
