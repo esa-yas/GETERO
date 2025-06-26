@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27814 / 37897
+Progress: 27815 / 37897
 
-- `2025-06-25T13:36:55Z` — **Ava Chen**: docs: Update ADR for vector database choice behind feature flag
 - `2025-06-25T13:38:19Z` — **Kai Nakamura**: feat: Add RAG document ingest pipeline
 - `2025-06-25T15:48:08Z` — **Priya Nair**: feat: Add automated workflow definition model behind feature flag
 - `2025-06-25T15:50:17Z` — **Sofia Park**: Add AI health and rag unit tests with better error codes
@@ -44,3 +43,4 @@ Progress: 27814 / 37897
 - `2025-06-26T14:42:50Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-06-26T15:06:31Z` — **Leo Petrov**: feat: Introduce AI microservice FastAPI scaffold for multi-tenant path
 - `2025-06-26T15:52:43Z` — **Ava Chen**: Add AI-generated executive report endpoint
+- `2025-06-26T16:31:13Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs for multi-tenant path

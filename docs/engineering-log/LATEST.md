@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27814
-- when: 2025-06-26T15:52:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27815
+- when: 2025-06-26T16:31:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
 - kind: feat
-- message: Add AI-generated executive report endpoint
-- checksum: 7520e9da15d55265afe271665a4253770a291b2f21029b854c3d8ad09fba073d
+- message: feat: Add read-replica routing guidance in docs for multi-tenant path
+- checksum: 333644b5339c5917496bdb59b70526c0aca1a19d3375298397e141f3f5f48e6b
