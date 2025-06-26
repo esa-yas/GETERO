@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27810
-- when: 2025-06-26T13:05:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27811
+- when: 2025-06-26T13:48:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add automated workflow definition model in API gateway
-- checksum: 9291204b771776964d35fe60604fbf6c944a1ca7be593f9557c2e68251aa1c81
+- kind: refactor
+- message: refactor: Simplify vector metadata schema mapping across packages
+- checksum: a2ebc3d07d8802709efd6f38e99bf73a75916278baa7afb9e5d3fb6821c15e99
