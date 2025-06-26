@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27811 / 37897
+Progress: 27812 / 37897
 
-- `2025-06-25T13:17:33Z` — **Sofia Park**: Add learning analytics completion funnels (#1772)
 - `2025-06-25T13:24:27Z` — **Diego Alvarez**: feat: Add chroma vector service to compose stack
 - `2025-06-25T13:30:38Z` — **Ava Chen**: Modularize LangChain tool registrations
 - `2025-06-25T13:36:55Z` — **Ava Chen**: docs: Update ADR for vector database choice behind feature flag
@@ -44,3 +43,4 @@ Progress: 27811 / 37897
 - `2025-06-26T12:49:27Z` — **Amira Hassan**: Add project analytics burndown endpoints after incident review
 - `2025-06-26T13:05:41Z` — **Theo Martin**: feat: Add automated workflow definition model in API gateway
 - `2025-06-26T13:48:43Z` — **Priya Nair**: refactor: Simplify vector metadata schema mapping across packages
+- `2025-06-26T14:42:50Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim across packages
