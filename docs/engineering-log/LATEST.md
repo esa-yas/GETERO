@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27824
-- when: 2025-06-26T20:02:36Z
+- commit_index: 27825
+- when: 2025-06-26T20:24:12Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations behind feature flag
-- checksum: 6899bd0c5348816bea0c2137c743edf916beb57243381dd9b2382e107cced27a
+- kind: test
+- message: Add workflow runner failure-path tests (#1825)
+- checksum: 4a7432a702a23020da64245fb7d0d03176f4e1a48e403b102786badf42c3d3fe

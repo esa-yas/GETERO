@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27824 / 37897
+Progress: 27825 / 37897
 
-- `2025-06-25T18:54:03Z` — **Marcus Webb**: Bump Next.js to patched security release
 - `2025-06-25T19:04:05Z` — **Ava Chen**: Add read-replica routing guidance in docs
 - `2025-06-25T19:37:31Z` — **Theo Martin**: fix: Fix RAG retriever empty corpus fallback in API gateway
 - `2025-06-25T20:11:07Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
@@ -44,3 +43,4 @@ Progress: 27824 / 37897
 - `2025-06-26T19:56:48Z` — **Elena Rossi**: refactor: Split analytics compute from presentation APIs behind feature flag
 - `2025-06-26T20:01:46Z` — **Marcus Webb**: perf: Reduce AI cold-start with model warm pool notes
 - `2025-06-26T20:02:36Z` — **Marcus Webb**: refactor: Modularize LangChain tool registrations behind feature flag
+- `2025-06-26T20:24:12Z` — **Marcus Webb**: Add workflow runner failure-path tests (#1825)
