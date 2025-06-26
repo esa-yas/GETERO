@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27821
-- when: 2025-06-26T19:00:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27822
+- when: 2025-06-26T19:56:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Expand e2e coverage for AI assistant UI for multi-tenant path
-- checksum: 06151d191c7cb832cd3556926af4f7fb2d35e2da825cc519d8a1db432122d9e6
+- kind: refactor
+- message: refactor: Split analytics compute from presentation APIs behind feature flag
+- checksum: 704451de177b425a66cc2b1517ccea8ffd526b08829c78943f40d133a7d1b19d
