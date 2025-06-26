@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27817 / 37897
+Progress: 27818 / 37897
 
-- `2025-06-25T15:50:17Z` — **Sofia Park**: Add AI health and rag unit tests with better error codes
 - `2025-06-25T17:11:08Z` — **Sofia Park**: test: Add AI health and rag unit tests for multi-tenant path
 - `2025-06-25T17:22:40Z` — **Elena Rossi**: feat: Add company knowledge assistant chat API across packages
 - `2025-06-25T17:23:42Z` — **Priya Nair**: feat: Add revenue analytics aggregation jobs (#1781)
@@ -44,3 +43,4 @@ Progress: 27817 / 37897
 - `2025-06-26T16:31:13Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs for multi-tenant path
 - `2025-06-26T17:12:18Z` — **Noah Okonkwo**: Extract AI client gateway from API modules behind feature flag
 - `2025-06-26T17:19:28Z` — **Jonah Blake**: docs: Update ADR for vector database choice (#1817)
+- `2025-06-26T17:42:52Z` — **Elena Rossi**: Add runbook for RAG reindex operations behind feature flag
