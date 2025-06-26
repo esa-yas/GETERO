@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27796
-- when: 2025-06-26T05:51:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27797
+- when: 2025-06-26T09:40:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: docs
-- message: docs: Add runbook for RAG reindex operations
-- checksum: c1693309f634e76876e726b3b0ac79bcf558a26ac79e0914cfaef658f9a564e4
+- kind: fix
+- message: Fix k8s probe path mismatch for AI service
+- checksum: 00c5bbe29ee45ae44b666e394a2c71f58a5744344c2dd71db8b8eed1516080fc
