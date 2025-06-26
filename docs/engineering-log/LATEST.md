@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27819
-- when: 2025-06-26T17:45:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27820
+- when: 2025-06-26T18:07:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: security
-- message: Harden service-to-service mTLS documentation
-- checksum: b3b64b17d540d3b6b455e6737a6984a3f4e1f93b09efde27cc03a40eb4cdec55
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes after incident review
+- checksum: e5e55f5ed7be78967cae9ef0cbd2728b6a79c34ca0b84c5ad64d4cf347c10c6c
