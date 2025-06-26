@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27823
-- when: 2025-06-26T20:01:46Z
+- commit_index: 27824
+- when: 2025-06-26T20:02:36Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: perf
-- message: perf: Reduce AI cold-start with model warm pool notes
-- checksum: 4dcc62bdbaed88b3a0af17a297343ef425557e02b1555b98bcbb5164925c6f23
+- kind: refactor
+- message: refactor: Modularize LangChain tool registrations behind feature flag
+- checksum: 6899bd0c5348816bea0c2137c743edf916beb57243381dd9b2382e107cced27a
