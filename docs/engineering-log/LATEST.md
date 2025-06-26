@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27803
-- when: 2025-06-26T11:17:03Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27804
+- when: 2025-06-26T11:49:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Prometheus metrics exposition for multi-tenant path
-- checksum: 725cd5a6ba0ce2f08c2cc8e6ef3b1d5655e1edfecad59f58e473effb45bb54f5
+- kind: perf
+- message: Cache embedding results for duplicate chunks
+- checksum: 61caa23dcd8a9a6f70820f33c70edab90ccef046a3b8da03c2c054e798e09a11

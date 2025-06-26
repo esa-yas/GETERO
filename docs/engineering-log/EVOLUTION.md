@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27803 / 37897
+Progress: 27804 / 37897
 
-- `2025-06-25T08:50:24Z` — **Ava Chen**: fix: Fix AI JWT forwarding tenant claim
 - `2025-06-25T10:34:38Z` — **Elena Rossi**: Simplify vector metadata schema mapping behind feature flag
 - `2025-06-25T10:43:50Z` — **Riley Brooks**: refactor: Extract AI client gateway from API modules
 - `2025-06-25T11:01:08Z` — **Priya Nair**: Fix Grafana dashboard JSON invalid panel with better error codes
@@ -44,3 +43,4 @@ Progress: 27803 / 37897
 - `2025-06-26T11:01:04Z` — **Amira Hassan**: Fix k8s probe path mismatch for AI service
 - `2025-06-26T11:08:40Z` — **Hannah Lind**: Fix RAG retriever empty corpus fallback with better error codes
 - `2025-06-26T11:17:03Z` — **Elena Rossi**: Add Prometheus metrics exposition for multi-tenant path
+- `2025-06-26T11:49:07Z` — **Leo Petrov**: Cache embedding results for duplicate chunks
