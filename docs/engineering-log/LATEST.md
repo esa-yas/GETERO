@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27798
-- when: 2025-06-26T10:06:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27799
+- when: 2025-06-26T10:18:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix embedding batch size overflow behind feature flag
-- checksum: 71a41b6831368017b5459cf246800cff4e0b55c66da25d1aed645cc82810487c
+- kind: test
+- message: test: Add load test fixtures for KPI endpoints
+- checksum: 06f9fab9ac43d8d763202346681f2778e79867971207fea090a9c2db65b78d37
