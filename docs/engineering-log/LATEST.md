@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27822
-- when: 2025-06-26T19:56:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27823
+- when: 2025-06-26T20:01:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Split analytics compute from presentation APIs behind feature flag
-- checksum: 704451de177b425a66cc2b1517ccea8ffd526b08829c78943f40d133a7d1b19d
+- kind: perf
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: 4dcc62bdbaed88b3a0af17a297343ef425557e02b1555b98bcbb5164925c6f23
