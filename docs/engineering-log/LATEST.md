@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27852
-- when: 2025-06-27T18:05:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27853
+- when: 2025-06-27T18:07:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model in API gateway
-- checksum: 74970ab9616608035828c45b76f442fed0a5f86b71ea2c7ae328fa230ea3eca8
+- kind: test
+- message: test: Add analytics aggregation integration tests across packages
+- checksum: 70bdbc9619da55e2eb6acd78cbb6451e1b54be678f1b893709d8308376c650ea
