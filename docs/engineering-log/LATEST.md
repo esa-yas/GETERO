@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27834
-- when: 2025-06-27T08:06:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27835
+- when: 2025-06-27T08:12:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping (#1834)
-- checksum: c5b1eacdc2f5319e3430c28d6178bef937b110b703e284a330781062a9343152
+- kind: fix
+- message: fix: Fix Redis cache stampede on KPI endpoints with better error codes
+- checksum: fbc5c4bba886b009309a1443bf0bf59b30643eb12438a159126ff6e46370f7a8
