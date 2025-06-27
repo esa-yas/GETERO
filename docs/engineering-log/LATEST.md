@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27855
-- when: 2025-06-27T20:20:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27856
+- when: 2025-06-27T20:58:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold after incident review
-- checksum: f9e27d0f33271eff8b9c987043bfbfdc1b150aa4e9cb9652b6cb306a91c40b47
+- kind: security
+- message: security: Isolate vector namespaces per organization
+- checksum: cb90b5095d4fd3e04e3f73d7dc8a86433664de40d3aafee47e0b3ff58bac8569
