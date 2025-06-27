@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27836
-- when: 2025-06-27T08:19:16Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27837
+- when: 2025-06-27T08:53:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints with better error codes
-- checksum: fac1ef8c53ba1b366f0a9f5cfc6f05570e0d0bd5c2ca8ea907dae0a54da12f4c
+- kind: feat
+- message: feat: Add project analytics burndown endpoints for multi-tenant path
+- checksum: 4e46457327b09ef6885c186f224a668d1f609f88d953b825ba867bb239fa70e3
