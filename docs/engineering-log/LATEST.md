@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27849
-- when: 2025-06-27T13:16:56Z
+- commit_index: 27850
+- when: 2025-06-27T14:55:30Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: refactor
-- message: Refactor authentication service architecture (#1849)
-- checksum: 24b5ccc8b3567b6446347883319596f2aaa4d367626b351f201b716e11ac587b
+- kind: chore
+- message: Upgrade LangChain and FastAPI dependencies
+- checksum: afb830b4562834ed6c282c0b845266f82c7d077ea64346cdf93f2f3b9808d535
