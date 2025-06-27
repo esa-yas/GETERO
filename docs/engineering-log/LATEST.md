@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27827
-- when: 2025-06-26T21:05:55Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27828
+- when: 2025-06-27T03:07:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping
-- checksum: 5db02bd8cc4de2afe8ddf9fcd2f0f0707ae1d6d902a758239834ca91244c01dd
+- kind: docs
+- message: Update ADR for vector database choice
+- checksum: d55ccb0090526ed7a25c740426989db6bd9e9cdb731ded269e9c44351f9eb791

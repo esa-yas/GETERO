@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27827 / 37897
+Progress: 27828 / 37897
 
-- `2025-06-25T20:11:07Z` — **Priya Nair**: docs: Add runbook for RAG reindex operations
 - `2025-06-25T20:22:23Z` — **Elena Rossi**: Add analytics aggregation integration tests (#1789)
 - `2025-06-25T21:09:24Z` — **Grace Osei**: Add allowlist for outbound AI tool calls (#1790)
 - `2025-06-25T21:24:21Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs behind feature flag
@@ -44,3 +43,4 @@ Progress: 27827 / 37897
 - `2025-06-26T20:24:12Z` — **Marcus Webb**: Add workflow runner failure-path tests (#1825)
 - `2025-06-26T20:31:14Z` — **Marcus Webb**: Extract AI client gateway from API modules for multi-tenant path
 - `2025-06-26T21:05:55Z` — **Noah Okonkwo**: Simplify vector metadata schema mapping
+- `2025-06-27T03:07:34Z` — **Theo Martin**: Update ADR for vector database choice
