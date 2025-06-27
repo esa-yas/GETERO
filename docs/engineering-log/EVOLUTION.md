@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27851 / 37897
+Progress: 27852 / 37897
 
-- `2025-06-26T14:42:50Z` — **Priya Nair**: fix: Fix AI JWT forwarding tenant claim across packages
 - `2025-06-26T15:06:31Z` — **Leo Petrov**: feat: Introduce AI microservice FastAPI scaffold for multi-tenant path
 - `2025-06-26T15:52:43Z` — **Ava Chen**: Add AI-generated executive report endpoint
 - `2025-06-26T16:31:13Z` — **Leo Petrov**: feat: Add read-replica routing guidance in docs for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27851 / 37897
 - `2025-06-27T13:16:56Z` — **Riley Brooks**: Refactor authentication service architecture (#1849)
 - `2025-06-27T14:55:30Z` — **Riley Brooks**: Upgrade LangChain and FastAPI dependencies
 - `2025-06-27T15:57:42Z` — **Theo Martin**: Add Redis cache layer for analytics snapshots (#1851)
+- `2025-06-27T18:05:57Z` — **Jonah Blake**: Document AI microservice threat model in API gateway
