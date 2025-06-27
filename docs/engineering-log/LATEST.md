@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27856
-- when: 2025-06-27T20:58:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27857
+- when: 2025-06-27T22:07:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: security
-- message: security: Isolate vector namespaces per organization
-- checksum: cb90b5095d4fd3e04e3f73d7dc8a86433664de40d3aafee47e0b3ff58bac8569
+- kind: chore
+- message: Bump Next.js to patched security release across packages
+- checksum: 5d65dec9e8c7491859a8e49bd52e0bd4fce8053381db3a9a1e24c27f6a54b3a5
