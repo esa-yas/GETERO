@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27847
-- when: 2025-06-27T12:29:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27848
+- when: 2025-06-27T12:44:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: security
-- message: Redact PII from AI prompt logging
-- checksum: 7d7d034872beea965843aa40b06f16672b7dcbd8852ea603c7fdc20f4443c501
+- kind: fix
+- message: fix: Fix embedding batch size overflow across packages
+- checksum: 0ffd7f2a675745e6659418e5f374d43e67839e85f3863a9f7cafa3b143a1e16a
