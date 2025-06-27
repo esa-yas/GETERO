@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27840
-- when: 2025-06-27T09:39:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27841
+- when: 2025-06-27T09:44:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix k8s probe path mismatch for AI service after incident review
-- checksum: 89c205de94539fff2f41eacf27abb7e67ac6e05cca06eb6197c0c55440984484
+- kind: feat
+- message: Add RAG document ingest pipeline
+- checksum: d8b35359c417d9d771568bdad5452a4d99d1d929c47b5fc2cee16d8975749d67
