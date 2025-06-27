@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27830 / 37897
+Progress: 27831 / 37897
 
-- `2025-06-25T21:24:21Z` — **Ava Chen**: feat: Add read-replica routing guidance in docs behind feature flag
 - `2025-06-26T01:06:01Z` — **Ava Chen**: Update CI to build AI docker image (#1792)
 - `2025-06-26T02:29:34Z` — **Ava Chen**: perf: Optimize vector similarity search filters by org across packages
 - `2025-06-26T02:39:03Z` — **Marcus Webb**: refactor: Refactor authentication service architecture
@@ -44,3 +43,4 @@ Progress: 27830 / 37897
 - `2025-06-27T03:07:34Z` — **Theo Martin**: Update ADR for vector database choice
 - `2025-06-27T04:28:55Z` — **Ava Chen**: fix: Fix RAG retriever empty corpus fallback with better error codes
 - `2025-06-27T05:30:53Z` — **Jonah Blake**: perf: Cache embedding results for duplicate chunks across packages
+- `2025-06-27T07:06:12Z` — **Priya Nair**: perf: Cache embedding results for duplicate chunks across packages

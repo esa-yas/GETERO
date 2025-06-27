@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27830
-- when: 2025-06-27T05:30:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27831
+- when: 2025-06-27T07:06:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 2
 - kind: perf
 - message: perf: Cache embedding results for duplicate chunks across packages
-- checksum: 98d84f29500ee73d3945448e49267de2c6fc6afdeff18298cea61210f2ffb900
+- checksum: 927fe888c243cc5144612271b3a9746a233fffbeaa1b672ded5063c287dbb3bf
