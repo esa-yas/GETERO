@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27845
-- when: 2025-06-27T10:55:43Z
+- commit_index: 27846
+- when: 2025-06-27T12:01:44Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 2
 - kind: perf
-- message: Tune Postgres work_mem for report queries
-- checksum: be5ad174725214eeb4a0f364ff69736af2e573cc97a401ba838ae41e8ccdc022
+- message: perf: Reduce AI cold-start with model warm pool notes
+- checksum: e91be28cbbcf526470d4fb48105f004932996e7affaa7577fa3f0cf955789bbd
