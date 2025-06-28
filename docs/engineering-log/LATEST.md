@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27861
-- when: 2025-06-28T08:43:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27862
+- when: 2025-06-28T11:32:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 2
-- kind: perf
-- message: Parallelize analytics snapshot workers behind feature flag
-- checksum: 737410f21f03e4131486ae115227b671e0f464448375b36df381988a155c6d76
+- kind: chore
+- message: Bump Next.js to patched security release with better error codes
+- checksum: af22001c1529d49716a1bd3cf4ffe4d8da1327f6885046909541b7874673e948
