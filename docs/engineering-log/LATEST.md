@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27867
-- when: 2025-06-28T12:54:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27868
+- when: 2025-06-28T13:24:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: feat
-- message: Add learning analytics completion funnels after incident review
-- checksum: 5b66ad539d391cbffe52543e8a844d4081d8de71b88e83f05a57dd1259f84fe0
+- message: feat: Add project analytics burndown endpoints
+- checksum: f4e41c9c250790858d9c7dd00c54f8708cd7f07ee4876bc1ade15f26ed1c13c2
