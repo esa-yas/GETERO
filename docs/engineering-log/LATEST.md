@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27859
-- when: 2025-06-27T23:05:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27860
+- when: 2025-06-28T08:17:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: test
-- message: Add AI health and rag unit tests in API gateway
-- checksum: 91b9edb7bbc919493070484a2bdf040dd2362bd4d136a18a653bd1e511f4c729
+- kind: chore
+- message: chore: Bump Next.js to patched security release
+- checksum: 2aeafbc2dd2fde0fee0363a37f90d51af9ecf629405f57cafddea41bed21efd9
