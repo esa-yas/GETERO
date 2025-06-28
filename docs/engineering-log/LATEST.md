@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27865
-- when: 2025-06-28T12:29:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27866
+- when: 2025-06-28T12:37:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add distributed tracing hooks across packages
-- checksum: 7b65353a6b76e7149fc73d046c6ec8d3ad58254f227d7d507024a16260efec76
+- kind: fix
+- message: Fix AI JWT forwarding tenant claim
+- checksum: b68ea165ff53d657f42f21ca3aa57121296669d12ddf1aa6319bb8d7d51cbd36
