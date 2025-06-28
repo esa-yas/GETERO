@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27862 / 37897
+Progress: 27863 / 37897
 
-- `2025-06-26T20:01:46Z` — **Marcus Webb**: perf: Reduce AI cold-start with model warm pool notes
 - `2025-06-26T20:02:36Z` — **Marcus Webb**: refactor: Modularize LangChain tool registrations behind feature flag
 - `2025-06-26T20:24:12Z` — **Marcus Webb**: Add workflow runner failure-path tests (#1825)
 - `2025-06-26T20:31:14Z` — **Marcus Webb**: Extract AI client gateway from API modules for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 27862 / 37897
 - `2025-06-28T08:17:44Z` — **Elena Rossi**: chore: Bump Next.js to patched security release
 - `2025-06-28T08:43:11Z` — **Elena Rossi**: Parallelize analytics snapshot workers behind feature flag
 - `2025-06-28T11:32:57Z` — **Leo Petrov**: Bump Next.js to patched security release with better error codes
+- `2025-06-28T12:00:52Z` — **Diego Alvarez**: Add allowlist for outbound AI tool calls
