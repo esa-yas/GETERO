@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27870
-- when: 2025-06-28T19:20:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27871
+- when: 2025-06-28T20:16:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 2
-- kind: feat
-- message: Add read-replica routing guidance in docs across packages
-- checksum: 5866f556b3656ccff94a21b620140db8321cd110a2c12942f4d9e2ba5b6749a7
+- kind: refactor
+- message: Refactor authentication service architecture in API gateway
+- checksum: e259b0b5526a48cb4540e9fcf6294790858f8ca6ab2e2a3311cb676320b0102b
