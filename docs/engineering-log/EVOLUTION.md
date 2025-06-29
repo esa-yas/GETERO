@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27877 / 37897
+Progress: 27878 / 37897
 
-- `2025-06-27T09:06:43Z` — **Theo Martin**: Fix Grafana dashboard JSON invalid panel
 - `2025-06-27T09:07:27Z` — **Elena Rossi**: refactor: Extract AI client gateway from API modules
 - `2025-06-27T09:39:32Z` — **Amira Hassan**: fix: Fix k8s probe path mismatch for AI service after incident review
 - `2025-06-27T09:44:24Z` — **Ava Chen**: Add RAG document ingest pipeline
@@ -44,3 +43,4 @@ Progress: 27877 / 37897
 - `2025-06-29T07:34:09Z` — **Jonah Blake**: feat: Add revenue analytics aggregation jobs with better error codes
 - `2025-06-29T07:48:07Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine
 - `2025-06-29T09:32:48Z` — **Amira Hassan**: security: Add allowlist for outbound AI tool calls
+- `2025-06-29T10:15:04Z` — **Amira Hassan**: docs: Update ADR for vector database choice for multi-tenant path
