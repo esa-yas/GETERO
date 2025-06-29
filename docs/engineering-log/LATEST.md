@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27872
-- when: 2025-06-28T23:03:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27873
+- when: 2025-06-29T04:51:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix RAG retriever empty corpus fallback
-- checksum: ed81b1945e2bcfc55a51555fcdaea82313b26d5a65308f9cd0ab3952135772b9
+- kind: feat
+- message: feat: Add project analytics burndown endpoints with better error codes
+- checksum: 08626a5609d9756a04115fb8a12c5d5dd26e3d5c9dc121bc0854d1d5bee33570
