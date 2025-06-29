@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27882
-- when: 2025-06-29T13:43:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27883
+- when: 2025-06-29T16:38:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix analytics timezone bucket edges for multi-tenant path
-- checksum: 7a5810c255e9331bfd3f32ead4bd737e3ec73a1ed7d389cd2767da7be447cf44
+- kind: feat
+- message: Add Kubernetes deployment manifests across packages
+- checksum: 1230658d1609f3693df0db32e702fb4a0d8a66ce6ffd6d72113706106566cf9b
