@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27873
-- when: 2025-06-29T04:51:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27874
+- when: 2025-06-29T05:08:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: feat
-- message: feat: Add project analytics burndown endpoints with better error codes
-- checksum: 08626a5609d9756a04115fb8a12c5d5dd26e3d5c9dc121bc0854d1d5bee33570
+- kind: security
+- message: Isolate vector namespaces per organization for multi-tenant path
+- checksum: 65065ba954d5c92f0ac3d7ea41363735009856eb9a47a0c50cea4a14ed6dea90
