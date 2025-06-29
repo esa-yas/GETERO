@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27883
-- when: 2025-06-29T16:38:25Z
+- commit_index: 27884
+- when: 2025-06-29T23:35:53Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 2
-- kind: feat
-- message: Add Kubernetes deployment manifests across packages
-- checksum: 1230658d1609f3693df0db32e702fb4a0d8a66ce6ffd6d72113706106566cf9b
+- kind: test
+- message: Add load test fixtures for KPI endpoints
+- checksum: 3c518a553282dcb59ea8e272d3c01aca45b36ec9bf279b14c98aa8268a2b7e44
