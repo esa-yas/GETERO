@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27876 / 37897
+Progress: 27877 / 37897
 
-- `2025-06-27T08:53:07Z` — **Theo Martin**: feat: Add project analytics burndown endpoints for multi-tenant path
 - `2025-06-27T09:06:43Z` — **Theo Martin**: Fix Grafana dashboard JSON invalid panel
 - `2025-06-27T09:07:27Z` — **Elena Rossi**: refactor: Extract AI client gateway from API modules
 - `2025-06-27T09:39:32Z` — **Amira Hassan**: fix: Fix k8s probe path mismatch for AI service after incident review
@@ -44,3 +43,4 @@ Progress: 27876 / 37897
 - `2025-06-29T05:08:12Z` — **Riley Brooks**: Isolate vector namespaces per organization for multi-tenant path
 - `2025-06-29T07:34:09Z` — **Jonah Blake**: feat: Add revenue analytics aggregation jobs with better error codes
 - `2025-06-29T07:48:07Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine
+- `2025-06-29T09:32:48Z` — **Amira Hassan**: security: Add allowlist for outbound AI tool calls
