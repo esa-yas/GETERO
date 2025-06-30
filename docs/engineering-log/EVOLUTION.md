@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27915 / 37897
+Progress: 27916 / 37897
 
-- `2025-06-29T07:48:07Z` — **Amira Hassan**: feat: Add LangGraph assistant state machine
 - `2025-06-29T09:32:48Z` — **Amira Hassan**: security: Add allowlist for outbound AI tool calls
 - `2025-06-29T10:15:04Z` — **Amira Hassan**: docs: Update ADR for vector database choice for multi-tenant path
 - `2025-06-29T10:44:41Z` — **Leo Petrov**: security: Enforce SSO session policy scaffolding in API gateway
@@ -44,3 +43,4 @@ Progress: 27915 / 37897
 - `2025-06-30T15:54:11Z` — **Elena Rossi**: chore: Update CI to build AI docker image for multi-tenant path
 - `2025-06-30T17:05:14Z` — **Hannah Lind**: test: Add AI health and rag unit tests
 - `2025-06-30T17:40:43Z` — **Hannah Lind**: Extract AI client gateway from API modules in API gateway
+- `2025-06-30T20:37:08Z` — **Noah Okonkwo**: Document AI microservice threat model after incident review
