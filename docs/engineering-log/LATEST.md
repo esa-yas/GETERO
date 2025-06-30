@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27895
-- when: 2025-06-30T09:38:46Z
+- commit_index: 27896
+- when: 2025-06-30T10:26:48Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add analytics aggregation integration tests with better error codes
-- checksum: 350eaed03f41e6aea8294ee08defc949ac25368ce80dc90357f493b355886dc2
+- kind: feat
+- message: feat: Add AI-generated executive report endpoint behind feature flag
+- checksum: e36fcf9446849fa6b39244a3243bab6dfeda885bf307337fcca43053c2d03ca3
