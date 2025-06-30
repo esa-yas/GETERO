@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27916
-- when: 2025-06-30T20:37:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27917
+- when: 2025-06-30T21:42:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 2
-- kind: docs
-- message: Document AI microservice threat model after incident review
-- checksum: 1f7577432b72b1b9c6076a6a8f4dca591a1ce0b4e573a8874d8c2b672bfc6218
+- kind: fix
+- message: fix: Fix analytics timezone bucket edges behind feature flag
+- checksum: b455685a80190441444ac16c9f3273faf698ca6e39db43e74acc4507adedd94e
