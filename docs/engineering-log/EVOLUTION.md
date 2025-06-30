@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27902 / 37897
+Progress: 27903 / 37897
 
-- `2025-06-28T12:00:52Z` — **Diego Alvarez**: Add allowlist for outbound AI tool calls
 - `2025-06-28T12:25:46Z` — **Sofia Park**: test: Add load test fixtures for KPI endpoints (#1864)
 - `2025-06-28T12:29:50Z` — **Elena Rossi**: feat: Add distributed tracing hooks across packages
 - `2025-06-28T12:37:26Z` — **Sofia Park**: Fix AI JWT forwarding tenant claim
@@ -44,3 +43,4 @@ Progress: 27902 / 37897
 - `2025-06-30T11:02:21Z` — **Kai Nakamura**: perf: Optimize vector similarity search filters by org for multi-tenant path
 - `2025-06-30T11:10:42Z` — **Theo Martin**: refactor: Modularize LangChain tool registrations in API gateway
 - `2025-06-30T12:05:47Z` — **Amira Hassan**: Add project analytics burndown endpoints behind feature flag
+- `2025-06-30T13:06:33Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons with better error codes
