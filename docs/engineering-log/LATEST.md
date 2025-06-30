@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27914
-- when: 2025-06-30T17:05:14Z
+- commit_index: 27915
+- when: 2025-06-30T17:40:43Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 2
-- kind: test
-- message: test: Add AI health and rag unit tests
-- checksum: a2e4e24aa70fc51e26f74d56163a5036c3ad779867e6496b4167472e809d6720
+- kind: refactor
+- message: Extract AI client gateway from API modules in API gateway
+- checksum: bb87d0e7ab0579395f61dd0f05f1470db1ba980e4a638f2e8377d9fcbce5d43b
