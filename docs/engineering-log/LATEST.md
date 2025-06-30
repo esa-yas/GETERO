@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27887
-- when: 2025-06-30T06:41:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27888
+- when: 2025-06-30T07:01:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
-- kind: test
-- message: Add load test fixtures for KPI endpoints in API gateway
-- checksum: 09977ed5a7f85333084ba9d43ec70af35e27f408f568e255e814b8e7c6a22a87
+- kind: refactor
+- message: refactor: Extract AI client gateway from API modules
+- checksum: 3643040c345b51944ea568b2a429d052f664c76353aedf788b84fa223060c5e7
