@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27910
-- when: 2025-06-30T14:49:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27911
+- when: 2025-06-30T15:22:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 2
 - kind: fix
-- message: Fix AI JWT forwarding tenant claim for multi-tenant path
-- checksum: ea5e26841e18707bcb9a79ee96d1c59715d693899bb674c8957246a61da84954
+- message: fix: Fix Grafana dashboard JSON invalid panel
+- checksum: 5ce949a83e8c3b755c6a9f55f45b83d662fc28d78d2d7e82891b896bd53e6699
