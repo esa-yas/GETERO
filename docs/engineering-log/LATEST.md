@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27901
-- when: 2025-06-30T11:10:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27902
+- when: 2025-06-30T12:05:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 2
-- kind: refactor
-- message: refactor: Modularize LangChain tool registrations in API gateway
-- checksum: c2da7e1714bfc106fc9ae8cf145a92713036be409d32971ddfb8ed4d7bd197b5
+- kind: feat
+- message: Add project analytics burndown endpoints behind feature flag
+- checksum: d8f4ceccb345ccf1c7e94f8530d0ef583338163ede4a5bbdd3cf5017d4aa5b9a
