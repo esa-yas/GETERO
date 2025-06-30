@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27911
-- when: 2025-06-30T15:22:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27912
+- when: 2025-06-30T15:39:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 2
-- kind: fix
-- message: fix: Fix Grafana dashboard JSON invalid panel
-- checksum: 5ce949a83e8c3b755c6a9f55f45b83d662fc28d78d2d7e82891b896bd53e6699
+- kind: feat
+- message: Add vector store abstraction for knowledge docs (#1912)
+- checksum: eefe8361dbfc88e1243d4d8e9fd47502df6212b60fda54a0bfb49640dc6f52bf
