@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27905
-- when: 2025-06-30T13:48:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27906
+- when: 2025-06-30T13:56:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 2
 - kind: feat
-- message: feat: Introduce AI microservice FastAPI scaffold across packages
-- checksum: af69da93eba46b267b3cfd32485598a37f24956efed3c4c5359cbd3abafc0151
+- message: feat: Add project analytics burndown endpoints
+- checksum: 5d5199371266ef7653071d61c1ded50da4621bcb6b3acbd1563f742e0b6c4f17
