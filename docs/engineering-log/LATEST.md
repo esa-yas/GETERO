@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27897
-- when: 2025-06-30T10:39:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27898
+- when: 2025-06-30T10:40:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 2
-- kind: refactor
-- message: Simplify vector metadata schema mapping behind feature flag
-- checksum: f03701f7d19c72dfad9febfcb6fe86ce85d9b1d6134492a50fb4e269954d2187
+- kind: fix
+- message: fix: Fix k8s probe path mismatch for AI service for multi-tenant path
+- checksum: 5bc6703b8fd2d9c8275e8d5634c8f4d8f92e97f289b0eab0606182fb94b1a5d7
