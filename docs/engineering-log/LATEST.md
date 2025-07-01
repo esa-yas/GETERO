@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27952
-- when: 2025-07-01T23:37:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27953
+- when: 2025-07-01T23:45:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced SSO OIDC enterprise mappings behind feature flag
-- checksum: 1046b01602e6f088238aa0bc06afcd37d30133233859ac4809192d8ed641f9e5
+- message: feat: Add mobile offline cache for task boards after incident review
+- checksum: 72c50927e1dd24e3482b85a65d6108517e7b167c189e4385a286fc55cb243c3e
