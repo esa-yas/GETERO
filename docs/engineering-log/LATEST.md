@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27937
-- when: 2025-07-01T12:57:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27938
+- when: 2025-07-01T13:28:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: 6c1c9e138fe31a3ff1308a0f89f9654df0334eef7c0366c987ee6bc4ab111e23
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules across packages
+- checksum: 901d7fd192bdf076c1743795f4a592edecb71f56fd1492a953aad8009009d007
