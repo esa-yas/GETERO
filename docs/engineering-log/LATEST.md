@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27921
-- when: 2025-07-01T07:40:22Z
+- commit_index: 27922
+- when: 2025-07-01T08:13:15Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 16a428a08d16a480286380080f217d20d12ee14e0217302656e6ec1b855cfe5d
+- kind: test
+- message: test: Expand security regression pack for RBAC for multi-tenant path
+- checksum: deb48df41b6393b5a1dc948e962c08d63a92c55a587c11af0bb7b944c50fea23
