@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27944
-- when: 2025-07-01T16:07:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27945
+- when: 2025-07-01T17:18:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout (#1944)
-- checksum: 30d05e7c60c60760dfad8ddf5817360a45db6a651ea2de19f2cd9865f8983079
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 1ab63cd939ad5d7bfa2f419f124f9ff0c7931d6de82cfcef65577e1dededac30
