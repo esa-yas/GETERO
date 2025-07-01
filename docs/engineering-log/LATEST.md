@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27951
-- when: 2025-07-01T20:02:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27952
+- when: 2025-07-01T23:37:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: a19dcd81ab4ed340947c5fbe30e8696309172004bc516a99efd8384c8411f5b6
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings behind feature flag
+- checksum: 1046b01602e6f088238aa0bc06afcd37d30133233859ac4809192d8ed641f9e5
