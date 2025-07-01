@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27947 / 37897
+Progress: 27948 / 37897
 
-- `2025-06-30T14:41:13Z` — **Marcus Webb**: Add workflow runner failure-path tests
 - `2025-06-30T14:44:31Z` — **Riley Brooks**: Fix Redis cache stampede on KPI endpoints
 - `2025-06-30T14:49:12Z` — **Riley Brooks**: Fix AI JWT forwarding tenant claim for multi-tenant path
 - `2025-06-30T15:22:49Z` — **Kai Nakamura**: fix: Fix Grafana dashboard JSON invalid panel
@@ -44,3 +43,4 @@ Progress: 27947 / 37897
 - `2025-07-01T17:18:27Z` — **Noah Okonkwo**: fix: Fix SCIM patch merge for nested attributes
 - `2025-07-01T17:59:19Z` — **Jonah Blake**: refactor: Normalize observability label cardinality
 - `2025-07-01T18:04:42Z` — **Sofia Park**: Update CODEOWNERS for mobile team
+- `2025-07-01T18:11:16Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect
