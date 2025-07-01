@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27942 / 37897
+Progress: 27943 / 37897
 
-- `2025-06-30T13:06:33Z` — **Marcus Webb**: feat: Add AI tutoring agent for LMS lessons with better error codes
 - `2025-06-30T13:40:19Z` — **Marcus Webb**: Align compose healthchecks across services for multi-tenant path
 - `2025-06-30T13:48:34Z` — **Marcus Webb**: feat: Introduce AI microservice FastAPI scaffold across packages
 - `2025-06-30T13:56:01Z` — **Jonah Blake**: feat: Add project analytics burndown endpoints
@@ -44,3 +43,4 @@ Progress: 27942 / 37897
 - `2025-07-01T14:41:31Z` — **Marcus Webb**: security: Patch dependency CVE in auth crypto stack
 - `2025-07-01T15:00:39Z` — **Hannah Lind**: Consolidate entitlement checks across modules after incident review
 - `2025-07-01T15:36:41Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0 with better error codes
+- `2025-07-01T15:43:13Z` — **Hannah Lind**: test: Expand security regression pack for RBAC
