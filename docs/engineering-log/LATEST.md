@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27923
-- when: 2025-07-01T09:04:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 27924
+- when: 2025-07-01T09:14:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 1882c9dfb73927a549f90531fcbf64d6890265d41da8a6f078ebefdff36d6ca6
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 6a915133c5c874e9c99a2e73af01b47e51d552b6bcf2b4ceff2238b1bb5ad3bb
