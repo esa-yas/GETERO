@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27933 / 37897
+Progress: 27934 / 37897
 
-- `2025-06-30T08:26:35Z` — **Kai Nakamura**: fix: Fix embedding batch size overflow
 - `2025-06-30T09:38:46Z` — **Kai Nakamura**: Add analytics aggregation integration tests with better error codes
 - `2025-06-30T10:26:48Z` — **Kai Nakamura**: feat: Add AI-generated executive report endpoint behind feature flag
 - `2025-06-30T10:39:21Z` — **Elena Rossi**: Simplify vector metadata schema mapping behind feature flag
@@ -44,3 +43,4 @@ Progress: 27933 / 37897
 - `2025-07-01T10:38:36Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes
 - `2025-07-01T10:41:16Z` — **Noah Okonkwo**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-07-01T11:26:46Z` — **Elena Rossi**: Rotate example secrets and document vault usage
+- `2025-07-01T11:42:59Z` — **Sofia Park**: Simplify release train documentation structure (#1934)
