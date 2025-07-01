@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27945
-- when: 2025-07-01T17:18:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27946
+- when: 2025-07-01T17:59:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 1ab63cd939ad5d7bfa2f419f124f9ff0c7931d6de82cfcef65577e1dededac30
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: cf9cb978a7aafbd39b848936098db972ba882dee6e9314086dced8536565702a
