@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27953
-- when: 2025-07-01T23:45:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27954
+- when: 2025-07-01T23:55:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards after incident review
-- checksum: 72c50927e1dd24e3482b85a65d6108517e7b167c189e4385a286fc55cb243c3e
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack (#1954)
+- checksum: e6c0466ace6f578889ffd3390e98078b6a6a06d31a908ef1c55aa12a45cd4be3
