@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27943
-- when: 2025-07-01T15:43:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27944
+- when: 2025-07-01T16:07:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 62cd367829c20fc503a7edd4d9ba0f9868fc0db212c5c5d2df35d4ea0966d06f
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#1944)
+- checksum: 30d05e7c60c60760dfad8ddf5817360a45db6a651ea2de19f2cd9865f8983079
