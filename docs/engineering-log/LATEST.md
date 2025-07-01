@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27950
-- when: 2025-07-01T18:51:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27951
+- when: 2025-07-01T20:02:46Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests (#1950)
-- checksum: db7836bda7fa03e1ee68355fed0378cc47f6c07f5ea1e2d60fa4ddd4f6b7214c
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: a19dcd81ab4ed340947c5fbe30e8696309172004bc516a99efd8384c8411f5b6
