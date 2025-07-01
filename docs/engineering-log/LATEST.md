@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27941
-- when: 2025-07-01T15:00:39Z
+- commit_index: 27942
+- when: 2025-07-01T15:36:41Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules after incident review
-- checksum: c1c38e96f1c341cc8616f6bb466ac8c6734c14400a39cb0b03dad8aeaaa5c6d0
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 with better error codes
+- checksum: 099a0ab2eaac2fe7635d30b85e7bc07365117fd1fd930412be1ccef4b12f5b4f
