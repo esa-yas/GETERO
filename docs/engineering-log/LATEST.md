@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27946
-- when: 2025-07-01T17:59:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 27947
+- when: 2025-07-01T18:04:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: cf9cb978a7aafbd39b848936098db972ba882dee6e9314086dced8536565702a
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: d14579363062aca4bb0f5e37caeb524d7fd480ccd90917e2de3579f5185e84c3
