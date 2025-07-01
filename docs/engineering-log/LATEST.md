@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27948
-- when: 2025-07-01T18:11:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27949
+- when: 2025-07-01T18:29:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: de887c5e41df3a163c75f97e45ff559ea560733d4084c43a95209658b62dda0d
+- kind: chore
+- message: chore: Bump infrastructure base images for multi-tenant path
+- checksum: 2182460b386d0a1262a60dacd22c57d69988f868d30073657c97f93c9ff0f295
