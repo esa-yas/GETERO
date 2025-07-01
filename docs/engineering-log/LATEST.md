@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27918
-- when: 2025-07-01T02:24:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27919
+- when: 2025-07-01T03:10:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores for multi-tenant path
-- checksum: cc56e322ee8cd84a5bc8303f239153c2dadb780e09cde0754ebdd4689d20fc0c
+- kind: security
+- message: Enforce step-up auth for role elevation (#1919)
+- checksum: bcacc567928147996682d8ee21de1f02b81eec8e847104cc5fc03ad7616ed2bc
