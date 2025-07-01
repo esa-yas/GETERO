@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27920
-- when: 2025-07-01T06:33:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27921
+- when: 2025-07-01T07:40:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: d56ad608c08c11d3751f0d40db501e34093a2a4bc5e432cbc4d92dfabc54b88a
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 16a428a08d16a480286380080f217d20d12ee14e0217302656e6ec1b855cfe5d
