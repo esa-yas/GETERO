@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27922
-- when: 2025-07-01T08:13:15Z
+- commit_index: 27923
+- when: 2025-07-01T09:04:42Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC for multi-tenant path
-- checksum: deb48df41b6393b5a1dc948e962c08d63a92c55a587c11af0bb7b944c50fea23
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: 1882c9dfb73927a549f90531fcbf64d6890265d41da8a6f078ebefdff36d6ca6
