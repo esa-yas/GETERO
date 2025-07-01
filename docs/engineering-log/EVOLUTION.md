@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27930 / 37897
+Progress: 27931 / 37897
 
-- `2025-06-30T08:00:02Z` — **Diego Alvarez**: Extract AI client gateway from API modules
 - `2025-06-30T08:11:39Z` — **Sofia Park**: perf: Tune Postgres work_mem for report queries
 - `2025-06-30T08:12:27Z` — **Leo Petrov**: feat: Add Kubernetes deployment manifests
 - `2025-06-30T08:26:35Z` — **Kai Nakamura**: fix: Fix embedding batch size overflow
@@ -44,3 +43,4 @@ Progress: 27930 / 37897
 - `2025-07-01T10:00:42Z` — **Ava Chen**: Add chaos testing hooks for notification bus
 - `2025-07-01T10:12:15Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus (#1929)
 - `2025-07-01T10:25:23Z` — **Diego Alvarez**: perf: Improve CDN cache headers for web assets behind feature flag
+- `2025-07-01T10:38:36Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes
