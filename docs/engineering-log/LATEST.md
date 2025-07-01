@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27928
-- when: 2025-07-01T10:00:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27929
+- when: 2025-07-01T10:12:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: a58b2c89462262060af2193586bb6b05326e75b9c9b1808eeda220618010c47f
+- message: feat: Add chaos testing hooks for notification bus (#1929)
+- checksum: 1ceab98554061925f89255a94fabd5ac8a344f8a946de8adc3973c2d36cae99d
