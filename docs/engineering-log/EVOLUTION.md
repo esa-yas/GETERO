@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27982 / 37897
+Progress: 27983 / 37897
 
-- `2025-07-01T15:43:13Z` — **Hannah Lind**: test: Expand security regression pack for RBAC
 - `2025-07-01T16:07:25Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout (#1944)
 - `2025-07-01T17:18:27Z` — **Noah Okonkwo**: fix: Fix SCIM patch merge for nested attributes
 - `2025-07-01T17:59:19Z` — **Jonah Blake**: refactor: Normalize observability label cardinality
@@ -44,3 +43,4 @@ Progress: 27982 / 37897
 - `2025-07-02T18:01:02Z` — **Priya Nair**: test: Add e2e smoke for production compose profile across packages
 - `2025-07-02T18:30:12Z` — **Grace Osei**: feat: Add session device management policies after incident review
 - `2025-07-02T22:42:51Z` — **Diego Alvarez**: Deduplicate shared DTO packages for mobile
+- `2025-07-02T23:45:11Z` — **Ava Chen**: Fix duplicate push notification delivery
