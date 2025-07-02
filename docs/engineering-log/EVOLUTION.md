@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27962 / 37897
+Progress: 27963 / 37897
 
-- `2025-07-01T09:04:42Z` — **Grace Osei**: Align semantic version to 4.0.0
 - `2025-07-01T09:14:10Z` — **Ava Chen**: feat: Add bulk data export jobs with audit trail
 - `2025-07-01T09:24:03Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints
 - `2025-07-01T09:34:04Z` — **Jonah Blake**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 27962 / 37897
 - `2025-07-02T04:55:16Z` — **Diego Alvarez**: Add Flutter mobile authentication flow (#1960)
 - `2025-07-02T06:58:00Z` — **Priya Nair**: refactor: Refactor mobile networking interceptors with better error codes
 - `2025-07-02T07:51:55Z` — **Riley Brooks**: docs: Finalize production readiness guide
+- `2025-07-02T07:56:39Z` — **Grace Osei**: Update changelog for 4.0 mature release with better error codes
