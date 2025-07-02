@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27970 / 37897
+Progress: 27971 / 37897
 
-- `2025-07-01T10:38:36Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes
 - `2025-07-01T10:41:16Z` — **Noah Okonkwo**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-07-01T11:26:46Z` — **Elena Rossi**: Rotate example secrets and document vault usage
 - `2025-07-01T11:42:59Z` — **Sofia Park**: Simplify release train documentation structure (#1934)
@@ -44,3 +43,4 @@ Progress: 27970 / 37897
 - `2025-07-02T11:06:04Z` — **Riley Brooks**: refactor: Simplify release train documentation structure for multi-tenant path
 - `2025-07-02T11:18:43Z` — **Elena Rossi**: chore: Refresh dependency audit suppressions
 - `2025-07-02T12:19:39Z` — **Elena Rossi**: chore: Refresh dependency audit suppressions in API gateway
+- `2025-07-02T14:35:28Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect (#1971)
