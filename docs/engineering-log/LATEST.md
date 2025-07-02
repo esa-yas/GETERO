@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27957
-- when: 2025-07-02T02:21:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 27958
+- when: 2025-07-02T03:26:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile behind feature flag
-- checksum: d21d533726969e9969c2b1e78d5f7e0da3fa4ea83c8cea59949acf98480ead09
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: 200415458aa6c794ffeafd3ac47d5e4e2f2d7f943114be248e5fcbe0681d6989
