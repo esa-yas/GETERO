@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27967
-- when: 2025-07-02T10:46:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27968
+- when: 2025-07-02T11:06:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release in API gateway
-- checksum: 39033c76ec83106ebe4dbc137f1f7312e2d84fbe7be867981b56fd204385164e
+- kind: refactor
+- message: refactor: Simplify release train documentation structure for multi-tenant path
+- checksum: 34a74c451caeec34d470166146ce94a7b103df3c5e84904554a96fbb7d3a3f44
