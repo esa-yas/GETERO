@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27975
-- when: 2025-07-02T16:03:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27976
+- when: 2025-07-02T16:28:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response behind feature flag
-- checksum: 27282fff26b46e883ac67cf5886f34a5aa3b118960d0c54eacb839ab77cea77f
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: d7fb3e19d96cc781dd289afb3163c22eb64beefeff5dcbfd8499b5d58009c46a
