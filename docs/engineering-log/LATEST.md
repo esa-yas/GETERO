@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27973
-- when: 2025-07-02T15:49:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 27974
+- when: 2025-07-02T15:54:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: 3525c5be3ceb921963fa532a89d688ff08b12389e5ca59c0cf9610b70e365e3f
+- kind: refactor
+- message: refactor: Normalize observability label cardinality after incident review
+- checksum: 3ab51bb4e208c259a6abf012aaff9efb8021a34ea18d1147fc3a24c80e02d489
