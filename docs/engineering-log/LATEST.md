@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27974
-- when: 2025-07-02T15:54:21Z
+- commit_index: 27975
+- when: 2025-07-02T16:03:10Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality after incident review
-- checksum: 3ab51bb4e208c259a6abf012aaff9efb8021a34ea18d1147fc3a24c80e02d489
+- kind: docs
+- message: docs: Improve operator runbooks for incident response behind feature flag
+- checksum: 27282fff26b46e883ac67cf5886f34a5aa3b118960d0c54eacb839ab77cea77f
