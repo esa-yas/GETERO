@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27978
-- when: 2025-07-02T16:40:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 27979
+- when: 2025-07-02T16:58:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile in API gateway
-- checksum: a750fe3bbd06f455db67a9f7b0f4d371ae1df59a99b7ccc90aba86043da092cc
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: a3422313c9fb74a1f98f0016fdabef024086c2961580c67b024d4f2879c6bfc2
