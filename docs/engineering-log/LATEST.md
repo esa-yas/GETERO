@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27954
-- when: 2025-07-01T23:55:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 27955
+- when: 2025-07-02T00:04:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack (#1954)
-- checksum: e6c0466ace6f578889ffd3390e98078b6a6a06d31a908ef1c55aa12a45cd4be3
+- kind: fix
+- message: Fix export job memory spike on large tenants with better error codes
+- checksum: 0090410c57ffed390349e7bd4b8f0bbb776f25e217bfe2ddfb4d5f61637ca13a
