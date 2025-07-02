@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27966
-- when: 2025-07-02T08:55:24Z
+- commit_index: 27967
+- when: 2025-07-02T10:46:40Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack after incident review
-- checksum: a653bff2d4de0e192e4051b90b46868d90fd758bafc484dbaaaea6eba252eb89
+- kind: docs
+- message: Update changelog for 4.0 mature release in API gateway
+- checksum: 39033c76ec83106ebe4dbc137f1f7312e2d84fbe7be867981b56fd204385164e
