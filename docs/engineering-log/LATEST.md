@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27979
-- when: 2025-07-02T16:58:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27980
+- when: 2025-07-02T18:01:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: a3422313c9fb74a1f98f0016fdabef024086c2961580c67b024d4f2879c6bfc2
+- kind: test
+- message: test: Add e2e smoke for production compose profile across packages
+- checksum: d802cf3b183ce7f439710736f1c9e089ef61c654ee4067eea0c4753cdb348b6d

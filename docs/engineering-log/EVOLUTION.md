@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 27979 / 37897
+Progress: 27980 / 37897
 
-- `2025-07-01T14:41:31Z` — **Marcus Webb**: security: Patch dependency CVE in auth crypto stack
 - `2025-07-01T15:00:39Z` — **Hannah Lind**: Consolidate entitlement checks across modules after incident review
 - `2025-07-01T15:36:41Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0 with better error codes
 - `2025-07-01T15:43:13Z` — **Hannah Lind**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 27979 / 37897
 - `2025-07-02T16:29:48Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-07-02T16:40:48Z` — **Kai Nakamura**: Add e2e smoke for production compose profile in API gateway
 - `2025-07-02T16:58:50Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants
+- `2025-07-02T18:01:02Z` — **Priya Nair**: test: Add e2e smoke for production compose profile across packages
