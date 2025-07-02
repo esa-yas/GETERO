@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27955
-- when: 2025-07-02T00:04:24Z
+- commit_index: 27956
+- when: 2025-07-02T00:38:33Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants with better error codes
-- checksum: 0090410c57ffed390349e7bd4b8f0bbb776f25e217bfe2ddfb4d5f61637ca13a
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: 705811d83300e461998d961150ff7ccece0cabe15b5b22744e1a2c07e0717f6e
