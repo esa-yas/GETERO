@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27956
-- when: 2025-07-02T00:38:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 27957
+- when: 2025-07-02T02:21:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: 705811d83300e461998d961150ff7ccece0cabe15b5b22744e1a2c07e0717f6e
+- kind: test
+- message: Add e2e smoke for production compose profile behind feature flag
+- checksum: d21d533726969e9969c2b1e78d5f7e0da3fa4ea83c8cea59949acf98480ead09
