@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27959
-- when: 2025-07-02T04:11:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27960
+- when: 2025-07-02T04:55:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: cffad7f008b970e997cb41070c4d58efc21a3195aba101c02c69b201016234a0
+- message: Add Flutter mobile authentication flow (#1960)
+- checksum: ccfc61d2929bf8a6258b80b7744821ee17a09186d4784832e7b2eb986e0f739d
