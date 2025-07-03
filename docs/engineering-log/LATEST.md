@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27985
-- when: 2025-07-03T02:32:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 27986
+- when: 2025-07-03T03:10:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests (#1985)
-- checksum: 95835e17a83af4204a7bea676eecb4e02e04024ad4b698e6d65ad4f5919ad2fa
+- kind: feat
+- message: Add bulk data export jobs with audit trail
+- checksum: 4e3c189e1e6a29345ac88089e78880b5f8146e33df7febe30c74ef86e18b430f
