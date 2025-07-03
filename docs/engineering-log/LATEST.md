@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27984
-- when: 2025-07-03T01:55:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27985
+- when: 2025-07-03T02:32:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 3b2b71be23d3129be1b5ce74feca45ccd0dbc1df968754038249da42be87edea
+- kind: security
+- message: Strengthen tenant isolation integration tests (#1985)
+- checksum: 95835e17a83af4204a7bea676eecb4e02e04024ad4b698e6d65ad4f5919ad2fa
