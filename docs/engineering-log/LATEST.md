@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28004
-- when: 2025-07-03T19:44:43Z
+- commit_index: 28005
+- when: 2025-07-03T23:09:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process across packages
-- checksum: 6a13a510b9e130edd44865bab5583f9ea83211e8ae941012a976e8bebf8041b7
+- kind: refactor
+- message: Refactor mobile networking interceptors across packages
+- checksum: 98efd343275ab52278f7e497040b42ed8d6e81b3b281ca19d155fef879a6a324
