@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28003
-- when: 2025-07-03T19:35:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28004
+- when: 2025-07-03T19:44:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: 18a9d22f9c3cf83bd9e0d432d3a6ae383b39b53b89a936176e6378901da48a54
+- kind: docs
+- message: docs: Document mobile release signing process across packages
+- checksum: 6a13a510b9e130edd44865bab5583f9ea83211e8ae941012a976e8bebf8041b7
