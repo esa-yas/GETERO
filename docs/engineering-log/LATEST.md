@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27994
-- when: 2025-07-03T14:18:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27995
+- when: 2025-07-03T15:21:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 3e3515ab2fd5fc1e4b38701ac4b5e61d9e3ef8c03a9473e598cc259464561641
+- kind: test
+- message: test: Add chaos suite for redis failover path across packages
+- checksum: ed99786232327b5321c1fc2bac349037093e8a8dc560349b22c9c112ac3aaeb4
