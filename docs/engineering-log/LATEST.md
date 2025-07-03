@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27983
-- when: 2025-07-02T23:45:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27984
+- when: 2025-07-03T01:55:39Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 37f428901823cf70abff8a07fdf4a311eaba69398d841d46bc08fd5f31c0eb1f
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 3b2b71be23d3129be1b5ce74feca45ccd0dbc1df968754038249da42be87edea
