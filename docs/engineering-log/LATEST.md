@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27999
-- when: 2025-07-03T17:15:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28000
+- when: 2025-07-03T17:20:30Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts in API gateway
-- checksum: cfd52f7df8d5afca4320f33da048c2947139feeb33ebc450ee59b9313fbc7d99
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: e8fcdbeffe20e33d4f193192b1720f03a23e60f98b9d86275697bf12d7e493a4
