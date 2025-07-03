@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27998
-- when: 2025-07-03T17:09:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 27999
+- when: 2025-07-03T17:15:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation (#1998)
-- checksum: 3c852916b6fc829d8dced895018e076dc252bb5b91bfc629427be1f0ac1d5a4b
+- kind: fix
+- message: Fix animation jank on analytics charts in API gateway
+- checksum: cfd52f7df8d5afca4320f33da048c2947139feeb33ebc450ee59b9313fbc7d99
