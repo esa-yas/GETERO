@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27997
-- when: 2025-07-03T16:22:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 27998
+- when: 2025-07-03T17:09:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: security
-- message: security: Add virus-scan hook interface for uploads across packages
-- checksum: e094c1b786ec7a607bf7e2941af77a5708d27700ad0a513613d272b97d5bec41
+- message: Enforce step-up auth for role elevation (#1998)
+- checksum: 3c852916b6fc829d8dced895018e076dc252bb5b91bfc629427be1f0ac1d5a4b
