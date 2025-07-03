@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27986
-- when: 2025-07-03T03:10:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 27987
+- when: 2025-07-03T03:26:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail
-- checksum: 4e3c189e1e6a29345ac88089e78880b5f8146e33df7febe30c74ef86e18b430f
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: c3e86339a7f7c7e8a172e5787491214a1a8fc650f8442b0db7095acf364244f0
