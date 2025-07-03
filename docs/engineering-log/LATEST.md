@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27989
-- when: 2025-07-03T09:21:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 27990
+- when: 2025-07-03T10:13:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores with better error codes
-- checksum: 8ac506513044426f2c13913a5e0810690e617c72584633e9bfc8181f301b18e1
+- kind: security
+- message: security: Enforce step-up auth for role elevation for multi-tenant path
+- checksum: 0af49a1474d2968f6a0707bb5551ed3ee752f5327ea144865ae39cef53a09b31
