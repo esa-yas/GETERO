@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 27991
-- when: 2025-07-03T10:18:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 27992
+- when: 2025-07-03T12:56:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: b0d049a4f535e8a39e4a55edc678e00248b7d84e76dbc9520ef2b8a07fd9f1b8
+- kind: test
+- message: test: Add chaos suite for redis failover path after incident review
+- checksum: 9c5d81d7ea73f7a27561152e7d87d91d5311bcde34561a72601dab6d31b6d1ce
