@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28025
-- when: 2025-07-04T16:54:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28026
+- when: 2025-07-04T17:41:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack for multi-tenant path
-- checksum: d3cb9f8e1bae3f24638f9e6fe26f2483f327f1d4d8a8bf72eab9551982fd43dc
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan in API gateway
+- checksum: 4fd5bd455305744dffb0a16b6f5cef54e418016740811489659350a1c5d4d203
