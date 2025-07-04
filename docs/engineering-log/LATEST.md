@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28027
-- when: 2025-07-04T18:25:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28028
+- when: 2025-07-04T18:29:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads across packages
-- checksum: 59cb9c9feba36fa900db020180e2222fa79a0ea321d96f8483141d905a041cdd
+- kind: test
+- message: Expand security regression pack for RBAC for multi-tenant path
+- checksum: fb3701fa3c55775ff7c3bee05f5f0e923b44c15d6c7d6c4f84b4f678dd12ff8b
