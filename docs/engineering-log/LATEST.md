@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28022
-- when: 2025-07-04T14:51:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28023
+- when: 2025-07-04T15:16:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost (#2022)
-- checksum: c0940eeb1beaa43e655741d55a43f54286b4ef7ec68256e93832923aafa770bd
+- kind: feat
+- message: feat: Add session device management policies after incident review
+- checksum: 8d3248f8415269e5ceb74f243e1dc51f8ebd8c3f30a9594a16c7f5ee4fe50bae
