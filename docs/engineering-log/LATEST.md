@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28028
-- when: 2025-07-04T18:29:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28029
+- when: 2025-07-04T19:01:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC for multi-tenant path
-- checksum: fb3701fa3c55775ff7c3bee05f5f0e923b44c15d6c7d6c4f84b4f678dd12ff8b
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: fc6a9495694ec35dd2748878d82d6b191144327ddef1f6dadfe616fdebcbf880
