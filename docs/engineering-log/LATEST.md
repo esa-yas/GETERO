@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28030
-- when: 2025-07-04T19:25:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28031
+- when: 2025-07-04T19:28:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan behind feature flag
-- checksum: 362a5f5278b35a1c4967bdd1a717b5145b766606f23dcd94b63e8517a9b9c8e8
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming with better error codes
+- checksum: 79ee1e02a646c628bb2fb8fd604ecc53be93265bee8de7754ff3591ce7d58b64
