@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28026
-- when: 2025-07-04T17:41:33Z
+- commit_index: 28027
+- when: 2025-07-04T18:25:36Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan in API gateway
-- checksum: 4fd5bd455305744dffb0a16b6f5cef54e418016740811489659350a1c5d4d203
+- kind: security
+- message: Add virus-scan hook interface for uploads across packages
+- checksum: 59cb9c9feba36fa900db020180e2222fa79a0ea321d96f8483141d905a041cdd
