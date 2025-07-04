@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28016 / 37897
+Progress: 28017 / 37897
 
-- `2025-07-02T16:29:48Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-07-02T16:40:48Z` — **Kai Nakamura**: Add e2e smoke for production compose profile in API gateway
 - `2025-07-02T16:58:50Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants
 - `2025-07-02T18:01:02Z` — **Priya Nair**: test: Add e2e smoke for production compose profile across packages
@@ -44,3 +43,4 @@ Progress: 28016 / 37897
 - `2025-07-04T11:49:27Z` — **Riley Brooks**: security: Patch dependency CVE in auth crypto stack
 - `2025-07-04T11:49:49Z` — **Kai Nakamura**: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-07-04T11:57:24Z` — **Ava Chen**: feat: Add bulk data export jobs with audit trail
+- `2025-07-04T14:10:15Z` — **Amira Hassan**: Fix duplicate push notification delivery
