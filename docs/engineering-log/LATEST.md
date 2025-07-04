@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28014
-- when: 2025-07-04T11:49:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28015
+- when: 2025-07-04T11:49:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: d9cc4c1f5212f352f6985294fe204616345ae8ef3a7c780fa75e300f5afbd9ed
+- kind: test
+- message: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: 367458ce59961a3f7c4f8fb561ed3caf289962251060c5d6bf47315dc2196e3b
