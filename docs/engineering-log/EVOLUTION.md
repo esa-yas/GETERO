@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28012 / 37897
+Progress: 28013 / 37897
 
-- `2025-07-02T15:49:07Z` — **Marcus Webb**: Add multi-region failover documentation
 - `2025-07-02T15:54:21Z` — **Riley Brooks**: refactor: Normalize observability label cardinality after incident review
 - `2025-07-02T16:03:10Z` — **Riley Brooks**: docs: Improve operator runbooks for incident response behind feature flag
 - `2025-07-02T16:28:51Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 28012 / 37897
 - `2025-07-04T08:42:35Z` — **Marcus Webb**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-07-04T08:47:20Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2025-07-04T10:58:27Z` — **Hannah Lind**: perf: Tune connection pools under peak load
+- `2025-07-04T11:45:52Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery for multi-tenant path
