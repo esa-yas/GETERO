@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28015
-- when: 2025-07-04T11:49:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28016
+- when: 2025-07-04T11:57:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: 367458ce59961a3f7c4f8fb561ed3caf289962251060c5d6bf47315dc2196e3b
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 3aadcf83e0ebcc4e3014a636b88d6dbde5c28f122fd0b58aa6387838e82d815a
