@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28036 / 37897
+Progress: 28037 / 37897
 
-- `2025-07-03T16:22:57Z` — **Riley Brooks**: security: Add virus-scan hook interface for uploads across packages
 - `2025-07-03T17:09:49Z` — **Hannah Lind**: Enforce step-up auth for role elevation (#1998)
 - `2025-07-03T17:15:51Z` — **Leo Petrov**: Fix animation jank on analytics charts in API gateway
 - `2025-07-03T17:20:30Z` — **Jonah Blake**: Add chaos testing hooks for notification bus
@@ -44,3 +43,4 @@ Progress: 28036 / 37897
 - `2025-07-04T20:47:20Z` — **Amira Hassan**: Add chaos suite for redis failover path in API gateway
 - `2025-07-04T20:50:25Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants
 - `2025-07-04T20:58:02Z` — **Grace Osei**: Fix animation jank on analytics charts after incident review
+- `2025-07-04T22:36:15Z` — **Ava Chen**: Update changelog for 4.0 mature release

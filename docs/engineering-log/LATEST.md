@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28036
-- when: 2025-07-04T20:58:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28037
+- when: 2025-07-04T22:36:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts after incident review
-- checksum: 867a643a7e7cc16e2c1a689d5cee2807d4b113bd360d2b93ebf08285023bfb4f
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 81331530d878587cb6390bcdd97fddb90fbfac84154db33ee2e31483d7ef23e9
