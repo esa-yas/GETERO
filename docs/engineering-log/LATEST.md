@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28023
-- when: 2025-07-04T15:16:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28024
+- when: 2025-07-04T16:01:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies after incident review
-- checksum: 8d3248f8415269e5ceb74f243e1dc51f8ebd8c3f30a9594a16c7f5ee4fe50bae
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints in API gateway
+- checksum: 83f9d59c443b805949096082d3095fd7309eed310e0910d3777616510ee22dbf
