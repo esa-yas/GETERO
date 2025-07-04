@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28018
-- when: 2025-07-04T14:17:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28019
+- when: 2025-07-04T14:21:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: f286bfcaac2867a21e16c203aa3c8f79f0f979a6ae6a61f74be4cb26865d49eb
+- message: fix: Fix animation jank on analytics charts in API gateway
+- checksum: b5f2ed2bfae58fbd75c192853884d1a6ed2d2a6aa53efc1942b7b185ade490d2
