@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28020
-- when: 2025-07-04T14:21:10Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28021
+- when: 2025-07-04T14:23:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: 0ca1076bb77d1503153f88e82176dfe10579574d3eb7e7af683c7083cebae4d0
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming across packages
+- checksum: 0682336f682bdf67d1813af03bb006cfff0e09f6438aab20b6f16f5443dc7362
