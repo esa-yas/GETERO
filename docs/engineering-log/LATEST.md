@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28010
-- when: 2025-07-04T08:42:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28011
+- when: 2025-07-04T08:47:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: d56b8e862b32d166c501984e3fc6da9a6f96e5e42d977adefcef53d6aaeda0d9
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
+- checksum: 1776ca3a7a81b8da08d4f48d446e7791136a3950e4fcdb48bdb97d076348bc91
