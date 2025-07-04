@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28006
-- when: 2025-07-04T04:43:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28007
+- when: 2025-07-04T07:01:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: e0f9aed8a176b7c34b24eaae329eab415d655528f718a0b6c1b0744878a0f204
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack with better error codes
+- checksum: c559e3599596bf811aee1abf425aa82db6ae74212bcdc620a48954d404250761
