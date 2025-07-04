@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28017 / 37897
+Progress: 28018 / 37897
 
-- `2025-07-02T16:40:48Z` — **Kai Nakamura**: Add e2e smoke for production compose profile in API gateway
 - `2025-07-02T16:58:50Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants
 - `2025-07-02T18:01:02Z` — **Priya Nair**: test: Add e2e smoke for production compose profile across packages
 - `2025-07-02T18:30:12Z` — **Grace Osei**: feat: Add session device management policies after incident review
@@ -44,3 +43,4 @@ Progress: 28017 / 37897
 - `2025-07-04T11:49:49Z` — **Kai Nakamura**: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-07-04T11:57:24Z` — **Ava Chen**: feat: Add bulk data export jobs with audit trail
 - `2025-07-04T14:10:15Z` — **Amira Hassan**: Fix duplicate push notification delivery
+- `2025-07-04T14:17:19Z` — **Jonah Blake**: Fix mobile deep-link auth redirect

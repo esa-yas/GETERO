@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28017
-- when: 2025-07-04T14:10:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28018
+- when: 2025-07-04T14:17:19Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 6c82f9bbf850dedb0216c69793006560f00378dc9d34c39042f0e76af444c421
+- message: Fix mobile deep-link auth redirect
+- checksum: f286bfcaac2867a21e16c203aa3c8f79f0f979a6ae6a61f74be4cb26865d49eb
