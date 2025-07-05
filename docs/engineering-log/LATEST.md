@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28042
-- when: 2025-07-05T16:39:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28043
+- when: 2025-07-05T16:41:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 1dd6e05b2b563fe7d22ab8a1e9594e469229965a37e951969757cc43145e1240
+- kind: feat
+- message: Add Flutter mobile authentication flow
+- checksum: 7ae71f395905c4eb7a1f2c97ae7ea80b06f9b24882dcad2c167ae4183c15c967
