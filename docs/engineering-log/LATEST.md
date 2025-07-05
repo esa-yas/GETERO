@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28044
-- when: 2025-07-05T18:47:26Z
+- commit_index: 28045
+- when: 2025-07-05T21:52:12Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: fe2822314f9b28b4a0c99d5d174576ad6c6f6a89bf558322a78bb5d59f176297
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: 4f28dde723be67d0593fecfeda8b4a324f257f817d0e5b6d18677d7c48815d85
