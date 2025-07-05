@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28043 / 37897
+Progress: 28044 / 37897
 
-- `2025-07-03T19:44:43Z` — **Marcus Webb**: docs: Document mobile release signing process across packages
 - `2025-07-03T23:09:43Z` — **Marcus Webb**: Refactor mobile networking interceptors across packages
 - `2025-07-04T04:43:57Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-07-04T07:01:51Z` — **Elena Rossi**: security: Patch dependency CVE in auth crypto stack with better error codes
@@ -44,3 +43,4 @@ Progress: 28043 / 37897
 - `2025-07-05T14:31:04Z` — **Kai Nakamura**: chore: Align semantic version to 4.0.0 across packages
 - `2025-07-05T16:39:36Z` — **Diego Alvarez**: Improve CDN cache headers for web assets
 - `2025-07-05T16:41:28Z` — **Riley Brooks**: Add Flutter mobile authentication flow
+- `2025-07-05T18:47:26Z` — **Riley Brooks**: docs: Update changelog for 4.0 mature release
