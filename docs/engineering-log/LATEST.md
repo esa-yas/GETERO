@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28050
-- when: 2025-07-06T09:41:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28051
+- when: 2025-07-06T10:43:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: 014a7a00fdba8531266044b9cef5d40304d7e688b72508bd07fe5a8e789fd966
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: 04ca50abcc6523d86f992817d9fbfae4190688380215443e3087587b4b0eb580
