@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28058
-- when: 2025-07-06T23:28:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28059
+- when: 2025-07-06T23:52:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: c298000aace56eb926c2cdbee91bcf062260887851c4686cb19c82bc4f1a45b0
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: 4cff0d9c22da9e55363cab9e114fb4cb1094f49ac10ee9eeae8cb4983cc005d6
