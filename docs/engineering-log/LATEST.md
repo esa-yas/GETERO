@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28046
-- when: 2025-07-05T22:26:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28047
+- when: 2025-07-06T00:12:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: fde9e46658d3cd3b2a1f382004926c0ed7212e7b839ebdc1a9fe47b68991b35f
+- kind: docs
+- message: Finalize production readiness guide for multi-tenant path
+- checksum: 5aff5b2ec19a2d767be7696186b9f1fe4d80db11d9cde3cc15dfdca1170baefa
