@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28052
-- when: 2025-07-06T11:18:05Z
+- commit_index: 28053
+- when: 2025-07-06T12:51:03Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts across packages
-- checksum: 4ebc804470bd4500a042990aa1d51c3a92b4f6343c57f14339d551995949ec80
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 065f8496ba20a8520e0adb5f15f93088e660392d10420066240218c8c28248e2
