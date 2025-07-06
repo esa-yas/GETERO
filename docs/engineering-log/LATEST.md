@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28053
-- when: 2025-07-06T12:51:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28054
+- when: 2025-07-06T13:29:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 065f8496ba20a8520e0adb5f15f93088e660392d10420066240218c8c28248e2
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: 42eab548a37fb71780f68679bb3d718209baba149c87841ae1c16e6586c0acfd
