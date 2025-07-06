@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28056
-- when: 2025-07-06T17:00:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28057
+- when: 2025-07-06T20:15:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: acfaedcfae4438fb1b2a4374a44790f060250b31a907694f49eaa8896bdb153f
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors behind feature flag
+- checksum: dc36ba9027cf509fa25cea5423d2db9210f85e682efda6f10025d5dc309c5405
