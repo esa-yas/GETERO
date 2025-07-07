@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28062
-- when: 2025-07-07T02:42:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28063
+- when: 2025-07-07T03:00:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: daec15ecb31ea7e3f81d6aedd223db9224db97f8843d1ae5a731a12b5d452021
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: bf2a205e0ee10d3552b0c5d3086ae661c6df8aedb2d6d73f0a2217a4f327cb8c
