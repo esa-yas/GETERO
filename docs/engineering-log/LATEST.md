@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28070
-- when: 2025-07-07T11:58:39Z
+- commit_index: 28071
+- when: 2025-07-07T12:06:00Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load
-- checksum: b7ae9c44a2af7393be940fda1f22e9d8ad9829d5b1c74ee2145ea498dfc3092d
+- kind: docs
+- message: docs: Document mobile release signing process across packages
+- checksum: 0647b072395f2a081665094ecd022909d25e4e689f66b9b1161964febb939187
