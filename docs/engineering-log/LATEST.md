@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28078
-- when: 2025-07-07T16:17:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28079
+- when: 2025-07-07T16:24:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: 576d2bfd423a003d3af4429f92f99c2f6fbf9b1f74f8bb6cc12cdf813540a0df
+- kind: fix
+- message: Fix animation jank on analytics charts for multi-tenant path
+- checksum: 81f8bf6633cf3a3705b5b4be8b3a44d79c2622479f50fcac804d66b998c9ac96
