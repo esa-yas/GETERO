@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28072
-- when: 2025-07-07T12:59:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28073
+- when: 2025-07-07T13:46:33Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery after incident review
-- checksum: 01b5a53985da5c8f0843ae7cfda875adbe69cbd82b182c2e3696fe8802a89fc9
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: 098d6c5bff3592dc882ddc4810859e49d036c18702c6723333918ad33acbc868
