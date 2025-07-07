@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28076
-- when: 2025-07-07T15:23:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28077
+- when: 2025-07-07T16:00:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Simplify release train documentation structure in API gateway
-- checksum: 6104c6fc89993d7d09d51f414ab313d82ec6d5e5385426fc5f5e8613162a6bc0
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: 80e4eef938377efd56872764a995c8d6d00fca9d45b14459a2d2b69adec0d3b8
