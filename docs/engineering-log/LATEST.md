@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28063
-- when: 2025-07-07T03:00:18Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28064
+- when: 2025-07-07T08:13:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: bf2a205e0ee10d3552b0c5d3086ae661c6df8aedb2d6d73f0a2217a4f327cb8c
+- message: Consolidate entitlement checks across modules after incident review
+- checksum: 221f961f708b49aa4442137e5bc2eea52fa40825f5f1b9248a137d8c449eb2a4
