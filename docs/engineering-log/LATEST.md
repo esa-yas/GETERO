@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28073
-- when: 2025-07-07T13:46:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28074
+- when: 2025-07-07T14:32:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery with better error codes
-- checksum: 098d6c5bff3592dc882ddc4810859e49d036c18702c6723333918ad33acbc868
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings across packages
+- checksum: e9cc4b0780b61cf3391db0f324f358090121a2002690aac22a99b2a987b8f993
