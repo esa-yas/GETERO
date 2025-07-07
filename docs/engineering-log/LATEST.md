@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28064
-- when: 2025-07-07T08:13:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28065
+- when: 2025-07-07T08:35:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: refactor
-- message: Consolidate entitlement checks across modules after incident review
-- checksum: 221f961f708b49aa4442137e5bc2eea52fa40825f5f1b9248a137d8c449eb2a4
+- message: refactor: Simplify release train documentation structure across packages
+- checksum: 644c7f9fa992f5775b84203a00846c0ed64a36fc76bc3c39f3ee28030933646e
