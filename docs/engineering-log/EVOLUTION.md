@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28074 / 37897
+Progress: 28075 / 37897
 
-- `2025-07-04T20:50:25Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants
 - `2025-07-04T20:58:02Z` — **Grace Osei**: Fix animation jank on analytics charts after incident review
 - `2025-07-04T22:36:15Z` — **Ava Chen**: Update changelog for 4.0 mature release
 - `2025-07-04T22:40:41Z` — **Grace Osei**: feat: Add customer success health scores
@@ -44,3 +43,4 @@ Progress: 28074 / 37897
 - `2025-07-07T12:59:06Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery after incident review
 - `2025-07-07T13:46:33Z` — **Ava Chen**: Fix duplicate push notification delivery with better error codes
 - `2025-07-07T14:32:51Z` — **Riley Brooks**: feat: Add advanced SSO OIDC enterprise mappings across packages
+- `2025-07-07T14:35:03Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail behind feature flag
