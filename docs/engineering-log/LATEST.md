@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28079
-- when: 2025-07-07T16:24:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28080
+- when: 2025-07-07T18:00:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts for multi-tenant path
-- checksum: 81f8bf6633cf3a3705b5b4be8b3a44d79c2622479f50fcac804d66b998c9ac96
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: de0ecc9ca917d676b5e362846886dfe3223707d0ffeaa96403671c25d847ab13
