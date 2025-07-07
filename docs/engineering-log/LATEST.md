@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28086
-- when: 2025-07-07T19:34:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28087
+- when: 2025-07-07T19:41:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: 41979e824d99287fc69f19b58875f3d5c0285960fb184775dce7e875cab98384
+- message: feat: Add multi-region failover documentation for multi-tenant path
+- checksum: 614ed657796294466806c8e404eb8034f92e2c97b2432e1f056a4f641438e7ef
