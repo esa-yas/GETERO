@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28077
-- when: 2025-07-07T16:00:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28078
+- when: 2025-07-07T16:17:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: 80e4eef938377efd56872764a995c8d6d00fca9d45b14459a2d2b69adec0d3b8
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: 576d2bfd423a003d3af4429f92f99c2f6fbf9b1f74f8bb6cc12cdf813540a0df
