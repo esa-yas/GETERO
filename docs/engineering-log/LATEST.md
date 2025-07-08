@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28100
-- when: 2025-07-08T09:22:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28101
+- when: 2025-07-08T10:08:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards with better error codes
-- checksum: f2d21594fe78c0087ba0ce1d0155b4d8e24f2311e0486aa5e08b4f5c9a5caef8
+- kind: security
+- message: Enforce step-up auth for role elevation in API gateway
+- checksum: af902c966ab940923543812a503fe0870b3e79c8fb90e1f7455c6c1494615a08
