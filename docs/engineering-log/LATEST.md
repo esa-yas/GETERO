@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28108
-- when: 2025-07-08T12:09:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28109
+- when: 2025-07-08T13:21:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: 956b2a3568ed41de94f91ef93f12e5b5af937f8103ad21db98217f1554e62f74
+- kind: test
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: 19bd18f453d338733821b205ca27ccec63afd5f7a0d9078147aa197fbb1e64e3
