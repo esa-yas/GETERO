@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28120
-- when: 2025-07-08T20:30:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28121
+- when: 2025-07-08T21:33:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads for multi-tenant path
-- checksum: 00c9829232beeeac9727f91e0d932b98721d8a7b28c92e6a55b89ec26aa47155
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow behind feature flag
+- checksum: b4c98d8259122544c266a0a04e18cc5e9e131ad3b11466171350c0c297d0f3c1
