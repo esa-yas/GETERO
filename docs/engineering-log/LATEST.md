@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28106
-- when: 2025-07-08T11:41:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28107
+- when: 2025-07-08T11:54:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: cdff048874ff2969787198570bc76d212d3633e2e41558f5ce5880a2fb7e1c27
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 0f77ad48dcd86cd129858d96a4925afae9366b90d8ca6ec56d1127786f7e28aa
