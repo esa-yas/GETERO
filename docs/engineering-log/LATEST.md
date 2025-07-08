@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28091
-- when: 2025-07-08T01:18:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28092
+- when: 2025-07-08T02:00:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 683360df0fc8c6e91bb888b4041df5581d728faae273f15b717058ea0e96da59
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: 6fa91a4227c650d5df6b689a552317e016defc30f7cabcc5941fe186b8af44b3
