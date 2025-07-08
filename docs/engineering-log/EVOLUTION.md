@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28111 / 37897
+Progress: 28112 / 37897
 
-- `2025-07-07T12:59:06Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery after incident review
 - `2025-07-07T13:46:33Z` — **Ava Chen**: Fix duplicate push notification delivery with better error codes
 - `2025-07-07T14:32:51Z` — **Riley Brooks**: feat: Add advanced SSO OIDC enterprise mappings across packages
 - `2025-07-07T14:35:03Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail behind feature flag
@@ -44,3 +43,4 @@ Progress: 28111 / 37897
 - `2025-07-08T13:21:42Z` — **Kai Nakamura**: Expand security regression pack for RBAC in API gateway
 - `2025-07-08T13:43:08Z` — **Kai Nakamura**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-07-08T13:45:25Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes for multi-tenant path
+- `2025-07-08T14:29:39Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout behind feature flag
