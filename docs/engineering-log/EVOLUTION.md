@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28107 / 37897
+Progress: 28108 / 37897
 
-- `2025-07-07T10:28:58Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout
 - `2025-07-07T11:30:00Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus (#2069)
 - `2025-07-07T11:58:39Z` — **Theo Martin**: Tune connection pools under peak load
 - `2025-07-07T12:06:00Z` — **Theo Martin**: docs: Document mobile release signing process across packages
@@ -44,3 +43,4 @@ Progress: 28107 / 37897
 - `2025-07-08T11:37:39Z` — **Elena Rossi**: Consolidate entitlement checks across modules
 - `2025-07-08T11:41:05Z` — **Amira Hassan**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-07-08T11:54:18Z` — **Ava Chen**: test: Add Flutter widget tests for login brand
+- `2025-07-08T12:09:32Z` — **Marcus Webb**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
