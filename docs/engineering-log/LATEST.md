@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28121
-- when: 2025-07-08T21:33:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28122
+- when: 2025-07-08T21:38:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow behind feature flag
-- checksum: b4c98d8259122544c266a0a04e18cc5e9e131ad3b11466171350c0c297d0f3c1
+- kind: perf
+- message: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 0212e9db90be7c8bfe9fd593ce6bc3122082b16f77ad750e9e7541739727e7e1
