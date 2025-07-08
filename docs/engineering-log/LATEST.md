@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28103
-- when: 2025-07-08T11:23:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28104
+- when: 2025-07-08T11:33:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: b7f80de65f6aac0ee7780110aed2c385bb30fc6adb9f959f3dd0fbfd528678e4
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints in API gateway
+- checksum: 74916b750da88be33e014cc35ce2e2a5c8b4ec4dc001dd396057df2515609df2
