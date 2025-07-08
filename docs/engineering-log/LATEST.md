@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28102
-- when: 2025-07-08T11:22:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28103
+- when: 2025-07-08T11:23:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load across packages
-- checksum: 07ca5346ab95a696aba5b3dab635e14cfdc5444982227bd72caf35b4159a7849
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: b7f80de65f6aac0ee7780110aed2c385bb30fc6adb9f959f3dd0fbfd528678e4
