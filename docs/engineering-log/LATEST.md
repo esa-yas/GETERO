@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28101
-- when: 2025-07-08T10:08:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28102
+- when: 2025-07-08T11:22:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation in API gateway
-- checksum: af902c966ab940923543812a503fe0870b3e79c8fb90e1f7455c6c1494615a08
+- kind: perf
+- message: Tune connection pools under peak load across packages
+- checksum: 07ca5346ab95a696aba5b3dab635e14cfdc5444982227bd72caf35b4159a7849
