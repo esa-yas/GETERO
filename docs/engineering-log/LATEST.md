@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28092
-- when: 2025-07-08T02:00:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28093
+- when: 2025-07-08T04:21:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: 6fa91a4227c650d5df6b689a552317e016defc30f7cabcc5941fe186b8af44b3
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 15cbb42aec58863d2383a7e9fa73b2cd1781763e351a5f5713885c4a68eb354d
