@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28116
-- when: 2025-07-08T18:02:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28117
+- when: 2025-07-08T18:15:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add chaos testing hooks for notification bus (#2116)
-- checksum: b5d7c9db02540c3751e3508c29d6212cc9ceef915818e30f8a06cc999754d1e1
+- message: Add mobile CRM customer list screens after incident review
+- checksum: f75b84c158d0f78737a93e3849003fb76b6d2d6148712cfc53d94be27c5f16d0
