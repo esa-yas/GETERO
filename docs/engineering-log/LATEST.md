@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28112
-- when: 2025-07-08T14:29:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28113
+- when: 2025-07-08T15:44:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 7b1893c7025d2655008774887357fc766fe0b4579aa0ea63991ea13b474874ee
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: 4b027a9491b005f86215a5c21f9126496c1114e503421195eff51040a926fe24
