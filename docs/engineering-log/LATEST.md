@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28138
-- when: 2025-07-09T10:48:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28139
+- when: 2025-07-09T11:17:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage (#2138)
-- checksum: 86b7cfda2883361c1ae6f64b23fb1a06c46444ce09ca1a72013a89e13c7aea37
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: da60d0f00c3a9bf2e4fc39a766e0cb5047f1a67b7dc6cdedbd62bc5c3068e034
