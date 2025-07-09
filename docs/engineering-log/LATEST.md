@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28151
-- when: 2025-07-09T15:26:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28152
+- when: 2025-07-09T15:50:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path (#2151)
-- checksum: 5a7876019f25787b4b6bc9cdc2dd93223526df0e7d3c7b16b3a96590f36bad58
+- kind: fix
+- message: Fix animation jank on analytics charts (#2152)
+- checksum: 4963f28f158af0947650e69d56f300c8db1aae81db90b5378635a12139ce3953
