@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28137
-- when: 2025-07-09T10:40:48Z
+- commit_index: 28138
+- when: 2025-07-09T10:48:14Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images with better error codes
-- checksum: 16b62ee2f8ed3dd36d84c9585244f15dc2010829e3a38d36b99e5e6915457258
+- kind: security
+- message: security: Rotate example secrets and document vault usage (#2138)
+- checksum: 86b7cfda2883361c1ae6f64b23fb1a06c46444ce09ca1a72013a89e13c7aea37
