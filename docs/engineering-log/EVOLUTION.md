@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28156 / 37897
+Progress: 28157 / 37897
 
-- `2025-07-08T18:15:05Z` — **Theo Martin**: Add mobile CRM customer list screens after incident review
 - `2025-07-08T18:34:55Z` — **Elena Rossi**: Add advanced rate limit tiers per plan
 - `2025-07-08T19:43:16Z` — **Grace Osei**: perf: Reduce mobile startup frame cost
 - `2025-07-08T20:30:56Z` — **Priya Nair**: security: Add virus-scan hook interface for uploads for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 28156 / 37897
 - `2025-07-09T16:00:35Z` — **Riley Brooks**: security: Add virus-scan hook interface for uploads
 - `2025-07-09T17:34:13Z` — **Grace Osei**: Optimize large-tenant CRM export streaming after incident review
 - `2025-07-09T17:55:48Z` — **Noah Okonkwo**: Fix duplicate push notification delivery for multi-tenant path
+- `2025-07-09T18:07:46Z` — **Grace Osei**: Update changelog for 4.0 mature release
