@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28136
-- when: 2025-07-09T09:54:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28137
+- when: 2025-07-09T10:40:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow with better error codes
-- checksum: befcf4d2192a1d452fe490e2ce0db81d091a575c6334b2108fcd0a8a100436e9
+- kind: chore
+- message: Bump infrastructure base images with better error codes
+- checksum: 16b62ee2f8ed3dd36d84c9585244f15dc2010829e3a38d36b99e5e6915457258
