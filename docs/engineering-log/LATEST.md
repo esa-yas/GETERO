@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28142
-- when: 2025-07-09T11:35:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28143
+- when: 2025-07-09T12:00:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions across packages
-- checksum: db8fd4c214399604a474fe60f6fc3b242896193427625a62f6da56cb5abdade4
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 4289c7ab53f3d3d72822e65c41e5525aa707408d2156fe3004166ee770f60ad3
