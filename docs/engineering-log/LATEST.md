@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28152
-- when: 2025-07-09T15:50:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28153
+- when: 2025-07-09T15:59:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts (#2152)
-- checksum: 4963f28f158af0947650e69d56f300c8db1aae81db90b5378635a12139ce3953
+- kind: test
+- message: test: Add Flutter widget tests for login brand with better error codes
+- checksum: e1adef286d544a7079eaa57ccc8f7f477b794d0eae5e6aeb89559a996bb1a09c
