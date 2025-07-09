@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28127
-- when: 2025-07-09T00:27:39Z
+- commit_index: 28128
+- when: 2025-07-09T03:23:01Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants after incident review
-- checksum: 140d705dfa1413159f290be13c43bf6a3360583bb661ec28651b5eb6ee2558ff
+- kind: docs
+- message: Improve operator runbooks for incident response across packages
+- checksum: b46ee09d863f9dc77f153b115c03466e5d839d048708e53ec052ccfc35d11fa7
