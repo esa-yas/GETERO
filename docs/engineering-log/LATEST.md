@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28153
-- when: 2025-07-09T15:59:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28154
+- when: 2025-07-09T16:00:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand with better error codes
-- checksum: e1adef286d544a7079eaa57ccc8f7f477b794d0eae5e6aeb89559a996bb1a09c
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: 0cc98352a2eabe420520ae1b5f9d8253348b09d4e33d6cd8201d510042852d4f
