@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28150
-- when: 2025-07-09T15:20:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28151
+- when: 2025-07-09T15:26:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: a975b9bb28d4c0ccfc7d58239e06f5ed737fd355aff2a8052cfb1a44b647779e
+- kind: test
+- message: test: Add chaos suite for redis failover path (#2151)
+- checksum: 5a7876019f25787b4b6bc9cdc2dd93223526df0e7d3c7b16b3a96590f36bad58
