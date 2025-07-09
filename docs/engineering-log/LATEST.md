@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28141
-- when: 2025-07-09T11:23:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28142
+- when: 2025-07-09T11:35:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests (#2141)
-- checksum: f4c8e82318c25f220f8a4b2ee6dccc8655b62e417de2234b18cba529767c4900
+- kind: chore
+- message: chore: Refresh dependency audit suppressions across packages
+- checksum: db8fd4c214399604a474fe60f6fc3b242896193427625a62f6da56cb5abdade4
