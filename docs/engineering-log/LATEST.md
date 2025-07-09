@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28139
-- when: 2025-07-09T11:17:40Z
+- commit_index: 28140
+- when: 2025-07-09T11:22:20Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: da60d0f00c3a9bf2e4fc39a766e0cb5047f1a67b7dc6cdedbd62bc5c3068e034
+- kind: security
+- message: Add virus-scan hook interface for uploads in API gateway
+- checksum: 1587c38fffc0de0b2c8237e10d64ae774fa09ef9d3ff0ef43a0b1295229a7ce9
