@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28149
-- when: 2025-07-09T14:49:26Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28150
+- when: 2025-07-09T15:20:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC across packages
-- checksum: 782a890d0a1671a9710f8657ea4bb6f8e070066d746456c9351bca89c287f0ef
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: a975b9bb28d4c0ccfc7d58239e06f5ed737fd355aff2a8052cfb1a44b647779e
