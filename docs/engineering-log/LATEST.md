@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28160
-- when: 2025-07-09T19:29:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28161
+- when: 2025-07-09T20:36:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load (#2160)
-- checksum: ea4bece224a30cf1fef75a7ce64c9281ad7d0c1a92cf25261664cccda85b25c6
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: 81217f97a25b872c7863d93b732e294d20dd7c8eae8ee6b4c404a1f56da60381
