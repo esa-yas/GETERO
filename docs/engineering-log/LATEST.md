@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28140
-- when: 2025-07-09T11:22:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28141
+- when: 2025-07-09T11:23:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: security
-- message: Add virus-scan hook interface for uploads in API gateway
-- checksum: 1587c38fffc0de0b2c8237e10d64ae774fa09ef9d3ff0ef43a0b1295229a7ce9
+- message: Strengthen tenant isolation integration tests (#2141)
+- checksum: f4c8e82318c25f220f8a4b2ee6dccc8655b62e417de2234b18cba529767c4900
