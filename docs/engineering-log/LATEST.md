@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28177
-- when: 2025-07-10T13:02:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28178
+- when: 2025-07-10T13:44:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: f563034c9509d3b287ead283b58ca200dc1e69633d28d5398fce4fcd68a56a05
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: cfdbdf0ba3645d2be8169590a22a048baff54caeaa2e170c9d1b7abd7729f32f
