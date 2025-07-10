@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28165
-- when: 2025-07-10T03:30:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28166
+- when: 2025-07-10T05:13:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release with better error codes
-- checksum: bb3d1d44d75570674dcaec0bc0dd7cc46c6269e766286eb1992e5c2b775ca793
+- kind: chore
+- message: chore: Refresh dependency audit suppressions for multi-tenant path
+- checksum: 49c593bdaa1bb875b3ac8a3a9c909379d8d5814dda23730ffdaca1d6af871164
