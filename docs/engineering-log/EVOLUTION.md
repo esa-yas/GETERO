@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28195 / 37897
+Progress: 28196 / 37897
 
-- `2025-07-09T17:55:48Z` — **Noah Okonkwo**: Fix duplicate push notification delivery for multi-tenant path
 - `2025-07-09T18:07:46Z` — **Grace Osei**: Update changelog for 4.0 mature release
 - `2025-07-09T19:05:26Z` — **Grace Osei**: feat: Add advanced SSO OIDC enterprise mappings in API gateway
 - `2025-07-09T19:19:00Z` — **Elena Rossi**: Upgrade Flutter SDK constraints across packages
@@ -44,3 +43,4 @@ Progress: 28195 / 37897
 - `2025-07-10T18:47:39Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail behind feature flag
 - `2025-07-10T19:31:34Z` — **Priya Nair**: feat: Add mobile CRM customer list screens
 - `2025-07-10T19:55:30Z` — **Priya Nair**: feat: Add advanced rate limit tiers per plan with better error codes
+- `2025-07-10T20:11:51Z` — **Marcus Webb**: docs: Document mobile release signing process
