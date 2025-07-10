@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28170
-- when: 2025-07-10T09:11:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28171
+- when: 2025-07-10T09:12:46Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: 5364df9fc896c11e69b8db3eaa6f1d21908dec7f1dd2c807df387a8d649a6c63
+- kind: docs
+- message: Clarify simulated timeline educational notice across packages
+- checksum: 0d78856ed41fefd742684059bc81187d86bc068fb82920f9787fddf0566e857b
