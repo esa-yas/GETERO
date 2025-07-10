@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28179
-- when: 2025-07-10T13:51:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28180
+- when: 2025-07-10T13:57:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add Flutter mobile authentication flow
-- checksum: 7c229e5c0a6537b7dcb29b026b4ed8cca78ab2dcc57e080b7375ddc8759a0033
+- message: Add multi-region failover documentation with better error codes
+- checksum: 47f76756070b0436989fa9722e2f0857ecb39ca0c343ee30f36015662f2a2c73
