@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28181
-- when: 2025-07-10T15:19:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28182
+- when: 2025-07-10T15:31:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus across packages
-- checksum: 842c52483a5145dbfdc53f72b0740188cb8a543faec8a6cde01dd60deee3f6aa
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: daf9639d30d986c4d224a9e682473988f4539866f47b4e38ba63a59fdfb3eee6
