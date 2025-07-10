@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28194
-- when: 2025-07-10T19:31:34Z
+- commit_index: 28195
+- when: 2025-07-10T19:55:30Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 5f47aac1f0c921f7a9b10c003720c3873dad47ac6d4a01d7fd2580dec2b9956c
+- message: feat: Add advanced rate limit tiers per plan with better error codes
+- checksum: c0cf662a6a9ce44e87a31f6cdb812e3ef60b23e47ac46d6b39299a5960fdbc10
