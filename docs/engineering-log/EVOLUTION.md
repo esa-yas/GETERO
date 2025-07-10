@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28166 / 37897
+Progress: 28167 / 37897
 
-- `2025-07-09T00:27:39Z` — **Riley Brooks**: Fix export job memory spike on large tenants after incident review
 - `2025-07-09T03:23:01Z` — **Riley Brooks**: Improve operator runbooks for incident response across packages
 - `2025-07-09T07:16:28Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks
 - `2025-07-09T07:51:13Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests (#2130)
@@ -44,3 +43,4 @@ Progress: 28166 / 37897
 - `2025-07-09T23:25:12Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes (#2164)
 - `2025-07-10T03:30:30Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release with better error codes
 - `2025-07-10T05:13:35Z` — **Priya Nair**: chore: Refresh dependency audit suppressions for multi-tenant path
+- `2025-07-10T05:21:30Z` — **Priya Nair**: Fix duplicate push notification delivery behind feature flag
