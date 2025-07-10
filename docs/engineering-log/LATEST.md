@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28190
-- when: 2025-07-10T17:15:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28191
+- when: 2025-07-10T18:33:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors with better error codes
-- checksum: 1bd96cb46cd8b85d63a567262ffbd24dc9a164239cffbb9cb2f9a42a0ddc3f48
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: dfda2a033aeb088ddfc2c0e655fd819a41d69a4b072c20a17d4f5fcd92c2759e
