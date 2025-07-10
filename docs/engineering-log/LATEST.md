@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28167
-- when: 2025-07-10T05:21:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28168
+- when: 2025-07-10T07:10:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery behind feature flag
-- checksum: 6025956490f3e0b732f5536a667cdd8ef3ed7f47815c0b154ff5fa6816a5f9ed
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: bd22010a7d14634f8fce4571240bccb049f464f6f686004db4b0433a209f1984
