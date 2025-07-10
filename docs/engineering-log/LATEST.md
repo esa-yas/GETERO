@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28183
-- when: 2025-07-10T15:49:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28184
+- when: 2025-07-10T15:53:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 0dfc5f198bd4a73c27dd342b29eae965d9158de98e0ee1b93fc5aa22d27b122c
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 790a141a49b1eb220e410b6c30d63f8e6aa78b902184fa9099bd019fe5e117f9

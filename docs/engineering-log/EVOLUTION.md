@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28183 / 37897
+Progress: 28184 / 37897
 
-- `2025-07-09T12:36:39Z` — **Leo Petrov**: Add contract tests for SCIM endpoints (#2144)
 - `2025-07-09T12:41:53Z` — **Theo Martin**: Rotate example secrets and document vault usage with better error codes
 - `2025-07-09T14:09:31Z` — **Noah Okonkwo**: Add AI automation agent orchestration for multi-tenant path
 - `2025-07-09T14:27:25Z` — **Noah Okonkwo**: Normalize observability label cardinality in API gateway
@@ -44,3 +43,4 @@ Progress: 28183 / 37897
 - `2025-07-10T15:19:23Z` — **Diego Alvarez**: feat: Add chaos testing hooks for notification bus across packages
 - `2025-07-10T15:31:29Z` — **Amira Hassan**: Fix Flutter secure storage wipe on logout
 - `2025-07-10T15:49:11Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes
+- `2025-07-10T15:53:34Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect
