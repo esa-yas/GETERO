@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28180
-- when: 2025-07-10T13:57:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28181
+- when: 2025-07-10T15:19:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: feat
-- message: Add multi-region failover documentation with better error codes
-- checksum: 47f76756070b0436989fa9722e2f0857ecb39ca0c343ee30f36015662f2a2c73
+- message: feat: Add chaos testing hooks for notification bus across packages
+- checksum: 842c52483a5145dbfdc53f72b0740188cb8a543faec8a6cde01dd60deee3f6aa
