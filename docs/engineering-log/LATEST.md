@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28186
-- when: 2025-07-10T16:08:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28187
+- when: 2025-07-10T16:29:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints behind feature flag
-- checksum: 30e97943fde03be2595e9f2792b597b1170fa4c22129edc700c09c71f0dcbdcf
+- kind: test
+- message: Add chaos suite for redis failover path after incident review
+- checksum: de39eea2816e7e40a7015d2212caae95227ff5057f813e048d0e700ac9d6421a
