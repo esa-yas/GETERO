@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28191
-- when: 2025-07-10T18:33:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28192
+- when: 2025-07-10T18:36:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: dfda2a033aeb088ddfc2c0e655fd819a41d69a4b072c20a17d4f5fcd92c2759e
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 54dcc7762b2cd66404923ba3ec6f636d00d45ed56578ebef89b6c3b4b869bbf9
