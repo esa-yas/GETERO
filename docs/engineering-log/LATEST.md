@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28187
-- when: 2025-07-10T16:29:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28188
+- when: 2025-07-10T16:40:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path after incident review
-- checksum: de39eea2816e7e40a7015d2212caae95227ff5057f813e048d0e700ac9d6421a
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 1ccdaa8a9175365128627eae6305ef792f0b6f5a8a38a7a385d21047082d5a70
