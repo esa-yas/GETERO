@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28164
-- when: 2025-07-09T23:25:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28165
+- when: 2025-07-10T03:30:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes (#2164)
-- checksum: 2018fd713f1fe6803ee0ff451fe76c1278bb28159644ce6e89fe4cb77bb180b7
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release with better error codes
+- checksum: bb3d1d44d75570674dcaec0bc0dd7cc46c6269e766286eb1992e5c2b775ca793
