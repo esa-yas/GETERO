@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28193 / 37897
+Progress: 28194 / 37897
 
-- `2025-07-09T16:00:35Z` — **Riley Brooks**: security: Add virus-scan hook interface for uploads
 - `2025-07-09T17:34:13Z` — **Grace Osei**: Optimize large-tenant CRM export streaming after incident review
 - `2025-07-09T17:55:48Z` — **Noah Okonkwo**: Fix duplicate push notification delivery for multi-tenant path
 - `2025-07-09T18:07:46Z` — **Grace Osei**: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 28193 / 37897
 - `2025-07-10T18:33:51Z` — **Riley Brooks**: chore: Upgrade Flutter SDK constraints
 - `2025-07-10T18:36:44Z` — **Priya Nair**: Fix Flutter secure storage wipe on logout
 - `2025-07-10T18:47:39Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail behind feature flag
+- `2025-07-10T19:31:34Z` — **Priya Nair**: feat: Add mobile CRM customer list screens

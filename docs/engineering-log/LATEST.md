@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28193
-- when: 2025-07-10T18:47:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28194
+- when: 2025-07-10T19:31:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail behind feature flag
-- checksum: d8c572f5981fee5caea5870b957f5222a54968997c449cd9aa51e94612a0b47a
+- message: feat: Add mobile CRM customer list screens
+- checksum: 5f47aac1f0c921f7a9b10c003720c3873dad47ac6d4a01d7fd2580dec2b9956c
