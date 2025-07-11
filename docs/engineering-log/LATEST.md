@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28227
-- when: 2025-07-11T19:02:40Z
+- commit_index: 28228
+- when: 2025-07-11T19:21:19Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads (#2227)
-- checksum: e987e361a26d90e4aab45c7c26e212a9eeb36d9566e60e3d8c4928a976c0b64a
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 149c87d66084a44a006c400ba64f28c60c8742f5401f1d291b9a5082a188e9a5
