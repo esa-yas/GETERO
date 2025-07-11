@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28223
-- when: 2025-07-11T16:00:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28224
+- when: 2025-07-11T17:17:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests for multi-tenant path
-- checksum: baf68c307deaa2fb4a11bde19a4d4471de5be131349c3cb38141cec0df7f8254
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub in API gateway
+- checksum: 6bc827cb3ed96cbc0d5d42f55e692c94628d12441487cd06069da24e752fc40b

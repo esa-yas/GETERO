@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28223 / 37897
+Progress: 28224 / 37897
 
-- `2025-07-10T15:53:34Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect
 - `2025-07-10T15:56:57Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-07-10T16:08:06Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2025-07-10T16:29:28Z` — **Noah Okonkwo**: Add chaos suite for redis failover path after incident review
@@ -44,3 +43,4 @@ Progress: 28223 / 37897
 - `2025-07-11T15:18:15Z` — **Elena Rossi**: Consolidate entitlement checks across modules in API gateway
 - `2025-07-11T15:26:45Z` — **Amira Hassan**: Reduce mobile startup frame cost
 - `2025-07-11T16:00:31Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests for multi-tenant path
+- `2025-07-11T17:17:06Z` — **Sofia Park**: feat: Add enterprise SCIM user provisioning stub in API gateway
