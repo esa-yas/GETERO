@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28209
-- when: 2025-07-11T10:13:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28210
+- when: 2025-07-11T11:20:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors in API gateway
-- checksum: 4ec5d41033895119bef999a19bb08d666ae29415e35c20c10ececb05957c0983
+- kind: feat
+- message: Add session device management policies
+- checksum: 6b6b80b4d25e91632cbc840f0e4a454b5e506c3652f9b0207e22267b1538c6f5
