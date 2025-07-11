@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28222
-- when: 2025-07-11T15:26:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28223
+- when: 2025-07-11T16:00:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost
-- checksum: cd5033de5f9bea9f08acecb6b0a80566e9456c1a4322a89e0cc6c95a1d4eb2d4
+- kind: security
+- message: Strengthen tenant isolation integration tests for multi-tenant path
+- checksum: baf68c307deaa2fb4a11bde19a4d4471de5be131349c3cb38141cec0df7f8254
