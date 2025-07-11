@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28231
-- when: 2025-07-11T22:33:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28232
+- when: 2025-07-11T22:52:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens in API gateway
-- checksum: 70d9de197a0f21311e77deee2eee7b235aef47b6a25eebd8824e59a9ade43f7e
+- message: feat: Add advanced rate limit tiers per plan across packages
+- checksum: dbcacd1fbc7d62cdf2b639468df1b2ec84e78cc0433ace41932ed416d89bb169
