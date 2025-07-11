@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28224 / 37897
+Progress: 28225 / 37897
 
-- `2025-07-10T15:56:57Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-07-10T16:08:06Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2025-07-10T16:29:28Z` — **Noah Okonkwo**: Add chaos suite for redis failover path after incident review
 - `2025-07-10T16:40:29Z` — **Riley Brooks**: Normalize observability label cardinality
@@ -44,3 +43,4 @@ Progress: 28224 / 37897
 - `2025-07-11T15:26:45Z` — **Amira Hassan**: Reduce mobile startup frame cost
 - `2025-07-11T16:00:31Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests for multi-tenant path
 - `2025-07-11T17:17:06Z` — **Sofia Park**: feat: Add enterprise SCIM user provisioning stub in API gateway
+- `2025-07-11T18:11:04Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
