@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28226
-- when: 2025-07-11T18:40:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28227
+- when: 2025-07-11T19:02:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost with better error codes
-- checksum: 5ef4551b879434878caad2cb33a14447d8cf44f2b8dbf3cdc6d747e13eeb8811
+- kind: security
+- message: security: Add virus-scan hook interface for uploads (#2227)
+- checksum: e987e361a26d90e4aab45c7c26e212a9eeb36d9566e60e3d8c4928a976c0b64a
