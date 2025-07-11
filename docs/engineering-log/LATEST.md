@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28221
-- when: 2025-07-11T15:18:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28222
+- when: 2025-07-11T15:26:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules in API gateway
-- checksum: 9a85ef91d9f55073d5f5ba80eff8e75efe14927c3a9e07e8f6cd54f40052d355
+- kind: perf
+- message: Reduce mobile startup frame cost
+- checksum: cd5033de5f9bea9f08acecb6b0a80566e9456c1a4322a89e0cc6c95a1d4eb2d4
