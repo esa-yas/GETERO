@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28201 / 37897
+Progress: 28202 / 37897
 
-- `2025-07-09T20:58:01Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-07-09T21:33:45Z` — **Priya Nair**: test: Add contract tests for SCIM endpoints in API gateway
 - `2025-07-09T23:25:12Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes (#2164)
 - `2025-07-10T03:30:30Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release with better error codes
@@ -44,3 +43,4 @@ Progress: 28201 / 37897
 - `2025-07-11T01:57:46Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2025-07-11T05:39:45Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout (#2200)
 - `2025-07-11T06:20:51Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan
+- `2025-07-11T06:28:50Z` — **Amira Hassan**: docs: Improve operator runbooks for incident response
