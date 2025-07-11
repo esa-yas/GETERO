@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28220
-- when: 2025-07-11T15:04:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28221
+- when: 2025-07-11T15:18:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process in API gateway
-- checksum: 6a02aa03e7f0a93e693dfbe344f1548fd8983db706abc532bced225cdabb67ab
+- kind: refactor
+- message: Consolidate entitlement checks across modules in API gateway
+- checksum: 9a85ef91d9f55073d5f5ba80eff8e75efe14927c3a9e07e8f6cd54f40052d355
