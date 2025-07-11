@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28214
-- when: 2025-07-11T12:48:07Z
+- commit_index: 28215
+- when: 2025-07-11T12:55:23Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add production readiness checklist automation in API gateway
-- checksum: 747c7b9161c77e5321530a54a871c6e3419b3f37f63baf45a926a38fd82bfcf6
+- message: Add multi-region failover documentation
+- checksum: 41896d9308d196232ad524498594bf4ff4b940319b4fde6be2cafd2c2b829d33
