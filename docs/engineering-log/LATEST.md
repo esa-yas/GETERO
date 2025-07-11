@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28219
-- when: 2025-07-11T14:48:15Z
+- commit_index: 28220
+- when: 2025-07-11T15:04:34Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints (#2219)
-- checksum: 29bdac0ec2a2d50e3858e7f28e8c45dcbe5ab10f689d0553720b1a438131730e
+- kind: docs
+- message: docs: Document mobile release signing process in API gateway
+- checksum: 6a02aa03e7f0a93e693dfbe344f1548fd8983db706abc532bced225cdabb67ab
