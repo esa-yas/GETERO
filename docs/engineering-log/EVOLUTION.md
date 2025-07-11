@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28204 / 37897
+Progress: 28205 / 37897
 
-- `2025-07-10T03:30:30Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release with better error codes
 - `2025-07-10T05:13:35Z` — **Priya Nair**: chore: Refresh dependency audit suppressions for multi-tenant path
 - `2025-07-10T05:21:30Z` — **Priya Nair**: Fix duplicate push notification delivery behind feature flag
 - `2025-07-10T07:10:08Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 28204 / 37897
 - `2025-07-11T06:28:50Z` — **Amira Hassan**: docs: Improve operator runbooks for incident response
 - `2025-07-11T06:38:53Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub after incident review
 - `2025-07-11T06:56:24Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes (#2204)
+- `2025-07-11T07:28:25Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan after incident review
