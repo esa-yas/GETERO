@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28225
-- when: 2025-07-11T18:11:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28226
+- when: 2025-07-11T18:40:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 244fa7fe774c83879eae74f89a6e0afed33110db7533fe38d458e5b333c2786e
+- kind: perf
+- message: Reduce mobile startup frame cost with better error codes
+- checksum: 5ef4551b879434878caad2cb33a14447d8cf44f2b8dbf3cdc6d747e13eeb8811
