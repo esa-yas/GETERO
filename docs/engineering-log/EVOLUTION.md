@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28206 / 37897
+Progress: 28207 / 37897
 
-- `2025-07-10T05:21:30Z` — **Priya Nair**: Fix duplicate push notification delivery behind feature flag
 - `2025-07-10T07:10:08Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks
 - `2025-07-10T07:48:47Z` — **Jonah Blake**: Add advanced SSO OIDC enterprise mappings
 - `2025-07-10T09:11:40Z` — **Jonah Blake**: Deduplicate shared DTO packages for mobile in API gateway
@@ -44,3 +43,4 @@ Progress: 28206 / 37897
 - `2025-07-11T06:56:24Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes (#2204)
 - `2025-07-11T07:28:25Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan after incident review
 - `2025-07-11T08:53:29Z` — **Priya Nair**: feat: Add mobile AI assistant chat UI after incident review
+- `2025-07-11T09:23:54Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect across packages

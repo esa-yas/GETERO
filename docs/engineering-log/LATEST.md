@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28206
-- when: 2025-07-11T08:53:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28207
+- when: 2025-07-11T09:23:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI after incident review
-- checksum: 74f7d1846b21cadfd441d61995ef5a499ef906247a2f21fdf19a2b5dfa12b27a
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect across packages
+- checksum: 460055260347e2c1bb4666fb2ec02911e40bbab81c5ff6c17d625dcc373f43cf
