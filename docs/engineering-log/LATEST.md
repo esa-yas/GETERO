@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28236
-- when: 2025-07-12T11:06:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28237
+- when: 2025-07-12T12:58:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants behind feature flag
-- checksum: dff92d5ecb4216a1838caf81f795411925a6aa999fd0ccbe62ffb51383e78f45
+- kind: feat
+- message: Add bulk data export jobs with audit trail with better error codes
+- checksum: 0e678530fdb8e5e6b620c72a02d608efcffff422317483c9de88229323f2b0e8
