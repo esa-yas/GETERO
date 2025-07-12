@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28244
-- when: 2025-07-12T19:32:41Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28245
+- when: 2025-07-12T21:21:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release with better error codes
-- checksum: f39473f1d4c47b4cbca3bb130090fa9d6e48c5a0825e668b1337cbb2413883ff
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow
+- checksum: ea80484f2a2ea02ebc818248f5d6cd200f7cde92d9bd14d2b5bf66dfd5984391
