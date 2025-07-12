@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28235
-- when: 2025-07-12T10:33:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28236
+- when: 2025-07-12T11:06:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens for multi-tenant path
-- checksum: b1e2f9c8215edcb913444b0a2bc533b1d9b05b94c9494f85524041c3bc603376
+- kind: fix
+- message: Fix export job memory spike on large tenants behind feature flag
+- checksum: dff92d5ecb4216a1838caf81f795411925a6aa999fd0ccbe62ffb51383e78f45

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28235 / 37897
+Progress: 28236 / 37897
 
-- `2025-07-10T20:11:51Z` — **Marcus Webb**: docs: Document mobile release signing process
 - `2025-07-10T20:55:05Z` — **Marcus Webb**: Fix mobile deep-link auth redirect with better error codes
 - `2025-07-11T01:53:24Z` — **Priya Nair**: Add Flutter widget tests for login brand
 - `2025-07-11T01:57:46Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout across packages
@@ -44,3 +43,4 @@ Progress: 28235 / 37897
 - `2025-07-12T00:27:14Z` — **Marcus Webb**: refactor: Consolidate entitlement checks across modules in API gateway
 - `2025-07-12T04:33:33Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules for multi-tenant path
 - `2025-07-12T10:33:59Z` — **Theo Martin**: Add mobile CRM customer list screens for multi-tenant path
+- `2025-07-12T11:06:40Z` — **Elena Rossi**: Fix export job memory spike on large tenants behind feature flag
