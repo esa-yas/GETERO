@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28239
-- when: 2025-07-12T14:15:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28240
+- when: 2025-07-12T14:42:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: bf58a346d1691a5622319bc81dad11e57e0373c0100a55893ce2455c9339b3ba
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: bc67f54ca3b5397666db4be88afb7759f8c882f58e43fa9a9864a6b1123ff667
