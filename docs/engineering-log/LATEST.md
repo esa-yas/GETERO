@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28237
-- when: 2025-07-12T12:58:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28238
+- when: 2025-07-12T14:10:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add bulk data export jobs with audit trail with better error codes
-- checksum: 0e678530fdb8e5e6b620c72a02d608efcffff422317483c9de88229323f2b0e8
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: 61ac5dd03c6053edbb42716895c26369846dbdd07141e4b902825a141df22995
