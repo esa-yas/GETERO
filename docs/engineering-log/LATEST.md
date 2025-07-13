@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28246
-- when: 2025-07-12T21:32:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28247
+- when: 2025-07-13T01:32:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect behind feature flag
-- checksum: c2de1b75e26465fedc362d5a7dd34d5a48d01d257cad41244338cc0668c30f07
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 91282bb8eabda83a8bf715302d3218bf1b075b9fe55c71460474e2b3f75c4351
