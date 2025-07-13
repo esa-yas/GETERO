@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28253
-- when: 2025-07-13T11:20:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28254
+- when: 2025-07-13T12:31:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation for multi-tenant path
-- checksum: 98fc902d170eb1576d6e44af64cd488d0804b1613f6084e7585d4dd4c9f26f42
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team after incident review
+- checksum: 791625557eb8b4610121c2207b419b6de0400249f9e9870fef5a4a01765d3d7b
