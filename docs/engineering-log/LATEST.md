@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28280
-- when: 2025-07-14T18:45:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28281
+- when: 2025-07-14T19:27:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery (#2280)
-- checksum: 430443c0e6c8f7e9b2bd35b1e4610cf9835b13d7badeeee8364dd7ae64c862f2
+- kind: security
+- message: security: Strengthen tenant isolation integration tests behind feature flag
+- checksum: 5ea3d8f561d131407cc991d4e6947ee7437af21618f9088be12e01b056725d2a
