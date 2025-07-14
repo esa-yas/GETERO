@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28261
-- when: 2025-07-14T04:59:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28262
+- when: 2025-07-14T06:46:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail behind feature flag
-- checksum: 0022fbdc12b90c4c5c863d08271f1092118744c8aff074588f537082d7eb9b1b
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: bdc328deb68bcc93306d0f79a4d928ef0cc9c90fecabf5cc2a415b6e4040212e
