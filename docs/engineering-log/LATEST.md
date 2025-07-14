@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28270
-- when: 2025-07-14T13:10:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28271
+- when: 2025-07-14T13:15:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice across packages
-- checksum: 24539386be5730fcd172060d097792eeb2e1bc3bd6906c1956bead2c66f1ebdc
+- kind: perf
+- message: perf: Tune connection pools under peak load with better error codes
+- checksum: 5ee4e762e69a708aac388b7ba8c813a8720e4b428fca111114cc98e40be7fc4c
