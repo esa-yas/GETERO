@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28274 / 37897
+Progress: 28275 / 37897
 
-- `2025-07-12T10:33:59Z` — **Theo Martin**: Add mobile CRM customer list screens for multi-tenant path
 - `2025-07-12T11:06:40Z` — **Elena Rossi**: Fix export job memory spike on large tenants behind feature flag
 - `2025-07-12T12:58:30Z` — **Riley Brooks**: Add bulk data export jobs with audit trail with better error codes
 - `2025-07-12T14:10:53Z` — **Priya Nair**: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 28274 / 37897
 - `2025-07-14T14:01:50Z` — **Sofia Park**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2025-07-14T14:20:13Z` — **Jonah Blake**: Fix duplicate push notification delivery for multi-tenant path
 - `2025-07-14T14:25:07Z` — **Priya Nair**: feat: Add mobile AI assistant chat UI
+- `2025-07-14T15:02:05Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release in API gateway
