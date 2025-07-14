@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28262 / 37897
+Progress: 28263 / 37897
 
-- `2025-07-11T16:00:31Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests for multi-tenant path
 - `2025-07-11T17:17:06Z` — **Sofia Park**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-07-11T18:11:04Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
 - `2025-07-11T18:40:02Z` — **Amira Hassan**: Reduce mobile startup frame cost with better error codes
@@ -44,3 +43,4 @@ Progress: 28262 / 37897
 - `2025-07-13T18:55:40Z` — **Marcus Webb**: Add Flutter widget tests for login brand
 - `2025-07-14T04:59:43Z` — **Priya Nair**: Add bulk data export jobs with audit trail behind feature flag
 - `2025-07-14T06:46:42Z` — **Theo Martin**: Refresh dependency audit suppressions
+- `2025-07-14T09:01:19Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect
