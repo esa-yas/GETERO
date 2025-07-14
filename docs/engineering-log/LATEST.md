@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28275
-- when: 2025-07-14T15:02:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28276
+- when: 2025-07-14T15:27:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release in API gateway
-- checksum: 5772c57811254ab0ad384faf14e7687bf021db7fcba4aebfa7a44a793bd0097d
+- kind: chore
+- message: Refresh dependency audit suppressions behind feature flag
+- checksum: 7bd404fdd23507932cfd68c7c3064f95f924609ab4fe7faa8d06b13c47fb8e92
