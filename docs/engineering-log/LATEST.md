@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28281
-- when: 2025-07-14T19:27:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28282
+- when: 2025-07-14T20:30:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests behind feature flag
-- checksum: 5ea3d8f561d131407cc991d4e6947ee7437af21618f9088be12e01b056725d2a
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: ab1aa287bbbd870744717f31b50a1ad60a6af782fd8705cbf262a51172879e22
