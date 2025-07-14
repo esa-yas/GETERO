@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28263
-- when: 2025-07-14T09:01:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28264
+- when: 2025-07-14T09:14:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 7a00bd1ae5089e39e95198355fe183f1f6c9e85a245941cc9e2d8c93f17240b4
+- message: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: 5f7566a23d8e6028472d73daa7d42c9198e667eae5e7e21b656db0658c11f5e9
