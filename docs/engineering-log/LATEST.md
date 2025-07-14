@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28273
-- when: 2025-07-14T14:20:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28274
+- when: 2025-07-14T14:25:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery for multi-tenant path
-- checksum: ed674acd8e1f1ba1430b658ae3cb930d795ad606ab79c796b511a25362c8442c
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI
+- checksum: 81b8562c8c9a2a1a1dc2469dd78e2eddc3cb224da900ae7d3ae2796a7ac9631b
