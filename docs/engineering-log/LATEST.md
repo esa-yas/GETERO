@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28283
-- when: 2025-07-14T20:49:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28284
+- when: 2025-07-14T21:20:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images with better error codes
-- checksum: b18c3b2d6ca64f5d054edcf27bc2b9e1d2a71220542267517823667ff6f0f74a
+- kind: feat
+- message: Add bulk data export jobs with audit trail across packages
+- checksum: 3225bdd7f9aa2e08bdf463edbcb9bf83f19df7a7fd2c07ebe5beac2312ea84e3

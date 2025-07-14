@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28283 / 37897
+Progress: 28284 / 37897
 
-- `2025-07-12T19:32:41Z` — **Marcus Webb**: docs: Update changelog for 4.0 mature release with better error codes
 - `2025-07-12T21:21:39Z` — **Hannah Lind**: feat: Add Flutter mobile authentication flow
 - `2025-07-12T21:32:58Z` — **Grace Osei**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2025-07-13T01:32:55Z` — **Jonah Blake**: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 28283 / 37897
 - `2025-07-14T19:27:40Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests behind feature flag
 - `2025-07-14T20:30:30Z` — **Priya Nair**: feat: Add Flutter mobile authentication flow for multi-tenant path
 - `2025-07-14T20:49:27Z` — **Marcus Webb**: chore: Bump infrastructure base images with better error codes
+- `2025-07-14T21:20:36Z` — **Sofia Park**: Add bulk data export jobs with audit trail across packages
