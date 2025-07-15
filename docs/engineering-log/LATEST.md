@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28307
-- when: 2025-07-15T18:25:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28308
+- when: 2025-07-15T18:39:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process (#2307)
-- checksum: b994f8a30dac3a2467f9887b8b32d67c1894590bc4c3cfdc4d63eaf097c1e3a2
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: d214d6530885131d83acb0b24f7872b2770e5a1e15c5f5ee12d10745b179c34d
