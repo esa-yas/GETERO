@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28298 / 37897
+Progress: 28299 / 37897
 
-- `2025-07-13T15:29:33Z` — **Grace Osei**: Add mobile offline cache for task boards
 - `2025-07-13T18:55:40Z` — **Marcus Webb**: Add Flutter widget tests for login brand
 - `2025-07-14T04:59:43Z` — **Priya Nair**: Add bulk data export jobs with audit trail behind feature flag
 - `2025-07-14T06:46:42Z` — **Theo Martin**: Refresh dependency audit suppressions
@@ -44,3 +43,4 @@ Progress: 28298 / 37897
 - `2025-07-15T12:06:35Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints
 - `2025-07-15T12:07:56Z` — **Theo Martin**: test: Add e2e smoke for production compose profile
 - `2025-07-15T12:40:50Z` — **Jonah Blake**: docs: Clarify simulated timeline educational notice after incident review
+- `2025-07-15T12:41:48Z` — **Riley Brooks**: Add enterprise SCIM user provisioning stub in API gateway
