@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28311
-- when: 2025-07-15T19:19:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28312
+- when: 2025-07-15T19:59:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team with better error codes
-- checksum: c8b72581e5ad2fd64ced0eeabe961d04d9a5d53a923b3f121ad02fdc5d80731a
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 7802451933704479fddc587ec642e9bd86a98d1263cc72b6adafc12ad489b01e

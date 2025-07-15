@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28311 / 37897
+Progress: 28312 / 37897
 
-- `2025-07-14T14:01:50Z` — **Sofia Park**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2025-07-14T14:20:13Z` — **Jonah Blake**: Fix duplicate push notification delivery for multi-tenant path
 - `2025-07-14T14:25:07Z` — **Priya Nair**: feat: Add mobile AI assistant chat UI
 - `2025-07-14T15:02:05Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release in API gateway
@@ -44,3 +43,4 @@ Progress: 28311 / 37897
 - `2025-07-15T18:43:05Z` — **Theo Martin**: Expand security regression pack for RBAC after incident review
 - `2025-07-15T18:50:13Z` — **Sofia Park**: security: Add virus-scan hook interface for uploads
 - `2025-07-15T19:19:00Z` — **Jonah Blake**: chore: Update CODEOWNERS for mobile team with better error codes
+- `2025-07-15T19:59:28Z` — **Hannah Lind**: Fix SCIM patch merge for nested attributes
