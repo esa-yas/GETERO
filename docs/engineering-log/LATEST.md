@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28289
-- when: 2025-07-15T07:01:34Z
+- commit_index: 28290
+- when: 2025-07-15T08:32:24Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: d4fd94309295f1b4e26ff56e796bb1a892a8f2ed99c390733846284290098d59
+- message: feat: Add multi-region failover documentation (#2290)
+- checksum: bd788f7f3ee234365db4321672dc524c179996afcb29086e6a962f374dc77e26
