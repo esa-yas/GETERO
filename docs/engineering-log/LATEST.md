@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28306
-- when: 2025-07-15T18:24:12Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28307
+- when: 2025-07-15T18:25:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images behind feature flag
-- checksum: 5683661cd89a3c5d192f643eda3e708b730babd4536279e87d50cd0dd418d3f8
+- kind: docs
+- message: Document mobile release signing process (#2307)
+- checksum: b994f8a30dac3a2467f9887b8b32d67c1894590bc4c3cfdc4d63eaf097c1e3a2

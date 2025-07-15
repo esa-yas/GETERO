@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28306 / 37897
+Progress: 28307 / 37897
 
-- `2025-07-14T10:10:49Z` — **Leo Petrov**: docs: Finalize production readiness guide behind feature flag
 - `2025-07-14T10:45:25Z` — **Amira Hassan**: test: Add chaos suite for redis failover path behind feature flag
 - `2025-07-14T11:40:56Z` — **Diego Alvarez**: Fix export job memory spike on large tenants
 - `2025-07-14T13:10:57Z` — **Ava Chen**: Clarify simulated timeline educational notice across packages
@@ -44,3 +43,4 @@ Progress: 28306 / 37897
 - `2025-07-15T16:24:59Z` — **Riley Brooks**: feat: Add certificate PDF render pipeline hooks in API gateway
 - `2025-07-15T17:28:26Z` — **Kai Nakamura**: test: Add e2e smoke for production compose profile
 - `2025-07-15T18:24:12Z` — **Marcus Webb**: chore: Bump infrastructure base images behind feature flag
+- `2025-07-15T18:25:23Z` — **Priya Nair**: Document mobile release signing process (#2307)
