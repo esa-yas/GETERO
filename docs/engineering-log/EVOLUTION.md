@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28286 / 37897
+Progress: 28287 / 37897
 
-- `2025-07-13T01:32:55Z` — **Jonah Blake**: Expand security regression pack for RBAC
 - `2025-07-13T07:46:47Z` — **Diego Alvarez**: Optimize large-tenant CRM export streaming after incident review
 - `2025-07-13T07:48:19Z` — **Sofia Park**: feat: Add production readiness checklist automation for multi-tenant path
 - `2025-07-13T08:42:39Z` — **Kai Nakamura**: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 28286 / 37897
 - `2025-07-14T21:20:36Z` — **Sofia Park**: Add bulk data export jobs with audit trail across packages
 - `2025-07-15T01:46:37Z` — **Theo Martin**: Add mobile CRM customer list screens for multi-tenant path
 - `2025-07-15T02:23:43Z` — **Theo Martin**: Add advanced SSO OIDC enterprise mappings with better error codes
+- `2025-07-15T03:48:29Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes across packages

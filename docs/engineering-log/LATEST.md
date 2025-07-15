@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28286
-- when: 2025-07-15T02:23:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28287
+- when: 2025-07-15T03:48:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings with better error codes
-- checksum: 214cbe78e0111e3a18510d40e7f0a06a40f07daa770efa405936ff38de0d1588
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: f32618b6f7ebf132403b3a3616334810142b5956aa7546d7745022949a4c1921
