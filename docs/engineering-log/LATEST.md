@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28284
-- when: 2025-07-14T21:20:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28285
+- when: 2025-07-15T01:46:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add bulk data export jobs with audit trail across packages
-- checksum: 3225bdd7f9aa2e08bdf463edbcb9bf83f19df7a7fd2c07ebe5beac2312ea84e3
+- message: Add mobile CRM customer list screens for multi-tenant path
+- checksum: d991f5c39ccecbe80bbcc471e7725d0d03692b92a4b7a7b11bc7a2b97c3be197
