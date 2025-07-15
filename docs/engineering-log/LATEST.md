@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28300
-- when: 2025-07-15T12:43:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28301
+- when: 2025-07-15T14:02:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 5c243c6cb27ef55fd1c0dc710024e607f2cd92ccb48d0faccdf89d5eae790bbf
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: a8cd38abd3f8b97e38820085b9e97ab799e6384993f7e35cede61a44255b17f2
