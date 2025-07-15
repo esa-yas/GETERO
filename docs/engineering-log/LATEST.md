@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28302
-- when: 2025-07-15T14:34:44Z
+- commit_index: 28303
+- when: 2025-07-15T15:41:01Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure across packages
-- checksum: da7a037af7c68d052ab834e1537513d3ea09b905d1dc20112e9f15497c809607
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail across packages
+- checksum: d25deed55c698d52f06e5c94b916e02fb4aaba47b9853ce88d35597bc2a2b0e9
