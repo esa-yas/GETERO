@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28297
-- when: 2025-07-15T12:07:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28298
+- when: 2025-07-15T12:40:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 9813dae452c1c59d27ad49b9ce3dfd8fd685981ec63954b228517c28b86eccae
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice after incident review
+- checksum: 6986cb968d64e2a8705ef30bd0b416a1573afb8e707fb2ebaf10af99918bf246
