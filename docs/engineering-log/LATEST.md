@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28295
-- when: 2025-07-15T10:40:25Z
+- commit_index: 28296
+- when: 2025-07-15T12:06:35Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality
-- checksum: 465aa9ed4abb1d0972b1f49e00bdd13f0a001ac892ea38eafcd13c3d851b2e1b
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 2d4ddb5d077e2f6e196f5348d389608d091de97086fec2e182fa42e5c0981156
