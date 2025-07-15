@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28288
-- when: 2025-07-15T06:42:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28289
+- when: 2025-07-15T07:01:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: 2e53ec99639cb8a54d7a94be40f17ca76b5af157eb3fc2949f071ddc31179a32
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: d4fd94309295f1b4e26ff56e796bb1a892a8f2ed99c390733846284290098d59
