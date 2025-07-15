@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28294
-- when: 2025-07-15T10:35:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28295
+- when: 2025-07-15T10:40:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI for multi-tenant path
-- checksum: 8de67672c245f50a23bc7bf3dfa6dae279de5dc2d1c5e306403badf2b7a359de
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 465aa9ed4abb1d0972b1f49e00bdd13f0a001ac892ea38eafcd13c3d851b2e1b
