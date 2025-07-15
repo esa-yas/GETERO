@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28308
-- when: 2025-07-15T18:39:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28309
+- when: 2025-07-15T18:43:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: d214d6530885131d83acb0b24f7872b2770e5a1e15c5f5ee12d10745b179c34d
+- kind: test
+- message: Expand security regression pack for RBAC after incident review
+- checksum: 069b8a9d2cef1a6bb5c1455a034a84c3fba6919400b356479ad0fa95640d6a0a
