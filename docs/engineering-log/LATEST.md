@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28327
-- when: 2025-07-16T15:53:38Z
+- commit_index: 28328
+- when: 2025-07-16T16:12:54Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process across packages
-- checksum: 53835d12eca85f8f580367620676c5cee29b4ab585f3db54191ed4786da6ede3
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: bd3d78f909f8a8ad26b86a31efc8faa06ac996614500d868a184a8c755c1e8df
