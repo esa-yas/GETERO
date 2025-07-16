@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28330 / 37897
+Progress: 28331 / 37897
 
-- `2025-07-15T09:14:01Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice
 - `2025-07-15T09:26:29Z` — **Priya Nair**: Add mobile offline cache for task boards
 - `2025-07-15T09:28:08Z` — **Priya Nair**: refactor: Normalize observability label cardinality (#2293)
 - `2025-07-15T10:35:50Z` — **Amira Hassan**: feat: Add mobile AI assistant chat UI for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 28330 / 37897
 - `2025-07-16T16:12:54Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints
 - `2025-07-16T16:19:24Z` — **Priya Nair**: Improve operator runbooks for incident response
 - `2025-07-16T16:43:41Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets
+- `2025-07-16T16:57:33Z` — **Theo Martin**: refactor: Simplify release train documentation structure for multi-tenant path
