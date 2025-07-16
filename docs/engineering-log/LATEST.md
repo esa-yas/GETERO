@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28319
-- when: 2025-07-16T09:00:37Z
+- commit_index: 28320
+- when: 2025-07-16T09:25:44Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: 36f9486e241ea5282cdcac9b5c651ea180b480b07be42c7d043f0ee512990451
+- kind: refactor
+- message: Normalize observability label cardinality in API gateway
+- checksum: fd326d5390c0582812063736911476b990c5b3a85d3f5cfeb50041fc442365dc

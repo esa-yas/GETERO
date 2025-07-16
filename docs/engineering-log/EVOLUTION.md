@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28319 / 37897
+Progress: 28320 / 37897
 
-- `2025-07-14T18:45:32Z` — **Grace Osei**: Fix duplicate push notification delivery (#2280)
 - `2025-07-14T19:27:40Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests behind feature flag
 - `2025-07-14T20:30:30Z` — **Priya Nair**: feat: Add Flutter mobile authentication flow for multi-tenant path
 - `2025-07-14T20:49:27Z` — **Marcus Webb**: chore: Bump infrastructure base images with better error codes
@@ -44,3 +43,4 @@ Progress: 28319 / 37897
 - `2025-07-16T07:11:11Z` — **Elena Rossi**: Upgrade Flutter SDK constraints across packages
 - `2025-07-16T07:16:00Z` — **Amira Hassan**: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-07-16T09:00:37Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes for multi-tenant path
+- `2025-07-16T09:25:44Z` — **Riley Brooks**: Normalize observability label cardinality in API gateway
