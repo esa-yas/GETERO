@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28325
-- when: 2025-07-16T11:53:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28326
+- when: 2025-07-16T12:00:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: ecc1fbe8ca2e8ab8a42aa6902e935e73ae2d02747426c11bb7cbc76d7c933469
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets behind feature flag
+- checksum: f1ce2121504a4dc6dba518407712c6d4263adbf50e5494b0f0ba5c29a6058165

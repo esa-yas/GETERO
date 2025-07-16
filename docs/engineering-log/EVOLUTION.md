@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28325 / 37897
+Progress: 28326 / 37897
 
-- `2025-07-15T02:23:43Z` — **Theo Martin**: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2025-07-15T03:48:29Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes across packages
 - `2025-07-15T06:42:26Z` — **Priya Nair**: refactor: Normalize observability label cardinality behind feature flag
 - `2025-07-15T07:01:34Z` — **Riley Brooks**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 28325 / 37897
 - `2025-07-16T10:25:50Z` — **Leo Petrov**: Refactor mobile networking interceptors
 - `2025-07-16T11:04:42Z` — **Leo Petrov**: feat: Add certificate PDF render pipeline hooks
 - `2025-07-16T11:53:05Z` — **Sofia Park**: Update changelog for 4.0 mature release
+- `2025-07-16T12:00:20Z` — **Priya Nair**: perf: Improve CDN cache headers for web assets behind feature flag
