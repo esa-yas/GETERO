@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28337
-- when: 2025-07-16T20:54:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28338
+- when: 2025-07-16T22:12:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 78f4edfdbfa5ce9ce029bfe1704e7932c9a03258272f4e34a68c581101ed2264
+- kind: feat
+- message: Add bulk data export jobs with audit trail in API gateway
+- checksum: 60abeae783b51312d476872f473ca3066deefa41ebe2d9c39d8d51519f530580
