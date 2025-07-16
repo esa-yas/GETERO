@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28336
-- when: 2025-07-16T20:33:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28337
+- when: 2025-07-16T20:54:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 9305cf17f9ae24a2b9c7bbfc9edfd80375858501e459bfe61ef312dadce35282
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 78f4edfdbfa5ce9ce029bfe1704e7932c9a03258272f4e34a68c581101ed2264
