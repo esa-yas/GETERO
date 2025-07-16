@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28328
-- when: 2025-07-16T16:12:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28329
+- when: 2025-07-16T16:19:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: bd3d78f909f8a8ad26b86a31efc8faa06ac996614500d868a184a8c755c1e8df
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: bcda2631bdefe17c50d09b44e759b3a5e29765b5b07cc717b0aa7d348d33b7a4
