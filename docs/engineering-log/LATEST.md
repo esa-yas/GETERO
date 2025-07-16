@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28334
-- when: 2025-07-16T18:47:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28335
+- when: 2025-07-16T18:56:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 944dd41190a45b27171c9737939dd98ffdb8dc927cf9a48ac611db040245791f
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: 9b257aec67357e8e211b3bfe7ff4d375d74bef0b1f023710ec392cfce0602ffd
