@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28333
-- when: 2025-07-16T17:54:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28334
+- when: 2025-07-16T18:47:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens in API gateway
-- checksum: 27dd9bf53f174aa4367f5507c2ef2f2fa54b77f9f6634c97bb847684a9f6ea6f
+- message: Add mobile CRM customer list screens
+- checksum: 944dd41190a45b27171c9737939dd98ffdb8dc927cf9a48ac611db040245791f
