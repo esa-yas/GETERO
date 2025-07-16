@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28326
-- when: 2025-07-16T12:00:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28327
+- when: 2025-07-16T15:53:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets behind feature flag
-- checksum: f1ce2121504a4dc6dba518407712c6d4263adbf50e5494b0f0ba5c29a6058165
+- kind: docs
+- message: Document mobile release signing process across packages
+- checksum: 53835d12eca85f8f580367620676c5cee29b4ab585f3db54191ed4786da6ede3
