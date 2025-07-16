@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28335
-- when: 2025-07-16T18:56:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28336
+- when: 2025-07-16T20:33:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 9b257aec67357e8e211b3bfe7ff4d375d74bef0b1f023710ec392cfce0602ffd
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: 9305cf17f9ae24a2b9c7bbfc9edfd80375858501e459bfe61ef312dadce35282
