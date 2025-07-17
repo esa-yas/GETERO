@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28353
-- when: 2025-07-17T10:34:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28354
+- when: 2025-07-17T10:45:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack across packages
-- checksum: e0d4164a00ea4449a187bd054eed6e912255f5d9fdde0ddf13c48da14d981abf
+- kind: feat
+- message: Add customer success health scores
+- checksum: cff5d0affae7d0534c0380144d081178c66edf67853ef7cef3d84a0c96f5d695
