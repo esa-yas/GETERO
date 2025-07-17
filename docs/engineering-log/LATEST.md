@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28367
-- when: 2025-07-17T16:56:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28368
+- when: 2025-07-17T17:02:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail after incident review
-- checksum: d884243a7e0ace5bd5c8058ba8f2063177bf0c98cbb3e37ba5b7d6a6b9959851
+- kind: security
+- message: Enforce step-up auth for role elevation behind feature flag
+- checksum: 1c8e7123818461990e79357f6638e6b9f9e04908555dc53ba03d11323ae4038a
