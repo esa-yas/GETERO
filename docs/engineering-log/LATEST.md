@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28356
-- when: 2025-07-17T11:23:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28357
+- when: 2025-07-17T12:20:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile with better error codes
-- checksum: db874391b39622de13ae797b38f7837676f635554e110450a32dfc329948c31f
+- kind: perf
+- message: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: a54c722f5ca2b8ea884f5151a01f63ba3d8b8d28e841227416e7df6696256c3b
