@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28374
-- when: 2025-07-17T20:08:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28375
+- when: 2025-07-17T20:26:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation in API gateway
-- checksum: ff9e2d01ce0fda30b918313711464d3c8144fe5ee8722d3d8e3f5f5ab382c3d9
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow
+- checksum: c2c6995915baa1a35ee33c2c2d5daf2791a02ec66fa79cff7c44b8eb51b84125
