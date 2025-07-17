@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28373 / 37897
+Progress: 28374 / 37897
 
-- `2025-07-16T18:47:31Z` — **Theo Martin**: Add mobile CRM customer list screens
 - `2025-07-16T18:56:19Z` — **Sofia Park**: docs: Improve operator runbooks for incident response
 - `2025-07-16T20:33:51Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks
 - `2025-07-16T20:54:45Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 28373 / 37897
 - `2025-07-17T19:10:43Z` — **Jonah Blake**: Add advanced rate limit tiers per plan (#2371)
 - `2025-07-17T19:23:31Z` — **Jonah Blake**: feat: Add mobile CRM customer list screens (#2372)
 - `2025-07-17T20:00:31Z` — **Ava Chen**: fix: Fix duplicate push notification delivery after incident review
+- `2025-07-17T20:08:38Z` — **Jonah Blake**: Enforce step-up auth for role elevation in API gateway

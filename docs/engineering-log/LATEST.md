@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28373
-- when: 2025-07-17T20:00:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28374
+- when: 2025-07-17T20:08:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery after incident review
-- checksum: b0a86b6371e226ba6319bc55c4cafd36a3583b4c25ab5d630a633238bcf92155
+- kind: security
+- message: Enforce step-up auth for role elevation in API gateway
+- checksum: ff9e2d01ce0fda30b918313711464d3c8144fe5ee8722d3d8e3f5f5ab382c3d9
