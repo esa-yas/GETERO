@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28358 / 37897
+Progress: 28359 / 37897
 
-- `2025-07-16T09:00:37Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-07-16T09:25:44Z` — **Riley Brooks**: Normalize observability label cardinality in API gateway
 - `2025-07-16T09:49:12Z` — **Hannah Lind**: Add Flutter widget tests for login brand
 - `2025-07-16T10:21:58Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 28358 / 37897
 - `2025-07-17T11:23:48Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-07-17T12:20:36Z` — **Priya Nair**: Improve CDN cache headers for web assets for multi-tenant path
 - `2025-07-17T13:03:34Z` — **Theo Martin**: refactor: Simplify release train documentation structure
+- `2025-07-17T13:19:32Z` — **Jonah Blake**: feat: Add mobile AI assistant chat UI behind feature flag

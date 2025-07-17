@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28358
-- when: 2025-07-17T13:03:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28359
+- when: 2025-07-17T13:19:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 6c7d9a86a7305fd0ac7a2f5428daf268e90cef62b658133b483cd43deab6a5ce
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI behind feature flag
+- checksum: 5fb86321c26f2cc3fcd33cbced622bb4c5ef0e45d8f5d6a3942fe212f2eef0c5
