@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28368
-- when: 2025-07-17T17:02:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28369
+- when: 2025-07-17T18:10:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation behind feature flag
-- checksum: 1c8e7123818461990e79357f6638e6b9f9e04908555dc53ba03d11323ae4038a
+- kind: feat
+- message: Add Flutter mobile authentication flow
+- checksum: 9e44c9f90235b4f1010b614c3c0ef4324d87f0d8368f302cc09f8b998fea2620
