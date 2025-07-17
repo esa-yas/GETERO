@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28371
-- when: 2025-07-17T19:10:43Z
+- commit_index: 28372
+- when: 2025-07-17T19:23:31Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced rate limit tiers per plan (#2371)
-- checksum: f4583b8943b5308d06a914f1093caa1ff19b0d517b8710bb2af8b21f534caa97
+- message: feat: Add mobile CRM customer list screens (#2372)
+- checksum: e5c7b69f1de4f8252ed32dd1692a1ac2eb742f23a856de08c4c83804a577b54e
