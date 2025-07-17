@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28344
-- when: 2025-07-17T05:03:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28345
+- when: 2025-07-17T07:05:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Normalize observability label cardinality across packages
-- checksum: 1327123fd1ef07e22bce0399b29f100e421e062a9497b9a4193db80ac8a47304
+- message: Simplify release train documentation structure (#2345)
+- checksum: 8c6ae4cfc24e6d70304c1d093b7efd0682f1f83783399c7804bfb05f115b87e6
