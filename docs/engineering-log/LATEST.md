@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28348
-- when: 2025-07-17T08:33:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28349
+- when: 2025-07-17T09:34:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month after incident review
-- checksum: db7e53878f34a011fdf75d13ee9de8e2fd9d0eb2ac235b33e594ed410e298499
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: ffac26007e9612967c5ad213452e6e2d504d5b71f30bf4f2c688caf009a59a02
