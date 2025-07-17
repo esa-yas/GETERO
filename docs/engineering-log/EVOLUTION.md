@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28375 / 37897
+Progress: 28376 / 37897
 
-- `2025-07-16T20:33:51Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks
 - `2025-07-16T20:54:45Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout
 - `2025-07-16T22:12:49Z` — **Grace Osei**: Add bulk data export jobs with audit trail in API gateway
 - `2025-07-16T22:19:14Z` — **Amira Hassan**: Add customer success health scores
@@ -44,3 +43,4 @@ Progress: 28375 / 37897
 - `2025-07-17T20:00:31Z` — **Ava Chen**: fix: Fix duplicate push notification delivery after incident review
 - `2025-07-17T20:08:38Z` — **Jonah Blake**: Enforce step-up auth for role elevation in API gateway
 - `2025-07-17T20:26:03Z` — **Marcus Webb**: feat: Add Flutter mobile authentication flow
+- `2025-07-17T20:28:40Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect in API gateway
