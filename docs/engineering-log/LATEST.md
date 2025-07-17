@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28370
-- when: 2025-07-17T18:17:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28371
+- when: 2025-07-17T19:10:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: Add customer success health scores after incident review
-- checksum: 58a25458bbce59592e56e72496ec985560a911582a1b8e8f7a4bf4864dc69472
+- message: Add advanced rate limit tiers per plan (#2371)
+- checksum: f4583b8943b5308d06a914f1093caa1ff19b0d517b8710bb2af8b21f534caa97
