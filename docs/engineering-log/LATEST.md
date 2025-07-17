@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28366
-- when: 2025-07-17T16:47:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28367
+- when: 2025-07-17T16:56:53Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect in API gateway
-- checksum: bdf6298de169603a0343979384fe5acae062b17fd8e15bd79d3cb396054026ad
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail after incident review
+- checksum: d884243a7e0ace5bd5c8058ba8f2063177bf0c98cbb3e37ba5b7d6a6b9959851
