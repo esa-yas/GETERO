@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28351
-- when: 2025-07-17T10:14:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28352
+- when: 2025-07-17T10:19:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: 5ec5e2c8253f3660284f74110c32a0633f25d66ff69d7f4a92306ba5c81cd2de
+- kind: chore
+- message: chore: Bump infrastructure base images behind feature flag
+- checksum: efc68f02437c08e3a79ac1b606b8da968d76661d174c6e00cbaf38c559a643ed
