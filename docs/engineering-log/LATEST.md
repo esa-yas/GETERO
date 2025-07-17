@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28339
-- when: 2025-07-16T22:19:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28340
+- when: 2025-07-17T01:46:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: 2c04e9e7f5cee040cbea2a28e68df3054a6f6385617487b327ed3cdc510a2159
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 8b3cc5a347c4b9c3751ccdba4a3be8f7ecb6a35c2741bf76515833a7e9dbff2b
