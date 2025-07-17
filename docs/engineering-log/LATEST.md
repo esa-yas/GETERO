@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28350
-- when: 2025-07-17T10:03:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28351
+- when: 2025-07-17T10:14:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: 2b053faaeba8ddc5a83f8a3fb840df67c81f04e76c533550f13be650be62f4e4
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 5ec5e2c8253f3660284f74110c32a0633f25d66ff69d7f4a92306ba5c81cd2de
