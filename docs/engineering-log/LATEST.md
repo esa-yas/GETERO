@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28349
-- when: 2025-07-17T09:34:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28350
+- when: 2025-07-17T10:03:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: ffac26007e9612967c5ad213452e6e2d504d5b71f30bf4f2c688caf009a59a02
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: 2b053faaeba8ddc5a83f8a3fb840df67c81f04e76c533550f13be650be62f4e4
