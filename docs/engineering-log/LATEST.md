@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28354
-- when: 2025-07-17T10:45:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28355
+- when: 2025-07-17T11:23:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: cff5d0affae7d0534c0380144d081178c66edf67853ef7cef3d84a0c96f5d695
+- kind: fix
+- message: Fix animation jank on analytics charts behind feature flag
+- checksum: f273853b1c6c4f9828f97b67ae118a4a5bf94e5f2acbc071266d1d8afda0f2e4
