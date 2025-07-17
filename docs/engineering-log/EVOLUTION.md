@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28365 / 37897
+Progress: 28366 / 37897
 
-- `2025-07-16T12:00:20Z` — **Priya Nair**: perf: Improve CDN cache headers for web assets behind feature flag
 - `2025-07-16T15:53:38Z` — **Hannah Lind**: Document mobile release signing process across packages
 - `2025-07-16T16:12:54Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints
 - `2025-07-16T16:19:24Z` — **Priya Nair**: Improve operator runbooks for incident response
@@ -44,3 +43,4 @@ Progress: 28365 / 37897
 - `2025-07-17T14:33:34Z` — **Kai Nakamura**: Add e2e smoke for production compose profile (#2363)
 - `2025-07-17T15:19:31Z` — **Marcus Webb**: docs: Update changelog for 4.0 mature release after incident review
 - `2025-07-17T16:08:44Z` — **Kai Nakamura**: feat: Add Flutter mobile authentication flow
+- `2025-07-17T16:47:17Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect in API gateway
