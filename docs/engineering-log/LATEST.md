@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28355
-- when: 2025-07-17T11:23:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28356
+- when: 2025-07-17T11:23:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts behind feature flag
-- checksum: f273853b1c6c4f9828f97b67ae118a4a5bf94e5f2acbc071266d1d8afda0f2e4
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: db874391b39622de13ae797b38f7837676f635554e110450a32dfc329948c31f
