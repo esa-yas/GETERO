@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28363
-- when: 2025-07-17T14:33:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28364
+- when: 2025-07-17T15:19:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile (#2363)
-- checksum: ca4c1087d811fda9147d496cc75794f22d9dfe4fad74fc74a24f64fe0f5c259e
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release after incident review
+- checksum: 0a765979c99670f4906a06826fd7b52a41425c37501f59ea448ceb73c3445f26
