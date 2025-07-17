@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28347
-- when: 2025-07-17T08:32:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28348
+- when: 2025-07-17T08:33:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan across packages
-- checksum: f18f6456052f77582b91a0aaaef236e9987ebca77a6fe65912af1c5ee61d61d8
+- kind: perf
+- message: perf: Shard audit log partitions by month after incident review
+- checksum: db7e53878f34a011fdf75d13ee9de8e2fd9d0eb2ac235b33e594ed410e298499
