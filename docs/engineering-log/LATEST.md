@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28400
-- when: 2025-07-18T16:26:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28401
+- when: 2025-07-18T16:28:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub (#2400)
-- checksum: f4686e0822e5d85c14f4683af63b8d1107779cf7053494614e353b33fcb87cde
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors with better error codes
+- checksum: c614cb5c4cb2da06c9a9bf5b57895b0d87f7d0e92c9e3b35ec3c22d348990727
