@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28405
-- when: 2025-07-18T18:32:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28406
+- when: 2025-07-18T18:37:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming across packages
-- checksum: b83c8294adc57f2733a63f56fc03cfd65377f641c2caf44a235dc2ded472e1aa
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team (#2406)
+- checksum: 7f6da6a628c8271035f89b6f26c14b141c6b89f048308ae06c77bf2f0f34ae05

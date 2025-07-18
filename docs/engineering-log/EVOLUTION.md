@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28405 / 37897
+Progress: 28406 / 37897
 
-- `2025-07-17T16:47:17Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2025-07-17T16:56:53Z` — **Priya Nair**: feat: Add bulk data export jobs with audit trail after incident review
 - `2025-07-17T17:02:17Z` — **Riley Brooks**: Enforce step-up auth for role elevation behind feature flag
 - `2025-07-17T18:10:13Z` — **Sofia Park**: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 28405 / 37897
 - `2025-07-18T17:03:05Z` — **Marcus Webb**: fix: Fix Flutter secure storage wipe on logout
 - `2025-07-18T17:49:15Z` — **Theo Martin**: Refactor mobile networking interceptors
 - `2025-07-18T18:32:45Z` — **Elena Rossi**: perf: Optimize large-tenant CRM export streaming across packages
+- `2025-07-18T18:37:43Z` — **Grace Osei**: chore: Update CODEOWNERS for mobile team (#2406)
