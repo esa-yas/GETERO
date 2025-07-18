@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28411 / 37897
+Progress: 28412 / 37897
 
-- `2025-07-17T19:23:31Z` — **Jonah Blake**: feat: Add mobile CRM customer list screens (#2372)
 - `2025-07-17T20:00:31Z` — **Ava Chen**: fix: Fix duplicate push notification delivery after incident review
 - `2025-07-17T20:08:38Z` — **Jonah Blake**: Enforce step-up auth for role elevation in API gateway
 - `2025-07-17T20:26:03Z` — **Marcus Webb**: feat: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 28411 / 37897
 - `2025-07-18T19:40:38Z` — **Kai Nakamura**: feat: Add advanced rate limit tiers per plan
 - `2025-07-18T19:42:10Z` — **Priya Nair**: security: Add virus-scan hook interface for uploads with better error codes
 - `2025-07-18T20:06:56Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path
+- `2025-07-18T20:13:13Z` — **Ava Chen**: chore: Update CODEOWNERS for mobile team with better error codes
