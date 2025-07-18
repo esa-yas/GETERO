@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28403 / 37897
+Progress: 28404 / 37897
 
-- `2025-07-17T15:19:31Z` — **Marcus Webb**: docs: Update changelog for 4.0 mature release after incident review
 - `2025-07-17T16:08:44Z` — **Kai Nakamura**: feat: Add Flutter mobile authentication flow
 - `2025-07-17T16:47:17Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2025-07-17T16:56:53Z` — **Priya Nair**: feat: Add bulk data export jobs with audit trail after incident review
@@ -44,3 +43,4 @@ Progress: 28403 / 37897
 - `2025-07-18T16:28:09Z` — **Riley Brooks**: refactor: Refactor mobile networking interceptors with better error codes
 - `2025-07-18T16:46:41Z` — **Riley Brooks**: Add contract tests for SCIM endpoints across packages
 - `2025-07-18T17:03:05Z` — **Marcus Webb**: fix: Fix Flutter secure storage wipe on logout
+- `2025-07-18T17:49:15Z` — **Theo Martin**: Refactor mobile networking interceptors
