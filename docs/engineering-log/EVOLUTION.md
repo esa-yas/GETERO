@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28380 / 37897
+Progress: 28381 / 37897
 
-- `2025-07-17T02:03:44Z` — **Ava Chen**: Add chaos testing hooks for notification bus with better error codes
 - `2025-07-17T02:46:53Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub
 - `2025-07-17T02:51:10Z` — **Grace Osei**: feat: Add multi-region failover documentation
 - `2025-07-17T05:03:59Z` — **Hannah Lind**: refactor: Normalize observability label cardinality across packages
@@ -44,3 +43,4 @@ Progress: 28380 / 37897
 - `2025-07-17T21:24:02Z` — **Jonah Blake**: Consolidate entitlement checks across modules in API gateway
 - `2025-07-18T05:10:50Z` — **Diego Alvarez**: refactor: Consolidate entitlement checks across modules behind feature flag
 - `2025-07-18T07:23:14Z` — **Grace Osei**: Clarify simulated timeline educational notice behind feature flag
+- `2025-07-18T07:28:24Z` — **Ava Chen**: Update changelog for 4.0 mature release (#2381)
