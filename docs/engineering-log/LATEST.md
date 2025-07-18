@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28407
-- when: 2025-07-18T19:08:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28408
+- when: 2025-07-18T19:39:31Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Bump infrastructure base images for multi-tenant path
-- checksum: 774ee1645ddc80373e09e1ad38013bbea05dc6ce0e00f03836df80f86e2a5047
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: b8984f1a19bfb4fc0ffd16c1a66dc5e043664cabdd98ec31a9e767c53b4f06f1
