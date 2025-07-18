@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28409
-- when: 2025-07-18T19:40:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28410
+- when: 2025-07-18T19:42:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 5d2f2a4be89127dcdaa85cc066bf499cd756579f658c2cb6dd7e3864e94b2687
+- kind: security
+- message: security: Add virus-scan hook interface for uploads with better error codes
+- checksum: 9d142e795cf27e99487e9173e3e21f7ff8798e4a16520e5638d2a544bad7219f
