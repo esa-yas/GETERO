@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28402
-- when: 2025-07-18T16:46:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28403
+- when: 2025-07-18T17:03:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints across packages
-- checksum: e57904164782a19d90686cba019daf51996480c2c17aaecc397206c716484426
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: a153d3bcd28678080a445c68e679971da172224543e35d13bb06cf7ed68184f2
