@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28378
-- when: 2025-07-17T21:24:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28379
+- when: 2025-07-18T05:10:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: refactor
-- message: Consolidate entitlement checks across modules in API gateway
-- checksum: ac5035e4a8c49eda75482ac597152167272843260b7487e529f2dd7eb723bc67
+- message: refactor: Consolidate entitlement checks across modules behind feature flag
+- checksum: 5074cab8769e67a1c32f523395b54bfa16bcb62466ab86425b0f6a0b4cf4cd13
