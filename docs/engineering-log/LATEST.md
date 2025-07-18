@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28406
-- when: 2025-07-18T18:37:43Z
+- commit_index: 28407
+- when: 2025-07-18T19:08:59Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Update CODEOWNERS for mobile team (#2406)
-- checksum: 7f6da6a628c8271035f89b6f26c14b141c6b89f048308ae06c77bf2f0f34ae05
+- message: chore: Bump infrastructure base images for multi-tenant path
+- checksum: 774ee1645ddc80373e09e1ad38013bbea05dc6ce0e00f03836df80f86e2a5047
