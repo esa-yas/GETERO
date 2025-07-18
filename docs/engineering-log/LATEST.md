@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28410
-- when: 2025-07-18T19:42:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28411
+- when: 2025-07-18T20:06:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads with better error codes
-- checksum: 9d142e795cf27e99487e9173e3e21f7ff8798e4a16520e5638d2a544bad7219f
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 6ca17afb8a91be5fd0e53351abb9773692f064f517c47fe7caeadadc2ef6a53d
