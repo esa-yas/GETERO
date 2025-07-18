@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28413
-- when: 2025-07-18T20:15:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28414
+- when: 2025-07-18T20:28:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: 2b4f9af9490559f8d2a436f06fe6d7ddc12541865ffac554ac5b098ba47b4284
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: a32f513800d1cef7e28f1b274a04090ea929832fdaebee7e1e56f023c2f65841
