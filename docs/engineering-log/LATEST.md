@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28387
-- when: 2025-07-18T10:04:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28388
+- when: 2025-07-18T10:14:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout across packages
-- checksum: becb2d70027612a3b4bb6ee46130e03ab6a24cd3521f3af90b1bc138130a2c3b
+- message: Fix mobile deep-link auth redirect across packages
+- checksum: f7b423f763bf7b2a0177704e4e40f262964d0417bc1d6e1b1af9167c15dbc5aa
