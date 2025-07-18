@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28398
-- when: 2025-07-18T15:51:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28399
+- when: 2025-07-18T15:57:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 346abff2f3d4f9e33cade8a415a8cd51199d954fd2038215f1b339b2138b9c35
+- kind: refactor
+- message: refactor: Normalize observability label cardinality in API gateway
+- checksum: 27d1db967252f2304a15af1522d3ad869208fb5b4ef1aa7bf26acc93d1bf0b1c
