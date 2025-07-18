@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28389 / 37897
+Progress: 28390 / 37897
 
-- `2025-07-17T10:03:52Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout with better error codes
 - `2025-07-17T10:14:55Z` — **Leo Petrov**: Deduplicate shared DTO packages for mobile
 - `2025-07-17T10:19:19Z` — **Priya Nair**: chore: Bump infrastructure base images behind feature flag
 - `2025-07-17T10:34:23Z` — **Kai Nakamura**: security: Patch dependency CVE in auth crypto stack across packages
@@ -44,3 +43,4 @@ Progress: 28389 / 37897
 - `2025-07-18T10:04:44Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2025-07-18T10:14:26Z` — **Marcus Webb**: Fix mobile deep-link auth redirect across packages
 - `2025-07-18T10:22:04Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile after incident review
+- `2025-07-18T11:11:05Z` — **Noah Okonkwo**: docs: Document mobile release signing process
