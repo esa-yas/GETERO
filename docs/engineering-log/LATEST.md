@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28404
-- when: 2025-07-18T17:49:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28405
+- when: 2025-07-18T18:32:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 1b7d96e5195feffff78e58901d1c3a62ac54f0eb6c2534d9b6a29082f161a822
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming across packages
+- checksum: b83c8294adc57f2733a63f56fc03cfd65377f641c2caf44a235dc2ded472e1aa
