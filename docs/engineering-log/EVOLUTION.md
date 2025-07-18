@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28386 / 37897
+Progress: 28387 / 37897
 
-- `2025-07-17T08:32:02Z` — **Noah Okonkwo**: feat: Add advanced rate limit tiers per plan across packages
 - `2025-07-17T08:33:23Z` — **Theo Martin**: perf: Shard audit log partitions by month after incident review
 - `2025-07-17T09:34:23Z` — **Amira Hassan**: docs: Finalize production readiness guide
 - `2025-07-17T10:03:52Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout with better error codes
@@ -44,3 +43,4 @@ Progress: 28386 / 37897
 - `2025-07-18T08:51:04Z` — **Sofia Park**: Add contract tests for SCIM endpoints across packages
 - `2025-07-18T09:27:48Z` — **Kai Nakamura**: Expand security regression pack for RBAC (#2385)
 - `2025-07-18T09:32:14Z` — **Kai Nakamura**: Add Flutter mobile authentication flow (#2386)
+- `2025-07-18T10:04:44Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout across packages
