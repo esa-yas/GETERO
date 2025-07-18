@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28415
-- when: 2025-07-18T23:21:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28416
+- when: 2025-07-18T23:35:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads (#2415)
-- checksum: 9ceef1a4121350c9249aba79d4ae18143ca7208cc0f8e5180a9ec62268bb6b97
+- kind: docs
+- message: Finalize production readiness guide across packages
+- checksum: e20ee68447810bcb8d9f5b11baeabb595da3b7082b580524d29f97288290cec3
