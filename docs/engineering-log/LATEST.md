@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28390
-- when: 2025-07-18T11:11:05Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28391
+- when: 2025-07-18T11:14:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: f27dab60949340fd73ba5651cfa3ed9c9d2dc873720f9a45f0fbffafd81d0d7f
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
+- checksum: b025ba6fc7317e05ebddd1147467936e1a502c528836e78d6846076eece73f85
