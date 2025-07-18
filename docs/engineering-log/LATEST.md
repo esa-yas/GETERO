@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28399
-- when: 2025-07-18T15:57:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28400
+- when: 2025-07-18T16:26:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality in API gateway
-- checksum: 27d1db967252f2304a15af1522d3ad869208fb5b4ef1aa7bf26acc93d1bf0b1c
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub (#2400)
+- checksum: f4686e0822e5d85c14f4683af63b8d1107779cf7053494614e353b33fcb87cde
