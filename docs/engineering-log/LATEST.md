@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28391
-- when: 2025-07-18T11:14:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28392
+- when: 2025-07-18T12:07:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
-- checksum: b025ba6fc7317e05ebddd1147467936e1a502c528836e78d6846076eece73f85
+- kind: test
+- message: test: Add contract tests for SCIM endpoints in API gateway
+- checksum: 4b1aed8542bb7865ca05e9071397aaebf5b4e08d02858931d5ee852487e830af
