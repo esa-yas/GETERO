@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28422
-- when: 2025-07-19T14:16:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28423
+- when: 2025-07-19T14:51:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 34f54dc95a80576d4a1c458395b457ce8b8182a1d51b5e796615b37e650e64b4
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 30ba4c328ff63aa4ce6568b5cbcde453d6c14ebac87e2d4d67487f85c2473b20
