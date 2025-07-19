@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28421
-- when: 2025-07-19T13:24:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28422
+- when: 2025-07-19T14:16:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: 02b48c799764e547ebadf988e53f6488801b913e8fd9b87d9840e675acfde47d
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 34f54dc95a80576d4a1c458395b457ce8b8182a1d51b5e796615b37e650e64b4
