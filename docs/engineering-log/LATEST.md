@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28420
-- when: 2025-07-19T12:28:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28421
+- when: 2025-07-19T13:24:46Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors in API gateway
-- checksum: 6e997e4743be665d6e2d6f80ae2c9ee4f7975a0dc98106952dac341481d95960
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 02b48c799764e547ebadf988e53f6488801b913e8fd9b87d9840e675acfde47d
