@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28423
-- when: 2025-07-19T14:51:30Z
+- commit_index: 28424
+- when: 2025-07-19T20:01:57Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load
-- checksum: 30ba4c328ff63aa4ce6568b5cbcde453d6c14ebac87e2d4d67487f85c2473b20
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: 349bd8762b1ad54331250b3949e83fe4e684e06ae235535fd575b6357b9a78ec
