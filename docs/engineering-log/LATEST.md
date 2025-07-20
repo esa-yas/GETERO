@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28424
-- when: 2025-07-19T20:01:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28425
+- when: 2025-07-20T08:59:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: 349bd8762b1ad54331250b3949e83fe4e684e06ae235535fd575b6357b9a78ec
+- message: fix: Fix export job memory spike on large tenants with better error codes
+- checksum: 128ac45583f920329c6abbddddf972acf2ede006a4d275b032c168e0b142affd
