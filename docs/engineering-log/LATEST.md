@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28425
-- when: 2025-07-20T08:59:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28426
+- when: 2025-07-20T12:44:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants with better error codes
-- checksum: 128ac45583f920329c6abbddddf972acf2ede006a4d275b032c168e0b142affd
+- kind: feat
+- message: Add advanced rate limit tiers per plan for multi-tenant path
+- checksum: 11743a307342a44d8faeb21f9ad219cd5d814bc98a52b4eaf7c5c222c7506d76

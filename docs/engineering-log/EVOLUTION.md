@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28425 / 37897
+Progress: 28426 / 37897
 
-- `2025-07-18T09:32:14Z` — **Kai Nakamura**: Add Flutter mobile authentication flow (#2386)
 - `2025-07-18T10:04:44Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2025-07-18T10:14:26Z` — **Marcus Webb**: Fix mobile deep-link auth redirect across packages
 - `2025-07-18T10:22:04Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile after incident review
@@ -44,3 +43,4 @@ Progress: 28425 / 37897
 - `2025-07-19T14:51:30Z` — **Hannah Lind**: Tune connection pools under peak load
 - `2025-07-19T20:01:57Z` — **Hannah Lind**: Fix duplicate push notification delivery after incident review
 - `2025-07-20T08:59:37Z` — **Ava Chen**: fix: Fix export job memory spike on large tenants with better error codes
+- `2025-07-20T12:44:28Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan for multi-tenant path
