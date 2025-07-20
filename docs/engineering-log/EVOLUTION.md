@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28427 / 37897
+Progress: 28428 / 37897
 
-- `2025-07-18T10:14:26Z` — **Marcus Webb**: Fix mobile deep-link auth redirect across packages
 - `2025-07-18T10:22:04Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile after incident review
 - `2025-07-18T11:11:05Z` — **Noah Okonkwo**: docs: Document mobile release signing process
 - `2025-07-18T11:14:17Z` — **Elena Rossi**: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
@@ -44,3 +43,4 @@ Progress: 28427 / 37897
 - `2025-07-20T08:59:37Z` — **Ava Chen**: fix: Fix export job memory spike on large tenants with better error codes
 - `2025-07-20T12:44:28Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan for multi-tenant path
 - `2025-07-20T15:33:14Z` — **Diego Alvarez**: chore: Refresh dependency audit suppressions across packages
+- `2025-07-20T16:23:42Z` — **Noah Okonkwo**: Add contract tests for SCIM endpoints

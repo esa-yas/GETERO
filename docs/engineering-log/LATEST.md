@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28427
-- when: 2025-07-20T15:33:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28428
+- when: 2025-07-20T16:23:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions across packages
-- checksum: 94035159100b748982ff3c91030606d8b25f6b70468a983d5372724ca21ed344
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 9f48f393d614426df61176df7b4a64ef627776dd4042cad66b1cb5b248fed6fc
