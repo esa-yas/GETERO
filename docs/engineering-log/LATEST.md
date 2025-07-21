@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28441
-- when: 2025-07-21T11:13:33Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28442
+- when: 2025-07-21T13:10:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: test
-- message: test: Expand security regression pack for RBAC in API gateway
-- checksum: 7e98af71685deef2d8e7e7d0652766fdefdc76edf1d6a459f342bf30210f0b41
+- message: Add e2e smoke for production compose profile for multi-tenant path
+- checksum: 17b974b74bb9f454f9af4428b1681185f0acda9ec1b1ab6cea7c2f70fc73ae74
