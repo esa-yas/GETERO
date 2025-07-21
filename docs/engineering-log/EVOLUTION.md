@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28432 / 37897
+Progress: 28433 / 37897
 
-- `2025-07-18T12:51:36Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2025-07-18T13:14:07Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout (#2394)
 - `2025-07-18T15:01:24Z` — **Amira Hassan**: docs: Finalize production readiness guide
 - `2025-07-18T15:05:38Z` — **Amira Hassan**: chore: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 28432 / 37897
 - `2025-07-20T18:01:03Z` — **Elena Rossi**: Reduce mobile startup frame cost
 - `2025-07-20T18:18:30Z` — **Leo Petrov**: Fix mobile deep-link auth redirect after incident review
 - `2025-07-21T00:14:00Z` — **Elena Rossi**: Fix animation jank on analytics charts behind feature flag
+- `2025-07-21T01:51:14Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes with better error codes
