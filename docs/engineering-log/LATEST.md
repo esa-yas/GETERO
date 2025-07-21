@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28456
-- when: 2025-07-21T23:16:22Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28457
+- when: 2025-07-21T23:18:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 220c26b3a3488e6a4b27a122acc9722d793d90c68e5437450e6e519eed0ec472
+- message: Document mobile release signing process for multi-tenant path
+- checksum: c14849d81138e67a373cb21c3b9e55506a2c15de92fb82f1378747be7a6562ec
