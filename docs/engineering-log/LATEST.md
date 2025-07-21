@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28443
-- when: 2025-07-21T13:58:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28444
+- when: 2025-07-21T14:45:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack behind feature flag
-- checksum: accbfcef2d67bc2a51aa43a96ead79da36f92665ec0498b6645d852ae0f5859b
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: ddd4201b110d2ba6d6932628503439263cfde7bb8f7d318a6fa255add634e95b
