@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28447
-- when: 2025-07-21T16:44:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28448
+- when: 2025-07-21T17:12:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 2a2da7bd3f8512fd7f13999a51b746d2d10e2ba82b621ecd60d642adafefaa8f
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team behind feature flag
+- checksum: cca702161c86eea43c11754993f7a33b6c27e84e02874588c8578ac51b0ebc0a
