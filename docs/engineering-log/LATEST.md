@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28451
-- when: 2025-07-21T19:46:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28452
+- when: 2025-07-21T20:39:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings in API gateway
-- checksum: 6e97074a766b15955c2e94da5dc1ee64ce4b558e21ace69e775ab81e18ce53f3
+- kind: chore
+- message: Bump infrastructure base images for multi-tenant path
+- checksum: b8d394000716c3ddf35dc35a579804f2a0bf31cd739a97e73a5cba6b8ad0b0d2
