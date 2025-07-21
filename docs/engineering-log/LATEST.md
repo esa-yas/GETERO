@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28446
-- when: 2025-07-21T16:03:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28447
+- when: 2025-07-21T16:44:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: 77a3fd83577a927f0481821605c7b29e6198c96bac3b728f6ef3c175054b043e
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 2a2da7bd3f8512fd7f13999a51b746d2d10e2ba82b621ecd60d642adafefaa8f
