@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28449
-- when: 2025-07-21T17:25:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28450
+- when: 2025-07-21T18:43:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation (#2449)
-- checksum: a352d68b11fc3bd94ad794c13b9642ec5c79188953f19fe37bfcfe557dd06100
+- kind: test
+- message: test: Add e2e smoke for production compose profile in API gateway
+- checksum: 7500cdd0028bb68a5c93773a3e1673861662eb57fcc46f83ffa58a71030da770
