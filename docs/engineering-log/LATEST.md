@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28445
-- when: 2025-07-21T15:28:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28446
+- when: 2025-07-21T16:03:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan behind feature flag
-- checksum: 81ede3cdd4fb28cf7d2689d94190ac0eb4db578ff8c4700f6f386c72fec482a5
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: 77a3fd83577a927f0481821605c7b29e6198c96bac3b728f6ef3c175054b043e
