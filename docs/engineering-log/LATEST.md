@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28439
-- when: 2025-07-21T09:51:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28440
+- when: 2025-07-21T10:17:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: Add Flutter mobile authentication flow with better error codes
-- checksum: 11a5edcfdff7042d6257635652b7b1e3a7b8c99f77df574995826ac617d0ddab
+- message: feat: Add certificate PDF render pipeline hooks after incident review
+- checksum: 90787448940ee381c5dd06410328dbf3b445dcac0e4f2aa94acdc47fb8b369ad
