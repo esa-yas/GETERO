@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28486
-- when: 2025-07-22T18:46:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28487
+- when: 2025-07-22T18:53:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation (#2486)
-- checksum: 46082abd729ed23e9b6d651e3365e81420557d05a1947f8f8d36cffdf15ba8bb
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 9756329942609dbb71a5059b97e244744e8e25d075446b3d05d5d080e50c258b
