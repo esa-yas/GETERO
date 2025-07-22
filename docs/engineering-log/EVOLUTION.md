@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28469 / 37897
+Progress: 28470 / 37897
 
-- `2025-07-20T18:01:03Z` — **Elena Rossi**: Reduce mobile startup frame cost
 - `2025-07-20T18:18:30Z` — **Leo Petrov**: Fix mobile deep-link auth redirect after incident review
 - `2025-07-21T00:14:00Z` — **Elena Rossi**: Fix animation jank on analytics charts behind feature flag
 - `2025-07-21T01:51:14Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 28469 / 37897
 - `2025-07-22T10:39:14Z` — **Marcus Webb**: perf: Reduce mobile startup frame cost for multi-tenant path
 - `2025-07-22T10:45:55Z` — **Leo Petrov**: perf: Improve CDN cache headers for web assets with better error codes
 - `2025-07-22T10:49:02Z` — **Amira Hassan**: Fix duplicate push notification delivery
+- `2025-07-22T10:57:57Z` — **Elena Rossi**: Upgrade Flutter SDK constraints
