@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28464 / 37897
+Progress: 28465 / 37897
 
-- `2025-07-20T08:59:37Z` — **Ava Chen**: fix: Fix export job memory spike on large tenants with better error codes
 - `2025-07-20T12:44:28Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan for multi-tenant path
 - `2025-07-20T15:33:14Z` — **Diego Alvarez**: chore: Refresh dependency audit suppressions across packages
 - `2025-07-20T16:23:42Z` — **Noah Okonkwo**: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 28464 / 37897
 - `2025-07-22T08:14:22Z` — **Elena Rossi**: perf: Optimize large-tenant CRM export streaming
 - `2025-07-22T09:38:20Z` — **Elena Rossi**: feat: Add advanced rate limit tiers per plan
 - `2025-07-22T09:42:43Z` — **Elena Rossi**: Clarify simulated timeline educational notice across packages
+- `2025-07-22T10:04:31Z` — **Priya Nair**: Optimize large-tenant CRM export streaming
