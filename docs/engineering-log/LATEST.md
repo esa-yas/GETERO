@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28491
-- when: 2025-07-22T20:12:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28492
+- when: 2025-07-22T20:32:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow in API gateway
-- checksum: c1aa2fdc25613760392637d21477851578096bd4aad2615c4995086a5435c416
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team after incident review
+- checksum: 23971fed321c65158908f120a1928d17dd83c4462c95efc8d73fa58691b759da
