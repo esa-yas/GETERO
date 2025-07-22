@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28472
-- when: 2025-07-22T12:46:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28473
+- when: 2025-07-22T12:57:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: a89d129f81e397d143d42338d5d39408cdf1fe18abfa2ce83e92a5ab1766149f
+- kind: chore
+- message: Update CODEOWNERS for mobile team for multi-tenant path
+- checksum: 1764cbfe6681db289eb6cc1c1ff995e0223024f8e37f6ee464a9a9fb1d3309b7
