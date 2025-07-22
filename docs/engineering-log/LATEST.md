@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28490
-- when: 2025-07-22T20:08:46Z
+- commit_index: 28491
+- when: 2025-07-22T20:12:42Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 706fddca0f2511a2c85cde1ad0054489f4de8bfb5d917765792a3f8df0fb34b4
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow in API gateway
+- checksum: c1aa2fdc25613760392637d21477851578096bd4aad2615c4995086a5435c416
