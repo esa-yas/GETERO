@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28459
-- when: 2025-07-22T07:09:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28460
+- when: 2025-07-22T08:05:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: f0557daa5d56b0848c23155c72c0488f55d5bcae4b5b15128077967b0d78c498
+- kind: perf
+- message: Shard audit log partitions by month (#2460)
+- checksum: 2b6a89c0456d656b473556c76249da71b2afb65d92fc305f56e98f116943a51e
