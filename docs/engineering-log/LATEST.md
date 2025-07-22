@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28475
-- when: 2025-07-22T15:44:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28476
+- when: 2025-07-22T15:49:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints with better error codes
-- checksum: 675ad3b8bfe2675c9b72b126b36921f237fe75e1d192dafd4cce65c1c1533faf
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: b27f1cd4d000c56a115c6a0be2db2838ed28cab4ca1a2e530f8650ca0f8aa869
