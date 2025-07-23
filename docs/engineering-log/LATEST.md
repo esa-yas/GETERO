@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28507
-- when: 2025-07-23T11:22:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28508
+- when: 2025-07-23T11:53:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 7357772b01b971f3b507cd4a2e36a08fe62c8be455090fa163d2f343c99a596f
+- kind: test
+- message: test: Expand security regression pack for RBAC behind feature flag
+- checksum: 8d0799275f4d4210d8a87ab25fc74308084c321249b752bd50c27a88b44c8f6a
