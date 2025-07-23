@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28508
-- when: 2025-07-23T11:53:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28509
+- when: 2025-07-23T12:30:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: test
-- message: test: Expand security regression pack for RBAC behind feature flag
-- checksum: 8d0799275f4d4210d8a87ab25fc74308084c321249b752bd50c27a88b44c8f6a
+- message: test: Add chaos suite for redis failover path (#2509)
+- checksum: 2c13a106bfeacb6194ba69c7b1147079b5d3260a7938598e2107dff5b848c08f
