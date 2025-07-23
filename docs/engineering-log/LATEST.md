@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28509
-- when: 2025-07-23T12:30:02Z
+- commit_index: 28510
+- when: 2025-07-23T12:45:13Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path (#2509)
-- checksum: 2c13a106bfeacb6194ba69c7b1147079b5d3260a7938598e2107dff5b848c08f
+- kind: feat
+- message: feat: Add mobile CRM customer list screens in API gateway
+- checksum: a95aaa47d91daf270e8304d8321b34a08cc95a9fbc08af7d8a4021383a681716
