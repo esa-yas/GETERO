@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28499
-- when: 2025-07-23T08:23:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28500
+- when: 2025-07-23T08:31:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice behind feature flag
-- checksum: aafecb1b5b83cf0195660a7dd3e3aafa1323c4ffa8824d22d4cbe8c080e7a0fa
+- kind: feat
+- message: feat: Add mobile CRM customer list screens (#2500)
+- checksum: 44e15fd6186ecbb2158d37d9c6cf6ee6f1de091508ded94fddafd7d3ad2c0202
