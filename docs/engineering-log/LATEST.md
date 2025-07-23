@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28519
-- when: 2025-07-23T19:15:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28520
+- when: 2025-07-23T19:29:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 2f4485a0a6e14e0a764b378aa958c0b00936851a03f4e072255fad7490e487b0
+- kind: chore
+- message: Refresh dependency audit suppressions behind feature flag
+- checksum: 5bc058bfe3c9f33e19cee64a4e5d5018a66d955a61f54a8cfeb6f1cc5d07f115
