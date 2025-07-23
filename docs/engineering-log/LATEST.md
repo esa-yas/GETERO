@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28506
-- when: 2025-07-23T11:04:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28507
+- when: 2025-07-23T11:22:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: chore
-- message: Refresh dependency audit suppressions for multi-tenant path
-- checksum: 6a79af29f92bf15d0e987e097924d7d73e13e0afaec56498b7d875cecfcde373
+- message: chore: Align semantic version to 4.0.0
+- checksum: 7357772b01b971f3b507cd4a2e36a08fe62c8be455090fa163d2f343c99a596f
