@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28514
-- when: 2025-07-23T17:43:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28515
+- when: 2025-07-23T17:49:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load behind feature flag
-- checksum: f272763d9247f768dec028d4cae2ab77127cb5b2f58a873470dac955ff79402e
+- kind: fix
+- message: Fix duplicate push notification delivery behind feature flag
+- checksum: 5a9b77e7c8b7ceaf44d20aecc0e5eb57fd8ccd68bba6bbe8cbb2bd8c931414ee
