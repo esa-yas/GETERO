@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28498
-- when: 2025-07-23T07:27:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28499
+- when: 2025-07-23T08:23:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality in API gateway
-- checksum: da5ea84a5e096c7e8f086d46b2d9d6ac838bdb52a02ba86f5d51a2880ebcca28
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice behind feature flag
+- checksum: aafecb1b5b83cf0195660a7dd3e3aafa1323c4ffa8824d22d4cbe8c080e7a0fa
