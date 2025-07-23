@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28504
-- when: 2025-07-23T10:28:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28505
+- when: 2025-07-23T10:32:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus behind feature flag
-- checksum: 595796ec4c9578e9fc8577fbdc8c09fce565d5caa4a9f9de2a9ead039184427b
+- kind: perf
+- message: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 526bf883d2578f60ae330531c020303e5b9913e6c06680ab6cc6d36b3b5138f8
