@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28518
-- when: 2025-07-23T18:59:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28519
+- when: 2025-07-23T19:15:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules behind feature flag
-- checksum: 53a9927b844a7fc0fdbda742a292990bb29ac2954f6094c3802dcff496c61abb
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: 2f4485a0a6e14e0a764b378aa958c0b00936851a03f4e072255fad7490e487b0
