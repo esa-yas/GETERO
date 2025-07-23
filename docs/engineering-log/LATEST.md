@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28501
-- when: 2025-07-23T09:52:48Z
+- commit_index: 28502
+- when: 2025-07-23T10:20:37Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide
-- checksum: 0e6eed73c6d5ecee16bc42b2552e9a9314ab23cb2fdad89063f6df6031360342
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: c25646cb26731f1aed24eb2089264871bf811d6ff0708cf2556e90f9deb7f50d
