@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28510
-- when: 2025-07-23T12:45:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28511
+- when: 2025-07-23T12:49:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens in API gateway
-- checksum: a95aaa47d91daf270e8304d8321b34a08cc95a9fbc08af7d8a4021383a681716
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules after incident review
+- checksum: 2cb10cc8be9aa97ffb74f93f1567acf6758397f6df0987bb560d3e1e83af3fad
