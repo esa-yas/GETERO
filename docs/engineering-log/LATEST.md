@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28513
-- when: 2025-07-23T14:38:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28514
+- when: 2025-07-23T17:43:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI for multi-tenant path
-- checksum: 4569c21a07faee99af0fe6ee5fe97e938976986a213f765a520ebfc5128efcbc
+- kind: perf
+- message: Tune connection pools under peak load behind feature flag
+- checksum: f272763d9247f768dec028d4cae2ab77127cb5b2f58a873470dac955ff79402e
