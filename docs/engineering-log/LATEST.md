@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28546
-- when: 2025-07-24T15:17:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28547
+- when: 2025-07-24T15:24:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail behind feature flag
-- checksum: 6930b840c2a90e13a500135540028971f5486863ca8d55c01ca47e220d33dad0
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors in API gateway
+- checksum: 75c2a68d10e8d35a2bae4e095a12dfce332be27c7c75fb2f88a71596c29f599b
