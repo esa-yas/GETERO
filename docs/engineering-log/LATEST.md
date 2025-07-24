@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28534
-- when: 2025-07-24T10:47:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28535
+- when: 2025-07-24T10:52:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: a0159885eda018761e226623e4301d389cf95e3bf11d4e86a1518b6277762c26
+- kind: docs
+- message: docs: Document mobile release signing process after incident review
+- checksum: af9b3361b6883ec0ae2f411873e05cd199e6c5f60524d8900b217c5d7073f5a7
