@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28535 / 37897
+Progress: 28536 / 37897
 
-- `2025-07-23T06:31:17Z` — **Sofia Park**: Add customer success health scores with better error codes
 - `2025-07-23T07:26:49Z` — **Kai Nakamura**: Add chaos suite for redis failover path after incident review
 - `2025-07-23T07:27:04Z` — **Grace Osei**: Normalize observability label cardinality in API gateway
 - `2025-07-23T08:23:29Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice behind feature flag
@@ -44,3 +43,4 @@ Progress: 28535 / 37897
 - `2025-07-24T08:31:28Z` — **Ava Chen**: Add contract tests for SCIM endpoints
 - `2025-07-24T10:47:51Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes
 - `2025-07-24T10:52:09Z` — **Theo Martin**: docs: Document mobile release signing process after incident review
+- `2025-07-24T11:16:33Z` — **Priya Nair**: Fix export job memory spike on large tenants (#2536)

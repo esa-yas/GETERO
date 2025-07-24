@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28535
-- when: 2025-07-24T10:52:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28536
+- when: 2025-07-24T11:16:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process after incident review
-- checksum: af9b3361b6883ec0ae2f411873e05cd199e6c5f60524d8900b217c5d7073f5a7
+- kind: fix
+- message: Fix export job memory spike on large tenants (#2536)
+- checksum: 9be9ad1549870148595286d566ddb22c043ec9bb43a1635e062b0a0e22f043f8
