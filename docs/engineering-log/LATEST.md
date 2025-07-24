@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28553
-- when: 2025-07-24T19:04:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28554
+- when: 2025-07-24T19:53:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 7dc1f8060f64403606f1004bf39406b2e33833c5d2527ac20af1430367c13883
+- kind: feat
+- message: feat: Add session device management policies (#2554)
+- checksum: a64cc30ecf1b845620d7aa707e9fd64a1baa7a5a8041209624fefee998b8d014
