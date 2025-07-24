@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28538
-- when: 2025-07-24T11:54:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28539
+- when: 2025-07-24T12:14:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: a4d9a377a14f3882daae63a33ba3665e68ba5dc9968e873c0824096f04e64fa1
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 414725eeaaecccb0f1f336a1aa51d1298ec91d76c4fc77ceb1b5e8e13fee5ff4

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28538 / 37897
+Progress: 28539 / 37897
 
-- `2025-07-23T08:23:29Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice behind feature flag
 - `2025-07-23T08:31:56Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens (#2500)
 - `2025-07-23T09:52:48Z` — **Diego Alvarez**: Finalize production readiness guide
 - `2025-07-23T10:20:37Z` — **Diego Alvarez**: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 28538 / 37897
 - `2025-07-24T11:16:33Z` — **Priya Nair**: Fix export job memory spike on large tenants (#2536)
 - `2025-07-24T11:41:52Z` — **Leo Petrov**: feat: Add multi-region failover documentation behind feature flag
 - `2025-07-24T11:54:36Z` — **Priya Nair**: Clarify simulated timeline educational notice
+- `2025-07-24T12:14:08Z` — **Kai Nakamura**: Fix SCIM patch merge for nested attributes behind feature flag
