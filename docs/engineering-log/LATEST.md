@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28525
-- when: 2025-07-23T23:44:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28526
+- when: 2025-07-24T00:33:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process for multi-tenant path
-- checksum: a6582df75736470be686a315ef48d192cc699d297314f8727e1d9f4e2d825dd3
+- kind: perf
+- message: Optimize large-tenant CRM export streaming behind feature flag
+- checksum: 2263cadd9966106f007a63160e56edd1329c5192fbb0ead4b1d03bc2a7b47da6
