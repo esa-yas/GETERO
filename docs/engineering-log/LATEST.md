@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28530
-- when: 2025-07-24T05:45:55Z
+- commit_index: 28531
+- when: 2025-07-24T07:09:06Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 8b929dd9bc66958738a6885dccc3f2cfc1398a60537c02250d071dd5bff8941c
+- kind: test
+- message: test: Add chaos suite for redis failover path across packages
+- checksum: b29b4cae8413da197320130854e5a242496afdc5bf4cf4fef3f52f4202275497
