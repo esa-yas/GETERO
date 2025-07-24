@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28551
-- when: 2025-07-24T16:56:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28552
+- when: 2025-07-24T18:01:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: 5d16120ec75cf25b3a40a671ed18ee46360baff7d5a81da3926a3fbc424ba091
+- kind: test
+- message: Add e2e smoke for production compose profile behind feature flag
+- checksum: 880d8cabe43b5d9f1bc74e1da395667fe2bacd0afd3060c37e066945b02f1389
