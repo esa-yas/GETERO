@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28556 / 37897
+Progress: 28557 / 37897
 
-- `2025-07-23T18:58:20Z` — **Amira Hassan**: test: Add Flutter widget tests for login brand across packages
 - `2025-07-23T18:59:00Z` — **Kai Nakamura**: Consolidate entitlement checks across modules behind feature flag
 - `2025-07-23T19:15:41Z` — **Priya Nair**: Enforce step-up auth for role elevation
 - `2025-07-23T19:29:23Z` — **Leo Petrov**: Refresh dependency audit suppressions behind feature flag
@@ -44,3 +43,4 @@ Progress: 28556 / 37897
 - `2025-07-24T19:53:22Z` — **Noah Okonkwo**: feat: Add session device management policies (#2554)
 - `2025-07-24T19:53:31Z` — **Marcus Webb**: Add contract tests for SCIM endpoints with better error codes
 - `2025-07-24T20:38:46Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path
+- `2025-07-24T20:48:18Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants
