@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28543 / 37897
+Progress: 28544 / 37897
 
-- `2025-07-23T10:28:03Z` — **Theo Martin**: Add chaos testing hooks for notification bus behind feature flag
 - `2025-07-23T10:32:00Z` — **Sofia Park**: Optimize large-tenant CRM export streaming in API gateway
 - `2025-07-23T11:04:29Z` — **Jonah Blake**: Refresh dependency audit suppressions for multi-tenant path
 - `2025-07-23T11:22:55Z` — **Grace Osei**: chore: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 28543 / 37897
 - `2025-07-24T13:45:49Z` — **Diego Alvarez**: feat: Add advanced SSO OIDC enterprise mappings across packages
 - `2025-07-24T13:57:53Z` — **Theo Martin**: Improve operator runbooks for incident response
 - `2025-07-24T14:17:01Z` — **Theo Martin**: Add session device management policies (#2543)
+- `2025-07-24T14:38:30Z` — **Priya Nair**: Fix duplicate push notification delivery

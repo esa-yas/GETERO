@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28543
-- when: 2025-07-24T14:17:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28544
+- when: 2025-07-24T14:38:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies (#2543)
-- checksum: 45949cc256ac0ff87b608c7106cabfe45151971a94f4c5ae89d9abf765148609
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 8bee60bd50a8b9ec5653af0fed92f0ab1f7401dd82041abc67fea39a474b8c04
