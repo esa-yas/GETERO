@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28550
-- when: 2025-07-24T16:39:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28551
+- when: 2025-07-24T16:56:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path for multi-tenant path
-- checksum: 12b4a36d75001c90b49e415b04228bf8701bb36f9552ad00caa514d294462536
+- kind: feat
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: 5d16120ec75cf25b3a40a671ed18ee46360baff7d5a81da3926a3fbc424ba091
