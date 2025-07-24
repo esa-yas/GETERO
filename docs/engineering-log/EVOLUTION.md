@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28527 / 37897
+Progress: 28528 / 37897
 
-- `2025-07-22T18:59:06Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout
 - `2025-07-22T19:34:22Z` — **Jonah Blake**: Fix animation jank on analytics charts
 - `2025-07-22T20:08:46Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes
 - `2025-07-22T20:12:42Z` — **Noah Okonkwo**: feat: Add Flutter mobile authentication flow in API gateway
@@ -44,3 +43,4 @@ Progress: 28527 / 37897
 - `2025-07-23T23:44:39Z` — **Hannah Lind**: docs: Document mobile release signing process for multi-tenant path
 - `2025-07-24T00:33:09Z` — **Elena Rossi**: Optimize large-tenant CRM export streaming behind feature flag
 - `2025-07-24T00:35:57Z` — **Jonah Blake**: chore: Upgrade Flutter SDK constraints after incident review
+- `2025-07-24T01:19:06Z` — **Grace Osei**: Fix export job memory spike on large tenants for multi-tenant path
