@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28529
-- when: 2025-07-24T02:02:18Z
+- commit_index: 28530
+- when: 2025-07-24T05:45:55Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts across packages
-- checksum: a25bbacb5c224b10e7a94ec69c0bb3f407dbf0ed8dac207fa864b2cc26ac0f63
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 8b929dd9bc66958738a6885dccc3f2cfc1398a60537c02250d071dd5bff8941c
