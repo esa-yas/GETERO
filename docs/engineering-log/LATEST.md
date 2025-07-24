@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28540
-- when: 2025-07-24T13:43:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28541
+- when: 2025-07-24T13:45:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path after incident review
-- checksum: 18ee3ccc1596c82ad4145e942f36ac7cc034d484a756d3bfd9f5df6582a1e55e
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings across packages
+- checksum: cf1c5e541bcce9b93502daa284de8ed0162717ff4398657ba2b206d3e7083422
