@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28561
-- when: 2025-07-25T07:41:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28562
+- when: 2025-07-25T07:43:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 3ef57a58b8ca9a64fda5f2b9ae52d4efc075cf99f22fe1b1063f780df06ff9df
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: d73ea499d6994f96c56bd23d76a903d0772b13bae03d9b0cfa2fc9c29a9f5a26
