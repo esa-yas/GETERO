@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28578 / 37897
+Progress: 28579 / 37897
 
-- `2025-07-24T12:14:08Z` — **Kai Nakamura**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-07-24T13:43:55Z` — **Leo Petrov**: Add chaos suite for redis failover path after incident review
 - `2025-07-24T13:45:49Z` — **Diego Alvarez**: feat: Add advanced SSO OIDC enterprise mappings across packages
 - `2025-07-24T13:57:53Z` — **Theo Martin**: Improve operator runbooks for incident response
@@ -44,3 +43,4 @@ Progress: 28578 / 37897
 - `2025-07-25T15:15:53Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout with better error codes
 - `2025-07-25T17:36:06Z` — **Leo Petrov**: Add session device management policies after incident review
 - `2025-07-25T17:59:31Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
+- `2025-07-25T20:17:25Z` — **Priya Nair**: Expand security regression pack for RBAC after incident review
