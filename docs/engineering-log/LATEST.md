@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28581
-- when: 2025-07-25T20:40:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28582
+- when: 2025-07-25T22:08:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 30e72253b90e7655f196917704704a26f6323a71f0c9fb88d5d5d442c1e2143b
+- kind: docs
+- message: docs: Document mobile release signing process for multi-tenant path
+- checksum: f3ba2cf285cd95d9d8ae70ab466f716bc6764a9d2d0391a1d7c2b0bc1a666cfb
