@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28569
-- when: 2025-07-25T11:41:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28570
+- when: 2025-07-25T11:44:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC in API gateway
-- checksum: bfcf5229fb19875ec13f1a72bb5ccbcebb010fdc480d950e1f4007c166a30c56
+- kind: docs
+- message: docs: Document mobile release signing process behind feature flag
+- checksum: af7def1aaa83d42fea2145985bd7bc49a8727dd17f3349bf8f7a849e1304436f
