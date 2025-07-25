@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28572
-- when: 2025-07-25T12:08:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28573
+- when: 2025-07-25T12:39:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: Add multi-region failover documentation
-- checksum: 818c331410fa48b6165c9a2bab7b19bc849e1b7e9971df584b911e36241993a6
+- message: Add enterprise SCIM user provisioning stub
+- checksum: c09708bc4770cf7f183cf19ed83f6f5abbe4e39001b4999c0da1b4474ec92fa8
