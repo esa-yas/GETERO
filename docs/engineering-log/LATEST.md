@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28565
-- when: 2025-07-25T09:07:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28566
+- when: 2025-07-25T10:18:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: f5131de4ad763e4c29e0a57bf79f25a7452b6daa2c4628f5339f8d1f405db64d
+- message: test: Add chaos suite for redis failover path
+- checksum: 6c3db17b160b5d768754b2d9ab563a19e3f35fcc2cd8a59443dc8085abd9026f
