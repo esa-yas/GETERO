@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28574
-- when: 2025-07-25T12:52:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28575
+- when: 2025-07-25T14:32:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: 503ddf22822c0173d4c04a8f5a03de9ddc65ffebd0cad46452329fcdcd22c53a
+- message: feat: Add Flutter mobile authentication flow in API gateway
+- checksum: bb354ba87ee7938a0fd89600630ea6ecbe2b273d53bd9c6e3502f118c9c2ae29
