@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28577 / 37897
+Progress: 28578 / 37897
 
-- `2025-07-24T11:54:36Z` — **Priya Nair**: Clarify simulated timeline educational notice
 - `2025-07-24T12:14:08Z` — **Kai Nakamura**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-07-24T13:43:55Z` — **Leo Petrov**: Add chaos suite for redis failover path after incident review
 - `2025-07-24T13:45:49Z` — **Diego Alvarez**: feat: Add advanced SSO OIDC enterprise mappings across packages
@@ -44,3 +43,4 @@ Progress: 28577 / 37897
 - `2025-07-25T14:32:08Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow in API gateway
 - `2025-07-25T15:15:53Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout with better error codes
 - `2025-07-25T17:36:06Z` — **Leo Petrov**: Add session device management policies after incident review
+- `2025-07-25T17:59:31Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
