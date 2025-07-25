@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28580 / 37897
+Progress: 28581 / 37897
 
-- `2025-07-24T13:45:49Z` — **Diego Alvarez**: feat: Add advanced SSO OIDC enterprise mappings across packages
 - `2025-07-24T13:57:53Z` — **Theo Martin**: Improve operator runbooks for incident response
 - `2025-07-24T14:17:01Z` — **Theo Martin**: Add session device management policies (#2543)
 - `2025-07-24T14:38:30Z` — **Priya Nair**: Fix duplicate push notification delivery
@@ -44,3 +43,4 @@ Progress: 28580 / 37897
 - `2025-07-25T17:59:31Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-07-25T20:17:25Z` — **Priya Nair**: Expand security regression pack for RBAC after incident review
 - `2025-07-25T20:27:48Z` — **Ava Chen**: feat: Add enterprise SCIM user provisioning stub
+- `2025-07-25T20:40:02Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery

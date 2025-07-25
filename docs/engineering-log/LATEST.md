@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28580
-- when: 2025-07-25T20:27:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28581
+- when: 2025-07-25T20:40:02Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 01a364937643df6554754fa204a1dfd7523c050b09eca7d992a1da4b1d625730
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 30e72253b90e7655f196917704704a26f6323a71f0c9fb88d5d5d442c1e2143b
