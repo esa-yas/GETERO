@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28573
-- when: 2025-07-25T12:39:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28574
+- when: 2025-07-25T12:52:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: c09708bc4770cf7f183cf19ed83f6f5abbe4e39001b4999c0da1b4474ec92fa8
+- message: feat: Add enterprise SCIM user provisioning stub in API gateway
+- checksum: 503ddf22822c0173d4c04a8f5a03de9ddc65ffebd0cad46452329fcdcd22c53a

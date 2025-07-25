@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28573 / 37897
+Progress: 28574 / 37897
 
-- `2025-07-24T10:47:51Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes
 - `2025-07-24T10:52:09Z` — **Theo Martin**: docs: Document mobile release signing process after incident review
 - `2025-07-24T11:16:33Z` — **Priya Nair**: Fix export job memory spike on large tenants (#2536)
 - `2025-07-24T11:41:52Z` — **Leo Petrov**: feat: Add multi-region failover documentation behind feature flag
@@ -44,3 +43,4 @@ Progress: 28573 / 37897
 - `2025-07-25T12:08:45Z` — **Ava Chen**: feat: Add multi-region failover documentation for multi-tenant path
 - `2025-07-25T12:08:56Z` — **Sofia Park**: Add multi-region failover documentation
 - `2025-07-25T12:39:05Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub
+- `2025-07-25T12:52:47Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub in API gateway
