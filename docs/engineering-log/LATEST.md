@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28559
-- when: 2025-07-25T03:04:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28560
+- when: 2025-07-25T03:57:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints (#2559)
-- checksum: 4d0df2705a8dac63b3c175295df15f0cd19fa7b9c729a6aeb0e43abc67a75d17
+- kind: feat
+- message: feat: Add mobile offline cache for task boards
+- checksum: 0344ed255ec68f03aef312d00745a89863a13828e6960d0053f04f70e5fb6674
