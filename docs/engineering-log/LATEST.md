@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28563
-- when: 2025-07-25T07:48:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28564
+- when: 2025-07-25T08:05:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: d8fb991d95044338c2118d168a952bbf7e563bcd72a6496fa00623a96d9b56be
+- kind: security
+- message: security: Add virus-scan hook interface for uploads behind feature flag
+- checksum: c2e8d9790af789e9a84a91d1c7f6b66d58e877dc5dab733d3d1cd445ea1151d3
