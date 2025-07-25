@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28568
-- when: 2025-07-25T10:50:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28569
+- when: 2025-07-25T11:41:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: b20d770788bd9d7e3e0f443be2b31b1fe049d04fd34ec6f38fa51de05b7b139c
+- kind: test
+- message: test: Expand security regression pack for RBAC in API gateway
+- checksum: bfcf5229fb19875ec13f1a72bb5ccbcebb010fdc480d950e1f4007c166a30c56
