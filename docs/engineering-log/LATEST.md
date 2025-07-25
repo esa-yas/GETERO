@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28566
-- when: 2025-07-25T10:18:26Z
+- commit_index: 28567
+- when: 2025-07-25T10:45:42Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 6c3db17b160b5d768754b2d9ab563a19e3f35fcc2cd8a59443dc8085abd9026f
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: f7ed433e33a0683d7b4756aa7db6546f4c21e5d2b21b4b2ec9cc0704cfc83749
