@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28584
-- when: 2025-07-26T06:01:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28585
+- when: 2025-07-26T07:21:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI after incident review
-- checksum: 239512d40ac365e49a53be5099ebc8a72d7598a3a7625eddda3bc49e3a243963
+- kind: test
+- message: test: Add chaos suite for redis failover path behind feature flag
+- checksum: 1009eaa0082f694512f027761f60a479ac80009ef1089b72ad4c9778f091a156
