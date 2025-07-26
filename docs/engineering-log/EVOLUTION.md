@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28590 / 37897
+Progress: 28591 / 37897
 
-- `2025-07-24T16:56:49Z` — **Marcus Webb**: Add certificate PDF render pipeline hooks behind feature flag
 - `2025-07-24T18:01:57Z` — **Sofia Park**: Add e2e smoke for production compose profile behind feature flag
 - `2025-07-24T19:04:50Z` — **Jonah Blake**: test: Add e2e smoke for production compose profile
 - `2025-07-24T19:53:22Z` — **Noah Okonkwo**: feat: Add session device management policies (#2554)
@@ -44,3 +43,4 @@ Progress: 28590 / 37897
 - `2025-07-26T13:58:14Z` — **Marcus Webb**: Update CODEOWNERS for mobile team in API gateway
 - `2025-07-26T14:00:53Z` — **Marcus Webb**: feat: Add enterprise SCIM user provisioning stub
 - `2025-07-26T15:13:57Z` — **Priya Nair**: Add Flutter widget tests for login brand across packages
+- `2025-07-26T16:00:58Z` — **Priya Nair**: security: Rotate example secrets and document vault usage behind feature flag
