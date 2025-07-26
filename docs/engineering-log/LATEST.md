@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28591
-- when: 2025-07-26T16:00:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28592
+- when: 2025-07-26T19:27:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage behind feature flag
-- checksum: 067e9782b1aef9680a0ae43443045abbe3097725bffba628b9fd0a2ef52635c1
+- kind: perf
+- message: Reduce mobile startup frame cost behind feature flag
+- checksum: 3cea744af584de8e1ed33104a8ecbede755ae104fc7961b94e3a30a3984a1609
