@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28592
-- when: 2025-07-26T19:27:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28593
+- when: 2025-07-26T20:41:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: perf
-- message: Reduce mobile startup frame cost behind feature flag
-- checksum: 3cea744af584de8e1ed33104a8ecbede755ae104fc7961b94e3a30a3984a1609
+- message: Shard audit log partitions by month behind feature flag
+- checksum: f0ef37f1442efc3f09d39b88b52b5acb73f77e2bd3ad214bf9e780bb79c9cd9a
