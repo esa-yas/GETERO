@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28587 / 37897
+Progress: 28588 / 37897
 
-- `2025-07-24T15:54:09Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts
 - `2025-07-24T15:55:19Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage after incident review
 - `2025-07-24T16:39:24Z` — **Kai Nakamura**: Add chaos suite for redis failover path for multi-tenant path
 - `2025-07-24T16:56:49Z` — **Marcus Webb**: Add certificate PDF render pipeline hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 28587 / 37897
 - `2025-07-26T07:21:58Z` — **Hannah Lind**: test: Add chaos suite for redis failover path behind feature flag
 - `2025-07-26T08:24:45Z` — **Marcus Webb**: feat: Add AI automation agent orchestration
 - `2025-07-26T09:23:02Z` — **Diego Alvarez**: feat: Add mobile CRM customer list screens
+- `2025-07-26T13:58:14Z` — **Marcus Webb**: Update CODEOWNERS for mobile team in API gateway
