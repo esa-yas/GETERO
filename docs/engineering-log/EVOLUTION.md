@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28594 / 37897
+Progress: 28595 / 37897
 
-- `2025-07-24T19:53:31Z` — **Marcus Webb**: Add contract tests for SCIM endpoints with better error codes
 - `2025-07-24T20:38:46Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path
 - `2025-07-24T20:48:18Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants
 - `2025-07-25T00:15:33Z` — **Elena Rossi**: Add chaos suite for redis failover path
@@ -44,3 +43,4 @@ Progress: 28594 / 37897
 - `2025-07-26T19:27:37Z` — **Sofia Park**: Reduce mobile startup frame cost behind feature flag
 - `2025-07-26T20:41:31Z` — **Diego Alvarez**: Shard audit log partitions by month behind feature flag
 - `2025-07-27T07:06:05Z` — **Kai Nakamura**: security: Strengthen tenant isolation integration tests across packages
+- `2025-07-27T07:34:51Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens with better error codes

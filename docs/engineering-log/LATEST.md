@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28594
-- when: 2025-07-27T07:06:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28595
+- when: 2025-07-27T07:34:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests across packages
-- checksum: 53bba9d7fea003f1d0ba32d0df36874345b5dc4c80d155da80fb1c0397ca184e
+- kind: feat
+- message: feat: Add mobile CRM customer list screens with better error codes
+- checksum: 049730229fe1b508aec917ebb6a2b43596ac783db39242aa4ddd7abf9bd1d41d
