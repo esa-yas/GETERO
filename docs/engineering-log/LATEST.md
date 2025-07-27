@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28600
-- when: 2025-07-27T12:50:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28601
+- when: 2025-07-27T14:38:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads with better error codes
-- checksum: b4c319b09dafbbb4043f736319573152933df71d823a9e5118a8c89866b2a964
+- kind: test
+- message: test: Add Flutter widget tests for login brand with better error codes
+- checksum: 4f9a6cd52727ef0afc17eb9241d5584d3940c094a627c0028f626c238986fce1
