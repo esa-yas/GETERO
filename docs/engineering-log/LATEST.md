@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28593
-- when: 2025-07-26T20:41:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28594
+- when: 2025-07-27T07:06:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month behind feature flag
-- checksum: f0ef37f1442efc3f09d39b88b52b5acb73f77e2bd3ad214bf9e780bb79c9cd9a
+- kind: security
+- message: security: Strengthen tenant isolation integration tests across packages
+- checksum: 53bba9d7fea003f1d0ba32d0df36874345b5dc4c80d155da80fb1c0397ca184e
