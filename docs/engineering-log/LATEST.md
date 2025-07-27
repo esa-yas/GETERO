@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28602
-- when: 2025-07-27T15:23:44Z
+- commit_index: 28603
+- when: 2025-07-27T17:27:39Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants with better error codes
-- checksum: 7d5085b6236df0290895d71644d374c1bea1980be29354feb26cc135f1461a97
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile across packages
+- checksum: daa3ea4665423e83c4ef777058e05834fd6800849bc44688279839b02ca4ac1f
