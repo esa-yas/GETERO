@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28603
-- when: 2025-07-27T17:27:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28604
+- when: 2025-07-27T18:18:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile across packages
-- checksum: daa3ea4665423e83c4ef777058e05834fd6800849bc44688279839b02ca4ac1f
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: e2562071a68e458f1634ada738d6408ee6e33931b1faed3501459fbfb43daf0e
