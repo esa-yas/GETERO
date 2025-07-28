@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28615 / 37897
+Progress: 28616 / 37897
 
-- `2025-07-25T15:15:53Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout with better error codes
 - `2025-07-25T17:36:06Z` — **Leo Petrov**: Add session device management policies after incident review
 - `2025-07-25T17:59:31Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-07-25T20:17:25Z` — **Priya Nair**: Expand security regression pack for RBAC after incident review
@@ -44,3 +43,4 @@ Progress: 28615 / 37897
 - `2025-07-28T07:43:47Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand
 - `2025-07-28T08:21:32Z` — **Leo Petrov**: feat: Add mobile offline cache for task boards behind feature flag
 - `2025-07-28T08:21:40Z` — **Ava Chen**: Refactor mobile networking interceptors
+- `2025-07-28T08:30:15Z` — **Riley Brooks**: Simplify release train documentation structure
