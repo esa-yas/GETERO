@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28609 / 37897
+Progress: 28610 / 37897
 
-- `2025-07-25T11:44:10Z` — **Kai Nakamura**: docs: Document mobile release signing process behind feature flag
 - `2025-07-25T12:08:45Z` — **Ava Chen**: feat: Add multi-region failover documentation for multi-tenant path
 - `2025-07-25T12:08:56Z` — **Sofia Park**: Add multi-region failover documentation
 - `2025-07-25T12:39:05Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 28609 / 37897
 - `2025-07-28T01:40:19Z` — **Sofia Park**: Refresh dependency audit suppressions after incident review
 - `2025-07-28T01:57:49Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes
 - `2025-07-28T03:53:35Z` — **Sofia Park**: feat: Add production readiness checklist automation (#2609)
+- `2025-07-28T07:05:13Z` — **Sofia Park**: Fix mobile deep-link auth redirect with better error codes
