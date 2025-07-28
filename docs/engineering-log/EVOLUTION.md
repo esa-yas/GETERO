@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28630 / 37897
+Progress: 28631 / 37897
 
-- `2025-07-26T16:00:58Z` — **Priya Nair**: security: Rotate example secrets and document vault usage behind feature flag
 - `2025-07-26T19:27:37Z` — **Sofia Park**: Reduce mobile startup frame cost behind feature flag
 - `2025-07-26T20:41:31Z` — **Diego Alvarez**: Shard audit log partitions by month behind feature flag
 - `2025-07-27T07:06:05Z` — **Kai Nakamura**: security: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 28630 / 37897
 - `2025-07-28T13:06:20Z` — **Diego Alvarez**: feat: Add session device management policies (#2628)
 - `2025-07-28T13:17:32Z` — **Priya Nair**: Fix mobile deep-link auth redirect behind feature flag
 - `2025-07-28T13:29:15Z` — **Hannah Lind**: Add mobile CRM customer list screens behind feature flag
+- `2025-07-28T14:19:18Z` — **Marcus Webb**: Align semantic version to 4.0.0 after incident review

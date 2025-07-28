@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28630
-- when: 2025-07-28T13:29:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28631
+- when: 2025-07-28T14:19:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens behind feature flag
-- checksum: 819862fd19c984db1e408409e178456fe73367d9eabb6abf587841c97be234ce
+- kind: chore
+- message: Align semantic version to 4.0.0 after incident review
+- checksum: 6a97ec83e4abc6f600d3ea634f70de3a77c01eebc1b543dd6a632585d6ce0a41
