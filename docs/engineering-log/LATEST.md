@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28629
-- when: 2025-07-28T13:17:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28630
+- when: 2025-07-28T13:29:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect behind feature flag
-- checksum: 9613f659316d81a9f490b08aa29eb93f9f0aa362bd7f3ec89d3fcc10224fbea5
+- kind: feat
+- message: Add mobile CRM customer list screens behind feature flag
+- checksum: 819862fd19c984db1e408409e178456fe73367d9eabb6abf587841c97be234ce
