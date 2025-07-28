@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28628
-- when: 2025-07-28T13:06:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28629
+- when: 2025-07-28T13:17:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies (#2628)
-- checksum: 4778b656bc1d6b00ed84755583b71930608992fe6ccc292b3ecf348a055aed91
+- kind: fix
+- message: Fix mobile deep-link auth redirect behind feature flag
+- checksum: 9613f659316d81a9f490b08aa29eb93f9f0aa362bd7f3ec89d3fcc10224fbea5

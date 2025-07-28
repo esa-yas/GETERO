@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28628 / 37897
+Progress: 28629 / 37897
 
-- `2025-07-26T14:00:53Z` — **Marcus Webb**: feat: Add enterprise SCIM user provisioning stub
 - `2025-07-26T15:13:57Z` — **Priya Nair**: Add Flutter widget tests for login brand across packages
 - `2025-07-26T16:00:58Z` — **Priya Nair**: security: Rotate example secrets and document vault usage behind feature flag
 - `2025-07-26T19:27:37Z` — **Sofia Park**: Reduce mobile startup frame cost behind feature flag
@@ -44,3 +43,4 @@ Progress: 28628 / 37897
 - `2025-07-28T12:49:29Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
 - `2025-07-28T12:55:41Z` — **Jonah Blake**: Add customer success health scores (#2627)
 - `2025-07-28T13:06:20Z` — **Diego Alvarez**: feat: Add session device management policies (#2628)
+- `2025-07-28T13:17:32Z` — **Priya Nair**: Fix mobile deep-link auth redirect behind feature flag
