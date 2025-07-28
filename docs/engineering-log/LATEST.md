@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28605
-- when: 2025-07-28T00:16:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28606
+- when: 2025-07-28T01:22:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: 834c58990c85d59c93227ef13b3f43aa7adea07e7cbe1d1b7f028bd396de85ae
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: f9ff04335a1a84ffbb179c4f6a5ced7bbdd1d3ac325c0bee756684d7f211a387

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28605 / 37897
+Progress: 28606 / 37897
 
-- `2025-07-25T10:18:26Z` — **Marcus Webb**: test: Add chaos suite for redis failover path
 - `2025-07-25T10:45:42Z` — **Marcus Webb**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-07-25T10:50:58Z` — **Priya Nair**: docs: Clarify simulated timeline educational notice
 - `2025-07-25T11:41:57Z` — **Sofia Park**: test: Expand security regression pack for RBAC in API gateway
@@ -44,3 +43,4 @@ Progress: 28605 / 37897
 - `2025-07-27T17:27:39Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2025-07-27T18:18:19Z` — **Noah Okonkwo**: perf: Improve CDN cache headers for web assets
 - `2025-07-28T00:16:48Z` — **Hannah Lind**: Deduplicate shared DTO packages for mobile in API gateway
+- `2025-07-28T01:22:07Z` — **Elena Rossi**: Align semantic version to 4.0.0
