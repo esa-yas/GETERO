@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28612 / 37897
+Progress: 28613 / 37897
 
-- `2025-07-25T12:39:05Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub
 - `2025-07-25T12:52:47Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-07-25T14:32:08Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow in API gateway
 - `2025-07-25T15:15:53Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout with better error codes
@@ -44,3 +43,4 @@ Progress: 28612 / 37897
 - `2025-07-28T07:05:13Z` — **Sofia Park**: Fix mobile deep-link auth redirect with better error codes
 - `2025-07-28T07:16:11Z` — **Ava Chen**: perf: Improve CDN cache headers for web assets across packages
 - `2025-07-28T07:24:59Z` — **Leo Petrov**: Fix mobile deep-link auth redirect
+- `2025-07-28T07:43:47Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand
