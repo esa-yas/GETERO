@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28637
-- when: 2025-07-28T20:10:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28638
+- when: 2025-07-28T20:48:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Improve operator runbooks for incident response behind feature flag
-- checksum: da88063e576df9b4da268b3aae82fc1ecc798d79bd86005e7a520813a3af052f
+- message: docs: Document mobile release signing process
+- checksum: 4c6187eee07bd99ef7594a6bbb26e5a8907fc37c37e8cbc175099fdd950cde91
