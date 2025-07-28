@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28635
-- when: 2025-07-28T18:28:26Z
+- commit_index: 28636
+- when: 2025-07-28T18:48:17Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack (#2635)
-- checksum: 5ec5779cb11c32a93aa92ae79ee2aa9d18d8e28e5dc358f53bc8cb7cb37bee65
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets across packages
+- checksum: d679e2b54a50d57f73091f75e1759280de2f481fcd0197128276aff1ad90a596
