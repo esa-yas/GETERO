@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28620
-- when: 2025-07-28T10:02:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28621
+- when: 2025-07-28T11:03:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan with better error codes
-- checksum: 2288e5bd2e3b00d2ca1de03ec27f89341875094312947ac154467b81dfbbeb38
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release behind feature flag
+- checksum: bca6c7164e3a60a8cfff8e78dbdf3d41572b39834715049cc3afbeb354d4beaa
