@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28616
-- when: 2025-07-28T08:30:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28617
+- when: 2025-07-28T08:44:26Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 7b6d23ad7281a1e7131fd84c2bd14b0bc178665789ec18736dd80c0556bce345
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan after incident review
+- checksum: 01c065721fbb57d705ed4b84a7554913283d433feb1aa639dbdd669788c4ff40
