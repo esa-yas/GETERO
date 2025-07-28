@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28617
-- when: 2025-07-28T08:44:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28618
+- when: 2025-07-28T08:57:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: 01c065721fbb57d705ed4b84a7554913283d433feb1aa639dbdd669788c4ff40
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: f5eb58b738679d9aab0206d5556010db8fa31415c61f8adb2c08e1ba2f0eb34a
