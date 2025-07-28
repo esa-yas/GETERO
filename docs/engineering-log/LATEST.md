@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28618
-- when: 2025-07-28T08:57:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28619
+- when: 2025-07-28T09:05:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: f5eb58b738679d9aab0206d5556010db8fa31415c61f8adb2c08e1ba2f0eb34a
+- kind: test
+- message: Add Flutter widget tests for login brand with better error codes
+- checksum: 3a3ea72651e78eda897060c916f1ec009aa8252d695e6a469e84b3e197225cf5
