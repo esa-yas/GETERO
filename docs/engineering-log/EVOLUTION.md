@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28619 / 37897
+Progress: 28620 / 37897
 
-- `2025-07-25T20:27:48Z` — **Ava Chen**: feat: Add enterprise SCIM user provisioning stub
 - `2025-07-25T20:40:02Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery
 - `2025-07-25T22:08:46Z` — **Sofia Park**: docs: Document mobile release signing process for multi-tenant path
 - `2025-07-26T04:07:00Z` — **Leo Petrov**: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 28619 / 37897
 - `2025-07-28T08:44:26Z` — **Priya Nair**: feat: Add advanced rate limit tiers per plan after incident review
 - `2025-07-28T08:57:46Z` — **Noah Okonkwo**: Fix animation jank on analytics charts
 - `2025-07-28T09:05:43Z` — **Theo Martin**: Add Flutter widget tests for login brand with better error codes
+- `2025-07-28T10:02:38Z` — **Marcus Webb**: feat: Add advanced rate limit tiers per plan with better error codes
