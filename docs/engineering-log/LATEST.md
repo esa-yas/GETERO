@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28611
-- when: 2025-07-28T07:16:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28612
+- when: 2025-07-28T07:24:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets across packages
-- checksum: 3f15305815b16b653f38e1ea67aaa2bb9a7da1628e9dbbfa84cac52ee8f07650
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 1f44255e4c6038e641f7dc11c6cfb8f57455d109a5a19f6c1dc56a68e5c68981
