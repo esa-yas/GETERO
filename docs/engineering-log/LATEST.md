@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28633
-- when: 2025-07-28T17:29:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28634
+- when: 2025-07-28T18:17:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice after incident review
-- checksum: 57974a2bd268d6bc0c92f567b10372c0de59e7482b027a3951ec969442bbb97f
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: dc851ea4c02db9b50074c39fbfa76180a887eeb5ce3c6c3af85748221b44a843
