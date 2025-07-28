@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28604
-- when: 2025-07-27T18:18:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28605
+- when: 2025-07-28T00:16:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: e2562071a68e458f1634ada738d6408ee6e33931b1faed3501459fbfb43daf0e
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile in API gateway
+- checksum: 834c58990c85d59c93227ef13b3f43aa7adea07e7cbe1d1b7f028bd396de85ae
