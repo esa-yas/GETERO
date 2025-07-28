@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28631 / 37897
+Progress: 28632 / 37897
 
-- `2025-07-26T19:27:37Z` — **Sofia Park**: Reduce mobile startup frame cost behind feature flag
 - `2025-07-26T20:41:31Z` — **Diego Alvarez**: Shard audit log partitions by month behind feature flag
 - `2025-07-27T07:06:05Z` — **Kai Nakamura**: security: Strengthen tenant isolation integration tests across packages
 - `2025-07-27T07:34:51Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens with better error codes
@@ -44,3 +43,4 @@ Progress: 28631 / 37897
 - `2025-07-28T13:17:32Z` — **Priya Nair**: Fix mobile deep-link auth redirect behind feature flag
 - `2025-07-28T13:29:15Z` — **Hannah Lind**: Add mobile CRM customer list screens behind feature flag
 - `2025-07-28T14:19:18Z` — **Marcus Webb**: Align semantic version to 4.0.0 after incident review
+- `2025-07-28T16:43:51Z` — **Kai Nakamura**: security: Strengthen tenant isolation integration tests

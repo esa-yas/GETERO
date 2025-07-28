@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28631
-- when: 2025-07-28T14:19:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28632
+- when: 2025-07-28T16:43:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 after incident review
-- checksum: 6a97ec83e4abc6f600d3ea634f70de3a77c01eebc1b543dd6a632585d6ce0a41
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 9d1f980c1320258686bf4bc419380934c5e21e74c84608e571c9f743d084e919
