@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28648
-- when: 2025-07-29T08:38:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28649
+- when: 2025-07-29T10:20:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: aae764547815b9ebe637593311cc1679c00a38cc04036f1e4ddf9874b61b7685
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 8a9407f0609a4617f8008f627365bf4309132d36517ec3cd931b16703ce44dfa
