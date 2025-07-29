@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28673
-- when: 2025-07-29T20:23:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28674
+- when: 2025-07-29T21:50:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: d959e7cbdd4751cb824d0b0e8903e3fe7814b2a3faf21ea33c75a184dab86096
+- kind: test
+- message: Add contract tests for SCIM endpoints across packages
+- checksum: e6a8685dd0cd9397f3beb718a0af12257ea84d31e4789cdde2a4240a95490f7b
