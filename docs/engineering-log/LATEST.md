@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28659
-- when: 2025-07-29T14:18:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28660
+- when: 2025-07-29T14:20:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: c44557a685fb5aa3d749ede019c7e3e4bdb05239dd67f0f8a7dcc68973e46977
+- kind: test
+- message: test: Expand security regression pack for RBAC (#2660)
+- checksum: 1b56b240193e84438eb1f25fb3b2860828cb5c5c1b3d048019d26abe78579b39
