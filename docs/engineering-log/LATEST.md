@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28661
-- when: 2025-07-29T14:57:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28662
+- when: 2025-07-29T14:59:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: 0f97d94e475f499c25557a19079e1922d8f38b7f53c5783eb8e5a6d9db8d3a60
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 5427d3bf1d79063f8f12b4a445516b31463e52ad961e6d20a5a27999aac12702
