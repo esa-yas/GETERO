@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28672
-- when: 2025-07-29T19:35:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28673
+- when: 2025-07-29T20:23:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 46cbe997965f14f4b731b97f3ceb0b96ed7dc9fe9ed09fef90791e5d38d32b13
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: d959e7cbdd4751cb824d0b0e8903e3fe7814b2a3faf21ea33c75a184dab86096
