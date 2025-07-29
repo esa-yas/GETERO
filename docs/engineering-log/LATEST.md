@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28655
-- when: 2025-07-29T11:47:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28656
+- when: 2025-07-29T12:55:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month with better error codes
-- checksum: b1bc314266498c35828a87dbd9edb95081e2a131164ff0ead2c1bd5fdaa5e395
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: 52a2902f1c39cf2bcd1b0fa032449e9f53a6b4833e7a945c7d7750f632f28b16
