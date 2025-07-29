@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28650
-- when: 2025-07-29T10:43:56Z
+- commit_index: 28651
+- when: 2025-07-29T11:01:38Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery behind feature flag
-- checksum: 8c16fe21f5709c68aa2af47901809f767ffef52fc096268561b3ca85565958d8
+- kind: perf
+- message: perf: Reduce mobile startup frame cost after incident review
+- checksum: 068e643c18e3148eaff0e9db7758318a3a90efba731e8ac8faf53d5355ff756b
