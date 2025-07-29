@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28647
-- when: 2025-07-29T07:25:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28648
+- when: 2025-07-29T08:38:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add customer success health scores behind feature flag
-- checksum: 287c88d7f4e662d57ccf5e119844913575de4e7549a168b234ce5b31522993c0
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: aae764547815b9ebe637593311cc1679c00a38cc04036f1e4ddf9874b61b7685
