@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28649
-- when: 2025-07-29T10:20:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28650
+- when: 2025-07-29T10:43:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 8a9407f0609a4617f8008f627365bf4309132d36517ec3cd931b16703ce44dfa
+- message: Fix duplicate push notification delivery behind feature flag
+- checksum: 8c16fe21f5709c68aa2af47901809f767ffef52fc096268561b3ca85565958d8
