@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28665 / 37897
+Progress: 28666 / 37897
 
-- `2025-07-28T12:49:29Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
 - `2025-07-28T12:55:41Z` — **Jonah Blake**: Add customer success health scores (#2627)
 - `2025-07-28T13:06:20Z` — **Diego Alvarez**: feat: Add session device management policies (#2628)
 - `2025-07-28T13:17:32Z` — **Priya Nair**: Fix mobile deep-link auth redirect behind feature flag
@@ -44,3 +43,4 @@ Progress: 28665 / 37897
 - `2025-07-29T15:58:06Z` — **Diego Alvarez**: perf: Improve CDN cache headers for web assets after incident review
 - `2025-07-29T16:23:38Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout
 - `2025-07-29T16:49:07Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets (#2665)
+- `2025-07-29T16:49:22Z` — **Riley Brooks**: test: Expand security regression pack for RBAC for multi-tenant path
