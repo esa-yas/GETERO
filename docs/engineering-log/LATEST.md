@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28656
-- when: 2025-07-29T12:55:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28657
+- when: 2025-07-29T13:03:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 52a2902f1c39cf2bcd1b0fa032449e9f53a6b4833e7a945c7d7750f632f28b16
+- kind: feat
+- message: Add session device management policies in API gateway
+- checksum: ab731b1164df93e6651bc7cb3626cf62d363a9e04bd64f1c0e9ab90f5c377366
