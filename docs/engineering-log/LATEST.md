@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28670
-- when: 2025-07-29T18:51:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28671
+- when: 2025-07-29T19:15:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 9dff3331cf5a0774fcfafd07d47d783783f571085aeb047b039501648008b3d3
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 6c1b0b29fb682f6dde48b2581f3eaa5c2c0e679843e786c8a1c50b474773fdaa
