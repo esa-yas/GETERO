@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28643
-- when: 2025-07-29T03:37:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28644
+- when: 2025-07-29T05:38:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: 70fe24aeaa10f42bbd85d7252a55a2109798e97e12cf8cc8404c49e53fe8458e
+- kind: feat
+- message: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: 95b9f4b55eeedc1f8b914b8f635c612ffaa9070e6d8fe4cd74c0c3c49cfb3dff
