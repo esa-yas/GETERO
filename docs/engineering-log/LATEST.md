@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28690
-- when: 2025-07-30T14:18:35Z
+- commit_index: 28691
+- when: 2025-07-30T14:54:38Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail after incident review
-- checksum: 2000cf627ca0e396ab8af5593f8571a6152986ccba2b60060a1229f903141a85
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: f83cf6b34384848c04e2ee98c93f9dad710804060d3a25e9fe1613c5e083b666
