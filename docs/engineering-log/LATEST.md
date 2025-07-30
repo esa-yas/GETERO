@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28685
-- when: 2025-07-30T10:13:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28686
+- when: 2025-07-30T11:38:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes (#2685)
-- checksum: e2026d1af86e32741c21a8bf32d7d646137991a47fdb236feaf7049567552f71
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: c685b13d40c66f376d467c711e61a7265426fb9bbff60d50b62d8fb163e481b8
