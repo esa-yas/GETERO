@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28674
-- when: 2025-07-29T21:50:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28675
+- when: 2025-07-30T00:54:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints across packages
-- checksum: e6a8685dd0cd9397f3beb718a0af12257ea84d31e4789cdde2a4240a95490f7b
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: 4e047c7762ac7935245b080a3dad043ea687b6e72e812f5ce1ed2b8b76f08326
