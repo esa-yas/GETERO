@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28679
-- when: 2025-07-30T07:17:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28680
+- when: 2025-07-30T07:40:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery in API gateway
-- checksum: 5659f9dd43c278e947dd7cc6568f12d9cb11528d706cf6c2a39ac70fd06f880b
+- message: fix: Fix duplicate push notification delivery across packages
+- checksum: 28d7ef01cb2be150ba694d92c6e1288a41c7e58b75739d6db4917b5cb01f5c4f
