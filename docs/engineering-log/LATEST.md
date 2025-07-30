@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28678
-- when: 2025-07-30T06:57:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28679
+- when: 2025-07-30T07:17:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: 631e0852066b0b0e64795441b8f9423b8cef40d374a02102c187d71236168938
+- kind: fix
+- message: fix: Fix duplicate push notification delivery in API gateway
+- checksum: 5659f9dd43c278e947dd7cc6568f12d9cb11528d706cf6c2a39ac70fd06f880b
