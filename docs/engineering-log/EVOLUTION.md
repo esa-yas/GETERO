@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28688 / 37897
+Progress: 28689 / 37897
 
-- `2025-07-29T10:20:14Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout
 - `2025-07-29T10:43:56Z` — **Leo Petrov**: Fix duplicate push notification delivery behind feature flag
 - `2025-07-29T11:01:38Z` — **Leo Petrov**: perf: Reduce mobile startup frame cost after incident review
 - `2025-07-29T11:09:56Z` — **Sofia Park**: Add enterprise SCIM user provisioning stub across packages
@@ -44,3 +43,4 @@ Progress: 28688 / 37897
 - `2025-07-30T11:38:03Z` — **Elena Rossi**: feat: Add advanced SSO OIDC enterprise mappings after incident review
 - `2025-07-30T12:10:43Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests
 - `2025-07-30T12:28:03Z` — **Jonah Blake**: feat: Add session device management policies with better error codes
+- `2025-07-30T12:58:34Z` — **Marcus Webb**: Update CODEOWNERS for mobile team behind feature flag
