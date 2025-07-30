@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28712
-- when: 2025-07-30T20:58:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28713
+- when: 2025-07-30T21:24:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 0cc729eff5b9e41b9c79d457788b1c61fd77eb5d5877e31ffdb6231d8ed91377
+- kind: docs
+- message: Document mobile release signing process
+- checksum: b5f81462f6fc1d446084c3d562c7e99c577f31ad32160f0a016e70a75b20a653
