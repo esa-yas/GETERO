@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28695
-- when: 2025-07-30T15:22:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28696
+- when: 2025-07-30T16:19:22Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 1248da7805e73976654acd6fac898d96ea0ca45a5c55bc4e8f9d5eb7d6564e7d
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: ac7d7a24c06e74b0a5c52b55459f2704471d184f1c264e7a7f06f954e4bcb334
