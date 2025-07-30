@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28675
-- when: 2025-07-30T00:54:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28676
+- when: 2025-07-30T02:54:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 4e047c7762ac7935245b080a3dad043ea687b6e72e812f5ce1ed2b8b76f08326
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: 37bf27eef6f98daf26fc9a8d489544088a8ce88fd94fdc941a477b7600840748
