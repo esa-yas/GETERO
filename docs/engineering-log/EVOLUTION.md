@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28701 / 37897
+Progress: 28702 / 37897
 
-- `2025-07-29T14:59:58Z` — **Diego Alvarez**: Simplify release train documentation structure
 - `2025-07-29T15:58:06Z` — **Diego Alvarez**: perf: Improve CDN cache headers for web assets after incident review
 - `2025-07-29T16:23:38Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout
 - `2025-07-29T16:49:07Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets (#2665)
@@ -44,3 +43,4 @@ Progress: 28701 / 37897
 - `2025-07-30T16:33:41Z` — **Amira Hassan**: Normalize observability label cardinality across packages
 - `2025-07-30T17:24:03Z` — **Grace Osei**: Fix animation jank on analytics charts after incident review
 - `2025-07-30T17:38:32Z` — **Sofia Park**: Simplify release train documentation structure behind feature flag
+- `2025-07-30T17:46:08Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints
