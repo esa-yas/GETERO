@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28707
-- when: 2025-07-30T18:44:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28708
+- when: 2025-07-30T18:51:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage in API gateway
-- checksum: 0c653324d7802c4d42a57d001273c98a2c30054c93d8eaace48174bd21a35276
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 1ec36f79e737a8f504f8ea98596307780be096f1b518d8b135afed6ac4846f45
