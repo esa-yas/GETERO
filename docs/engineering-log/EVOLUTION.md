@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28689 / 37897
+Progress: 28690 / 37897
 
-- `2025-07-29T10:43:56Z` — **Leo Petrov**: Fix duplicate push notification delivery behind feature flag
 - `2025-07-29T11:01:38Z` — **Leo Petrov**: perf: Reduce mobile startup frame cost after incident review
 - `2025-07-29T11:09:56Z` — **Sofia Park**: Add enterprise SCIM user provisioning stub across packages
 - `2025-07-29T11:12:12Z` — **Leo Petrov**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 28689 / 37897
 - `2025-07-30T12:10:43Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests
 - `2025-07-30T12:28:03Z` — **Jonah Blake**: feat: Add session device management policies with better error codes
 - `2025-07-30T12:58:34Z` — **Marcus Webb**: Update CODEOWNERS for mobile team behind feature flag
+- `2025-07-30T14:18:35Z` — **Jonah Blake**: feat: Add bulk data export jobs with audit trail after incident review
