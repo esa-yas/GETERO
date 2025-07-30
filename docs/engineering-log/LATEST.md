@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28687
-- when: 2025-07-30T12:10:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28688
+- when: 2025-07-30T12:28:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: d1a6c0e001c5f03731ddb90a8b99c10cc73d1bee1e1c2754abc4b2f4c1f3e68f
+- kind: feat
+- message: feat: Add session device management policies with better error codes
+- checksum: c3d504f6f79092521d16cb6f82217f08bfb72a6bcb13865a568f6eb987e78e87
