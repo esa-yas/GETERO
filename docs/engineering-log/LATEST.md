@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28710
-- when: 2025-07-30T20:21:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28711
+- when: 2025-07-30T20:23:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure for multi-tenant path
-- checksum: 05c6209f60b973ead4caaba18acee71e6bbc22fa2b0ef38c761a3bbf194d329f
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: e16ba861cfc50f61f5b589b779d3407655beaaffedb09f12be07f7320f54a4c9
