@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28676
-- when: 2025-07-30T02:54:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28677
+- when: 2025-07-30T06:48:13Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: 37bf27eef6f98daf26fc9a8d489544088a8ce88fd94fdc941a477b7600840748
+- kind: feat
+- message: feat: Add session device management policies behind feature flag
+- checksum: 8aa66b2199e961181426ab7e3b091976457cbc855a6df92eae0159e5ef9f8c5a
