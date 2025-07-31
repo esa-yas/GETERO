@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28746 / 37897
+Progress: 28747 / 37897
 
-- `2025-07-30T18:44:57Z` — **Marcus Webb**: Rotate example secrets and document vault usage in API gateway
 - `2025-07-30T18:51:47Z` — **Amira Hassan**: Tune connection pools under peak load
 - `2025-07-30T19:33:04Z` — **Amira Hassan**: feat: Add chaos testing hooks for notification bus
 - `2025-07-30T20:21:07Z` — **Grace Osei**: refactor: Simplify release train documentation structure for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 28746 / 37897
 - `2025-07-31T19:31:15Z` — **Theo Martin**: docs: Finalize production readiness guide
 - `2025-07-31T20:47:21Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets
 - `2025-07-31T21:48:05Z` — **Leo Petrov**: refactor: Normalize observability label cardinality with better error codes
+- `2025-07-31T22:40:39Z` — **Elena Rossi**: docs: Update changelog for 4.0 mature release (#2747)
