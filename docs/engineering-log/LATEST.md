@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28719
-- when: 2025-07-31T10:15:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28720
+- when: 2025-07-31T11:23:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release with better error codes
-- checksum: 992c3bfd85b316e490cb19f68352e5889ce8c65543584a0b175bd83d01e1d006
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: 0102161bf3505c136c3112a49d3317461b3ded52cb68dffd4a53baa9ac6fe972
