@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28738 / 37897
+Progress: 28739 / 37897
 
-- `2025-07-30T16:33:41Z` — **Amira Hassan**: Normalize observability label cardinality across packages
 - `2025-07-30T17:24:03Z` — **Grace Osei**: Fix animation jank on analytics charts after incident review
 - `2025-07-30T17:38:32Z` — **Sofia Park**: Simplify release train documentation structure behind feature flag
 - `2025-07-30T17:46:08Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints
@@ -44,3 +43,4 @@ Progress: 28738 / 37897
 - `2025-07-31T18:01:48Z` — **Amira Hassan**: security: Add virus-scan hook interface for uploads
 - `2025-07-31T18:05:37Z` — **Elena Rossi**: Enforce step-up auth for role elevation (#2737)
 - `2025-07-31T18:08:37Z` — **Leo Petrov**: Add Flutter widget tests for login brand behind feature flag
+- `2025-07-31T18:13:13Z` — **Riley Brooks**: Upgrade Flutter SDK constraints across packages
