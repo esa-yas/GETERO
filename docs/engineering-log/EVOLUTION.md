@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28718 / 37897
+Progress: 28719 / 37897
 
-- `2025-07-30T07:17:15Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery in API gateway
 - `2025-07-30T07:40:17Z` — **Sofia Park**: fix: Fix duplicate push notification delivery across packages
 - `2025-07-30T08:18:41Z` — **Leo Petrov**: Add chaos suite for redis failover path for multi-tenant path
 - `2025-07-30T08:35:09Z` — **Ava Chen**: perf: Improve CDN cache headers for web assets with better error codes
@@ -44,3 +43,4 @@ Progress: 28718 / 37897
 - `2025-07-31T02:48:31Z` — **Diego Alvarez**: Add AI automation agent orchestration
 - `2025-07-31T03:12:14Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery (#2717)
 - `2025-07-31T03:17:03Z` — **Kai Nakamura**: feat: Add multi-region failover documentation for multi-tenant path
+- `2025-07-31T10:15:38Z` — **Riley Brooks**: docs: Update changelog for 4.0 mature release with better error codes
