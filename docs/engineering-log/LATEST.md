@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28748
-- when: 2025-07-31T22:58:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28749
+- when: 2025-07-31T23:53:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile (#2748)
-- checksum: 4bd5fffa0497c0573d7c19f991d7802790ae224e8f84b3de28aaa36ad9c45475
+- kind: chore
+- message: chore: Refresh dependency audit suppressions with better error codes
+- checksum: cd80d8475310d249e66e56d0c929b671e44f9010ce0252d8651cc4e054ee2c2a
