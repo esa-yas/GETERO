@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28737
-- when: 2025-07-31T18:05:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28738
+- when: 2025-07-31T18:08:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation (#2737)
-- checksum: 32b1fa44e44c55adec92eefb1e0fa700eb248da43fe0e2122395da36ce0e4f17
+- kind: test
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: b49396ddcffd97e548ad5c217d5f5e388053cac9f34187e17429cc40f0bb5fae
