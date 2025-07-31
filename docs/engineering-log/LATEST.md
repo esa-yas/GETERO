@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28736
-- when: 2025-07-31T18:01:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28737
+- when: 2025-07-31T18:05:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: 325f4064e47c293ecf53c0b1611d827e4b4fd8afac96e4949c547c33ea998f55
+- message: Enforce step-up auth for role elevation (#2737)
+- checksum: 32b1fa44e44c55adec92eefb1e0fa700eb248da43fe0e2122395da36ce0e4f17
