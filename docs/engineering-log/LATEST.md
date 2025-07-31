@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28735
-- when: 2025-07-31T18:00:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28736
+- when: 2025-07-31T18:01:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: security
-- message: security: Add virus-scan hook interface for uploads behind feature flag
-- checksum: 8b0ed52a2a3caaf9bdfdad1cf0758f4a5f3e44521dc5e19384f06e9ad88070f2
+- message: security: Add virus-scan hook interface for uploads
+- checksum: 325f4064e47c293ecf53c0b1611d827e4b4fd8afac96e4949c547c33ea998f55
