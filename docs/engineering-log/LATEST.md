@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28743
-- when: 2025-07-31T19:27:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28744
+- when: 2025-07-31T19:31:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming after incident review
-- checksum: a05760679f463f0bb3771aa9a0939b34b41113d7191121be31ee9d7a38898e23
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: 93672431e325cbc21fe37a9d40da23104fe3a29957ba13d2627a06fe77578a89
