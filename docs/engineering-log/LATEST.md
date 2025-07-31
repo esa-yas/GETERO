@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28740
-- when: 2025-07-31T18:40:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28741
+- when: 2025-07-31T19:05:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images behind feature flag
-- checksum: d809b9dc503c0b67e929d5a9c5875bc6fe5c1aa911813d460f5ffa594805121c
+- kind: test
+- message: Add chaos suite for redis failover path (#2741)
+- checksum: f827c66b3335facce3b09bb1d92cecbcc75696838eeba5cadd393ca4c22da943
