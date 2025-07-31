@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28727 / 37897
+Progress: 28728 / 37897
 
-- `2025-07-30T12:28:03Z` — **Jonah Blake**: feat: Add session device management policies with better error codes
 - `2025-07-30T12:58:34Z` — **Marcus Webb**: Update CODEOWNERS for mobile team behind feature flag
 - `2025-07-30T14:18:35Z` — **Jonah Blake**: feat: Add bulk data export jobs with audit trail after incident review
 - `2025-07-30T14:54:38Z` — **Jonah Blake**: Add chaos suite for redis failover path
@@ -44,3 +43,4 @@ Progress: 28727 / 37897
 - `2025-07-31T13:58:00Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints after incident review
 - `2025-07-31T14:40:45Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2025-07-31T14:40:53Z` — **Leo Petrov**: Add Flutter widget tests for login brand across packages
+- `2025-07-31T15:14:11Z` — **Riley Brooks**: chore: Bump infrastructure base images
