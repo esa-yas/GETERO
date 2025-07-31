@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28745
-- when: 2025-07-31T20:47:21Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28746
+- when: 2025-07-31T21:48:05Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: ac986b23c26697e9535e05c864327a24a43f852b19ce91f624daf86ce231cecb
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: c89ed864bf313cdf369da672faf1eb32a8dfe0d8187496a0b5561359f7615360
