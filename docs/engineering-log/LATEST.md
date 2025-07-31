@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28739
-- when: 2025-07-31T18:13:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28740
+- when: 2025-07-31T18:40:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: chore
-- message: Upgrade Flutter SDK constraints across packages
-- checksum: dac5a103ac3975a50acbf99cb5f03bc8be04c480dcfea70d3d25dfd36cdc18a5
+- message: Bump infrastructure base images behind feature flag
+- checksum: d809b9dc503c0b67e929d5a9c5875bc6fe5c1aa911813d460f5ffa594805121c
