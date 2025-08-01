@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28777 / 37897
+Progress: 28778 / 37897
 
-- `2025-07-31T18:08:37Z` — **Leo Petrov**: Add Flutter widget tests for login brand behind feature flag
 - `2025-07-31T18:13:13Z` — **Riley Brooks**: Upgrade Flutter SDK constraints across packages
 - `2025-07-31T18:40:37Z` — **Ava Chen**: Bump infrastructure base images behind feature flag
 - `2025-07-31T19:05:51Z` — **Grace Osei**: Add chaos suite for redis failover path (#2741)
@@ -44,3 +43,4 @@ Progress: 28777 / 37897
 - `2025-08-01T12:34:15Z` — **Ava Chen**: feat: Add production readiness checklist automation across packages
 - `2025-08-01T13:00:14Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets
 - `2025-08-01T13:41:12Z` — **Elena Rossi**: docs: Finalize production readiness guide
+- `2025-08-01T13:44:29Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes after incident review
