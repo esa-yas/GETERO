@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28785
-- when: 2025-08-01T18:05:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28786
+- when: 2025-08-01T18:31:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: 7101dd263f042ff391dffb15a2d5a6c6d26fd267c1eb29517027ab70eed133b9
+- kind: test
+- message: test: Expand security regression pack for RBAC for multi-tenant path
+- checksum: 512bee6c46eef8869d9c167e4f85eaa86ce262adc46773687ba08c91348138a0
