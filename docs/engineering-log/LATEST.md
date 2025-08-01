@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28760
-- when: 2025-08-01T07:24:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28761
+- when: 2025-08-01T07:36:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: d3166e63c63391f57b34151d13ef2e114ea42b21a5ebef776629bd35910229c4
+- kind: chore
+- message: Align semantic version to 4.0.0 across packages
+- checksum: 81805855eda3a26ee5f3038bdf5f247983f33f989067cf5522e664fde96a4983
