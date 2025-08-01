@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28781
-- when: 2025-08-01T15:37:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28782
+- when: 2025-08-01T15:53:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: test
-- message: Add e2e smoke for production compose profile (#2781)
-- checksum: 4cdcf87666eb4713392dbac59263d17109cb15e21196e60ffa173bc4893a87dd
+- message: test: Add contract tests for SCIM endpoints after incident review
+- checksum: 255984339f71ca5f38f338d3e0ce232fbbd97fdb43bbcf3f356b72138d1be546
