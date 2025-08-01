@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28776
-- when: 2025-08-01T13:00:14Z
+- commit_index: 28777
+- when: 2025-08-01T13:41:12Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: db17e915b5e685f97e459711e87697a4b7edc4a2567bae6252d33598498f60b9
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: a7b3797ca0784709a766c8523d87a73b0686ff0bf49a3fe963bd74088db4fac7
