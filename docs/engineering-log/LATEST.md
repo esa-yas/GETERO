@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28768
-- when: 2025-08-01T10:10:38Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28769
+- when: 2025-08-01T10:27:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 5ce01c3a9b8ec1d56e07e6db19312500c9512298fe5a049a994ad85281f9655e
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 0789dc741e5616026d39e4aa4839d1240410e1165ddccf40691cba2dfb1d5e1e
