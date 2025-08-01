@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28759 / 37897
+Progress: 28760 / 37897
 
-- `2025-07-31T11:23:51Z` — **Amira Hassan**: test: Expand security regression pack for RBAC after incident review
 - `2025-07-31T12:19:37Z` — **Diego Alvarez**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2025-07-31T13:02:38Z` — **Jonah Blake**: Add chaos suite for redis failover path with better error codes
 - `2025-07-31T13:18:24Z` — **Kai Nakamura**: test: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 28759 / 37897
 - `2025-08-01T05:54:58Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants (#2757)
 - `2025-08-01T07:10:46Z` — **Diego Alvarez**: chore: Bump infrastructure base images with better error codes
 - `2025-08-01T07:14:49Z` — **Grace Osei**: Add Flutter widget tests for login brand in API gateway
+- `2025-08-01T07:24:00Z` — **Sofia Park**: Fix export job memory spike on large tenants for multi-tenant path
