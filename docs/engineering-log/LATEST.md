@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28763
-- when: 2025-08-01T08:21:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28764
+- when: 2025-08-01T09:02:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 0cc1b45a84dbcb1c33f7a2d9570383b6180370f80658cfeaa29855728f506650
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: c1a671906a07ee51f8e0ab580133c6c3940d84056fa317a6b1cc600a55ddcb78
