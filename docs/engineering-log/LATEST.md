@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28753
-- when: 2025-08-01T02:26:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28754
+- when: 2025-08-01T03:06:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants after incident review
-- checksum: 5e0c30a8a36752223d622af751f270529848ca21b88cba95d94a4e3a91d3a72e
+- kind: feat
+- message: feat: Add mobile offline cache for task boards
+- checksum: 4c29c699b0f6b4e39a488c7d4ede2c116fdab63e70e0de1730cb7472026c6d5b
