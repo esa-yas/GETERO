@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28764
-- when: 2025-08-01T09:02:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28765
+- when: 2025-08-01T09:04:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: c1a671906a07ee51f8e0ab580133c6c3940d84056fa317a6b1cc600a55ddcb78
+- kind: test
+- message: Add contract tests for SCIM endpoints for multi-tenant path
+- checksum: c0d9816f6d7f8abb10958b6f6e7b324dcdbf67d2a95601a58180fc789236b3aa
