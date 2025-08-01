@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28772
-- when: 2025-08-01T11:03:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28773
+- when: 2025-08-01T11:13:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile with better error codes
-- checksum: b10ff12fdc3cc99dd831cf923be1d0a9d012587b190cc9788106af956c47aeca
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: fc677b6c92e1686b988ea39133b78731125f1c44e95d39cd1dc3f85380f63973
