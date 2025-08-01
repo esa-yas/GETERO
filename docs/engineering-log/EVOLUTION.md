@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28786 / 37897
+Progress: 28787 / 37897
 
-- `2025-07-31T22:40:39Z` — **Elena Rossi**: docs: Update changelog for 4.0 mature release (#2747)
 - `2025-07-31T22:58:01Z` — **Elena Rossi**: refactor: Deduplicate shared DTO packages for mobile (#2748)
 - `2025-07-31T23:53:45Z` — **Leo Petrov**: chore: Refresh dependency audit suppressions with better error codes
 - `2025-08-01T00:33:48Z` — **Grace Osei**: Add certificate PDF render pipeline hooks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 28786 / 37897
 - `2025-08-01T16:36:13Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout (#2784)
 - `2025-08-01T18:05:50Z` — **Ava Chen**: Improve operator runbooks for incident response
 - `2025-08-01T18:31:22Z` — **Amira Hassan**: test: Expand security regression pack for RBAC for multi-tenant path
+- `2025-08-01T19:52:14Z` — **Jonah Blake**: test: Add Flutter widget tests for login brand (#2787)

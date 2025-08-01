@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28786
-- when: 2025-08-01T18:31:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28787
+- when: 2025-08-01T19:52:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: test
-- message: test: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 512bee6c46eef8869d9c167e4f85eaa86ce262adc46773687ba08c91348138a0
+- message: test: Add Flutter widget tests for login brand (#2787)
+- checksum: 47df65cd9654599254fb68daf0f6fd63a19c98a3a086fec8bc2bd252b5b1f594
