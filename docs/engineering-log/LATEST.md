@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28756
-- when: 2025-08-01T05:53:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28757
+- when: 2025-08-01T05:54:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: d6b2a95cf4bc2530d179782d7c462575f94a4123c4a5de99c48a9cf5d72fc13a
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants (#2757)
+- checksum: ae4206715b60500bce8cf8c19c5758fff554e80f9346ff930c73a4ef32e7506f

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28756 / 37897
+Progress: 28757 / 37897
 
-- `2025-07-31T03:12:14Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery (#2717)
 - `2025-07-31T03:17:03Z` — **Kai Nakamura**: feat: Add multi-region failover documentation for multi-tenant path
 - `2025-07-31T10:15:38Z` — **Riley Brooks**: docs: Update changelog for 4.0 mature release with better error codes
 - `2025-07-31T11:23:51Z` — **Amira Hassan**: test: Expand security regression pack for RBAC after incident review
@@ -44,3 +43,4 @@ Progress: 28756 / 37897
 - `2025-08-01T03:06:45Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards
 - `2025-08-01T03:40:54Z` — **Priya Nair**: feat: Add mobile CRM customer list screens (#2755)
 - `2025-08-01T05:53:20Z` — **Hannah Lind**: Rotate example secrets and document vault usage
+- `2025-08-01T05:54:58Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants (#2757)
