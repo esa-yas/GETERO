@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28789 / 37897
+Progress: 28790 / 37897
 
-- `2025-08-01T00:33:48Z` — **Grace Osei**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2025-08-01T00:41:06Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect
 - `2025-08-01T02:09:10Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery
 - `2025-08-01T02:26:41Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants after incident review
@@ -44,3 +43,4 @@ Progress: 28789 / 37897
 - `2025-08-01T19:52:14Z` — **Jonah Blake**: test: Add Flutter widget tests for login brand (#2787)
 - `2025-08-01T19:53:00Z` — **Grace Osei**: Add bulk data export jobs with audit trail for multi-tenant path
 - `2025-08-01T20:26:51Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards behind feature flag
+- `2025-08-01T22:54:32Z` — **Jonah Blake**: Fix export job memory spike on large tenants behind feature flag
