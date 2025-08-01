@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28750
-- when: 2025-08-01T00:33:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28751
+- when: 2025-08-01T00:41:06Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: 5722e5939ff14759edfe26eea2d0511dab487d1b892e237d8683c84afb53bff5
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: ef57f01f8d3a611586f77552fed68f964058b271c0850c8611c6fb0be138a76e
