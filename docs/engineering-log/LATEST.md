@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28758
-- when: 2025-08-01T07:10:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28759
+- when: 2025-08-01T07:14:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images with better error codes
-- checksum: c15aa58f07522d129e02e5453241a3649c17cc9986a672443d1c26ce26fa4d31
+- kind: test
+- message: Add Flutter widget tests for login brand in API gateway
+- checksum: 5b42f9c54f9cdb95aa47dea4c04ae2588f51b90b910ee8f063e512b18818a44a
