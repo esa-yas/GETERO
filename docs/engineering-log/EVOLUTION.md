@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28757 / 37897
+Progress: 28758 / 37897
 
-- `2025-07-31T03:17:03Z` — **Kai Nakamura**: feat: Add multi-region failover documentation for multi-tenant path
 - `2025-07-31T10:15:38Z` — **Riley Brooks**: docs: Update changelog for 4.0 mature release with better error codes
 - `2025-07-31T11:23:51Z` — **Amira Hassan**: test: Expand security regression pack for RBAC after incident review
 - `2025-07-31T12:19:37Z` — **Diego Alvarez**: feat: Add mobile CRM customer list screens for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 28757 / 37897
 - `2025-08-01T03:40:54Z` — **Priya Nair**: feat: Add mobile CRM customer list screens (#2755)
 - `2025-08-01T05:53:20Z` — **Hannah Lind**: Rotate example secrets and document vault usage
 - `2025-08-01T05:54:58Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants (#2757)
+- `2025-08-01T07:10:46Z` — **Diego Alvarez**: chore: Bump infrastructure base images with better error codes

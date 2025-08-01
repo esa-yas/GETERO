@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28757
-- when: 2025-08-01T05:54:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28758
+- when: 2025-08-01T07:10:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants (#2757)
-- checksum: ae4206715b60500bce8cf8c19c5758fff554e80f9346ff930c73a4ef32e7506f
+- kind: chore
+- message: chore: Bump infrastructure base images with better error codes
+- checksum: c15aa58f07522d129e02e5453241a3649c17cc9986a672443d1c26ce26fa4d31
