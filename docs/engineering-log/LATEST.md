@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28754
-- when: 2025-08-01T03:06:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28755
+- when: 2025-08-01T03:40:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: 4c29c699b0f6b4e39a488c7d4ede2c116fdab63e70e0de1730cb7472026c6d5b
+- message: feat: Add mobile CRM customer list screens (#2755)
+- checksum: 7de0288a97ede65e5fd2845c324f872f1bcab934fcf5e340e878dbec4e95860e
