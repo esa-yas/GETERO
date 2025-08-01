@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28773
-- when: 2025-08-01T11:13:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28774
+- when: 2025-08-01T11:20:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: fc677b6c92e1686b988ea39133b78731125f1c44e95d39cd1dc3f85380f63973
+- kind: test
+- message: test: Add chaos suite for redis failover path across packages
+- checksum: 479da2fdf220e8e8abc66367f123bd6c630cbdad444e6ac18f4e576b423dcb3f
