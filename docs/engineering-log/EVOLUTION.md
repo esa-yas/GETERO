@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28765 / 37897
+Progress: 28766 / 37897
 
-- `2025-07-31T14:40:45Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2025-07-31T14:40:53Z` — **Leo Petrov**: Add Flutter widget tests for login brand across packages
 - `2025-07-31T15:14:11Z` — **Riley Brooks**: chore: Bump infrastructure base images
 - `2025-07-31T15:21:29Z` — **Jonah Blake**: feat: Add AI automation agent orchestration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 28765 / 37897
 - `2025-08-01T08:21:04Z` — **Theo Martin**: Enforce step-up auth for role elevation
 - `2025-08-01T09:02:05Z` — **Marcus Webb**: docs: Improve operator runbooks for incident response
 - `2025-08-01T09:04:48Z` — **Amira Hassan**: Add contract tests for SCIM endpoints for multi-tenant path
+- `2025-08-01T09:09:17Z` — **Riley Brooks**: Simplify release train documentation structure behind feature flag
