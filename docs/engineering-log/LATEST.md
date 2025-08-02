@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28794
-- when: 2025-08-02T08:28:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28795
+- when: 2025-08-02T11:52:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 25bf484801d6713b84eca6a42eae3d07fb9257d44d16458d444de75e48475e5d
+- kind: test
+- message: Add Flutter widget tests for login brand after incident review
+- checksum: 1d93c1b7e4a770fcd5400a756df541618b9e4ea38658bc746db41ea19a79d1da
