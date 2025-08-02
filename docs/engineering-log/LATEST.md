@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28791
-- when: 2025-08-01T23:25:59Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28792
+- when: 2025-08-02T00:16:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores behind feature flag
-- checksum: c548ef2a6eb855312c1df0a69d271b060382e0f3fdadc9537c5cfa033957f221
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice across packages
+- checksum: cc2f2a1ff231f6da5bbedcbfd4acfb99aca7b530889a4c9a3363b5f8e4530573
