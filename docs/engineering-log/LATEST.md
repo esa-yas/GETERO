@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28797
-- when: 2025-08-02T14:45:03Z
+- commit_index: 28798
+- when: 2025-08-02T16:50:13Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: 8a58f3f1356d8e06fbde6a69507df0748cb2b1fed34d2018ed2e71099d697fc1
+- kind: test
+- message: test: Add chaos suite for redis failover path across packages
+- checksum: d69ab81eb7c6c6d5758bd52b111ed77534401333497ce97bfa5b4ff3c056699b
