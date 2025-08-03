@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28810
-- when: 2025-08-03T16:32:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28811
+- when: 2025-08-03T18:09:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: 18273417c7bfed63a4212952777922b36c0a919d2815368880caf93411f2effa
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: 9821dfaa5b726074fb359b1c8405a4cd06601b0b1ff2e8963fe91f2771a903d5
