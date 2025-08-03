@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28805
-- when: 2025-08-03T11:32:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28806
+- when: 2025-08-03T13:07:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 58b176decaa5f4232ade347460a52fb7855820c3205b51834235aff7ea7d8cd2
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: b47cded64844d61b83b156a3e624ece9ec3bed1d951b07dc69dd1a3eabc32047
