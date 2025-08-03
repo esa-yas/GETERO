@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28809 / 37897
+Progress: 28810 / 37897
 
-- `2025-08-01T10:46:55Z` — **Grace Osei**: Refresh dependency audit suppressions
 - `2025-08-01T10:53:00Z` — **Leo Petrov**: feat: Add AI automation agent orchestration (#2771)
 - `2025-08-01T11:03:17Z` — **Theo Martin**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-08-01T11:13:05Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 28809 / 37897
 - `2025-08-03T13:40:13Z` — **Ava Chen**: Document mobile release signing process
 - `2025-08-03T14:26:00Z` — **Hannah Lind**: security: Strengthen tenant isolation integration tests
 - `2025-08-03T15:18:24Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants with better error codes
+- `2025-08-03T16:32:09Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes behind feature flag
