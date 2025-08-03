@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28798
-- when: 2025-08-02T16:50:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28799
+- when: 2025-08-03T02:28:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path across packages
-- checksum: d69ab81eb7c6c6d5758bd52b111ed77534401333497ce97bfa5b4ff3c056699b
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 176277623e08e9e5f3aa850613cbd1c51efcf1a5e2fb6909eb5a725fb1163959
