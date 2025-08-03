@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28806 / 37897
+Progress: 28807 / 37897
 
-- `2025-08-01T09:13:42Z` — **Theo Martin**: feat: Add advanced rate limit tiers per plan in API gateway
 - `2025-08-01T10:10:38Z` — **Elena Rossi**: Add enterprise SCIM user provisioning stub
 - `2025-08-01T10:27:44Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-08-01T10:46:55Z` — **Grace Osei**: Refresh dependency audit suppressions
@@ -44,3 +43,4 @@ Progress: 28806 / 37897
 - `2025-08-03T09:51:31Z` — **Riley Brooks**: perf: Optimize large-tenant CRM export streaming after incident review
 - `2025-08-03T11:32:15Z` — **Leo Petrov**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-03T13:07:32Z` — **Ava Chen**: Fix duplicate push notification delivery with better error codes
+- `2025-08-03T13:40:13Z` — **Ava Chen**: Document mobile release signing process
