@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28808
-- when: 2025-08-03T14:26:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28809
+- when: 2025-08-03T15:18:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: 009f9d63f3463c87fe46a4833bf81d9708abd5412852446034e54d4c34163a95
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants with better error codes
+- checksum: e62e6715df5a81591480434f73fcab08d5bec4e7ba92d3d5a6c29923b038b35e
