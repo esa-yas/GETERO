@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28811
-- when: 2025-08-03T18:09:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28812
+- when: 2025-08-03T19:54:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: 9821dfaa5b726074fb359b1c8405a4cd06601b0b1ff2e8963fe91f2771a903d5
+- kind: perf
+- message: Improve CDN cache headers for web assets behind feature flag
+- checksum: 20ea59ec77c362eb251609d49b06b1738a4c4e1f83967e88173ee6b27aa72c1e

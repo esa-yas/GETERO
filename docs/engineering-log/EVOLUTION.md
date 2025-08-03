@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28811 / 37897
+Progress: 28812 / 37897
 
-- `2025-08-01T11:03:17Z` — **Theo Martin**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-08-01T11:13:05Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release
 - `2025-08-01T11:20:55Z` — **Kai Nakamura**: test: Add chaos suite for redis failover path across packages
 - `2025-08-01T12:34:15Z` — **Ava Chen**: feat: Add production readiness checklist automation across packages
@@ -44,3 +43,4 @@ Progress: 28811 / 37897
 - `2025-08-03T15:18:24Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants with better error codes
 - `2025-08-03T16:32:09Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-08-03T18:09:21Z` — **Grace Osei**: Update CODEOWNERS for mobile team
+- `2025-08-03T19:54:54Z` — **Jonah Blake**: Improve CDN cache headers for web assets behind feature flag
