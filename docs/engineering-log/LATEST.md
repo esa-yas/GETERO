@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28807
-- when: 2025-08-03T13:40:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28808
+- when: 2025-08-03T14:26:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 6bf4f27059a23db03c5c48033c3eb2dd85e4d7dce90aa78a2685b5636e289eff
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 009f9d63f3463c87fe46a4833bf81d9708abd5412852446034e54d4c34163a95
