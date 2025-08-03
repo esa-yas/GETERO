@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28801
-- when: 2025-08-03T06:30:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28802
+- when: 2025-08-03T07:07:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 70a14576b440490e23076b274f8fc0ca2569fe1d80ea98dc84a0801865e13e37
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI after incident review
+- checksum: 80e7ccc2782779ca26f42cf92988ddf41d5da366591397fc18b03a261f0f8818
