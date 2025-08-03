@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28803
-- when: 2025-08-03T07:59:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28804
+- when: 2025-08-03T09:51:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: perf
-- message: Optimize large-tenant CRM export streaming across packages
-- checksum: 71116361d4cdbf850ba87d624beb47969c3148a890f0006c7ba19bbd667eaa81
+- message: perf: Optimize large-tenant CRM export streaming after incident review
+- checksum: 0bc36529f5c6cc2a9d9e06d4a613ea475b3482b46e2b65c514a8e1d35c5365d6
