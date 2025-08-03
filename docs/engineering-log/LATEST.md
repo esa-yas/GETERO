@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28804
-- when: 2025-08-03T09:51:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28805
+- when: 2025-08-03T11:32:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming after incident review
-- checksum: 0bc36529f5c6cc2a9d9e06d4a613ea475b3482b46e2b65c514a8e1d35c5365d6
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 58b176decaa5f4232ade347460a52fb7855820c3205b51834235aff7ea7d8cd2
