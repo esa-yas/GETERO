@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28826 / 37897
+Progress: 28827 / 37897
 
-- `2025-08-01T19:52:14Z` — **Jonah Blake**: test: Add Flutter widget tests for login brand (#2787)
 - `2025-08-01T19:53:00Z` — **Grace Osei**: Add bulk data export jobs with audit trail for multi-tenant path
 - `2025-08-01T20:26:51Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards behind feature flag
 - `2025-08-01T22:54:32Z` — **Jonah Blake**: Fix export job memory spike on large tenants behind feature flag
@@ -44,3 +43,4 @@ Progress: 28826 / 37897
 - `2025-08-04T10:26:50Z` — **Amira Hassan**: perf: Shard audit log partitions by month
 - `2025-08-04T10:59:43Z` — **Priya Nair**: feat: Add advanced rate limit tiers per plan behind feature flag
 - `2025-08-04T12:09:40Z` — **Riley Brooks**: Update changelog for 4.0 mature release after incident review
+- `2025-08-04T12:14:30Z` — **Diego Alvarez**: Fix export job memory spike on large tenants after incident review
