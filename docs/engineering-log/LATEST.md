@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28838
-- when: 2025-08-04T19:34:49Z
+- commit_index: 28839
+- when: 2025-08-04T19:44:52Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants with better error codes
-- checksum: b018115c8777a4302e5399998cc78ad6fb8039990cf9fd6c35ac1d7b75d1a839
+- kind: security
+- message: security: Add virus-scan hook interface for uploads in API gateway
+- checksum: 9a6e65f884e48a7f1c129cde178b0f31087e3d2e94c42c1398aececd089379e0
