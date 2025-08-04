@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28825
-- when: 2025-08-04T10:59:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28826
+- when: 2025-08-04T12:09:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan behind feature flag
-- checksum: a11ae09007838b1d52a869355e395e9a37071b0a8d00c2b94aaa4290537b9238
+- kind: docs
+- message: Update changelog for 4.0 mature release after incident review
+- checksum: 622aea7d5347856dc0ac61cd9250bf2c172085ca5d86bb9bfc81ecba36c64b60
