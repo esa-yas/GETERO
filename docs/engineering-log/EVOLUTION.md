@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28829 / 37897
+Progress: 28830 / 37897
 
-- `2025-08-01T22:54:32Z` — **Jonah Blake**: Fix export job memory spike on large tenants behind feature flag
 - `2025-08-01T23:25:59Z` — **Diego Alvarez**: Add customer success health scores behind feature flag
 - `2025-08-02T00:16:24Z` — **Amira Hassan**: docs: Clarify simulated timeline educational notice across packages
 - `2025-08-02T03:29:28Z` — **Theo Martin**: docs: Improve operator runbooks for incident response (#2793)
@@ -44,3 +43,4 @@ Progress: 28829 / 37897
 - `2025-08-04T12:14:30Z` — **Diego Alvarez**: Fix export job memory spike on large tenants after incident review
 - `2025-08-04T12:14:46Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage after incident review
 - `2025-08-04T13:12:02Z` — **Leo Petrov**: Strengthen tenant isolation integration tests (#2829)
+- `2025-08-04T14:58:16Z` — **Leo Petrov**: security: Patch dependency CVE in auth crypto stack after incident review

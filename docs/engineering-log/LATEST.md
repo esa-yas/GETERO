@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28829
-- when: 2025-08-04T13:12:02Z
+- commit_index: 28830
+- when: 2025-08-04T14:58:16Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: security
-- message: Strengthen tenant isolation integration tests (#2829)
-- checksum: cfcca86442f49f21ac0addcea0002bb7baec928ebfc29c4edd967d2d82468dc3
+- message: security: Patch dependency CVE in auth crypto stack after incident review
+- checksum: f8eee725dda7d5fda64598e1838777baf83bcacab004a1798db08432483251ce
