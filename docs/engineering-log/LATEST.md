@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28819
-- when: 2025-08-04T08:03:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28820
+- when: 2025-08-04T09:20:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules in API gateway
-- checksum: 87b6a204151c8806e65d99a40f0034da79eb624fe41979d59e63510018ea535b
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: 72db88f6e6255a51fb6b6faf2f2a9662423eac877dd157c7822e19ba74ca3492
