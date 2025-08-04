@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28821
-- when: 2025-08-04T09:30:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28822
+- when: 2025-08-04T10:05:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: e8ad526600ee5948a4da0d441599f5d16f19df05f205f1d5e0d68231e54de5eb
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 52e6e644dacb7db4c035be095bfbf8b0489e7a67d5363210c40c4a1f84045cc5
