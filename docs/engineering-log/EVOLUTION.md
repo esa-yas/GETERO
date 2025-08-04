@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28820 / 37897
+Progress: 28821 / 37897
 
-- `2025-08-01T15:37:52Z` — **Priya Nair**: Add e2e smoke for production compose profile (#2781)
 - `2025-08-01T15:53:42Z` — **Noah Okonkwo**: test: Add contract tests for SCIM endpoints after incident review
 - `2025-08-01T16:02:37Z` — **Jonah Blake**: Refactor mobile networking interceptors
 - `2025-08-01T16:36:13Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout (#2784)
@@ -44,3 +43,4 @@ Progress: 28820 / 37897
 - `2025-08-04T07:45:04Z` — **Jonah Blake**: Bump infrastructure base images with better error codes
 - `2025-08-04T08:03:43Z` — **Grace Osei**: Consolidate entitlement checks across modules in API gateway
 - `2025-08-04T09:20:20Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints
+- `2025-08-04T09:30:50Z` — **Hannah Lind**: feat: Add bulk data export jobs with audit trail
