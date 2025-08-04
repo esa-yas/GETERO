@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28837
-- when: 2025-08-04T19:15:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28838
+- when: 2025-08-04T19:34:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 5115e595b34018808ef709224e1808128198e0d8678d92f246fff1b15ede3c1d
+- message: fix: Fix export job memory spike on large tenants with better error codes
+- checksum: b018115c8777a4302e5399998cc78ad6fb8039990cf9fd6c35ac1d7b75d1a839
