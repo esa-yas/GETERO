@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28816
-- when: 2025-08-03T23:42:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28817
+- when: 2025-08-04T07:27:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens (#2816)
-- checksum: 2d9ac8b786ad89edabcb6c4e7bd67ee7cfe9d7381fc799a32c0b08bfcefcfcb5
+- message: feat: Add Flutter mobile authentication flow
+- checksum: 10b8db52d2b8e36e8348b6290b85f610c25bd3c253871502b973c9ec762e317f
