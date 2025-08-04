@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28817 / 37897
+Progress: 28818 / 37897
 
-- `2025-08-01T13:44:29Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes after incident review
 - `2025-08-01T15:19:29Z` — **Noah Okonkwo**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-08-01T15:26:12Z` — **Amira Hassan**: test: Add e2e smoke for production compose profile
 - `2025-08-01T15:37:52Z` — **Priya Nair**: Add e2e smoke for production compose profile (#2781)
@@ -44,3 +43,4 @@ Progress: 28817 / 37897
 - `2025-08-03T20:29:19Z` — **Marcus Webb**: feat: Add multi-region failover documentation
 - `2025-08-03T23:42:18Z` — **Kai Nakamura**: Add mobile CRM customer list screens (#2816)
 - `2025-08-04T07:27:10Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow
+- `2025-08-04T07:45:04Z` — **Jonah Blake**: Bump infrastructure base images with better error codes

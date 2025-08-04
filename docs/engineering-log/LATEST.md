@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28817
-- when: 2025-08-04T07:27:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28818
+- when: 2025-08-04T07:45:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 10b8db52d2b8e36e8348b6290b85f610c25bd3c253871502b973c9ec762e317f
+- kind: chore
+- message: Bump infrastructure base images with better error codes
+- checksum: ea54543eec91d611f3e7792c7bf356472743989f6b8096401f957b6abf552873
