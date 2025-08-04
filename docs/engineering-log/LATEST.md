@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28839
-- when: 2025-08-04T19:44:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28840
+- when: 2025-08-04T20:30:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads in API gateway
-- checksum: 9a6e65f884e48a7f1c129cde178b0f31087e3d2e94c42c1398aececd089379e0
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 5edadbc3e47884925c1b0648cf29a010f14e48d87cacb59bf4cad14de57dad15
