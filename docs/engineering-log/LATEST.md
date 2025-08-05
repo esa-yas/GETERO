@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28853
-- when: 2025-08-05T09:26:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28854
+- when: 2025-08-05T09:28:23Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants across packages
-- checksum: d51ec0b6b9cca208c8782451a147652d059dfeda465d3434b04f2aeb977b9b1d
+- kind: feat
+- message: Add AI automation agent orchestration
+- checksum: 3d82932c16061d820703bf48534de09ee8bcd1b9e16b6b84b9f692c06b31e9e6
