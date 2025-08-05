@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28870
-- when: 2025-08-05T15:49:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28871
+- when: 2025-08-05T17:54:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: 085f19fc68b9b0752f6e17f8b9f2c75c4ce9187e399e8af7ca03c10a87d9f021
+- kind: security
+- message: Rotate example secrets and document vault usage behind feature flag
+- checksum: 01afcdaab098c8200f520451f5bce3dfaded059e0241f9979297eaa80a45a5c0

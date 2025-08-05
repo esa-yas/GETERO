@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28870 / 37897
+Progress: 28871 / 37897
 
-- `2025-08-04T15:51:52Z` — **Leo Petrov**: Add enterprise SCIM user provisioning stub for multi-tenant path
 - `2025-08-04T16:05:57Z` — **Ava Chen**: Add Flutter widget tests for login brand
 - `2025-08-04T16:17:46Z` — **Ava Chen**: Finalize production readiness guide (#2833)
 - `2025-08-04T17:09:09Z` — **Ava Chen**: Shard audit log partitions by month (#2834)
@@ -44,3 +43,4 @@ Progress: 28870 / 37897
 - `2025-08-05T14:32:22Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery
 - `2025-08-05T14:41:27Z` — **Hannah Lind**: test: Expand security regression pack for RBAC with better error codes
 - `2025-08-05T15:49:00Z` — **Kai Nakamura**: feat: Add production readiness checklist automation
+- `2025-08-05T17:54:33Z` — **Amira Hassan**: Rotate example secrets and document vault usage behind feature flag
