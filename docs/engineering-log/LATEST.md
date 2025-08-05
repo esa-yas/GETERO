@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28866
-- when: 2025-08-05T14:05:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28867
+- when: 2025-08-05T14:18:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: b764847a7f021cfbe48be7164567460c84a5fa0646a78cee6cb9fbf2527ae799
+- kind: fix
+- message: Fix mobile deep-link auth redirect across packages
+- checksum: 9f70d196f007be1fbbf29b561d0cf52d2f4b2a1314e995737f1e3b8d66713b62
