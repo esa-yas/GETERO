@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28875
-- when: 2025-08-05T19:31:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28876
+- when: 2025-08-05T20:12:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team with better error codes
-- checksum: 8ca7a3ebbe3b12c48a1d4c54243b65897bc58ba210ffe2c8af63d4840c5d4a3a
+- kind: test
+- message: Add chaos suite for redis failover path (#2876)
+- checksum: 277d277707e543cbd03842706a3f385d7b5d29857690c28c744f3af4ed0d0087
