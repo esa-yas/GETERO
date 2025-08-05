@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28852
-- when: 2025-08-05T08:27:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28853
+- when: 2025-08-05T09:26:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost (#2852)
-- checksum: b139b2c043991636b77a0c0fc8caa24a2d63f773a5c81dc3a3f10abea9646336
+- kind: fix
+- message: Fix export job memory spike on large tenants across packages
+- checksum: d51ec0b6b9cca208c8782451a147652d059dfeda465d3434b04f2aeb977b9b1d
