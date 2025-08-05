@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28851
-- when: 2025-08-05T08:20:39Z
+- commit_index: 28852
+- when: 2025-08-05T08:27:59Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: 2de35ea2291c1cb00f256e20e4d72257b69e03482e2a15ddfaaf4d4248542260
+- kind: perf
+- message: perf: Reduce mobile startup frame cost (#2852)
+- checksum: b139b2c043991636b77a0c0fc8caa24a2d63f773a5c81dc3a3f10abea9646336
