@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28848 / 37897
+Progress: 28849 / 37897
 
-- `2025-08-03T15:18:24Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants with better error codes
 - `2025-08-03T16:32:09Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-08-03T18:09:21Z` — **Grace Osei**: Update CODEOWNERS for mobile team
 - `2025-08-03T19:54:54Z` — **Jonah Blake**: Improve CDN cache headers for web assets behind feature flag
@@ -44,3 +43,4 @@ Progress: 28848 / 37897
 - `2025-08-05T04:55:39Z` — **Hannah Lind**: Rotate example secrets and document vault usage across packages
 - `2025-08-05T06:42:58Z` — **Marcus Webb**: perf: Reduce mobile startup frame cost
 - `2025-08-05T06:48:35Z` — **Elena Rossi**: Consolidate entitlement checks across modules across packages
+- `2025-08-05T07:32:38Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
