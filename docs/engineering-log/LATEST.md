@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28856
-- when: 2025-08-05T10:21:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28857
+- when: 2025-08-05T10:28:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 672be274aab770c6f90211fe2bddd2834ed95874181f49c0bf304fad37fcbcbb
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 6973002f6794160a1ba9e3f39fac9ea7f837641e7bb24b80fa7440eed46160f8
