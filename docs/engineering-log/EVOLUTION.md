@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28867 / 37897
+Progress: 28868 / 37897
 
-- `2025-08-04T12:14:46Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage after incident review
 - `2025-08-04T13:12:02Z` — **Leo Petrov**: Strengthen tenant isolation integration tests (#2829)
 - `2025-08-04T14:58:16Z` — **Leo Petrov**: security: Patch dependency CVE in auth crypto stack after incident review
 - `2025-08-04T15:51:52Z` — **Leo Petrov**: Add enterprise SCIM user provisioning stub for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 28867 / 37897
 - `2025-08-05T13:11:42Z` — **Grace Osei**: test: Add Flutter widget tests for login brand
 - `2025-08-05T14:05:04Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests
 - `2025-08-05T14:18:13Z` — **Priya Nair**: Fix mobile deep-link auth redirect across packages
+- `2025-08-05T14:32:22Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery
