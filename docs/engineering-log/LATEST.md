@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28846
-- when: 2025-08-05T04:55:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28847
+- when: 2025-08-05T06:42:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage across packages
-- checksum: 57c88f611a3b5d2ab0ba93d54bdaf5db4cca72374f131e3076ff5dc35ed88df0
+- kind: perf
+- message: perf: Reduce mobile startup frame cost
+- checksum: 83fe1e1f4181782b43ac98768b72ee6bb617b6276016f0ecbaef11d6468869c2
