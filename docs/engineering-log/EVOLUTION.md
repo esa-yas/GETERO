@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28865 / 37897
+Progress: 28866 / 37897
 
-- `2025-08-04T12:09:40Z` — **Riley Brooks**: Update changelog for 4.0 mature release after incident review
 - `2025-08-04T12:14:30Z` — **Diego Alvarez**: Fix export job memory spike on large tenants after incident review
 - `2025-08-04T12:14:46Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage after incident review
 - `2025-08-04T13:12:02Z` — **Leo Petrov**: Strengthen tenant isolation integration tests (#2829)
@@ -44,3 +43,4 @@ Progress: 28865 / 37897
 - `2025-08-05T12:31:04Z` — **Leo Petrov**: test: Add Flutter widget tests for login brand after incident review
 - `2025-08-05T12:39:32Z` — **Priya Nair**: fix: Fix duplicate push notification delivery
 - `2025-08-05T13:11:42Z` — **Grace Osei**: test: Add Flutter widget tests for login brand
+- `2025-08-05T14:05:04Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests

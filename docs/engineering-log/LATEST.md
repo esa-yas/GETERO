@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28865
-- when: 2025-08-05T13:11:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28866
+- when: 2025-08-05T14:05:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: 188501abb22dc08a8c65cae962706340a1c5565a55eadf525682c73e1573590b
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: b764847a7f021cfbe48be7164567460c84a5fa0646a78cee6cb9fbf2527ae799
