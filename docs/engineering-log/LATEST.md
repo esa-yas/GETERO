@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28868
-- when: 2025-08-05T14:32:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28869
+- when: 2025-08-05T14:41:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 42364a94bf829fe29cb0fc2de64240ca2a2f0c7fc4ce8d16cf7401e50e94d30b
+- kind: test
+- message: test: Expand security regression pack for RBAC with better error codes
+- checksum: 5ff8ea7d568d538a8d1514ad22be027d45abbd71725172d2f1cb73435c1c9404
