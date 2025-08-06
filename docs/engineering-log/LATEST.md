@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28900
-- when: 2025-08-06T18:02:37Z
+- commit_index: 28901
+- when: 2025-08-06T18:22:19Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks after incident review
-- checksum: a0e39b93ae205ba0725f7eb6ac5e60aa4a879b4e3e3e3ccde1916560297db941
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors across packages
+- checksum: 237731adb6c3599e365c8ed953ce45a8c4ee436b257aa9a234c9f51e76446584
