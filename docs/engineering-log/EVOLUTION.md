@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28890 / 37897
+Progress: 28891 / 37897
 
-- `2025-08-05T08:20:39Z` — **Theo Martin**: Refresh dependency audit suppressions
 - `2025-08-05T08:27:59Z` — **Theo Martin**: perf: Reduce mobile startup frame cost (#2852)
 - `2025-08-05T09:26:21Z` — **Hannah Lind**: Fix export job memory spike on large tenants across packages
 - `2025-08-05T09:28:23Z` — **Jonah Blake**: Add AI automation agent orchestration
@@ -44,3 +43,4 @@ Progress: 28890 / 37897
 - `2025-08-06T09:43:51Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage after incident review
 - `2025-08-06T10:19:20Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect (#2889)
 - `2025-08-06T12:09:03Z` — **Amira Hassan**: fix: Fix duplicate push notification delivery with better error codes
+- `2025-08-06T12:25:30Z` — **Hannah Lind**: Fix duplicate push notification delivery

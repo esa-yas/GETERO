@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28890
-- when: 2025-08-06T12:09:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 28891
+- when: 2025-08-06T12:25:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery with better error codes
-- checksum: cb227dbb235b6ff168038128df9f04278991b016d785e1b66f4b2e44c5729f36
+- message: Fix duplicate push notification delivery
+- checksum: 7ed5fec4e02425cfbd6a1ec45d8e2f8febb9b5bb955503474bf8b5da66c82bcf
