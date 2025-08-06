@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28881
-- when: 2025-08-06T07:29:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28882
+- when: 2025-08-06T07:31:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail in API gateway
-- checksum: f2e2d426043ddcac086661c8a88515c3c8ecf33eb78caca2caf15f00b401c1a7
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 126a61113952d0a591cc5f1b1b157dbe6fa55dd83aa7db0f611ad923dd4f9b2a
