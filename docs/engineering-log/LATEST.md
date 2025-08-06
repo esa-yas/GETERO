@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28901
-- when: 2025-08-06T18:22:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28902
+- when: 2025-08-06T19:23:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Refactor mobile networking interceptors across packages
-- checksum: 237731adb6c3599e365c8ed953ce45a8c4ee436b257aa9a234c9f51e76446584
+- message: Deduplicate shared DTO packages for mobile across packages
+- checksum: c8e35b3de1eda5a12ddfec92af893927fe896845056caaa121f947ea0d02df5a
