@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28884 / 37897
+Progress: 28885 / 37897
 
-- `2025-08-05T04:26:28Z` — **Kai Nakamura**: feat: Add bulk data export jobs with audit trail in API gateway
 - `2025-08-05T04:55:39Z` — **Hannah Lind**: Rotate example secrets and document vault usage across packages
 - `2025-08-05T06:42:58Z` — **Marcus Webb**: perf: Reduce mobile startup frame cost
 - `2025-08-05T06:48:35Z` — **Elena Rossi**: Consolidate entitlement checks across modules across packages
@@ -44,3 +43,4 @@ Progress: 28884 / 37897
 - `2025-08-06T07:31:31Z` — **Kai Nakamura**: feat: Add enterprise SCIM user provisioning stub
 - `2025-08-06T07:38:44Z` — **Jonah Blake**: Fix Flutter secure storage wipe on logout
 - `2025-08-06T07:56:02Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants after incident review
+- `2025-08-06T07:56:08Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect
