@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28897 / 37897
+Progress: 28898 / 37897
 
-- `2025-08-05T10:51:03Z` — **Priya Nair**: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-08-05T11:08:15Z` — **Sofia Park**: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-08-05T11:56:35Z` — **Kai Nakamura**: security: Enforce step-up auth for role elevation
 - `2025-08-05T12:01:30Z` — **Kai Nakamura**: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 28897 / 37897
 - `2025-08-06T15:20:30Z` — **Diego Alvarez**: Align semantic version to 4.0.0
 - `2025-08-06T16:01:30Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage
 - `2025-08-06T17:19:53Z` — **Sofia Park**: Add chaos testing hooks for notification bus
+- `2025-08-06T17:29:19Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants
