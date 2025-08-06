@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28878
-- when: 2025-08-06T03:47:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28879
+- when: 2025-08-06T04:57:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: perf
-- message: Tune connection pools under peak load across packages
-- checksum: d8d68c363e71ff8c372390284565a2cd9dd6fedf6aa7bd1310219edaa1cde291
+- message: perf: Improve CDN cache headers for web assets after incident review
+- checksum: f0c17e3f926872f00e15d893dc34a98d54551455745d52e780018664ede561a0
