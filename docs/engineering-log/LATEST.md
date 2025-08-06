@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28886
-- when: 2025-08-06T09:28:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28887
+- when: 2025-08-06T09:34:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect across packages
-- checksum: d080012ba090e033e5c106fc4ceba110c9bc086a8872579a1d58ac519c042832
+- kind: chore
+- message: Update CODEOWNERS for mobile team (#2887)
+- checksum: 1a9ea2c5788ce0f8b653335597fdbb69340049b275d1da80cfd7703c4965daac
