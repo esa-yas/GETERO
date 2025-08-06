@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28876
-- when: 2025-08-05T20:12:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28877
+- when: 2025-08-06T00:37:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: test
-- message: Add chaos suite for redis failover path (#2876)
-- checksum: 277d277707e543cbd03842706a3f385d7b5d29857690c28c744f3af4ed0d0087
+- message: Add contract tests for SCIM endpoints with better error codes
+- checksum: d6d7c1f0df0a47a593d67a8100d16e640a9bd71268c32ba2fa788e50cb617959
