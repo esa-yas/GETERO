@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28885
-- when: 2025-08-06T07:56:08Z
+- commit_index: 28886
+- when: 2025-08-06T09:28:53Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 1297e895ecf85a342d78451038ba2829e762d33db59f0089f03952fd3beac934
+- message: Fix mobile deep-link auth redirect across packages
+- checksum: d080012ba090e033e5c106fc4ceba110c9bc086a8872579a1d58ac519c042832

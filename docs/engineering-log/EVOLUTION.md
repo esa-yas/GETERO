@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28885 / 37897
+Progress: 28886 / 37897
 
-- `2025-08-05T04:55:39Z` — **Hannah Lind**: Rotate example secrets and document vault usage across packages
 - `2025-08-05T06:42:58Z` — **Marcus Webb**: perf: Reduce mobile startup frame cost
 - `2025-08-05T06:48:35Z` — **Elena Rossi**: Consolidate entitlement checks across modules across packages
 - `2025-08-05T07:32:38Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 28885 / 37897
 - `2025-08-06T07:38:44Z` — **Jonah Blake**: Fix Flutter secure storage wipe on logout
 - `2025-08-06T07:56:02Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants after incident review
 - `2025-08-06T07:56:08Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect
+- `2025-08-06T09:28:53Z` — **Jonah Blake**: Fix mobile deep-link auth redirect across packages
