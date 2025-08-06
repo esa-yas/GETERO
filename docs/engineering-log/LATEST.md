@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28889
-- when: 2025-08-06T10:19:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28890
+- when: 2025-08-06T12:09:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect (#2889)
-- checksum: 63ea0e31fbe9b78ccad697e473c1931eb10c7a8aa1c1746a74802087b289020d
+- message: fix: Fix duplicate push notification delivery with better error codes
+- checksum: cb227dbb235b6ff168038128df9f04278991b016d785e1b66f4b2e44c5729f36
