@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28902
-- when: 2025-08-06T19:23:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28903
+- when: 2025-08-06T19:36:50Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: refactor
-- message: Deduplicate shared DTO packages for mobile across packages
-- checksum: c8e35b3de1eda5a12ddfec92af893927fe896845056caaa121f947ea0d02df5a
+- message: Consolidate entitlement checks across modules
+- checksum: db3b120bbda9286760241e5077287085a78953a96bb95960fe506724883883fe
