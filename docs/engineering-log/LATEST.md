@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28926
-- when: 2025-08-07T14:47:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28927
+- when: 2025-08-07T16:47:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand with better error codes
-- checksum: fbf0e8469b4ba5d69d7697c3f356ce6290331b36a59c4cccb82034595315c0b9
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 97966e550fa2529df75adce1858f5a66b1f6bb7032cf2472cff856a2f65a2033

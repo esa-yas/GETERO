@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28926 / 37897
+Progress: 28927 / 37897
 
-- `2025-08-06T09:34:58Z` — **Diego Alvarez**: Update CODEOWNERS for mobile team (#2887)
 - `2025-08-06T09:43:51Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage after incident review
 - `2025-08-06T10:19:20Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect (#2889)
 - `2025-08-06T12:09:03Z` — **Amira Hassan**: fix: Fix duplicate push notification delivery with better error codes
@@ -44,3 +43,4 @@ Progress: 28926 / 37897
 - `2025-08-07T13:41:25Z` — **Jonah Blake**: Consolidate entitlement checks across modules
 - `2025-08-07T14:07:18Z` — **Diego Alvarez**: refactor: Simplify release train documentation structure behind feature flag
 - `2025-08-07T14:47:19Z` — **Theo Martin**: test: Add Flutter widget tests for login brand with better error codes
+- `2025-08-07T16:47:06Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout
