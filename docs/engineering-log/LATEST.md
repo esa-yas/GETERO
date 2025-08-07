@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28907
-- when: 2025-08-07T03:12:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28908
+- when: 2025-08-07T05:09:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response for multi-tenant path
-- checksum: fe71f458158a6af740145f051896f42adcad8711f85574539ea8ca0c68c84174
+- kind: chore
+- message: Bump infrastructure base images for multi-tenant path
+- checksum: 49351201005013ed9acc38ace649822c068ae02acc6ab2c34df105cec9c1c732
