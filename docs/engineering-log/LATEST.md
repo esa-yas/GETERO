@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28922
-- when: 2025-08-07T12:52:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28923
+- when: 2025-08-07T13:09:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: c984cbbc7a67efea04a0624edbd97fa8a3bb237b200375bea566167412abf28d
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 40f292cbe1079fad648c6e21cf1a57429b077810aaf62a8179f4d7aee39c0711
