@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28918
-- when: 2025-08-07T11:24:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28919
+- when: 2025-08-07T11:56:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path across packages
-- checksum: 3951557de6260e48c640f0291fddc319420c1f42096c4aaf66b5deadebaae57f
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: 67dfaf98bfbec9ca570a9a1cbdd2d75593ec27f27af5f14a7b112e0d952e7c7f
