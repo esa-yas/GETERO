@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28911
-- when: 2025-08-07T07:27:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28912
+- when: 2025-08-07T08:03:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: c851804fdf447326f9b3f8e8c563abcd94838056b12ea57432c5438a4c01e216
+- kind: feat
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: 77ac560318d19e7afd12c253ce592554cb40ae1bf44fce6956e0ecda7c3d01bf
