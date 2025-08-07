@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28915
-- when: 2025-08-07T10:40:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28916
+- when: 2025-08-07T10:54:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 36cbd1ee85571fa7da601346104be358584dc7082caf244c3cf9d1e6d645bd90
+- kind: feat
+- message: feat: Add mobile offline cache for task boards (#2916)
+- checksum: 8317f1fe42e26d88506c25b6d0f8c4e51da6312f8a596344d102283c0930f5d7
