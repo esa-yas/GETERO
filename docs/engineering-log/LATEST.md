@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28927
-- when: 2025-08-07T16:47:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28928
+- when: 2025-08-07T17:01:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 97966e550fa2529df75adce1858f5a66b1f6bb7032cf2472cff856a2f65a2033
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: bc89900c3384a04d327822226f135287878f927402b1bf2ce5f59a8d7d497fb3
