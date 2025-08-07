@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28928
-- when: 2025-08-07T17:01:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28929
+- when: 2025-08-07T17:41:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: bc89900c3384a04d327822226f135287878f927402b1bf2ce5f59a8d7d497fb3
+- kind: test
+- message: test: Add contract tests for SCIM endpoints across packages
+- checksum: 5c1ef58eeede455a03955ed986be2f6fa2a85ad51009fefb4ac16f099770d9d3
