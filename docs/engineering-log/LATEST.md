@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28912
-- when: 2025-08-07T08:03:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 28913
+- when: 2025-08-07T08:47:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: 77ac560318d19e7afd12c253ce592554cb40ae1bf44fce6956e0ecda7c3d01bf
+- kind: fix
+- message: fix: Fix duplicate push notification delivery in API gateway
+- checksum: 72a917a3be8b165f7b64a7251b3f3cab4ed6cbebec5eedddab9f7d9e9347564b
