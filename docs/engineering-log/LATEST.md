@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28921
-- when: 2025-08-07T12:49:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28922
+- when: 2025-08-07T12:52:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: a64b38a74ff7145edc8b03ef28a361a2dfb343eb06bada58dc4b483eef658a0e
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: c984cbbc7a67efea04a0624edbd97fa8a3bb237b200375bea566167412abf28d

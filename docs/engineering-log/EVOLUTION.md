@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28921 / 37897
+Progress: 28922 / 37897
 
-- `2025-08-06T07:31:31Z` — **Kai Nakamura**: feat: Add enterprise SCIM user provisioning stub
 - `2025-08-06T07:38:44Z` — **Jonah Blake**: Fix Flutter secure storage wipe on logout
 - `2025-08-06T07:56:02Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants after incident review
 - `2025-08-06T07:56:08Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 28921 / 37897
 - `2025-08-07T11:56:42Z` — **Marcus Webb**: Improve CDN cache headers for web assets
 - `2025-08-07T12:14:06Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect with better error codes
 - `2025-08-07T12:49:24Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand for multi-tenant path
+- `2025-08-07T12:52:22Z` — **Diego Alvarez**: refactor: Deduplicate shared DTO packages for mobile
