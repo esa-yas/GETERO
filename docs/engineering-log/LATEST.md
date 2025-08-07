@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28925
-- when: 2025-08-07T14:07:18Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28926
+- when: 2025-08-07T14:47:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure behind feature flag
-- checksum: 3b13f4ac820e84d283d245b3af8d1b835406e5088705df4ba97f75c99c0a163f
+- kind: test
+- message: test: Add Flutter widget tests for login brand with better error codes
+- checksum: fbf0e8469b4ba5d69d7697c3f356ce6290331b36a59c4cccb82034595315c0b9

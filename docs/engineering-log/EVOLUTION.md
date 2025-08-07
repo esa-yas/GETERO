@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28925 / 37897
+Progress: 28926 / 37897
 
-- `2025-08-06T09:28:53Z` — **Jonah Blake**: Fix mobile deep-link auth redirect across packages
 - `2025-08-06T09:34:58Z` — **Diego Alvarez**: Update CODEOWNERS for mobile team (#2887)
 - `2025-08-06T09:43:51Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage after incident review
 - `2025-08-06T10:19:20Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect (#2889)
@@ -44,3 +43,4 @@ Progress: 28925 / 37897
 - `2025-08-07T13:09:01Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests
 - `2025-08-07T13:41:25Z` — **Jonah Blake**: Consolidate entitlement checks across modules
 - `2025-08-07T14:07:18Z` — **Diego Alvarez**: refactor: Simplify release train documentation structure behind feature flag
+- `2025-08-07T14:47:19Z` — **Theo Martin**: test: Add Flutter widget tests for login brand with better error codes
