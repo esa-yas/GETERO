@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28906
-- when: 2025-08-07T01:05:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28907
+- when: 2025-08-07T03:12:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load with better error codes
-- checksum: c0b687a00698225cb513e5c8d5dddd26e09574914b6adafefd74b9a0220029e9
+- kind: docs
+- message: docs: Improve operator runbooks for incident response for multi-tenant path
+- checksum: fe71f458158a6af740145f051896f42adcad8711f85574539ea8ca0c68c84174
