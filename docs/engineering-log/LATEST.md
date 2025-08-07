@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28919
-- when: 2025-08-07T11:56:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28920
+- when: 2025-08-07T12:14:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 67dfaf98bfbec9ca570a9a1cbdd2d75593ec27f27af5f14a7b112e0d952e7c7f
+- kind: fix
+- message: Fix mobile deep-link auth redirect with better error codes
+- checksum: 81eba8acc657498bb410659fb2e60d7985d897be0eb017370ec5a600fe8c17d1
