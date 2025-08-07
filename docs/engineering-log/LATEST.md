@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28914
-- when: 2025-08-07T10:28:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28915
+- when: 2025-08-07T10:40:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: bc668eafdbf5c760b2556b2d4d099eac663c320724f4ae1bebe6509d2c5ca2ee
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 36cbd1ee85571fa7da601346104be358584dc7082caf244c3cf9d1e6d645bd90
