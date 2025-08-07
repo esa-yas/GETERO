@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28916
-- when: 2025-08-07T10:54:02Z
+- commit_index: 28917
+- when: 2025-08-07T11:05:05Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards (#2916)
-- checksum: 8317f1fe42e26d88506c25b6d0f8c4e51da6312f8a596344d102283c0930f5d7
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: d7b8f26ed787162e3f6522681463e727fad8e6bb9f1ebec5ab9fcbbf1e1b34ca
