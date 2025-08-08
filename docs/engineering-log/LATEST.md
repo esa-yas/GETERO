@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28934
-- when: 2025-08-08T01:27:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28935
+- when: 2025-08-08T03:27:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 2163cc23e5963d01d2ed5f3fc1e2c6d62e5a70ceaf62e83d3d3c761f86b43ec5
+- kind: test
+- message: test: Add e2e smoke for production compose profile behind feature flag
+- checksum: abe9a8e62de9320ab8813ab0ab9f33f62e2977a17566fd5fe1f73445080e10d9
