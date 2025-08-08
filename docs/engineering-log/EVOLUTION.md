@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28939 / 37897
+Progress: 28940 / 37897
 
-- `2025-08-06T18:02:37Z` — **Hannah Lind**: feat: Add certificate PDF render pipeline hooks after incident review
 - `2025-08-06T18:22:19Z` — **Hannah Lind**: refactor: Refactor mobile networking interceptors across packages
 - `2025-08-06T19:23:44Z` — **Riley Brooks**: Deduplicate shared DTO packages for mobile across packages
 - `2025-08-06T19:36:50Z` — **Grace Osei**: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 28939 / 37897
 - `2025-08-08T04:18:33Z` — **Noah Okonkwo**: Optimize large-tenant CRM export streaming after incident review
 - `2025-08-08T04:19:07Z` — **Priya Nair**: feat: Add customer success health scores after incident review
 - `2025-08-08T06:51:25Z` — **Kai Nakamura**: feat: Add certificate PDF render pipeline hooks
+- `2025-08-08T07:52:31Z` — **Grace Osei**: feat: Add mobile CRM customer list screens behind feature flag
