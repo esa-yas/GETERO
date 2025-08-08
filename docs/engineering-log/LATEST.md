@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28945
-- when: 2025-08-08T11:01:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28946
+- when: 2025-08-08T11:16:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month across packages
-- checksum: 4096554119bcae80b3eeec2bb43d37a597a1989bec0979e4e1e735e8fec543d7
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks (#2946)
+- checksum: 4661b48dad7327e71b87cc8cf07a20fc65e6975e22e8b8e0cb9a98568da71f3f
