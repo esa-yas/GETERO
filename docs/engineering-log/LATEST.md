@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28944
-- when: 2025-08-08T10:52:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 28945
+- when: 2025-08-08T11:01:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 with better error codes
-- checksum: 689d11807885ab9fe682f7506aeb0698da6477344b6dbf5de37f7ef9d2cbdec6
+- kind: perf
+- message: perf: Shard audit log partitions by month across packages
+- checksum: 4096554119bcae80b3eeec2bb43d37a597a1989bec0979e4e1e735e8fec543d7
