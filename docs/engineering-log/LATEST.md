@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28941
-- when: 2025-08-08T08:11:36Z
+- commit_index: 28942
+- when: 2025-08-08T09:04:44Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release behind feature flag
-- checksum: fef4c8ca7de87ac83c23b3c29b98e4389fa61b06df6e8857b0034f041b593ee7
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 3b0e8da496937c238b93bacceefe18778ff5b9265c75dd224675c332c9f5d18e
