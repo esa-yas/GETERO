@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28935
-- when: 2025-08-08T03:27:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28936
+- when: 2025-08-08T03:54:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile behind feature flag
-- checksum: abe9a8e62de9320ab8813ab0ab9f33f62e2977a17566fd5fe1f73445080e10d9
+- kind: docs
+- message: docs: Document mobile release signing process with better error codes
+- checksum: 90ce7569c7d1531f8f363d550bcabb4b6c82846cb956081ce847311e65cacc80

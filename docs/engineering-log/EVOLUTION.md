@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28935 / 37897
+Progress: 28936 / 37897
 
-- `2025-08-06T16:01:30Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage
 - `2025-08-06T17:19:53Z` — **Sofia Park**: Add chaos testing hooks for notification bus
 - `2025-08-06T17:29:19Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants
 - `2025-08-06T17:51:37Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 28935 / 37897
 - `2025-08-08T00:41:51Z` — **Kai Nakamura**: Fix animation jank on analytics charts
 - `2025-08-08T01:27:30Z` — **Noah Okonkwo**: Fix duplicate push notification delivery
 - `2025-08-08T03:27:41Z` — **Priya Nair**: test: Add e2e smoke for production compose profile behind feature flag
+- `2025-08-08T03:54:00Z` — **Kai Nakamura**: docs: Document mobile release signing process with better error codes
