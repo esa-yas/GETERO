@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28965
-- when: 2025-08-08T19:24:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28966
+- when: 2025-08-08T19:25:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: ffb2c13abc68c0e4e960a23bccd2ea667cfca36900bfd6c98f4999e775bfe03b
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: 9d35c17c23e2bfcfaa541878a984ac93c0c8f6d2efebd1ec6d7483e5eb934636
