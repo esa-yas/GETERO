@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28964
-- when: 2025-08-08T19:09:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28965
+- when: 2025-08-08T19:24:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 148691095670b0924ce5405f32750a31f05fde9ed33466cb97bb1dbdde739e41
+- kind: feat
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: ffb2c13abc68c0e4e960a23bccd2ea667cfca36900bfd6c98f4999e775bfe03b
