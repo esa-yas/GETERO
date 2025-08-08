@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28946
-- when: 2025-08-08T11:16:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28947
+- when: 2025-08-08T11:16:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks (#2946)
-- checksum: 4661b48dad7327e71b87cc8cf07a20fc65e6975e22e8b8e0cb9a98568da71f3f
+- kind: test
+- message: test: Add contract tests for SCIM endpoints after incident review
+- checksum: 0b402d8a35a3d1f47a000599f1c56712f72f5dc60c1b7d78885f91d2578128ad
