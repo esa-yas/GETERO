@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28953 / 37897
+Progress: 28954 / 37897
 
-- `2025-08-07T10:28:14Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-08-07T10:40:01Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice
 - `2025-08-07T10:54:02Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards (#2916)
 - `2025-08-07T11:05:05Z` — **Diego Alvarez**: Rotate example secrets and document vault usage
@@ -44,3 +43,4 @@ Progress: 28953 / 37897
 - `2025-08-08T12:02:23Z` — **Priya Nair**: chore: Align semantic version to 4.0.0
 - `2025-08-08T12:16:07Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints in API gateway
 - `2025-08-08T12:29:35Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
+- `2025-08-08T12:59:18Z` — **Marcus Webb**: test: Add e2e smoke for production compose profile
