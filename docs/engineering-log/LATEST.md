@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28936
-- when: 2025-08-08T03:54:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28937
+- when: 2025-08-08T04:18:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process with better error codes
-- checksum: 90ce7569c7d1531f8f363d550bcabb4b6c82846cb956081ce847311e65cacc80
+- kind: perf
+- message: Optimize large-tenant CRM export streaming after incident review
+- checksum: a688c8a856da30e6465a5b5bf31d2e7694ea38105435d75e1c5e3c7e6b4f1c13
