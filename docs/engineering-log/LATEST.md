@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28958
-- when: 2025-08-08T14:55:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 28959
+- when: 2025-08-08T16:40:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens in API gateway
-- checksum: 12c42b018824045aeb0532f68313dd66587a358a05cea8fb94ec9ac950789d6e
+- message: feat: Add chaos testing hooks for notification bus across packages
+- checksum: 7d80b1dc967acbf98a7e923dce82df3399c6e0eec0b0572cffb238cd16c09028
