@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28933
-- when: 2025-08-08T00:41:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 28934
+- when: 2025-08-08T01:27:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 6967b4e14f686533fba1b1d8b22668270cb7b1bcf63189aeff22de8e9eb00a9e
+- message: Fix duplicate push notification delivery
+- checksum: 2163cc23e5963d01d2ed5f3fc1e2c6d62e5a70ceaf62e83d3d3c761f86b43ec5
