@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28950
-- when: 2025-08-08T11:18:26Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 28951
+- when: 2025-08-08T12:02:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 8a8d33630fc8cafd86d4a1f746db87aaff21906f9997d5c89245b23792b301fc
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: d38552a4be86d44d4c3335c7d64b928716aee506a2bb217758b0520f656d4312
