@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28947
-- when: 2025-08-08T11:16:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28948
+- when: 2025-08-08T11:17:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints after incident review
-- checksum: 0b402d8a35a3d1f47a000599f1c56712f72f5dc60c1b7d78885f91d2578128ad
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 7e059208f45af5ec723d19dec61910b8d910ad8eb0028a360dd2ac1159a4d66e
