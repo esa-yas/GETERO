@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28932
-- when: 2025-08-07T19:47:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28933
+- when: 2025-08-08T00:41:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: d0d20cb483d5e9fae548779cd56cd5122f5a7a18cb52ed7e3159375ce2b8027d
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 6967b4e14f686533fba1b1d8b22668270cb7b1bcf63189aeff22de8e9eb00a9e
