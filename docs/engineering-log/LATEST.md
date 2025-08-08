@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28937
-- when: 2025-08-08T04:18:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 28938
+- when: 2025-08-08T04:19:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming after incident review
-- checksum: a688c8a856da30e6465a5b5bf31d2e7694ea38105435d75e1c5e3c7e6b4f1c13
+- kind: feat
+- message: feat: Add customer success health scores after incident review
+- checksum: cf6b4b10bd069cad876f6ea764a6d48aaf1c198746285d0823b3708694b3b65b
