@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28952
-- when: 2025-08-08T12:16:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28953
+- when: 2025-08-08T12:29:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add contract tests for SCIM endpoints in API gateway
-- checksum: 1f0014fbec214b833eca246540ddcd281dca5ea6fd933687c92a8c81a7386a85
+- message: test: Add e2e smoke for production compose profile
+- checksum: b16f6e7801bec126d43c91d0ef7be712f57fc6606f4f926e200b0cf8e7ded002
