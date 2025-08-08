@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28951
-- when: 2025-08-08T12:02:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 28952
+- when: 2025-08-08T12:16:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: d38552a4be86d44d4c3335c7d64b928716aee506a2bb217758b0520f656d4312
+- kind: test
+- message: test: Add contract tests for SCIM endpoints in API gateway
+- checksum: 1f0014fbec214b833eca246540ddcd281dca5ea6fd933687c92a8c81a7386a85
