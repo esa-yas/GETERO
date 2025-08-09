@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28970
-- when: 2025-08-09T06:02:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28971
+- when: 2025-08-09T06:35:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules across packages
-- checksum: bb080788a1cafbf5373339b94f83ea8b6e7bc52c9aaeac39972a4c74e78f5c07
+- kind: security
+- message: security: Strengthen tenant isolation integration tests in API gateway
+- checksum: 087dd7e3afab47fba6f6ab9673f2d3c0b436c2d44819c84a71690996700a5db7
