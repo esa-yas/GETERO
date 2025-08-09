@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28971
-- when: 2025-08-09T06:35:09Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 28972
+- when: 2025-08-09T08:31:44Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: security
-- message: security: Strengthen tenant isolation integration tests in API gateway
-- checksum: 087dd7e3afab47fba6f6ab9673f2d3c0b436c2d44819c84a71690996700a5db7
+- message: security: Patch dependency CVE in auth crypto stack after incident review
+- checksum: a87fd0d3de441c282c41dc4ca1fba837eaac088bf8f1aecfd6d16e919cb25c86
