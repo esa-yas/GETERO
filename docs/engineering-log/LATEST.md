@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28969
-- when: 2025-08-08T20:16:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28970
+- when: 2025-08-09T06:02:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation
-- checksum: 6d7c311554cf63e6c3027676f1889c7aa0178ab39826dab5245b01aa77bd829f
+- kind: refactor
+- message: Consolidate entitlement checks across modules across packages
+- checksum: bb080788a1cafbf5373339b94f83ea8b6e7bc52c9aaeac39972a4c74e78f5c07
