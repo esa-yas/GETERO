@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28974
-- when: 2025-08-09T08:42:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 28975
+- when: 2025-08-09T09:04:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors across packages
-- checksum: 4948a563111a6d20dc005fe072e20bb6356aa97d1d736a51ee03b440dd13e71d
+- kind: perf
+- message: Shard audit log partitions by month across packages
+- checksum: 9d56ddbbf8ada5e74afba5ab02fd20148fbe95081ea4e9f9daa19a06389d148d
