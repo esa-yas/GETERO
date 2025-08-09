@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28980
-- when: 2025-08-09T17:57:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 28981
+- when: 2025-08-09T19:14:05Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide
-- checksum: b37e4ae73d1167f1c87654a32829ac915ea747e56de7bb4ba68cc687fdca896d
+- kind: test
+- message: Add e2e smoke for production compose profile for multi-tenant path
+- checksum: 6c73eff5c748b11bfb2ff8dbc381e94e337d881daecd9b27e0ab57ab2e83e54b
