@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28987
-- when: 2025-08-10T14:59:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 28988
+- when: 2025-08-10T18:40:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: de2bd5069d1bf3d6689c087b65bc91ec244a8662507bcb6d1daa4b443b000e37
+- message: Finalize production readiness guide in API gateway
+- checksum: a98ec1f5866d9256ac6e4799c109a5affc74a95e320dd9dc03182ede85227c92

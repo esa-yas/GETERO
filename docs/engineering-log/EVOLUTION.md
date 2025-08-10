@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28987 / 37897
+Progress: 28988 / 37897
 
-- `2025-08-08T11:17:21Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings in API gateway
 - `2025-08-08T11:17:32Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice
 - `2025-08-08T11:18:26Z` — **Sofia Park**: docs: Improve operator runbooks for incident response
 - `2025-08-08T12:02:23Z` — **Priya Nair**: chore: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 28987 / 37897
 - `2025-08-10T08:38:42Z` — **Kai Nakamura**: feat: Add customer success health scores (#2985)
 - `2025-08-10T12:56:13Z` — **Theo Martin**: test: Add e2e smoke for production compose profile in API gateway
 - `2025-08-10T14:59:37Z` — **Ava Chen**: Update changelog for 4.0 mature release
+- `2025-08-10T18:40:20Z` — **Elena Rossi**: Finalize production readiness guide in API gateway
