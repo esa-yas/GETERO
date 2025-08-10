@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28988 / 37897
+Progress: 28989 / 37897
 
-- `2025-08-08T11:17:32Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice
 - `2025-08-08T11:18:26Z` — **Sofia Park**: docs: Improve operator runbooks for incident response
 - `2025-08-08T12:02:23Z` — **Priya Nair**: chore: Align semantic version to 4.0.0
 - `2025-08-08T12:16:07Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 28988 / 37897
 - `2025-08-10T12:56:13Z` — **Theo Martin**: test: Add e2e smoke for production compose profile in API gateway
 - `2025-08-10T14:59:37Z` — **Ava Chen**: Update changelog for 4.0 mature release
 - `2025-08-10T18:40:20Z` — **Elena Rossi**: Finalize production readiness guide in API gateway
+- `2025-08-10T20:40:08Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants (#2989)
