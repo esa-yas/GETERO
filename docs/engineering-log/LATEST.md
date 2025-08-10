@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28982
-- when: 2025-08-10T02:37:47Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28983
+- when: 2025-08-10T04:04:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path across packages
-- checksum: 429858f276b81e2f26601a61d0da382fc9f67a8c378a2bcbc649ce34e74f11ae
+- kind: chore
+- message: Align semantic version to 4.0.0 (#2983)
+- checksum: bbdbc4ff7f787ef459d358a5de331aa8deb224a42220c13e825a69de1dd34df2
