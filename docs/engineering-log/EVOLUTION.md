@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28986 / 37897
+Progress: 28987 / 37897
 
-- `2025-08-08T11:16:36Z` — **Ava Chen**: test: Add contract tests for SCIM endpoints after incident review
 - `2025-08-08T11:17:21Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings in API gateway
 - `2025-08-08T11:17:32Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice
 - `2025-08-08T11:18:26Z` — **Sofia Park**: docs: Improve operator runbooks for incident response
@@ -44,3 +43,4 @@ Progress: 28986 / 37897
 - `2025-08-10T08:18:38Z` — **Kai Nakamura**: test: Add contract tests for SCIM endpoints in API gateway
 - `2025-08-10T08:38:42Z` — **Kai Nakamura**: feat: Add customer success health scores (#2985)
 - `2025-08-10T12:56:13Z` — **Theo Martin**: test: Add e2e smoke for production compose profile in API gateway
+- `2025-08-10T14:59:37Z` — **Ava Chen**: Update changelog for 4.0 mature release

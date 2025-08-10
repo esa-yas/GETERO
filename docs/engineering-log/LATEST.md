@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28986
-- when: 2025-08-10T12:56:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 28987
+- when: 2025-08-10T14:59:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile in API gateway
-- checksum: 66af181ba0228fbc939b419c9478cd0609acd720395b1ca7230e64009b9c62ad
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: de2bd5069d1bf3d6689c087b65bc91ec244a8662507bcb6d1daa4b443b000e37
