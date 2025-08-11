@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28991
-- when: 2025-08-11T03:57:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28992
+- when: 2025-08-11T05:23:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 5097ff4973a318c1e3ef19124aeefabf90407da6946c35c83fdc9d6bab1f6793
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: 0b5eaa587167523ed85f11cd721d6fce6e2af5c0457177cb565f573ffa8131eb
