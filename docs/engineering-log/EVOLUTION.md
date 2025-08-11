@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29015 / 37897
+Progress: 29016 / 37897
 
-- `2025-08-09T11:24:32Z` — **Riley Brooks**: Strengthen tenant isolation integration tests with better error codes
 - `2025-08-09T11:29:20Z` — **Riley Brooks**: docs: Finalize production readiness guide behind feature flag
 - `2025-08-09T11:39:52Z` — **Elena Rossi**: docs: Finalize production readiness guide for multi-tenant path
 - `2025-08-09T13:37:08Z` — **Priya Nair**: docs: Finalize production readiness guide (#2979)
@@ -44,3 +43,4 @@ Progress: 29015 / 37897
 - `2025-08-11T19:46:04Z` — **Priya Nair**: Simplify release train documentation structure
 - `2025-08-11T20:41:54Z` — **Sofia Park**: Add mobile AI assistant chat UI
 - `2025-08-11T22:37:17Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect (#3015)
+- `2025-08-11T22:42:08Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants

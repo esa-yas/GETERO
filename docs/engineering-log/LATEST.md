@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29015
-- when: 2025-08-11T22:37:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29016
+- when: 2025-08-11T22:42:08Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect (#3015)
-- checksum: 5d86ede821af2a180414e91dfd7852e49860e23bc73a59baf2a108b68dd798d9
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 394fada5eb39757d2847fa24e18085c716bcb26988b296cff3452e718a15cc1a
