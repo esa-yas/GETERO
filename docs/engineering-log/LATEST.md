@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28993
-- when: 2025-08-11T05:24:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 28994
+- when: 2025-08-11T07:03:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month
-- checksum: 8bed2a3827ced44e3a5889ea4bc7f6892590a9be273a9948761eedcd4fc8f8bd
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: f53030928dff13688305fc1df2caae11aad0669ec5eaa7cb73aa1101f24b39df
