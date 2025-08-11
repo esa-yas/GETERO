@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29000
-- when: 2025-08-11T09:17:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29001
+- when: 2025-08-11T10:16:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints behind feature flag
-- checksum: 0d16a9c70e49a28231cc831b3adfeeb7823826328876ff30416778f5ec2e8438
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 9ac32c765fcc4ed6f8b7eee311bb161d85843ef8bff18b23b40b7a16dcb4a53e
