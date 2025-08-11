@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29012
-- when: 2025-08-11T19:24:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29013
+- when: 2025-08-11T19:46:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: e1b5305978e2f42a4121ea89a77d099c2be5d31120457ac5078c61f0ebfa41e6
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 65ba52116b4a9165820fca3fde3de96754795e79b774fdc05d81b118c6c78b5c
