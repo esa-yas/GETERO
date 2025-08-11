@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 28996 / 37897
+Progress: 28997 / 37897
 
-- `2025-08-08T14:06:12Z` — **Leo Petrov**: test: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-08-08T14:55:32Z` — **Leo Petrov**: Add mobile CRM customer list screens in API gateway
 - `2025-08-08T16:40:07Z` — **Elena Rossi**: feat: Add chaos testing hooks for notification bus across packages
 - `2025-08-08T16:51:49Z` — **Jonah Blake**: feat: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 28996 / 37897
 - `2025-08-11T07:03:35Z` — **Ava Chen**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-08-11T07:04:26Z` — **Ava Chen**: Add certificate PDF render pipeline hooks in API gateway
 - `2025-08-11T07:09:37Z` — **Grace Osei**: Fix animation jank on analytics charts
+- `2025-08-11T07:45:10Z` — **Riley Brooks**: Update CODEOWNERS for mobile team across packages
