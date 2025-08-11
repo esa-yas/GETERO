@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29013
-- when: 2025-08-11T19:46:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29014
+- when: 2025-08-11T20:41:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 65ba52116b4a9165820fca3fde3de96754795e79b774fdc05d81b118c6c78b5c
+- kind: feat
+- message: Add mobile AI assistant chat UI
+- checksum: 267ef7d76efbfac110491aca95266e0feedc40858d811c636cdd801e18e48622
