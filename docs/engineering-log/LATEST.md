@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28999
-- when: 2025-08-11T09:04:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29000
+- when: 2025-08-11T09:17:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration with better error codes
-- checksum: f4ba97aade57737f378c774aa6d05dd975cac137a4c509bd57fb70a890dee19f
+- kind: chore
+- message: Upgrade Flutter SDK constraints behind feature flag
+- checksum: 0d16a9c70e49a28231cc831b3adfeeb7823826328876ff30416778f5ec2e8438
