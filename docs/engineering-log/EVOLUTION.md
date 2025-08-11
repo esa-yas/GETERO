@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29016 / 37897
+Progress: 29017 / 37897
 
-- `2025-08-09T11:29:20Z` — **Riley Brooks**: docs: Finalize production readiness guide behind feature flag
 - `2025-08-09T11:39:52Z` — **Elena Rossi**: docs: Finalize production readiness guide for multi-tenant path
 - `2025-08-09T13:37:08Z` — **Priya Nair**: docs: Finalize production readiness guide (#2979)
 - `2025-08-09T17:57:10Z` — **Jonah Blake**: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 29016 / 37897
 - `2025-08-11T20:41:54Z` — **Sofia Park**: Add mobile AI assistant chat UI
 - `2025-08-11T22:37:17Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect (#3015)
 - `2025-08-11T22:42:08Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants
+- `2025-08-11T23:03:21Z` — **Theo Martin**: test: Add Flutter widget tests for login brand
