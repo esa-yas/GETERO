@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 28997
-- when: 2025-08-11T07:45:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 28998
+- when: 2025-08-11T09:04:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team across packages
-- checksum: 62099df8a082e3f582fceb34e7b0b95b80b0d121ed796d90c53bc0b5bdfa1197
+- kind: feat
+- message: feat: Add mobile offline cache for task boards (#2998)
+- checksum: 667656e3e636d83189b7a2338623b97fe397772dea6eb6141dd5c5596cf50a08
