@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29008
-- when: 2025-08-11T16:01:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29009
+- when: 2025-08-11T16:55:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 8a3ae2889afa30460c6d4db101c1b57f6a53529f3682f28469210a483dda82f2
+- message: refactor: Refactor mobile networking interceptors with better error codes
+- checksum: eec23518a1d4b2f9af1b567168a528f9381168c83c6d6d98d7fcd2d979b5cc17
