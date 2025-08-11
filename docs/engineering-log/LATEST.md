@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29006
-- when: 2025-08-11T15:41:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29007
+- when: 2025-08-11T15:54:53Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail behind feature flag
-- checksum: 8d872526ef4891c7f78aa92e648ac9cee783b9fdaa2eb03435fa0fb10cbc1330
+- kind: test
+- message: test: Add Flutter widget tests for login brand behind feature flag
+- checksum: f375945df1572a5604228c255eebd59f7979f1cd41d70f8a364f96f3bc2ee0ca
