@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29035
-- when: 2025-08-12T20:02:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29036
+- when: 2025-08-12T20:10:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release across packages
-- checksum: 3cc710714dde30f9b1280ecc3f6bf3c667b322656b258c78e9c6e370fcfa8edb
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: 6029d747009105de70f0b408ac9424c0e7b6a325956fdbfce38473212602e533
