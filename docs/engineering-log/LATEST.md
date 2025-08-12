@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29025
-- when: 2025-08-12T15:45:32Z
+- commit_index: 29026
+- when: 2025-08-12T15:52:13Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards
-- checksum: b72233dd3c9eeb404f3167b77a111a47d3dad018cfdaedc894df4d1d7cac2ec0
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 059aa24d20511b3dd394f2e8f60646e8beda8c2d59751d683a75cf319addf695

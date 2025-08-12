@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29025 / 37897
+Progress: 29026 / 37897
 
-- `2025-08-10T12:56:13Z` — **Theo Martin**: test: Add e2e smoke for production compose profile in API gateway
 - `2025-08-10T14:59:37Z` — **Ava Chen**: Update changelog for 4.0 mature release
 - `2025-08-10T18:40:20Z` — **Elena Rossi**: Finalize production readiness guide in API gateway
 - `2025-08-10T20:40:08Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants (#2989)
@@ -44,3 +43,4 @@ Progress: 29025 / 37897
 - `2025-08-12T10:52:59Z` — **Kai Nakamura**: Deduplicate shared DTO packages for mobile
 - `2025-08-12T12:11:01Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release in API gateway
 - `2025-08-12T15:45:32Z` — **Priya Nair**: Add mobile offline cache for task boards
+- `2025-08-12T15:52:13Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
