@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29024
-- when: 2025-08-12T12:11:01Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29025
+- when: 2025-08-12T15:45:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release in API gateway
-- checksum: 1cc67bb64153354c3e518fff0dbd5d678dd79e142e6e98fbd0984b9fb1088bf8
+- kind: feat
+- message: Add mobile offline cache for task boards
+- checksum: b72233dd3c9eeb404f3167b77a111a47d3dad018cfdaedc894df4d1d7cac2ec0
