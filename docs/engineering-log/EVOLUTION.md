@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29029 / 37897
+Progress: 29030 / 37897
 
-- `2025-08-11T00:23:44Z` — **Sofia Park**: Add mobile AI assistant chat UI
 - `2025-08-11T03:57:35Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0
 - `2025-08-11T05:23:25Z` — **Grace Osei**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2025-08-11T05:24:17Z` — **Hannah Lind**: perf: Shard audit log partitions by month
@@ -44,3 +43,4 @@ Progress: 29029 / 37897
 - `2025-08-12T16:24:25Z` — **Priya Nair**: Update changelog for 4.0 mature release
 - `2025-08-12T16:36:05Z` — **Priya Nair**: Add advanced rate limit tiers per plan for multi-tenant path
 - `2025-08-12T16:36:19Z` — **Diego Alvarez**: feat: Add multi-region failover documentation with better error codes
+- `2025-08-12T17:15:07Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens (#3030)

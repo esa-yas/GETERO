@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29029
-- when: 2025-08-12T16:36:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29030
+- when: 2025-08-12T17:15:07Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add multi-region failover documentation with better error codes
-- checksum: 572076a76348c124d709e10463cbbce8a9399e653f813fabf017268265199cda
+- message: feat: Add mobile CRM customer list screens (#3030)
+- checksum: 4d238f7c3ebebbe828c263e7875903de19168d1cba20e9e18a2564aeb3eec9a4
