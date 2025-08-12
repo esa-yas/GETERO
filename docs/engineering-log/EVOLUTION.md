@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29034 / 37897
+Progress: 29035 / 37897
 
-- `2025-08-11T07:04:26Z` — **Ava Chen**: Add certificate PDF render pipeline hooks in API gateway
 - `2025-08-11T07:09:37Z` — **Grace Osei**: Fix animation jank on analytics charts
 - `2025-08-11T07:45:10Z` — **Riley Brooks**: Update CODEOWNERS for mobile team across packages
 - `2025-08-11T09:04:42Z` — **Kai Nakamura**: feat: Add mobile offline cache for task boards (#2998)
@@ -44,3 +43,4 @@ Progress: 29034 / 37897
 - `2025-08-12T19:02:13Z` — **Grace Osei**: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-08-12T19:09:56Z` — **Jonah Blake**: Rotate example secrets and document vault usage with better error codes
 - `2025-08-12T19:53:25Z` — **Priya Nair**: feat: Add certificate PDF render pipeline hooks with better error codes
+- `2025-08-12T20:02:28Z` — **Grace Osei**: Update changelog for 4.0 mature release across packages

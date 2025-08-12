@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29034
-- when: 2025-08-12T19:53:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29035
+- when: 2025-08-12T20:02:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks with better error codes
-- checksum: 6ed4697a286ed0b7ab81a51c05c17c567bad98d238f9d4b17b422ef8603e965f
+- kind: docs
+- message: Update changelog for 4.0 mature release across packages
+- checksum: 3cc710714dde30f9b1280ecc3f6bf3c667b322656b258c78e9c6e370fcfa8edb
