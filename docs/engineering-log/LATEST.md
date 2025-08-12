@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29023
-- when: 2025-08-12T10:52:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29024
+- when: 2025-08-12T12:11:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: 683b17489bb70e73d060e240dc355e42fe96167b9e85ed2d83180a9b5f9c4afb
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release in API gateway
+- checksum: 1cc67bb64153354c3e518fff0dbd5d678dd79e142e6e98fbd0984b9fb1088bf8
