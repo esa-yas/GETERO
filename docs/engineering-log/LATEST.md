@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29030
-- when: 2025-08-12T17:15:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29031
+- when: 2025-08-12T17:55:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens (#3030)
-- checksum: 4d238f7c3ebebbe828c263e7875903de19168d1cba20e9e18a2564aeb3eec9a4
+- message: Add Flutter mobile authentication flow
+- checksum: 61bae38dfe02c85a78046a5693f061737ee6e303e854803b399f97265e654b4c
