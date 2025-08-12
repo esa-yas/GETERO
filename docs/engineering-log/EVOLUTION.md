@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29026 / 37897
+Progress: 29027 / 37897
 
-- `2025-08-10T14:59:37Z` — **Ava Chen**: Update changelog for 4.0 mature release
 - `2025-08-10T18:40:20Z` — **Elena Rossi**: Finalize production readiness guide in API gateway
 - `2025-08-10T20:40:08Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants (#2989)
 - `2025-08-11T00:23:44Z` — **Sofia Park**: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 29026 / 37897
 - `2025-08-12T12:11:01Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release in API gateway
 - `2025-08-12T15:45:32Z` — **Priya Nair**: Add mobile offline cache for task boards
 - `2025-08-12T15:52:13Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- `2025-08-12T16:24:25Z` — **Priya Nair**: Update changelog for 4.0 mature release

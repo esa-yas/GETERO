@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29026
-- when: 2025-08-12T15:52:13Z
+- commit_index: 29027
+- when: 2025-08-12T16:24:25Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: 059aa24d20511b3dd394f2e8f60646e8beda8c2d59751d683a75cf319addf695
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 88b4cfa57105e44bfe39df0464c9772c347402000e5a586878ef5c509fedf614
