@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29047
-- when: 2025-08-13T11:30:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29048
+- when: 2025-08-13T11:39:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: e2cb3a2084b5af5e4cdd9aa266c20822effea27df4d2e5fd6b0d5689e6fb7b8c
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: f00965ff2ae4f6fc77daebe8ee318014ae04cee7362c893c757b58374da94936
