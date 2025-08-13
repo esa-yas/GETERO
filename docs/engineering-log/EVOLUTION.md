@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29049 / 37897
+Progress: 29050 / 37897
 
-- `2025-08-11T17:00:09Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2025-08-11T17:54:35Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks across packages
 - `2025-08-11T19:24:39Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets
 - `2025-08-11T19:46:04Z` — **Priya Nair**: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 29049 / 37897
 - `2025-08-13T11:30:44Z` — **Diego Alvarez**: Add chaos suite for redis failover path
 - `2025-08-13T11:39:17Z` — **Leo Petrov**: Add certificate PDF render pipeline hooks
 - `2025-08-13T11:46:45Z` — **Leo Petrov**: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- `2025-08-13T12:59:30Z` — **Elena Rossi**: security: Patch dependency CVE in auth crypto stack behind feature flag
