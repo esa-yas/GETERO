@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29043
-- when: 2025-08-13T09:38:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29044
+- when: 2025-08-13T10:26:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: 7c25134b892d7dda44874188831ea845f211c509cf8a9324b5e9c61c9bb5017e
+- kind: security
+- message: Strengthen tenant isolation integration tests with better error codes
+- checksum: 96611046a61d5f502ccd9c99cf17f12d388a61379ee9f376865b83b4e1002e3c
