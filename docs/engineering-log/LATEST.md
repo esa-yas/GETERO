@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29050
-- when: 2025-08-13T12:59:30Z
+- commit_index: 29051
+- when: 2025-08-13T14:00:05Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack behind feature flag
-- checksum: 01778c10c7398556d4dcd8271b19465b2884e07714cc696192fdbb9e3871baec
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team after incident review
+- checksum: 5b3835814d74298a51a92bf95dd17ff84730d12b310a4d75d8018aa682781db7
