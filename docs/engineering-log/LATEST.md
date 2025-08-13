@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29045
-- when: 2025-08-13T10:49:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29046
+- when: 2025-08-13T10:58:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage for multi-tenant path
-- checksum: f7230d01c594d3ba606ebbf7a0a7beb6acc085645715bb3bb5334690bb68aa70
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: a3a2cff2da2791bef99bda1c3a6bc6a793c35c5ed4886cb77edc68d42ff209f1
