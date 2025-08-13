@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29042
-- when: 2025-08-13T08:10:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29043
+- when: 2025-08-13T09:38:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules with better error codes
-- checksum: aceba2084c1333ad2ead3484b981495cac7c6ef16723f940bbbb1ed03ed7d05b
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 7c25134b892d7dda44874188831ea845f211c509cf8a9324b5e9c61c9bb5017e
