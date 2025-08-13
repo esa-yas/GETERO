@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29041
-- when: 2025-08-13T07:41:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29042
+- when: 2025-08-13T08:10:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 4b349c2ed29c9b96f2a4378436c1c0116bc951554230e612eb0ee57e138a556d
+- message: Consolidate entitlement checks across modules with better error codes
+- checksum: aceba2084c1333ad2ead3484b981495cac7c6ef16723f940bbbb1ed03ed7d05b
