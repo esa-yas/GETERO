@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29055
-- when: 2025-08-13T16:18:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29056
+- when: 2025-08-13T17:33:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail after incident review
-- checksum: 242ce27f984512fb77562150a87520493c0e0cd91649bec0e83585e7149a2e6a
+- kind: docs
+- message: docs: Improve operator runbooks for incident response (#3056)
+- checksum: 86b82b78cb453400021ba21fb11ce8bb818a4d41cc92cfca94f17396a181d9a9
