@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29054
-- when: 2025-08-13T15:27:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29055
+- when: 2025-08-13T16:18:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints (#3054)
-- checksum: 49fac9b718cb644b6f523add9a4a145898be3f220926756c24853c07e23eefc4
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail after incident review
+- checksum: 242ce27f984512fb77562150a87520493c0e0cd91649bec0e83585e7149a2e6a

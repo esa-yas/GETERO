@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29054 / 37897
+Progress: 29055 / 37897
 
-- `2025-08-11T22:37:17Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect (#3015)
 - `2025-08-11T22:42:08Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants
 - `2025-08-11T23:03:21Z` — **Theo Martin**: test: Add Flutter widget tests for login brand
 - `2025-08-12T00:46:57Z` — **Marcus Webb**: Add enterprise SCIM user provisioning stub with better error codes
@@ -44,3 +43,4 @@ Progress: 29054 / 37897
 - `2025-08-13T14:07:59Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan (#3052)
 - `2025-08-13T14:20:57Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-13T15:27:59Z` — **Elena Rossi**: test: Add contract tests for SCIM endpoints (#3054)
+- `2025-08-13T16:18:41Z` — **Riley Brooks**: feat: Add bulk data export jobs with audit trail after incident review
