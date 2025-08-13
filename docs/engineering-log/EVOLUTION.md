@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29057 / 37897
+Progress: 29058 / 37897
 
-- `2025-08-12T00:46:57Z` — **Marcus Webb**: Add enterprise SCIM user provisioning stub with better error codes
 - `2025-08-12T02:48:31Z` — **Kai Nakamura**: perf: Improve CDN cache headers for web assets
 - `2025-08-12T05:02:35Z` — **Priya Nair**: security: Patch dependency CVE in auth crypto stack
 - `2025-08-12T07:34:50Z` — **Leo Petrov**: feat: Add multi-region failover documentation across packages
@@ -44,3 +43,4 @@ Progress: 29057 / 37897
 - `2025-08-13T16:18:41Z` — **Riley Brooks**: feat: Add bulk data export jobs with audit trail after incident review
 - `2025-08-13T17:33:37Z` — **Diego Alvarez**: docs: Improve operator runbooks for incident response (#3056)
 - `2025-08-13T17:37:12Z` — **Diego Alvarez**: Add mobile CRM customer list screens behind feature flag
+- `2025-08-13T18:46:35Z` — **Diego Alvarez**: Fix duplicate push notification delivery in API gateway
