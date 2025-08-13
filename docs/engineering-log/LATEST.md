@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29036
-- when: 2025-08-12T20:10:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29037
+- when: 2025-08-13T01:49:14Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 6029d747009105de70f0b408ac9424c0e7b6a325956fdbfce38473212602e533
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks (#3037)
+- checksum: b29dd0e11a9614eae983224856033bdb0cdefa226e55d44e6cf590d5b40a61bd
