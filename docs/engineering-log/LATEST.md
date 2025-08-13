@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29037
-- when: 2025-08-13T01:49:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29038
+- when: 2025-08-13T02:12:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks (#3037)
-- checksum: b29dd0e11a9614eae983224856033bdb0cdefa226e55d44e6cf590d5b40a61bd
+- message: Add multi-region failover documentation behind feature flag
+- checksum: 96db54aa25b8eb06ac976413eb2112ce29599e27089877c000a5b4e21736f571
