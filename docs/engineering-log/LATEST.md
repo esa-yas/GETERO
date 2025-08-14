@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29087
-- when: 2025-08-14T20:04:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29088
+- when: 2025-08-14T20:29:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts behind feature flag
-- checksum: 68094c23ccbeb870954a801a539ea51d3cc5cd662070c7e063bfca3633ebe684
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 7b364db104296ab59fcff404f50748b3b132fe4bdd79348882954656efbb509a
