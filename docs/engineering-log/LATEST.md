@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29079
-- when: 2025-08-14T16:43:35Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29080
+- when: 2025-08-14T17:03:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 2189d6119f96d2dc893cd4f86c2d9e2bfefa05a43e08cb394691a0013e1e4586
+- kind: perf
+- message: Tune connection pools under peak load with better error codes
+- checksum: c8c7dcde22eda3ca43406fe79274e1974ce68e2a52c448dbbc7c9946bf613f8d
