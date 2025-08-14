@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29081
-- when: 2025-08-14T17:21:41Z
+- commit_index: 29082
+- when: 2025-08-14T17:54:01Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 3aa0e5fe9e09fde75ee8b2d825b813bdb31aa0b999556e7ef3f993bb48e67271
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: d8d7582d75f511f595fdbb746b4e12d7edec39e8200ad6a6392e146f83912f18
