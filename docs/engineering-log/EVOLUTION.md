@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29078 / 37897
+Progress: 29079 / 37897
 
-- `2025-08-13T04:49:57Z` — **Diego Alvarez**: test: Add contract tests for SCIM endpoints
 - `2025-08-13T07:37:28Z` — **Elena Rossi**: Add Flutter widget tests for login brand after incident review
 - `2025-08-13T07:41:53Z` — **Theo Martin**: refactor: Consolidate entitlement checks across modules
 - `2025-08-13T08:10:00Z` — **Elena Rossi**: Consolidate entitlement checks across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 29078 / 37897
 - `2025-08-14T14:31:05Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect after incident review
 - `2025-08-14T14:35:21Z` — **Jonah Blake**: Enforce step-up auth for role elevation
 - `2025-08-14T16:25:41Z` — **Diego Alvarez**: Simplify release train documentation structure
+- `2025-08-14T16:43:35Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes

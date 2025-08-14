@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29078
-- when: 2025-08-14T16:25:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29079
+- when: 2025-08-14T16:43:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: cff9466ef5e8d9e0810c86efb45a9c283aa72528086a31c3c3eebd62cef739f8
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 2189d6119f96d2dc893cd4f86c2d9e2bfefa05a43e08cb394691a0013e1e4586
