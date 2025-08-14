@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29083 / 37897
+Progress: 29084 / 37897
 
-- `2025-08-13T10:26:09Z` — **Jonah Blake**: Strengthen tenant isolation integration tests with better error codes
 - `2025-08-13T10:49:41Z` — **Grace Osei**: Rotate example secrets and document vault usage for multi-tenant path
 - `2025-08-13T10:58:39Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants
 - `2025-08-13T11:30:44Z` — **Diego Alvarez**: Add chaos suite for redis failover path
@@ -44,3 +43,4 @@ Progress: 29083 / 37897
 - `2025-08-14T17:21:41Z` — **Kai Nakamura**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-14T17:54:01Z` — **Kai Nakamura**: feat: Add advanced rate limit tiers per plan
 - `2025-08-14T18:04:43Z` — **Hannah Lind**: Document mobile release signing process with better error codes
+- `2025-08-14T18:08:03Z` — **Leo Petrov**: feat: Add certificate PDF render pipeline hooks (#3084)
