@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29075
-- when: 2025-08-14T14:28:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29076
+- when: 2025-08-14T14:31:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow for multi-tenant path
-- checksum: 53002df6ce86c7f22c29716b6fe0b021b78c5b1c783962d910dccf964357a5c7
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect after incident review
+- checksum: 47ec9c23b01b59dd6872b6ec24ee7c69ed8180468dc22a488959204a45f86b47
