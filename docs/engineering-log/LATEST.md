@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29070
-- when: 2025-08-14T12:11:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29071
+- when: 2025-08-14T12:59:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts across packages
-- checksum: 3df07450984b1457506467529396e50c00e92308aed18adbc194fd77a51fe7a1
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail for multi-tenant path
+- checksum: f9534f8387fd1bd8e86b9ded3c949bed2ea5bc7315274dce632292089bf22767

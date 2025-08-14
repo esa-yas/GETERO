@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29070 / 37897
+Progress: 29071 / 37897
 
-- `2025-08-12T17:55:43Z` — **Noah Okonkwo**: Add Flutter mobile authentication flow
 - `2025-08-12T19:02:13Z` — **Grace Osei**: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-08-12T19:09:56Z` — **Jonah Blake**: Rotate example secrets and document vault usage with better error codes
 - `2025-08-12T19:53:25Z` — **Priya Nair**: feat: Add certificate PDF render pipeline hooks with better error codes
@@ -44,3 +43,4 @@ Progress: 29070 / 37897
 - `2025-08-14T10:20:47Z` — **Amira Hassan**: test: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-08-14T12:05:07Z` — **Leo Petrov**: test: Add contract tests for SCIM endpoints
 - `2025-08-14T12:11:48Z` — **Leo Petrov**: Fix animation jank on analytics charts across packages
+- `2025-08-14T12:59:25Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail for multi-tenant path
