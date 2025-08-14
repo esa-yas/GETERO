@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29089 / 37897
+Progress: 29090 / 37897
 
-- `2025-08-13T12:59:30Z` — **Elena Rossi**: security: Patch dependency CVE in auth crypto stack behind feature flag
 - `2025-08-13T14:00:05Z` — **Elena Rossi**: chore: Update CODEOWNERS for mobile team after incident review
 - `2025-08-13T14:07:59Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan (#3052)
 - `2025-08-13T14:20:57Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 29089 / 37897
 - `2025-08-14T20:04:46Z` — **Hannah Lind**: Fix animation jank on analytics charts behind feature flag
 - `2025-08-14T20:29:10Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile after incident review
 - `2025-08-14T20:40:18Z` — **Marcus Webb**: feat: Add mobile AI assistant chat UI with better error codes
+- `2025-08-14T23:36:57Z` — **Priya Nair**: docs: Clarify simulated timeline educational notice

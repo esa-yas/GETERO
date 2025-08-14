@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29089
-- when: 2025-08-14T20:40:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29090
+- when: 2025-08-14T23:36:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI with better error codes
-- checksum: dd06e7fc9cec8fdd12878cb626f2dbbe084034d773e7e2c1af69d48fc1d1fb41
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 7cbccd83e9a5b24e8b0fac9ca95c4fa153f89dcd0623c9dfcbdf74666da5c297
