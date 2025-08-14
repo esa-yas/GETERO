@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29080
-- when: 2025-08-14T17:03:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29081
+- when: 2025-08-14T17:21:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load with better error codes
-- checksum: c8c7dcde22eda3ca43406fe79274e1974ce68e2a52c448dbbc7c9946bf613f8d
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 3aa0e5fe9e09fde75ee8b2d825b813bdb31aa0b999556e7ef3f993bb48e67271
