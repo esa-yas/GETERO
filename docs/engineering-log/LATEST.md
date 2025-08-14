@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29073
-- when: 2025-08-14T13:56:20Z
+- commit_index: 29074
+- when: 2025-08-14T14:03:02Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: test
-- message: Add contract tests for SCIM endpoints with better error codes
-- checksum: 109cf867e0ef042e3c97fb97e0e53c9bdc308685ca0ae814362dd812c2a4aeef
+- message: Add contract tests for SCIM endpoints (#3074)
+- checksum: 97c290cd2cd6038780653e1aae0f6f1bf03d33d37e28d4d384cef670becec2c4
