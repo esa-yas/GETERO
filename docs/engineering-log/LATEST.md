@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29086
-- when: 2025-08-14T19:31:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29087
+- when: 2025-08-14T20:04:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow after incident review
-- checksum: 61c0ca1114d2d3ec8c1c1704c517b3a277eade101e3889289482e4e10d2a09f1
+- kind: fix
+- message: Fix animation jank on analytics charts behind feature flag
+- checksum: 68094c23ccbeb870954a801a539ea51d3cc5cd662070c7e063bfca3633ebe684
