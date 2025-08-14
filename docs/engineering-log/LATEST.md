@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29066
-- when: 2025-08-14T09:43:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29067
+- when: 2025-08-14T09:52:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: 9e6e2d09268db3d017208dcc59eb1c8bd33152c6119c5b6389a0201884c6278c
+- kind: test
+- message: Add chaos suite for redis failover path behind feature flag
+- checksum: ec4a3257b2b5e62e0155d38b1c220e4c5a0494f1f930c84752638e13beb65989

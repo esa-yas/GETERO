@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29066 / 37897
+Progress: 29067 / 37897
 
-- `2025-08-12T16:24:25Z` — **Priya Nair**: Update changelog for 4.0 mature release
 - `2025-08-12T16:36:05Z` — **Priya Nair**: Add advanced rate limit tiers per plan for multi-tenant path
 - `2025-08-12T16:36:19Z` — **Diego Alvarez**: feat: Add multi-region failover documentation with better error codes
 - `2025-08-12T17:15:07Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens (#3030)
@@ -44,3 +43,4 @@ Progress: 29066 / 37897
 - `2025-08-14T07:25:21Z` — **Jonah Blake**: chore: Upgrade Flutter SDK constraints with better error codes
 - `2025-08-14T08:58:28Z` — **Jonah Blake**: Enforce step-up auth for role elevation for multi-tenant path
 - `2025-08-14T09:43:43Z` — **Grace Osei**: Improve CDN cache headers for web assets for multi-tenant path
+- `2025-08-14T09:52:10Z` — **Amira Hassan**: Add chaos suite for redis failover path behind feature flag
