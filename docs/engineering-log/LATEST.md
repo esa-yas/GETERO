@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29077
-- when: 2025-08-14T14:35:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29078
+- when: 2025-08-14T16:25:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 79839154476458d500060e95b80c02985e03879082bc987e0996a7402446be1e
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: cff9466ef5e8d9e0810c86efb45a9c283aa72528086a31c3c3eebd62cef739f8
