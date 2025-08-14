@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29076
-- when: 2025-08-14T14:31:05Z
+- commit_index: 29077
+- when: 2025-08-14T14:35:21Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: 47ec9c23b01b59dd6872b6ec24ee7c69ed8180468dc22a488959204a45f86b47
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: 79839154476458d500060e95b80c02985e03879082bc987e0996a7402446be1e
