@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29110
-- when: 2025-08-15T16:02:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29111
+- when: 2025-08-15T16:16:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores
-- checksum: 0a28a96b66a2d0c87688c2acffeb4f3048ec8888a51c3030889f20e163ba1758
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 308366093e787c21cd2be6d8af3f9a0d89561b964ef7c8b7d090f28e0647b8bd
