@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29090
-- when: 2025-08-14T23:36:57Z
+- commit_index: 29091
+- when: 2025-08-15T02:08:28Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 7cbccd83e9a5b24e8b0fac9ca95c4fa153f89dcd0623c9dfcbdf74666da5c297
+- kind: security
+- message: Enforce step-up auth for role elevation after incident review
+- checksum: 51abb26d508427881a4dd260f93acde48114a341143fdb7c2866c91323f4303e
