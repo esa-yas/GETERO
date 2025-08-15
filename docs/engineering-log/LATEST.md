@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29120
-- when: 2025-08-15T19:21:38Z
+- commit_index: 29121
+- when: 2025-08-15T19:37:07Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release across packages
-- checksum: 81592d3618201cf1869ae4d3f1e0427dd93c97524c45a4bcbf0ca2af58962423
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: a9b32fb5e3182be0a20e79673e348a3c6f1bd1562b0aff8397b7c30b98af27bb

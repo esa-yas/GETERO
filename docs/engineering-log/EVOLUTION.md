@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29120 / 37897
+Progress: 29121 / 37897
 
-- `2025-08-14T17:21:41Z` — **Kai Nakamura**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-14T17:54:01Z` — **Kai Nakamura**: feat: Add advanced rate limit tiers per plan
 - `2025-08-14T18:04:43Z` — **Hannah Lind**: Document mobile release signing process with better error codes
 - `2025-08-14T18:08:03Z` — **Leo Petrov**: feat: Add certificate PDF render pipeline hooks (#3084)
@@ -44,3 +43,4 @@ Progress: 29120 / 37897
 - `2025-08-15T18:50:09Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team after incident review
 - `2025-08-15T18:59:54Z` — **Priya Nair**: fix: Fix duplicate push notification delivery
 - `2025-08-15T19:21:38Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
+- `2025-08-15T19:37:07Z` — **Leo Petrov**: test: Add e2e smoke for production compose profile
