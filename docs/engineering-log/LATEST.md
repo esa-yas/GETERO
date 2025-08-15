@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29113
-- when: 2025-08-15T17:17:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29114
+- when: 2025-08-15T17:19:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 5ea39d02ca2736a2a40d55e9adfa028d39182a0ebc76b4d005bd88e67d7ff6b8
+- kind: perf
+- message: perf: Tune connection pools under peak load for multi-tenant path
+- checksum: 419ad590bd4ded7f2413aee2d50f5153391e788eb75c3cd8c1ca7d80bcc2db79
