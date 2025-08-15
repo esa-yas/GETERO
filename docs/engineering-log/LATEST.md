@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29111
-- when: 2025-08-15T16:16:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29112
+- when: 2025-08-15T16:45:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout after incident review
-- checksum: 308366093e787c21cd2be6d8af3f9a0d89561b964ef7c8b7d090f28e0647b8bd
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: f0b24e3bd17020c177caf1ce140a5dbf154eb3ee299d950695773cbe107b6663
