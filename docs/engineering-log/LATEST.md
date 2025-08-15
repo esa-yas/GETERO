@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29122
-- when: 2025-08-15T19:44:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29123
+- when: 2025-08-15T19:45:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints after incident review
-- checksum: 8ede443fd82681781855672064579e068c7513895759ff70acbe22e9bd2295ee
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 66dba8881ee551c1e7fcfcb2d9f49d46bdb68a2fd779d5d00e01dfda5832f8f9
