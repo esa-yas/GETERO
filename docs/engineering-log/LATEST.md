@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29112
-- when: 2025-08-15T16:45:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29113
+- when: 2025-08-15T17:17:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: f0b24e3bd17020c177caf1ce140a5dbf154eb3ee299d950695773cbe107b6663
+- kind: feat
+- message: Add mobile CRM customer list screens
+- checksum: 5ea39d02ca2736a2a40d55e9adfa028d39182a0ebc76b4d005bd88e67d7ff6b8
