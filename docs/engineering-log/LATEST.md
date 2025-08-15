@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29123
-- when: 2025-08-15T19:45:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29124
+- when: 2025-08-15T19:59:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: 66dba8881ee551c1e7fcfcb2d9f49d46bdb68a2fd779d5d00e01dfda5832f8f9
+- message: Add bulk data export jobs with audit trail for multi-tenant path
+- checksum: 56f46c0ac4436c38c514ef3c262477a25879d424c1f5522b4529cb7d1aa9edc3

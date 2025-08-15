@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29123 / 37897
+Progress: 29124 / 37897
 
-- `2025-08-14T18:08:03Z` — **Leo Petrov**: feat: Add certificate PDF render pipeline hooks (#3084)
 - `2025-08-14T18:19:43Z` — **Grace Osei**: Patch dependency CVE in auth crypto stack after incident review
 - `2025-08-14T19:31:14Z` — **Priya Nair**: feat: Add Flutter mobile authentication flow after incident review
 - `2025-08-14T20:04:46Z` — **Hannah Lind**: Fix animation jank on analytics charts behind feature flag
@@ -44,3 +43,4 @@ Progress: 29123 / 37897
 - `2025-08-15T19:37:07Z` — **Leo Petrov**: test: Add e2e smoke for production compose profile
 - `2025-08-15T19:44:31Z` — **Kai Nakamura**: chore: Upgrade Flutter SDK constraints after incident review
 - `2025-08-15T19:45:49Z` — **Hannah Lind**: feat: Add certificate PDF render pipeline hooks
+- `2025-08-15T19:59:39Z` — **Kai Nakamura**: Add bulk data export jobs with audit trail for multi-tenant path
