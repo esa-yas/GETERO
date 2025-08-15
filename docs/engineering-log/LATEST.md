@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29118
-- when: 2025-08-15T18:50:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29119
+- when: 2025-08-15T18:59:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team after incident review
-- checksum: ed331024669b14affc34e4251002a78d7f5e78622c2ee349311d5e5f5e4349ce
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 1e53fa336e78078be77949f1358edcca68d44ba8e83e8f9715574f16b916cb30
