@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29102
-- when: 2025-08-15T11:11:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29103
+- when: 2025-08-15T12:31:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path in API gateway
-- checksum: ec00450ba0444b8ae6a99d7f6394363ac38217d5efc01e02fb302909b78ebd84
+- kind: perf
+- message: perf: Tune connection pools under peak load behind feature flag
+- checksum: d1da8b0cdce8b6420d0a46c081a4b07b360cdb8ec8ff90c6529194817a0d27f9
