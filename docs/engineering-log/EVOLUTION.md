@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29117 / 37897
+Progress: 29118 / 37897
 
-- `2025-08-14T16:25:41Z` — **Diego Alvarez**: Simplify release train documentation structure
 - `2025-08-14T16:43:35Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes
 - `2025-08-14T17:03:37Z` — **Amira Hassan**: Tune connection pools under peak load with better error codes
 - `2025-08-14T17:21:41Z` — **Kai Nakamura**: feat: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 29117 / 37897
 - `2025-08-15T17:42:16Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2025-08-15T17:54:32Z` — **Jonah Blake**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-08-15T18:15:07Z` — **Jonah Blake**: feat: Add enterprise SCIM user provisioning stub with better error codes
+- `2025-08-15T18:50:09Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team after incident review

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29117
-- when: 2025-08-15T18:15:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29118
+- when: 2025-08-15T18:50:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub with better error codes
-- checksum: 9f692c5581c6adf83caa2822fe1d7049d28ccecf64b7e6e9e994300c45ade153
+- kind: chore
+- message: Update CODEOWNERS for mobile team after incident review
+- checksum: ed331024669b14affc34e4251002a78d7f5e78622c2ee349311d5e5f5e4349ce
