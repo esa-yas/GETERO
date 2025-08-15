@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29092
-- when: 2025-08-15T04:48:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29093
+- when: 2025-08-15T05:26:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand in API gateway
-- checksum: afd7ffe037a2231d0c94145054a34362b40b074e046532aff965944c9cc377e5
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: 64584ad1e9b47df7bedf45b7e632ca6bb50c462aaf74f10356dfbda2fd2183a2
