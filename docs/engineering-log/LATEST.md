@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29128
-- when: 2025-08-16T08:20:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29129
+- when: 2025-08-16T09:35:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests after incident review
-- checksum: 76c448336be8422fbe848ef5a234e4eec077b591981ed6c7392b392eed4ae974
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 1d5c2afa56a87bbec8cbe6c864030766881af55a7f88644fd2e6806f20cfb58c
