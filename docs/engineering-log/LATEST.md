@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29133
-- when: 2025-08-16T15:53:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29134
+- when: 2025-08-16T16:39:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints after incident review
-- checksum: f64a031e6d6166d613792c791b15fb3937bdf2fd112141f796cfd05bc6bbe173
+- kind: fix
+- message: Fix export job memory spike on large tenants (#3134)
+- checksum: 0d0ee444d988c8cb15e455b276703746fd3b39b307aaf3f9563f4587bf393a2d

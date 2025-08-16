@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29133 / 37897
+Progress: 29134 / 37897
 
-- `2025-08-15T06:12:05Z` — **Sofia Park**: Enforce step-up auth for role elevation
 - `2025-08-15T07:45:46Z` — **Priya Nair**: perf: Optimize large-tenant CRM export streaming with better error codes
 - `2025-08-15T08:06:33Z` — **Elena Rossi**: test: Expand security regression pack for RBAC behind feature flag
 - `2025-08-15T08:43:10Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 29133 / 37897
 - `2025-08-16T12:41:17Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
 - `2025-08-16T15:33:40Z` — **Noah Okonkwo**: Tune connection pools under peak load
 - `2025-08-16T15:53:41Z` — **Noah Okonkwo**: Upgrade Flutter SDK constraints after incident review
+- `2025-08-16T16:39:57Z` — **Priya Nair**: Fix export job memory spike on large tenants (#3134)
