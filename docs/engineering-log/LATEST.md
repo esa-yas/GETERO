@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29135
-- when: 2025-08-16T17:54:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29136
+- when: 2025-08-16T19:56:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice after incident review
-- checksum: 62f8d87a46f979c5f4126888fdeff6dff46758facd6460ce74125766a9e12e7e
+- kind: security
+- message: Patch dependency CVE in auth crypto stack in API gateway
+- checksum: 0516055f5f80b6cdddad47485e3efd73429094e27e15af13d582776ed70df151
