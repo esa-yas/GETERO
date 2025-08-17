@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29142
-- when: 2025-08-17T14:41:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29143
+- when: 2025-08-17T17:17:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: Add AI automation agent orchestration (#3142)
-- checksum: f113762e481ba454e092abe21ba945ee584ef3abdda743ebbb6983596178e1b5
+- message: Add certificate PDF render pipeline hooks after incident review
+- checksum: 8b6d45cdbe588edb28fa33aa9adca2238f4e083d40d285fced9515f74abf78a1
