@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29144
-- when: 2025-08-17T20:01:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29145
+- when: 2025-08-17T20:57:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 184497e999ce137253a629c991d809af1919fc0a55a0d0677fe0cf2848d7fb7e
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: 1e936a549b4d1de0d351f62ced9df9b59f8e996806690c81fb08d9fffc129a40
