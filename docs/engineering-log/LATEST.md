@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29138
-- when: 2025-08-17T06:02:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29139
+- when: 2025-08-17T07:36:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: 632bb25e6bcb08e869ad4dbdab8ddb9ddf0f33f5277d3ef3f9ace00ce8613844
+- kind: fix
+- message: Fix animation jank on analytics charts across packages
+- checksum: 4197c3aad989117045f08504aa6e7797f7af868f6150f133d0eba1f23616c999
