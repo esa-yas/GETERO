@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29137
-- when: 2025-08-16T20:35:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29138
+- when: 2025-08-17T06:02:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: 10944f67453f2a98a3b664bd6f2ca2b3b82eea685e2653650eca2e6d69cd535f
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: 632bb25e6bcb08e869ad4dbdab8ddb9ddf0f33f5277d3ef3f9ace00ce8613844
