@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29149
-- when: 2025-08-18T03:43:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29150
+- when: 2025-08-18T04:11:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: dc1e3bb20bab6122e1c34ccc6bda6fe2551c3f72e09b1b33b15e7a3f2a959cc3
+- kind: chore
+- message: Align semantic version to 4.0.0 (#3150)
+- checksum: 4e3f27a2525ccbcdac261c74fc5040814d24b63b7d6a5572a50137f7c5dcb279
