@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29155
-- when: 2025-08-18T08:21:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29156
+- when: 2025-08-18T08:31:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: dfb82f749c3e73277d0cd25abf09f35f79355dcef967d6a070823b6ee4cddacd
+- kind: test
+- message: test: Expand security regression pack for RBAC with better error codes
+- checksum: f7841851b8eea395295e37b03474bff49610297832174a422a12f13196a9c961
