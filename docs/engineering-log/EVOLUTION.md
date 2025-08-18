@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29159 / 37897
+Progress: 29160 / 37897
 
-- `2025-08-15T19:21:38Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
 - `2025-08-15T19:37:07Z` — **Leo Petrov**: test: Add e2e smoke for production compose profile
 - `2025-08-15T19:44:31Z` — **Kai Nakamura**: chore: Upgrade Flutter SDK constraints after incident review
 - `2025-08-15T19:45:49Z` — **Hannah Lind**: feat: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 29159 / 37897
 - `2025-08-18T12:27:15Z` — **Diego Alvarez**: docs: Clarify simulated timeline educational notice across packages
 - `2025-08-18T12:44:41Z` — **Diego Alvarez**: feat: Add mobile CRM customer list screens
 - `2025-08-18T15:24:23Z` — **Grace Osei**: Add virus-scan hook interface for uploads
+- `2025-08-18T16:16:18Z` — **Amira Hassan**: Update CODEOWNERS for mobile team
