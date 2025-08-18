@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29145 / 37897
+Progress: 29146 / 37897
 
-- `2025-08-15T14:09:10Z` — **Priya Nair**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2025-08-15T14:58:51Z` — **Elena Rossi**: Fix export job memory spike on large tenants
 - `2025-08-15T15:01:17Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout after incident review
 - `2025-08-15T15:50:51Z` — **Hannah Lind**: feat: Add production readiness checklist automation across packages
@@ -44,3 +43,4 @@ Progress: 29145 / 37897
 - `2025-08-17T17:17:04Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks after incident review
 - `2025-08-17T20:01:33Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout
 - `2025-08-17T20:57:43Z` — **Priya Nair**: test: Add e2e smoke for production compose profile
+- `2025-08-18T01:24:43Z` — **Priya Nair**: Strengthen tenant isolation integration tests

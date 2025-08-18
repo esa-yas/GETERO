@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29145
-- when: 2025-08-17T20:57:43Z
+- commit_index: 29146
+- when: 2025-08-18T01:24:43Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 1e936a549b4d1de0d351f62ced9df9b59f8e996806690c81fb08d9fffc129a40
+- kind: security
+- message: Strengthen tenant isolation integration tests
+- checksum: 7d080361550753e85b71458ab7eb7bbcb4ef742924d35d1304c42aa3ef3eeb71
