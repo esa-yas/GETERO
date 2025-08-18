@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29154 / 37897
+Progress: 29155 / 37897
 
-- `2025-08-15T17:42:16Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2025-08-15T17:54:32Z` — **Jonah Blake**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-08-15T18:15:07Z` — **Jonah Blake**: feat: Add enterprise SCIM user provisioning stub with better error codes
 - `2025-08-15T18:50:09Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team after incident review
@@ -44,3 +43,4 @@ Progress: 29154 / 37897
 - `2025-08-18T07:16:26Z` — **Theo Martin**: Align semantic version to 4.0.0 in API gateway
 - `2025-08-18T07:18:31Z` — **Elena Rossi**: Update changelog for 4.0 mature release
 - `2025-08-18T08:08:45Z` — **Priya Nair**: docs: Document mobile release signing process across packages
+- `2025-08-18T08:21:00Z` — **Theo Martin**: Fix export job memory spike on large tenants
