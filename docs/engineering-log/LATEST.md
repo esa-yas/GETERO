@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29152
-- when: 2025-08-18T07:16:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29153
+- when: 2025-08-18T07:18:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 in API gateway
-- checksum: 25eae9c19f96843eb5a74a948b4e6abb4eb33f0c65b066d81a18d575f330bdc4
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: a1ed335b020488dc4b2a29a16fa5bdc3ced0e842ef13dfe0dd9c6d516a55968d

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29152 / 37897
+Progress: 29153 / 37897
 
-- `2025-08-15T17:17:46Z` — **Sofia Park**: Add mobile CRM customer list screens
 - `2025-08-15T17:19:01Z` — **Noah Okonkwo**: perf: Tune connection pools under peak load for multi-tenant path
 - `2025-08-15T17:42:16Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2025-08-15T17:54:32Z` — **Jonah Blake**: Expand security regression pack for RBAC for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 29152 / 37897
 - `2025-08-18T04:11:49Z` — **Marcus Webb**: Align semantic version to 4.0.0 (#3150)
 - `2025-08-18T07:10:24Z` — **Noah Okonkwo**: Align semantic version to 4.0.0 across packages
 - `2025-08-18T07:16:26Z` — **Theo Martin**: Align semantic version to 4.0.0 in API gateway
+- `2025-08-18T07:18:31Z` — **Elena Rossi**: Update changelog for 4.0 mature release
