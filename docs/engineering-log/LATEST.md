@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29162
-- when: 2025-08-18T17:41:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29163
+- when: 2025-08-18T18:00:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan across packages
-- checksum: 834deeb65af4a04556f1e7cd75cc517b69f43eca794ef897ef9d2c55da4d300a
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 72550f2ea8818a154594fb474e4b9e4acd78a3563a5cc1401077b69376d6d444
