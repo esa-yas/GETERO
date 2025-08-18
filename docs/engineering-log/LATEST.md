@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29167
-- when: 2025-08-18T21:20:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29168
+- when: 2025-08-18T22:45:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 0a397ad8944c7b2100c0feea838f2ee12a879e7aa103e01724b573dec44ea465
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: a60738facbb3faae2775aab64f0090f22d60589ec1a5765d5a37083e48bb2eb5

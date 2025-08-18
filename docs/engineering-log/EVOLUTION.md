@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29167 / 37897
+Progress: 29168 / 37897
 
-- `2025-08-16T08:20:09Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests after incident review
 - `2025-08-16T09:35:06Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice
 - `2025-08-16T10:31:19Z` — **Leo Petrov**: test: Add contract tests for SCIM endpoints
 - `2025-08-16T12:41:17Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 29167 / 37897
 - `2025-08-18T19:30:29Z` — **Amira Hassan**: Fix SCIM patch merge for nested attributes
 - `2025-08-18T19:39:55Z` — **Grace Osei**: Add chaos suite for redis failover path in API gateway
 - `2025-08-18T21:20:07Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
+- `2025-08-18T22:45:58Z` — **Hannah Lind**: docs: Update changelog for 4.0 mature release
