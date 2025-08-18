@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29156 / 37897
+Progress: 29157 / 37897
 
-- `2025-08-15T18:15:07Z` — **Jonah Blake**: feat: Add enterprise SCIM user provisioning stub with better error codes
 - `2025-08-15T18:50:09Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team after incident review
 - `2025-08-15T18:59:54Z` — **Priya Nair**: fix: Fix duplicate push notification delivery
 - `2025-08-15T19:21:38Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
@@ -44,3 +43,4 @@ Progress: 29156 / 37897
 - `2025-08-18T08:08:45Z` — **Priya Nair**: docs: Document mobile release signing process across packages
 - `2025-08-18T08:21:00Z` — **Theo Martin**: Fix export job memory spike on large tenants
 - `2025-08-18T08:31:18Z` — **Priya Nair**: test: Expand security regression pack for RBAC with better error codes
+- `2025-08-18T12:27:15Z` — **Diego Alvarez**: docs: Clarify simulated timeline educational notice across packages
