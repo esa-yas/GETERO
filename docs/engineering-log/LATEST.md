@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29161
-- when: 2025-08-18T16:29:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29162
+- when: 2025-08-18T17:41:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path (#3161)
-- checksum: 030830bedb212686b3cc5946af102f74e29c39a25037564b05e32a0ed7d88d97
+- kind: feat
+- message: Add advanced rate limit tiers per plan across packages
+- checksum: 834deeb65af4a04556f1e7cd75cc517b69f43eca794ef897ef9d2c55da4d300a
