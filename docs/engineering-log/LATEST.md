@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29168
-- when: 2025-08-18T22:45:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29169
+- when: 2025-08-19T00:29:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: a60738facbb3faae2775aab64f0090f22d60589ec1a5765d5a37083e48bb2eb5
+- kind: fix
+- message: Fix animation jank on analytics charts with better error codes
+- checksum: ae10dc3e1f310a72842f5e73900a589a3da15ceef322fdbbc5e3b83942e72028
