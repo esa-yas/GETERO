@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29179
-- when: 2025-08-19T09:00:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29180
+- when: 2025-08-19T09:12:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path after incident review
-- checksum: 912427b3a234c6442b59ae2f5aeb0bbed33ec92a32209b4aacd07d61bbb556f4
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 788f8069ff8b3fae9c4ae66973a5664e2206ff1380f546f1a30281e1258378b4
