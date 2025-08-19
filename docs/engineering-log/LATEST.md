@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29192
-- when: 2025-08-19T15:47:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29193
+- when: 2025-08-19T16:05:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure for multi-tenant path
-- checksum: 020adb7476642467eb802363425ad3989b43eaf0308fbdf2bc8eba97075a141d
+- kind: feat
+- message: feat: Add multi-region failover documentation after incident review
+- checksum: 7170e36aa5501d2c84256f88653fbf2c31c2b7335316814ee8a966ae47b5e105
