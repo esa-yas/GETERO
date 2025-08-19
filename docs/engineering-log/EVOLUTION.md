@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29191 / 37897
+Progress: 29192 / 37897
 
-- `2025-08-18T07:16:26Z` — **Theo Martin**: Align semantic version to 4.0.0 in API gateway
 - `2025-08-18T07:18:31Z` — **Elena Rossi**: Update changelog for 4.0 mature release
 - `2025-08-18T08:08:45Z` — **Priya Nair**: docs: Document mobile release signing process across packages
 - `2025-08-18T08:21:00Z` — **Theo Martin**: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 29191 / 37897
 - `2025-08-19T14:39:26Z` — **Marcus Webb**: Fix SCIM patch merge for nested attributes
 - `2025-08-19T15:09:57Z` — **Elena Rossi**: feat: Add production readiness checklist automation across packages
 - `2025-08-19T15:30:58Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout
+- `2025-08-19T15:47:32Z` — **Marcus Webb**: refactor: Simplify release train documentation structure for multi-tenant path
