@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29195
-- when: 2025-08-19T17:51:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29196
+- when: 2025-08-19T18:30:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load after incident review
-- checksum: 005f58270737604e408b5b51d7de3f704b6a400541e2aecf67a23128d597ca79
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: f12ebb805ed2ccfd31cb523fc484d0d5028b76fcd327d28d449a0e783d923c2f
