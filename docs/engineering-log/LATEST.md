@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29174
-- when: 2025-08-19T07:44:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29175
+- when: 2025-08-19T07:48:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 35b5b4b926be9d2c4bbaf16f57f9db72bd7cd733a797fa2975b045fcbab63e0f
+- kind: feat
+- message: Add customer success health scores
+- checksum: a49f14d15f7c3fbdc19b772d100b434ac179c2912c9950c404502d8422a7b652
