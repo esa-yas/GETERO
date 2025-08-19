@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29171
-- when: 2025-08-19T05:26:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29172
+- when: 2025-08-19T05:29:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: 66b3fdb9fb670be8924b8a5193db8b2353fe0b17d6f9ca64842ed11eb65394cd
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 9bbe391c4780c64bbe9b3c980111c39c58e737cef3797fd3f6f78dc80839c4ad
