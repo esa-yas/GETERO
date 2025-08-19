@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29189
-- when: 2025-08-19T14:39:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29190
+- when: 2025-08-19T15:09:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: aac9b5e4e3510c94721a3df7a1df52d554a758a6c4aad7564c62ca4eea9fd4df
+- kind: feat
+- message: feat: Add production readiness checklist automation across packages
+- checksum: 5ab26fa81b352d38b1427365231ead237f41ad1b0460b00e5d10711899ce805f
