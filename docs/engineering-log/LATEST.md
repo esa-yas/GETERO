@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29173
-- when: 2025-08-19T05:52:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29174
+- when: 2025-08-19T07:44:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month behind feature flag
-- checksum: e78d2822fd8121158d7462c13622fead1dfe61d27464a59adbfac82214f2f2c8
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 35b5b4b926be9d2c4bbaf16f57f9db72bd7cd733a797fa2975b045fcbab63e0f

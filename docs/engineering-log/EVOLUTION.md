@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29173 / 37897
+Progress: 29174 / 37897
 
-- `2025-08-16T16:39:57Z` — **Priya Nair**: Fix export job memory spike on large tenants (#3134)
 - `2025-08-16T17:54:49Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice after incident review
 - `2025-08-16T19:56:18Z` — **Diego Alvarez**: Patch dependency CVE in auth crypto stack in API gateway
 - `2025-08-16T20:35:04Z` — **Noah Okonkwo**: security: Enforce step-up auth for role elevation
@@ -44,3 +43,4 @@ Progress: 29173 / 37897
 - `2025-08-19T05:26:42Z` — **Riley Brooks**: Fix mobile deep-link auth redirect for multi-tenant path
 - `2025-08-19T05:29:09Z` — **Marcus Webb**: test: Add chaos suite for redis failover path
 - `2025-08-19T05:52:50Z` — **Priya Nair**: perf: Shard audit log partitions by month behind feature flag
+- `2025-08-19T07:44:01Z` — **Elena Rossi**: fix: Fix export job memory spike on large tenants
