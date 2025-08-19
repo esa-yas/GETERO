@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29185
-- when: 2025-08-19T12:10:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29186
+- when: 2025-08-19T12:33:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile after incident review
-- checksum: e263b360043ef87d938e9a287a28f3fc9f01af878cf96ba7862ed86c081da6f3
+- kind: refactor
+- message: Consolidate entitlement checks across modules (#3186)
+- checksum: 3910733e527f4b9733cc9cf27a49a0076e7aaa146e995d152d45ce2dd2b35aaf
