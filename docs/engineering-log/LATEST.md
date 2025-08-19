@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29198
-- when: 2025-08-19T19:22:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29199
+- when: 2025-08-19T20:20:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: 356772c34ec26a7cf156e70beb65f984a2c52044ce8b938d712765def39acaef
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect after incident review
+- checksum: e123093a914730081efb5a8853ccec970775f794b0b6ae072c173b6aa7178050
