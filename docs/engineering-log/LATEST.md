@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29181
-- when: 2025-08-19T10:20:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29182
+- when: 2025-08-19T10:43:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team for multi-tenant path
-- checksum: 7c39674d2233074b4b441ee31b2b5df97a949f05bd46b10309f4b76557dcc9bc
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 8e4277b1c85fd34cbd371044e74ef421c0b256d75c3220fe671565b7b57b2946
