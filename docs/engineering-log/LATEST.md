@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29184
-- when: 2025-08-19T11:56:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29185
+- when: 2025-08-19T12:10:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: 3eddfdb9bac77a453fcb1724050790529dda01bce31eb4bc362967853907bd9e
+- kind: test
+- message: test: Add e2e smoke for production compose profile after incident review
+- checksum: e263b360043ef87d938e9a287a28f3fc9f01af878cf96ba7862ed86c081da6f3
