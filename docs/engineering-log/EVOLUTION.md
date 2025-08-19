@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29187 / 37897
+Progress: 29188 / 37897
 
-- `2025-08-18T03:27:34Z` — **Ava Chen**: security: Patch dependency CVE in auth crypto stack
 - `2025-08-18T03:43:46Z` — **Theo Martin**: Add chaos suite for redis failover path
 - `2025-08-18T04:11:49Z` — **Marcus Webb**: Align semantic version to 4.0.0 (#3150)
 - `2025-08-18T07:10:24Z` — **Noah Okonkwo**: Align semantic version to 4.0.0 across packages
@@ -44,3 +43,4 @@ Progress: 29187 / 37897
 - `2025-08-19T12:10:14Z` — **Kai Nakamura**: test: Add e2e smoke for production compose profile after incident review
 - `2025-08-19T12:33:33Z` — **Hannah Lind**: Consolidate entitlement checks across modules (#3186)
 - `2025-08-19T12:52:34Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout
+- `2025-08-19T13:42:37Z` — **Elena Rossi**: chore: Update CODEOWNERS for mobile team behind feature flag
