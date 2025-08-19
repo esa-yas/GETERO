@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29170 / 37897
+Progress: 29171 / 37897
 
-- `2025-08-16T12:41:17Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
 - `2025-08-16T15:33:40Z` — **Noah Okonkwo**: Tune connection pools under peak load
 - `2025-08-16T15:53:41Z` — **Noah Okonkwo**: Upgrade Flutter SDK constraints after incident review
 - `2025-08-16T16:39:57Z` — **Priya Nair**: Fix export job memory spike on large tenants (#3134)
@@ -44,3 +43,4 @@ Progress: 29170 / 37897
 - `2025-08-18T22:45:58Z` — **Hannah Lind**: docs: Update changelog for 4.0 mature release
 - `2025-08-19T00:29:20Z` — **Leo Petrov**: Fix animation jank on analytics charts with better error codes
 - `2025-08-19T02:23:46Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout after incident review
+- `2025-08-19T05:26:42Z` — **Riley Brooks**: Fix mobile deep-link auth redirect for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29170
-- when: 2025-08-19T02:23:46Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29171
+- when: 2025-08-19T05:26:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout after incident review
-- checksum: 414a3818d8d5a825b40560c9bafa406ef21cc201ed7e03d4fdaa41560010aa20
+- message: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: 66b3fdb9fb670be8924b8a5193db8b2353fe0b17d6f9ca64842ed11eb65394cd
