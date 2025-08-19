@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29204 / 37897
+Progress: 29205 / 37897
 
-- `2025-08-18T19:30:29Z` — **Amira Hassan**: Fix SCIM patch merge for nested attributes
 - `2025-08-18T19:39:55Z` — **Grace Osei**: Add chaos suite for redis failover path in API gateway
 - `2025-08-18T21:20:07Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
 - `2025-08-18T22:45:58Z` — **Hannah Lind**: docs: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 29204 / 37897
 - `2025-08-19T20:44:59Z` — **Grace Osei**: feat: Add advanced SSO OIDC enterprise mappings (#3202)
 - `2025-08-19T22:34:47Z` — **Theo Martin**: feat: Add session device management policies in API gateway
 - `2025-08-19T22:48:58Z` — **Theo Martin**: refactor: Consolidate entitlement checks across modules with better error codes
+- `2025-08-19T22:57:44Z` — **Sofia Park**: Add chaos testing hooks for notification bus
