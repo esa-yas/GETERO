@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29193
-- when: 2025-08-19T16:05:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29194
+- when: 2025-08-19T16:59:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation after incident review
-- checksum: 7170e36aa5501d2c84256f88653fbf2c31c2b7335316814ee8a966ae47b5e105
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 9cf82612595a2c955f489444e17982aea513fb3da89638eecad7ffacda1621d3
