@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29228
-- when: 2025-08-20T15:51:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29229
+- when: 2025-08-20T17:34:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: refactor
-- message: Simplify release train documentation structure
-- checksum: c9a551e4706bd8af67c8cf76f8e237dd3ac33791a3b0b2e32b337547b12d8b00
+- message: refactor: Refactor mobile networking interceptors across packages
+- checksum: dc5a710c745174c1255536ecd850510c41eb08ee075c26b4e0efccfb79ea265a
