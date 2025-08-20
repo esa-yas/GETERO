@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29227
-- when: 2025-08-20T15:44:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29228
+- when: 2025-08-20T15:51:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation behind feature flag
-- checksum: 8d32efa6c0f592e00439a20991886ca90979481550f531766c27d605ff04eed3
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: c9a551e4706bd8af67c8cf76f8e237dd3ac33791a3b0b2e32b337547b12d8b00
