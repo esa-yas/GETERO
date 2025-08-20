@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29239 / 37897
+Progress: 29240 / 37897
 
-- `2025-08-19T20:25:08Z` — **Jonah Blake**: Fix mobile deep-link auth redirect
 - `2025-08-19T20:30:44Z` — **Jonah Blake**: Consolidate entitlement checks across modules behind feature flag
 - `2025-08-19T20:44:59Z` — **Grace Osei**: feat: Add advanced SSO OIDC enterprise mappings (#3202)
 - `2025-08-19T22:34:47Z` — **Theo Martin**: feat: Add session device management policies in API gateway
@@ -44,3 +43,4 @@ Progress: 29239 / 37897
 - `2025-08-20T20:10:50Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints
 - `2025-08-20T20:50:07Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team with better error codes
 - `2025-08-20T21:14:57Z` — **Marcus Webb**: fix: Fix duplicate push notification delivery behind feature flag
+- `2025-08-20T21:25:42Z` — **Amira Hassan**: Update CODEOWNERS for mobile team

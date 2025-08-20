@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29239
-- when: 2025-08-20T21:14:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29240
+- when: 2025-08-20T21:25:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery behind feature flag
-- checksum: 39308a6ede625bd032728075d2f40b2a6a08f3948c6955f704ab15b05460d4de
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: 98c0d9aba4999cdd4dc9f8fee56a0871875bd731756b9ea5c0fb842c7d0bfa72
