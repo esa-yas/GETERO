@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29217
-- when: 2025-08-20T12:02:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29218
+- when: 2025-08-20T12:27:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts behind feature flag
-- checksum: de9783be91a534e2521aa0e6d813c9140c36dea8e76f7522be1d6773a0ab1b4b
+- kind: feat
+- message: Add Flutter mobile authentication flow behind feature flag
+- checksum: 9aa01ff3869a46dca2296e310adedbdd3e6c477635def44564ba8279d3f69bde
