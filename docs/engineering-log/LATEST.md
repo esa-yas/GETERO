@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29236
-- when: 2025-08-20T20:07:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29237
+- when: 2025-08-20T20:10:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: 7b6b01b34292049dc53bff983ff60fac12d1b20fa07c7e6af3625ce1302111f3
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: b9e92b5f3eb71f080521b5ce84749ca36262925a6a949a650c561a53bd988b1c
