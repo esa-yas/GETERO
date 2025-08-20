@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29211
-- when: 2025-08-20T06:32:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29212
+- when: 2025-08-20T07:04:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load for multi-tenant path
-- checksum: 7b35aaf77f6150c1b9437b603c592fdd1a80254f4a2c0488fe84f7717509162b
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 15f2c0fd81555032f1ae854046fc69bbb8f7689454a47532830a0c615059e457
