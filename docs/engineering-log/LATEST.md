@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29240
-- when: 2025-08-20T21:25:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29241
+- when: 2025-08-20T23:10:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: 98c0d9aba4999cdd4dc9f8fee56a0871875bd731756b9ea5c0fb842c7d0bfa72
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: adbb841019e66c036be5bca44ace593ef08021c9f47390827d33111bb75b3b47
