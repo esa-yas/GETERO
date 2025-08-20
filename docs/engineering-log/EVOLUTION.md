@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29235 / 37897
+Progress: 29236 / 37897
 
-- `2025-08-19T18:30:46Z` — **Theo Martin**: Add chaos suite for redis failover path
 - `2025-08-19T18:50:13Z` — **Sofia Park**: Consolidate entitlement checks across modules (#3197)
 - `2025-08-19T19:22:46Z` — **Noah Okonkwo**: Add multi-region failover documentation
 - `2025-08-19T20:20:57Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect after incident review
@@ -44,3 +43,4 @@ Progress: 29235 / 37897
 - `2025-08-20T18:59:03Z` — **Jonah Blake**: perf: Shard audit log partitions by month after incident review
 - `2025-08-20T19:16:58Z` — **Jonah Blake**: Add Flutter widget tests for login brand
 - `2025-08-20T20:00:40Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes
+- `2025-08-20T20:07:08Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan after incident review
