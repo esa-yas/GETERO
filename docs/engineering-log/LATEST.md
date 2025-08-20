@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29230
-- when: 2025-08-20T17:49:54Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29231
+- when: 2025-08-20T18:10:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice across packages
-- checksum: 434132d9ceba53c4a61980e572a8449fd7620252a5fa73433a16df8be7955864
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: cf981e8ada6488fb899e996eddbe871721fc7c424dc20b293b2b8c75bb3434e2
