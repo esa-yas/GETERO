@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29206
-- when: 2025-08-19T23:39:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29207
+- when: 2025-08-20T01:02:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 9b45913176039f96f264e6e3bc5eaf6bf449776d3ff929ef458aa8ff13fc22de
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: 56fc41322b56a92dcf54e51e63b0a82253350523e5209623e9b2595860827363

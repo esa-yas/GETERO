@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29206 / 37897
+Progress: 29207 / 37897
 
-- `2025-08-18T21:20:07Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
 - `2025-08-18T22:45:58Z` — **Hannah Lind**: docs: Update changelog for 4.0 mature release
 - `2025-08-19T00:29:20Z` — **Leo Petrov**: Fix animation jank on analytics charts with better error codes
 - `2025-08-19T02:23:46Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout after incident review
@@ -44,3 +43,4 @@ Progress: 29206 / 37897
 - `2025-08-19T22:48:58Z` — **Theo Martin**: refactor: Consolidate entitlement checks across modules with better error codes
 - `2025-08-19T22:57:44Z` — **Sofia Park**: Add chaos testing hooks for notification bus
 - `2025-08-19T23:39:50Z` — **Riley Brooks**: Add chaos testing hooks for notification bus
+- `2025-08-20T01:02:07Z` — **Hannah Lind**: chore: Upgrade Flutter SDK constraints
