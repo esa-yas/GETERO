@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29214
-- when: 2025-08-20T08:43:34Z
+- commit_index: 29215
+- when: 2025-08-20T09:18:00Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors across packages
-- checksum: c8f9bc6277e3ffb31cc57778313b36ed27b30ff3092e8d0ecba39f0d19138415
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: 633803cf4a6ffccab30d2235dc6aafdd059f140f9460bc599f72ebf1b36753b3
