@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29210
-- when: 2025-08-20T06:00:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29211
+- when: 2025-08-20T06:32:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions with better error codes
-- checksum: d1b49ed021c434aca92b2af072403c6c24264d4051e7aba296bf71cd31f0fc00
+- kind: perf
+- message: Tune connection pools under peak load for multi-tenant path
+- checksum: 7b35aaf77f6150c1b9437b603c592fdd1a80254f4a2c0488fe84f7717509162b
