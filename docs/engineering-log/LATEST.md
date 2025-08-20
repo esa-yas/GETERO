@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29219
-- when: 2025-08-20T12:47:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29220
+- when: 2025-08-20T12:51:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints in API gateway
-- checksum: 6c8ec2eec520dc72b22fbfc02621cfb70fdb358226782a9d18a345526ec21efa
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 2b7c722b41651740d6e7ec50847897e9c0b9d03148246cbba1535565309b5e3b
