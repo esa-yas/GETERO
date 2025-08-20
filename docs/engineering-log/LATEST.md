@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29220
-- when: 2025-08-20T12:51:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29221
+- when: 2025-08-20T13:03:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 2b7c722b41651740d6e7ec50847897e9c0b9d03148246cbba1535565309b5e3b
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: 001f36a60788b8531639fc70ef0b4ac642214339d49ef833dcaaf53ab0a2a751
