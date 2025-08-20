@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29215
-- when: 2025-08-20T09:18:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29216
+- when: 2025-08-20T10:02:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: 633803cf4a6ffccab30d2235dc6aafdd059f140f9460bc599f72ebf1b36753b3
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI after incident review
+- checksum: 0b1e456ecfc12ee7567750df518fb6c9d5315d264da5e1291673084cdca58bde
