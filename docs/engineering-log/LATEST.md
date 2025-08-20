@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29237
-- when: 2025-08-20T20:10:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29238
+- when: 2025-08-20T20:50:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: b9e92b5f3eb71f080521b5ce84749ca36262925a6a949a650c561a53bd988b1c
+- kind: chore
+- message: Update CODEOWNERS for mobile team with better error codes
+- checksum: 03c4c9340ad4161125ae8fba7b675f521dddc00b00502180e986b456a7e49671
