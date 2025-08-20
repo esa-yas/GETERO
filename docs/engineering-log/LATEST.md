@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29232
-- when: 2025-08-20T18:49:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29233
+- when: 2025-08-20T18:59:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: perf
-- message: perf: Improve CDN cache headers for web assets in API gateway
-- checksum: 6cb2161a100b1865847f87d09fa1a2c66dc909172b6e87c3475780d760b9ad65
+- message: perf: Shard audit log partitions by month after incident review
+- checksum: e3ae64f60659f7d5e7521a99e5edcdd2741f5ea8963d0563c61a95a0aa7b296f
