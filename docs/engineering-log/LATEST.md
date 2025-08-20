@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29238
-- when: 2025-08-20T20:50:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29239
+- when: 2025-08-20T21:14:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team with better error codes
-- checksum: 03c4c9340ad4161125ae8fba7b675f521dddc00b00502180e986b456a7e49671
+- kind: fix
+- message: fix: Fix duplicate push notification delivery behind feature flag
+- checksum: 39308a6ede625bd032728075d2f40b2a6a08f3948c6955f704ab15b05460d4de
