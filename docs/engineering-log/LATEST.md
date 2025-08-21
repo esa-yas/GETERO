@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29268
-- when: 2025-08-21T15:49:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29269
+- when: 2025-08-21T15:53:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images with better error codes
-- checksum: 71395b1346a255eab372bce3d7a2ba544aa4ef8cab759e1a681e257efd61a282
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: d3b5e0d8fe84adc52ea87494836e83612e005c9ef38d186c0afb0a65dbf711a4
