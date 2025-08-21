@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29256
-- when: 2025-08-21T11:07:39Z
+- commit_index: 29257
+- when: 2025-08-21T11:23:20Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors in API gateway
-- checksum: 5f5b575552e92c245d03791fc286278ab453240ca2b727876a4d4c98ef44d490
+- kind: test
+- message: Add chaos suite for redis failover path (#3257)
+- checksum: 6d65b5dccc2462437cd756942c8ee7af574e727f04d34ac24b33b28f66827869
