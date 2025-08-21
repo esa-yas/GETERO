@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29250
-- when: 2025-08-21T08:20:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29251
+- when: 2025-08-21T08:20:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards after incident review
-- checksum: aaeba0710098d7918a5e9493cf036c01d04fd3dfd6f6a008400963f1c31d2549
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 4f2a8fb2d61b5cd26092bc41f582d19ca486b1d7ad7339412840be9b4a6b9557
