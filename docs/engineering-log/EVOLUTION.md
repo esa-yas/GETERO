@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29243 / 37897
+Progress: 29244 / 37897
 
-- `2025-08-19T22:48:58Z` — **Theo Martin**: refactor: Consolidate entitlement checks across modules with better error codes
 - `2025-08-19T22:57:44Z` — **Sofia Park**: Add chaos testing hooks for notification bus
 - `2025-08-19T23:39:50Z` — **Riley Brooks**: Add chaos testing hooks for notification bus
 - `2025-08-20T01:02:07Z` — **Hannah Lind**: chore: Upgrade Flutter SDK constraints
@@ -44,3 +43,4 @@ Progress: 29243 / 37897
 - `2025-08-20T23:10:08Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect
 - `2025-08-21T04:50:24Z` — **Sofia Park**: chore: Refresh dependency audit suppressions across packages
 - `2025-08-21T05:42:50Z` — **Priya Nair**: Clarify simulated timeline educational notice
+- `2025-08-21T06:32:26Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect for multi-tenant path
