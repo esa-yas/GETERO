@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29259
-- when: 2025-08-21T12:52:21Z
+- commit_index: 29260
+- when: 2025-08-21T13:21:08Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: f7d99bf231ab563bdfe694a96742ddcf5184a062fb0f5e41fe498190ac55812e
+- kind: chore
+- message: chore: Bump infrastructure base images (#3260)
+- checksum: 7a6e28d5b2bc28efe77a728d116a07df2459552503e517b41f4d65ce9d8ab9cc
