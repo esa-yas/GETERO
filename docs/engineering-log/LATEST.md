@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29265
-- when: 2025-08-21T14:10:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29266
+- when: 2025-08-21T15:12:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: 2f9535e31a80fb3bef3112a8d329cb77a21b4af43e864060d94aea1625784662
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: c802d73429afb32fdd2d537bb053ec69a12065f8c3244e6ed49fa35fbe48dcfa
