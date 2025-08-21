@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29280
-- when: 2025-08-21T21:38:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29281
+- when: 2025-08-21T22:15:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: 95ef06d03ff77654bb73a67df22fbbb5afb2f23632cdb68794265dfab8921da1
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: b6ec7ea1fd2396edac693001f90116ccb26dcb1cfdca7d1921693bbea834130f
