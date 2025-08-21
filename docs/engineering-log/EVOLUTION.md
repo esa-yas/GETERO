@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29257 / 37897
+Progress: 29258 / 37897
 
-- `2025-08-20T12:27:35Z` — **Kai Nakamura**: Add Flutter mobile authentication flow behind feature flag
 - `2025-08-20T12:47:04Z` — **Grace Osei**: Add contract tests for SCIM endpoints in API gateway
 - `2025-08-20T12:51:43Z` — **Amira Hassan**: chore: Bump infrastructure base images
 - `2025-08-20T13:03:08Z` — **Priya Nair**: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 29257 / 37897
 - `2025-08-21T10:50:38Z` — **Amira Hassan**: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-08-21T11:07:39Z` — **Kai Nakamura**: refactor: Refactor mobile networking interceptors in API gateway
 - `2025-08-21T11:23:20Z` — **Kai Nakamura**: Add chaos suite for redis failover path (#3257)
+- `2025-08-21T11:57:17Z` — **Hannah Lind**: feat: Add chaos testing hooks for notification bus behind feature flag
