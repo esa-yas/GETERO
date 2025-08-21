@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29241
-- when: 2025-08-20T23:10:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29242
+- when: 2025-08-21T04:50:24Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: adbb841019e66c036be5bca44ace593ef08021c9f47390827d33111bb75b3b47
+- kind: chore
+- message: chore: Refresh dependency audit suppressions across packages
+- checksum: 46e46e28c86b589eb1b3f62e2c3bd2af2d0166d090dbe4fef59c4da0007de937
