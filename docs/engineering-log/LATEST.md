@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29272
-- when: 2025-08-21T18:11:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29273
+- when: 2025-08-21T18:47:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 2769b133117a4a5efeefebcdcc73259af76577ce3e1da44eb2ac7d83ba975cde
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks across packages
+- checksum: 02c07382d07ecbeb2391a3e4b09a2cff341287211ec34ec81093f22b355a1485
