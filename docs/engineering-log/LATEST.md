@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29275
-- when: 2025-08-21T19:07:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29276
+- when: 2025-08-21T19:25:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: aebe3c5d330c9780ca2677c2b7701327aed4b81d5b69d833e3557a98036fc373
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 78486fc1cc2e494fddddb44aa2bc843ca67c45461a97e5d9679efc4e3bc10981

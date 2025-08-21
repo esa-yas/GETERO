@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29275 / 37897
+Progress: 29276 / 37897
 
-- `2025-08-20T20:07:08Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan after incident review
 - `2025-08-20T20:10:50Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints
 - `2025-08-20T20:50:07Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team with better error codes
 - `2025-08-20T21:14:57Z` — **Marcus Webb**: fix: Fix duplicate push notification delivery behind feature flag
@@ -44,3 +43,4 @@ Progress: 29275 / 37897
 - `2025-08-21T18:47:30Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks across packages
 - `2025-08-21T19:00:58Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-21T19:07:41Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
+- `2025-08-21T19:25:55Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules
