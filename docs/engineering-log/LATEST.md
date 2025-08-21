@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29273
-- when: 2025-08-21T18:47:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29274
+- when: 2025-08-21T19:00:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks across packages
-- checksum: 02c07382d07ecbeb2391a3e4b09a2cff341287211ec34ec81093f22b355a1485
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 8b5a184af96574e5f4bc895a670c0bfd6769cac20aac06930b86412bbf2b8044

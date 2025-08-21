@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29273 / 37897
+Progress: 29274 / 37897
 
-- `2025-08-20T19:16:58Z` — **Jonah Blake**: Add Flutter widget tests for login brand
 - `2025-08-20T20:00:40Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes
 - `2025-08-20T20:07:08Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan after incident review
 - `2025-08-20T20:10:50Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 29273 / 37897
 - `2025-08-21T16:56:39Z` — **Priya Nair**: chore: Refresh dependency audit suppressions in API gateway
 - `2025-08-21T18:11:38Z` — **Grace Osei**: test: Expand security regression pack for RBAC
 - `2025-08-21T18:47:30Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks across packages
+- `2025-08-21T19:00:58Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
