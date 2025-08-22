@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29310 / 37897
+Progress: 29311 / 37897
 
-- `2025-08-21T16:56:39Z` — **Priya Nair**: chore: Refresh dependency audit suppressions in API gateway
 - `2025-08-21T18:11:38Z` — **Grace Osei**: test: Expand security regression pack for RBAC
 - `2025-08-21T18:47:30Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks across packages
 - `2025-08-21T19:00:58Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 29310 / 37897
 - `2025-08-22T17:21:58Z` — **Sofia Park**: chore: Refresh dependency audit suppressions
 - `2025-08-22T17:43:36Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants
 - `2025-08-22T17:56:56Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks with better error codes
+- `2025-08-22T19:39:56Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout across packages
