@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29298 / 37897
+Progress: 29299 / 37897
 
-- `2025-08-21T12:52:21Z` — **Marcus Webb**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-21T13:21:08Z` — **Marcus Webb**: chore: Bump infrastructure base images (#3260)
 - `2025-08-21T13:33:16Z` — **Ava Chen**: test: Add chaos suite for redis failover path
 - `2025-08-21T13:38:17Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 29298 / 37897
 - `2025-08-22T11:58:24Z` — **Riley Brooks**: Refactor mobile networking interceptors
 - `2025-08-22T12:09:48Z` — **Hannah Lind**: Update CODEOWNERS for mobile team
 - `2025-08-22T12:19:04Z` — **Ava Chen**: Add virus-scan hook interface for uploads in API gateway
+- `2025-08-22T12:52:34Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes in API gateway
