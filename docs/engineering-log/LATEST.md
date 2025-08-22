@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29288
-- when: 2025-08-22T08:10:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29289
+- when: 2025-08-22T08:27:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout (#3288)
-- checksum: d65d9f09567ba4195a7a0c8cf61c0b9da0b1faf57e9c8800312fd3af1b58231c
+- message: Fix export job memory spike on large tenants for multi-tenant path
+- checksum: 692727fc776b57c1c9bb5479070727fc697332c915891f910441e0b25b4e677a
