@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29312 / 37897
+Progress: 29313 / 37897
 
-- `2025-08-21T18:47:30Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks across packages
 - `2025-08-21T19:00:58Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-21T19:07:41Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2025-08-21T19:25:55Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 29312 / 37897
 - `2025-08-22T17:56:56Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks with better error codes
 - `2025-08-22T19:39:56Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2025-08-22T20:06:20Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes in API gateway
+- `2025-08-22T20:41:09Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release

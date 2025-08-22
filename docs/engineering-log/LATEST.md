@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29312
-- when: 2025-08-22T20:06:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29313
+- when: 2025-08-22T20:41:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: 275e39a77cd40cf31b6391f49bcea205900422ac70f5801838436469ad7661aa
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: eb1a99262f9a9e3fdd6a1895b33646b1b46a47630f15aaa1136b7cfc2bf941ab
