@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29287
-- when: 2025-08-22T07:03:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29288
+- when: 2025-08-22T08:10:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage in API gateway
-- checksum: 3fbf1a9619fb6c209d0d6a19bfa2425954ff4833e53e9ac3b4b4fc803def5587
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#3288)
+- checksum: d65d9f09567ba4195a7a0c8cf61c0b9da0b1faf57e9c8800312fd3af1b58231c
