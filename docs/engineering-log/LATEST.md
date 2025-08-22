@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29284
-- when: 2025-08-22T03:17:24Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29285
+- when: 2025-08-22T03:39:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: af1a76f785887b1192df664902ee556822980619b32e29c7e1fed5cbae6f91ba
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets after incident review
+- checksum: 91ef905a2c47d077b9480401b5b8f586194c03192e5b73f333d338e84f56c9d3
