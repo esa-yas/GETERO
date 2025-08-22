@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29293
-- when: 2025-08-22T10:49:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29294
+- when: 2025-08-22T10:57:35Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release across packages
-- checksum: 2c36bcc8b13b4ca0f35abc3b6c9a8ed1f4e554c09103b28b7d49b27b578af71e
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 (#3294)
+- checksum: e41e1599dcbae5112e8381fa2cf45fe05786b6b2f2aab3d9fa712ffdb3d03225
