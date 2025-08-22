@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29308 / 37897
+Progress: 29309 / 37897
 
-- `2025-08-21T15:53:07Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
 - `2025-08-21T16:10:33Z` — **Priya Nair**: test: Add e2e smoke for production compose profile
 - `2025-08-21T16:56:39Z` — **Priya Nair**: chore: Refresh dependency audit suppressions in API gateway
 - `2025-08-21T18:11:38Z` — **Grace Osei**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 29308 / 37897
 - `2025-08-22T16:58:14Z` — **Noah Okonkwo**: Add enterprise SCIM user provisioning stub behind feature flag
 - `2025-08-22T17:07:08Z` — **Sofia Park**: security: Add virus-scan hook interface for uploads after incident review
 - `2025-08-22T17:21:58Z` — **Sofia Park**: chore: Refresh dependency audit suppressions
+- `2025-08-22T17:43:36Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants
