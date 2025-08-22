@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29282
-- when: 2025-08-22T01:37:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29283
+- when: 2025-08-22T02:05:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration (#3282)
-- checksum: 37a275e9df6c566e930122444115bb758c96a80d1f81e86472bb91926f9909a0
+- kind: security
+- message: Strengthen tenant isolation integration tests behind feature flag
+- checksum: 3b1a787bb9074cde5232660b2b4a8204029459bc0bc2b1e12108f7083db54743
