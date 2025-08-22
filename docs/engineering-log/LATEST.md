@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29290
-- when: 2025-08-22T08:40:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29291
+- when: 2025-08-22T09:04:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: refactor
-- message: Refactor mobile networking interceptors after incident review
-- checksum: 107c856772ec5dbc5cd45d07a11ca5fb0f03717e27b2fa04554b44015c45200a
+- message: Normalize observability label cardinality
+- checksum: 7f76e155668dc2b603e5a4f1a17c1d8153d4ed1e32e711d3a159774bbf9ba03c
