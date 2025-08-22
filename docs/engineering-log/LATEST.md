@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29286
-- when: 2025-08-22T03:53:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29287
+- when: 2025-08-22T07:03:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens behind feature flag
-- checksum: 48f04fb3c0908717b76ed538fdcef95c16d9fb3eabc960daf720163290f9617c
+- kind: security
+- message: Rotate example secrets and document vault usage in API gateway
+- checksum: 3fbf1a9619fb6c209d0d6a19bfa2425954ff4833e53e9ac3b4b4fc803def5587
