@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29297
-- when: 2025-08-22T12:09:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29298
+- when: 2025-08-22T12:19:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: 4437b15f6a2c8ce69a93c62250e32dbd38644bc39339c16fd752b38f471c04f7
+- kind: security
+- message: Add virus-scan hook interface for uploads in API gateway
+- checksum: 38153cced74d07a5b8fd63d77cd5b25b454de490c87677e6742d2db7c7e17117
