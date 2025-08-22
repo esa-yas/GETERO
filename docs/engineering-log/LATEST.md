@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29314
-- when: 2025-08-22T20:51:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29315
+- when: 2025-08-22T21:49:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads (#3314)
-- checksum: bb43b8897eafd9c141068aa6a5204049026490021c0ed759878efb84eec8d937
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: d8e4e7a88a2243f5a1685a42c2846de2b9dba65b1a046d05b21173b78b06c082
