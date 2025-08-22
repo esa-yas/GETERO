@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29305 / 37897
+Progress: 29306 / 37897
 
-- `2025-08-21T15:12:59Z` — **Elena Rossi**: docs: Finalize production readiness guide
 - `2025-08-21T15:44:37Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile
 - `2025-08-21T15:49:44Z` — **Elena Rossi**: chore: Bump infrastructure base images with better error codes
 - `2025-08-21T15:53:07Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 29305 / 37897
 - `2025-08-22T15:23:44Z` — **Theo Martin**: chore: Bump infrastructure base images (#3303)
 - `2025-08-22T15:34:46Z` — **Leo Petrov**: Add mobile CRM customer list screens
 - `2025-08-22T16:24:04Z` — **Amira Hassan**: Add enterprise SCIM user provisioning stub in API gateway
+- `2025-08-22T16:58:14Z` — **Noah Okonkwo**: Add enterprise SCIM user provisioning stub behind feature flag
