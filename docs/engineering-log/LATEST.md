@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29296
-- when: 2025-08-22T11:58:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29297
+- when: 2025-08-22T12:09:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 2034c3aeeb36b2f203b026738a6b807be99fb35feb74c553751a52aa4889c07e
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: 4437b15f6a2c8ce69a93c62250e32dbd38644bc39339c16fd752b38f471c04f7
