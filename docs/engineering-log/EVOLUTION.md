@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29292 / 37897
+Progress: 29293 / 37897
 
-- `2025-08-21T08:54:20Z` — **Theo Martin**: chore: Bump infrastructure base images (#3253)
 - `2025-08-21T09:20:47Z` — **Sofia Park**: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-08-21T10:50:38Z` — **Amira Hassan**: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-08-21T11:07:39Z` — **Kai Nakamura**: refactor: Refactor mobile networking interceptors in API gateway
@@ -44,3 +43,4 @@ Progress: 29292 / 37897
 - `2025-08-22T08:40:57Z` — **Amira Hassan**: Refactor mobile networking interceptors after incident review
 - `2025-08-22T09:04:17Z` — **Noah Okonkwo**: Normalize observability label cardinality
 - `2025-08-22T10:32:13Z` — **Amira Hassan**: test: Add e2e smoke for production compose profile
+- `2025-08-22T10:49:32Z` — **Grace Osei**: Update changelog for 4.0 mature release across packages
