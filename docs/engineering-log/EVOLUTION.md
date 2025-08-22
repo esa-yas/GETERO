@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29302 / 37897
+Progress: 29303 / 37897
 
-- `2025-08-21T13:41:10Z` — **Grace Osei**: Add enterprise SCIM user provisioning stub behind feature flag
 - `2025-08-21T13:53:17Z` — **Priya Nair**: feat: Add session device management policies (#3264)
 - `2025-08-21T14:10:09Z` — **Amira Hassan**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
 - `2025-08-21T15:12:59Z` — **Elena Rossi**: docs: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 29302 / 37897
 - `2025-08-22T13:28:54Z` — **Riley Brooks**: Add AI automation agent orchestration
 - `2025-08-22T13:54:32Z` — **Leo Petrov**: Add session device management policies
 - `2025-08-22T15:01:49Z` — **Hannah Lind**: feat: Add session device management policies across packages
+- `2025-08-22T15:23:44Z` — **Theo Martin**: chore: Bump infrastructure base images (#3303)
