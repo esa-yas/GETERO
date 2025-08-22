@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29285
-- when: 2025-08-22T03:39:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29286
+- when: 2025-08-22T03:53:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets after incident review
-- checksum: 91ef905a2c47d077b9480401b5b8f586194c03192e5b73f333d338e84f56c9d3
+- kind: feat
+- message: feat: Add mobile CRM customer list screens behind feature flag
+- checksum: 48f04fb3c0908717b76ed538fdcef95c16d9fb3eabc960daf720163290f9617c
