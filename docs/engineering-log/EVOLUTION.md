@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29303 / 37897
+Progress: 29304 / 37897
 
-- `2025-08-21T13:53:17Z` — **Priya Nair**: feat: Add session device management policies (#3264)
 - `2025-08-21T14:10:09Z` — **Amira Hassan**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
 - `2025-08-21T15:12:59Z` — **Elena Rossi**: docs: Finalize production readiness guide
 - `2025-08-21T15:44:37Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 29303 / 37897
 - `2025-08-22T13:54:32Z` — **Leo Petrov**: Add session device management policies
 - `2025-08-22T15:01:49Z` — **Hannah Lind**: feat: Add session device management policies across packages
 - `2025-08-22T15:23:44Z` — **Theo Martin**: chore: Bump infrastructure base images (#3303)
+- `2025-08-22T15:34:46Z` — **Leo Petrov**: Add mobile CRM customer list screens
