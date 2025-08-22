@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29304
-- when: 2025-08-22T15:34:46Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29305
+- when: 2025-08-22T16:24:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 618d09a5ba36ccd18b1e148ef6dc2c39df878d1ff6645bdd3346e678eadae4f5
+- message: Add enterprise SCIM user provisioning stub in API gateway
+- checksum: 52aeac86a52131268955d1d2c552ad7f074efd764dfefbdeae023d64897869ef
