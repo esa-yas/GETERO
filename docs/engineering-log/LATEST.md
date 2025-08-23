@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29321
-- when: 2025-08-23T13:38:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29322
+- when: 2025-08-23T17:37:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect (#3321)
-- checksum: 1dfc01636785ef560894caf23b5968a4bd6f5d4d9f36310e0f22eba9a117a1cd
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: d2a0289cfc5613acd0cf2ada32370b2361ad74e1bbeb0d8cb0e38ff9d2b8d235
