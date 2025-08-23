@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29317 / 37897
+Progress: 29318 / 37897
 
-- `2025-08-21T20:10:48Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice
 - `2025-08-21T20:56:14Z` — **Diego Alvarez**: feat: Add bulk data export jobs with audit trail after incident review
 - `2025-08-21T21:38:39Z` — **Priya Nair**: Expand security regression pack for RBAC with better error codes
 - `2025-08-21T22:15:10Z` — **Hannah Lind**: Improve operator runbooks for incident response
@@ -44,3 +43,4 @@ Progress: 29317 / 37897
 - `2025-08-22T21:49:23Z` — **Noah Okonkwo**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-08-23T03:39:19Z` — **Marcus Webb**: test: Expand security regression pack for RBAC behind feature flag
 - `2025-08-23T03:58:45Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
+- `2025-08-23T06:05:42Z` — **Marcus Webb**: Align semantic version to 4.0.0 across packages

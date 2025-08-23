@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29317
-- when: 2025-08-23T03:58:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29318
+- when: 2025-08-23T06:05:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 2e722980705e08b5ca5cf0d1e82986ed15a2061893cad1eceb46408775a8bf6a
+- kind: chore
+- message: Align semantic version to 4.0.0 across packages
+- checksum: d317d9d952c3f79072778ce979848db6071a1bdbfd4a912abef7ccddc82e7614
