@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29328
-- when: 2025-08-23T20:39:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29329
+- when: 2025-08-23T23:29:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation for multi-tenant path
-- checksum: ead048bb04250e41927acbafbd585043ebbfe603428d89960e97af22475b7f4b
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: 8da0b87acce5e3494aa3ccd3f0ebcfc555a06ed252afdc65d719dbab392968eb
