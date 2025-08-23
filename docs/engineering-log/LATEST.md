@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29327
-- when: 2025-08-23T20:03:59Z
+- commit_index: 29328
+- when: 2025-08-23T20:39:33Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: c9744dc2ebe6076ca6af65258ef5673b901b481e0bb340a282bd9c5d470fb52c
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: ead048bb04250e41927acbafbd585043ebbfe603428d89960e97af22475b7f4b
