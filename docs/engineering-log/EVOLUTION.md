@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29341 / 37897
+Progress: 29342 / 37897
 
-- `2025-08-22T15:01:49Z` — **Hannah Lind**: feat: Add session device management policies across packages
 - `2025-08-22T15:23:44Z` — **Theo Martin**: chore: Bump infrastructure base images (#3303)
 - `2025-08-22T15:34:46Z` — **Leo Petrov**: Add mobile CRM customer list screens
 - `2025-08-22T16:24:04Z` — **Amira Hassan**: Add enterprise SCIM user provisioning stub in API gateway
@@ -44,3 +43,4 @@ Progress: 29341 / 37897
 - `2025-08-24T14:51:00Z` — **Theo Martin**: Add e2e smoke for production compose profile
 - `2025-08-24T15:02:55Z` — **Riley Brooks**: feat: Add AI automation agent orchestration
 - `2025-08-24T15:12:19Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release
+- `2025-08-24T16:08:16Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants
