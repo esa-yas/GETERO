@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29330 / 37897
+Progress: 29331 / 37897
 
-- `2025-08-22T09:04:17Z` — **Noah Okonkwo**: Normalize observability label cardinality
 - `2025-08-22T10:32:13Z` — **Amira Hassan**: test: Add e2e smoke for production compose profile
 - `2025-08-22T10:49:32Z` — **Grace Osei**: Update changelog for 4.0 mature release across packages
 - `2025-08-22T10:57:35Z` — **Marcus Webb**: chore: Align semantic version to 4.0.0 (#3294)
@@ -44,3 +43,4 @@ Progress: 29330 / 37897
 - `2025-08-23T20:39:33Z` — **Diego Alvarez**: Add multi-region failover documentation for multi-tenant path
 - `2025-08-23T23:29:02Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-08-23T23:53:12Z` — **Kai Nakamura**: Update changelog for 4.0 mature release
+- `2025-08-24T01:31:36Z` — **Noah Okonkwo**: test: Add contract tests for SCIM endpoints
