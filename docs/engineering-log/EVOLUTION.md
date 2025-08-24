@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29338 / 37897
+Progress: 29339 / 37897
 
-- `2025-08-22T12:52:34Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes in API gateway
 - `2025-08-22T13:28:54Z` — **Riley Brooks**: Add AI automation agent orchestration
 - `2025-08-22T13:54:32Z` — **Leo Petrov**: Add session device management policies
 - `2025-08-22T15:01:49Z` — **Hannah Lind**: feat: Add session device management policies across packages
@@ -44,3 +43,4 @@ Progress: 29338 / 37897
 - `2025-08-24T10:52:07Z` — **Ava Chen**: Add enterprise SCIM user provisioning stub for multi-tenant path
 - `2025-08-24T11:01:51Z` — **Leo Petrov**: chore: Align semantic version to 4.0.0 in API gateway
 - `2025-08-24T11:02:11Z` — **Sofia Park**: Add mobile offline cache for task boards after incident review
+- `2025-08-24T14:51:00Z` — **Theo Martin**: Add e2e smoke for production compose profile
