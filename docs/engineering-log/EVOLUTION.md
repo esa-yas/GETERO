@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29343 / 37897
+Progress: 29344 / 37897
 
-- `2025-08-22T15:34:46Z` — **Leo Petrov**: Add mobile CRM customer list screens
 - `2025-08-22T16:24:04Z` — **Amira Hassan**: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-08-22T16:58:14Z` — **Noah Okonkwo**: Add enterprise SCIM user provisioning stub behind feature flag
 - `2025-08-22T17:07:08Z` — **Sofia Park**: security: Add virus-scan hook interface for uploads after incident review
@@ -44,3 +43,4 @@ Progress: 29343 / 37897
 - `2025-08-24T15:12:19Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release
 - `2025-08-24T16:08:16Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants
 - `2025-08-24T19:08:43Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout
+- `2025-08-24T22:38:12Z` — **Riley Brooks**: Add session device management policies
