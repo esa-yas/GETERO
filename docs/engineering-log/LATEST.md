@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29336
-- when: 2025-08-24T10:52:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29337
+- when: 2025-08-24T11:01:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub for multi-tenant path
-- checksum: f7d0dc146ba1617607248dc95799c6c417c3717f4487c99771092868732a7dc9
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 in API gateway
+- checksum: 9136f87287ccfa8c181473bd58dab0be8fe752e6a304ca00254c91ba89232f00
