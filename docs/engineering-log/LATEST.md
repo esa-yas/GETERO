@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29332
-- when: 2025-08-24T06:19:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29333
+- when: 2025-08-24T06:32:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: b19b43d18b75d61242f6fb5d2531b7fcafade7bde0b922e7dc228eb888de50f1
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: 183f71a13d2095d1801fe99213832787b98299789c9de9b4377f9c8926fc417e
