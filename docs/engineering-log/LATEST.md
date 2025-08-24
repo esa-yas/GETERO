@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29333
-- when: 2025-08-24T06:32:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29334
+- when: 2025-08-24T08:07:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 183f71a13d2095d1801fe99213832787b98299789c9de9b4377f9c8926fc417e
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: a40bb233bc18eee626b3332dc85fd4244c1ef261c57427fbc2d0b877315eb68e
