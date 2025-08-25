@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29360
-- when: 2025-08-25T15:45:02Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29361
+- when: 2025-08-25T16:21:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: f682b7d9ea06887b2df9fa0ac85f87c4c7582ee99213e9bca6bfbd00000a02e0
+- message: Add mobile AI assistant chat UI behind feature flag
+- checksum: 66a175c4c01f9b6c3012de3533d0457a184b6c80ab025758b7755aacb7cae2a0
