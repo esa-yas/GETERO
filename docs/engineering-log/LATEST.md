@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29344
-- when: 2025-08-24T22:38:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29345
+- when: 2025-08-25T01:06:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 9d7a26227cd69b0953d4caf961c63e0b2d2f785c90ae000c1ec17f023a2fb953
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: ad86506dd6ad7ca563769b4f91b3d0e369dbb06b0e57a9cc5fa97f46f73adfa7
