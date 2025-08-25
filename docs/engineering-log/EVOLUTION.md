@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29347 / 37897
+Progress: 29348 / 37897
 
-- `2025-08-22T17:21:58Z` — **Sofia Park**: chore: Refresh dependency audit suppressions
 - `2025-08-22T17:43:36Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants
 - `2025-08-22T17:56:56Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks with better error codes
 - `2025-08-22T19:39:56Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout across packages
@@ -44,3 +43,4 @@ Progress: 29347 / 37897
 - `2025-08-25T01:06:30Z` — **Marcus Webb**: Add chaos suite for redis failover path
 - `2025-08-25T01:29:28Z` — **Kai Nakamura**: Document mobile release signing process
 - `2025-08-25T06:49:07Z` — **Kai Nakamura**: Expand security regression pack for RBAC for multi-tenant path
+- `2025-08-25T07:56:58Z` — **Diego Alvarez**: Deduplicate shared DTO packages for mobile for multi-tenant path
