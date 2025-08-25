@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29357 / 37897
+Progress: 29358 / 37897
 
-- `2025-08-23T06:05:42Z` — **Marcus Webb**: Align semantic version to 4.0.0 across packages
 - `2025-08-23T10:21:58Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC in API gateway
 - `2025-08-23T13:27:11Z` — **Riley Brooks**: fix: Fix animation jank on analytics charts
 - `2025-08-23T13:38:10Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect (#3321)
@@ -44,3 +43,4 @@ Progress: 29357 / 37897
 - `2025-08-25T11:11:15Z` — **Ava Chen**: test: Add contract tests for SCIM endpoints
 - `2025-08-25T11:24:52Z` — **Kai Nakamura**: perf: Improve CDN cache headers for web assets in API gateway
 - `2025-08-25T12:30:51Z` — **Riley Brooks**: Add multi-region failover documentation after incident review
+- `2025-08-25T13:02:04Z` — **Jonah Blake**: Fix mobile deep-link auth redirect for multi-tenant path

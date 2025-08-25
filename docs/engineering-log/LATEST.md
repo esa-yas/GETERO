@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29357
-- when: 2025-08-25T12:30:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29358
+- when: 2025-08-25T13:02:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation after incident review
-- checksum: cf8c755d8d43eae8d9ebfe7305ed5b4f1409e7c654018cb885fe21d3b3d157b9
+- kind: fix
+- message: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: 73e24e0d52f018ee303cd1b561661eb84d15c70ee40856ce34bc53e557454223
