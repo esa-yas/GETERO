@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29346
-- when: 2025-08-25T01:29:28Z
+- commit_index: 29347
+- when: 2025-08-25T06:49:07Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: b8af80b453c1eaae32c3346204fcf143cd247e210c60df68e9d805d4600d90bf
+- kind: test
+- message: Expand security regression pack for RBAC for multi-tenant path
+- checksum: 8f73a9bde23343e05c497eb6d9efc750242c66a5f1a0eb667b5e46415c6b63af
