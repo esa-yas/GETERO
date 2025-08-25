@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29365 / 37897
+Progress: 29366 / 37897
 
-- `2025-08-23T18:46:24Z` — **Diego Alvarez**: feat: Add mobile CRM customer list screens
 - `2025-08-23T20:03:59Z` — **Diego Alvarez**: perf: Tune connection pools under peak load
 - `2025-08-23T20:39:33Z` — **Diego Alvarez**: Add multi-region failover documentation for multi-tenant path
 - `2025-08-23T23:29:02Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants behind feature flag
@@ -44,3 +43,4 @@ Progress: 29365 / 37897
 - `2025-08-25T18:05:04Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
 - `2025-08-25T18:37:15Z` — **Marcus Webb**: docs: Update changelog for 4.0 mature release
 - `2025-08-25T19:34:59Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality with better error codes
+- `2025-08-25T19:59:09Z` — **Riley Brooks**: refactor: Deduplicate shared DTO packages for mobile across packages

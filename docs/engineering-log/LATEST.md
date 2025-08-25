@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29365
-- when: 2025-08-25T19:34:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29366
+- when: 2025-08-25T19:59:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: f5798dcf3677e1e8afdee895cf5383c07d3f836eaf3f72b5d845ada08dee9f64
+- message: refactor: Deduplicate shared DTO packages for mobile across packages
+- checksum: 3c259ad6b12d669f6ae1719029bb9dd445e93af54a7182021be4fa141a76666c
