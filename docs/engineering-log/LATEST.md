@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29362
-- when: 2025-08-25T16:23:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29363
+- when: 2025-08-25T18:05:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants with better error codes
-- checksum: f7089c4b49642d96069dd656373294ebf2c2e5abb20b0e271d8f06826da9566f
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 47ec6dc8e32980c6f6516a0cda4a8640b8830c793ea0af04ffee0b19db8fd495
