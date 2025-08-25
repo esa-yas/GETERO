@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29348
-- when: 2025-08-25T07:56:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29349
+- when: 2025-08-25T08:07:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile for multi-tenant path
-- checksum: faaf54cc1b68ca86ca170a1406f424a88d28b13d9ef14b2111b6e25709a9daca
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: f9cd38b2b4dd2a2627fa03fff741ed2550d3a92d709ff48cab7b2bc08b4f0591

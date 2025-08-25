@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29348 / 37897
+Progress: 29349 / 37897
 
-- `2025-08-22T17:43:36Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants
 - `2025-08-22T17:56:56Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks with better error codes
 - `2025-08-22T19:39:56Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2025-08-22T20:06:20Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes in API gateway
@@ -44,3 +43,4 @@ Progress: 29348 / 37897
 - `2025-08-25T01:29:28Z` — **Kai Nakamura**: Document mobile release signing process
 - `2025-08-25T06:49:07Z` — **Kai Nakamura**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-08-25T07:56:58Z` — **Diego Alvarez**: Deduplicate shared DTO packages for mobile for multi-tenant path
+- `2025-08-25T08:07:59Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes across packages
