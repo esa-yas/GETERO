@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29349
-- when: 2025-08-25T08:07:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29350
+- when: 2025-08-25T08:16:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes across packages
-- checksum: f9cd38b2b4dd2a2627fa03fff741ed2550d3a92d709ff48cab7b2bc08b4f0591
+- kind: docs
+- message: Document mobile release signing process
+- checksum: dd922cbad897a413f13caef88cb08c7f168764e6c80d6263fa9f49c0e0d6ac33
