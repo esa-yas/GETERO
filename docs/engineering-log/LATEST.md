@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29350
-- when: 2025-08-25T08:16:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29351
+- when: 2025-08-25T08:30:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: dd922cbad897a413f13caef88cb08c7f168764e6c80d6263fa9f49c0e0d6ac33
+- kind: perf
+- message: perf: Reduce mobile startup frame cost
+- checksum: 4476a63706e4d4b0899a773b1b14dceae2c04efeb4ef483619fb30a4965bf49a
