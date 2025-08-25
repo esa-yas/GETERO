@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29353
-- when: 2025-08-25T10:30:02Z
+- commit_index: 29354
+- when: 2025-08-25T10:33:56Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 6c42fdadcc7bd38ccd3cfc110236aa267b3cdb0ed755c2ec2dd2fb5f97d80c20
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: db855e81aff22741b084fbe94f278fba80cfc5117a50831bb0342f58194ea558
