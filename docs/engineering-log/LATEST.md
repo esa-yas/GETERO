@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29361
-- when: 2025-08-25T16:21:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29362
+- when: 2025-08-25T16:23:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI behind feature flag
-- checksum: 66a175c4c01f9b6c3012de3533d0457a184b6c80ab025758b7755aacb7cae2a0
+- kind: fix
+- message: Fix export job memory spike on large tenants with better error codes
+- checksum: f7089c4b49642d96069dd656373294ebf2c2e5abb20b0e271d8f06826da9566f
