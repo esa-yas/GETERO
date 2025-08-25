@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29352
-- when: 2025-08-25T10:13:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29353
+- when: 2025-08-25T10:30:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: 7716a5e1972a9b5b02566ce4327696c3fc14fb253d2de73f238aad1cf82fc66c
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 6c42fdadcc7bd38ccd3cfc110236aa267b3cdb0ed755c2ec2dd2fb5f97d80c20
