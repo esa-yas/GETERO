@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29396
-- when: 2025-08-26T20:52:03Z
+- commit_index: 29397
+- when: 2025-08-26T21:12:26Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: c796469a6555e5a3e6677f19989f7bba694ff9a286314c3aec6708154690930f
+- kind: feat
+- message: Add production readiness checklist automation in API gateway
+- checksum: 801571d950f15446a53f17fdf03001bc3366e133e6196ed791ffd4a685007193
