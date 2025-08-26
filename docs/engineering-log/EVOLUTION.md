@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29386 / 37897
+Progress: 29387 / 37897
 
-- `2025-08-25T06:49:07Z` — **Kai Nakamura**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-08-25T07:56:58Z` — **Diego Alvarez**: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2025-08-25T08:07:59Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes across packages
 - `2025-08-25T08:16:57Z` — **Noah Okonkwo**: Document mobile release signing process
@@ -44,3 +43,4 @@ Progress: 29386 / 37897
 - `2025-08-26T12:17:42Z` — **Amira Hassan**: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-08-26T12:34:20Z` — **Theo Martin**: feat: Add mobile AI assistant chat UI across packages
 - `2025-08-26T13:08:20Z` — **Jonah Blake**: refactor: Normalize observability label cardinality for multi-tenant path
+- `2025-08-26T13:53:00Z` — **Jonah Blake**: perf: Improve CDN cache headers for web assets
