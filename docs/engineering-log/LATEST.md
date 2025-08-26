@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29378
-- when: 2025-08-26T07:06:22Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29379
+- when: 2025-08-26T08:24:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards for multi-tenant path
-- checksum: 0795e381cb3ac61d5f9b12f48ee41f816ef52ca4c68fc7603d1e746c4adcfca9
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: 419c96c193a842189c4d323e61c9fed377a905a32358b3f8537805b61932f5a3
