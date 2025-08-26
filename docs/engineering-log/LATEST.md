@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29394
-- when: 2025-08-26T19:06:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29395
+- when: 2025-08-26T19:37:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: 27c31776eba729d7e0670580090c4418b5ad1ea83ba1ffe528f3e18ed8e12db5
+- kind: perf
+- message: Optimize large-tenant CRM export streaming with better error codes
+- checksum: d04f6385d96ddc2f1ed922c33cfc68a45c259fdd75badfd343b6accd6ad63ad6
