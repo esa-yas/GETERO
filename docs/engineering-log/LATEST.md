@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29371
-- when: 2025-08-26T00:14:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29372
+- when: 2025-08-26T01:22:29Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: 60a5ad0b9e43e2cb2f790a53278fb7ec052a2723cfe9d7477cc64572aa878938
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: cabedf004fab21bde1b5a1f5f20adfe58f4bdfe2f72ae5a8748c236278fb48c0
