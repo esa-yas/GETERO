@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29370 / 37897
+Progress: 29371 / 37897
 
-- `2025-08-24T01:31:36Z` — **Noah Okonkwo**: test: Add contract tests for SCIM endpoints
 - `2025-08-24T06:19:59Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout
 - `2025-08-24T06:32:47Z` — **Ava Chen**: Add enterprise SCIM user provisioning stub
 - `2025-08-24T08:07:16Z` — **Priya Nair**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 29370 / 37897
 - `2025-08-25T20:32:48Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect for multi-tenant path
 - `2025-08-25T20:49:06Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-25T21:34:03Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect
+- `2025-08-26T00:14:20Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub in API gateway

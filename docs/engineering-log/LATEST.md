@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29370
-- when: 2025-08-25T21:34:03Z
+- commit_index: 29371
+- when: 2025-08-26T00:14:20Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: cc786bdc29722d70c3029125a9f79347327f10326852ffdb09c615e1844099b5
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub in API gateway
+- checksum: 60a5ad0b9e43e2cb2f790a53278fb7ec052a2723cfe9d7477cc64572aa878938
