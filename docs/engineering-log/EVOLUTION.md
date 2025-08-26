@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29390 / 37897
+Progress: 29391 / 37897
 
-- `2025-08-25T08:30:54Z` — **Sofia Park**: perf: Reduce mobile startup frame cost
 - `2025-08-25T10:13:49Z` — **Sofia Park**: test: Add contract tests for SCIM endpoints
 - `2025-08-25T10:30:02Z` — **Leo Petrov**: Fix Flutter secure storage wipe on logout in API gateway
 - `2025-08-25T10:33:56Z` — **Leo Petrov**: security: Add virus-scan hook interface for uploads
@@ -44,3 +43,4 @@ Progress: 29390 / 37897
 - `2025-08-26T14:04:39Z` — **Ava Chen**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2025-08-26T14:27:55Z` — **Elena Rossi**: Reduce mobile startup frame cost behind feature flag
 - `2025-08-26T15:18:18Z` — **Jonah Blake**: test: Add contract tests for SCIM endpoints behind feature flag
+- `2025-08-26T15:55:11Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan
