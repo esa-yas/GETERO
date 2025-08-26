@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29395 / 37897
+Progress: 29396 / 37897
 
-- `2025-08-25T11:24:52Z` — **Kai Nakamura**: perf: Improve CDN cache headers for web assets in API gateway
 - `2025-08-25T12:30:51Z` — **Riley Brooks**: Add multi-region failover documentation after incident review
 - `2025-08-25T13:02:04Z` — **Jonah Blake**: Fix mobile deep-link auth redirect for multi-tenant path
 - `2025-08-25T13:50:45Z` — **Ava Chen**: Refactor mobile networking interceptors
@@ -44,3 +43,4 @@ Progress: 29395 / 37897
 - `2025-08-26T18:43:44Z` — **Jonah Blake**: docs: Improve operator runbooks for incident response across packages
 - `2025-08-26T19:06:35Z` — **Ava Chen**: Deduplicate shared DTO packages for mobile behind feature flag
 - `2025-08-26T19:37:13Z` — **Sofia Park**: Optimize large-tenant CRM export streaming with better error codes
+- `2025-08-26T20:52:03Z` — **Riley Brooks**: Fix mobile deep-link auth redirect
