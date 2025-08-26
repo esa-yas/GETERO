@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29385
-- when: 2025-08-26T12:34:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29386
+- when: 2025-08-26T13:08:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI across packages
-- checksum: 567104cbcdd5b005e929f1692284b49e869028083749873d4a2476407d1b8a53
+- kind: refactor
+- message: refactor: Normalize observability label cardinality for multi-tenant path
+- checksum: d380b2a60e4634836b516b4b1dbf75334bd87d45cd2407cdc33e83f6eacd9134
