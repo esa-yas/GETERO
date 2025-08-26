@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29387
-- when: 2025-08-26T13:53:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29388
+- when: 2025-08-26T14:04:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 6adf5a548115a5da420fddb79c1ac4ea3435f19370dbccc6f582a117a894a931
+- kind: feat
+- message: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: cca7313cd6329245c825dc93df5cd436c41a0526bf1165ecf5251b2ec2cde962
