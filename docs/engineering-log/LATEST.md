@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29376
-- when: 2025-08-26T06:04:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29377
+- when: 2025-08-26T06:18:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests with better error codes
-- checksum: 1862179a8eefc36ef0de0cad6ed58e9bf3d0d6d5970a43df9b536b3d65ab47da
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: 2f3e4394e711ad9a8ac12068a89e1103acad6b25cc92909f7be5704ef42b4cf2
