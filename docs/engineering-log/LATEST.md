@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29393
-- when: 2025-08-26T18:43:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29394
+- when: 2025-08-26T19:06:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response across packages
-- checksum: eb62e35924cbb385d8237b1cf87b48cc19e2b42737e0e21a9a7095147c474a59
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile behind feature flag
+- checksum: 27c31776eba729d7e0670580090c4418b5ad1ea83ba1ffe528f3e18ed8e12db5
