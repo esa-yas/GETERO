@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29388
-- when: 2025-08-26T14:04:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29389
+- when: 2025-08-26T14:27:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: cca7313cd6329245c825dc93df5cd436c41a0526bf1165ecf5251b2ec2cde962
+- kind: perf
+- message: Reduce mobile startup frame cost behind feature flag
+- checksum: 889f7740d2fbc034364d0805a0f724985e9b1ad8d17e3aaa710b56478ca0fff5
