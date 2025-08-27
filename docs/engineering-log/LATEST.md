@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29425
-- when: 2025-08-27T14:51:59Z
+- commit_index: 29426
+- when: 2025-08-27T15:02:28Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team in API gateway
-- checksum: 7da10aba1699b6537739e4145cbceb5512874c189f04a6f71bebb6ecad1c35cf
+- kind: security
+- message: Enforce step-up auth for role elevation (#3426)
+- checksum: 86f981b4a0f6fa67243cad2e7b568dad84cd91654aa0a90fb5d8a6c7c02bca1b
