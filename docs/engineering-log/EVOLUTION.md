@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29428 / 37897
+Progress: 29429 / 37897
 
-- `2025-08-26T14:27:55Z` — **Elena Rossi**: Reduce mobile startup frame cost behind feature flag
 - `2025-08-26T15:18:18Z` — **Jonah Blake**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2025-08-26T15:55:11Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan
 - `2025-08-26T17:08:50Z` — **Jonah Blake**: refactor: Refactor mobile networking interceptors behind feature flag
@@ -44,3 +43,4 @@ Progress: 29428 / 37897
 - `2025-08-27T15:02:28Z` — **Leo Petrov**: Enforce step-up auth for role elevation (#3426)
 - `2025-08-27T15:06:05Z` — **Elena Rossi**: feat: Add mobile AI assistant chat UI
 - `2025-08-27T15:16:56Z` — **Grace Osei**: feat: Add chaos testing hooks for notification bus
+- `2025-08-27T15:49:59Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints behind feature flag
