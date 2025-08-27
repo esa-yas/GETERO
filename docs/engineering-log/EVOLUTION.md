@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29410 / 37897
+Progress: 29411 / 37897
 
-- `2025-08-26T00:14:20Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-08-26T01:22:29Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes across packages
 - `2025-08-26T02:44:49Z` — **Leo Petrov**: Patch dependency CVE in auth crypto stack
 - `2025-08-26T03:51:48Z` — **Hannah Lind**: docs: Improve operator runbooks for incident response behind feature flag
@@ -44,3 +43,4 @@ Progress: 29410 / 37897
 - `2025-08-27T09:10:57Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants (#3408)
 - `2025-08-27T09:24:55Z` — **Marcus Webb**: Improve CDN cache headers for web assets in API gateway
 - `2025-08-27T09:27:24Z` — **Leo Petrov**: Add advanced rate limit tiers per plan
+- `2025-08-27T09:45:21Z` — **Priya Nair**: test: Add e2e smoke for production compose profile with better error codes

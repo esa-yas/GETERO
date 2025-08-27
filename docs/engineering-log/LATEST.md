@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29410
-- when: 2025-08-27T09:27:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29411
+- when: 2025-08-27T09:45:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: e7b02101c46d26d7db7b8f60f5c88a39941b97adec1dc5ee800aaacb6afb239c
+- kind: test
+- message: test: Add e2e smoke for production compose profile with better error codes
+- checksum: 5776c57197bdefee3cb0232402e8ff51a6ccbfdc69d389f3f9ccca12172c7f50
