@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29399
-- when: 2025-08-27T00:37:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29400
+- when: 2025-08-27T01:17:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: fd3495f9fa2af77ee7b5ccb96d219be7ab63c6eeb3d70abea166d48dd9fec497
+- message: Add Flutter mobile authentication flow
+- checksum: 64c0fed705cf0a082ad134d6ec30a34990f38b0be6afeb582a869ce00c4fc48a
