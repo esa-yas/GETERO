@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29426
-- when: 2025-08-27T15:02:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29427
+- when: 2025-08-27T15:06:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation (#3426)
-- checksum: 86f981b4a0f6fa67243cad2e7b568dad84cd91654aa0a90fb5d8a6c7c02bca1b
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI
+- checksum: 80ce7fdb8f9b69bcd88c7c776e6a105362774c1b360d9e8166988c974492b550
