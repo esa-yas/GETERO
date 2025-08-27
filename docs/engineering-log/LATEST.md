@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29438
-- when: 2025-08-27T20:23:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29439
+- when: 2025-08-27T20:34:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: ce9feb69c67a87a78ef204dcaa36c6de2f6bc2f3879716a6e9027fc8db0e8203
+- kind: chore
+- message: Refresh dependency audit suppressions (#3439)
+- checksum: 894686eede28aaeed5439a673a8b4559ceaad0400a62222bbeb926da52cd0f94
