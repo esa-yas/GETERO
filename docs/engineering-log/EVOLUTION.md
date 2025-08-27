@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29422 / 37897
+Progress: 29423 / 37897
 
-- `2025-08-26T10:27:15Z` — **Amira Hassan**: feat: Add mobile offline cache for task boards across packages
 - `2025-08-26T12:17:42Z` — **Amira Hassan**: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-08-26T12:34:20Z` — **Theo Martin**: feat: Add mobile AI assistant chat UI across packages
 - `2025-08-26T13:08:20Z` — **Jonah Blake**: refactor: Normalize observability label cardinality for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 29422 / 37897
 - `2025-08-27T12:30:02Z` — **Grace Osei**: feat: Add bulk data export jobs with audit trail in API gateway
 - `2025-08-27T12:30:26Z` — **Ava Chen**: chore: Align semantic version to 4.0.0
 - `2025-08-27T12:46:15Z` — **Grace Osei**: test: Add Flutter widget tests for login brand in API gateway
+- `2025-08-27T13:44:48Z` — **Leo Petrov**: Expand security regression pack for RBAC behind feature flag
