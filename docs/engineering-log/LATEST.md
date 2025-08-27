@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29406
-- when: 2025-08-27T09:09:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29407
+- when: 2025-08-27T09:10:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens after incident review
-- checksum: a0ac648be313e2a1203ec11d05f240ba1c498b2b1ed132774d4d4bafc062b41d
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
+- checksum: a6a64775e5cdd78e885cee79b7bd8ad1d0c25e8f0a6ad04d28a38c25c58f99be
