@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29427
-- when: 2025-08-27T15:06:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29428
+- when: 2025-08-27T15:16:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: 80ce7fdb8f9b69bcd88c7c776e6a105362774c1b360d9e8166988c974492b550
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 83f8fca407be559d5cde8382460eb94cffa9e5ae8460749eebef5a66ccb13523
