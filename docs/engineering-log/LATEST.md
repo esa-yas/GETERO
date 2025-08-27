@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29407
-- when: 2025-08-27T09:10:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29408
+- when: 2025-08-27T09:10:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
-- checksum: a6a64775e5cdd78e885cee79b7bd8ad1d0c25e8f0a6ad04d28a38c25c58f99be
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants (#3408)
+- checksum: ce8f5a962812fce11435d478beefcef9177c8ce78f6c790b46153c7ca920bb2b

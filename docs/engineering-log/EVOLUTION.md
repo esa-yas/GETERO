@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29407 / 37897
+Progress: 29408 / 37897
 
-- `2025-08-25T20:32:48Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect for multi-tenant path
 - `2025-08-25T20:49:06Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-08-25T21:34:03Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect
 - `2025-08-26T00:14:20Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub in API gateway
@@ -44,3 +43,4 @@ Progress: 29407 / 37897
 - `2025-08-27T08:03:25Z` — **Kai Nakamura**: feat: Add multi-region failover documentation (#3405)
 - `2025-08-27T09:09:58Z` — **Jonah Blake**: feat: Add mobile CRM customer list screens after incident review
 - `2025-08-27T09:10:41Z` — **Ava Chen**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
+- `2025-08-27T09:10:57Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants (#3408)
