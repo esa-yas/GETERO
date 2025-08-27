@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29432
-- when: 2025-08-27T18:31:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29433
+- when: 2025-08-27T18:54:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration for multi-tenant path
-- checksum: 3d7f2a0e312a3a9470b294a5694b6c7ed0a41a61ca04d477e5800bcd1798f71d
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice for multi-tenant path
+- checksum: e208274e59bfae246cf79e00932e5641e5d0af4da9f7e15b8f8cbb4265545b1d
