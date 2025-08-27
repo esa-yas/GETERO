@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29430
-- when: 2025-08-27T16:50:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29431
+- when: 2025-08-27T17:36:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores across packages
-- checksum: fee933fe4167fddf3cb00259b887ce1799f17e21512e2061a3a6ed26b673a85e
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 3aeabf212e76a74877222b96c89f76441a511e3b87e4b62fe2d54688a6d6973e
