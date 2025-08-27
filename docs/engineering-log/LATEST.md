@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29404
-- when: 2025-08-27T07:58:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29405
+- when: 2025-08-27T08:03:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: c36a92ab991f6b4ac13d09b6fa8a2790b3bf66e6b4305af6b10d30b50ae7c904
+- kind: feat
+- message: feat: Add multi-region failover documentation (#3405)
+- checksum: a10dcc955b68affed6c150809051953dc77c01766bac5e244c6dc822a08e73d5
