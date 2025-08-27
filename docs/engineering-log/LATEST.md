@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29405
-- when: 2025-08-27T08:03:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29406
+- when: 2025-08-27T09:09:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add multi-region failover documentation (#3405)
-- checksum: a10dcc955b68affed6c150809051953dc77c01766bac5e244c6dc822a08e73d5
+- message: feat: Add mobile CRM customer list screens after incident review
+- checksum: a0ac648be313e2a1203ec11d05f240ba1c498b2b1ed132774d4d4bafc062b41d
