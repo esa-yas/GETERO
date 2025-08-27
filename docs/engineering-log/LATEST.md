@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29437
-- when: 2025-08-27T20:12:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29438
+- when: 2025-08-27T20:23:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: 20470cb5c69b9e18afd075f812691e3d9d86c16003545a5116ce7bb4733b1aae
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: ce9feb69c67a87a78ef204dcaa36c6de2f6bc2f3879716a6e9027fc8db0e8203
