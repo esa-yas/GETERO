@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29403
-- when: 2025-08-27T04:02:52Z
+- commit_index: 29404
+- when: 2025-08-27T07:58:25Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks in API gateway
-- checksum: d56471f177b59480942bd81cd714ced82fa4e3b5d96b7a3e4e6322ebc1f0d64a
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: c36a92ab991f6b4ac13d09b6fa8a2790b3bf66e6b4305af6b10d30b50ae7c904

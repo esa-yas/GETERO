@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29403 / 37897
+Progress: 29404 / 37897
 
-- `2025-08-25T18:37:15Z` — **Marcus Webb**: docs: Update changelog for 4.0 mature release
 - `2025-08-25T19:34:59Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality with better error codes
 - `2025-08-25T19:59:09Z` — **Riley Brooks**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2025-08-25T20:14:48Z` — **Jonah Blake**: Add mobile AI assistant chat UI (#3367)
@@ -44,3 +43,4 @@ Progress: 29403 / 37897
 - `2025-08-27T02:24:33Z` — **Leo Petrov**: Improve operator runbooks for incident response with better error codes
 - `2025-08-27T03:15:32Z` — **Leo Petrov**: Improve operator runbooks for incident response after incident review
 - `2025-08-27T04:02:52Z` — **Priya Nair**: feat: Add certificate PDF render pipeline hooks in API gateway
+- `2025-08-27T07:58:25Z` — **Priya Nair**: perf: Tune connection pools under peak load
