@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29409
-- when: 2025-08-27T09:24:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29410
+- when: 2025-08-27T09:27:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets in API gateway
-- checksum: 4858c86e85c5085e98d15be20822eaf3f9404fd08f6e02830900669a2f52419e
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: e7b02101c46d26d7db7b8f60f5c88a39941b97adec1dc5ee800aaacb6afb239c
