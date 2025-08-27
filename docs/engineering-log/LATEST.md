@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29434
-- when: 2025-08-27T19:14:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29435
+- when: 2025-08-27T19:29:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: c2b9b2eda31e71f599af950f8d7162c2e283cdc01da1128f83d1e3f9d96ae9ef
+- message: refactor: Simplify release train documentation structure
+- checksum: 0d2216721682d1c69ce2359d8923af8c526dc285096be8cb3138b681400bb106
