@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29435
-- when: 2025-08-27T19:29:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29436
+- when: 2025-08-27T19:43:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 0d2216721682d1c69ce2359d8923af8c526dc285096be8cb3138b681400bb106
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 (#3436)
+- checksum: 0b1d395de74630f1ceb2316570fe35c6f78e63935bf9390d0d917535ff50d52f

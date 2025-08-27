@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29435 / 37897
+Progress: 29436 / 37897
 
-- `2025-08-26T20:52:03Z` — **Riley Brooks**: Fix mobile deep-link auth redirect
 - `2025-08-26T21:12:26Z` — **Riley Brooks**: Add production readiness checklist automation in API gateway
 - `2025-08-26T22:42:43Z` — **Diego Alvarez**: refactor: Refactor mobile networking interceptors
 - `2025-08-27T00:37:44Z` — **Noah Okonkwo**: feat: Add certificate PDF render pipeline hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 29435 / 37897
 - `2025-08-27T18:54:53Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice for multi-tenant path
 - `2025-08-27T19:14:37Z` — **Marcus Webb**: Consolidate entitlement checks across modules
 - `2025-08-27T19:29:04Z` — **Noah Okonkwo**: refactor: Simplify release train documentation structure
+- `2025-08-27T19:43:36Z` — **Marcus Webb**: chore: Align semantic version to 4.0.0 (#3436)
