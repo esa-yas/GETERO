@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29413
-- when: 2025-08-27T10:53:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29414
+- when: 2025-08-27T10:57:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks after incident review
-- checksum: 40d8af33c73f4b19971bfb301fff23af8de0c1002635b504c35c7818ceb7592c
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 50149e56d281151671a43555f2276b95e60e47d527758b79942ff58a86b25f39
