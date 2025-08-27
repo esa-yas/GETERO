@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29439
-- when: 2025-08-27T20:34:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29440
+- when: 2025-08-27T21:48:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#3439)
-- checksum: 894686eede28aaeed5439a673a8b4559ceaad0400a62222bbeb926da52cd0f94
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 2d0f837d99c380e6bccd73d516b5eac0cc017f4508835e92188cfc87fd8ed7fd
