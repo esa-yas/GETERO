@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29444
-- when: 2025-08-28T00:06:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29445
+- when: 2025-08-28T00:26:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests with better error codes
-- checksum: 6e5073c97d510b48d545a442f91788e14359a0f1ff67f78432d9d18bef88c50d
+- kind: refactor
+- message: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: 4e3a8c3262bc9da4da4e4d83e2b17e9874e531ea1541f18433ba2add409b7c52
