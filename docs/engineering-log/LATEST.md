@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29456
-- when: 2025-08-28T11:01:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29457
+- when: 2025-08-28T11:11:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 544db2e90814ad95f26566a3da0134ca5a6c4e598f1c2e1c0767a96195a72e79
+- kind: feat
+- message: Add mobile offline cache for task boards (#3457)
+- checksum: f7490e2a6306d947d607671f68d1df0b472b1680850804ca26131aefdf3c6029
