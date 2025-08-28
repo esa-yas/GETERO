@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29467
-- when: 2025-08-28T17:13:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29468
+- when: 2025-08-28T17:47:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality after incident review
-- checksum: 618bab449389ac59a50ac392bef49f63052238d9b1a6a2ccc304b86885f368c0
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming behind feature flag
+- checksum: f7a449bf13307f62e71f250dbe48f04ad3fe0dedf42035ac81bd73ed484c3c8d
