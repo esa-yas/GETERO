@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29449
-- when: 2025-08-28T08:36:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29450
+- when: 2025-08-28T09:12:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: 13bfc81fbdfc79539829781645594696346ac15b8f246f76d50440e1730d5bca
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: d853065b957ce207b267a07891d47df2e70ee8706407527bfb7b972107d7d464
