@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29475
-- when: 2025-08-28T20:53:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29476
+- when: 2025-08-28T22:52:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints across packages
-- checksum: 4d352a01bd990f8848c83528546b75f64a76e10c672bdeaa8eb51e7133f124d9
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: b7725a3b9aa57e5072400059b6882079ac7517ece4c292ee03124e0fbd76eb12
