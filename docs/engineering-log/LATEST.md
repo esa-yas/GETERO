@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29447
-- when: 2025-08-28T07:37:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29448
+- when: 2025-08-28T08:03:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules with better error codes
-- checksum: 58f9f50da219ebbce06b0407484bd11b30918c50e7662269b3db12083121d1a7
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan with better error codes
+- checksum: f384e660c46d680bba9ef07fd5924e71e74579ddc0a95986f20248ca1ae709a5
