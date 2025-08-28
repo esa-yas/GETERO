@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29453 / 37897
+Progress: 29454 / 37897
 
-- `2025-08-27T10:57:39Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints
 - `2025-08-27T11:23:13Z` — **Amira Hassan**: feat: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2025-08-27T11:38:25Z` — **Riley Brooks**: Update CODEOWNERS for mobile team across packages
 - `2025-08-27T12:19:38Z` — **Jonah Blake**: Fix animation jank on analytics charts after incident review
@@ -44,3 +43,4 @@ Progress: 29453 / 37897
 - `2025-08-28T09:44:54Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0
 - `2025-08-28T10:08:37Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice
 - `2025-08-28T10:29:33Z` — **Amira Hassan**: docs: Document mobile release signing process
+- `2025-08-28T10:39:31Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants with better error codes
