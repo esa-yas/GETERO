@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29460
-- when: 2025-08-28T13:02:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29461
+- when: 2025-08-28T13:16:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration behind feature flag
-- checksum: 6e79c1668a5b1e57fb70adb7782feb76e0c76fa1ca92fcecee1a9485ffde29bd
+- kind: refactor
+- message: Normalize observability label cardinality with better error codes
+- checksum: e93695a4f3879c659c8982f85d12bc9fce25d349f3fa8a7ada70c58a65300f25
