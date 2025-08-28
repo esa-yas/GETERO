@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29451 / 37897
+Progress: 29452 / 37897
 
-- `2025-08-27T10:19:13Z` — **Noah Okonkwo**: Optimize large-tenant CRM export streaming
 - `2025-08-27T10:53:47Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks after incident review
 - `2025-08-27T10:57:39Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints
 - `2025-08-27T11:23:13Z` — **Amira Hassan**: feat: Add advanced SSO OIDC enterprise mappings with better error codes
@@ -44,3 +43,4 @@ Progress: 29451 / 37897
 - `2025-08-28T08:36:46Z` — **Jonah Blake**: Consolidate entitlement checks across modules
 - `2025-08-28T09:12:40Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants
 - `2025-08-28T09:44:54Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0
+- `2025-08-28T10:08:37Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice
