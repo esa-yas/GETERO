@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29461
-- when: 2025-08-28T13:16:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29462
+- when: 2025-08-28T13:30:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality with better error codes
-- checksum: e93695a4f3879c659c8982f85d12bc9fce25d349f3fa8a7ada70c58a65300f25
+- kind: docs
+- message: Document mobile release signing process for multi-tenant path
+- checksum: 111f504bd0ad29beddab6fc163aee154bfea9999b61f53ccb299d550d12bc566

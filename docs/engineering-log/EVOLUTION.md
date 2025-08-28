@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29461 / 37897
+Progress: 29462 / 37897
 
-- `2025-08-27T12:46:15Z` — **Grace Osei**: test: Add Flutter widget tests for login brand in API gateway
 - `2025-08-27T13:44:48Z` — **Leo Petrov**: Expand security regression pack for RBAC behind feature flag
 - `2025-08-27T14:39:58Z` — **Leo Petrov**: Simplify release train documentation structure (#3424)
 - `2025-08-27T14:51:59Z` — **Leo Petrov**: chore: Update CODEOWNERS for mobile team in API gateway
@@ -44,3 +43,4 @@ Progress: 29461 / 37897
 - `2025-08-28T12:56:28Z` — **Sofia Park**: refactor: Consolidate entitlement checks across modules (#3459)
 - `2025-08-28T13:02:23Z` — **Diego Alvarez**: Add AI automation agent orchestration behind feature flag
 - `2025-08-28T13:16:27Z` — **Hannah Lind**: Normalize observability label cardinality with better error codes
+- `2025-08-28T13:30:06Z` — **Marcus Webb**: Document mobile release signing process for multi-tenant path
