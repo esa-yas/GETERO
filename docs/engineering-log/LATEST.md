@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29446
-- when: 2025-08-28T05:34:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29447
+- when: 2025-08-28T07:37:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: 728f31a5f898d95cc454ad6f0a8b2ffd3f837dfd049002c18c3d1cccad935699
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules with better error codes
+- checksum: 58f9f50da219ebbce06b0407484bd11b30918c50e7662269b3db12083121d1a7
