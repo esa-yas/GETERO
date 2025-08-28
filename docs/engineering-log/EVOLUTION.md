@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29445 / 37897
+Progress: 29446 / 37897
 
-- `2025-08-27T09:09:58Z` — **Jonah Blake**: feat: Add mobile CRM customer list screens after incident review
 - `2025-08-27T09:10:41Z` — **Ava Chen**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2025-08-27T09:10:57Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants (#3408)
 - `2025-08-27T09:24:55Z` — **Marcus Webb**: Improve CDN cache headers for web assets in API gateway
@@ -44,3 +43,4 @@ Progress: 29445 / 37897
 - `2025-08-27T23:44:18Z` — **Grace Osei**: Add Flutter widget tests for login brand after incident review
 - `2025-08-28T00:06:05Z` — **Sofia Park**: Strengthen tenant isolation integration tests with better error codes
 - `2025-08-28T00:26:07Z` — **Theo Martin**: Consolidate entitlement checks across modules for multi-tenant path
+- `2025-08-28T05:34:20Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail
