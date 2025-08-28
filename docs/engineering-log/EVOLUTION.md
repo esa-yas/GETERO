@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29465 / 37897
+Progress: 29466 / 37897
 
-- `2025-08-27T15:02:28Z` — **Leo Petrov**: Enforce step-up auth for role elevation (#3426)
 - `2025-08-27T15:06:05Z` — **Elena Rossi**: feat: Add mobile AI assistant chat UI
 - `2025-08-27T15:16:56Z` — **Grace Osei**: feat: Add chaos testing hooks for notification bus
 - `2025-08-27T15:49:59Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints behind feature flag
@@ -44,3 +43,4 @@ Progress: 29465 / 37897
 - `2025-08-28T15:06:26Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes across packages
 - `2025-08-28T15:40:21Z` — **Leo Petrov**: test: Expand security regression pack for RBAC in API gateway
 - `2025-08-28T16:19:59Z` — **Leo Petrov**: Add chaos testing hooks for notification bus for multi-tenant path
+- `2025-08-28T16:59:01Z` — **Leo Petrov**: Add e2e smoke for production compose profile
