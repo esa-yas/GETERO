@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29468
-- when: 2025-08-28T17:47:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29469
+- when: 2025-08-28T19:05:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming behind feature flag
-- checksum: f7a449bf13307f62e71f250dbe48f04ad3fe0dedf42035ac81bd73ed484c3c8d
+- kind: fix
+- message: Fix export job memory spike on large tenants across packages
+- checksum: 0dac531cf879969dcdead1af3bd2ffbe3f90c3e4c4ab59a27fa8109c65bb7387

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29468 / 37897
+Progress: 29469 / 37897
 
-- `2025-08-27T15:49:59Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2025-08-27T16:50:32Z` — **Hannah Lind**: Add customer success health scores across packages
 - `2025-08-27T17:36:25Z` — **Priya Nair**: Tune connection pools under peak load
 - `2025-08-27T18:31:59Z` — **Riley Brooks**: feat: Add AI automation agent orchestration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 29468 / 37897
 - `2025-08-28T16:59:01Z` — **Leo Petrov**: Add e2e smoke for production compose profile
 - `2025-08-28T17:13:57Z` — **Leo Petrov**: refactor: Normalize observability label cardinality after incident review
 - `2025-08-28T17:47:50Z` — **Marcus Webb**: perf: Optimize large-tenant CRM export streaming behind feature flag
+- `2025-08-28T19:05:48Z` — **Hannah Lind**: Fix export job memory spike on large tenants across packages
