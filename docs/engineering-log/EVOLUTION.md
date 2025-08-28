@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29472 / 37897
+Progress: 29473 / 37897
 
-- `2025-08-27T18:54:53Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice for multi-tenant path
 - `2025-08-27T19:14:37Z` — **Marcus Webb**: Consolidate entitlement checks across modules
 - `2025-08-27T19:29:04Z` — **Noah Okonkwo**: refactor: Simplify release train documentation structure
 - `2025-08-27T19:43:36Z` — **Marcus Webb**: chore: Align semantic version to 4.0.0 (#3436)
@@ -44,3 +43,4 @@ Progress: 29472 / 37897
 - `2025-08-28T19:17:22Z` — **Diego Alvarez**: Add advanced SSO OIDC enterprise mappings for multi-tenant path
 - `2025-08-28T19:29:02Z` — **Diego Alvarez**: feat: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2025-08-28T19:48:44Z` — **Riley Brooks**: Rotate example secrets and document vault usage
+- `2025-08-28T20:08:45Z` — **Riley Brooks**: Fix mobile deep-link auth redirect

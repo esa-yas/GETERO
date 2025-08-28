@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29472
-- when: 2025-08-28T19:48:44Z
+- commit_index: 29473
+- when: 2025-08-28T20:08:45Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 40d4aacce6255b184834cfb9743c4cd32cd917b1131152ff5be1b34d0f8a5b54
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 8ca281539c1f5fdfbbceecbc651a39e964d6b02e8a0e52bfe9dbe06f56890074
