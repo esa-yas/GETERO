@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29463 / 37897
+Progress: 29464 / 37897
 
-- `2025-08-27T14:39:58Z` — **Leo Petrov**: Simplify release train documentation structure (#3424)
 - `2025-08-27T14:51:59Z` — **Leo Petrov**: chore: Update CODEOWNERS for mobile team in API gateway
 - `2025-08-27T15:02:28Z` — **Leo Petrov**: Enforce step-up auth for role elevation (#3426)
 - `2025-08-27T15:06:05Z` — **Elena Rossi**: feat: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 29463 / 37897
 - `2025-08-28T13:16:27Z` — **Hannah Lind**: Normalize observability label cardinality with better error codes
 - `2025-08-28T13:30:06Z` — **Marcus Webb**: Document mobile release signing process for multi-tenant path
 - `2025-08-28T15:06:26Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes across packages
+- `2025-08-28T15:40:21Z` — **Leo Petrov**: test: Expand security regression pack for RBAC in API gateway
