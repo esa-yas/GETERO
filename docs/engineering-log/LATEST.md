@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29462
-- when: 2025-08-28T13:30:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29463
+- when: 2025-08-28T15:06:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process for multi-tenant path
-- checksum: 111f504bd0ad29beddab6fc163aee154bfea9999b61f53ccb299d550d12bc566
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: c07f0c478891937f112782c15751a02415d48c84203c2b67e514fd7d8dab3611
