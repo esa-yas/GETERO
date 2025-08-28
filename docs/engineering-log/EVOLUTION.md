@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29450 / 37897
+Progress: 29451 / 37897
 
-- `2025-08-27T09:45:21Z` — **Priya Nair**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-08-27T10:19:13Z` — **Noah Okonkwo**: Optimize large-tenant CRM export streaming
 - `2025-08-27T10:53:47Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks after incident review
 - `2025-08-27T10:57:39Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 29450 / 37897
 - `2025-08-28T08:03:02Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan with better error codes
 - `2025-08-28T08:36:46Z` — **Jonah Blake**: Consolidate entitlement checks across modules
 - `2025-08-28T09:12:40Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants
+- `2025-08-28T09:44:54Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0
