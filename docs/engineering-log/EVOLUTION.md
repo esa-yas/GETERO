@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29490 / 37897
+Progress: 29491 / 37897
 
-- `2025-08-28T09:44:54Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0
 - `2025-08-28T10:08:37Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice
 - `2025-08-28T10:29:33Z` — **Amira Hassan**: docs: Document mobile release signing process
 - `2025-08-28T10:39:31Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants with better error codes
@@ -44,3 +43,4 @@ Progress: 29490 / 37897
 - `2025-08-29T14:06:55Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus
 - `2025-08-29T14:11:12Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-08-29T14:15:13Z` — **Sofia Park**: Reduce mobile startup frame cost (#3490)
+- `2025-08-29T14:26:43Z` — **Sofia Park**: Add chaos suite for redis failover path

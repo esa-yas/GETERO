@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29490
-- when: 2025-08-29T14:15:13Z
+- commit_index: 29491
+- when: 2025-08-29T14:26:43Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost (#3490)
-- checksum: b864b88c76d9503b43cdb84dfc102c5a99aa2b1d48bf2b6b217b74f193e4fb2a
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 0b12ccccefba32b6e25942e2d23b6fd2b18799e1a6c8342c56c19afd905c099e
