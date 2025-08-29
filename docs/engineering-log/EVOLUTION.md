@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29477 / 37897
+Progress: 29478 / 37897
 
-- `2025-08-27T20:23:27Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-08-27T20:34:00Z` — **Jonah Blake**: Refresh dependency audit suppressions (#3439)
 - `2025-08-27T21:48:26Z` — **Leo Petrov**: test: Add contract tests for SCIM endpoints
 - `2025-08-27T22:15:52Z` — **Riley Brooks**: test: Add chaos suite for redis failover path (#3441)
@@ -44,3 +43,4 @@ Progress: 29477 / 37897
 - `2025-08-28T20:53:32Z` — **Priya Nair**: Add contract tests for SCIM endpoints across packages
 - `2025-08-28T22:52:42Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants
 - `2025-08-29T02:11:03Z` — **Theo Martin**: Upgrade Flutter SDK constraints
+- `2025-08-29T07:11:26Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile (#3478)
