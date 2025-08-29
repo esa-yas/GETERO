@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29484
-- when: 2025-08-29T09:47:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29485
+- when: 2025-08-29T12:48:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints behind feature flag
-- checksum: ca99e859cbf43c54a55361b5a54b94bc1cc9b094a06be9524abeba18f15ee673
+- kind: feat
+- message: Add Flutter mobile authentication flow (#3485)
+- checksum: 7d99fade5c7cfe0d8ada5efef144c5fdd24ecf3d3b0b90825d01b1e18dc50768
