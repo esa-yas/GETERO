@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29476 / 37897
+Progress: 29477 / 37897
 
-- `2025-08-27T20:12:06Z` — **Theo Martin**: feat: Add production readiness checklist automation
 - `2025-08-27T20:23:27Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-08-27T20:34:00Z` — **Jonah Blake**: Refresh dependency audit suppressions (#3439)
 - `2025-08-27T21:48:26Z` — **Leo Petrov**: test: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 29476 / 37897
 - `2025-08-28T20:27:23Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests behind feature flag
 - `2025-08-28T20:53:32Z` — **Priya Nair**: Add contract tests for SCIM endpoints across packages
 - `2025-08-28T22:52:42Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants
+- `2025-08-29T02:11:03Z` — **Theo Martin**: Upgrade Flutter SDK constraints
