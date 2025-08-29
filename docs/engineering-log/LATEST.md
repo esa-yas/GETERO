@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29489
-- when: 2025-08-29T14:11:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29490
+- when: 2025-08-29T14:15:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: 3eabe5a2b0414beb625d02430f8853fc492668eaf2dd548f08e4222e92f5c6c6
+- kind: perf
+- message: Reduce mobile startup frame cost (#3490)
+- checksum: b864b88c76d9503b43cdb84dfc102c5a99aa2b1d48bf2b6b217b74f193e4fb2a
