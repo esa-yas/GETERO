@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29482
-- when: 2025-08-29T08:24:12Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29483
+- when: 2025-08-29T09:25:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks after incident review
-- checksum: 8c338533dbb1983bd233a42aa0f6271a46d7aaa040df026b58bc2ad3297b5ea6
+- message: Add session device management policies across packages
+- checksum: 4027c05695f767cd485f8f11a96f0c80f09162703fbcd6bbe655af3124f515cf
