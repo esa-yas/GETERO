@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29488 / 37897
+Progress: 29489 / 37897
 
-- `2025-08-28T08:36:46Z` — **Jonah Blake**: Consolidate entitlement checks across modules
 - `2025-08-28T09:12:40Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants
 - `2025-08-28T09:44:54Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0
 - `2025-08-28T10:08:37Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice
@@ -44,3 +43,4 @@ Progress: 29488 / 37897
 - `2025-08-29T13:14:01Z` — **Amira Hassan**: refactor: Refactor mobile networking interceptors
 - `2025-08-29T13:39:13Z` — **Ava Chen**: chore: Refresh dependency audit suppressions
 - `2025-08-29T14:06:55Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus
+- `2025-08-29T14:11:12Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
