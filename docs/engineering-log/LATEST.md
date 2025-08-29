@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29498
-- when: 2025-08-29T18:13:57Z
+- commit_index: 29499
+- when: 2025-08-29T18:37:04Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost
-- checksum: 61e494220fff006635968407f39f04107740d74597912e52245a7652d3b622c8
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow behind feature flag
+- checksum: 6ca470c09bf8827627a1195a8de30cb2f27b8f56c8c5a8b83d97bc94cff34f92
