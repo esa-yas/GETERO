@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29487
-- when: 2025-08-29T13:39:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29488
+- when: 2025-08-29T14:06:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: 547cead1ff567adedb6881465a80a2dfa3329063d471eb21592037b1f423d246
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 4a5393370b02f88281db20f7175f02a24421071fd38c15e9c783986af3dad250
