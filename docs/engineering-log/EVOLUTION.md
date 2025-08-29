@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29483 / 37897
+Progress: 29484 / 37897
 
-- `2025-08-28T00:06:05Z` — **Sofia Park**: Strengthen tenant isolation integration tests with better error codes
 - `2025-08-28T00:26:07Z` — **Theo Martin**: Consolidate entitlement checks across modules for multi-tenant path
 - `2025-08-28T05:34:20Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail
 - `2025-08-28T07:37:16Z` — **Noah Okonkwo**: refactor: Consolidate entitlement checks across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 29483 / 37897
 - `2025-08-29T08:19:10Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow
 - `2025-08-29T08:24:12Z` — **Amira Hassan**: feat: Add certificate PDF render pipeline hooks after incident review
 - `2025-08-29T09:25:51Z` — **Elena Rossi**: Add session device management policies across packages
+- `2025-08-29T09:47:57Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints behind feature flag
