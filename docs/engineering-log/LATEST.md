@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29497
-- when: 2025-08-29T17:40:19Z
+- commit_index: 29498
+- when: 2025-08-29T18:13:57Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation for multi-tenant path
-- checksum: f83423d7c0687c189efc90fc427bc67075c98143e2b03b1e2742e5bbed4a359d
+- kind: perf
+- message: Reduce mobile startup frame cost
+- checksum: 61e494220fff006635968407f39f04107740d74597912e52245a7652d3b622c8
