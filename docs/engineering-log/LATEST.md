@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29503
-- when: 2025-08-30T09:06:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29504
+- when: 2025-08-30T09:23:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation in API gateway
-- checksum: aa957443e4ffb70b2bb18af526b4c98493bc7365b6174fddbe6be9a647afacdd
+- kind: refactor
+- message: Simplify release train documentation structure (#3504)
+- checksum: 5d0812efe710e14683e87ae540e36828ae998f0530d4c4f8abf9d7d308a20713

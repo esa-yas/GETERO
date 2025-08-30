@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29503 / 37897
+Progress: 29504 / 37897
 
-- `2025-08-28T15:40:21Z` — **Leo Petrov**: test: Expand security regression pack for RBAC in API gateway
 - `2025-08-28T16:19:59Z` — **Leo Petrov**: Add chaos testing hooks for notification bus for multi-tenant path
 - `2025-08-28T16:59:01Z` — **Leo Petrov**: Add e2e smoke for production compose profile
 - `2025-08-28T17:13:57Z` — **Leo Petrov**: refactor: Normalize observability label cardinality after incident review
@@ -44,3 +43,4 @@ Progress: 29503 / 37897
 - `2025-08-29T22:05:28Z` — **Elena Rossi**: Add virus-scan hook interface for uploads across packages
 - `2025-08-30T00:39:18Z` — **Elena Rossi**: refactor: Consolidate entitlement checks across modules
 - `2025-08-30T09:06:37Z` — **Noah Okonkwo**: Add multi-region failover documentation in API gateway
+- `2025-08-30T09:23:49Z` — **Kai Nakamura**: Simplify release train documentation structure (#3504)
