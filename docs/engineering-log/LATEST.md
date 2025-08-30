@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29510
-- when: 2025-08-30T16:47:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29511
+- when: 2025-08-30T17:36:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile after incident review
-- checksum: f748861b63590c7869626d6649f96c98a0e2b7c76d7c196db68745d7fdb1bda6
+- kind: perf
+- message: Shard audit log partitions by month
+- checksum: 96d630b67c852763a11877c741117836ae033b76d469ab6f9bad61dba36079cf
