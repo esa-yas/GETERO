@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29502
-- when: 2025-08-30T00:39:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29503
+- when: 2025-08-30T09:06:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 9ab554470d54594a5e3c466024a170714c6a1290d3be6ec03e8318dd7cbb297f
+- kind: feat
+- message: Add multi-region failover documentation in API gateway
+- checksum: aa957443e4ffb70b2bb18af526b4c98493bc7365b6174fddbe6be9a647afacdd
