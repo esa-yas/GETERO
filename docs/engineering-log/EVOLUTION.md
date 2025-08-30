@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29509 / 37897
+Progress: 29510 / 37897
 
-- `2025-08-28T19:17:22Z` — **Diego Alvarez**: Add advanced SSO OIDC enterprise mappings for multi-tenant path
 - `2025-08-28T19:29:02Z` — **Diego Alvarez**: feat: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2025-08-28T19:48:44Z` — **Riley Brooks**: Rotate example secrets and document vault usage
 - `2025-08-28T20:08:45Z` — **Riley Brooks**: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 29509 / 37897
 - `2025-08-30T13:00:04Z` — **Amira Hassan**: Finalize production readiness guide
 - `2025-08-30T13:23:13Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-08-30T15:27:20Z` — **Ava Chen**: Tune connection pools under peak load
+- `2025-08-30T16:47:19Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile after incident review

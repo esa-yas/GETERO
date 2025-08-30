@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29509
-- when: 2025-08-30T15:27:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29510
+- when: 2025-08-30T16:47:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load
-- checksum: 1d582fac239fc057c80a6f3c80523b70b864dd2a3dba3d7791a71ad45b11f85d
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile after incident review
+- checksum: f748861b63590c7869626d6649f96c98a0e2b7c76d7c196db68745d7fdb1bda6
