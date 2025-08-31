@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29512 / 37897
+Progress: 29513 / 37897
 
-- `2025-08-28T20:08:45Z` — **Riley Brooks**: Fix mobile deep-link auth redirect
 - `2025-08-28T20:27:23Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests behind feature flag
 - `2025-08-28T20:53:32Z` — **Priya Nair**: Add contract tests for SCIM endpoints across packages
 - `2025-08-28T22:52:42Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 29512 / 37897
 - `2025-08-30T16:47:19Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2025-08-30T17:36:32Z` — **Sofia Park**: Shard audit log partitions by month
 - `2025-08-30T18:27:19Z` — **Sofia Park**: Update CODEOWNERS for mobile team
+- `2025-08-31T07:11:37Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect in API gateway
