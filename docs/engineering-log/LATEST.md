@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29519
-- when: 2025-08-31T19:10:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29520
+- when: 2025-08-31T20:11:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants with better error codes
-- checksum: f0979586ab5f1b4136c533a4eed7e252076e1f4b2b3e642cef4f02eeadfb5110
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus (#3520)
+- checksum: 5622b0199598de7de1ecbdd605412ec44fbb5537d58762d650e413d38052a1d5
