@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29513
-- when: 2025-08-31T07:11:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29514
+- when: 2025-08-31T08:43:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect in API gateway
-- checksum: 927074f25235c3e878ed63f3e757b6287a536811aae70dceff202f4e917c0782
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 in API gateway
+- checksum: 25eae2a7a7e84cfcb3bbc909740e9b5c2c6f57ace8d33ed3011560516f08faf4
