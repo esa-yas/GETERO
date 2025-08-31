@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29516
-- when: 2025-08-31T11:41:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29517
+- when: 2025-08-31T12:53:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery behind feature flag
-- checksum: a25e7aba22f0d99f233f27c75096148cd05cbd5124ed7dc67b9d612538ab1fdd
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 3f1d66aafa4794643cd32b04983166dd64ecfd34dfa69a7c9c1f89f9f6fd021a
