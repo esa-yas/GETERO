@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29521
-- when: 2025-08-31T21:43:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29522
+- when: 2025-08-31T22:41:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#3521)
-- checksum: f0bd529ddad8859202aa24a01621e45fcf80da8c893b355912c35a76f8ec26b0
+- kind: docs
+- message: Document mobile release signing process behind feature flag
+- checksum: b3c15a51ee09430fa4a497a2c275ad7f0e5a815c056d4c1127e068a1b5413079
