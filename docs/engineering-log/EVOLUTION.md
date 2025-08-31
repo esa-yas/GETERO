@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29515 / 37897
+Progress: 29516 / 37897
 
-- `2025-08-28T22:52:42Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants
 - `2025-08-29T02:11:03Z` — **Theo Martin**: Upgrade Flutter SDK constraints
 - `2025-08-29T07:11:26Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile (#3478)
 - `2025-08-29T07:45:14Z` — **Riley Brooks**: Add Flutter mobile authentication flow after incident review
@@ -44,3 +43,4 @@ Progress: 29515 / 37897
 - `2025-08-31T07:11:37Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2025-08-31T08:43:39Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 in API gateway
 - `2025-08-31T08:54:27Z` — **Hannah Lind**: Add chaos testing hooks for notification bus
+- `2025-08-31T11:41:44Z` — **Grace Osei**: fix: Fix duplicate push notification delivery behind feature flag

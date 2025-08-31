@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29515
-- when: 2025-08-31T08:54:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29516
+- when: 2025-08-31T11:41:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: ba4766cbbcef51b4788953444d6303f636e7a25909e36d5430f025a3599cf057
+- kind: fix
+- message: fix: Fix duplicate push notification delivery behind feature flag
+- checksum: a25e7aba22f0d99f233f27c75096148cd05cbd5124ed7dc67b9d612538ab1fdd
