@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29514
-- when: 2025-08-31T08:43:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29515
+- when: 2025-08-31T08:54:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 in API gateway
-- checksum: 25eae2a7a7e84cfcb3bbc909740e9b5c2c6f57ace8d33ed3011560516f08faf4
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: ba4766cbbcef51b4788953444d6303f636e7a25909e36d5430f025a3599cf057
