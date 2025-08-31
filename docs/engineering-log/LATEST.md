@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29518
-- when: 2025-08-31T15:58:07Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29519
+- when: 2025-08-31T19:10:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: 05072d54198f34f26608bb4587d761db70c79a4cc732299b9d07d1053076f351
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants with better error codes
+- checksum: f0979586ab5f1b4136c533a4eed7e252076e1f4b2b3e642cef4f02eeadfb5110

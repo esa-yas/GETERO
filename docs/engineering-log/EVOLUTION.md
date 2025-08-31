@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29518 / 37897
+Progress: 29519 / 37897
 
-- `2025-08-29T07:45:14Z` — **Riley Brooks**: Add Flutter mobile authentication flow after incident review
 - `2025-08-29T08:04:59Z` — **Diego Alvarez**: Align semantic version to 4.0.0 (#3480)
 - `2025-08-29T08:19:10Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow
 - `2025-08-29T08:24:12Z` — **Amira Hassan**: feat: Add certificate PDF render pipeline hooks after incident review
@@ -44,3 +43,4 @@ Progress: 29518 / 37897
 - `2025-08-31T11:41:44Z` — **Grace Osei**: fix: Fix duplicate push notification delivery behind feature flag
 - `2025-08-31T12:53:53Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage
 - `2025-08-31T15:58:07Z` — **Kai Nakamura**: feat: Add mobile AI assistant chat UI
+- `2025-08-31T19:10:36Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants with better error codes
