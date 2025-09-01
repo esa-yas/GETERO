@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29523
-- when: 2025-09-01T00:07:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29524
+- when: 2025-09-01T01:44:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: cb5fe3a164c20dfb35ad3f8cd73f119c692fe31401dbd20828347542ebfc4a62
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 76b18226c49cb58c572d2d54a9eed15ac4797335acc584d0ff2213c76bef0308
