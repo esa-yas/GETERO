@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29532 / 37897
+Progress: 29533 / 37897
 
-- `2025-08-29T16:16:11Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests (#3493)
 - `2025-08-29T16:18:56Z` — **Ava Chen**: chore: Align semantic version to 4.0.0
 - `2025-08-29T16:48:44Z` — **Ava Chen**: Add chaos testing hooks for notification bus behind feature flag
 - `2025-08-29T17:24:47Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect (#3496)
@@ -44,3 +43,4 @@ Progress: 29532 / 37897
 - `2025-09-01T07:52:18Z` — **Priya Nair**: test: Add e2e smoke for production compose profile across packages
 - `2025-09-01T08:36:36Z` — **Jonah Blake**: perf: Optimize large-tenant CRM export streaming
 - `2025-09-01T09:11:27Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens
+- `2025-09-01T10:28:57Z` — **Elena Rossi**: perf: Optimize large-tenant CRM export streaming with better error codes
