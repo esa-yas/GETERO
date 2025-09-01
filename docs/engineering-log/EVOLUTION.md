@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29530 / 37897
+Progress: 29531 / 37897
 
-- `2025-08-29T14:26:43Z` — **Sofia Park**: Add chaos suite for redis failover path
 - `2025-08-29T15:50:45Z` — **Jonah Blake**: feat: Add session device management policies after incident review
 - `2025-08-29T16:16:11Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests (#3493)
 - `2025-08-29T16:18:56Z` — **Ava Chen**: chore: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 29530 / 37897
 - `2025-09-01T06:12:23Z` — **Sofia Park**: refactor: Simplify release train documentation structure
 - `2025-09-01T07:10:56Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout (#3529)
 - `2025-09-01T07:52:18Z` — **Priya Nair**: test: Add e2e smoke for production compose profile across packages
+- `2025-09-01T08:36:36Z` — **Jonah Blake**: perf: Optimize large-tenant CRM export streaming
