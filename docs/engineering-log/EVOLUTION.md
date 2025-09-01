@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29522 / 37897
+Progress: 29523 / 37897
 
-- `2025-08-29T09:25:51Z` — **Elena Rossi**: Add session device management policies across packages
 - `2025-08-29T09:47:57Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2025-08-29T12:48:10Z` — **Theo Martin**: Add Flutter mobile authentication flow (#3485)
 - `2025-08-29T13:14:01Z` — **Amira Hassan**: refactor: Refactor mobile networking interceptors
@@ -44,3 +43,4 @@ Progress: 29522 / 37897
 - `2025-08-31T20:11:41Z` — **Jonah Blake**: feat: Add chaos testing hooks for notification bus (#3520)
 - `2025-08-31T21:43:25Z` — **Kai Nakamura**: chore: Refresh dependency audit suppressions (#3521)
 - `2025-08-31T22:41:29Z` — **Riley Brooks**: Document mobile release signing process behind feature flag
+- `2025-09-01T00:07:56Z` — **Theo Martin**: feat: Add mobile CRM customer list screens
