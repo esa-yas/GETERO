@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29534
-- when: 2025-09-01T11:33:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29535
+- when: 2025-09-01T11:50:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes with better error codes
-- checksum: cb98b19615b98796d361964f54302f3d032ef5fe3e50a77d7c66b3028ea6bbd5
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: 565e1e6fb2b269bb9325fa9d9ca1bc82a36f10b12e4c9f8bb03fb69ab4ace040
