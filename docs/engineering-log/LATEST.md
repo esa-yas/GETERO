@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29533
-- when: 2025-09-01T10:28:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29534
+- when: 2025-09-01T11:33:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming with better error codes
-- checksum: f27ef57043d393f7e4e033e2519b65b954499203ea8b2043f56568ee3e8cd6f9
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: cb98b19615b98796d361964f54302f3d032ef5fe3e50a77d7c66b3028ea6bbd5
