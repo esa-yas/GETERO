@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29527
-- when: 2025-09-01T05:48:09Z
+- commit_index: 29528
+- when: 2025-09-01T06:12:23Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming in API gateway
-- checksum: 2b4396984a3c1f8684ac5281a1f2c020a224de8fcde4b57fcaa6dc6867508875
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: a60965a021d5056c93bfe2a59549212f30b7ce2e290cd29c7e80d1b39851e661
