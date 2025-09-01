@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29548
-- when: 2025-09-01T17:19:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29549
+- when: 2025-09-01T21:03:04Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 8ca51ff6c4fcff82e53ca712605e8358a28e7e939d5e8c7dedeefc81324258f7
+- kind: perf
+- message: perf: Shard audit log partitions by month after incident review
+- checksum: 20de4e8e1f7d77d9065853f9e22df6813b04d69e80369d933936e974b67d084b
