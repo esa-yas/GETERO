@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29535
-- when: 2025-09-01T11:50:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29536
+- when: 2025-09-01T12:27:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 565e1e6fb2b269bb9325fa9d9ca1bc82a36f10b12e4c9f8bb03fb69ab4ace040
+- kind: security
+- message: security: Strengthen tenant isolation integration tests in API gateway
+- checksum: 722b655cf1e3136bdcd608f1554c519be783089926c103acbb0b7650a9ed6f6e
