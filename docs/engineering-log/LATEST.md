@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29547
-- when: 2025-09-01T17:18:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29548
+- when: 2025-09-01T17:19:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules after incident review
-- checksum: 537742bc2b7df53b6a7cca128a9d9606d86e55c38abe7044e290cc2be6937d10
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: 8ca51ff6c4fcff82e53ca712605e8358a28e7e939d5e8c7dedeefc81324258f7
