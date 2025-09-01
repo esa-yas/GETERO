@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29544 / 37897
+Progress: 29545 / 37897
 
-- `2025-08-30T09:39:25Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout
 - `2025-08-30T10:09:24Z` — **Ava Chen**: Add production readiness checklist automation
 - `2025-08-30T13:00:04Z` — **Amira Hassan**: Finalize production readiness guide
 - `2025-08-30T13:23:13Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 29544 / 37897
 - `2025-09-01T15:26:55Z` — **Sofia Park**: Normalize observability label cardinality
 - `2025-09-01T15:32:47Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-09-01T15:33:40Z` — **Sofia Park**: Fix mobile deep-link auth redirect
+- `2025-09-01T16:11:40Z` — **Leo Petrov**: Fix export job memory spike on large tenants with better error codes
