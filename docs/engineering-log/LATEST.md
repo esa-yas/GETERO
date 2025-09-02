@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29569
-- when: 2025-09-02T20:40:19Z
+- commit_index: 29570
+- when: 2025-09-02T22:30:29Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: 666a0b51f326ca00382c16b528aa4ed6e5494f793eb308aec3362f2dfa27958d
+- kind: test
+- message: Add e2e smoke for production compose profile in API gateway
+- checksum: 936347b304a345dbe5d5986b28c0f0f5b1d8d289fde84b14804772d68077fe61
