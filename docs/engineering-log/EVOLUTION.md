@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29568 / 37897
+Progress: 29569 / 37897
 
-- `2025-09-01T07:10:56Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout (#3529)
 - `2025-09-01T07:52:18Z` — **Priya Nair**: test: Add e2e smoke for production compose profile across packages
 - `2025-09-01T08:36:36Z` — **Jonah Blake**: perf: Optimize large-tenant CRM export streaming
 - `2025-09-01T09:11:27Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens
@@ -44,3 +43,4 @@ Progress: 29568 / 37897
 - `2025-09-02T17:20:59Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect (#3566)
 - `2025-09-02T17:22:06Z` — **Noah Okonkwo**: feat: Add production readiness checklist automation across packages
 - `2025-09-02T20:11:53Z` — **Kai Nakamura**: Bump infrastructure base images after incident review
+- `2025-09-02T20:40:19Z` — **Diego Alvarez**: chore: Update CODEOWNERS for mobile team
