@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29567
-- when: 2025-09-02T17:22:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29568
+- when: 2025-09-02T20:11:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: 727620f958f3fb420cbe741c33f89bbb6295a7e3e65df4de3a7fff7f3594f915
+- kind: chore
+- message: Bump infrastructure base images after incident review
+- checksum: b19fcf829898ab2a4a7dc3e27cb7201870af9df30fff4edb16df0725b3ad0c89
