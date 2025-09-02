@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29561 / 37897
+Progress: 29562 / 37897
 
-- `2025-08-31T22:41:29Z` — **Riley Brooks**: Document mobile release signing process behind feature flag
 - `2025-09-01T00:07:56Z` — **Theo Martin**: feat: Add mobile CRM customer list screens
 - `2025-09-01T01:44:39Z` — **Kai Nakamura**: fix: Fix mobile deep-link auth redirect
 - `2025-09-01T02:10:01Z` — **Theo Martin**: refactor: Refactor mobile networking interceptors with better error codes
@@ -44,3 +43,4 @@ Progress: 29561 / 37897
 - `2025-09-02T12:45:43Z` — **Theo Martin**: Patch dependency CVE in auth crypto stack across packages
 - `2025-09-02T12:46:28Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes
 - `2025-09-02T13:11:02Z` — **Theo Martin**: Fix animation jank on analytics charts
+- `2025-09-02T13:17:34Z` — **Elena Rossi**: Add advanced SSO OIDC enterprise mappings
