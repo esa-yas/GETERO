@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29557 / 37897
+Progress: 29558 / 37897
 
-- `2025-08-31T15:58:07Z` — **Kai Nakamura**: feat: Add mobile AI assistant chat UI
 - `2025-08-31T19:10:36Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants with better error codes
 - `2025-08-31T20:11:41Z` — **Jonah Blake**: feat: Add chaos testing hooks for notification bus (#3520)
 - `2025-08-31T21:43:25Z` — **Kai Nakamura**: chore: Refresh dependency audit suppressions (#3521)
@@ -44,3 +43,4 @@ Progress: 29557 / 37897
 - `2025-09-02T07:57:39Z` — **Kai Nakamura**: security: Patch dependency CVE in auth crypto stack for multi-tenant path
 - `2025-09-02T08:25:30Z` — **Marcus Webb**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2025-09-02T11:05:27Z` — **Marcus Webb**: Add mobile AI assistant chat UI behind feature flag
+- `2025-09-02T12:08:22Z` — **Theo Martin**: docs: Improve operator runbooks for incident response
