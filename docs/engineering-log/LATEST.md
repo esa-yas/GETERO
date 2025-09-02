@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29558
-- when: 2025-09-02T12:08:22Z
+- commit_index: 29559
+- when: 2025-09-02T12:45:43Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 35104d7f1683694204656d8e6efb58fdb1d06b33733b0dcdcfcbbb54e88fd8e3
+- kind: security
+- message: Patch dependency CVE in auth crypto stack across packages
+- checksum: ed93d9d2bb7f4f075f88f2c982b7d18c6b0ea8655a3982877aa12c0bd33f638c
