@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29562
-- when: 2025-09-02T13:17:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29563
+- when: 2025-09-02T16:04:05Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings
-- checksum: 5a624116d08cee8a38fbbcc2b133f4799c3bee3dccf142a47d075bfd8ef3b89f
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: 5ac2b68b55b86032867237efd411856af6b5d55e370363bea612a2dc1560d086
