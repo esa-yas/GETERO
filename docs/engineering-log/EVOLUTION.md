@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29553 / 37897
+Progress: 29554 / 37897
 
-- `2025-08-31T08:43:39Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 in API gateway
 - `2025-08-31T08:54:27Z` — **Hannah Lind**: Add chaos testing hooks for notification bus
 - `2025-08-31T11:41:44Z` — **Grace Osei**: fix: Fix duplicate push notification delivery behind feature flag
 - `2025-08-31T12:53:53Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage
@@ -44,3 +43,4 @@ Progress: 29553 / 37897
 - `2025-09-02T03:31:11Z` — **Grace Osei**: Strengthen tenant isolation integration tests with better error codes
 - `2025-09-02T06:51:31Z` — **Grace Osei**: test: Expand security regression pack for RBAC in API gateway
 - `2025-09-02T07:44:09Z` — **Riley Brooks**: test: Expand security regression pack for RBAC across packages
+- `2025-09-02T07:53:56Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan
