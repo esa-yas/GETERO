@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29556
-- when: 2025-09-02T08:25:30Z
+- commit_index: 29557
+- when: 2025-09-02T11:05:27Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 03841f5bbce8e1508e2234642882c5a8f0622644a948617ee1a4adc6966f26b9
+- kind: feat
+- message: Add mobile AI assistant chat UI behind feature flag
+- checksum: a497a14141784d561ba40a74e9f46b2027220fbf8a7bfbe34d0bf9d88e7e9d25
