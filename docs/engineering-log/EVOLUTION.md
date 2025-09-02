@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29559 / 37897
+Progress: 29560 / 37897
 
-- `2025-08-31T20:11:41Z` — **Jonah Blake**: feat: Add chaos testing hooks for notification bus (#3520)
 - `2025-08-31T21:43:25Z` — **Kai Nakamura**: chore: Refresh dependency audit suppressions (#3521)
 - `2025-08-31T22:41:29Z` — **Riley Brooks**: Document mobile release signing process behind feature flag
 - `2025-09-01T00:07:56Z` — **Theo Martin**: feat: Add mobile CRM customer list screens
@@ -44,3 +43,4 @@ Progress: 29559 / 37897
 - `2025-09-02T11:05:27Z` — **Marcus Webb**: Add mobile AI assistant chat UI behind feature flag
 - `2025-09-02T12:08:22Z` — **Theo Martin**: docs: Improve operator runbooks for incident response
 - `2025-09-02T12:45:43Z` — **Theo Martin**: Patch dependency CVE in auth crypto stack across packages
+- `2025-09-02T12:46:28Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29559
-- when: 2025-09-02T12:45:43Z
+- commit_index: 29560
+- when: 2025-09-02T12:46:28Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack across packages
-- checksum: ed93d9d2bb7f4f075f88f2c982b7d18c6b0ea8655a3982877aa12c0bd33f638c
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 35836c915982faed40372370681b3c38822adf8c19416f062e28417d91caac06
