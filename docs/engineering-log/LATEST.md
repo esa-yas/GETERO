@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29565
-- when: 2025-09-02T17:19:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29566
+- when: 2025-09-02T17:20:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: c53381fb3fce49674af2f4f87dd7d42df33941d778363b58a91e6d1db9e16a10
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect (#3566)
+- checksum: 45c945712275b9fd32378bfacf0b007d816d33c1ba9ca01036b26ee1b296736d

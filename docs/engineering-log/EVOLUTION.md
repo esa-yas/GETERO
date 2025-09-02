@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29565 / 37897
+Progress: 29566 / 37897
 
-- `2025-09-01T03:02:43Z` — **Ava Chen**: security: Strengthen tenant isolation integration tests with better error codes
 - `2025-09-01T05:48:09Z` — **Sofia Park**: perf: Optimize large-tenant CRM export streaming in API gateway
 - `2025-09-01T06:12:23Z` — **Sofia Park**: refactor: Simplify release train documentation structure
 - `2025-09-01T07:10:56Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout (#3529)
@@ -44,3 +43,4 @@ Progress: 29565 / 37897
 - `2025-09-02T16:04:05Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality behind feature flag
 - `2025-09-02T16:04:05Z` — **Hannah Lind**: Improve operator runbooks for incident response after incident review
 - `2025-09-02T17:19:56Z` — **Marcus Webb**: feat: Add bulk data export jobs with audit trail
+- `2025-09-02T17:20:59Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect (#3566)
