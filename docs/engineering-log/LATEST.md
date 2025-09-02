@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29564
-- when: 2025-09-02T16:04:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29565
+- when: 2025-09-02T17:19:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response after incident review
-- checksum: d627cced45e3f8f3d312fdae025c28bbded39a8732ae2d5b7e91b50553b54be1
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: c53381fb3fce49674af2f4f87dd7d42df33941d778363b58a91e6d1db9e16a10
