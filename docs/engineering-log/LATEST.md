@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29575
-- when: 2025-09-03T05:35:17Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29576
+- when: 2025-09-03T06:10:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 5b6def295ec562f95cdae33bfd62bb84f0eadb86041d6ad5d3c392df54b7d755
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 41ee749de8ba858cdf11827c57895cf48766536dde2cc2eb782f40135b109ff7
