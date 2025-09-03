@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29589
-- when: 2025-09-03T10:44:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29590
+- when: 2025-09-03T11:21:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide after incident review
-- checksum: 0ea1f537b124a4c879f9f09cf0ca2a5566799e53699a03960b7cc626809fdc76
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: 455c32021a0781601b81834cb6d8846814d289fc64c6da87379ad7707b8ef092
