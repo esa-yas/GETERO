@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29573 / 37897
+Progress: 29574 / 37897
 
-- `2025-09-01T11:33:51Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-09-01T11:50:53Z` — **Theo Martin**: Add chaos testing hooks for notification bus
 - `2025-09-01T12:27:35Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests in API gateway
 - `2025-09-01T12:32:17Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts with better error codes
@@ -44,3 +43,4 @@ Progress: 29573 / 37897
 - `2025-09-03T01:42:10Z` — **Elena Rossi**: security: Enforce step-up auth for role elevation behind feature flag
 - `2025-09-03T01:45:31Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts for multi-tenant path
 - `2025-09-03T02:30:13Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes (#3573)
+- `2025-09-03T03:20:53Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile behind feature flag
