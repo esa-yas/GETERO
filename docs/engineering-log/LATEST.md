@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29593
-- when: 2025-09-03T12:04:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29594
+- when: 2025-09-03T12:20:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: 8ca545d98cb23a020ed3a5895bf103333cd2443f0ade997655f2e0cedcb5a41b
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: 5aa18934ecdec7ccfbb5bcf898a215b3815a829e6457e1b0a2ae2ad50ee5a2f8

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29593 / 37897
+Progress: 29594 / 37897
 
-- `2025-09-02T07:53:56Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan
 - `2025-09-02T07:57:39Z` — **Kai Nakamura**: security: Patch dependency CVE in auth crypto stack for multi-tenant path
 - `2025-09-02T08:25:30Z` — **Marcus Webb**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2025-09-02T11:05:27Z` — **Marcus Webb**: Add mobile AI assistant chat UI behind feature flag
@@ -44,3 +43,4 @@ Progress: 29593 / 37897
 - `2025-09-03T11:28:12Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts across packages
 - `2025-09-03T11:30:56Z` — **Ava Chen**: test: Add chaos suite for redis failover path behind feature flag
 - `2025-09-03T12:04:52Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants for multi-tenant path
+- `2025-09-03T12:20:01Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes across packages
