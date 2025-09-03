@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29602
-- when: 2025-09-03T17:39:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29603
+- when: 2025-09-03T18:40:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus (#3602)
-- checksum: 2b2800c41fbafad7c093af51230670e71a932fd929fc33cc01681a3e8a8f0ff5
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 59e57b87372315bfa973c5d405482cf04db670b2170f98e6f4cab47f7fa3677d
