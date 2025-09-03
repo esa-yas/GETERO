@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29598 / 37897
+Progress: 29599 / 37897
 
-- `2025-09-02T12:45:43Z` — **Theo Martin**: Patch dependency CVE in auth crypto stack across packages
 - `2025-09-02T12:46:28Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes
 - `2025-09-02T13:11:02Z` — **Theo Martin**: Fix animation jank on analytics charts
 - `2025-09-02T13:17:34Z` — **Elena Rossi**: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 29598 / 37897
 - `2025-09-03T14:31:29Z` — **Diego Alvarez**: Fix animation jank on analytics charts
 - `2025-09-03T14:39:08Z` — **Diego Alvarez**: chore: Bump infrastructure base images with better error codes
 - `2025-09-03T15:09:21Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect
+- `2025-09-03T15:44:59Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes with better error codes
