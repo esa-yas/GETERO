@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29580 / 37897
+Progress: 29581 / 37897
 
-- `2025-09-01T15:08:32Z` — **Sofia Park**: refactor: Consolidate entitlement checks across modules
 - `2025-09-01T15:26:55Z` — **Sofia Park**: Normalize observability label cardinality
 - `2025-09-01T15:32:47Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-09-01T15:33:40Z` — **Sofia Park**: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 29580 / 37897
 - `2025-09-03T07:37:15Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
 - `2025-09-03T07:38:25Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2025-09-03T08:00:43Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints (#3580)
+- `2025-09-03T08:39:03Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
