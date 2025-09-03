@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29601
-- when: 2025-09-03T17:23:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29602
+- when: 2025-09-03T17:39:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add customer success health scores in API gateway
-- checksum: b948760277dd9416ee17523eb0618b7acc3e1f565bb00cf4e574a31e92f8cb39
+- message: feat: Add chaos testing hooks for notification bus (#3602)
+- checksum: 2b2800c41fbafad7c093af51230670e71a932fd929fc33cc01681a3e8a8f0ff5
