@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29588
-- when: 2025-09-03T10:03:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29589
+- when: 2025-09-03T10:44:30Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#3588)
-- checksum: 96adfef173bd0e3f5a2249c7a763addca0d0b5c653c683096688fa5d9781c134
+- kind: docs
+- message: docs: Finalize production readiness guide after incident review
+- checksum: 0ea1f537b124a4c879f9f09cf0ca2a5566799e53699a03960b7cc626809fdc76
