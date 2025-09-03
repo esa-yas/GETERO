@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29607
-- when: 2025-09-03T19:47:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29608
+- when: 2025-09-03T20:35:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile offline cache for task boards (#3607)
-- checksum: 05c26c61bd732b15ccffef804880b7a48723db9b46e855f58c79e973e3700122
+- message: Add chaos testing hooks for notification bus behind feature flag
+- checksum: 068208b36c63264accde1e9a4f9fa67e4fc7733c0097be1dcc025bcc63c0e241
