@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29570 / 37897
+Progress: 29571 / 37897
 
-- `2025-09-01T08:36:36Z` — **Jonah Blake**: perf: Optimize large-tenant CRM export streaming
 - `2025-09-01T09:11:27Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens
 - `2025-09-01T10:28:57Z` — **Elena Rossi**: perf: Optimize large-tenant CRM export streaming with better error codes
 - `2025-09-01T11:33:51Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 29570 / 37897
 - `2025-09-02T20:11:53Z` — **Kai Nakamura**: Bump infrastructure base images after incident review
 - `2025-09-02T20:40:19Z` — **Diego Alvarez**: chore: Update CODEOWNERS for mobile team
 - `2025-09-02T22:30:29Z` — **Diego Alvarez**: Add e2e smoke for production compose profile in API gateway
+- `2025-09-03T01:42:10Z` — **Elena Rossi**: security: Enforce step-up auth for role elevation behind feature flag
