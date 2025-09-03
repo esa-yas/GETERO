@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29599
-- when: 2025-09-03T15:44:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29600
+- when: 2025-09-03T16:49:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes with better error codes
-- checksum: 308c5aae9a5dedaf0eb13dab45c52a2bd62f6a6ee482670d9fb2cf6ef889f519
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team after incident review
+- checksum: 6eae39a14fce2b6c62b5e7c85ee20b1c2cad1006f387a398db230873518bd7a3

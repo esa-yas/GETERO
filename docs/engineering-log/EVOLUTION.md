@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29599 / 37897
+Progress: 29600 / 37897
 
-- `2025-09-02T12:46:28Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes
 - `2025-09-02T13:11:02Z` — **Theo Martin**: Fix animation jank on analytics charts
 - `2025-09-02T13:17:34Z` — **Elena Rossi**: Add advanced SSO OIDC enterprise mappings
 - `2025-09-02T16:04:05Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality behind feature flag
@@ -44,3 +43,4 @@ Progress: 29599 / 37897
 - `2025-09-03T14:39:08Z` — **Diego Alvarez**: chore: Bump infrastructure base images with better error codes
 - `2025-09-03T15:09:21Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect
 - `2025-09-03T15:44:59Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes with better error codes
+- `2025-09-03T16:49:42Z` — **Marcus Webb**: chore: Update CODEOWNERS for mobile team after incident review
