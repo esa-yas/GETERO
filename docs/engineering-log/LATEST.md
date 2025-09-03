@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29590
-- when: 2025-09-03T11:21:40Z
+- commit_index: 29591
+- when: 2025-09-03T11:28:12Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery with better error codes
-- checksum: 455c32021a0781601b81834cb6d8846814d289fc64c6da87379ad7707b8ef092
+- message: fix: Fix animation jank on analytics charts across packages
+- checksum: 7612d8aded0fa8cfee7816b797fd78510ea0036480247192921b3ef994fe7959
