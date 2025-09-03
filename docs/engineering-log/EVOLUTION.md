@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29572 / 37897
+Progress: 29573 / 37897
 
-- `2025-09-01T10:28:57Z` — **Elena Rossi**: perf: Optimize large-tenant CRM export streaming with better error codes
 - `2025-09-01T11:33:51Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-09-01T11:50:53Z` — **Theo Martin**: Add chaos testing hooks for notification bus
 - `2025-09-01T12:27:35Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests in API gateway
@@ -44,3 +43,4 @@ Progress: 29572 / 37897
 - `2025-09-02T22:30:29Z` — **Diego Alvarez**: Add e2e smoke for production compose profile in API gateway
 - `2025-09-03T01:42:10Z` — **Elena Rossi**: security: Enforce step-up auth for role elevation behind feature flag
 - `2025-09-03T01:45:31Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts for multi-tenant path
+- `2025-09-03T02:30:13Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes (#3573)
