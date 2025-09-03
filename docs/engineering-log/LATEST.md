@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29596
-- when: 2025-09-03T14:31:29Z
+- commit_index: 29597
+- when: 2025-09-03T14:39:08Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: b81a567160a60e47dfdde9be9dc895cf69dbd158293a2f1b61a4ec1954fe69e8
+- kind: chore
+- message: chore: Bump infrastructure base images with better error codes
+- checksum: 1f64b28c4fcf075302c92e5c2bc3a663f932153e40dc452bcd3a89e598c4ddbd
