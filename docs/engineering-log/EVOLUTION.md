@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29578 / 37897
+Progress: 29579 / 37897
 
-- `2025-09-01T12:46:38Z` — **Hannah Lind**: Add chaos suite for redis failover path for multi-tenant path
 - `2025-09-01T14:38:16Z` — **Grace Osei**: test: Add Flutter widget tests for login brand
 - `2025-09-01T15:08:32Z` — **Sofia Park**: refactor: Consolidate entitlement checks across modules
 - `2025-09-01T15:26:55Z` — **Sofia Park**: Normalize observability label cardinality
@@ -44,3 +43,4 @@ Progress: 29578 / 37897
 - `2025-09-03T06:10:38Z` — **Leo Petrov**: Deduplicate shared DTO packages for mobile
 - `2025-09-03T06:44:08Z` — **Elena Rossi**: refactor: Normalize observability label cardinality with better error codes
 - `2025-09-03T07:37:15Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
+- `2025-09-03T07:38:25Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout across packages
