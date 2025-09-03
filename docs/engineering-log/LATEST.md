@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29582
-- when: 2025-09-03T08:52:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29583
+- when: 2025-09-03T09:14:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 2c1386a10b724b0e8561c870ccfe6141b4665dc1ec6687ef2fb659e7d5ab9b6f
+- message: fix: Fix animation jank on analytics charts
+- checksum: 2c7f703ce9fbe8f3e24cc5744dd68493277e9740a68f689325b9b5c4fdda01ea
