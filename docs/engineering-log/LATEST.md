@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29574
-- when: 2025-09-03T03:20:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29575
+- when: 2025-09-03T05:35:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile behind feature flag
-- checksum: 98cb9f69453ec20147d590976008d462e6ebb8232b2b00f4df08ec6a053e67e5
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 5b6def295ec562f95cdae33bfd62bb84f0eadb86041d6ad5d3c392df54b7d755
