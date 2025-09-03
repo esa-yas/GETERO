@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29584
-- when: 2025-09-03T09:19:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29585
+- when: 2025-09-03T09:24:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month
-- checksum: 00d335a5832b8f40aac8566df68d630cdadb5da643b8d3f5c420b67e93ed015f
+- kind: feat
+- message: Add Flutter mobile authentication flow after incident review
+- checksum: 3e1bdd4a65b1fd7eec960c33546e09ae7e97c6f1be6bf3e74edf4140468459bd
