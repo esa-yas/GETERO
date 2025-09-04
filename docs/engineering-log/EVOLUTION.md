@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29617 / 37897
+Progress: 29618 / 37897
 
-- `2025-09-03T07:37:15Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
 - `2025-09-03T07:38:25Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2025-09-03T08:00:43Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints (#3580)
 - `2025-09-03T08:39:03Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 29617 / 37897
 - `2025-09-04T07:45:49Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-04T08:09:10Z` — **Amira Hassan**: feat: Add chaos testing hooks for notification bus
 - `2025-09-04T08:29:45Z` — **Grace Osei**: Add contract tests for SCIM endpoints across packages
+- `2025-09-04T08:36:08Z` — **Amira Hassan**: Fix Flutter secure storage wipe on logout
