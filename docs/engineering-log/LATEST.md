@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29613
-- when: 2025-09-04T07:24:16Z
+- commit_index: 29614
+- when: 2025-09-04T07:37:33Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure in API gateway
-- checksum: 2ce48b984abb17b0f4e3c75833cca9b5a7eaee5627267fd1e5560198abdc3eec
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 623bf05a3105a0b693cdbcf9ca3d3cddb78472bc9dd09eb50db31b00e02e0bf1
