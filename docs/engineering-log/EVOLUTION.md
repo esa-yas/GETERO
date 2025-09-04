@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29628 / 37897
+Progress: 29629 / 37897
 
-- `2025-09-03T10:44:30Z` — **Priya Nair**: docs: Finalize production readiness guide after incident review
 - `2025-09-03T11:21:40Z` — **Kai Nakamura**: Fix duplicate push notification delivery with better error codes
 - `2025-09-03T11:28:12Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts across packages
 - `2025-09-03T11:30:56Z` — **Ava Chen**: test: Add chaos suite for redis failover path behind feature flag
@@ -44,3 +43,4 @@ Progress: 29628 / 37897
 - `2025-09-04T13:22:56Z` — **Diego Alvarez**: chore: Refresh dependency audit suppressions behind feature flag
 - `2025-09-04T14:30:58Z` — **Amira Hassan**: Optimize large-tenant CRM export streaming
 - `2025-09-04T14:40:51Z` — **Elena Rossi**: Patch dependency CVE in auth crypto stack with better error codes
+- `2025-09-04T15:20:48Z` — **Marcus Webb**: Add enterprise SCIM user provisioning stub (#3629)
