@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29632
-- when: 2025-09-04T15:56:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29633
+- when: 2025-09-04T16:12:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice for multi-tenant path
-- checksum: 47f531147bc9758bd67faac5c2d26d034c7c35c23593e32fc692bb7935e4afd2
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 2c7c9620b901541c3a0908be640bad8db9f7fa5534b2c93cf28cd49917a4d37c

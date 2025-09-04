@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29632 / 37897
+Progress: 29633 / 37897
 
-- `2025-09-03T12:04:52Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-09-03T12:20:01Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes across packages
 - `2025-09-03T12:25:57Z` — **Theo Martin**: Add production readiness checklist automation
 - `2025-09-03T14:31:29Z` — **Diego Alvarez**: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 29632 / 37897
 - `2025-09-04T15:24:49Z` — **Kai Nakamura**: Patch dependency CVE in auth crypto stack (#3630)
 - `2025-09-04T15:29:29Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-04T15:56:04Z` — **Jonah Blake**: docs: Clarify simulated timeline educational notice for multi-tenant path
+- `2025-09-04T16:12:07Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants
