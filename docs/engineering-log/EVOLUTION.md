@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29610 / 37897
+Progress: 29611 / 37897
 
-- `2025-09-03T01:42:10Z` — **Elena Rossi**: security: Enforce step-up auth for role elevation behind feature flag
 - `2025-09-03T01:45:31Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts for multi-tenant path
 - `2025-09-03T02:30:13Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes (#3573)
 - `2025-09-03T03:20:53Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile behind feature flag
@@ -44,3 +43,4 @@ Progress: 29610 / 37897
 - `2025-09-03T20:35:29Z` — **Diego Alvarez**: Add chaos testing hooks for notification bus behind feature flag
 - `2025-09-03T20:48:30Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect across packages
 - `2025-09-04T05:06:59Z` — **Diego Alvarez**: feat: Add production readiness checklist automation in API gateway
+- `2025-09-04T05:29:24Z` — **Riley Brooks**: perf: Shard audit log partitions by month in API gateway
