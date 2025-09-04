@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29639
-- when: 2025-09-04T18:48:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29640
+- when: 2025-09-04T18:50:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#3639)
-- checksum: b3852e6382c4741477104f047a490f162b9bfd72f62aaaa9425735441998d787
+- kind: feat
+- message: Add certificate PDF render pipeline hooks in API gateway
+- checksum: d5cde8f71fbffbafcb94d8544092c4b066fab6d42a9d798ab5f2f5b8782c79c1
