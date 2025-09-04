@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29641
-- when: 2025-09-04T19:01:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29642
+- when: 2025-09-04T20:02:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced rate limit tiers per plan behind feature flag
-- checksum: 58e438b24a79f0c5b73f0510ca18d94b86057d604da94d9adf0d8c7eeb80d512
+- message: Add enterprise SCIM user provisioning stub across packages
+- checksum: d7c2f1abc32955e671fbb0d64335d759950b833f0610cb6aa54d6c3137945e30
