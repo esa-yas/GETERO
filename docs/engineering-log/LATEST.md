@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29629
-- when: 2025-09-04T15:20:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29630
+- when: 2025-09-04T15:24:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub (#3629)
-- checksum: 0bfaa3edf4e241dc6e8b6d3e1fd7a1e5f1df6469cc5db366943add743540d7f5
+- kind: security
+- message: Patch dependency CVE in auth crypto stack (#3630)
+- checksum: 1ee597c4192570aabecb6f87b3080b1499f4be3a8613a6c7ce2ecd15f2de8391
