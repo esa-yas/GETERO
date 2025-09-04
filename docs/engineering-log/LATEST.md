@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29623
-- when: 2025-09-04T10:48:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29624
+- when: 2025-09-04T12:08:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: ec3a059ebc6d9de90443579bd1d3773bdda2d4af71d7efdb11fc57468cb51220
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub in API gateway
+- checksum: 98a5b30713c73034d979e35ec482b5c574c1b38f13782ad759dc7dbcecf79062
