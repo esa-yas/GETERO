@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29642
-- when: 2025-09-04T20:02:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29643
+- when: 2025-09-04T20:58:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: Add enterprise SCIM user provisioning stub across packages
-- checksum: d7c2f1abc32955e671fbb0d64335d759950b833f0610cb6aa54d6c3137945e30
+- message: feat: Add chaos testing hooks for notification bus in API gateway
+- checksum: 64a31b66ce4df9a767adfb0977412e19de28a3c64fa667d18c96358fe9bd9d7e
