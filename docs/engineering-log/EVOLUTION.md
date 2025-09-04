@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29635 / 37897
+Progress: 29636 / 37897
 
-- `2025-09-03T14:31:29Z` — **Diego Alvarez**: Fix animation jank on analytics charts
 - `2025-09-03T14:39:08Z` — **Diego Alvarez**: chore: Bump infrastructure base images with better error codes
 - `2025-09-03T15:09:21Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect
 - `2025-09-03T15:44:59Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 29635 / 37897
 - `2025-09-04T16:12:07Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants
 - `2025-09-04T16:43:25Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets across packages
 - `2025-09-04T17:20:33Z` — **Sofia Park**: Normalize observability label cardinality (#3635)
+- `2025-09-04T17:23:23Z` — **Noah Okonkwo**: Optimize large-tenant CRM export streaming

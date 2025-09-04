@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29635
-- when: 2025-09-04T17:20:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29636
+- when: 2025-09-04T17:23:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality (#3635)
-- checksum: 8fc9ad77f69351c32bd2f060df04d835b2c2da16233e714b93294e51495d4f26
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: 6d2d4322c687a6ed2d7e59c236bd7341090b7445db56e8dac1998ad3cf9081a7
