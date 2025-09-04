@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29640
-- when: 2025-09-04T18:50:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29641
+- when: 2025-09-04T19:01:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: Add certificate PDF render pipeline hooks in API gateway
-- checksum: d5cde8f71fbffbafcb94d8544092c4b066fab6d42a9d798ab5f2f5b8782c79c1
+- message: Add advanced rate limit tiers per plan behind feature flag
+- checksum: 58e438b24a79f0c5b73f0510ca18d94b86057d604da94d9adf0d8c7eeb80d512
