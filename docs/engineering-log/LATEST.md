@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29630
-- when: 2025-09-04T15:24:49Z
+- commit_index: 29631
+- when: 2025-09-04T15:29:29Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack (#3630)
-- checksum: 1ee597c4192570aabecb6f87b3080b1499f4be3a8613a6c7ce2ecd15f2de8391
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 5b5a8ce559298a50615a8ab2d2b2e8048a8e8edb298d61f43dc65de0d5567230
