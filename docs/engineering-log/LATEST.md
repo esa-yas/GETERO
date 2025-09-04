@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29614
-- when: 2025-09-04T07:37:33Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29615
+- when: 2025-09-04T07:45:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 623bf05a3105a0b693cdbcf9ca3d3cddb78472bc9dd09eb50db31b00e02e0bf1
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: 27bc4422e72429f320eb2de0f8dc127854e0e174d2863ac2dc85a16a132b5753
