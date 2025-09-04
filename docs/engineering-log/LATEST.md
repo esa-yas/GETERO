@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29638
-- when: 2025-09-04T18:08:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29639
+- when: 2025-09-04T18:48:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 7e3a0d8f79080c850b096ccd9d2b7ec57892a59b3f75b21193512c9932f7bf07
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#3639)
+- checksum: b3852e6382c4741477104f047a490f162b9bfd72f62aaaa9425735441998d787
