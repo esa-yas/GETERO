@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29619
-- when: 2025-09-04T09:05:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29620
+- when: 2025-09-04T09:20:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming in API gateway
-- checksum: a8832129cfac5c70227456516741545c4e05a6a6821f2b369bcfdebe5fc3b7e3
+- kind: feat
+- message: feat: Add customer success health scores
+- checksum: 61d5c05a16b85e8f7579b29386c0da4e12b1b4738be53228b49877f493b16977
