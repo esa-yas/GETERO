@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29622 / 37897
+Progress: 29623 / 37897
 
-- `2025-09-03T09:14:15Z` — **Ava Chen**: fix: Fix animation jank on analytics charts
 - `2025-09-03T09:19:14Z` — **Sofia Park**: perf: Shard audit log partitions by month
 - `2025-09-03T09:24:06Z` — **Diego Alvarez**: Add Flutter mobile authentication flow after incident review
 - `2025-09-03T09:44:02Z` — **Marcus Webb**: chore: Update CODEOWNERS for mobile team after incident review
@@ -44,3 +43,4 @@ Progress: 29622 / 37897
 - `2025-09-04T09:20:11Z` — **Marcus Webb**: feat: Add customer success health scores
 - `2025-09-04T09:37:46Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens after incident review
 - `2025-09-04T10:14:04Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes in API gateway
+- `2025-09-04T10:48:08Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release

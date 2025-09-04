@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29622
-- when: 2025-09-04T10:14:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29623
+- when: 2025-09-04T10:48:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: 8ba8e3193c207d83acb0649b6c459d45397bf27474f32e73300d76ea1a684394
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: ec3a059ebc6d9de90443579bd1d3773bdda2d4af71d7efdb11fc57468cb51220
