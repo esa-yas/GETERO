@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29634
-- when: 2025-09-04T16:43:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29635
+- when: 2025-09-04T17:20:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets across packages
-- checksum: 60af161b2128d29dd7f0a920fdb237fa3582aff47f89d14508a6e6ad62bb1f2d
+- kind: refactor
+- message: Normalize observability label cardinality (#3635)
+- checksum: 8fc9ad77f69351c32bd2f060df04d835b2c2da16233e714b93294e51495d4f26
