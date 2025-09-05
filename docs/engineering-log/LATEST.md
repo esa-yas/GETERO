@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29661
-- when: 2025-09-05T14:38:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29662
+- when: 2025-09-05T16:01:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost with better error codes
-- checksum: 90112bdd421e78a8f1450225cb8316d39dee37d50ff1969c5a8413e3a73a65a2
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: 03ef6773d629136f09175abcbd7995bb04d398478d394c83a05c8f21a02b13c6
