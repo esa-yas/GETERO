@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29668
-- when: 2025-09-05T20:23:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29669
+- when: 2025-09-05T20:48:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 43511325feaa764f8824aa787f78c568fafd6c461e915dcb3fb026595153b38d
+- kind: refactor
+- message: refactor: Simplify release train documentation structure behind feature flag
+- checksum: 9e1e52781acdfb807bbf565b6bf2d1a2ac2ed847421522c1d0b511699dd164c6
