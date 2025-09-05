@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29643
-- when: 2025-09-04T20:58:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29644
+- when: 2025-09-05T01:39:48Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus in API gateway
-- checksum: 64a31b66ce4df9a767adfb0977412e19de28a3c64fa667d18c96358fe9bd9d7e
+- kind: refactor
+- message: Normalize observability label cardinality for multi-tenant path
+- checksum: 60e942ed53de3be72139efdb3efcb3d9807b593679d7dd164894986f3a27a493
