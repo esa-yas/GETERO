@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29644
-- when: 2025-09-05T01:39:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29645
+- when: 2025-09-05T02:22:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality for multi-tenant path
-- checksum: 60e942ed53de3be72139efdb3efcb3d9807b593679d7dd164894986f3a27a493
+- kind: feat
+- message: feat: Add multi-region failover documentation (#3645)
+- checksum: 2aa6d5d5831ae9a95604ffa7a747a2ee0f1028d24b62e4875ec370e853df718d
