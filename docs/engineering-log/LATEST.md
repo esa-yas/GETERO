@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29663
-- when: 2025-09-05T16:20:23Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29664
+- when: 2025-09-05T16:41:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery across packages
-- checksum: 361d9b6aac1ee29d42cd75a39238a64edaccb9e97df7bfbf9ca221c8908ba0d1
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: e0dc982a65ee0ecd3bcff072ae01c5f1e649b1c551763e0a2965bdc36cb9b433
