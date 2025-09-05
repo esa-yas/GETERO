@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29660
-- when: 2025-09-05T14:23:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29661
+- when: 2025-09-05T14:38:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints in API gateway
-- checksum: 69ef7422e5ae263f336ab7eb435e240a2c87d9a9c2cd1dbfe383435338e438ae
+- kind: perf
+- message: perf: Reduce mobile startup frame cost with better error codes
+- checksum: 90112bdd421e78a8f1450225cb8316d39dee37d50ff1969c5a8413e3a73a65a2
