@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29658
-- when: 2025-09-05T13:27:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29659
+- when: 2025-09-05T13:32:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 4716f2013bfd834f17b453441a53e40d20d7d8ce796e46701c0268168cf6af8f
+- kind: security
+- message: security: Strengthen tenant isolation integration tests (#3659)
+- checksum: 2aab7857ba01cc6fd323cd6e2ea9aa5edcfa67c29f4761adbf2ad89f6d6883ca
