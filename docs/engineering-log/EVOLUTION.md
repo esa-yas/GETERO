@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29653 / 37897
+Progress: 29654 / 37897
 
-- `2025-09-04T07:37:33Z` — **Marcus Webb**: security: Patch dependency CVE in auth crypto stack
 - `2025-09-04T07:45:49Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-04T08:09:10Z` — **Amira Hassan**: feat: Add chaos testing hooks for notification bus
 - `2025-09-04T08:29:45Z` — **Grace Osei**: Add contract tests for SCIM endpoints across packages
@@ -44,3 +43,4 @@ Progress: 29653 / 37897
 - `2025-09-05T10:30:25Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout
 - `2025-09-05T11:19:03Z` — **Diego Alvarez**: Fix animation jank on analytics charts behind feature flag
 - `2025-09-05T11:56:04Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect
+- `2025-09-05T13:01:57Z` — **Priya Nair**: Fix duplicate push notification delivery in API gateway
