@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29669 / 37897
+Progress: 29670 / 37897
 
-- `2025-09-04T15:24:49Z` — **Kai Nakamura**: Patch dependency CVE in auth crypto stack (#3630)
 - `2025-09-04T15:29:29Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-04T15:56:04Z` — **Jonah Blake**: docs: Clarify simulated timeline educational notice for multi-tenant path
 - `2025-09-04T16:12:07Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 29669 / 37897
 - `2025-09-05T20:02:24Z` — **Riley Brooks**: security: Rotate example secrets and document vault usage in API gateway
 - `2025-09-05T20:23:11Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect
 - `2025-09-05T20:48:44Z` — **Sofia Park**: refactor: Simplify release train documentation structure behind feature flag
+- `2025-09-05T21:38:01Z` — **Sofia Park**: Add session device management policies across packages
