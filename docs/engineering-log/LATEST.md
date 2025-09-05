@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29655
-- when: 2025-09-05T13:12:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29656
+- when: 2025-09-05T13:15:45Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 7db998acb0c9bd6952dfc91646a3ce47011913f91374c714b421b7f20d0c8d0c
+- message: feat: Add multi-region failover documentation
+- checksum: f71b2b0f2d5d60d7cb05007114bcf94796005059c656a5b1e8e7c5fd23716f19
