@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29651
-- when: 2025-09-05T10:30:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29652
+- when: 2025-09-05T11:19:03Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 0190dc708fca60e432b8107e8d92a21f2f5432e0db13d87f5aed2e123459b91b
+- message: Fix animation jank on analytics charts behind feature flag
+- checksum: 2a37a38badb2a0094dbd045bb0b20a0615791770340f45f6ce517d5a01435187
