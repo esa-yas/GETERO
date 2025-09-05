@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29662 / 37897
+Progress: 29663 / 37897
 
-- `2025-09-04T10:48:08Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release
 - `2025-09-04T12:08:13Z` — **Marcus Webb**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-09-04T13:16:42Z` — **Elena Rossi**: feat: Add AI automation agent orchestration after incident review
 - `2025-09-04T13:22:56Z` — **Diego Alvarez**: chore: Refresh dependency audit suppressions behind feature flag
@@ -44,3 +43,4 @@ Progress: 29662 / 37897
 - `2025-09-05T14:23:54Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2025-09-05T14:38:21Z` — **Priya Nair**: perf: Reduce mobile startup frame cost with better error codes
 - `2025-09-05T16:01:51Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect with better error codes
+- `2025-09-05T16:20:23Z` — **Marcus Webb**: Fix duplicate push notification delivery across packages

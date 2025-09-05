@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29662
-- when: 2025-09-05T16:01:51Z
+- commit_index: 29663
+- when: 2025-09-05T16:20:23Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect with better error codes
-- checksum: 03ef6773d629136f09175abcbd7995bb04d398478d394c83a05c8f21a02b13c6
+- message: Fix duplicate push notification delivery across packages
+- checksum: 361d9b6aac1ee29d42cd75a39238a64edaccb9e97df7bfbf9ca221c8908ba0d1
