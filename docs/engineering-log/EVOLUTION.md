@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29667 / 37897
+Progress: 29668 / 37897
 
-- `2025-09-04T14:40:51Z` — **Elena Rossi**: Patch dependency CVE in auth crypto stack with better error codes
 - `2025-09-04T15:20:48Z` — **Marcus Webb**: Add enterprise SCIM user provisioning stub (#3629)
 - `2025-09-04T15:24:49Z` — **Kai Nakamura**: Patch dependency CVE in auth crypto stack (#3630)
 - `2025-09-04T15:29:29Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 29667 / 37897
 - `2025-09-05T18:02:01Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-05T19:42:56Z` — **Diego Alvarez**: Normalize observability label cardinality
 - `2025-09-05T20:02:24Z` — **Riley Brooks**: security: Rotate example secrets and document vault usage in API gateway
+- `2025-09-05T20:23:11Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect

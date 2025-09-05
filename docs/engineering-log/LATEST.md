@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29667
-- when: 2025-09-05T20:02:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29668
+- when: 2025-09-05T20:23:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage in API gateway
-- checksum: 24a2b720a39f9c75ef15f9aacf4b7eaa34f1b724a50b760b17d8fdc2973e88ec
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 43511325feaa764f8824aa787f78c568fafd6c461e915dcb3fb026595153b38d
