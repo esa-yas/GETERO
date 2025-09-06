@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29684
-- when: 2025-09-06T18:40:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29685
+- when: 2025-09-06T20:32:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: 399e6a51472216546a17759d2dc0c63ad3c4bb2cc48f2f372089a696b42d3a25
+- kind: refactor
+- message: refactor: Normalize observability label cardinality (#3685)
+- checksum: 121f12d74322b6f68a91b0c1e8ef378e479c645b3b89c841abbbc55f2a0cc2cd
