@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29677
-- when: 2025-09-06T09:35:29Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29678
+- when: 2025-09-06T10:10:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests
-- checksum: f57186b44f2f6180266ebbaa254d78dd3192fd9c81b231eb792f3cbc5a32cbad
+- kind: docs
+- message: docs: Finalize production readiness guide with better error codes
+- checksum: 1540a2f84c358d04ffeba0641471c52de3520462a549dc09cd99b6f04bdd67db
