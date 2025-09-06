@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29682
-- when: 2025-09-06T14:59:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29683
+- when: 2025-09-06T18:33:28Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 35505076ece5269251d8e4dff62d46d95d4e42ff0ba9bfc2779c230587532099
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming across packages
+- checksum: 387cc851e11e374c22b39fbb0a25a19c9b534ad41d82db51016a053195e3938a
