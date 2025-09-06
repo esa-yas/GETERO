@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29675 / 37897
+Progress: 29676 / 37897
 
-- `2025-09-04T17:23:23Z` — **Noah Okonkwo**: Optimize large-tenant CRM export streaming
 - `2025-09-04T18:00:21Z` — **Noah Okonkwo**: Add mobile AI assistant chat UI
 - `2025-09-04T18:08:52Z` — **Hannah Lind**: Add Flutter widget tests for login brand
 - `2025-09-04T18:48:25Z` — **Theo Martin**: chore: Refresh dependency audit suppressions (#3639)
@@ -44,3 +43,4 @@ Progress: 29675 / 37897
 - `2025-09-06T07:23:06Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
 - `2025-09-06T08:52:15Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout in API gateway
 - `2025-09-06T09:10:47Z` — **Amira Hassan**: Fix animation jank on analytics charts for multi-tenant path
+- `2025-09-06T09:27:00Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes (#3676)
