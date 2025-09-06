@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29672 / 37897
+Progress: 29673 / 37897
 
-- `2025-09-04T16:12:07Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants
 - `2025-09-04T16:43:25Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets across packages
 - `2025-09-04T17:20:33Z` — **Sofia Park**: Normalize observability label cardinality (#3635)
 - `2025-09-04T17:23:23Z` — **Noah Okonkwo**: Optimize large-tenant CRM export streaming
@@ -44,3 +43,4 @@ Progress: 29672 / 37897
 - `2025-09-05T21:38:01Z` — **Sofia Park**: Add session device management policies across packages
 - `2025-09-05T21:50:14Z` — **Elena Rossi**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2025-09-05T23:49:37Z` — **Elena Rossi**: Add mobile offline cache for task boards
+- `2025-09-06T07:23:06Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
