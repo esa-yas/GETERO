@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29673
-- when: 2025-09-06T07:23:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29674
+- when: 2025-09-06T08:52:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: ac475f9f97fb1b46c80e7ff9b81b3a168dec3bc8769ae6d1de5d1066f0232e84
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: c2e8e2773e8406d36e33ffdd63db020f4bc1d78aa64d73f219036e9dd4f104c5

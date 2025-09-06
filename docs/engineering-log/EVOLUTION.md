@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29673 / 37897
+Progress: 29674 / 37897
 
-- `2025-09-04T16:43:25Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets across packages
 - `2025-09-04T17:20:33Z` — **Sofia Park**: Normalize observability label cardinality (#3635)
 - `2025-09-04T17:23:23Z` — **Noah Okonkwo**: Optimize large-tenant CRM export streaming
 - `2025-09-04T18:00:21Z` — **Noah Okonkwo**: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 29673 / 37897
 - `2025-09-05T21:50:14Z` — **Elena Rossi**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2025-09-05T23:49:37Z` — **Elena Rossi**: Add mobile offline cache for task boards
 - `2025-09-06T07:23:06Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
+- `2025-09-06T08:52:15Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout in API gateway
