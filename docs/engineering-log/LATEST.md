@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29674
-- when: 2025-09-06T08:52:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29675
+- when: 2025-09-06T09:10:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: c2e8e2773e8406d36e33ffdd63db020f4bc1d78aa64d73f219036e9dd4f104c5
+- message: Fix animation jank on analytics charts for multi-tenant path
+- checksum: 70c9b3db1cfb5f2e0167f67f03c6173f2ecb3050505278e94e5e151624d5d7fe
