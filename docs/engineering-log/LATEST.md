@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29688
-- when: 2025-09-07T08:04:16Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29689
+- when: 2025-09-07T09:42:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: b2d3ade4e23be19680dff8d5b147d6d12bd219da1f6f0651d9e871b059b9deee
+- kind: security
+- message: security: Rotate example secrets and document vault usage with better error codes
+- checksum: 906e8ad5346f9ad747e84474240b96f70cc5eeb187b90ed30b441159496adada
