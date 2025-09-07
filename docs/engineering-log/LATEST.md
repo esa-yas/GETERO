@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29695
-- when: 2025-09-07T18:08:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29696
+- when: 2025-09-07T18:21:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release across packages
-- checksum: 10622dfd904ff68e64fb22a69d85557cea2cb76db62e98b1d8746076defe15cd
+- kind: feat
+- message: feat: Add mobile offline cache for task boards
+- checksum: 6cd99f63aa1d89de353558ef31308d5e20c3c56fd022892393fcd8b6585427d5
