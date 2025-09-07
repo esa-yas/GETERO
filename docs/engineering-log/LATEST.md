@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29686
-- when: 2025-09-07T02:43:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29687
+- when: 2025-09-07T03:28:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 943a051b954c665c82c53ab55466148bd94b0d2735ef47e18209fe0c6c28c99b
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 89246ee6f3447b623c8c90b2793e7b05c747dbb334de56705d3318a71e3522ac
