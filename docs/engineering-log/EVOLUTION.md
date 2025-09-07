@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29696 / 37897
+Progress: 29697 / 37897
 
-- `2025-09-05T13:21:29Z` — **Sofia Park**: feat: Add mobile AI assistant chat UI in API gateway
 - `2025-09-05T13:27:19Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes
 - `2025-09-05T13:32:02Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests (#3659)
 - `2025-09-05T14:23:54Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints in API gateway
@@ -44,3 +43,4 @@ Progress: 29696 / 37897
 - `2025-09-07T16:50:01Z` — **Kai Nakamura**: perf: Tune connection pools under peak load
 - `2025-09-07T18:08:25Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release across packages
 - `2025-09-07T18:21:15Z` — **Theo Martin**: feat: Add mobile offline cache for task boards
+- `2025-09-07T19:58:21Z` — **Marcus Webb**: refactor: Normalize observability label cardinality

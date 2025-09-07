@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29696
-- when: 2025-09-07T18:21:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29697
+- when: 2025-09-07T19:58:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: 6cd99f63aa1d89de353558ef31308d5e20c3c56fd022892393fcd8b6585427d5
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: aca915f380f10a9138d8f1a997bf13462fa3487b21bbaaef0af090c2578a69cc
