@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29693
-- when: 2025-09-07T16:32:18Z
+- commit_index: 29694
+- when: 2025-09-07T16:50:01Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team in API gateway
-- checksum: c2cac9992238c4ffe7aed80aea0da9e0f0c99fe62c050302fd5a4f3cd7189172
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: 46d54a58c28fefbffbfe0bcf27c875b5e2f29711a7b7c3d878a0a045cfc049f3
