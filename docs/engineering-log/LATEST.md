@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29692
-- when: 2025-09-07T15:17:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29693
+- when: 2025-09-07T16:32:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC (#3692)
-- checksum: 6122619f4f3513570f7dbdb5469fdfd4c721f58cd8bf54a7a9fa2b6d89f6c903
+- kind: chore
+- message: Update CODEOWNERS for mobile team in API gateway
+- checksum: c2cac9992238c4ffe7aed80aea0da9e0f0c99fe62c050302fd5a4f3cd7189172
