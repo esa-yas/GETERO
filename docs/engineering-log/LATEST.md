@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29694
-- when: 2025-09-07T16:50:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29695
+- when: 2025-09-07T18:08:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 46d54a58c28fefbffbfe0bcf27c875b5e2f29711a7b7c3d878a0a045cfc049f3
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release across packages
+- checksum: 10622dfd904ff68e64fb22a69d85557cea2cb76db62e98b1d8746076defe15cd
