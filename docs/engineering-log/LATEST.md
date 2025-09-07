@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29685
-- when: 2025-09-06T20:32:58Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29686
+- when: 2025-09-07T02:43:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality (#3685)
-- checksum: 121f12d74322b6f68a91b0c1e8ef378e479c645b3b89c841abbbc55f2a0cc2cd
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 943a051b954c665c82c53ab55466148bd94b0d2735ef47e18209fe0c6c28c99b
