@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29721
-- when: 2025-09-08T15:10:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29722
+- when: 2025-09-08T15:42:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores behind feature flag
-- checksum: f077a77b5b4d0a376bffc875b66643466e385b447b976c98f3041e27df4c9449
+- kind: docs
+- message: Finalize production readiness guide after incident review
+- checksum: bb2c4acfe6037909d3ad39836a3032e195c1702a79fe931a6d87954fc079fa20
