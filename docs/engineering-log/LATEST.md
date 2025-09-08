@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29724
-- when: 2025-09-08T16:16:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29725
+- when: 2025-09-08T16:28:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens behind feature flag
-- checksum: 13e4822e62822c40057f74f7f32fc745a845bbcfc964c71a1b97fd0b9c6bc0d4
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: 0fca3722793e6b9f13f6f736724d79e28bfedc860026acccdb0f4300dcfe4579
