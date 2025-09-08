@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29707
-- when: 2025-09-08T09:46:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29708
+- when: 2025-09-08T10:16:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: e8fe6c69580f28aa9f33847eafeb75a83302a8884e12999c55e5ca25270bb234
+- kind: refactor
+- message: refactor: Simplify release train documentation structure with better error codes
+- checksum: a9fe6e3e2bfaffd87ca663811c2a6b0a8434240fa5005fcae3cfeedacefe4701
