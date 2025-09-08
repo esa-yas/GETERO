@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29702
-- when: 2025-09-08T07:52:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29703
+- when: 2025-09-08T07:53:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process with better error codes
-- checksum: bc8782d5e12f7f86c3fce1528bf1de51a1f4648f4815fdd0898ffa6db6a0a1c9
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: e0ae7ba0aaff00b20a6e699ee9d9c83b4df28777aba8b2878606a3c8c72a9cf7
