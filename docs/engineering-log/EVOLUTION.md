@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29719 / 37897
+Progress: 29720 / 37897
 
-- `2025-09-06T14:14:34Z` — **Grace Osei**: Add advanced rate limit tiers per plan (#3680)
 - `2025-09-06T14:54:04Z` — **Amira Hassan**: feat: Add mobile offline cache for task boards for multi-tenant path
 - `2025-09-06T14:59:25Z` — **Amira Hassan**: Add enterprise SCIM user provisioning stub
 - `2025-09-06T18:33:28Z` — **Elena Rossi**: perf: Optimize large-tenant CRM export streaming across packages
@@ -44,3 +43,4 @@ Progress: 29719 / 37897
 - `2025-09-08T13:27:10Z` — **Sofia Park**: feat: Add mobile offline cache for task boards
 - `2025-09-08T13:47:42Z` — **Diego Alvarez**: Expand security regression pack for RBAC (#3718)
 - `2025-09-08T13:52:44Z` — **Jonah Blake**: Rotate example secrets and document vault usage
+- `2025-09-08T15:06:23Z` — **Jonah Blake**: Upgrade Flutter SDK constraints

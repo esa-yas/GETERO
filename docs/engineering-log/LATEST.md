@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29719
-- when: 2025-09-08T13:52:44Z
+- commit_index: 29720
+- when: 2025-09-08T15:06:23Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 646396b976f1abd69395179f01cf303023530968391fc7685f2d7dae6b56774d
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 2827205a9dee2339988eb05c5575af97cc334f97a585559858e9afe0d268fef5
