@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29722
-- when: 2025-09-08T15:42:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29723
+- when: 2025-09-08T16:11:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide after incident review
-- checksum: bb2c4acfe6037909d3ad39836a3032e195c1702a79fe931a6d87954fc079fa20
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: aa7f60295b8d96571b13bcb603cd891013d85a296539cf5bda5cf6a720461d68
