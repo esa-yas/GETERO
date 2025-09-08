@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29701 / 37897
+Progress: 29702 / 37897
 
-- `2025-09-05T16:01:51Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2025-09-05T16:20:23Z` — **Marcus Webb**: Fix duplicate push notification delivery across packages
 - `2025-09-05T16:41:19Z` — **Noah Okonkwo**: feat: Add multi-region failover documentation
 - `2025-09-05T18:02:01Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout behind feature flag
@@ -44,3 +43,4 @@ Progress: 29701 / 37897
 - `2025-09-08T01:05:24Z` — **Sofia Park**: Update CODEOWNERS for mobile team
 - `2025-09-08T02:11:07Z` — **Hannah Lind**: Patch dependency CVE in auth crypto stack
 - `2025-09-08T03:10:28Z` — **Jonah Blake**: Normalize observability label cardinality for multi-tenant path
+- `2025-09-08T07:52:53Z` — **Jonah Blake**: docs: Document mobile release signing process with better error codes

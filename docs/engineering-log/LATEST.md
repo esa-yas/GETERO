@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29701
-- when: 2025-09-08T03:10:28Z
+- commit_index: 29702
+- when: 2025-09-08T07:52:53Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality for multi-tenant path
-- checksum: 334b7535231bb61fd2c5a69a45b9cdeed2741cab03e011a3f880dd2f29434588
+- kind: docs
+- message: docs: Document mobile release signing process with better error codes
+- checksum: bc8782d5e12f7f86c3fce1528bf1de51a1f4648f4815fdd0898ffa6db6a0a1c9
