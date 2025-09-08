@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29711
-- when: 2025-09-08T11:18:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29712
+- when: 2025-09-08T11:28:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: 6ec240d265df1426dd105e1fd65a703c2b7145d111ee82572b7f7c4eae0516ea
+- kind: security
+- message: security: Rotate example secrets and document vault usage after incident review
+- checksum: a92c30a9387c1c7950b1d834c5912e36c9b9f0e5fd005267cb7ed3b30ab88485
