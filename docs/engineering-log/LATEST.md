@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29705
-- when: 2025-09-08T09:00:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29706
+- when: 2025-09-08T09:16:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: a0e8c72636ffe6efb6fa7133e49d944f1bac91681fb3fc59f14e23a82841c7aa
+- kind: docs
+- message: docs: Finalize production readiness guide behind feature flag
+- checksum: d5b9594197a31a81e1b72b8264bf25726514bb66528d7f005961ee97ec3589a0
