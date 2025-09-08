@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29709 / 37897
+Progress: 29710 / 37897
 
-- `2025-09-05T21:38:01Z` — **Sofia Park**: Add session device management policies across packages
 - `2025-09-05T21:50:14Z` — **Elena Rossi**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2025-09-05T23:49:37Z` — **Elena Rossi**: Add mobile offline cache for task boards
 - `2025-09-06T07:23:06Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
@@ -44,3 +43,4 @@ Progress: 29709 / 37897
 - `2025-09-08T09:46:13Z` — **Marcus Webb**: chore: Bump infrastructure base images
 - `2025-09-08T10:16:00Z` — **Diego Alvarez**: refactor: Simplify release train documentation structure with better error codes
 - `2025-09-08T10:43:56Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads after incident review
+- `2025-09-08T10:53:04Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout with better error codes

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29709
-- when: 2025-09-08T10:43:56Z
+- commit_index: 29710
+- when: 2025-09-08T10:53:04Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads after incident review
-- checksum: 64dba33a232543f9edb86ce734c7cca7cdfc9b01f9cb40e50a6fc76a8a650ac1
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: 09ba546218eb90ca8d198a8fea358bbbd0aa4d0568c569473a659d334800464b
