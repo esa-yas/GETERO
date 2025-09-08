@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29728
-- when: 2025-09-08T18:33:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29729
+- when: 2025-09-08T19:06:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: 50449eeb5ff5faf559caf1e4f7594ed430b6c846d308a53928293e24c5d4086f
+- kind: fix
+- message: fix: Fix duplicate push notification delivery for multi-tenant path
+- checksum: 1b8c5e139c604c62a424cbbb16263e4a05ee7a1edeed97ba2375abaeac935618
