@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29699 / 37897
+Progress: 29700 / 37897
 
-- `2025-09-05T14:23:54Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2025-09-05T14:38:21Z` — **Priya Nair**: perf: Reduce mobile startup frame cost with better error codes
 - `2025-09-05T16:01:51Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2025-09-05T16:20:23Z` — **Marcus Webb**: Fix duplicate push notification delivery across packages
@@ -44,3 +43,4 @@ Progress: 29699 / 37897
 - `2025-09-07T19:58:21Z` — **Marcus Webb**: refactor: Normalize observability label cardinality
 - `2025-09-08T00:58:06Z` — **Theo Martin**: test: Add chaos suite for redis failover path
 - `2025-09-08T01:05:24Z` — **Sofia Park**: Update CODEOWNERS for mobile team
+- `2025-09-08T02:11:07Z` — **Hannah Lind**: Patch dependency CVE in auth crypto stack
