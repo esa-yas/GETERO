@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29716
-- when: 2025-09-08T13:25:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29717
+- when: 2025-09-08T13:27:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced rate limit tiers per plan behind feature flag
-- checksum: 13be83f4bc7adeb5d6b722bfa20f84143d091f42fdad08312cff64093db409d4
+- message: feat: Add mobile offline cache for task boards
+- checksum: 05e7e47dbb8ffa90acbde66d944012ecadea38fe430258fd70127aac162c3fed
