@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29706
-- when: 2025-09-08T09:16:53Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29707
+- when: 2025-09-08T09:46:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide behind feature flag
-- checksum: d5b9594197a31a81e1b72b8264bf25726514bb66528d7f005961ee97ec3589a0
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: e8fe6c69580f28aa9f33847eafeb75a83302a8884e12999c55e5ca25270bb234
