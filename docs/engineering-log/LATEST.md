@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29715
-- when: 2025-09-08T13:15:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29716
+- when: 2025-09-08T13:25:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add multi-region failover documentation after incident review
-- checksum: f35c9cf287c59a681aa9b082f5c7cabcaca1e81088495c7f3006350af3baf99e
+- message: feat: Add advanced rate limit tiers per plan behind feature flag
+- checksum: 13be83f4bc7adeb5d6b722bfa20f84143d091f42fdad08312cff64093db409d4

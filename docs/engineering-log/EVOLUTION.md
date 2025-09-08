@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29715 / 37897
+Progress: 29716 / 37897
 
-- `2025-09-06T09:27:00Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes (#3676)
 - `2025-09-06T09:35:29Z` — **Theo Martin**: Strengthen tenant isolation integration tests
 - `2025-09-06T10:10:50Z` — **Elena Rossi**: docs: Finalize production readiness guide with better error codes
 - `2025-09-06T12:02:19Z` — **Grace Osei**: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 29715 / 37897
 - `2025-09-08T11:48:13Z` — **Grace Osei**: Fix export job memory spike on large tenants
 - `2025-09-08T12:39:06Z` — **Riley Brooks**: Add customer success health scores (#3714)
 - `2025-09-08T13:15:33Z` — **Sofia Park**: Add multi-region failover documentation after incident review
+- `2025-09-08T13:25:35Z` — **Grace Osei**: feat: Add advanced rate limit tiers per plan behind feature flag
