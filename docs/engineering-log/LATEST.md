@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29718
-- when: 2025-09-08T13:47:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29719
+- when: 2025-09-08T13:52:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC (#3718)
-- checksum: 0d838e15d2ed101a218c3751452026480c610aad8731cdcc4623a0ad5fc6898f
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 646396b976f1abd69395179f01cf303023530968391fc7685f2d7dae6b56774d
