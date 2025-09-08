@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29698
-- when: 2025-09-08T00:58:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29699
+- when: 2025-09-08T01:05:24Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 49e4bf1a3c46d569c550b8a289668ec0678f10f2b0db12b0919efb9d412cb985
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: f2153ba18c91f84a2c455e368e77d3eb19390185c589ff7100c871e3c515493c
