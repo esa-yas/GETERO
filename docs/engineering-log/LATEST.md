@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29713
-- when: 2025-09-08T11:48:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29714
+- when: 2025-09-08T12:39:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: e9b25dde1cc3adf2713df102b88d2f22ad6ccfe27c0ac8a7ae867512eac73105
+- kind: feat
+- message: Add customer success health scores (#3714)
+- checksum: 64e87171be70bdc7b246938ff75de6467932a4458a1e622c2c8006b1d0f53871
