@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29700
-- when: 2025-09-08T02:11:07Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29701
+- when: 2025-09-08T03:10:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack
-- checksum: 1d7e90dec4c6005ad5f2a866cbaf5eb6b4945c90671e12044a243bed1e99609c
+- kind: refactor
+- message: Normalize observability label cardinality for multi-tenant path
+- checksum: 334b7535231bb61fd2c5a69a45b9cdeed2741cab03e011a3f880dd2f29434588
