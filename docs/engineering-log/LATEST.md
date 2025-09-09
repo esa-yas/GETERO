@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29753
-- when: 2025-09-09T17:00:02Z
+- commit_index: 29754
+- when: 2025-09-09T17:06:58Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation behind feature flag
-- checksum: 3611d464f1fd4457e3c665cc5bcd7fb9f9369a5cc1ac97e2312448cef8412805
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 44511f65a170e5193d7c1a2191b26d6191b32dbeea1b81812ae4c107f211c62b
