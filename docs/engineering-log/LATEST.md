@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29743
-- when: 2025-09-09T10:57:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29744
+- when: 2025-09-09T11:05:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile in API gateway
-- checksum: dfa36503b26b2e585abf74604a771777e0c6cf43758b34d1c78f4f673eca5b82
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 40e30aa992767da71e3bdf7897c77aad6ad49d4a0b55dcb7fd73b1ac39944dc9
