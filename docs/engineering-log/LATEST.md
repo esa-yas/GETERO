@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29754
-- when: 2025-09-09T17:06:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29755
+- when: 2025-09-09T17:07:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: 44511f65a170e5193d7c1a2191b26d6191b32dbeea1b81812ae4c107f211c62b
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus for multi-tenant path
+- checksum: d55bff504195ec0c6e8deb99bec0e1a544fda747e8206c173c229440482f0d3e
