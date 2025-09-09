@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29749
-- when: 2025-09-09T14:57:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29750
+- when: 2025-09-09T15:56:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
-- checksum: 867201639e456922ca6f2f429169a665c7e07acc00e33cfaa92e69814badef0d
+- kind: security
+- message: security: Strengthen tenant isolation integration tests with better error codes
+- checksum: bd44fa85bae25232cf67f5a205b5f2fbfc733dcd356e76e0c960a3cca9a506e4
