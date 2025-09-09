@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29751
-- when: 2025-09-09T16:28:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29752
+- when: 2025-09-09T16:53:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release behind feature flag
-- checksum: f1169148d8b8db47eef0b10e79a6bda463179af2614b78c6a68cbc4795bd6813
+- kind: security
+- message: security: Add virus-scan hook interface for uploads behind feature flag
+- checksum: 700bc53b85ff85e20653045c800177f06b4e5818e8395cc02fa3347ae426b7f8
