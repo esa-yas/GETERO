@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29742 / 37897
+Progress: 29743 / 37897
 
-- `2025-09-08T07:53:42Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets
 - `2025-09-08T08:00:42Z` — **Marcus Webb**: security: Strengthen tenant isolation integration tests with better error codes
 - `2025-09-08T09:00:05Z` — **Kai Nakamura**: feat: Add production readiness checklist automation across packages
 - `2025-09-08T09:16:53Z` — **Elena Rossi**: docs: Finalize production readiness guide behind feature flag
@@ -44,3 +43,4 @@ Progress: 29742 / 37897
 - `2025-09-09T08:55:02Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes (#3740)
 - `2025-09-09T09:34:15Z` — **Marcus Webb**: Add chaos testing hooks for notification bus behind feature flag
 - `2025-09-09T10:29:12Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 after incident review
+- `2025-09-09T10:57:30Z` — **Jonah Blake**: Add e2e smoke for production compose profile in API gateway
