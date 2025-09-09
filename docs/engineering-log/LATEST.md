@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29733
-- when: 2025-09-08T21:02:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29734
+- when: 2025-09-09T01:14:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: fcd8516f18b2d9039b690c5ded1f4458e80673f297939831935388d0bb73ed75
+- kind: test
+- message: Add Flutter widget tests for login brand
+- checksum: 4c2cc88f07666aa9f6fa1f4d614f1a3db7ba7e14b19c6a232c8c86b7c1e57986
