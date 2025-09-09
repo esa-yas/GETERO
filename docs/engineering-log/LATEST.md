@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29748
-- when: 2025-09-09T14:41:34Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29749
+- when: 2025-09-09T14:57:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC after incident review
-- checksum: c1ac45fde88606ff63ec01c2daa2be33fdeffba8f5e6eb6f4da112ed27347069
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 867201639e456922ca6f2f429169a665c7e07acc00e33cfaa92e69814badef0d
