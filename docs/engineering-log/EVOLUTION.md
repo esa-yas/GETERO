@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29735 / 37897
+Progress: 29736 / 37897
 
-- `2025-09-07T18:21:15Z` — **Theo Martin**: feat: Add mobile offline cache for task boards
 - `2025-09-07T19:58:21Z` — **Marcus Webb**: refactor: Normalize observability label cardinality
 - `2025-09-08T00:58:06Z` — **Theo Martin**: test: Add chaos suite for redis failover path
 - `2025-09-08T01:05:24Z` — **Sofia Park**: Update CODEOWNERS for mobile team
@@ -44,3 +43,4 @@ Progress: 29735 / 37897
 - `2025-09-08T21:02:14Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-09T01:14:31Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand
 - `2025-09-09T02:40:39Z` — **Amira Hassan**: Normalize observability label cardinality
+- `2025-09-09T06:33:46Z` — **Leo Petrov**: Update CODEOWNERS for mobile team behind feature flag
