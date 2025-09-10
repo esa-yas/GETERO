@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29769
-- when: 2025-09-10T14:20:24Z
+- commit_index: 29770
+- when: 2025-09-10T15:24:23Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: refactor
-- message: Normalize observability label cardinality behind feature flag
-- checksum: 89ba2b8bd6583a2d9b9803536155e11613664010689e30431365abd9fe403453
+- message: Deduplicate shared DTO packages for mobile across packages
+- checksum: 658de003f311638fb3969f157475c71b3d7a9fdf678ed31c7ae5bad7d1fcecd8
