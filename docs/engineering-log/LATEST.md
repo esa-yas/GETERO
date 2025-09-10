@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29775
-- when: 2025-09-10T16:09:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29776
+- when: 2025-09-10T17:21:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors in API gateway
-- checksum: 9dcd6892f0e527f57f7a7aefee09c5698efe02932bf8a96222ba91e661f2a078
+- kind: test
+- message: test: Add e2e smoke for production compose profile (#3776)
+- checksum: 7d8de9bd860a0eb880277d01fea10c773ec308dd267b8101a82386abd35b703a
