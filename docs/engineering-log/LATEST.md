@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29777
-- when: 2025-09-10T17:25:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29778
+- when: 2025-09-10T18:18:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints in API gateway
-- checksum: 873988a037a72669ea69a7bf3cc4685490b289bef12fbc3e6f31e8c0a2da5a04
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings behind feature flag
+- checksum: 768b47ef6b6ecc845832feb4d878daa94d78b9d5bfd9935b4a53a8be0555e6c8
