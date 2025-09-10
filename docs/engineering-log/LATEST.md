@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29767
-- when: 2025-09-10T14:00:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29768
+- when: 2025-09-10T14:15:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 23b9b4b45ffa06648450d4881b2b81befa2b6c5fe465d932579778d42ab13118
+- kind: refactor
+- message: Normalize observability label cardinality after incident review
+- checksum: 5ddf6d9b9fcfb6fc8b60eae3179283f8a3b65234acd658983324562ab11b70dd
