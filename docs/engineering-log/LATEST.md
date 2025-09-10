@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29779
-- when: 2025-09-10T19:22:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29780
+- when: 2025-09-10T20:28:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Normalize observability label cardinality in API gateway
-- checksum: 75f9c4f93ebd2c5bad19098867b7b1639fc45c1012c933f0148114e416c092a9
+- message: Consolidate entitlement checks across modules across packages
+- checksum: d53fabcc0863965eccdf3a799d821ba2e6a1cfb33bd5be0cbf0cdd73933cfc32
