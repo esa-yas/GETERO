@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29762 / 37897
+Progress: 29763 / 37897
 
-- `2025-09-08T16:11:42Z` — **Hannah Lind**: feat: Add chaos testing hooks for notification bus
 - `2025-09-08T16:16:47Z` — **Grace Osei**: feat: Add mobile CRM customer list screens behind feature flag
 - `2025-09-08T16:28:27Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-09-08T16:41:07Z` — **Ava Chen**: Add multi-region failover documentation after incident review
@@ -44,3 +43,4 @@ Progress: 29762 / 37897
 - `2025-09-09T22:15:12Z` — **Grace Osei**: test: Add chaos suite for redis failover path
 - `2025-09-10T04:51:24Z` — **Riley Brooks**: Refresh dependency audit suppressions
 - `2025-09-10T06:30:24Z` — **Priya Nair**: Add virus-scan hook interface for uploads
+- `2025-09-10T11:40:51Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout
