@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29774
-- when: 2025-09-10T16:00:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29775
+- when: 2025-09-10T16:09:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming after incident review
-- checksum: 20f13b575e45360e7950e5b641f30041361fda3b631c8afc8f05c4db2c942be9
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors in API gateway
+- checksum: 9dcd6892f0e527f57f7a7aefee09c5698efe02932bf8a96222ba91e661f2a078
