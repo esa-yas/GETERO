@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29783
-- when: 2025-09-10T21:03:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29784
+- when: 2025-09-10T21:53:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: aa60cb585144fc25c0794a3f75fd87ca4364aae9292253b88f2467c575e95d4a
+- kind: chore
+- message: Update CODEOWNERS for mobile team with better error codes
+- checksum: dcf8657ff4e95a1743c3d6e1aed03a93922f43deb4f70bcc26020dbdab24554a
