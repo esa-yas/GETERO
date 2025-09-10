@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29778
-- when: 2025-09-10T18:18:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29779
+- when: 2025-09-10T19:22:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings behind feature flag
-- checksum: 768b47ef6b6ecc845832feb4d878daa94d78b9d5bfd9935b4a53a8be0555e6c8
+- kind: refactor
+- message: refactor: Normalize observability label cardinality in API gateway
+- checksum: 75f9c4f93ebd2c5bad19098867b7b1639fc45c1012c933f0148114e416c092a9
