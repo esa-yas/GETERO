@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29771
-- when: 2025-09-10T15:39:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29772
+- when: 2025-09-10T15:46:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 813c86967c3dc4bda4494c212e7efa5783240a4cb218c1667342397878b6e090
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes after incident review
+- checksum: aeef8eb7789e2d4e8427fb021e66ad7a26c5d26f2d1d1f7f5ba86be5c05fe9b5
