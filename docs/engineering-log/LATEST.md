@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29796
-- when: 2025-09-11T08:55:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29797
+- when: 2025-09-11T09:11:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts with better error codes
-- checksum: ff09c753ca294ed49a25163263ff3c43f2417bea143500868a47ce588c5404c3
+- kind: docs
+- message: Document mobile release signing process behind feature flag
+- checksum: 2db107f13dcf9e78551156a6da8731b055842d58e060f68189d44dfd446f5a70
