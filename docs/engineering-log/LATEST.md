@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29786
-- when: 2025-09-11T01:52:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29787
+- when: 2025-09-11T02:39:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 3db6d8dcfea7cc28ff2af853a3642f6dde5f7cba7405cb08d224971b58e37db4
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: a623a8e73738e219085528dae8fd7da895376ca53cc5cb687de0e50b08ebf414
