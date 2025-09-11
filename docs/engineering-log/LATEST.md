@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29798
-- when: 2025-09-11T09:39:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29799
+- when: 2025-09-11T09:56:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: 76b64f6be771897f81f13ebc7f232f1f19ae96271418334a136f122d99c20375
+- kind: test
+- message: test: Add contract tests for SCIM endpoints (#3799)
+- checksum: 53f2bb8cf9a6babf1468ef3f4324a524c19480ce9a373c26b16ec273f50bb8e5
