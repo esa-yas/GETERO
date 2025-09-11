@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29800
-- when: 2025-09-11T09:59:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29801
+- when: 2025-09-11T10:03:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets with better error codes
-- checksum: fd251a68e22edee54e6c5121714c1c84c0c1d579f2655487cefeab6c30b3e29e
+- kind: feat
+- message: Add advanced rate limit tiers per plan for multi-tenant path
+- checksum: 684aa8af52c2c176331f2f46cd1f1770f89c0ed2be10656153910a9d82679cb3
