@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29816
-- when: 2025-09-11T17:04:23Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29817
+- when: 2025-09-11T18:42:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path after incident review
-- checksum: ece75532e24ec6dec311652ff047d4197b9f9ae7d9e5f0a75e1a7d013246e031
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: 36808453c09e5dba2ccf1fe34131d699e76e886c528ed9e385486b7663b1482c
