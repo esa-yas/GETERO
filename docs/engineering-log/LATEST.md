@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29785
-- when: 2025-09-11T00:59:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29786
+- when: 2025-09-11T01:52:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus for multi-tenant path
-- checksum: 8740d46dd887549657780ed61aaa5c5c7339a55aac301241f19a185b6a5fe887
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 3db6d8dcfea7cc28ff2af853a3642f6dde5f7cba7405cb08d224971b58e37db4
