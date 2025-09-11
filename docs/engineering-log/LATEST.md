@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29810
-- when: 2025-09-11T14:09:34Z
+- commit_index: 29811
+- when: 2025-09-11T14:13:30Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: b57d4d0bf6664377e478e1a2bcb0dd83a939f8857caefd52a0eb71b6db0add66
+- kind: feat
+- message: Add session device management policies
+- checksum: 7eb743d77f1faddf80e47a5b321e13ce67711b27a7307b69f0b15ca56f6f1f30
