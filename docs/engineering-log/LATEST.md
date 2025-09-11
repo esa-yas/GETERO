@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29803
-- when: 2025-09-11T11:25:16Z
+- commit_index: 29804
+- when: 2025-09-11T12:45:51Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout after incident review
-- checksum: 91b590fb946cf4a73553fba6ae5865b991b9efcb8040cc1f4332690ac1722ab2
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors for multi-tenant path
+- checksum: 994eb4d08636f17ca0ab182e2c9c52ba148c1ae1f5bd799f999f0f2f0ef36840
