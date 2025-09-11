@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29814
-- when: 2025-09-11T15:58:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29815
+- when: 2025-09-11T16:16:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice (#3814)
-- checksum: a684c3d34b6f5442d68f63b6cb287ea98bab8db7573c5021c73cdf637998b2c0
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: b54d488d46534d9f6924996b4c1ef3e2188e72843e49cd2b3be7bbdfd4926a13
