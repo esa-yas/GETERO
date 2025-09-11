@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29815
-- when: 2025-09-11T16:16:12Z
+- commit_index: 29816
+- when: 2025-09-11T17:04:23Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: b54d488d46534d9f6924996b4c1ef3e2188e72843e49cd2b3be7bbdfd4926a13
+- kind: test
+- message: test: Add chaos suite for redis failover path after incident review
+- checksum: ece75532e24ec6dec311652ff047d4197b9f9ae7d9e5f0a75e1a7d013246e031
