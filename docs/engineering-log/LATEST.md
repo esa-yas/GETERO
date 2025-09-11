@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29813
-- when: 2025-09-11T14:52:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29814
+- when: 2025-09-11T15:58:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 3138634ac9004bcf21cab1b92ec4c2e10c99b6af92383f3b9234bcad07f6a85c
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice (#3814)
+- checksum: a684c3d34b6f5442d68f63b6cb287ea98bab8db7573c5021c73cdf637998b2c0
