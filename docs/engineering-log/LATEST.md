@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29812
-- when: 2025-09-11T14:17:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29813
+- when: 2025-09-11T14:52:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan after incident review
-- checksum: 4623d5a97c128e530189a860b0ca8274988430bf20c53a352e2fa61029c980e6
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 3138634ac9004bcf21cab1b92ec4c2e10c99b6af92383f3b9234bcad07f6a85c
