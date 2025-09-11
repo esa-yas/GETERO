@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29804
-- when: 2025-09-11T12:45:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29805
+- when: 2025-09-11T12:54:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors for multi-tenant path
-- checksum: 994eb4d08636f17ca0ab182e2c9c52ba148c1ae1f5bd799f999f0f2f0ef36840
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings (#3805)
+- checksum: 33e6dda8933573846e2523e01427ebbbb20321c5c4444b867186f8252eaa509b
