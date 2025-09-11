@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29797
-- when: 2025-09-11T09:11:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29798
+- when: 2025-09-11T09:39:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process behind feature flag
-- checksum: 2db107f13dcf9e78551156a6da8731b055842d58e060f68189d44dfd446f5a70
+- kind: fix
+- message: fix: Fix duplicate push notification delivery across packages
+- checksum: 76b64f6be771897f81f13ebc7f232f1f19ae96271418334a136f122d99c20375
