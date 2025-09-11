@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29806
-- when: 2025-09-11T12:59:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29807
+- when: 2025-09-11T13:32:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 64b3545582443db35fc4ef51a79a509e3b9cb341d0833c049ae859edb051078b
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors across packages
+- checksum: 6c37b5df5a9bf733efe447a0e1865ef3923a7ad74ebc2a815d8b37fa592a6964
