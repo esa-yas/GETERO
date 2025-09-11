@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29784
-- when: 2025-09-10T21:53:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29785
+- when: 2025-09-11T00:59:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team with better error codes
-- checksum: dcf8657ff4e95a1743c3d6e1aed03a93922f43deb4f70bcc26020dbdab24554a
+- kind: feat
+- message: Add chaos testing hooks for notification bus for multi-tenant path
+- checksum: 8740d46dd887549657780ed61aaa5c5c7339a55aac301241f19a185b6a5fe887
