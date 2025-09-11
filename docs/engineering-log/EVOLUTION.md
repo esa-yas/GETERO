@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29802 / 37897
+Progress: 29803 / 37897
 
-- `2025-09-10T11:40:51Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-10T11:41:42Z` — **Noah Okonkwo**: feat: Add chaos testing hooks for notification bus across packages
 - `2025-09-10T13:10:32Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout (#3765)
 - `2025-09-10T13:41:53Z` — **Noah Okonkwo**: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 29802 / 37897
 - `2025-09-11T09:59:37Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets with better error codes
 - `2025-09-11T10:03:33Z` — **Grace Osei**: Add advanced rate limit tiers per plan for multi-tenant path
 - `2025-09-11T11:04:06Z` — **Theo Martin**: Add contract tests for SCIM endpoints (#3802)
+- `2025-09-11T11:25:16Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout after incident review
