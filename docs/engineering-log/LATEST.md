@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29794
-- when: 2025-09-11T08:09:22Z
+- commit_index: 29795
+- when: 2025-09-11T08:12:27Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow
-- checksum: a1d93ffe3a40b9ae70c00e49664aaa01fa32dcbd4343104550e8063a03daf925
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: f2dc46cf2ba52c537894d87a2f216fce41eba51e7069ee77762bd106c1d6f319
