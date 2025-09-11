@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29809
-- when: 2025-09-11T13:42:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29810
+- when: 2025-09-11T14:09:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: 1fc8672705d26bd1e8442fb46487a47e2ecf5d7a069b4eeb60701e1d63586f2b
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: b57d4d0bf6664377e478e1a2bcb0dd83a939f8857caefd52a0eb71b6db0add66
