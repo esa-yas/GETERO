@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29795
-- when: 2025-09-11T08:12:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29796
+- when: 2025-09-11T08:55:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: f2dc46cf2ba52c537894d87a2f216fce41eba51e7069ee77762bd106c1d6f319
+- kind: fix
+- message: fix: Fix animation jank on analytics charts with better error codes
+- checksum: ff09c753ca294ed49a25163263ff3c43f2417bea143500868a47ce588c5404c3
