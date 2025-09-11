@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29811
-- when: 2025-09-11T14:13:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29812
+- when: 2025-09-11T14:17:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies
-- checksum: 7eb743d77f1faddf80e47a5b321e13ce67711b27a7307b69f0b15ca56f6f1f30
+- message: Add advanced rate limit tiers per plan after incident review
+- checksum: 4623d5a97c128e530189a860b0ca8274988430bf20c53a352e2fa61029c980e6
