@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29820 / 37897
+Progress: 29821 / 37897
 
-- `2025-09-10T20:50:49Z` — **Hannah Lind**: Add advanced rate limit tiers per plan (#3781)
 - `2025-09-10T20:51:25Z` — **Theo Martin**: Add mobile offline cache for task boards
 - `2025-09-10T21:03:22Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan
 - `2025-09-10T21:53:24Z` — **Hannah Lind**: Update CODEOWNERS for mobile team with better error codes
@@ -44,3 +43,4 @@ Progress: 29820 / 37897
 - `2025-09-11T20:40:15Z` — **Leo Petrov**: feat: Add multi-region failover documentation behind feature flag
 - `2025-09-12T00:36:24Z` — **Ava Chen**: perf: Improve CDN cache headers for web assets (#3819)
 - `2025-09-12T01:49:45Z` — **Hannah Lind**: Upgrade Flutter SDK constraints in API gateway
+- `2025-09-12T05:27:54Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout for multi-tenant path
