@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29841
-- when: 2025-09-12T17:09:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29842
+- when: 2025-09-12T17:31:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load in API gateway
-- checksum: f2e2c2b171e855a5f1096866f42317f07042f81cb5064a64ced6ac9d782a064b
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: cdb4df3c1aae66be5b07fb9e857fc5d61bf64bdaf5be2e596d2338d421b3e90b
