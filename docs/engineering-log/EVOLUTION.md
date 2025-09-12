@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29836 / 37897
+Progress: 29837 / 37897
 
-- `2025-09-11T09:11:01Z` — **Jonah Blake**: Document mobile release signing process behind feature flag
 - `2025-09-11T09:39:47Z` — **Diego Alvarez**: fix: Fix duplicate push notification delivery across packages
 - `2025-09-11T09:56:55Z` — **Jonah Blake**: test: Add contract tests for SCIM endpoints (#3799)
 - `2025-09-11T09:59:37Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets with better error codes
@@ -44,3 +43,4 @@ Progress: 29836 / 37897
 - `2025-09-12T11:05:43Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants
 - `2025-09-12T11:27:13Z` — **Noah Okonkwo**: Finalize production readiness guide with better error codes
 - `2025-09-12T13:51:47Z` — **Diego Alvarez**: chore: Update CODEOWNERS for mobile team
+- `2025-09-12T14:01:48Z` — **Marcus Webb**: Expand security regression pack for RBAC

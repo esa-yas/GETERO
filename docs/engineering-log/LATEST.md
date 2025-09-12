@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29836
-- when: 2025-09-12T13:51:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29837
+- when: 2025-09-12T14:01:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: 19aae036cf4f224a752a36910e888f744b92216566c1a09ff6dcaafa81cf5ae9
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 83aeeab314a53ca878af4e036694043363af2665567376c945eb5c4f802b6d2f
