@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29842
-- when: 2025-09-12T17:31:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29843
+- when: 2025-09-12T17:33:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: cdb4df3c1aae66be5b07fb9e857fc5d61bf64bdaf5be2e596d2338d421b3e90b
+- kind: test
+- message: Add Flutter widget tests for login brand across packages
+- checksum: 0d13cb7270467d2293b056814062b79cdc8819e41bae0d5f904dedc936e405d4
