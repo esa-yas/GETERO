@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29850
-- when: 2025-09-12T22:40:21Z
+- commit_index: 29851
+- when: 2025-09-12T23:22:31Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: de0049a5693e25d02eeddd0cfeb4891a65ad30c27560fb4e57ad73f7dc458cb2
+- kind: refactor
+- message: Refactor mobile networking interceptors
+- checksum: 0a1830b4b5b271d050cf9d3cd99e01a5240282e2744ebd5f8eb807e23e252999
