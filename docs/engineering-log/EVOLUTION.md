@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29837 / 37897
+Progress: 29838 / 37897
 
-- `2025-09-11T09:39:47Z` — **Diego Alvarez**: fix: Fix duplicate push notification delivery across packages
 - `2025-09-11T09:56:55Z` — **Jonah Blake**: test: Add contract tests for SCIM endpoints (#3799)
 - `2025-09-11T09:59:37Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets with better error codes
 - `2025-09-11T10:03:33Z` — **Grace Osei**: Add advanced rate limit tiers per plan for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 29837 / 37897
 - `2025-09-12T11:27:13Z` — **Noah Okonkwo**: Finalize production readiness guide with better error codes
 - `2025-09-12T13:51:47Z` — **Diego Alvarez**: chore: Update CODEOWNERS for mobile team
 - `2025-09-12T14:01:48Z` — **Marcus Webb**: Expand security regression pack for RBAC
+- `2025-09-12T14:59:38Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes across packages
