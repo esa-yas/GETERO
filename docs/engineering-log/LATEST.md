@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29821
-- when: 2025-09-12T05:27:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29822
+- when: 2025-09-12T06:14:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: d8fcc0ff5b7748cb4c5119d626f0f0b01a8ed8d8fca2a4353d30ed3aa676bf12
+- kind: security
+- message: Enforce step-up auth for role elevation with better error codes
+- checksum: 956dff7e16d08da035f543633b583fd1621530162a3eb022679f7d9da138a8f2
