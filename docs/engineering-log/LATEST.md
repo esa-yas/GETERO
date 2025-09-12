@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29830
-- when: 2025-09-12T10:08:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29831
+- when: 2025-09-12T10:40:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: 001d179ef346998f1fef6a1f4d582652d41a7856aa332ba6def14daaf2243680
+- message: chore: Bump infrastructure base images with better error codes
+- checksum: 85da28c7a23e1c58a2b0723426061bbbe0d67d5559e6d3c569625b2ec9541062
