@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29848
-- when: 2025-09-12T20:00:46Z
+- commit_index: 29849
+- when: 2025-09-12T20:55:53Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 1edaa1769cf2ac7425077e0b2d24c13e340eee33476865f9c656f4037f9f12ad
+- kind: security
+- message: Enforce step-up auth for role elevation after incident review
+- checksum: c6ec00996d29130532d22b3c8d6c6b1511c73b49ad6a096ae5aa2f74efbe63a5
