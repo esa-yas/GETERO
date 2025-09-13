@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29854
-- when: 2025-09-13T07:22:50Z
+- commit_index: 29855
+- when: 2025-09-13T09:03:45Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: a13c1e44171259c8301a02c53625ee2351d87a07b87d88fb73b2ca6131b3e782
+- kind: test
+- message: test: Add e2e smoke for production compose profile behind feature flag
+- checksum: 89cf31c857d13f01cf5d2dc10921a9281eca0f934ce61fd1c439e2df57e01e75
