@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29861
-- when: 2025-09-13T17:59:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29862
+- when: 2025-09-13T19:56:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: d182abe8bff56c845fa920e23b8d74b9a7a41afb28c33a274aae5074456eff38
+- kind: test
+- message: Add Flutter widget tests for login brand
+- checksum: 4b78e644bbffc31046e530ad9dd62e20b7aebbd744d5d363822e0afb21d61de3
