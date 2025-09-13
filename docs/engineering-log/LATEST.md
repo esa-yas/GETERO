@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29851
-- when: 2025-09-12T23:22:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29852
+- when: 2025-09-13T02:35:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 0a1830b4b5b271d050cf9d3cd99e01a5240282e2744ebd5f8eb807e23e252999
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: bc688f4920c533164e531dbe04f55665caa25fe9f908c1c7f906313f718ad473
