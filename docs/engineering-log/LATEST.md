@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29857
-- when: 2025-09-13T13:04:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29858
+- when: 2025-09-13T14:14:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: 1bd783448ad65bf5d8dc209436f2677d411417a45791279ac3c5269c3839b266
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: 9085088aeaa40761a417f4aae14f0bfeb25c69f190afac88078f7f3d8963a066
