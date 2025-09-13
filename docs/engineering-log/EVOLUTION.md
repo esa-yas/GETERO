@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29858 / 37897
+Progress: 29859 / 37897
 
-- `2025-09-12T00:36:24Z` — **Ava Chen**: perf: Improve CDN cache headers for web assets (#3819)
 - `2025-09-12T01:49:45Z` — **Hannah Lind**: Upgrade Flutter SDK constraints in API gateway
 - `2025-09-12T05:27:54Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2025-09-12T06:14:40Z` — **Marcus Webb**: Enforce step-up auth for role elevation with better error codes
@@ -44,3 +43,4 @@ Progress: 29858 / 37897
 - `2025-09-13T12:03:09Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-13T13:04:46Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions
 - `2025-09-13T14:14:02Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks
+- `2025-09-13T16:31:36Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect for multi-tenant path
