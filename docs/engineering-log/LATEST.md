@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29853
-- when: 2025-09-13T03:12:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 29854
+- when: 2025-09-13T07:22:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect across packages
-- checksum: 532e77d8f945d46ffb1bc3c9f2b5fb57006bdebc33025860b2ef2b6d03433e84
+- message: Fix Flutter secure storage wipe on logout
+- checksum: a13c1e44171259c8301a02c53625ee2351d87a07b87d88fb73b2ca6131b3e782
