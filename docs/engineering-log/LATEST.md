@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29871
-- when: 2025-09-14T11:25:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29872
+- when: 2025-09-14T12:02:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: e156ec50417a2f69ff0383f066e3dea18546143f37fb4629a593c736d545b283
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: f6e0748316d04596209736394e7d1bd3b85aee8d74c4b382e4ca3aaa857a6a19
