@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29870
-- when: 2025-09-14T09:48:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29871
+- when: 2025-09-14T11:25:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: 4111ce36a5bada717fa977044c7c84a8bd243c7781dc96c977750e57501daaec
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile behind feature flag
+- checksum: e156ec50417a2f69ff0383f066e3dea18546143f37fb4629a593c736d545b283
