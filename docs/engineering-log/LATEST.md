@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29867
-- when: 2025-09-14T05:34:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29868
+- when: 2025-09-14T05:57:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks (#3867)
-- checksum: 00baa917bf578ccad7524593287a66bd2dd185a94035c269f3a9c8cbc682d42f
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 9dca41c5c7453b83b00e66daff170775b14d30449e02f23fdde6aa7dbad4d6aa
