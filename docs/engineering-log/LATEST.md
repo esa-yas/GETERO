@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29873
-- when: 2025-09-14T12:17:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29874
+- when: 2025-09-14T14:06:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add Flutter mobile authentication flow in API gateway
-- checksum: 6793f79f151f6321082e48f705fa6a134bdf4198cf601bb8b9f52ac590adc3e2
+- message: Add multi-region failover documentation across packages
+- checksum: 59c3e156431e22a44f4cbf1597904df194ce6dfd093d733b90306c66062be96c
