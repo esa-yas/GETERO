@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29869
-- when: 2025-09-14T09:28:04Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29870
+- when: 2025-09-14T09:48:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 7a6d0b3d5f335452c8be59f9ecd1916ef8804dc5c3f072955cf82af46b701123
+- kind: fix
+- message: fix: Fix duplicate push notification delivery across packages
+- checksum: 4111ce36a5bada717fa977044c7c84a8bd243c7781dc96c977750e57501daaec
