@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29868
-- when: 2025-09-14T05:57:19Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 29869
+- when: 2025-09-14T09:28:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 9dca41c5c7453b83b00e66daff170775b14d30449e02f23fdde6aa7dbad4d6aa
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 7a6d0b3d5f335452c8be59f9ecd1916ef8804dc5c3f072955cf82af46b701123
