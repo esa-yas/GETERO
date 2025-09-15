@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29896
-- when: 2025-09-15T18:19:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29897
+- when: 2025-09-15T19:08:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards with better error codes
-- checksum: fb4b22c6ee4cb45db0a5071087bc6cc297ff6c9888f1164feb1c7abfe6584242
+- kind: test
+- message: test: Add contract tests for SCIM endpoints in API gateway
+- checksum: b291446543a88a438e106d003e13771ee9fe06e521ca8e27169dc4528b40e60a
