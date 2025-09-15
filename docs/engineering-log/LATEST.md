@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29894
-- when: 2025-09-15T17:09:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29895
+- when: 2025-09-15T17:41:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail for multi-tenant path
-- checksum: ffeefc9dede8aff72903317020342c1a8c7f133cfd2bdc8daf9378e0e456a301
+- message: Add mobile AI assistant chat UI behind feature flag
+- checksum: b08f09f8c2f433d69f278550421eaf1ad29dbc47a46f3c4635d23e62691ee4ff
