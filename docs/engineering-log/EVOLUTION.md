@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29895 / 37897
+Progress: 29896 / 37897
 
-- `2025-09-13T12:03:09Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-13T13:04:46Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions
 - `2025-09-13T14:14:02Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks
 - `2025-09-13T16:31:36Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 29895 / 37897
 - `2025-09-15T16:44:29Z` — **Noah Okonkwo**: Add contract tests for SCIM endpoints
 - `2025-09-15T17:09:37Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail for multi-tenant path
 - `2025-09-15T17:41:08Z` — **Leo Petrov**: Add mobile AI assistant chat UI behind feature flag
+- `2025-09-15T18:19:10Z` — **Kai Nakamura**: Add mobile offline cache for task boards with better error codes
