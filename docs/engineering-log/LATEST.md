@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29899
-- when: 2025-09-15T19:51:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29900
+- when: 2025-09-15T21:19:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests after incident review
-- checksum: 651340d57ce4d4ad9d74f73685c28bf5f73839f006e338b324a851950e9f1e41
+- kind: fix
+- message: fix: Fix animation jank on analytics charts in API gateway
+- checksum: cf03feaacc31458ba956c6b4acd25146bfad3d75c8c648e049a91d4a7f508823
