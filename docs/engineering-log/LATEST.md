@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29898
-- when: 2025-09-15T19:45:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29899
+- when: 2025-09-15T19:51:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: security
-- message: Strengthen tenant isolation integration tests for multi-tenant path
-- checksum: 57664c70aaa65b7dde0f115ff77b93cf0b3fe3a48e84608fd549a5a604d0f6c2
+- message: security: Strengthen tenant isolation integration tests after incident review
+- checksum: 651340d57ce4d4ad9d74f73685c28bf5f73839f006e338b324a851950e9f1e41
