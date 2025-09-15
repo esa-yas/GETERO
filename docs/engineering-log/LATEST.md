@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29884
-- when: 2025-09-15T11:10:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29885
+- when: 2025-09-15T12:10:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks with better error codes
-- checksum: 2f4b5f25e9faaf6e31f03835aec7e3887f0d4f2d70e86108e4347741077edbe3
+- kind: security
+- message: Add virus-scan hook interface for uploads
+- checksum: eb7c26bca484e629f89bac97d30736756295f1f6b14322cb47857a2c5957d4c7
