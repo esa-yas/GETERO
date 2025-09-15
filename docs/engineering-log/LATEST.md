@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29881
-- when: 2025-09-15T09:01:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29882
+- when: 2025-09-15T10:11:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 104bdf66e8a8fd9ba62daad15c15cad3be2f17eda67346f7e847fee53d2ff77d
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release after incident review
+- checksum: 5706cdbb74a2a4233a13ba568d04ddc40021482fd11a0b7766c49ff157c19297

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29881 / 37897
+Progress: 29882 / 37897
 
-- `2025-09-12T17:31:58Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect
 - `2025-09-12T17:33:55Z` — **Kai Nakamura**: Add Flutter widget tests for login brand across packages
 - `2025-09-12T17:39:17Z` — **Riley Brooks**: feat: Add customer success health scores
 - `2025-09-12T18:24:30Z` — **Amira Hassan**: Add production readiness checklist automation (#3845)
@@ -44,3 +43,4 @@ Progress: 29881 / 37897
 - `2025-09-15T06:41:53Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-09-15T07:11:46Z` — **Noah Okonkwo**: Upgrade Flutter SDK constraints
 - `2025-09-15T09:01:57Z` — **Hannah Lind**: Simplify release train documentation structure
+- `2025-09-15T10:11:27Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release after incident review
