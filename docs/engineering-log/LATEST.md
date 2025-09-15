@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29890
-- when: 2025-09-15T15:29:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29891
+- when: 2025-09-15T15:40:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile across packages
-- checksum: b2f20011e9f7e602e9857528c43190c076a3809461d96019b143f2eee473c5d4
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: de24a025ca103c0126fea2f53e2996b786acdf6dd301a73b71f394001d9291c3
