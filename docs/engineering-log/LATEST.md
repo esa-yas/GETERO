@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29909
-- when: 2025-09-16T09:02:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29910
+- when: 2025-09-16T10:09:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: docs
-- message: Update changelog for 4.0 mature release across packages
-- checksum: 9059c05a3b999302b35a519d76ae2e38a83eab58f42347e53ba11dce2fa5b3e3
+- message: docs: Document mobile release signing process with better error codes
+- checksum: f94b6e793f23862a4a40776f1b53a9550138c701fb85481ce47fbd62e3aae62a
