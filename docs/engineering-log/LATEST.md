@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29927
-- when: 2025-09-16T22:41:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29928
+- when: 2025-09-16T23:55:19Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets after incident review
-- checksum: 104978dd884f6d71cdeb838038443a49891d142e811447fec71be7d1b8277ed3
+- kind: refactor
+- message: refactor: Simplify release train documentation structure for multi-tenant path
+- checksum: aebefc9a89d6abae3b1635cb5d7a0136b072aa2dd67b97c8a19b72a9f3eca5f1
