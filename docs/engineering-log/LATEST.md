@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29921
-- when: 2025-09-16T17:21:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29922
+- when: 2025-09-16T18:31:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 58a260d4cf11202834af620b18e020be3e90c655b711bfe6f0d02911b9df68f9
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: d608c2b1b4a88fe4ec253c1cf96acd26a1f110586d0e730065c6825dfebcddcc
