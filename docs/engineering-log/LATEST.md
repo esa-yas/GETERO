@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29906
-- when: 2025-09-16T07:41:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29907
+- when: 2025-09-16T07:54:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards across packages
-- checksum: 2c2d30a5a961938028f3ec999a85ff4703604598cbbb10f08eae394ae0311c69
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect behind feature flag
+- checksum: d5b220bd44aad98d87ef5d0a73418444df72c72d9de5d47824046c05d789d968
