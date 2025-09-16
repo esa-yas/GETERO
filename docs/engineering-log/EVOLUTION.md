@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29908 / 37897
+Progress: 29909 / 37897
 
-- `2025-09-14T09:28:04Z` — **Elena Rossi**: docs: Document mobile release signing process
 - `2025-09-14T09:48:03Z` — **Jonah Blake**: fix: Fix duplicate push notification delivery across packages
 - `2025-09-14T11:25:48Z` — **Kai Nakamura**: Deduplicate shared DTO packages for mobile behind feature flag
 - `2025-09-14T12:02:11Z` — **Jonah Blake**: Improve operator runbooks for incident response
@@ -44,3 +43,4 @@ Progress: 29908 / 37897
 - `2025-09-16T07:41:47Z` — **Elena Rossi**: Add mobile offline cache for task boards across packages
 - `2025-09-16T07:54:47Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2025-09-16T08:43:47Z` — **Leo Petrov**: feat: Add Flutter mobile authentication flow
+- `2025-09-16T09:02:01Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
