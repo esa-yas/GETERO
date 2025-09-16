@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29915
-- when: 2025-09-16T14:50:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29916
+- when: 2025-09-16T15:13:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming after incident review
-- checksum: 297bd416fa6841e3beb5ececa7f62b993150b702b61c2099ed70b6e3083ee62d
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 for multi-tenant path
+- checksum: 89680a1f2bf5a08087585930430bbf3b341ae747ab25f510dedd74ae7a30adcf

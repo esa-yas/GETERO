@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29915 / 37897
+Progress: 29916 / 37897
 
-- `2025-09-14T16:31:38Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-14T17:07:52Z` — **Amira Hassan**: Patch dependency CVE in auth crypto stack with better error codes
 - `2025-09-14T18:55:39Z` — **Noah Okonkwo**: docs: Finalize production readiness guide after incident review
 - `2025-09-15T06:41:53Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub in API gateway
@@ -44,3 +43,4 @@ Progress: 29915 / 37897
 - `2025-09-16T11:50:17Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile behind feature flag
 - `2025-09-16T12:28:31Z` — **Riley Brooks**: test: Expand security regression pack for RBAC across packages
 - `2025-09-16T14:50:30Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming after incident review
+- `2025-09-16T15:13:27Z` — **Priya Nair**: chore: Align semantic version to 4.0.0 for multi-tenant path
