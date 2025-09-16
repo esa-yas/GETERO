@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29917 / 37897
+Progress: 29918 / 37897
 
-- `2025-09-14T18:55:39Z` — **Noah Okonkwo**: docs: Finalize production readiness guide after incident review
 - `2025-09-15T06:41:53Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-09-15T07:11:46Z` — **Noah Okonkwo**: Upgrade Flutter SDK constraints
 - `2025-09-15T09:01:57Z` — **Hannah Lind**: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 29917 / 37897
 - `2025-09-16T14:50:30Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming after incident review
 - `2025-09-16T15:13:27Z` — **Priya Nair**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2025-09-16T15:39:23Z` — **Ava Chen**: Add production readiness checklist automation
+- `2025-09-16T16:01:27Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants after incident review

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29917
-- when: 2025-09-16T15:39:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29918
+- when: 2025-09-16T16:01:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation
-- checksum: 7300cc2da3f5f4b288350a4c550f6846f84573b10b66233d669751564219a3f4
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: f2b9ccf30218981016eff033aac8348628d141b9473b2ae6f559e6663f259745
