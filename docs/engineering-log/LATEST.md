@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29905
-- when: 2025-09-16T04:52:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 29906
+- when: 2025-09-16T07:41:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints with better error codes
-- checksum: 079475afc96e78135af9c7b8d2bccc45dd2b0018d4115c9235a9171cddc6a87f
+- kind: feat
+- message: Add mobile offline cache for task boards across packages
+- checksum: 2c2d30a5a961938028f3ec999a85ff4703604598cbbb10f08eae394ae0311c69
