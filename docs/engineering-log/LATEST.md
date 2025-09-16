@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29926
-- when: 2025-09-16T20:23:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29927
+- when: 2025-09-16T22:41:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts (#3926)
-- checksum: 4272ede4b46b552a91f9948d7a30f712aeff2acee465230d06960a2065a31174
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets after incident review
+- checksum: 104978dd884f6d71cdeb838038443a49891d142e811447fec71be7d1b8277ed3
