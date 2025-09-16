@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29923
-- when: 2025-09-16T19:18:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29924
+- when: 2025-09-16T19:44:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens across packages
-- checksum: 06e68581b081b4c1aa3c7d943ed4c8653e36c832d2babf045c64b9ed43097a3a
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules across packages
+- checksum: 9947e1ba34b78e2fc699699591d54bea001cb21ea68e3161999fabf37d52d575
