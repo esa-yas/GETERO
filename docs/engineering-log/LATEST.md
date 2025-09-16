@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29918
-- when: 2025-09-16T16:01:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29919
+- when: 2025-09-16T16:20:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants after incident review
-- checksum: f2b9ccf30218981016eff033aac8348628d141b9473b2ae6f559e6663f259745
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 7ca109736d76d1a28a1042fbb4e8b9ec5a4df98e81cd7020bcb6d516123fc29b
