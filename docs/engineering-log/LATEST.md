@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29904
-- when: 2025-09-16T03:26:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 29905
+- when: 2025-09-16T04:52:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: 1564b3ab12082d4a0b9e4c5ebd3cca81fa2672def6e817709b1ef14fabd882ad
+- kind: chore
+- message: Upgrade Flutter SDK constraints with better error codes
+- checksum: 079475afc96e78135af9c7b8d2bccc45dd2b0018d4115c9235a9171cddc6a87f
