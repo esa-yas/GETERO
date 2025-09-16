@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29901
-- when: 2025-09-15T23:20:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 29902
+- when: 2025-09-16T01:16:37Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants after incident review
-- checksum: 72a3d98763e93a6bffcdb10c005678af9cbca0be4155e1ace558a2c322a3eae7
+- kind: test
+- message: test: Add chaos suite for redis failover path behind feature flag
+- checksum: e2a6f656a977fffe0e0fffc3eecb243314c7e77e3d1963b0603102b927941fe7
