@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29903
-- when: 2025-09-16T02:38:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29904
+- when: 2025-09-16T03:26:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration in API gateway
-- checksum: 6848f198964c05fc494ea0770adb3cbd71108fc3d9b95479f1959638a15a1051
+- kind: docs
+- message: Clarify simulated timeline educational notice
+- checksum: 1564b3ab12082d4a0b9e4c5ebd3cca81fa2672def6e817709b1ef14fabd882ad
