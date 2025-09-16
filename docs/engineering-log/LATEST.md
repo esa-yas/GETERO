@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29910
-- when: 2025-09-16T10:09:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29911
+- when: 2025-09-16T11:21:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process with better error codes
-- checksum: f94b6e793f23862a4a40776f1b53a9550138c701fb85481ce47fbd62e3aae62a
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan across packages
+- checksum: 739b114cfaa77ce9d9facac86846c7495e084af5a43ef0c2f4d490a5eb75896a
