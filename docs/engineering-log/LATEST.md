@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29952
-- when: 2025-09-17T16:32:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29953
+- when: 2025-09-17T16:39:01Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: b2f190f1be9473ae0168a1bab5280647784a300f19939508312f107633a74442
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus in API gateway
+- checksum: 95cf515d73be7f87608498d9d7ebe0d0499e5a1e9846c9343aa96a1520848f9d
