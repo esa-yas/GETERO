@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29940
-- when: 2025-09-17T11:17:03Z
+- commit_index: 29941
+- when: 2025-09-17T11:43:19Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure behind feature flag
-- checksum: f9359059290f629e385786a4b80cfa252a1beaa2e3dd7e2d3f38d167a77f3d0c
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 9d085d8f2a60a94769ad7b532885dad06d46d595301ecae598f8d64c34ff053e
