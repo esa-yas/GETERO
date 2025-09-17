@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29963
-- when: 2025-09-17T21:03:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29964
+- when: 2025-09-17T23:22:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints behind feature flag
-- checksum: c53d1b821156eef611233aa44b3d5dff50e144144e97e8afb7b1306545789857
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile (#3964)
+- checksum: cfe32596ac43f511efe128d18ef715a7dd295edb53590120c4a6ace2724aeda5
