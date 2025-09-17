@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29960
-- when: 2025-09-17T19:46:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29961
+- when: 2025-09-17T20:22:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process after incident review
-- checksum: 4e2c2653dfeafbee2ed1bc8e06867d2e5059747e28c2ca960cbe788baaa92cb8
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 6b5d0459260b47d9b4b3e3fa0cf20a9ae00fae8f4259d1d4ec80e5f14afa8d4d
