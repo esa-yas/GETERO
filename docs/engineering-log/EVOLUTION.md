@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29955 / 37897
+Progress: 29956 / 37897
 
-- `2025-09-16T15:13:27Z` — **Priya Nair**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2025-09-16T15:39:23Z` — **Ava Chen**: Add production readiness checklist automation
 - `2025-09-16T16:01:27Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants after incident review
 - `2025-09-16T16:20:59Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 29955 / 37897
 - `2025-09-17T16:39:01Z` — **Ava Chen**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2025-09-17T16:40:23Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout
 - `2025-09-17T17:14:43Z` — **Amira Hassan**: Add mobile CRM customer list screens
+- `2025-09-17T18:12:31Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery for multi-tenant path
