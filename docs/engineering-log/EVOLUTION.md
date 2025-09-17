@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29948 / 37897
+Progress: 29949 / 37897
 
-- `2025-09-16T09:02:01Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
 - `2025-09-16T10:09:51Z` — **Priya Nair**: docs: Document mobile release signing process with better error codes
 - `2025-09-16T11:21:52Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan across packages
 - `2025-09-16T11:44:10Z` — **Riley Brooks**: Reduce mobile startup frame cost across packages
@@ -44,3 +43,4 @@ Progress: 29948 / 37897
 - `2025-09-17T14:20:04Z` — **Elena Rossi**: docs: Improve operator runbooks for incident response with better error codes
 - `2025-09-17T15:14:45Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests
 - `2025-09-17T15:43:41Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts
+- `2025-09-17T15:45:49Z` — **Diego Alvarez**: Document mobile release signing process across packages

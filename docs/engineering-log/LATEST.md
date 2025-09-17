@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29948
-- when: 2025-09-17T15:43:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 29949
+- when: 2025-09-17T15:45:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 4ebc92d29ffa78acd438ac09230d51518b48c71bf87d8e295ce3e8bc67fb1715
+- kind: docs
+- message: Document mobile release signing process across packages
+- checksum: 99c04de45dfeecdd2332b07fc83480539bfe4b0bd47ced3fd83e129cca65a483
