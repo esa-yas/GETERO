@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29937
-- when: 2025-09-17T10:07:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29938
+- when: 2025-09-17T10:25:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost with better error codes
-- checksum: 313cac1b48259f9164183d3fb317154d803d1fdddfbbffe4332a979cc79f1301
+- kind: chore
+- message: chore: Refresh dependency audit suppressions
+- checksum: 0cd122856b75b67b9ceb1b17ac014c572ba6f1c4438a9b93e0c05f4ccf431947
