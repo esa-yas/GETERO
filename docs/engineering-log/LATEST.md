@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29950
-- when: 2025-09-17T16:02:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29951
+- when: 2025-09-17T16:29:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: c628fe38bfd8ec7e2c9b0c739ec9e6b8f237832b332c74c0ce357f50c1c0f14e
+- message: test: Add e2e smoke for production compose profile
+- checksum: f8c84629539a90d92b439096806a6e41b6040ccc89e8bc6803f1fd2b438e9cdb

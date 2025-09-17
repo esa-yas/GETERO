@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29950 / 37897
+Progress: 29951 / 37897
 
-- `2025-09-16T11:21:52Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan across packages
 - `2025-09-16T11:44:10Z` — **Riley Brooks**: Reduce mobile startup frame cost across packages
 - `2025-09-16T11:50:17Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile behind feature flag
 - `2025-09-16T12:28:31Z` — **Riley Brooks**: test: Expand security regression pack for RBAC across packages
@@ -44,3 +43,4 @@ Progress: 29950 / 37897
 - `2025-09-17T15:43:41Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts
 - `2025-09-17T15:45:49Z` — **Diego Alvarez**: Document mobile release signing process across packages
 - `2025-09-17T16:02:14Z` — **Leo Petrov**: Add Flutter widget tests for login brand
+- `2025-09-17T16:29:05Z` — **Theo Martin**: test: Add e2e smoke for production compose profile
