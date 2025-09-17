@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29962
-- when: 2025-09-17T21:01:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29963
+- when: 2025-09-17T21:03:21Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: d5db9ba7a5bcd1e0260ab5d7fcd07c62fdff919ed42331d90757f6891895cb4c
+- kind: test
+- message: test: Add contract tests for SCIM endpoints behind feature flag
+- checksum: c53d1b821156eef611233aa44b3d5dff50e144144e97e8afb7b1306545789857
