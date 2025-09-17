@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29941 / 37897
+Progress: 29942 / 37897
 
-- `2025-09-16T01:16:37Z` — **Amira Hassan**: test: Add chaos suite for redis failover path behind feature flag
 - `2025-09-16T02:38:18Z` — **Hannah Lind**: Add AI automation agent orchestration in API gateway
 - `2025-09-16T03:26:20Z` — **Elena Rossi**: Clarify simulated timeline educational notice
 - `2025-09-16T04:52:15Z` — **Marcus Webb**: Upgrade Flutter SDK constraints with better error codes
@@ -44,3 +43,4 @@ Progress: 29941 / 37897
 - `2025-09-17T10:32:42Z` — **Theo Martin**: Update CODEOWNERS for mobile team for multi-tenant path
 - `2025-09-17T11:17:03Z` — **Theo Martin**: refactor: Simplify release train documentation structure behind feature flag
 - `2025-09-17T11:43:19Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub
+- `2025-09-17T11:52:08Z` — **Theo Martin**: docs: Document mobile release signing process for multi-tenant path
