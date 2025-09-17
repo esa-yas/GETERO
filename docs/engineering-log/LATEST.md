@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29933
-- when: 2025-09-17T07:40:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29934
+- when: 2025-09-17T08:04:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards
-- checksum: e1c8ea9de566a48b812a5f4cf96c53f06fa4ed0acaf3fb44dc020daa181f2afb
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 800d25a184713f44a3732652cb4495895923acd6c09b22795151ec4a02a43040
