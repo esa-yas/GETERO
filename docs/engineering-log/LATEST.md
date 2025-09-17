@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29939
-- when: 2025-09-17T10:32:42Z
+- commit_index: 29940
+- when: 2025-09-17T11:17:03Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team for multi-tenant path
-- checksum: 47c9519ab042bbfc371e02557401facb9e181311dcf2e6fd4b1cc4b44f7487c2
+- kind: refactor
+- message: refactor: Simplify release train documentation structure behind feature flag
+- checksum: f9359059290f629e385786a4b80cfa252a1beaa2e3dd7e2d3f38d167a77f3d0c
