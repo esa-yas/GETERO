@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29957
-- when: 2025-09-17T18:19:47Z
+- commit_index: 29958
+- when: 2025-09-17T18:38:50Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: 1b5665eb6568b83c6cccddc7d33efe36b281de8d486e611d9a20b3470160bafb
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 96cabb3864d05ae13fd7197bef3af8903369fcf8ec85fabaf4b22a1056532dbd

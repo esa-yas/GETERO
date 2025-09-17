@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29957 / 37897
+Progress: 29958 / 37897
 
-- `2025-09-16T16:01:27Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants after incident review
 - `2025-09-16T16:20:59Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
 - `2025-09-16T16:23:54Z` — **Sofia Park**: Improve operator runbooks for incident response in API gateway
 - `2025-09-16T17:21:12Z` — **Diego Alvarez**: Improve CDN cache headers for web assets
@@ -44,3 +43,4 @@ Progress: 29957 / 37897
 - `2025-09-17T17:14:43Z` — **Amira Hassan**: Add mobile CRM customer list screens
 - `2025-09-17T18:12:31Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2025-09-17T18:19:47Z` — **Sofia Park**: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- `2025-09-17T18:38:50Z` — **Sofia Park**: feat: Add bulk data export jobs with audit trail
