@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29946 / 37897
+Progress: 29947 / 37897
 
-- `2025-09-16T07:54:47Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2025-09-16T08:43:47Z` — **Leo Petrov**: feat: Add Flutter mobile authentication flow
 - `2025-09-16T09:02:01Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
 - `2025-09-16T10:09:51Z` — **Priya Nair**: docs: Document mobile release signing process with better error codes
@@ -44,3 +43,4 @@ Progress: 29946 / 37897
 - `2025-09-17T12:49:40Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout with better error codes
 - `2025-09-17T13:26:45Z` — **Hannah Lind**: Add e2e smoke for production compose profile
 - `2025-09-17T14:20:04Z` — **Elena Rossi**: docs: Improve operator runbooks for incident response with better error codes
+- `2025-09-17T15:14:45Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests
