@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29954 / 37897
+Progress: 29955 / 37897
 
-- `2025-09-16T14:50:30Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming after incident review
 - `2025-09-16T15:13:27Z` — **Priya Nair**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2025-09-16T15:39:23Z` — **Ava Chen**: Add production readiness checklist automation
 - `2025-09-16T16:01:27Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants after incident review
@@ -44,3 +43,4 @@ Progress: 29954 / 37897
 - `2025-09-17T16:32:53Z` — **Amira Hassan**: security: Add virus-scan hook interface for uploads
 - `2025-09-17T16:39:01Z` — **Ava Chen**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2025-09-17T16:40:23Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout
+- `2025-09-17T17:14:43Z` — **Amira Hassan**: Add mobile CRM customer list screens

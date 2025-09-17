@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29954
-- when: 2025-09-17T16:40:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29955
+- when: 2025-09-17T17:14:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 797816d3f284abc95e2523116298476937dd99a52309f3e6308ee920300b7a09
+- kind: feat
+- message: Add mobile CRM customer list screens
+- checksum: 82f9916390b1a29f30638fa4b06b857ba05d0d6051240af677fbff4eaa2dbd4f
