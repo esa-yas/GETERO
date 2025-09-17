@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29932
-- when: 2025-09-17T07:28:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 29933
+- when: 2025-09-17T07:40:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost across packages
-- checksum: b3057a39ead8bd443cf88e8beac4076c125a7863c8c21c9df16988c93860fbea
+- kind: feat
+- message: Add mobile offline cache for task boards
+- checksum: e1c8ea9de566a48b812a5f4cf96c53f06fa4ed0acaf3fb44dc020daa181f2afb
