@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29944 / 37897
+Progress: 29945 / 37897
 
-- `2025-09-16T04:52:15Z` — **Marcus Webb**: Upgrade Flutter SDK constraints with better error codes
 - `2025-09-16T07:41:47Z` — **Elena Rossi**: Add mobile offline cache for task boards across packages
 - `2025-09-16T07:54:47Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2025-09-16T08:43:47Z` — **Leo Petrov**: feat: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 29944 / 37897
 - `2025-09-17T11:52:08Z` — **Theo Martin**: docs: Document mobile release signing process for multi-tenant path
 - `2025-09-17T12:27:58Z` — **Grace Osei**: Fix export job memory spike on large tenants with better error codes
 - `2025-09-17T12:49:40Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout with better error codes
+- `2025-09-17T13:26:45Z` — **Hannah Lind**: Add e2e smoke for production compose profile
