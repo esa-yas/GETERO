@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29947
-- when: 2025-09-17T15:14:45Z
+- commit_index: 29948
+- when: 2025-09-17T15:43:41Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests
-- checksum: 800069feb4b465e3c873e3c26d7c6878e67a43662e2138280c3938e846dda619
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 4ebc92d29ffa78acd438ac09230d51518b48c71bf87d8e295ce3e8bc67fb1715
