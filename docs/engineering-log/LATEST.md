@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29928
-- when: 2025-09-16T23:55:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 29929
+- when: 2025-09-17T01:52:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure for multi-tenant path
-- checksum: aebefc9a89d6abae3b1635cb5d7a0136b072aa2dd67b97c8a19b72a9f3eca5f1
+- kind: chore
+- message: chore: Bump infrastructure base images behind feature flag
+- checksum: 9a779e527366397aae3d9aa9d35b17cc35304326cc13014a4cd893d8270ec1e9
