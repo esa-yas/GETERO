@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29929
-- when: 2025-09-17T01:52:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29930
+- when: 2025-09-17T06:53:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images behind feature flag
-- checksum: 9a779e527366397aae3d9aa9d35b17cc35304326cc13014a4cd893d8270ec1e9
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: fcc05995637954660813926af78f956fd667fcfd0efb52027879fb8144b141c6
