@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29976
-- when: 2025-09-18T10:58:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29977
+- when: 2025-09-18T11:29:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation in API gateway
-- checksum: 9ef8dee41f4cea45e8bc0b2d243015730e46f9593e8dd77cb7b756ece511b28c
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout after incident review
+- checksum: b5171b797805be8f1a447c82f6ef1bb71efa39106b80b0194c3df29e9fe3e1cd

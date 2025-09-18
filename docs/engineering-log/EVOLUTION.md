@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29976 / 37897
+Progress: 29977 / 37897
 
-- `2025-09-17T10:07:52Z` — **Sofia Park**: perf: Reduce mobile startup frame cost with better error codes
 - `2025-09-17T10:25:45Z` — **Diego Alvarez**: chore: Refresh dependency audit suppressions
 - `2025-09-17T10:32:42Z` — **Theo Martin**: Update CODEOWNERS for mobile team for multi-tenant path
 - `2025-09-17T11:17:03Z` — **Theo Martin**: refactor: Simplify release train documentation structure behind feature flag
@@ -44,3 +43,4 @@ Progress: 29976 / 37897
 - `2025-09-18T09:57:04Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout after incident review
 - `2025-09-18T10:26:45Z` — **Theo Martin**: test: Add Flutter widget tests for login brand
 - `2025-09-18T10:58:53Z` — **Theo Martin**: Enforce step-up auth for role elevation in API gateway
+- `2025-09-18T11:29:24Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout after incident review
