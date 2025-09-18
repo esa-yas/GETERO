@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29983
-- when: 2025-09-18T14:52:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29984
+- when: 2025-09-18T15:12:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks with better error codes
-- checksum: 6e6accd6f71aacce15f3fe55650a78dacc4df0ceb0f25e11a68bef1107eed4f7
+- kind: security
+- message: Enforce step-up auth for role elevation behind feature flag
+- checksum: 5b09cd6ee6e3fc46de20dc8ddd7bc2d9193694975b352e283e0c29ca808a02d1
