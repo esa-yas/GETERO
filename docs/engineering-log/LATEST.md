@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29992
-- when: 2025-09-18T18:09:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 29993
+- when: 2025-09-18T18:18:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions behind feature flag
-- checksum: f4bedb69998e1131cb0616147dbc2b3a3039c0a7bb4edcf8b713fb7f4cf34890
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: ae8001d97de7a8a830a04b3db235ae1baa50884313d53cb61e2b1d5bd7914224
