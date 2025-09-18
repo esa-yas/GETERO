@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29997
-- when: 2025-09-18T19:15:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 29998
+- when: 2025-09-18T19:15:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming behind feature flag
-- checksum: 2d24ea34da8fd0f96db21e2ba04f40c34fa9817963b8df8c7f9557d4d7c6f23e
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 1b68dca9ff9a1d1ae269fa866cd89ab64f1a0e16de60645dd4923ed700259334
