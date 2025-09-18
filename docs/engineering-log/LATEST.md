@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29974
-- when: 2025-09-18T09:57:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29975
+- when: 2025-09-18T10:26:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout after incident review
-- checksum: 924d23d8e2212e3ad4c0dccd2f1720946a128970ee6d751a35e0b24a8f6197a5
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: e11b873d0256d9f6a6c6d68bd09449bbbcd4a986b42990a653d795b7c42e1e2c
