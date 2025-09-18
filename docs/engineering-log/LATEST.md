@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29973
-- when: 2025-09-18T09:50:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 29974
+- when: 2025-09-18T09:57:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 9b57f3738507f38cfb4bdbcff67d892dd9585d03bfe70eabfef7a03d4dd6e0d4
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 924d23d8e2212e3ad4c0dccd2f1720946a128970ee6d751a35e0b24a8f6197a5
