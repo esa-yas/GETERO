@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29986 / 37897
+Progress: 29987 / 37897
 
-- `2025-09-17T15:14:45Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests
 - `2025-09-17T15:43:41Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts
 - `2025-09-17T15:45:49Z` — **Diego Alvarez**: Document mobile release signing process across packages
 - `2025-09-17T16:02:14Z` — **Leo Petrov**: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 29986 / 37897
 - `2025-09-18T15:12:23Z` — **Hannah Lind**: Enforce step-up auth for role elevation behind feature flag
 - `2025-09-18T15:40:19Z` — **Hannah Lind**: perf: Optimize large-tenant CRM export streaming
 - `2025-09-18T15:45:10Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- `2025-09-18T16:02:03Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile for multi-tenant path

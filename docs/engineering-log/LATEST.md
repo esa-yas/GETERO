@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29986
-- when: 2025-09-18T15:45:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29987
+- when: 2025-09-18T16:02:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: bf189628a83fa9833fa67c8eea56c5a17fc418d2c82ce08f3a2e4364cad3ecf5
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile for multi-tenant path
+- checksum: 0addb64d10ea0db08983944f697303fc3e6aac94a7861889cd0080fcd03299ae
