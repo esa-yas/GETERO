@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29980 / 37897
+Progress: 29981 / 37897
 
-- `2025-09-17T11:43:19Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub
 - `2025-09-17T11:52:08Z` — **Theo Martin**: docs: Document mobile release signing process for multi-tenant path
 - `2025-09-17T12:27:58Z` — **Grace Osei**: Fix export job memory spike on large tenants with better error codes
 - `2025-09-17T12:49:40Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout with better error codes
@@ -44,3 +43,4 @@ Progress: 29980 / 37897
 - `2025-09-18T11:48:38Z` — **Marcus Webb**: Upgrade Flutter SDK constraints
 - `2025-09-18T11:56:16Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints
 - `2025-09-18T13:38:21Z` — **Noah Okonkwo**: Add AI automation agent orchestration after incident review
+- `2025-09-18T14:06:43Z` — **Noah Okonkwo**: Add session device management policies in API gateway
