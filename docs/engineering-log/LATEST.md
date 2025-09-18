@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29969
-- when: 2025-09-18T05:07:37Z
+- commit_index: 29970
+- when: 2025-09-18T07:42:20Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors (#3969)
-- checksum: bc1d135a51813a6ecfaf85f0894327c2cec15993f0cacf3b333f5607a915edbb
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: 8c2de86fa3134b68a5e3828e203fd8e74b486105a989d2afb5504b418843d7e4
