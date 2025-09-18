@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30002
-- when: 2025-09-18T21:01:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30003
+- when: 2025-09-18T21:51:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow (#4002)
-- checksum: c0213e505fb7b68f1c758bb59eb727ee50be81b4273b0effbe9a33c3e792fc49
+- kind: security
+- message: security: Add virus-scan hook interface for uploads across packages
+- checksum: a2bc1cfe4e0e73eb39cddb2164814db9fbfc41a722bd97666162289cd636b4da
