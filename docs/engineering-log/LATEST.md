@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29991
-- when: 2025-09-18T18:00:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 29992
+- when: 2025-09-18T18:09:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: 849d7bac4ec45af75d0a1796545e1cd3b1bacf46be7add9c405f05f784d145ee
+- kind: chore
+- message: chore: Refresh dependency audit suppressions behind feature flag
+- checksum: f4bedb69998e1131cb0616147dbc2b3a3039c0a7bb4edcf8b713fb7f4cf34890
