@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29996
-- when: 2025-09-18T18:46:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 29997
+- when: 2025-09-18T19:15:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage in API gateway
-- checksum: 5f7f31288baed5e878c9e7630d5c7d26fd44725bd5090ec096c04c5ac21d775c
+- kind: perf
+- message: Optimize large-tenant CRM export streaming behind feature flag
+- checksum: 2d24ea34da8fd0f96db21e2ba04f40c34fa9817963b8df8c7f9557d4d7c6f23e
