@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29993
-- when: 2025-09-18T18:18:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29994
+- when: 2025-09-18T18:18:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: ae8001d97de7a8a830a04b3db235ae1baa50884313d53cb61e2b1d5bd7914224
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: 70a20acf89d304ad6d9c55bc1e32c0b699227aed898760416e920fc25e895c65
