@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29995 / 37897
+Progress: 29996 / 37897
 
-- `2025-09-17T18:12:31Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2025-09-17T18:19:47Z` — **Sofia Park**: fix: Fix mobile deep-link auth redirect for multi-tenant path
 - `2025-09-17T18:38:50Z` — **Sofia Park**: feat: Add bulk data export jobs with audit trail
 - `2025-09-17T19:28:55Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 29995 / 37897
 - `2025-09-18T18:18:49Z` — **Riley Brooks**: docs: Improve operator runbooks for incident response
 - `2025-09-18T18:18:50Z` — **Hannah Lind**: Fix duplicate push notification delivery after incident review
 - `2025-09-18T18:45:34Z` — **Elena Rossi**: perf: Reduce mobile startup frame cost across packages
+- `2025-09-18T18:46:56Z` — **Theo Martin**: security: Rotate example secrets and document vault usage in API gateway
