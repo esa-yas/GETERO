@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29982
-- when: 2025-09-18T14:24:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29983
+- when: 2025-09-18T14:52:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: ff12adc8728988891b3f409d11fa73c22f7a00a683323575f3f38eab9e173174
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks with better error codes
+- checksum: 6e6accd6f71aacce15f3fe55650a78dacc4df0ceb0f25e11a68bef1107eed4f7
