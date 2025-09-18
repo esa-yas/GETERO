@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30003
-- when: 2025-09-18T21:51:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30004
+- when: 2025-09-18T23:14:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads across packages
-- checksum: a2bc1cfe4e0e73eb39cddb2164814db9fbfc41a722bd97666162289cd636b4da
+- kind: refactor
+- message: refactor: Normalize observability label cardinality for multi-tenant path
+- checksum: 0b8674dfd6562853c3ed7636cf7dc94fbc97ea04508902ac25cb17880bd5ca3b
