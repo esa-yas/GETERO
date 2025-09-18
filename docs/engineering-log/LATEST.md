@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29985
-- when: 2025-09-18T15:40:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 29986
+- when: 2025-09-18T15:45:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 0df46c3e06cfcd217d761cb989392e3e6cfa8f9cf7a6e95746ebf3b8e6cf9f35
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: bf189628a83fa9833fa67c8eea56c5a17fc418d2c82ce08f3a2e4364cad3ecf5
