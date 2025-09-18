@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 29988 / 37897
+Progress: 29989 / 37897
 
-- `2025-09-17T15:45:49Z` — **Diego Alvarez**: Document mobile release signing process across packages
 - `2025-09-17T16:02:14Z` — **Leo Petrov**: Add Flutter widget tests for login brand
 - `2025-09-17T16:29:05Z` — **Theo Martin**: test: Add e2e smoke for production compose profile
 - `2025-09-17T16:32:53Z` — **Amira Hassan**: security: Add virus-scan hook interface for uploads
@@ -44,3 +43,4 @@ Progress: 29988 / 37897
 - `2025-09-18T15:45:10Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-18T16:02:03Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2025-09-18T16:14:39Z` — **Grace Osei**: feat: Add AI automation agent orchestration behind feature flag
+- `2025-09-18T17:36:49Z` — **Kai Nakamura**: feat: Add bulk data export jobs with audit trail (#3989)
