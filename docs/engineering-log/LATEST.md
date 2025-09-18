@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29990
-- when: 2025-09-18T17:46:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29991
+- when: 2025-09-18T18:00:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality in API gateway
-- checksum: d1029dc8b5e2ca236cfee64a7dc2004e3997a418dec6dae3edb62cdefbfd9735
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 849d7bac4ec45af75d0a1796545e1cd3b1bacf46be7add9c405f05f784d145ee
