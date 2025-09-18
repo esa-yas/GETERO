@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29999
-- when: 2025-09-18T20:31:35Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30000
+- when: 2025-09-18T20:32:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 05eb252156cd6b0ea6f4e15bfcbe19cbb850275268a7d883eeef3b70a824bede
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 9ccff82baef44351661d9204f788b30ab8d06a535857a14190bb6d52e1291461
