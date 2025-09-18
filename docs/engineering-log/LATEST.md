@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 29977
-- when: 2025-09-18T11:29:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 29978
+- when: 2025-09-18T11:48:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout after incident review
-- checksum: b5171b797805be8f1a447c82f6ef1bb71efa39106b80b0194c3df29e9fe3e1cd
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 31d4d334b33f502687cf17584e10b6ee8374818678f5c6936b67ec1c27e42c70
