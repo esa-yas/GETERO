@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30014
-- when: 2025-09-19T12:16:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30015
+- when: 2025-09-19T12:21:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: fafa38823dbf32744fd20864454fdcf7091ebcfd851b0cde34f46f97fd24593c
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: a676b708695b3f2b28d1ebe8053a7e17f86317bac830b2115b5d305835eedd9f
