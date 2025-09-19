@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30032
-- when: 2025-09-19T20:05:29Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30033
+- when: 2025-09-19T22:50:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality after incident review
-- checksum: 41cd7dedcf9786c92404392bc8a005c1e123d2cb62fe98cb1de70059ea39b516
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 0b2e30df396f0abc2b27c4b66a97a0721d311e63152e6a1b68ccaa61a1114362
