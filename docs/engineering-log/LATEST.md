@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30013
-- when: 2025-09-19T11:03:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30014
+- when: 2025-09-19T12:16:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 859906b501a9b37f0868a96c42d1e29ced06f9e60a504dbc7590743d8963a8f4
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: fafa38823dbf32744fd20864454fdcf7091ebcfd851b0cde34f46f97fd24593c
