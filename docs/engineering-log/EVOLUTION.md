@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30024 / 37897
+Progress: 30025 / 37897
 
-- `2025-09-18T15:40:19Z` — **Hannah Lind**: perf: Optimize large-tenant CRM export streaming
 - `2025-09-18T15:45:10Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-18T16:02:03Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2025-09-18T16:14:39Z` — **Grace Osei**: feat: Add AI automation agent orchestration behind feature flag
@@ -44,3 +43,4 @@ Progress: 30024 / 37897
 - `2025-09-19T17:24:11Z` — **Sofia Park**: feat: Add customer success health scores
 - `2025-09-19T17:49:43Z` — **Leo Petrov**: docs: Document mobile release signing process for multi-tenant path
 - `2025-09-19T18:21:28Z` — **Priya Nair**: feat: Add AI automation agent orchestration for multi-tenant path
+- `2025-09-19T18:41:22Z` — **Priya Nair**: chore: Update CODEOWNERS for mobile team across packages
