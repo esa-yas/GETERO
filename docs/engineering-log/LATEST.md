@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30031
-- when: 2025-09-19T19:56:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30032
+- when: 2025-09-19T20:05:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: 4e79ecf5304dac2b30b10c11c05d8b87e0b5b01ec74326006f56d444cddbaf5a
+- kind: refactor
+- message: refactor: Normalize observability label cardinality after incident review
+- checksum: 41cd7dedcf9786c92404392bc8a005c1e123d2cb62fe98cb1de70059ea39b516
