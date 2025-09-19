@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30005
-- when: 2025-09-19T01:55:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30006
+- when: 2025-09-19T06:21:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack with better error codes
-- checksum: 7e32ab8bf38210b6caaecaf781d9d65becc00dc912cc6987062a2af74a8b520f
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: dd6e6243e1f626b8dbb5638934e8975305e2ccc4cd7e0079b9d42c74ef4adf93
