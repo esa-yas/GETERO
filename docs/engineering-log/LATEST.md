@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30016
-- when: 2025-09-19T13:47:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30017
+- when: 2025-09-19T13:58:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens (#4016)
-- checksum: b4b5059c57418c9a33bbfbf365db3e78725ee7794a07e60fdbbccfbae388390f
+- kind: security
+- message: Enforce step-up auth for role elevation (#4017)
+- checksum: 185a5b96fadbbace269769c8545f11fa5d1c201c8fc9d49c8d089a0b61b084db
