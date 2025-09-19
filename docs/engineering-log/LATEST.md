@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30010
-- when: 2025-09-19T09:53:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30011
+- when: 2025-09-19T09:54:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 4825a4c99746760bd895e47a4cf14959c3db9f6259a5273d58ad409c266ef3ff
+- kind: refactor
+- message: Simplify release train documentation structure for multi-tenant path
+- checksum: 04180c6eee31eb402bba2125f5ef36845a4f28ea474c62542eb1fb14dc810b5e
