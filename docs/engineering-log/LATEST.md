@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30034
-- when: 2025-09-20T03:30:14Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30035
+- when: 2025-09-20T05:07:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 2dd94e4ae248700c6eb3ef36ebe50ab4e6d2079d5994b481c5c33a2271c8a33a
+- kind: test
+- message: test: Add contract tests for SCIM endpoints with better error codes
+- checksum: 398ca9191e7ea0925f68911497405b10319585a9b786e45be4654bd2f1a7127b
