@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30035
-- when: 2025-09-20T05:07:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30036
+- when: 2025-09-20T07:37:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add contract tests for SCIM endpoints with better error codes
-- checksum: 398ca9191e7ea0925f68911497405b10319585a9b786e45be4654bd2f1a7127b
+- message: Add Flutter widget tests for login brand with better error codes
+- checksum: cc21c530d2b0f2b347724309164fae70b0fe9f569f106b5b5494fc045026bd67
