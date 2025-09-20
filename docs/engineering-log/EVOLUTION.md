@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30039 / 37897
+Progress: 30040 / 37897
 
-- `2025-09-18T20:32:54Z` — **Diego Alvarez**: feat: Add bulk data export jobs with audit trail
 - `2025-09-18T20:48:48Z` — **Priya Nair**: Consolidate entitlement checks across modules (#4001)
 - `2025-09-18T21:01:56Z` — **Priya Nair**: Add Flutter mobile authentication flow (#4002)
 - `2025-09-18T21:51:30Z` — **Noah Okonkwo**: security: Add virus-scan hook interface for uploads across packages
@@ -44,3 +43,4 @@ Progress: 30039 / 37897
 - `2025-09-20T08:10:41Z` — **Priya Nair**: Fix animation jank on analytics charts
 - `2025-09-20T09:32:38Z` — **Theo Martin**: perf: Shard audit log partitions by month behind feature flag
 - `2025-09-20T11:54:53Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints
+- `2025-09-20T13:18:37Z` — **Sofia Park**: fix: Fix duplicate push notification delivery

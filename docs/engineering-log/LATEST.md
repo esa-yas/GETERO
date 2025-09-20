@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30039
-- when: 2025-09-20T11:54:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30040
+- when: 2025-09-20T13:18:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: 5b837a0c3bbe1b1f42757a2a4b9481fd54437fe1b8d654cb4abf16a23da4405e
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 8f8ff7bb11408dd31ceea7a36b2c1f986adbc9038752c7c5355c93af14b212ea
