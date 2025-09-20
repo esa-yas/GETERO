@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30037 / 37897
+Progress: 30038 / 37897
 
-- `2025-09-18T19:15:26Z` — **Diego Alvarez**: Fix animation jank on analytics charts
 - `2025-09-18T20:31:35Z` — **Hannah Lind**: Rotate example secrets and document vault usage
 - `2025-09-18T20:32:54Z` — **Diego Alvarez**: feat: Add bulk data export jobs with audit trail
 - `2025-09-18T20:48:48Z` — **Priya Nair**: Consolidate entitlement checks across modules (#4001)
@@ -44,3 +43,4 @@ Progress: 30037 / 37897
 - `2025-09-20T05:07:59Z` — **Leo Petrov**: test: Add contract tests for SCIM endpoints with better error codes
 - `2025-09-20T07:37:09Z` — **Elena Rossi**: Add Flutter widget tests for login brand with better error codes
 - `2025-09-20T08:10:41Z` — **Priya Nair**: Fix animation jank on analytics charts
+- `2025-09-20T09:32:38Z` — **Theo Martin**: perf: Shard audit log partitions by month behind feature flag
