@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30042
-- when: 2025-09-20T18:20:11Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30043
+- when: 2025-09-21T00:52:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: b9b3e579072fb712556630d98b9d1ebed986047533e362b6d3e78d9726ea48e7
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks in API gateway
+- checksum: 7facdba7c1022b68783bfd023cc31495ac6bf4f44146d02652fc136078f27c52
