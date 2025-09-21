@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30048
-- when: 2025-09-21T11:53:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30049
+- when: 2025-09-21T14:07:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: 1f201cce06de01480e64fc077e68e860ba04476fa5b4b7d725c07e0e58b43266
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 9854a6f7c1955463144a511cbd6e4b5a39ab254ede9228f6772d3f0547aacd38
