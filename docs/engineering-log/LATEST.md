@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30054
-- when: 2025-09-21T19:46:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30055
+- when: 2025-09-21T20:56:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 775e27fd3fa640baec7b68751e8407ba4ae56bd68e9883a62d6d597e0f37c939
+- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: c69a42e8807f3b4aaa6c42915384bd1e30065b2dca3b2b1fbec639733748be58

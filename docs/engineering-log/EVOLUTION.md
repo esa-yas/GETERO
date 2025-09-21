@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30054 / 37897
+Progress: 30055 / 37897
 
-- `2025-09-19T12:21:02Z` — **Ava Chen**: Update CODEOWNERS for mobile team
 - `2025-09-19T13:47:40Z` — **Amira Hassan**: Add mobile CRM customer list screens (#4016)
 - `2025-09-19T13:58:16Z` — **Theo Martin**: Enforce step-up auth for role elevation (#4017)
 - `2025-09-19T15:16:25Z` — **Leo Petrov**: Add bulk data export jobs with audit trail (#4018)
@@ -44,3 +43,4 @@ Progress: 30054 / 37897
 - `2025-09-21T17:34:13Z` — **Kai Nakamura**: feat: Add multi-region failover documentation
 - `2025-09-21T19:09:39Z` — **Grace Osei**: test: Add chaos suite for redis failover path
 - `2025-09-21T19:46:39Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout
+- `2025-09-21T20:56:25Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes behind feature flag
