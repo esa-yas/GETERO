@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30046
-- when: 2025-09-21T10:13:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30047
+- when: 2025-09-21T10:35:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path after incident review
-- checksum: f1da0a417291e35426028e675e407af9efa150612537f3bb32cac6e334875a03
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 4244460c2502a0c71791782efe7f9eb4dc6a359871e4bb13e1c5f67f1513b68a
