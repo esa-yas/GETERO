@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30068
-- when: 2025-09-22T10:58:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30069
+- when: 2025-09-22T11:39:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: chore
-- message: Update CODEOWNERS for mobile team behind feature flag
-- checksum: 178f6cd0e1520b9f3674352688938239669b026a3e8583b15c96661e95dcea23
+- message: Update CODEOWNERS for mobile team
+- checksum: ffdce6388a546362779c6cdf7778a378865c1b6052698a3c66eb4d2c7ca3fc6e
