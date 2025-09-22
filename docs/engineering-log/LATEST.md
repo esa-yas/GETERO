@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30058
-- when: 2025-09-22T06:43:12Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30059
+- when: 2025-09-22T07:11:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 2f6f85ca0986e02d7974251bfaa8e6338a6c886f4eb42205a154a4eacd4dee44
+- kind: chore
+- message: Update CODEOWNERS for mobile team in API gateway
+- checksum: 8a56727e57522e22c1a7cf1c815ea0c301b884941d710ba92df29fc0db0ad348
