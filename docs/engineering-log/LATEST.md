@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30060
-- when: 2025-09-22T07:37:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30061
+- when: 2025-09-22T09:04:13Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack
-- checksum: 803ff2a63c6026b4a8e04db004af4027d9eed5a05822b70bd01d09f2b23377aa
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: aa14a8bb356b1fd1d1e06e09ca7e330107a6e1e2c311bda21ae087daea216082
