@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30080
-- when: 2025-09-22T18:57:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30081
+- when: 2025-09-22T19:03:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: 43d5d3f153aec7d671e43f39170cd4c244df77ae3424de8f787a8f9a78e4efdd
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect after incident review
+- checksum: 094defe311ffd107b6527f91b0cefee1abd255fac85cd860faadd1a4fd7083cd
