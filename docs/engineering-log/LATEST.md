@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30082
-- when: 2025-09-22T19:22:30Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30083
+- when: 2025-09-22T19:22:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants (#4082)
-- checksum: 7109fb573fbab8a85c03865197a3df8e6c4dcf6f266aae4f6a76f7d9433c67f2
+- kind: refactor
+- message: Normalize observability label cardinality after incident review
+- checksum: 6405b6c3c35ab91962df9af3253edf3ec0afa6f70e875e58ff804f2743c808db
