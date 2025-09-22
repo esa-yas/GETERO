@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30081
-- when: 2025-09-22T19:03:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30082
+- when: 2025-09-22T19:22:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: 094defe311ffd107b6527f91b0cefee1abd255fac85cd860faadd1a4fd7083cd
+- message: fix: Fix export job memory spike on large tenants (#4082)
+- checksum: 7109fb573fbab8a85c03865197a3df8e6c4dcf6f266aae4f6a76f7d9433c67f2
