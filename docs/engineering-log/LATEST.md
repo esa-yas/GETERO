@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30057
-- when: 2025-09-22T05:19:00Z
+- commit_index: 30058
+- when: 2025-09-22T06:43:12Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards across packages
-- checksum: c74463b73b9683bccbbfd4d5bc2dd06c15e212b704633703b6bec46606b106e0
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: 2f6f85ca0986e02d7974251bfaa8e6338a6c886f4eb42205a154a4eacd4dee44
