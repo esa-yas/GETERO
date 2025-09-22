@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30056
-- when: 2025-09-22T03:36:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30057
+- when: 2025-09-22T05:19:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: d80f51c9b1b59acbeef9bec9b0be6f9e5fd4e1a70bcdc01022c007e407e8cab9
+- kind: feat
+- message: Add mobile offline cache for task boards across packages
+- checksum: c74463b73b9683bccbbfd4d5bc2dd06c15e212b704633703b6bec46606b106e0
