@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30084
-- when: 2025-09-22T20:02:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30085
+- when: 2025-09-22T20:26:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores
-- checksum: d9c2f90b1396f2679b48ef25787d9ee0e3d73193e122ba0256feca57d25b5eb1
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 044150d0a78ea6c8d3ed5c8d0a57832a9fc5449e75744996c7648899b45d7d08
