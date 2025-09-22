@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30070
-- when: 2025-09-22T11:45:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30071
+- when: 2025-09-22T12:38:39Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: security
-- message: Patch dependency CVE in auth crypto stack
-- checksum: 3c482e27236785a8ddc0840dce7d4a76efdad251090448bc8d5004de816d3596
+- message: security: Strengthen tenant isolation integration tests across packages
+- checksum: 7f405f8c2baf2d985f173909ecd9e4192fe3b3c2758a0f00e353ed48e7a7e455
