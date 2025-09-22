@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30076
-- when: 2025-09-22T16:44:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30077
+- when: 2025-09-22T17:26:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: da4354f8cca20e6346381170f740c9e53b2ed25bafc56a18e07de1b86f95ed5b
+- message: fix: Fix export job memory spike on large tenants (#4077)
+- checksum: 601022d82de39ea03d1403934f5933f70b638afc9feb99b899ac684de4efead8
