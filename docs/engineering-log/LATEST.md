@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30055
-- when: 2025-09-21T20:56:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30056
+- when: 2025-09-22T03:36:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: c69a42e8807f3b4aaa6c42915384bd1e30065b2dca3b2b1fbec639733748be58
+- message: fix: Fix duplicate push notification delivery
+- checksum: d80f51c9b1b59acbeef9bec9b0be6f9e5fd4e1a70bcdc01022c007e407e8cab9
