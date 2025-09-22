@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30079
-- when: 2025-09-22T18:11:33Z
+- commit_index: 30080
+- when: 2025-09-22T18:57:14Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: 476fa3bfe6fe5146d157e503990c78f9a5b1f897fec920aa431feb8b6ea69f1b
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 43d5d3f153aec7d671e43f39170cd4c244df77ae3424de8f787a8f9a78e4efdd
