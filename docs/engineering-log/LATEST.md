@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30064
-- when: 2025-09-22T09:40:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30065
+- when: 2025-09-22T09:57:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add bulk data export jobs with audit trail in API gateway
-- checksum: 5ae336fc50e420d6f1e1606c135e1d78173fc386fd0ede6ceaa633ed6bc965c7
+- message: feat: Add multi-region failover documentation (#4065)
+- checksum: 7eacf1f39e3ca4989a53eb1421ec6edbf1c6583a7cd9f76948e080b73d3e36d1
