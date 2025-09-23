@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30088 / 37897
+Progress: 30089 / 37897
 
-- `2025-09-21T14:07:06Z` — **Grace Osei**: Update changelog for 4.0 mature release
 - `2025-09-21T14:12:58Z` — **Diego Alvarez**: feat: Add AI automation agent orchestration across packages
 - `2025-09-21T17:23:35Z` — **Kai Nakamura**: security: Strengthen tenant isolation integration tests behind feature flag
 - `2025-09-21T17:34:13Z` — **Kai Nakamura**: feat: Add multi-region failover documentation
@@ -44,3 +43,4 @@ Progress: 30088 / 37897
 - `2025-09-22T21:31:10Z` — **Jonah Blake**: Strengthen tenant isolation integration tests after incident review
 - `2025-09-22T22:27:30Z` — **Priya Nair**: chore: Bump infrastructure base images
 - `2025-09-22T22:50:09Z` — **Sofia Park**: Enforce step-up auth for role elevation in API gateway
+- `2025-09-23T00:26:36Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan
