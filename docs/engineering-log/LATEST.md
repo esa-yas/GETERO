@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30095
-- when: 2025-09-23T06:04:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30096
+- when: 2025-09-23T06:16:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: c183cc34dd1bc111d38cf379fc843f8ff80aa45dcdcdc5d1527e85462064ba06
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: c8ef71107e9a333e1ab68e19ccff09276d5b9274083392b67bff24c954c16771
