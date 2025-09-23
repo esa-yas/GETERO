@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30108
-- when: 2025-09-23T16:23:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30109
+- when: 2025-09-23T16:39:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 78210d3b2541aadd87cfcb4973329afde8f1e9e01ba00ed55d2463c6040ad531
+- kind: feat
+- message: Add bulk data export jobs with audit trail for multi-tenant path
+- checksum: ce2863e606310792cbf1ee87be086ade4f077cd0d1b82b3b8dcf31fa8237e1ef
