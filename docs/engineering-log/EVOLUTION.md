@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30107 / 37897
+Progress: 30108 / 37897
 
-- `2025-09-22T10:58:42Z` — **Priya Nair**: Update CODEOWNERS for mobile team behind feature flag
 - `2025-09-22T11:39:25Z` — **Diego Alvarez**: Update CODEOWNERS for mobile team
 - `2025-09-22T11:45:15Z` — **Noah Okonkwo**: Patch dependency CVE in auth crypto stack
 - `2025-09-22T12:38:39Z` — **Amira Hassan**: security: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 30107 / 37897
 - `2025-09-23T13:18:33Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
 - `2025-09-23T13:30:06Z` — **Grace Osei**: Update changelog for 4.0 mature release
 - `2025-09-23T13:31:36Z` — **Ava Chen**: security: Enforce step-up auth for role elevation
+- `2025-09-23T16:23:58Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets
