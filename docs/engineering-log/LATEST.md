@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30105
-- when: 2025-09-23T13:18:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30106
+- when: 2025-09-23T13:30:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 12eb98b3a822e73d25e8ab5991315b4b82b69495fa39548c4711494c75e7cb6b
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: aa91d21acf5ca38facdca11234bf8d3c9c6b4bb1321a5106e494068ab87fa6d9
