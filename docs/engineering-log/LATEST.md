@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30106
-- when: 2025-09-23T13:30:06Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30107
+- when: 2025-09-23T13:31:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: aa91d21acf5ca38facdca11234bf8d3c9c6b4bb1321a5106e494068ab87fa6d9
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 767b9f40f987cd474922b0e7ca543d0ef98ea533061b85e43fbfba2b271b6600
