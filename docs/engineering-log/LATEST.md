@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30097
-- when: 2025-09-23T07:59:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30098
+- when: 2025-09-23T09:54:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: f25eab1f140c3896c4f91e117cfbfbdbefb3d17bccdda7ba407ee28fe9e1cd27
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 4d13603e8a30584910c456fa716aa62db3fbec9f5bc8ef54e48da2e3031792ac
