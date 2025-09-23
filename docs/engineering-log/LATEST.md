@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30092
-- when: 2025-09-23T01:31:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30093
+- when: 2025-09-23T04:14:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints for multi-tenant path
-- checksum: a7670ff6c1e26d6650f605df931fb48d7f8a87973c70960a9b915a8431ee9899
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 4ea7055842fe940e9e48076b669ee8bcfbeed8fec804f2d86bac052f563ed68b

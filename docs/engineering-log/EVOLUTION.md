@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30092 / 37897
+Progress: 30093 / 37897
 
-- `2025-09-21T19:09:39Z` — **Grace Osei**: test: Add chaos suite for redis failover path
 - `2025-09-21T19:46:39Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout
 - `2025-09-21T20:56:25Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-09-22T03:36:55Z` — **Ava Chen**: fix: Fix duplicate push notification delivery
@@ -44,3 +43,4 @@ Progress: 30092 / 37897
 - `2025-09-23T00:31:27Z` — **Theo Martin**: Bump infrastructure base images
 - `2025-09-23T00:45:38Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-09-23T01:31:08Z` — **Priya Nair**: Upgrade Flutter SDK constraints for multi-tenant path
+- `2025-09-23T04:14:23Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect
