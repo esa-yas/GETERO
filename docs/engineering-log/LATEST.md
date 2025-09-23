@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30111
-- when: 2025-09-23T17:23:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30112
+- when: 2025-09-23T17:35:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path across packages
-- checksum: 18b48860637171b4590e6b5ea920398361964bc53c3d10dd7326840887419b20
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 4c117b67ff4f3ae383cd211e6d04483f6273633a151161149fba2429d41407be

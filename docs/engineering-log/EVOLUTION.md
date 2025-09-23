@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30111 / 37897
+Progress: 30112 / 37897
 
-- `2025-09-22T12:54:39Z` — **Riley Brooks**: Add enterprise SCIM user provisioning stub after incident review
 - `2025-09-22T13:09:38Z` — **Amira Hassan**: Fix export job memory spike on large tenants
 - `2025-09-22T14:28:32Z` — **Amira Hassan**: Add Flutter widget tests for login brand
 - `2025-09-22T14:52:39Z` — **Marcus Webb**: Fix animation jank on analytics charts across packages
@@ -44,3 +43,4 @@ Progress: 30111 / 37897
 - `2025-09-23T16:39:59Z` — **Amira Hassan**: Add bulk data export jobs with audit trail for multi-tenant path
 - `2025-09-23T16:48:26Z` — **Elena Rossi**: feat: Add AI automation agent orchestration for multi-tenant path
 - `2025-09-23T17:23:42Z` — **Sofia Park**: test: Add chaos suite for redis failover path across packages
+- `2025-09-23T17:35:08Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes in API gateway
