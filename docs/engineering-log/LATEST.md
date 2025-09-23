@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30094
-- when: 2025-09-23T05:33:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30095
+- when: 2025-09-23T06:04:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 with better error codes
-- checksum: 443908a8fa9b66740836b0091161a70d26083c9e71ccdc9762d1779d44469761
+- kind: fix
+- message: fix: Fix duplicate push notification delivery across packages
+- checksum: c183cc34dd1bc111d38cf379fc843f8ff80aa45dcdcdc5d1527e85462064ba06

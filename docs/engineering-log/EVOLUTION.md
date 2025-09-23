@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30094 / 37897
+Progress: 30095 / 37897
 
-- `2025-09-21T20:56:25Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-09-22T03:36:55Z` — **Ava Chen**: fix: Fix duplicate push notification delivery
 - `2025-09-22T05:19:00Z` — **Marcus Webb**: Add mobile offline cache for task boards across packages
 - `2025-09-22T06:43:12Z` — **Marcus Webb**: docs: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 30094 / 37897
 - `2025-09-23T01:31:08Z` — **Priya Nair**: Upgrade Flutter SDK constraints for multi-tenant path
 - `2025-09-23T04:14:23Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect
 - `2025-09-23T05:33:57Z` — **Diego Alvarez**: Align semantic version to 4.0.0 with better error codes
+- `2025-09-23T06:04:50Z` — **Amira Hassan**: fix: Fix duplicate push notification delivery across packages
