@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30134
-- when: 2025-09-24T14:00:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30135
+- when: 2025-09-24T14:36:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 5996163ef9d6efe870dc43289690ba7206a86c3893996560748215f8a0d5c7ef
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: f6ee744a839b5115be3964982cfda23b134efa1235a157b9d40c9fca34a06d76
