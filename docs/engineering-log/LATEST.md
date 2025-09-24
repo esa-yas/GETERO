@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30117
-- when: 2025-09-23T22:38:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30118
+- when: 2025-09-24T02:53:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#4117)
-- checksum: 40fcbee076141e5dc1c520700dbb62417c4a4dd1ed8040a0b1ff875437983bc8
+- kind: test
+- message: Expand security regression pack for RBAC with better error codes
+- checksum: a04590a0ed58b048ef47bd2a3810894bad0cd4a92dad3405b885d2bf0dd8736a
