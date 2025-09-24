@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30153
-- when: 2025-09-24T22:52:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30154
+- when: 2025-09-24T23:08:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions behind feature flag
-- checksum: 2f8738c01b618e7677ac1e6b15bed8d642adaf96f69c66484fb67beb3a308612
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: ea1b198c5b674725981f6279a5f02b3e274fe51501323fba5a6b3eaf1fd261de
