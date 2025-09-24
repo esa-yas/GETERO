@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30143
-- when: 2025-09-24T17:03:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30144
+- when: 2025-09-24T17:12:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 40a79908b33cd3dbd2b401f9c8bf51fc5ec947d0d8a9fbcc70850eb670c1e4c8
+- kind: refactor
+- message: refactor: Simplify release train documentation structure across packages
+- checksum: eaf1fb4ae140fd571dd185218b1f98246e725519bc850c8b7a9d78f6b8e76ca1
