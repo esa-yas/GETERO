@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30127
-- when: 2025-09-24T10:26:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30128
+- when: 2025-09-24T10:33:37Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery after incident review
-- checksum: 698315cbbf617bc4c0d3d7e6dfe1137e8c4510ea01b20b845cc4b8fdfaa65b83
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail across packages
+- checksum: ce7a5aad79190519447dec9b6657b06f06b8627606d7b9a3d3d064a7249b42d3
