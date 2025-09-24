@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30137
-- when: 2025-09-24T15:30:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30138
+- when: 2025-09-24T15:57:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile after incident review
-- checksum: 80ae9e5ac39d072ca87acd742b75e0e120ce9ed7cdcd9d0dc3ef6e836fa78012
+- kind: docs
+- message: Document mobile release signing process for multi-tenant path
+- checksum: df7b9a7b57dc4bb3745059d15bc73b5629c432dc4e23f2c4473618e8d6844760
