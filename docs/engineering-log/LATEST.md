@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30126
-- when: 2025-09-24T09:05:12Z
+- commit_index: 30127
+- when: 2025-09-24T10:26:01Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation (#4126)
-- checksum: 18df3cf36464107bb22af2a743f3fbf7ffd699a9183fc82ad588ee9cd4371504
+- kind: fix
+- message: fix: Fix duplicate push notification delivery after incident review
+- checksum: 698315cbbf617bc4c0d3d7e6dfe1137e8c4510ea01b20b845cc4b8fdfaa65b83
