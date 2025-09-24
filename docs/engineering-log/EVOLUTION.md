@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30121 / 37897
+Progress: 30122 / 37897
 
-- `2025-09-22T19:22:30Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants (#4082)
 - `2025-09-22T19:22:38Z` — **Amira Hassan**: Normalize observability label cardinality after incident review
 - `2025-09-22T20:02:31Z` — **Sofia Park**: feat: Add customer success health scores
 - `2025-09-22T20:26:00Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 30121 / 37897
 - `2025-09-24T04:55:08Z` — **Hannah Lind**: Add contract tests for SCIM endpoints with better error codes
 - `2025-09-24T05:36:27Z` — **Theo Martin**: Reduce mobile startup frame cost after incident review
 - `2025-09-24T07:09:41Z` — **Priya Nair**: refactor: Deduplicate shared DTO packages for mobile
+- `2025-09-24T07:10:07Z` — **Priya Nair**: Fix duplicate push notification delivery
