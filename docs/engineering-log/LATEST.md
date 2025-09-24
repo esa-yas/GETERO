@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30150
-- when: 2025-09-24T20:26:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30151
+- when: 2025-09-24T21:07:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: c75d6a2eddc3747b7a58d7a6d9b0e75f9f67ac124b6ea4ece85842298c1b54be
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail across packages
+- checksum: 95930848629c81ff957187a0b443a5ddfdb06f691d8f4cb0eaa27b92ed6e3de6
