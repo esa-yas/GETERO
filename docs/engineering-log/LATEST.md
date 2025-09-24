@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30119
-- when: 2025-09-24T04:55:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30120
+- when: 2025-09-24T05:36:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints with better error codes
-- checksum: 948c10d012f557dd80a917ddd8460d836a156c8b5b5794167ae4c2881cdbe645
+- kind: perf
+- message: Reduce mobile startup frame cost after incident review
+- checksum: 0ff8aaa9dbf5dc11cb0710bcad2e5fc923d31b72da9f36212c986f0fd20573c2
