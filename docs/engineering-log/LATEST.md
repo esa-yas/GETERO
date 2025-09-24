@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30136
-- when: 2025-09-24T14:53:53Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30137
+- when: 2025-09-24T15:30:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile (#4136)
-- checksum: d7fa3543daa486778613789b29fac3852ea93436acdff1e12de5c32f17fb4287
+- kind: test
+- message: test: Add e2e smoke for production compose profile after incident review
+- checksum: 80ae9e5ac39d072ca87acd742b75e0e120ce9ed7cdcd9d0dc3ef6e836fa78012
