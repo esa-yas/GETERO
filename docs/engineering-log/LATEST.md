@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30144
-- when: 2025-09-24T17:12:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30145
+- when: 2025-09-24T17:32:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure across packages
-- checksum: eaf1fb4ae140fd571dd185218b1f98246e725519bc850c8b7a9d78f6b8e76ca1
+- kind: security
+- message: Add virus-scan hook interface for uploads behind feature flag
+- checksum: 5d519a7610fbca1763aa4e8f1bb29202aad9ef6efea4ef9bc871d2bfef13e36d
