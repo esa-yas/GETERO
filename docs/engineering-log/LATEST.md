@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30129
-- when: 2025-09-24T11:02:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30130
+- when: 2025-09-24T12:08:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: dc8aa080bc28ed74ab18b4ddb301d1b399345c4fb6438f9405058ce0835888a7
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub with better error codes
+- checksum: 54c5e26942bd04dfc2d81f3ef7e296aee78146fd6770d6f624da43bc3ab44468
