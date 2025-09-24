@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30123
-- when: 2025-09-24T07:49:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30124
+- when: 2025-09-24T07:54:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team after incident review
-- checksum: bfad9136fd6f3ee5b9e64c614ba09b628c86f5ad35de6dc82046d31746a2e10d
+- kind: docs
+- message: docs: Improve operator runbooks for incident response with better error codes
+- checksum: 2e3e298d53b2b04c1a1fa37959b116b68a48b5a03534e33bda95c4ae08634b7c
