@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30122
-- when: 2025-09-24T07:10:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30123
+- when: 2025-09-24T07:49:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 8338bd7d51a3523a2acda9d005909bc69e512bbd773fa36e505bf7ff3bc18b06
+- kind: chore
+- message: Update CODEOWNERS for mobile team after incident review
+- checksum: bfad9136fd6f3ee5b9e64c614ba09b628c86f5ad35de6dc82046d31746a2e10d
