@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30118
-- when: 2025-09-24T02:53:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30119
+- when: 2025-09-24T04:55:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: a04590a0ed58b048ef47bd2a3810894bad0cd4a92dad3405b885d2bf0dd8736a
+- message: Add contract tests for SCIM endpoints with better error codes
+- checksum: 948c10d012f557dd80a917ddd8460d836a156c8b5b5794167ae4c2881cdbe645
