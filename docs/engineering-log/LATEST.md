@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30140
-- when: 2025-09-24T16:38:57Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30141
+- when: 2025-09-24T16:41:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile behind feature flag
-- checksum: d60d3c3a08f006fc6b963845c9d6434568b53cf1957759b06cf42cf1c011af80
+- kind: security
+- message: Strengthen tenant isolation integration tests after incident review
+- checksum: 2a5a7e90b2be16cedc8ae12b886a9e3e50a6f2670d10eb099b4fe131c0004166
