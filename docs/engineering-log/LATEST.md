@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30169
-- when: 2025-09-25T09:14:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30170
+- when: 2025-09-25T09:15:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images (#4169)
-- checksum: a2ca061c4f3cd45666a7ce5f71304777744be3419da8db27b0ec56824c1ae6b7
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 369f3bfaa55a6cf3329c8e810163aaeb243740be2e9d8d81cfeb8d475e2cb6bb
