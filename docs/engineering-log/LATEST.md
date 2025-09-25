@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30165
-- when: 2025-09-25T08:05:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30166
+- when: 2025-09-25T08:28:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: a9237177b54f6a53000df3ab450fa0a03e1dd81b686f1c0db65f2d5e9421eda0
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: f54cc37e2151443ef259ba5b11688d6b61407198f2def868b5ba46108e755a51
