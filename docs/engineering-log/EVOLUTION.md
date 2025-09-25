@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30168 / 37897
+Progress: 30169 / 37897
 
-- `2025-09-24T11:02:25Z` — **Diego Alvarez**: Rotate example secrets and document vault usage
 - `2025-09-24T12:08:26Z` — **Theo Martin**: Add enterprise SCIM user provisioning stub with better error codes
 - `2025-09-24T12:48:51Z` — **Marcus Webb**: feat: Add AI automation agent orchestration
 - `2025-09-24T13:08:55Z` — **Priya Nair**: Add mobile offline cache for task boards (#4132)
@@ -44,3 +43,4 @@ Progress: 30168 / 37897
 - `2025-09-25T08:28:34Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes
 - `2025-09-25T09:12:58Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints (#4167)
 - `2025-09-25T09:14:43Z` — **Noah Okonkwo**: feat: Add multi-region failover documentation
+- `2025-09-25T09:14:55Z` — **Theo Martin**: chore: Bump infrastructure base images (#4169)
