@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30180
-- when: 2025-09-25T16:28:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30181
+- when: 2025-09-25T19:30:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load across packages
-- checksum: ef925690eb98616798693c143f5aaf2aa3efb8526fed01b167cb527cb8fe6723
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 92ec5ee6fe0d1e485a0465446e168ab01cadea56e39fc522902ebb2d9c4aecd3
