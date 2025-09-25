@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30174
-- when: 2025-09-25T11:36:39Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30175
+- when: 2025-09-25T12:12:59Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: c875e5f401448d18be529a72bb62952893e1ed653170975743480593b3c2d814
+- kind: chore
+- message: Align semantic version to 4.0.0 across packages
+- checksum: 8751bbfea50a1466b22b0292ac878642230371403f22d68459bb199422165598
