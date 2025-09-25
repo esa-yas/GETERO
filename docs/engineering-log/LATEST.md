@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30175
-- when: 2025-09-25T12:12:59Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30176
+- when: 2025-09-25T12:36:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 across packages
-- checksum: 8751bbfea50a1466b22b0292ac878642230371403f22d68459bb199422165598
+- kind: docs
+- message: docs: Finalize production readiness guide (#4176)
+- checksum: 33d1e5724fc1c5a501e5af63d9f23ed72cb015e0de89ab709a798a1e4ab797be
