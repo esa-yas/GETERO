@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30185
-- when: 2025-09-25T21:53:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30186
+- when: 2025-09-25T23:10:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation across packages
-- checksum: 01c3a7e0870a33eedc18d3f0b653b2c3e59f60bff8fab06e2e2106e601c33a3a
+- kind: docs
+- message: docs: Document mobile release signing process with better error codes
+- checksum: 0cddf5037e1f495fb79762193aa13ae7ceef06f091bf5f9116f19f6c89e3be35
