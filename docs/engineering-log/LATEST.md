@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30164
-- when: 2025-09-25T07:57:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30165
+- when: 2025-09-25T08:05:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add customer success health scores
-- checksum: 5a24d8b4f1ef59e5ebacb3a1bf3d3bd431332cee74868ef4d25050e2f0aeccd4
+- message: feat: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: a9237177b54f6a53000df3ab450fa0a03e1dd81b686f1c0db65f2d5e9421eda0
