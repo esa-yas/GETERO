@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30172
-- when: 2025-09-25T10:22:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30173
+- when: 2025-09-25T11:29:33Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors after incident review
-- checksum: b709777c76afdc89405c209f4a2790f77a34d1063dddf2f125ac90effc61f766
+- kind: fix
+- message: fix: Fix duplicate push notification delivery behind feature flag
+- checksum: 7685f5cb110cfe59b483c2fdfd1117ca488fa27792f499f9a7d23ebd1c8c03d2
