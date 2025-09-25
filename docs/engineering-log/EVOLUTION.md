@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30177 / 37897
+Progress: 30178 / 37897
 
-- `2025-09-24T15:57:07Z` — **Grace Osei**: Document mobile release signing process for multi-tenant path
 - `2025-09-24T16:03:01Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-24T16:38:57Z` — **Grace Osei**: test: Add e2e smoke for production compose profile behind feature flag
 - `2025-09-24T16:41:22Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests after incident review
@@ -44,3 +43,4 @@ Progress: 30177 / 37897
 - `2025-09-25T12:12:59Z` — **Diego Alvarez**: Align semantic version to 4.0.0 across packages
 - `2025-09-25T12:36:42Z` — **Hannah Lind**: docs: Finalize production readiness guide (#4176)
 - `2025-09-25T12:41:10Z` — **Hannah Lind**: Refresh dependency audit suppressions for multi-tenant path
+- `2025-09-25T12:43:24Z` — **Theo Martin**: feat: Add certificate PDF render pipeline hooks behind feature flag
