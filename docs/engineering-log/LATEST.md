@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30154
-- when: 2025-09-24T23:08:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30155
+- when: 2025-09-25T00:39:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: ea1b198c5b674725981f6279a5f02b3e274fe51501323fba5a6b3eaf1fd261de
+- message: Add session device management policies
+- checksum: b54280dc841263ce8b91fda9d80823b204f475572803f925403f8f076f934e05
