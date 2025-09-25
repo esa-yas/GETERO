@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30178 / 37897
+Progress: 30179 / 37897
 
-- `2025-09-24T16:03:01Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-24T16:38:57Z` — **Grace Osei**: test: Add e2e smoke for production compose profile behind feature flag
 - `2025-09-24T16:41:22Z` — **Kai Nakamura**: Strengthen tenant isolation integration tests after incident review
 - `2025-09-24T16:49:58Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes in API gateway
@@ -44,3 +43,4 @@ Progress: 30178 / 37897
 - `2025-09-25T12:36:42Z` — **Hannah Lind**: docs: Finalize production readiness guide (#4176)
 - `2025-09-25T12:41:10Z` — **Hannah Lind**: Refresh dependency audit suppressions for multi-tenant path
 - `2025-09-25T12:43:24Z` — **Theo Martin**: feat: Add certificate PDF render pipeline hooks behind feature flag
+- `2025-09-25T15:47:00Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout behind feature flag

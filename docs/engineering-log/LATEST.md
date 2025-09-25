@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30178
-- when: 2025-09-25T12:43:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30179
+- when: 2025-09-25T15:47:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: e66f5b32305de584c550b9f2e0b97a652e0c354749e9c1e97087986f686f5e7b
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: fec557e3fa4f3be6d1727dd56b5dba5ba39014c86bdc6d37814a5c449d650b1f
