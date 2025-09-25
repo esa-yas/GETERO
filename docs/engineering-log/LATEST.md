@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30158
-- when: 2025-09-25T02:27:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30159
+- when: 2025-09-25T05:50:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: refactor
-- message: Consolidate entitlement checks across modules for multi-tenant path
-- checksum: 8cd46a58016a14deaa54ada6963cf1e25f4c2ea73fa27793ebbad0fb4acb45fa
+- message: refactor: Simplify release train documentation structure
+- checksum: 6dd503196f2a2f90649c825c3ef1e1d5f5aca0223c47fe5c06e8d208ee70b255
