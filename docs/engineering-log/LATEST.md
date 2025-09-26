@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30196
-- when: 2025-09-26T08:01:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30197
+- when: 2025-09-26T08:15:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions with better error codes
-- checksum: e3654320cc2ecb197745efbcfb18cd7173ac8af82cd71b20a681237f75c472b3
+- message: Bump infrastructure base images
+- checksum: 6657b5e547df0edf9cf943c8b4eaa6b61968f0e37636328e827cb4f59877a285
