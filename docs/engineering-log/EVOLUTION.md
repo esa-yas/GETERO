@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30219 / 37897
+Progress: 30220 / 37897
 
-- `2025-09-25T16:28:06Z` — **Riley Brooks**: perf: Tune connection pools under peak load across packages
 - `2025-09-25T19:30:17Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints
 - `2025-09-25T19:56:16Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout across packages
 - `2025-09-25T21:20:14Z` — **Priya Nair**: feat: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 30219 / 37897
 - `2025-09-26T18:52:22Z` — **Priya Nair**: test: Expand security regression pack for RBAC
 - `2025-09-26T19:16:07Z` — **Marcus Webb**: Add advanced rate limit tiers per plan
 - `2025-09-26T19:47:57Z` — **Marcus Webb**: Add advanced rate limit tiers per plan across packages
+- `2025-09-26T19:54:01Z` — **Marcus Webb**: security: Enforce step-up auth for role elevation with better error codes
