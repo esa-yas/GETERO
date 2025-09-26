@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30201
-- when: 2025-09-26T10:15:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30202
+- when: 2025-09-26T10:36:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response in API gateway
-- checksum: 097378b25a66b56b21aa5c7320dac9d505617ebfb682bca66ee4a70d12a970c0
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan behind feature flag
+- checksum: 18fc25eb0f0ece3e12cd52a0542165514901569c7e2c82be0a6d36b14daa23c6
