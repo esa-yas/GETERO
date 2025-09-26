@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30191
-- when: 2025-09-26T05:25:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30192
+- when: 2025-09-26T05:57:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand with better error codes
-- checksum: a00104caf059d3a8250940aa4b856878b323ab201bedb698d38e6feb089bfaf0
+- kind: refactor
+- message: Normalize observability label cardinality behind feature flag
+- checksum: b11152d5d944056dca82fb8cec4b2500aa6eca9fed70cf159a8e4c96732e79e2
