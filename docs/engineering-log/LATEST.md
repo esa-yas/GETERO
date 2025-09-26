@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30188
-- when: 2025-09-26T01:07:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30189
+- when: 2025-09-26T03:06:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: ac6c2b5441d469bb62964bf74705ee70ec04ef41d4d82f36887b03b905a6ce39
+- kind: security
+- message: security: Add virus-scan hook interface for uploads behind feature flag
+- checksum: 94dd8d37dbb9e5d3345430261d415f7114c40ebd6359af93e699fc17b58241fc
