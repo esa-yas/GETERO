@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30214 / 37897
+Progress: 30215 / 37897
 
-- `2025-09-25T12:12:59Z` — **Diego Alvarez**: Align semantic version to 4.0.0 across packages
 - `2025-09-25T12:36:42Z` — **Hannah Lind**: docs: Finalize production readiness guide (#4176)
 - `2025-09-25T12:41:10Z` — **Hannah Lind**: Refresh dependency audit suppressions for multi-tenant path
 - `2025-09-25T12:43:24Z` — **Theo Martin**: feat: Add certificate PDF render pipeline hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 30214 / 37897
 - `2025-09-26T17:15:10Z` — **Riley Brooks**: Expand security regression pack for RBAC
 - `2025-09-26T17:32:04Z` — **Marcus Webb**: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-09-26T18:02:53Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile for multi-tenant path
+- `2025-09-26T18:16:24Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens across packages

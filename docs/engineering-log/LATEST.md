@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30214
-- when: 2025-09-26T18:02:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30215
+- when: 2025-09-26T18:16:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile for multi-tenant path
-- checksum: 25f56bab4baf934582f378be1e45e65c5a806c5bd461e8bf39cd636cfc7fc108
+- kind: feat
+- message: feat: Add mobile CRM customer list screens across packages
+- checksum: 7e50e5f62572e02da442b793e8283b9e00ed1b6ba3e368a434963ecf1f3a9c1b
