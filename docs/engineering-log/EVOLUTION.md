@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30220 / 37897
+Progress: 30221 / 37897
 
-- `2025-09-25T19:30:17Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints
 - `2025-09-25T19:56:16Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout across packages
 - `2025-09-25T21:20:14Z` — **Priya Nair**: feat: Add Flutter mobile authentication flow
 - `2025-09-25T21:34:22Z` — **Priya Nair**: feat: Add AI automation agent orchestration for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 30220 / 37897
 - `2025-09-26T19:16:07Z` — **Marcus Webb**: Add advanced rate limit tiers per plan
 - `2025-09-26T19:47:57Z` — **Marcus Webb**: Add advanced rate limit tiers per plan across packages
 - `2025-09-26T19:54:01Z` — **Marcus Webb**: security: Enforce step-up auth for role elevation with better error codes
+- `2025-09-26T21:15:54Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants across packages

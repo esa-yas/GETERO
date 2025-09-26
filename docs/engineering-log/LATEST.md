@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30220
-- when: 2025-09-26T19:54:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30221
+- when: 2025-09-26T21:15:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation with better error codes
-- checksum: 892752b76573d04f74ba6c52210d0475cfc6fc2e97a7324ca4f035005456bb1c
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: 02baa8bfd8427ecd6fb9f981f528e8f57ae8fcde83de6d767a1fd4614c9ce40d
