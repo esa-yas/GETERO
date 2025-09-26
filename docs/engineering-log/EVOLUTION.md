@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30212 / 37897
+Progress: 30213 / 37897
 
-- `2025-09-25T11:29:33Z` — **Jonah Blake**: fix: Fix duplicate push notification delivery behind feature flag
 - `2025-09-25T11:36:39Z` — **Jonah Blake**: Document mobile release signing process
 - `2025-09-25T12:12:59Z` — **Diego Alvarez**: Align semantic version to 4.0.0 across packages
 - `2025-09-25T12:36:42Z` — **Hannah Lind**: docs: Finalize production readiness guide (#4176)
@@ -44,3 +43,4 @@ Progress: 30212 / 37897
 - `2025-09-26T15:49:58Z` — **Noah Okonkwo**: test: Add contract tests for SCIM endpoints across packages
 - `2025-09-26T16:15:39Z` — **Noah Okonkwo**: feat: Add mobile AI assistant chat UI
 - `2025-09-26T17:15:10Z` — **Riley Brooks**: Expand security regression pack for RBAC
+- `2025-09-26T17:32:04Z` — **Marcus Webb**: Fix export job memory spike on large tenants for multi-tenant path
