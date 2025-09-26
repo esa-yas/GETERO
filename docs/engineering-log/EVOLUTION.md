@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30216 / 37897
+Progress: 30217 / 37897
 
-- `2025-09-25T12:41:10Z` — **Hannah Lind**: Refresh dependency audit suppressions for multi-tenant path
 - `2025-09-25T12:43:24Z` — **Theo Martin**: feat: Add certificate PDF render pipeline hooks behind feature flag
 - `2025-09-25T15:47:00Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-25T16:28:06Z` — **Riley Brooks**: perf: Tune connection pools under peak load across packages
@@ -44,3 +43,4 @@ Progress: 30216 / 37897
 - `2025-09-26T18:02:53Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2025-09-26T18:16:24Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens across packages
 - `2025-09-26T18:22:27Z` — **Kai Nakamura**: Deduplicate shared DTO packages for mobile in API gateway
+- `2025-09-26T18:52:22Z` — **Priya Nair**: test: Expand security regression pack for RBAC
