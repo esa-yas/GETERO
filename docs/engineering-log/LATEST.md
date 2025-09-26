@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30189
-- when: 2025-09-26T03:06:11Z
+- commit_index: 30190
+- when: 2025-09-26T03:58:49Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads behind feature flag
-- checksum: 94dd8d37dbb9e5d3345430261d415f7114c40ebd6359af93e699fc17b58241fc
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 87a3959da369d27fb5acdcd45ff975d5a05836000d34242a771d48c1156dbc6c
