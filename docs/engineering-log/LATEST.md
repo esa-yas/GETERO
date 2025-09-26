@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30187
-- when: 2025-09-26T00:22:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30188
+- when: 2025-09-26T01:07:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout (#4187)
-- checksum: a9cd2c68ffabff55b68c272da963f365d486b1b5b56a4a54e157986b78a94846
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: ac6c2b5441d469bb62964bf74705ee70ec04ef41d4d82f36887b03b905a6ce39
