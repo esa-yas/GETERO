@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30205
-- when: 2025-09-26T14:33:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30206
+- when: 2025-09-26T15:00:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail in API gateway
-- checksum: 80be902c8432dc125c26701a5bd51043889cdfb6b4c4d757d1a32581ab821e5e
+- kind: security
+- message: security: Rotate example secrets and document vault usage across packages
+- checksum: ab6a12fc358ae69e6ddb34be051306928289dc080480abc132f102ca2cf4f773
