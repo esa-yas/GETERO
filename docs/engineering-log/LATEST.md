@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30204
-- when: 2025-09-26T12:05:15Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30205
+- when: 2025-09-26T14:33:07Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: feat
-- message: Add chaos testing hooks for notification bus with better error codes
-- checksum: 87adba46039af829a91f9049fbf80833c2c4ec616940fe12231b92da712f36b3
+- message: Add bulk data export jobs with audit trail in API gateway
+- checksum: 80be902c8432dc125c26701a5bd51043889cdfb6b4c4d757d1a32581ab821e5e
