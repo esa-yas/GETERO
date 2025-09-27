@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30225
-- when: 2025-09-27T13:45:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30226
+- when: 2025-09-27T14:23:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 938d4f5a072854a5ebb81a5040121798b581d47901bd58100f591d6a8a482931
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: 9509be8eb1e3aea33aef9eef229b770af88842cd0ffbf55f5b495e05e7603118
