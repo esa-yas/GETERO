@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30226
-- when: 2025-09-27T14:23:21Z
+- commit_index: 30227
+- when: 2025-09-27T19:42:32Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: 9509be8eb1e3aea33aef9eef229b770af88842cd0ffbf55f5b495e05e7603118
+- kind: test
+- message: Expand security regression pack for RBAC across packages
+- checksum: 182b20845caef7ae40302242b3eb26c1a450fd538907082e93619deda7ac0a31
