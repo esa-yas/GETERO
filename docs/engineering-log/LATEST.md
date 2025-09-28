@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30233
-- when: 2025-09-28T10:02:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30234
+- when: 2025-09-28T12:38:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout (#4233)
-- checksum: b2bb5d809c77fa9f2b044054c39a8fb2a94ce0a6df7cac4afae9615fdf07bc08
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub behind feature flag
+- checksum: f91a3a46e8a610524f98e1a8271c402e35c24dbe77f6fd62ff16b4361183f065
