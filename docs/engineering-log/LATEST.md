@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30230
-- when: 2025-09-28T03:27:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30231
+- when: 2025-09-28T03:39:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: 2096522c96a89862da4da1710a2f1a9321ff5f96e8ee9475345d6f350da2456c
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 7d04f1c7b0043643de12e8076ccdaa9a2ca01ec78ce42ec8903699839a4c8c18

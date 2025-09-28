@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30230 / 37897
+Progress: 30231 / 37897
 
-- `2025-09-26T05:25:03Z` — **Leo Petrov**: test: Add Flutter widget tests for login brand with better error codes
 - `2025-09-26T05:57:10Z` — **Hannah Lind**: Normalize observability label cardinality behind feature flag
 - `2025-09-26T06:29:01Z` — **Kai Nakamura**: refactor: Refactor mobile networking interceptors with better error codes
 - `2025-09-26T07:07:12Z` — **Jonah Blake**: Strengthen tenant isolation integration tests after incident review
@@ -44,3 +43,4 @@ Progress: 30230 / 37897
 - `2025-09-27T19:46:31Z` — **Noah Okonkwo**: test: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-09-28T01:12:29Z` — **Marcus Webb**: feat: Add production readiness checklist automation with better error codes
 - `2025-09-28T03:27:47Z` — **Priya Nair**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
+- `2025-09-28T03:39:02Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes in API gateway
