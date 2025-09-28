@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30231
-- when: 2025-09-28T03:39:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30232
+- when: 2025-09-28T07:07:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: 7d04f1c7b0043643de12e8076ccdaa9a2ca01ec78ce42ec8903699839a4c8c18
+- message: Fix animation jank on analytics charts with better error codes
+- checksum: 3bb416cd0675d4f842e47094f7a7bd076dcc745cda825681c5eeb07bec232e22
