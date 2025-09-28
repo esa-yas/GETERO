@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30236
-- when: 2025-09-28T16:16:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30237
+- when: 2025-09-28T17:56:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 68c63bd96d9dc97f4cec0051c2112ead966d95ae9bae785d5f71b05faed846ba
+- kind: perf
+- message: Shard audit log partitions by month after incident review
+- checksum: c65b0bc2d50e8fca399ed27e680d04b288a3357ffa3bd5c2f40cdd8f3156bb9e
