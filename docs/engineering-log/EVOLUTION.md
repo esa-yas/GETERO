@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30234 / 37897
+Progress: 30235 / 37897
 
-- `2025-09-26T07:18:53Z` — **Theo Martin**: Reduce mobile startup frame cost
 - `2025-09-26T08:01:30Z` — **Ava Chen**: chore: Refresh dependency audit suppressions with better error codes
 - `2025-09-26T08:15:37Z` — **Theo Martin**: Bump infrastructure base images
 - `2025-09-26T08:42:42Z` — **Jonah Blake**: refactor: Simplify release train documentation structure (#4198)
@@ -44,3 +43,4 @@ Progress: 30234 / 37897
 - `2025-09-28T07:07:46Z` — **Sofia Park**: Fix animation jank on analytics charts with better error codes
 - `2025-09-28T10:02:15Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout (#4233)
 - `2025-09-28T12:38:05Z` — **Elena Rossi**: feat: Add enterprise SCIM user provisioning stub behind feature flag
+- `2025-09-28T15:30:20Z` — **Theo Martin**: fix: Fix duplicate push notification delivery
