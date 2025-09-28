@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30237 / 37897
+Progress: 30238 / 37897
 
-- `2025-09-26T08:42:42Z` — **Jonah Blake**: refactor: Simplify release train documentation structure (#4198)
 - `2025-09-26T09:57:22Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan in API gateway
 - `2025-09-26T10:06:12Z` — **Amira Hassan**: Add enterprise SCIM user provisioning stub
 - `2025-09-26T10:15:21Z` — **Theo Martin**: docs: Improve operator runbooks for incident response in API gateway
@@ -44,3 +43,4 @@ Progress: 30237 / 37897
 - `2025-09-28T15:30:20Z` — **Theo Martin**: fix: Fix duplicate push notification delivery
 - `2025-09-28T16:16:32Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-09-28T17:56:13Z` — **Marcus Webb**: Shard audit log partitions by month after incident review
+- `2025-09-28T19:43:41Z` — **Leo Petrov**: Add advanced rate limit tiers per plan
