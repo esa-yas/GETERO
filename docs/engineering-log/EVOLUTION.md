@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30278 / 37897
+Progress: 30279 / 37897
 
-- `2025-09-28T20:50:19Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints for multi-tenant path
 - `2025-09-29T06:11:43Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-09-29T07:20:41Z` — **Sofia Park**: Add enterprise SCIM user provisioning stub behind feature flag
 - `2025-09-29T07:28:14Z` — **Ava Chen**: test: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 30278 / 37897
 - `2025-09-29T19:16:02Z` — **Ava Chen**: test: Add e2e smoke for production compose profile across packages
 - `2025-09-29T19:18:57Z` — **Priya Nair**: feat: Add production readiness checklist automation
 - `2025-09-29T19:51:15Z` — **Jonah Blake**: perf: Tune connection pools under peak load with better error codes
+- `2025-09-29T20:39:27Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout

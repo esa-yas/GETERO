@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30278
-- when: 2025-09-29T19:51:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30279
+- when: 2025-09-29T20:39:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load with better error codes
-- checksum: a80f19cc94df60533ccfe25095c788d655813106c3ce9c18910599259e9f6d5b
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 4fc899a63a7bcbebc3aedc3e3f26def84c45311beed5e739fdf14460df57192f
