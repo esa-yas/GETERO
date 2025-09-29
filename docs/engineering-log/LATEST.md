@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30243
-- when: 2025-09-29T07:46:40Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30244
+- when: 2025-09-29T07:57:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery for multi-tenant path
-- checksum: 226a5d5bc5e3b21a21290ec26646617cd6c20d5e6c29b43b4535a61051214135
+- message: Fix animation jank on analytics charts
+- checksum: 855c426bc282de1d801c1e2a503440a464e741a28e33744b272b485ac2d7aec1
