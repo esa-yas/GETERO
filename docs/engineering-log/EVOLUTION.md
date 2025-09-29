@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30252 / 37897
+Progress: 30253 / 37897
 
-- `2025-09-26T17:32:04Z` — **Marcus Webb**: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-09-26T18:02:53Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2025-09-26T18:16:24Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens across packages
 - `2025-09-26T18:22:27Z` — **Kai Nakamura**: Deduplicate shared DTO packages for mobile in API gateway
@@ -44,3 +43,4 @@ Progress: 30252 / 37897
 - `2025-09-29T10:08:57Z` — **Marcus Webb**: Update CODEOWNERS for mobile team
 - `2025-09-29T10:17:55Z` — **Jonah Blake**: Add AI automation agent orchestration across packages
 - `2025-09-29T10:34:14Z` — **Amira Hassan**: Add customer success health scores in API gateway
+- `2025-09-29T10:36:38Z` — **Diego Alvarez**: feat: Add bulk data export jobs with audit trail for multi-tenant path
