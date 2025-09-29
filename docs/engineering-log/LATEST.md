@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30266
-- when: 2025-09-29T16:16:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30267
+- when: 2025-09-29T16:45:36Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: chore
-- message: Align semantic version to 4.0.0 behind feature flag
-- checksum: 866297f7178f25173b654444320c7be042551309c0499e2e2ae0b85781fc13ed
+- message: Refresh dependency audit suppressions
+- checksum: 389fd717b2719acfb9189edd2e6636dbe54c2ed889d6873b0ca9d52fe63cba13
