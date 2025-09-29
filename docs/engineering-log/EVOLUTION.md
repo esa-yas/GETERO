@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30239 / 37897
+Progress: 30240 / 37897
 
-- `2025-09-26T10:06:12Z` — **Amira Hassan**: Add enterprise SCIM user provisioning stub
 - `2025-09-26T10:15:21Z` — **Theo Martin**: docs: Improve operator runbooks for incident response in API gateway
 - `2025-09-26T10:36:19Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan behind feature flag
 - `2025-09-26T11:04:50Z` — **Riley Brooks**: feat: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 30239 / 37897
 - `2025-09-28T17:56:13Z` — **Marcus Webb**: Shard audit log partitions by month after incident review
 - `2025-09-28T19:43:41Z` — **Leo Petrov**: Add advanced rate limit tiers per plan
 - `2025-09-28T20:50:19Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints for multi-tenant path
+- `2025-09-29T06:11:43Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes behind feature flag
