@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30254
-- when: 2025-09-29T11:15:41Z
+- commit_index: 30255
+- when: 2025-09-29T11:28:23Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 2c9ca2f4ec6234de9558d5198a425d377971ab6e228c561802e82ec43d8be1f6
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: 77fe33f6e3edf3fb98a659e327312ecd4edd64130244bc51fb68d8be0d532e5a
