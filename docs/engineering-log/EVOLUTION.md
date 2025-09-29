@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30265 / 37897
+Progress: 30266 / 37897
 
-- `2025-09-27T14:23:21Z` — **Leo Petrov**: Fix duplicate push notification delivery after incident review
 - `2025-09-27T19:42:32Z` — **Leo Petrov**: Expand security regression pack for RBAC across packages
 - `2025-09-27T19:46:31Z` — **Noah Okonkwo**: test: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-09-28T01:12:29Z` — **Marcus Webb**: feat: Add production readiness checklist automation with better error codes
@@ -44,3 +43,4 @@ Progress: 30265 / 37897
 - `2025-09-29T15:30:00Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect
 - `2025-09-29T16:05:04Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants (#4264)
 - `2025-09-29T16:09:42Z` — **Kai Nakamura**: perf: Reduce mobile startup frame cost (#4265)
+- `2025-09-29T16:16:49Z` — **Kai Nakamura**: Align semantic version to 4.0.0 behind feature flag
