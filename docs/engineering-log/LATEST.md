@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30249
-- when: 2025-09-29T09:52:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30250
+- when: 2025-09-29T10:08:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 65793486410e54da4f718cb583b86d91e55715abf42d1b261355a38d90e8aa3c
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: 4224851d73df4c6aa73ca38f4cf85060eef8177c252cde489ef3fcd9e0dfe2ff
