@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30262 / 37897
+Progress: 30263 / 37897
 
-- `2025-09-27T11:03:45Z` — **Elena Rossi**: Add mobile AI assistant chat UI
 - `2025-09-27T13:42:38Z` — **Sofia Park**: fix: Fix mobile deep-link auth redirect after incident review
 - `2025-09-27T13:45:17Z` — **Riley Brooks**: Add session device management policies
 - `2025-09-27T14:23:21Z` — **Leo Petrov**: Fix duplicate push notification delivery after incident review
@@ -44,3 +43,4 @@ Progress: 30262 / 37897
 - `2025-09-29T13:25:53Z` — **Diego Alvarez**: test: Add e2e smoke for production compose profile
 - `2025-09-29T15:09:17Z` — **Marcus Webb**: security: Add virus-scan hook interface for uploads across packages
 - `2025-09-29T15:12:43Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub in API gateway
+- `2025-09-29T15:30:00Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30262
-- when: 2025-09-29T15:12:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30263
+- when: 2025-09-29T15:30:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: e8a6140b8317c2746a856e99e086dd95516fc6799480e6300130bb43ddd0df3b
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: be82acf12574672adae5a65c182ed75e79e36e2eb14e3a64937cf12ce8813e24
