@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30246
-- when: 2025-09-29T08:18:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30247
+- when: 2025-09-29T08:31:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 8a2eb73bc9cc5606fec3d96ed90fc72cbaebe68e34f997f95ad090034dc43b7d
+- kind: security
+- message: security: Rotate example secrets and document vault usage across packages
+- checksum: c34c95661f4d58a61419a8552e3a5dc4da211114262590f844426cdbc8da3dfa
