@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30260
-- when: 2025-09-29T13:25:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30261
+- when: 2025-09-29T15:09:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 389a447657051790c2b4add1fa8ac7ecf8b3ac7bf5a3fcea1b5e4fe74ed57018
+- kind: security
+- message: security: Add virus-scan hook interface for uploads across packages
+- checksum: f6f1bc62ed3ba9fbab4e0801d0b2b181f63a4dad11c57654f72c67dc5fc77f65
