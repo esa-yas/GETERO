@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30272
-- when: 2025-09-29T18:40:24Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30273
+- when: 2025-09-29T18:59:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens behind feature flag
-- checksum: 9342146d3af7ae7ff58b022994bd0d3da9fcc306a8ddec23eee9356bbd596467
+- message: Add Flutter mobile authentication flow
+- checksum: cff66c2e93b5d51a90e87447effb4750468b3d1c084484af9b0fd3bf9cd9430b
