@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30247 / 37897
+Progress: 30248 / 37897
 
-- `2025-09-26T15:31:01Z` — **Kai Nakamura**: perf: Optimize large-tenant CRM export streaming
 - `2025-09-26T15:48:27Z` — **Jonah Blake**: chore: Update CODEOWNERS for mobile team
 - `2025-09-26T15:49:58Z` — **Noah Okonkwo**: test: Add contract tests for SCIM endpoints across packages
 - `2025-09-26T16:15:39Z` — **Noah Okonkwo**: feat: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 30247 / 37897
 - `2025-09-29T08:09:59Z` — **Sofia Park**: Improve CDN cache headers for web assets for multi-tenant path
 - `2025-09-29T08:18:06Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0
 - `2025-09-29T08:31:48Z` — **Amira Hassan**: security: Rotate example secrets and document vault usage across packages
+- `2025-09-29T09:41:30Z` — **Marcus Webb**: feat: Add advanced rate limit tiers per plan

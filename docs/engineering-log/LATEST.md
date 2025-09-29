@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30247
-- when: 2025-09-29T08:31:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30248
+- when: 2025-09-29T09:41:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage across packages
-- checksum: c34c95661f4d58a61419a8552e3a5dc4da211114262590f844426cdbc8da3dfa
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: 147f213359178721cd42158e6b7b1aef6f75aeddb3403f02e12851012cd5b303
