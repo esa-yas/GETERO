@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30240
-- when: 2025-09-29T06:11:43Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30241
+- when: 2025-09-29T07:20:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: 42e57f4c339e2263dc51b236fd4e2f1b0a7f1ca59bd9389522dc5886be604fe5
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub behind feature flag
+- checksum: ae6e7b76a44677fc88e47aea627c248a529bf0364ebfa42dc07b2dc97fae3932
