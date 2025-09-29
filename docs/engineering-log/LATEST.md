@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30258
-- when: 2025-09-29T12:43:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30259
+- when: 2025-09-29T12:59:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: 3900735440db7552a3627c8f66d88a7a7e9510cd2087b839022735b32150a183
+- kind: chore
+- message: Align semantic version to 4.0.0 (#4259)
+- checksum: f6d27991b54a9d1a37cff46a945eb655fe63769a9b00960dce0a5c3eefa03e47

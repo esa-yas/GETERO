@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30258 / 37897
+Progress: 30259 / 37897
 
-- `2025-09-26T19:47:57Z` — **Marcus Webb**: Add advanced rate limit tiers per plan across packages
 - `2025-09-26T19:54:01Z` — **Marcus Webb**: security: Enforce step-up auth for role elevation with better error codes
 - `2025-09-26T21:15:54Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants across packages
 - `2025-09-27T07:06:40Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect in API gateway
@@ -44,3 +43,4 @@ Progress: 30258 / 37897
 - `2025-09-29T11:44:34Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC
 - `2025-09-29T12:27:26Z` — **Elena Rossi**: test: Add contract tests for SCIM endpoints
 - `2025-09-29T12:43:49Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect after incident review
+- `2025-09-29T12:59:14Z` — **Diego Alvarez**: Align semantic version to 4.0.0 (#4259)
