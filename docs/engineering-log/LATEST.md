@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30244
-- when: 2025-09-29T07:57:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30245
+- when: 2025-09-29T08:09:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 855c426bc282de1d801c1e2a503440a464e741a28e33744b272b485ac2d7aec1
+- kind: perf
+- message: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: 55fa5a3df9f3bf65659c6144b23ed96d18d2faa48145552bc1c45ecc9cf6faf6
