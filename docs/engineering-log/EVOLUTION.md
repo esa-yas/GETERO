@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30242 / 37897
+Progress: 30243 / 37897
 
-- `2025-09-26T11:04:50Z` — **Riley Brooks**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-09-26T12:05:15Z` — **Riley Brooks**: Add chaos testing hooks for notification bus with better error codes
 - `2025-09-26T14:33:07Z` — **Diego Alvarez**: Add bulk data export jobs with audit trail in API gateway
 - `2025-09-26T15:00:15Z` — **Marcus Webb**: security: Rotate example secrets and document vault usage across packages
@@ -44,3 +43,4 @@ Progress: 30242 / 37897
 - `2025-09-29T06:11:43Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-09-29T07:20:41Z` — **Sofia Park**: Add enterprise SCIM user provisioning stub behind feature flag
 - `2025-09-29T07:28:14Z` — **Ava Chen**: test: Add Flutter widget tests for login brand
+- `2025-09-29T07:46:40Z` — **Marcus Webb**: fix: Fix duplicate push notification delivery for multi-tenant path
