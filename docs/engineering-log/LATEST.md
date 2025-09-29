@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30241
-- when: 2025-09-29T07:20:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30242
+- when: 2025-09-29T07:28:14Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: ae6e7b76a44677fc88e47aea627c248a529bf0364ebfa42dc07b2dc97fae3932
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 0c2828a1d57b4c408c8695538b0215ab865a823cc0ee472c29b7afb2a7c14007
