@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30257
-- when: 2025-09-29T12:27:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30258
+- when: 2025-09-29T12:43:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: c7a99d5c087a4a4ddfcfb778b894458acd266df91ff77ec1e130ea9c68020ec1
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect after incident review
+- checksum: 3900735440db7552a3627c8f66d88a7a7e9510cd2087b839022735b32150a183
