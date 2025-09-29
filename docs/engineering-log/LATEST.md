@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30259
-- when: 2025-09-29T12:59:14Z
+- commit_index: 30260
+- when: 2025-09-29T13:25:53Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 (#4259)
-- checksum: f6d27991b54a9d1a37cff46a945eb655fe63769a9b00960dce0a5c3eefa03e47
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: 389a447657051790c2b4add1fa8ac7ecf8b3ac7bf5a3fcea1b5e4fe74ed57018
