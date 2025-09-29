@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30279
-- when: 2025-09-29T20:39:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30280
+- when: 2025-09-29T21:40:18Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 4fc899a63a7bcbebc3aedc3e3f26def84c45311beed5e739fdf14460df57192f
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 34beef0a03ba2a24f1560bb98f5555c66bbeef2de7ec86e03419e9f071ae008f
