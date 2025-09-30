@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30293
-- when: 2025-09-30T08:22:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30294
+- when: 2025-09-30T08:33:42Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: c353c9217b29c1bab0b779be9dc6d861695c658e3ac73b2ecd29794b295e1739
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets (#4294)
+- checksum: 6a87b9033b0d9119621979f4faf062ede90d99b1a41d20e64acd7019aedd7163

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30293 / 37897
+Progress: 30294 / 37897
 
-- `2025-09-29T11:15:41Z` — **Kai Nakamura**: Enforce step-up auth for role elevation
 - `2025-09-29T11:28:23Z` — **Kai Nakamura**: Improve operator runbooks for incident response
 - `2025-09-29T11:44:34Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC
 - `2025-09-29T12:27:26Z` — **Elena Rossi**: test: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 30293 / 37897
 - `2025-09-30T07:07:36Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-09-30T08:12:18Z` — **Ava Chen**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-09-30T08:22:38Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
+- `2025-09-30T08:33:42Z` — **Grace Osei**: perf: Improve CDN cache headers for web assets (#4294)
