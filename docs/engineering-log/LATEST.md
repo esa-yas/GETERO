@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30304
-- when: 2025-09-30T14:25:29Z
+- commit_index: 30305
+- when: 2025-09-30T14:58:50Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect with better error codes
-- checksum: 2de4a60582e58317a43d3d162010fc52b9063e23d326b2b95bc2d54bc3ec7a10
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 1fc0cad8cf59a2e583ea903bf7d1e8069bf58f4dc13bc6e8e09f2b879f74db1c
