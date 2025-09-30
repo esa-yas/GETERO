@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30289
-- when: 2025-09-30T06:18:40Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30290
+- when: 2025-09-30T07:00:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants behind feature flag
-- checksum: 31957a2e00ede89b1402efaef348a11993c12b0bb5a49db238864aff070dbfc5
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: ab26145e4b96d7d13441e57bb796a86cb176542cb3f7b8b28b5c5b23cd3ae7d0
