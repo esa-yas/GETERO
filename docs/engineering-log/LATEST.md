@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30298
-- when: 2025-09-30T10:56:54Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30299
+- when: 2025-09-30T11:07:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies after incident review
-- checksum: 3a150227760d7c7d438c635e77f9b325975eb956553391046cad6b8aca046ef2
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 7fc06b344d8444c326925b387a0194cf0e45ba8a8d1606bf1a24d99296fe3648
