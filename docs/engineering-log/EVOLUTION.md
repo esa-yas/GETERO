@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30305 / 37897
+Progress: 30306 / 37897
 
-- `2025-09-29T16:16:49Z` — **Kai Nakamura**: Align semantic version to 4.0.0 behind feature flag
 - `2025-09-29T16:45:36Z` — **Hannah Lind**: Refresh dependency audit suppressions
 - `2025-09-29T17:16:29Z` — **Hannah Lind**: feat: Add mobile CRM customer list screens (#4268)
 - `2025-09-29T17:22:53Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 30305 / 37897
 - `2025-09-30T13:15:33Z` — **Jonah Blake**: feat: Add production readiness checklist automation across packages
 - `2025-09-30T14:25:29Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2025-09-30T14:58:50Z` — **Diego Alvarez**: Normalize observability label cardinality
+- `2025-09-30T14:59:52Z` — **Leo Petrov**: Improve CDN cache headers for web assets behind feature flag
