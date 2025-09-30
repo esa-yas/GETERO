@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30299
-- when: 2025-09-30T11:07:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30300
+- when: 2025-09-30T11:28:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 7fc06b344d8444c326925b387a0194cf0e45ba8a8d1606bf1a24d99296fe3648
+- message: security: Strengthen tenant isolation integration tests across packages
+- checksum: c6c045013229c797a1463c68b70761402763652df0a259f221e8444106437aa6
