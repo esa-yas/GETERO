@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30315
-- when: 2025-09-30T18:13:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30316
+- when: 2025-09-30T18:41:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: 13e9a96b1bc10dcf0c558bcb314f93dd4b533212ee73e598296aee43bbfcea19
+- kind: fix
+- message: Fix duplicate push notification delivery in API gateway
+- checksum: c068da904b941ae74a7f94bf19db84053bc013fe6ff26515359673398eeea86d
