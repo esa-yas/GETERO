@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30290
-- when: 2025-09-30T07:00:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30291
+- when: 2025-09-30T07:07:36Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: ab26145e4b96d7d13441e57bb796a86cb176542cb3f7b8b28b5c5b23cd3ae7d0
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: c48a9b151d82a3fb98618d40ac6f3dab29570976323bdb0bb3ed109ab9be70cf
