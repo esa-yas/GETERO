@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30303
-- when: 2025-09-30T13:15:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30304
+- when: 2025-09-30T14:25:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: 724085c42a65b4ac430672047137c4cad22d56ac18bbfea4b1c27663ccbcc81b
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: 2de4a60582e58317a43d3d162010fc52b9063e23d326b2b95bc2d54bc3ec7a10

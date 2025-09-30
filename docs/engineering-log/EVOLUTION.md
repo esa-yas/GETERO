@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30303 / 37897
+Progress: 30304 / 37897
 
-- `2025-09-29T16:05:04Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants (#4264)
 - `2025-09-29T16:09:42Z` — **Kai Nakamura**: perf: Reduce mobile startup frame cost (#4265)
 - `2025-09-29T16:16:49Z` — **Kai Nakamura**: Align semantic version to 4.0.0 behind feature flag
 - `2025-09-29T16:45:36Z` — **Hannah Lind**: Refresh dependency audit suppressions
@@ -44,3 +43,4 @@ Progress: 30303 / 37897
 - `2025-09-30T12:42:49Z` — **Theo Martin**: Add e2e smoke for production compose profile after incident review
 - `2025-09-30T13:04:06Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus
 - `2025-09-30T13:15:33Z` — **Jonah Blake**: feat: Add production readiness checklist automation across packages
+- `2025-09-30T14:25:29Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
