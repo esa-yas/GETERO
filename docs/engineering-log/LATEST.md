@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30284
-- when: 2025-09-30T00:48:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30285
+- when: 2025-09-30T03:45:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: db489264fd9f15170d3d0e8190a41a7a4559ca229ac4e88ece966d696d8b42d7
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 68877c7f0187cab298524fe0c88cbfba6c081cc56a2427ee2a0bf7819acfa89d
