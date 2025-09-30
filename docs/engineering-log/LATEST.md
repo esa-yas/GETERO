@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30286
-- when: 2025-09-30T03:53:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30287
+- when: 2025-09-30T04:42:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: f037895fc21971f221412fa7ed3390f63438374ef71bd54cb4072b4ac7ed9b2d
+- kind: perf
+- message: perf: Reduce mobile startup frame cost with better error codes
+- checksum: e7a9005a58aeffa1c26580b5a76f9229173eda5f8686ac471721102531705a18
