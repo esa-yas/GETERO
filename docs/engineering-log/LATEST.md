@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30295
-- when: 2025-09-30T08:45:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30296
+- when: 2025-09-30T10:17:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: f009c9fba5b82d33567c91f68c1dbc536cf3154a1d18c0e862b6a4d7cd4b8d33
+- kind: test
+- message: Add contract tests for SCIM endpoints (#4296)
+- checksum: ea8e09a405ef928c420fc9c03213e8cef8885e3b2feccc1e26eff8755bcfa00e
