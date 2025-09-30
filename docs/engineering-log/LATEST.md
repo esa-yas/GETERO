@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30296
-- when: 2025-09-30T10:17:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30297
+- when: 2025-09-30T10:19:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints (#4296)
-- checksum: ea8e09a405ef928c420fc9c03213e8cef8885e3b2feccc1e26eff8755bcfa00e
+- kind: feat
+- message: feat: Add mobile offline cache for task boards behind feature flag
+- checksum: 8fdae272d7b398258399a3962f3e0ba663b96ec9d0606d0b5af7d1336dbfb657
