@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30316
-- when: 2025-09-30T18:41:02Z
+- commit_index: 30317
+- when: 2025-09-30T18:59:34Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery in API gateway
-- checksum: c068da904b941ae74a7f94bf19db84053bc013fe6ff26515359673398eeea86d
+- kind: feat
+- message: Add mobile offline cache for task boards after incident review
+- checksum: 410aba08d68da87dd76fbf4b05d2954f3ec1d52c6f11db3fe550e1aff5e645c3
