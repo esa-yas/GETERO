@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30309 / 37897
+Progress: 30310 / 37897
 
-- `2025-09-29T17:49:33Z` — **Diego Alvarez**: refactor: Simplify release train documentation structure
 - `2025-09-29T18:33:41Z` — **Riley Brooks**: Deduplicate shared DTO packages for mobile across packages
 - `2025-09-29T18:40:24Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens behind feature flag
 - `2025-09-29T18:59:14Z` — **Hannah Lind**: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 30309 / 37897
 - `2025-09-30T15:21:54Z` — **Kai Nakamura**: feat: Add bulk data export jobs with audit trail
 - `2025-09-30T15:55:52Z` — **Priya Nair**: Clarify simulated timeline educational notice
 - `2025-09-30T16:16:46Z` — **Leo Petrov**: Normalize observability label cardinality
+- `2025-09-30T16:42:46Z` — **Jonah Blake**: fix: Fix Flutter secure storage wipe on logout with better error codes
