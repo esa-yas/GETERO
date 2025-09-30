@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30283
-- when: 2025-09-29T22:34:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30284
+- when: 2025-09-30T00:48:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration
-- checksum: 9e677703792c9112c14770f62a94963b416d2c73a00a0c0c364bd6ac00a37746
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: db489264fd9f15170d3d0e8190a41a7a4559ca229ac4e88ece966d696d8b42d7
