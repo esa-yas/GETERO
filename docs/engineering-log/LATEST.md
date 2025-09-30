@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30312
-- when: 2025-09-30T17:16:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30313
+- when: 2025-09-30T17:39:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: f00c2c9041d8a912345c5bd787ab2f18522e2e89d61b080a9667eaf04cb4b13a
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: cf0e6885b3d82357fa7869d4b2416a1c2b3243ca54750971e6f099a4b2f6dea7
