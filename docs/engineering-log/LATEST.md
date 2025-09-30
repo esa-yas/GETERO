@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30311
-- when: 2025-09-30T16:52:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30312
+- when: 2025-09-30T17:16:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 9fe7c729b031a56c985b5a45fd55d78b0a13a11253325f68ac50eab11905d608
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: f00c2c9041d8a912345c5bd787ab2f18522e2e89d61b080a9667eaf04cb4b13a
