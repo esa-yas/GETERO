@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30288
-- when: 2025-09-30T04:59:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30289
+- when: 2025-09-30T06:18:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 1b70418ca8e8a013f0c07881687613dc6612e1f4f2eeeebe9289628eba8ced8d
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: 31957a2e00ede89b1402efaef348a11993c12b0bb5a49db238864aff070dbfc5
