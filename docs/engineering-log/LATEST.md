@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30338
-- when: 2025-10-01T10:28:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30339
+- when: 2025-10-01T11:33:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: fb3e8884a81d97351fd18974e79c2dacaea062066e2301b1ea28beb1ad7e2cc7
+- kind: chore
+- message: Align semantic version to 4.0.0 in API gateway
+- checksum: 491741c168bee054c3d14185aebccf1fce4cba5325d5c18750de038c9b6ca204
