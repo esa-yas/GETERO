@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30345
-- when: 2025-10-01T13:49:25Z
+- commit_index: 30346
+- when: 2025-10-01T14:04:25Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: ac0a15cacbba3751b3c9db9c0ea2284ef0bb53db19a187a07ea32e868bc14a3f
+- kind: feat
+- message: Add mobile CRM customer list screens behind feature flag
+- checksum: dd091a178a849639ce295510564074407b07410fb4d123f8992b525b361e1203
