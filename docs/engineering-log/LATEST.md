@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30348
-- when: 2025-10-01T15:16:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30349
+- when: 2025-10-01T15:30:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints (#4348)
-- checksum: e97b9c99d76ca4bc9eb2c2b6384733651cf508bac70d21558a9de64a9a4fcba4
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail in API gateway
+- checksum: 2015c5ad3a9ede3f6a3e7d8a318e4e8cc86adef6133a2cca844b304e494224f1
