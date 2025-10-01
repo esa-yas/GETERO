@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30332
-- when: 2025-10-01T07:51:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30333
+- when: 2025-10-01T07:57:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: e82cd3f240ce83a008d00576931db1d2b1669c0e9ef6db6405b7616d74923e8f
+- kind: docs
+- message: docs: Document mobile release signing process for multi-tenant path
+- checksum: b16ec63d40728d74be6c16aa8f849ceb5d7c8766afad5ec3aae166a1381d10d0
