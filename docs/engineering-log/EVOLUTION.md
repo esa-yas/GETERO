@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30341 / 37897
+Progress: 30342 / 37897
 
-- `2025-09-30T13:04:06Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus
 - `2025-09-30T13:15:33Z` — **Jonah Blake**: feat: Add production readiness checklist automation across packages
 - `2025-09-30T14:25:29Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2025-09-30T14:58:50Z` — **Diego Alvarez**: Normalize observability label cardinality
@@ -44,3 +43,4 @@ Progress: 30341 / 37897
 - `2025-10-01T11:33:44Z` — **Noah Okonkwo**: Align semantic version to 4.0.0 in API gateway
 - `2025-10-01T11:44:42Z` — **Noah Okonkwo**: feat: Add production readiness checklist automation behind feature flag
 - `2025-10-01T12:19:21Z` — **Noah Okonkwo**: Fix duplicate push notification delivery (#4341)
+- `2025-10-01T12:33:48Z` — **Noah Okonkwo**: Simplify release train documentation structure
