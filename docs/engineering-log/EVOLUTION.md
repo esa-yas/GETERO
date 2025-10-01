@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30329 / 37897
+Progress: 30330 / 37897
 
-- `2025-09-30T07:00:10Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-09-30T07:07:36Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-09-30T08:12:18Z` — **Ava Chen**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-09-30T08:22:38Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 30329 / 37897
 - `2025-10-01T05:26:06Z` — **Riley Brooks**: test: Add chaos suite for redis failover path behind feature flag
 - `2025-10-01T05:29:01Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile
 - `2025-10-01T05:48:32Z` — **Noah Okonkwo**: Add Flutter mobile authentication flow with better error codes
+- `2025-10-01T06:16:43Z` — **Marcus Webb**: docs: Improve operator runbooks for incident response after incident review
