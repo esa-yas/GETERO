@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30322 / 37897
+Progress: 30323 / 37897
 
-- `2025-09-29T22:34:26Z` — **Riley Brooks**: Add AI automation agent orchestration
 - `2025-09-30T00:48:34Z` — **Diego Alvarez**: docs: Clarify simulated timeline educational notice
 - `2025-09-30T03:45:37Z` — **Kai Nakamura**: Tune connection pools under peak load
 - `2025-09-30T03:53:45Z` — **Amira Hassan**: Document mobile release signing process
@@ -44,3 +43,4 @@ Progress: 30322 / 37897
 - `2025-09-30T20:24:37Z` — **Elena Rossi**: Add virus-scan hook interface for uploads behind feature flag
 - `2025-09-30T21:14:20Z` — **Hannah Lind**: feat: Add mobile AI assistant chat UI behind feature flag
 - `2025-09-30T21:48:33Z` — **Theo Martin**: Add mobile CRM customer list screens for multi-tenant path
+- `2025-10-01T02:29:49Z` — **Elena Rossi**: Fix mobile deep-link auth redirect
