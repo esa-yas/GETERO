@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30347 / 37897
+Progress: 30348 / 37897
 
-- `2025-09-30T15:55:52Z` — **Priya Nair**: Clarify simulated timeline educational notice
 - `2025-09-30T16:16:46Z` — **Leo Petrov**: Normalize observability label cardinality
 - `2025-09-30T16:42:46Z` — **Jonah Blake**: fix: Fix Flutter secure storage wipe on logout with better error codes
 - `2025-09-30T16:52:24Z` — **Marcus Webb**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 30347 / 37897
 - `2025-10-01T13:49:25Z` — **Leo Petrov**: docs: Finalize production readiness guide
 - `2025-10-01T14:04:25Z` — **Leo Petrov**: Add mobile CRM customer list screens behind feature flag
 - `2025-10-01T14:12:37Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery across packages
+- `2025-10-01T15:16:43Z` — **Ava Chen**: chore: Upgrade Flutter SDK constraints (#4348)
