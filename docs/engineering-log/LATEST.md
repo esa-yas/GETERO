@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30359
-- when: 2025-10-01T23:14:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30360
+- when: 2025-10-01T23:54:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail (#4359)
-- checksum: 573fe8d6b5f8091c1916b6a05145f6eb1ffb21a9a1877c09325ccd5f13dd75b9
+- kind: security
+- message: security: Strengthen tenant isolation integration tests with better error codes
+- checksum: 3d6f7edfc1992ef1a7ad632558ee99ddd05c4aa5d46b4e1f044c07f4d1a3e042
