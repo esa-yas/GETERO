@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30357 / 37897
+Progress: 30358 / 37897
 
-- `2025-09-30T19:04:40Z` — **Jonah Blake**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-30T19:48:47Z` — **Diego Alvarez**: feat: Add certificate PDF render pipeline hooks
 - `2025-09-30T20:24:37Z` — **Elena Rossi**: Add virus-scan hook interface for uploads behind feature flag
 - `2025-09-30T21:14:20Z` — **Hannah Lind**: feat: Add mobile AI assistant chat UI behind feature flag
@@ -44,3 +43,4 @@ Progress: 30357 / 37897
 - `2025-10-01T18:35:18Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes
 - `2025-10-01T18:35:45Z` — **Amira Hassan**: Clarify simulated timeline educational notice for multi-tenant path
 - `2025-10-01T19:32:43Z` — **Amira Hassan**: fix: Fix animation jank on analytics charts
+- `2025-10-01T21:38:39Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
