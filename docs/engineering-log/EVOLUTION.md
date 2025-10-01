@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30355 / 37897
+Progress: 30356 / 37897
 
-- `2025-09-30T18:41:02Z` — **Amira Hassan**: Fix duplicate push notification delivery in API gateway
 - `2025-09-30T18:59:34Z` — **Amira Hassan**: Add mobile offline cache for task boards after incident review
 - `2025-09-30T19:04:40Z` — **Jonah Blake**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-30T19:48:47Z` — **Diego Alvarez**: feat: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 30355 / 37897
 - `2025-10-01T17:23:50Z` — **Riley Brooks**: perf: Tune connection pools under peak load
 - `2025-10-01T18:00:19Z` — **Elena Rossi**: feat: Add mobile CRM customer list screens behind feature flag
 - `2025-10-01T18:35:18Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes
+- `2025-10-01T18:35:45Z` — **Amira Hassan**: Clarify simulated timeline educational notice for multi-tenant path
