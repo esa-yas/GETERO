@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30331
-- when: 2025-10-01T06:36:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30332
+- when: 2025-10-01T07:51:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure for multi-tenant path
-- checksum: 846971dac8462cfbe237fec84ecf721ce180defc592b1c4dfc577d3a4f6fde9a
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: e82cd3f240ce83a008d00576931db1d2b1669c0e9ef6db6405b7616d74923e8f
