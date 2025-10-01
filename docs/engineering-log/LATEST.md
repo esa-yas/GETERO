@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30335
-- when: 2025-10-01T08:47:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30336
+- when: 2025-10-01T09:46:15Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI across packages
-- checksum: 9b01d1143086943c3f6ee0d44b93577ae31c22ca8c5b818911dbb24f142181dd
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: f82d7134541dd6e341b0a16b1abe993f84727332300e67b648197a59917a025f
