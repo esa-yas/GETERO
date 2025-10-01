@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30333 / 37897
+Progress: 30334 / 37897
 
-- `2025-09-30T08:33:42Z` — **Grace Osei**: perf: Improve CDN cache headers for web assets (#4294)
 - `2025-09-30T08:45:34Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout
 - `2025-09-30T10:17:51Z` — **Priya Nair**: Add contract tests for SCIM endpoints (#4296)
 - `2025-09-30T10:19:33Z` — **Grace Osei**: feat: Add mobile offline cache for task boards behind feature flag
@@ -44,3 +43,4 @@ Progress: 30333 / 37897
 - `2025-10-01T06:36:43Z` — **Theo Martin**: refactor: Simplify release train documentation structure for multi-tenant path
 - `2025-10-01T07:51:37Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants
 - `2025-10-01T07:57:58Z` — **Diego Alvarez**: docs: Document mobile release signing process for multi-tenant path
+- `2025-10-01T08:34:16Z` — **Kai Nakamura**: feat: Add bulk data export jobs with audit trail for multi-tenant path
