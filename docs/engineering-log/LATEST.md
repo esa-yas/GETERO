@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30354
-- when: 2025-10-01T18:00:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30355
+- when: 2025-10-01T18:35:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens behind feature flag
-- checksum: c42582c0b48de52a9572e55032a9b9ab1e705e9b358b81960dfe8592a357fe13
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 04592afd19cefbdf6177e55dc5e1775fafb92a43f60d8a21f9a057ab6dc4de57
