@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30356
-- when: 2025-10-01T18:35:45Z
+- commit_index: 30357
+- when: 2025-10-01T19:32:43Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice for multi-tenant path
-- checksum: 9e3d564fc87ea5a0c0b66a1e8dad978e4f7f47504f65d4a720ef371a0440a86b
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 2c4be1fde0129ff552d9aa9014305ae228c90dc08213d5c092503e681567cefd
