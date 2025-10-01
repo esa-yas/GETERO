@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30324
-- when: 2025-10-01T02:31:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30325
+- when: 2025-10-01T03:37:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: 3fa55034ef5a92050b5df9436e8b32b4d4095702dab79128aad9d8c4a895046f
+- kind: fix
+- message: Fix export job memory spike on large tenants with better error codes
+- checksum: aa81fba60f900035de39303dbfd536f7092f3b27b68490af8e23d3bdb67a86c7
