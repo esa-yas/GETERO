@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30368
-- when: 2025-10-02T09:07:38Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30369
+- when: 2025-10-02T09:30:58Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 613fc6cd213c0972e207ef8bcb51ca0f4032278725c97e3178f7cb08f5f09394
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#4369)
+- checksum: f3e8e6b5076dd0332dce1fb32a52e84f6c12083d3995e6125645187028ea6942
