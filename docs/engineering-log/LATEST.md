@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30378
-- when: 2025-10-02T16:34:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30379
+- when: 2025-10-02T17:03:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 6c41312e3ffac60fa6217b0d4d842c5896ce0454aa145ba451cb0a6b4cb6c610
+- kind: security
+- message: Enforce step-up auth for role elevation after incident review
+- checksum: 75207c7571f0cca4a7ae9b35286b3bc8acbe69a88ea9c409e1a9da443ca95227
