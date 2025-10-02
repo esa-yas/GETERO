@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30385
-- when: 2025-10-02T20:54:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30386
+- when: 2025-10-02T21:17:38Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: 3cc61de05679d3d428f66f86c0f85ff3b071d3ddc9c3d2dcb23b364778bd41f0
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 2974ef173a1b225a6b721b3cd90724738a3c95b3d3ecbe0c8247138675bd5c2f
