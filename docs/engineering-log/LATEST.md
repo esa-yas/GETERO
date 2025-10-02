@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30363
-- when: 2025-10-02T01:31:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30364
+- when: 2025-10-02T02:18:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: c38535166b81ec6afc62154eb51ad5d81e091a434be4911e296ec7cc96452a1b
+- kind: perf
+- message: perf: Reduce mobile startup frame cost with better error codes
+- checksum: 4a981ba89403cbaad0bae23ba49a1709e7df2ef86dba760941734ff35dae4532
