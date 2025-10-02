@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30384
-- when: 2025-10-02T20:27:41Z
+- commit_index: 30385
+- when: 2025-10-02T20:54:51Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub after incident review
-- checksum: 746fa85ed447e315b27ee5fe1a8b98f19be968758f7bad9918fc5cd68acae15f
+- kind: test
+- message: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: 3cc61de05679d3d428f66f86c0f85ff3b071d3ddc9c3d2dcb23b364778bd41f0
