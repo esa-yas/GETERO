@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30360
-- when: 2025-10-01T23:54:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30361
+- when: 2025-10-02T00:05:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests with better error codes
-- checksum: 3d6f7edfc1992ef1a7ad632558ee99ddd05c4aa5d46b4e1f044c07f4d1a3e042
+- kind: chore
+- message: chore: Bump infrastructure base images across packages
+- checksum: 99f5cb921509d3a0a3923e8bfb0ce6fbfe82245876f66d8ec5d0075481a2757d
