@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30366
-- when: 2025-10-02T07:19:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30367
+- when: 2025-10-02T07:31:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: f625333a64a84f8e24bc6c1263cccd0961b67f8d0beab6c3d716d7690f0d6131
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: 3455a842b15d626835e8659cd8bf8b63df2f6fd593823c33cba2ad414e89c06c
