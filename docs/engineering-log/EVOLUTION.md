@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30377 / 37897
+Progress: 30378 / 37897
 
-- `2025-10-01T10:28:41Z` — **Theo Martin**: Add enterprise SCIM user provisioning stub
 - `2025-10-01T11:33:44Z` — **Noah Okonkwo**: Align semantic version to 4.0.0 in API gateway
 - `2025-10-01T11:44:42Z` — **Noah Okonkwo**: feat: Add production readiness checklist automation behind feature flag
 - `2025-10-01T12:19:21Z` — **Noah Okonkwo**: Fix duplicate push notification delivery (#4341)
@@ -44,3 +43,4 @@ Progress: 30377 / 37897
 - `2025-10-02T15:16:51Z` — **Riley Brooks**: Document mobile release signing process
 - `2025-10-02T15:17:01Z` — **Kai Nakamura**: feat: Add customer success health scores with better error codes
 - `2025-10-02T15:51:55Z` — **Marcus Webb**: Add Flutter widget tests for login brand
+- `2025-10-02T16:34:42Z` — **Marcus Webb**: fix: Fix animation jank on analytics charts
