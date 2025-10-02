@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30362
-- when: 2025-10-02T01:22:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30363
+- when: 2025-10-02T01:31:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 791e85a27d35eb0d7ecf5cbd99b8b76ff35b66264ea871e912945826c2754e32
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: c38535166b81ec6afc62154eb51ad5d81e091a434be4911e296ec7cc96452a1b
