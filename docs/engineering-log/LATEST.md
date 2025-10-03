@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30408
-- when: 2025-10-03T19:42:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30409
+- when: 2025-10-03T19:43:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests after incident review
-- checksum: f726338bfc29201ea2681b45364b0c5f492bb567393b8c4401c9833bbdb105e1
+- kind: docs
+- message: Improve operator runbooks for incident response (#4409)
+- checksum: 3d91b47921ca1369b98aadbbf921bad1a89fe10b8786ab504dd9e451d9dc3ede
