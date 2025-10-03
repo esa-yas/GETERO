@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30404 / 37897
+Progress: 30405 / 37897
 
-- `2025-10-02T02:40:30Z` — **Jonah Blake**: test: Add Flutter widget tests for login brand with better error codes
 - `2025-10-02T07:19:28Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-10-02T07:31:26Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2025-10-02T09:07:38Z` — **Elena Rossi**: Enforce step-up auth for role elevation
@@ -44,3 +43,4 @@ Progress: 30404 / 37897
 - `2025-10-03T13:37:47Z` — **Leo Petrov**: Fix Flutter secure storage wipe on logout after incident review
 - `2025-10-03T14:03:32Z` — **Diego Alvarez**: Add mobile CRM customer list screens in API gateway
 - `2025-10-03T16:03:01Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- `2025-10-03T18:52:34Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect
