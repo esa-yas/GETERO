@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30407
-- when: 2025-10-03T19:09:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30408
+- when: 2025-10-03T19:42:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: f6878319c438ea497557ee5fa98bc3fc22c0427be5283838c7d584d3f7861a3d
+- kind: security
+- message: Strengthen tenant isolation integration tests after incident review
+- checksum: f726338bfc29201ea2681b45364b0c5f492bb567393b8c4401c9833bbdb105e1
