@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30395
-- when: 2025-10-03T09:47:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30396
+- when: 2025-10-03T10:36:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 245aac6be4e4e349710514dee30dc1fa1983837e81a5cba6a7089e2f1a1fa35f
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan after incident review
+- checksum: d0f25e92af04a7156becfc9247c8dd178d6cd023b7ae799701dad2b2065ac035
