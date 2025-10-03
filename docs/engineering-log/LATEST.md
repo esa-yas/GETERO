@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30392
-- when: 2025-10-03T09:01:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30393
+- when: 2025-10-03T09:05:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants after incident review
-- checksum: f9e8301274459ec887c78045e36c60d23294e8c07235a35bd1e10872c01ce8f1
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail (#4393)
+- checksum: 50ef3419b0cfffb5452eca0ce9fa646685109068c05bb3a39907c73ee7111400
