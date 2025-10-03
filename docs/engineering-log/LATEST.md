@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30411
-- when: 2025-10-03T20:49:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30412
+- when: 2025-10-03T20:50:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load after incident review
-- checksum: 189c64fa6fe1132e46c03d3e0b0705e0ed7df66889b39626488f7769d65f49a1
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: bb492977fb03b452904eb7ba3623438a4eb9ea128359b3ff82e20f09c02c1e1e
