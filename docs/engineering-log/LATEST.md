@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30391
-- when: 2025-10-03T08:57:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30392
+- when: 2025-10-03T09:01:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions across packages
-- checksum: 7139041d48e1912c38d1edb963395fa9895e3597248a10befa10277d7b0c352c
+- kind: fix
+- message: Fix export job memory spike on large tenants after incident review
+- checksum: f9e8301274459ec887c78045e36c60d23294e8c07235a35bd1e10872c01ce8f1
