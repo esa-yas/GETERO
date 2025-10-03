@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30399
-- when: 2025-10-03T12:12:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30400
+- when: 2025-10-03T12:24:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: eb1b1db6ed0a5e3f54d99e942b22579f3e9e8cfbfeb2fa769cf93a89a20335e3
+- message: refactor: Normalize observability label cardinality
+- checksum: 321f08bae6e52ee3085015cfdba21061b9ee105b8124b90f18944a02ec024735
