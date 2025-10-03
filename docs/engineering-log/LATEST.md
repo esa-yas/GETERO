@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30405
-- when: 2025-10-03T18:52:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30406
+- when: 2025-10-03T19:00:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: c33dcea2644ed6d3b9712b4c3aa8f24bc3550779970a44b8b87e9f1b0ae2bdae
+- kind: security
+- message: security: Strengthen tenant isolation integration tests across packages
+- checksum: 88862d28e90107d3e4fa4068a2d2bcad74bbf5c1b6e0c1c213af8742c68fe922
