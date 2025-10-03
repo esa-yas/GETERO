@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30390
-- when: 2025-10-03T02:10:49Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30391
+- when: 2025-10-03T08:57:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack in API gateway
-- checksum: 5927b407487a20755539a00157f840c10ffdb02b9d1d40e7bdc41e0b5e4c4af6
+- kind: chore
+- message: Refresh dependency audit suppressions across packages
+- checksum: 7139041d48e1912c38d1edb963395fa9895e3597248a10befa10277d7b0c352c
