@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30423 / 37897
+Progress: 30424 / 37897
 
-- `2025-10-02T20:27:41Z` — **Amira Hassan**: feat: Add enterprise SCIM user provisioning stub after incident review
 - `2025-10-02T20:54:51Z` — **Amira Hassan**: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-10-02T21:17:38Z` — **Diego Alvarez**: Simplify release train documentation structure
 - `2025-10-02T21:40:35Z` — **Kai Nakamura**: Refactor mobile networking interceptors with better error codes
@@ -44,3 +43,4 @@ Progress: 30423 / 37897
 - `2025-10-04T10:41:37Z` — **Kai Nakamura**: chore: Upgrade Flutter SDK constraints
 - `2025-10-04T13:46:44Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect
 - `2025-10-04T15:08:56Z` — **Sofia Park**: Fix mobile deep-link auth redirect (#4423)
+- `2025-10-04T16:01:52Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan across packages
