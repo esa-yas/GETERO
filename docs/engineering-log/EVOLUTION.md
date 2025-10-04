@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30421 / 37897
+Progress: 30422 / 37897
 
-- `2025-10-02T19:39:03Z` — **Amira Hassan**: Expand security regression pack for RBAC with better error codes
 - `2025-10-02T19:39:18Z` — **Hannah Lind**: perf: Optimize large-tenant CRM export streaming across packages
 - `2025-10-02T20:27:41Z` — **Amira Hassan**: feat: Add enterprise SCIM user provisioning stub after incident review
 - `2025-10-02T20:54:51Z` — **Amira Hassan**: Add Flutter widget tests for login brand for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 30421 / 37897
 - `2025-10-04T10:24:58Z` — **Noah Okonkwo**: Expand security regression pack for RBAC after incident review
 - `2025-10-04T10:26:04Z` — **Kai Nakamura**: feat: Add certificate PDF render pipeline hooks with better error codes
 - `2025-10-04T10:41:37Z` — **Kai Nakamura**: chore: Upgrade Flutter SDK constraints
+- `2025-10-04T13:46:44Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect

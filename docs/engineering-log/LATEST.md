@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30421
-- when: 2025-10-04T10:41:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30422
+- when: 2025-10-04T13:46:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: 28560604c9d2b6da65e85e4e311f351341d331e8d5eb90813a335a3d3a184406
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 2a75fb167fa3bc92019263214770516eac6c09595edec6b70c2dc46b09e9952b
