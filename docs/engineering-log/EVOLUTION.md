@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30425 / 37897
+Progress: 30426 / 37897
 
-- `2025-10-02T21:17:38Z` — **Diego Alvarez**: Simplify release train documentation structure
 - `2025-10-02T21:40:35Z` — **Kai Nakamura**: Refactor mobile networking interceptors with better error codes
 - `2025-10-02T22:25:24Z` — **Leo Petrov**: chore: Update CODEOWNERS for mobile team behind feature flag
 - `2025-10-02T23:30:29Z` — **Amira Hassan**: feat: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 30425 / 37897
 - `2025-10-04T15:08:56Z` — **Sofia Park**: Fix mobile deep-link auth redirect (#4423)
 - `2025-10-04T16:01:52Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan across packages
 - `2025-10-04T18:56:45Z` — **Ava Chen**: Fix SCIM patch merge for nested attributes
+- `2025-10-04T19:53:14Z` — **Sofia Park**: chore: Upgrade Flutter SDK constraints across packages
