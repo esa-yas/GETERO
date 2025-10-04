@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30417
-- when: 2025-10-04T09:46:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30418
+- when: 2025-10-04T10:17:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards for multi-tenant path
-- checksum: fef1c3af19b18e7aac608370edaa1506c666f9deb884040dcf56e9a5a1439188
+- kind: fix
+- message: Fix animation jank on analytics charts for multi-tenant path
+- checksum: f908495caaec31f29daadc9a8251ea988a102ea1f6f882f71b15499027e6f8ba
