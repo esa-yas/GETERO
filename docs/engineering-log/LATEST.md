@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30430
-- when: 2025-10-05T12:04:33Z
+- commit_index: 30431
+- when: 2025-10-05T13:36:42Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads with better error codes
-- checksum: ee1a4f65a02b985082db282f7797a00cf3eff60279186c30b160a620c5910ba6
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: cc6cfbe3bf036fb69d29904be685834e0f01979679ba653e5be4de9430d2df99
