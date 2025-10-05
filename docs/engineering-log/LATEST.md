@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30428
-- when: 2025-10-05T08:20:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30429
+- when: 2025-10-05T09:21:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 187c1fbae65a55561b77722020547ad25611a232e96dc3517ce43c3f116aebd7
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile (#4429)
+- checksum: ae1c8e173413544b9583aeb895940a84c32149a1166dcaa3be79e8c914e8d779
