@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30437 / 37897
+Progress: 30438 / 37897
 
-- `2025-10-03T12:07:18Z` — **Leo Petrov**: perf: Improve CDN cache headers for web assets across packages
 - `2025-10-03T12:12:46Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile
 - `2025-10-03T12:24:29Z` — **Grace Osei**: refactor: Normalize observability label cardinality
 - `2025-10-03T13:34:28Z` — **Noah Okonkwo**: fix: Fix SCIM patch merge for nested attributes across packages
@@ -44,3 +43,4 @@ Progress: 30437 / 37897
 - `2025-10-05T15:09:30Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2025-10-05T15:28:33Z` — **Theo Martin**: perf: Reduce mobile startup frame cost with better error codes
 - `2025-10-05T16:43:15Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes in API gateway
+- `2025-10-05T18:11:23Z` — **Kai Nakamura**: refactor: Normalize observability label cardinality
