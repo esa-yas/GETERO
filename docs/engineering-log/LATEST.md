@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30431
-- when: 2025-10-05T13:36:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30432
+- when: 2025-10-05T13:43:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: cc6cfbe3bf036fb69d29904be685834e0f01979679ba653e5be4de9430d2df99
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice in API gateway
+- checksum: 80ee1521ae020e18d13514d3f56cb5a89c62a1d1bd95438aba98106fd20234a5

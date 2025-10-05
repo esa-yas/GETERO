@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30431 / 37897
+Progress: 30432 / 37897
 
-- `2025-10-03T09:01:21Z` — **Sofia Park**: Fix export job memory spike on large tenants after incident review
 - `2025-10-03T09:05:13Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail (#4393)
 - `2025-10-03T09:41:50Z` — **Amira Hassan**: Fix export job memory spike on large tenants
 - `2025-10-03T09:47:08Z` — **Amira Hassan**: test: Add chaos suite for redis failover path
@@ -44,3 +43,4 @@ Progress: 30431 / 37897
 - `2025-10-05T09:21:28Z` — **Noah Okonkwo**: Deduplicate shared DTO packages for mobile (#4429)
 - `2025-10-05T12:04:33Z` — **Noah Okonkwo**: Add virus-scan hook interface for uploads with better error codes
 - `2025-10-05T13:36:42Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- `2025-10-05T13:43:42Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice in API gateway
