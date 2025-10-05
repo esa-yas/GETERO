@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30434
-- when: 2025-10-05T14:26:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30435
+- when: 2025-10-05T15:09:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 3cf4367a1c4a3ca6b5eb5a62148b9245a7fc7966b9af8c48ae405a1e2fb692df
+- kind: feat
+- message: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: 10bc458837d91e731cf19a27644ac32207a7a36b460bee128b421a34b51b8af4
