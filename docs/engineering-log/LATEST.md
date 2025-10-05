@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30435
-- when: 2025-10-05T15:09:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30436
+- when: 2025-10-05T15:28:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: 10bc458837d91e731cf19a27644ac32207a7a36b460bee128b421a34b51b8af4
+- kind: perf
+- message: perf: Reduce mobile startup frame cost with better error codes
+- checksum: 3be3942070c4c4f710c324bf8b9ae8f07aa9d00a4938a4e92a0127d221b041d4
