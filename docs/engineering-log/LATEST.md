@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30427
-- when: 2025-10-04T22:31:11Z
+- commit_index: 30428
+- when: 2025-10-05T08:20:02Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack after incident review
-- checksum: b7a8b216fffca1326d3f3058b9526c20a59315060b9c703952c234ed8c901a66
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 187c1fbae65a55561b77722020547ad25611a232e96dc3517ce43c3f116aebd7
