@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30455
-- when: 2025-10-06T13:25:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30456
+- when: 2025-10-06T14:18:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load
-- checksum: 8b189a79992a0459d828c3464ca5c68154da2e5c2d56316918ffc2a6fb9cc07b
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 49fdc687c99af07da6ef79f6e161f7417596c89aee5d6de1e3ad937567367ec3
