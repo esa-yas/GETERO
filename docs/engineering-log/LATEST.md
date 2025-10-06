@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30446
-- when: 2025-10-06T08:24:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30447
+- when: 2025-10-06T09:33:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 02bf276e4aebe14f0d776b5442e0d8aa7030cf7fa2a9b7ac49771328e408c376
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: 8cb8f81d084eb2803fc5a564068607fbfa5e4bd41ddeb2b6637355893322fdb4
