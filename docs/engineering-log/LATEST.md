@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30457
-- when: 2025-10-06T15:17:38Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30458
+- when: 2025-10-06T16:16:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost behind feature flag
-- checksum: 7117f479bee24438aa06c8e830bc0557dbd6c9cb5c1668c4f372d345bda8ff79
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 4dd9c364d7fbc57cdd06b3b2ac8d48bba330b9c53e6a6dd91797a9fe351acaba
