@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30445
-- when: 2025-10-06T08:21:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30446
+- when: 2025-10-06T08:24:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks (#4445)
-- checksum: de30f58a222d33d571603978ba637d1e51da1e3f61d0208b79f0a5e82d2da3e6
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: 02bf276e4aebe14f0d776b5442e0d8aa7030cf7fa2a9b7ac49771328e408c376
