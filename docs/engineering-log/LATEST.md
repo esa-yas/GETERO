@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30452
-- when: 2025-10-06T10:53:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30453
+- when: 2025-10-06T11:35:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add multi-region failover documentation
-- checksum: 9e484b4601abdbd2b0d04b90061ef20ee48db5e8dd54e4e5dff26fae2fdd6ea5
+- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: d3d3af94bc9f739a906b591362840371bd432fde923e208066909025209135ed
