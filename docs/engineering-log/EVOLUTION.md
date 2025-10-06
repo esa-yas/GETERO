@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30462 / 37897
+Progress: 30463 / 37897
 
-- `2025-10-04T15:08:56Z` — **Sofia Park**: Fix mobile deep-link auth redirect (#4423)
 - `2025-10-04T16:01:52Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan across packages
 - `2025-10-04T18:56:45Z` — **Ava Chen**: Fix SCIM patch merge for nested attributes
 - `2025-10-04T19:53:14Z` — **Sofia Park**: chore: Upgrade Flutter SDK constraints across packages
@@ -44,3 +43,4 @@ Progress: 30462 / 37897
 - `2025-10-06T16:41:20Z` — **Grace Osei**: feat: Add production readiness checklist automation after incident review
 - `2025-10-06T17:06:35Z` — **Hannah Lind**: Tune connection pools under peak load across packages
 - `2025-10-06T18:00:45Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes with better error codes
+- `2025-10-06T18:07:51Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
