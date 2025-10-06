@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30443
-- when: 2025-10-06T07:07:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30444
+- when: 2025-10-06T08:19:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests across packages
-- checksum: ffb2735fd458b632cbe90c268afc8aab0179baead868582ad6d3eee046f9404c
+- kind: feat
+- message: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: 7abfe5a1f31fbd939e0f74216792ee60a3629a1aa4612473c762eb0d234b04f8
