@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30458
-- when: 2025-10-06T16:16:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30459
+- when: 2025-10-06T16:23:07Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: refactor
-- message: Normalize observability label cardinality
-- checksum: 4dd9c364d7fbc57cdd06b3b2ac8d48bba330b9c53e6a6dd91797a9fe351acaba
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: da437495eb4b0e3ac0873fbdee487f7f22ef211297e921dd766040c27cb20eb1
