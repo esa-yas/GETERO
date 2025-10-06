@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30453
-- when: 2025-10-06T11:35:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30454
+- when: 2025-10-06T12:59:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
-- checksum: d3d3af94bc9f739a906b591362840371bd432fde923e208066909025209135ed
+- kind: test
+- message: Add chaos suite for redis failover path with better error codes
+- checksum: b2fb113088d1578936298cc6181a6322090d93e54eed2f9223619c284c6a9e34
