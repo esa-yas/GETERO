@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30444
-- when: 2025-10-06T08:19:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30445
+- when: 2025-10-06T08:21:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: 7abfe5a1f31fbd939e0f74216792ee60a3629a1aa4612473c762eb0d234b04f8
+- message: feat: Add certificate PDF render pipeline hooks (#4445)
+- checksum: de30f58a222d33d571603978ba637d1e51da1e3f61d0208b79f0a5e82d2da3e6
