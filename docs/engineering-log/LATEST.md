@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30491
-- when: 2025-10-07T16:57:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30492
+- when: 2025-10-07T17:25:33Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies
-- checksum: 08661c993e4363a2f6a6d51725583071741ee7b498cd24a90fb582259d65fa75
+- message: feat: Add advanced rate limit tiers per plan across packages
+- checksum: 3b587e69365ff036cfff399f19433fa915b09c1abb8282e51a5887a8bb696f59
