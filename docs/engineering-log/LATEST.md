@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30494
-- when: 2025-10-07T18:08:24Z
+- commit_index: 30495
+- when: 2025-10-07T18:09:23Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: docs
-- message: Improve operator runbooks for incident response in API gateway
-- checksum: 3180a434c0b4bd02455a80df3d6e68e6085bdba568a58b15b4eaff4d17df0f23
+- message: docs: Finalize production readiness guide
+- checksum: c669732baa48aa7223a6ad498b893b38d3ed4ec792be355098d977cefbba54b5
