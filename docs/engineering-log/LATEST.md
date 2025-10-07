@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30498
-- when: 2025-10-07T19:33:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30499
+- when: 2025-10-07T19:53:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile
-- checksum: 915f29e73659afa89214caf77e66708d6f13abf30de9adb2dd516a9630fcd692
+- kind: fix
+- message: fix: Fix animation jank on analytics charts (#4499)
+- checksum: 3e1da2a2ea022fe994fb541417a321823cc8ce55c85a39d722cef81395cff4a2
