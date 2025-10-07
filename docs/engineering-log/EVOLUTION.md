@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30485 / 37897
+Progress: 30486 / 37897
 
-- `2025-10-06T08:24:15Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-10-06T09:33:37Z` — **Jonah Blake**: perf: Tune connection pools under peak load
 - `2025-10-06T10:01:10Z` — **Hannah Lind**: Fix duplicate push notification delivery
 - `2025-10-06T10:15:31Z` — **Hannah Lind**: Add advanced rate limit tiers per plan
@@ -44,3 +43,4 @@ Progress: 30485 / 37897
 - `2025-10-07T12:40:14Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail
 - `2025-10-07T13:35:09Z` — **Ava Chen**: Add advanced rate limit tiers per plan
 - `2025-10-07T14:40:10Z` — **Leo Petrov**: feat: Add Flutter mobile authentication flow
+- `2025-10-07T15:05:06Z` — **Jonah Blake**: perf: Improve CDN cache headers for web assets behind feature flag
