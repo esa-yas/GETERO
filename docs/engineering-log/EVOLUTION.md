@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30481 / 37897
+Progress: 30482 / 37897
 
-- `2025-10-06T05:31:40Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-10-06T07:07:22Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests across packages
 - `2025-10-06T08:19:56Z` — **Sofia Park**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2025-10-06T08:21:13Z` — **Amira Hassan**: feat: Add certificate PDF render pipeline hooks (#4445)
@@ -44,3 +43,4 @@ Progress: 30481 / 37897
 - `2025-10-07T10:57:13Z` — **Amira Hassan**: Fix mobile deep-link auth redirect across packages
 - `2025-10-07T12:14:46Z` — **Marcus Webb**: Update changelog for 4.0 mature release with better error codes
 - `2025-10-07T12:25:37Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan (#4481)
+- `2025-10-07T12:39:06Z` — **Amira Hassan**: feat: Add mobile CRM customer list screens after incident review
