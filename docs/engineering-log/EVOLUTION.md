@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30471 / 37897
+Progress: 30472 / 37897
 
-- `2025-10-05T13:43:42Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice in API gateway
 - `2025-10-05T14:06:30Z` — **Riley Brooks**: feat: Add certificate PDF render pipeline hooks
 - `2025-10-05T14:26:00Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout
 - `2025-10-05T15:09:30Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 30471 / 37897
 - `2025-10-06T23:06:59Z` — **Marcus Webb**: Add contract tests for SCIM endpoints
 - `2025-10-07T00:31:21Z` — **Marcus Webb**: security: Patch dependency CVE in auth crypto stack with better error codes
 - `2025-10-07T03:11:33Z` — **Ava Chen**: Finalize production readiness guide with better error codes
+- `2025-10-07T05:51:13Z` — **Noah Okonkwo**: perf: Improve CDN cache headers for web assets behind feature flag

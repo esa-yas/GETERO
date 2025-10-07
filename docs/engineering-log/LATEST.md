@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30471
-- when: 2025-10-07T03:11:33Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30472
+- when: 2025-10-07T05:51:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide with better error codes
-- checksum: 80022ce81f82bd1156aa18506f19efb1a348be46e93d01c513436d57842ab0f8
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets behind feature flag
+- checksum: f2401944403d391d07cc4859321d307c3e0f0291cf20582ef15d998e0e7afe90
