@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30479 / 37897
+Progress: 30480 / 37897
 
-- `2025-10-05T19:32:10Z` — **Riley Brooks**: Add chaos testing hooks for notification bus with better error codes
 - `2025-10-06T04:14:49Z` — **Ava Chen**: Refactor mobile networking interceptors for multi-tenant path
 - `2025-10-06T05:31:40Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-10-06T07:07:22Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 30479 / 37897
 - `2025-10-07T08:18:18Z` — **Elena Rossi**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2025-10-07T09:45:34Z` — **Elena Rossi**: Add advanced SSO OIDC enterprise mappings
 - `2025-10-07T10:57:13Z` — **Amira Hassan**: Fix mobile deep-link auth redirect across packages
+- `2025-10-07T12:14:46Z` — **Marcus Webb**: Update changelog for 4.0 mature release with better error codes
