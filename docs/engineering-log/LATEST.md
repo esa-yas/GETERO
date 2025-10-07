@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30490
-- when: 2025-10-07T16:47:59Z
+- commit_index: 30491
+- when: 2025-10-07T16:57:53Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub across packages
-- checksum: b2599d5ec98f48a13ad0ad0406fec29cd34673f9ec71d8b58766b21f4b085c78
+- message: Add session device management policies
+- checksum: 08661c993e4363a2f6a6d51725583071741ee7b498cd24a90fb582259d65fa75
