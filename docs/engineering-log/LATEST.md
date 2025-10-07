@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30486
-- when: 2025-10-07T15:05:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30487
+- when: 2025-10-07T15:11:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets behind feature flag
-- checksum: 3e00e21e12d8568603350aaaff25dde1a0931596989ec606fcc584fd42c62dfc
+- kind: refactor
+- message: Consolidate entitlement checks across modules after incident review
+- checksum: cad951664a8b2959f5d9824e48cf09f567b0a43be02677196820df188c4db669
