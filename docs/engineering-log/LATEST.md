@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30501
-- when: 2025-10-07T22:28:17Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30502
+- when: 2025-10-07T23:21:16Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand in API gateway
-- checksum: e1be560585eea4e1cea4dfc03ecc050a833b0e25f1314972d29dc3033982130b
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 5fd20957774f06c2b899c010dec3b23bd13564ca63b174575b7d54eca3d54d1c
