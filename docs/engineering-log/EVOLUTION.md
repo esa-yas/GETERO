@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30519 / 37897
+Progress: 30520 / 37897
 
-- `2025-10-07T12:14:46Z` — **Marcus Webb**: Update changelog for 4.0 mature release with better error codes
 - `2025-10-07T12:25:37Z` — **Jonah Blake**: feat: Add advanced rate limit tiers per plan (#4481)
 - `2025-10-07T12:39:06Z` — **Amira Hassan**: feat: Add mobile CRM customer list screens after incident review
 - `2025-10-07T12:40:14Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail
@@ -44,3 +43,4 @@ Progress: 30519 / 37897
 - `2025-10-08T16:22:01Z` — **Kai Nakamura**: chore: Refresh dependency audit suppressions
 - `2025-10-08T18:14:08Z` — **Sofia Park**: Consolidate entitlement checks across modules
 - `2025-10-08T18:51:53Z` — **Leo Petrov**: Add enterprise SCIM user provisioning stub for multi-tenant path
+- `2025-10-08T19:10:37Z` — **Leo Petrov**: Add chaos suite for redis failover path
