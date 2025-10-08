@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30515
-- when: 2025-10-08T15:09:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30516
+- when: 2025-10-08T16:09:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide after incident review
-- checksum: fb4b37a98fe25033300b484b35af1c3dd286e9b810f4ab91b43b5e3e56344972
+- kind: perf
+- message: perf: Shard audit log partitions by month for multi-tenant path
+- checksum: 5fb576219de4e1161ac035f6b1f6b452accffc6d7358a48b1c93708de43ebd15
