@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30522
-- when: 2025-10-08T19:50:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30523
+- when: 2025-10-08T20:02:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand behind feature flag
-- checksum: 0c87f94c9d080ce58470d3b4f7b1455ba79379e38dee2d9a6392efbd19d979b1
+- kind: perf
+- message: perf: Tune connection pools under peak load (#4523)
+- checksum: 9fc49d5df84716ef837580bc4ed2ac50b8a07b545ab6805171018e289b683ae9
