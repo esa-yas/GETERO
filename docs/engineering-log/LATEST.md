@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30521
-- when: 2025-10-08T19:28:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30522
+- when: 2025-10-08T19:50:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month with better error codes
-- checksum: 81448fa642c22a7fb6f150bf3052fe72db641691dab14863a10c32bcf0c7b62c
+- kind: test
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: 0c87f94c9d080ce58470d3b4f7b1455ba79379e38dee2d9a6392efbd19d979b1
