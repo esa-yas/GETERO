@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30523 / 37897
+Progress: 30524 / 37897
 
-- `2025-10-07T13:35:09Z` — **Ava Chen**: Add advanced rate limit tiers per plan
 - `2025-10-07T14:40:10Z` — **Leo Petrov**: feat: Add Flutter mobile authentication flow
 - `2025-10-07T15:05:06Z` — **Jonah Blake**: perf: Improve CDN cache headers for web assets behind feature flag
 - `2025-10-07T15:11:41Z` — **Kai Nakamura**: Consolidate entitlement checks across modules after incident review
@@ -44,3 +43,4 @@ Progress: 30523 / 37897
 - `2025-10-08T19:28:16Z` — **Sofia Park**: perf: Shard audit log partitions by month with better error codes
 - `2025-10-08T19:50:13Z` — **Priya Nair**: Add Flutter widget tests for login brand behind feature flag
 - `2025-10-08T20:02:06Z` — **Diego Alvarez**: perf: Tune connection pools under peak load (#4523)
+- `2025-10-08T20:25:42Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes in API gateway
