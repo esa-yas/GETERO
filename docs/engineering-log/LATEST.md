@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30510
-- when: 2025-10-08T10:44:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30511
+- when: 2025-10-08T11:18:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 1bf72985868bdaff0e479682cde9c165c24d1367cbfe15da4341ebc87d8920ac
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules after incident review
+- checksum: 829186c6981217acf9385c43cf13b5c2cec84acc3dab31711de59bdf43dcd263
