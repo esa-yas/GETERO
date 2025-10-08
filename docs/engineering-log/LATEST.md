@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30524
-- when: 2025-10-08T20:25:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30525
+- when: 2025-10-08T20:49:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: 6875693a551ac574c1966ae35ed75aaa579ab3457c967f10f0ab48ccf5a4cc66
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: aa6f984ef76ced9a6e97f17de0752868aad0038d31512d0477996ef7f8e522fe
