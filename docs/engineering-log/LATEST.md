@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30503
-- when: 2025-10-08T03:10:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30504
+- when: 2025-10-08T03:29:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: 0dd815740232be47e29c75bf4481bf8b5f01f4ba7a43e56589d42aac44215e07
+- message: fix: Fix Flutter secure storage wipe on logout (#4504)
+- checksum: b20fb9d85536fced3b1be95bdad4ba38389fb7e0776653e6145bad0aa5166fc2
