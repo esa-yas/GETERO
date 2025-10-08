@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30525
-- when: 2025-10-08T20:49:10Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30526
+- when: 2025-10-08T22:12:44Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: aa6f984ef76ced9a6e97f17de0752868aad0038d31512d0477996ef7f8e522fe
+- message: Add enterprise SCIM user provisioning stub for multi-tenant path
+- checksum: a816ac5f9e7dc8df629f384224dc2213f4490d3f2d78fd143656513079264860
