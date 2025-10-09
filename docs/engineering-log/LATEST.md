@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30530
-- when: 2025-10-09T07:00:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30531
+- when: 2025-10-09T09:58:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation after incident review
-- checksum: b2b96afb7c3f2aecb94f78757f25483e05090084f194d236d965d66fed3ecc6a
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: efe236e7445faf800456aec6571ef327addb6eabffee7e14e18d1ac2dada27de
