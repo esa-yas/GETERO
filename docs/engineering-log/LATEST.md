@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30541
-- when: 2025-10-09T17:48:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30542
+- when: 2025-10-09T18:09:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: 85cf98e9b3f0760dadb4ff0ca35d71d38539c5210f2cfd47b4289aecc72a1089
+- kind: fix
+- message: Fix mobile deep-link auth redirect behind feature flag
+- checksum: 866623ff8b93f9af7358d57b895a7ea93e24de1c722c678b618c907f594d0ed3
