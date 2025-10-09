@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30538 / 37897
+Progress: 30539 / 37897
 
-- `2025-10-07T19:53:00Z` — **Leo Petrov**: fix: Fix animation jank on analytics charts (#4499)
 - `2025-10-07T19:54:40Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout
 - `2025-10-07T22:28:17Z` — **Leo Petrov**: Add Flutter widget tests for login brand in API gateway
 - `2025-10-07T23:21:16Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 30538 / 37897
 - `2025-10-09T14:51:48Z` — **Kai Nakamura**: Normalize observability label cardinality
 - `2025-10-09T15:24:02Z` — **Theo Martin**: Fix animation jank on analytics charts behind feature flag
 - `2025-10-09T16:40:02Z` — **Priya Nair**: refactor: Normalize observability label cardinality across packages
+- `2025-10-09T17:11:54Z` — **Priya Nair**: Improve CDN cache headers for web assets for multi-tenant path
