@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30548
-- when: 2025-10-09T20:45:16Z
+- commit_index: 30549
+- when: 2025-10-09T21:02:39Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints after incident review
-- checksum: 77ee6a2ef40382352d78d32cae2b29041089120368091518f50be40f88ced40c
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: a1d0c844d3bf7eb4cac8421590c186522ed40712f57d83cc49e87f6e5db5cf64
