@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30526
-- when: 2025-10-08T22:12:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30527
+- when: 2025-10-09T01:03:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub for multi-tenant path
-- checksum: a816ac5f9e7dc8df629f384224dc2213f4490d3f2d78fd143656513079264860
+- kind: test
+- message: test: Add e2e smoke for production compose profile after incident review
+- checksum: 0035bdb047ad1b0e7dbf5bf32c0ba07b3ac9f6d1e3cc78ada943bd53f5241068
