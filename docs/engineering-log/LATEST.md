@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30537
-- when: 2025-10-09T15:24:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30538
+- when: 2025-10-09T16:40:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts behind feature flag
-- checksum: aa849a6f0adc196e4aa8d95a67d28f16698f45717b8eee46dae1669a90c4a157
+- kind: refactor
+- message: refactor: Normalize observability label cardinality across packages
+- checksum: 4fcf026cde10a8c49cb8b0f20954be34aca8cfe6438ef5a50cb520b5093f644d
