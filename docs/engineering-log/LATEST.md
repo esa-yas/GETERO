@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30557
-- when: 2025-10-10T07:49:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30558
+- when: 2025-10-10T08:04:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 25c43314d8ff4a154e15eae1002bf4102df107e731b02b87256078d4f5e6ce8a
+- kind: security
+- message: Strengthen tenant isolation integration tests
+- checksum: 945b99cb459b4a5c48d539a1518864c933cb85f21e08e7907782f8df1af81734
