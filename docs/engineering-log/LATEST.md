@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30571
-- when: 2025-10-10T16:36:51Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30572
+- when: 2025-10-10T17:27:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team behind feature flag
-- checksum: a23e98f054101798014947215c9fb70ae90ab3c4016a9f0e94745aaf077ca25e
+- kind: fix
+- message: Fix animation jank on analytics charts (#4572)
+- checksum: 5edd63981f97c6500e1a107ba72e4abca4df3fc27db4affb7418d4462be2d1c1
