@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30564
-- when: 2025-10-10T12:07:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30565
+- when: 2025-10-10T12:44:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images behind feature flag
-- checksum: 2d6fc856f7d905042d60319cdf891a678946cf958c979abd9ce414e7310b646f
+- kind: test
+- message: Add e2e smoke for production compose profile after incident review
+- checksum: 6a1e6408ddfe2c1150bb2b2e5ba239666ed13fb277f8d85b3c7230cadaf8f690
