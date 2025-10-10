@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30570
-- when: 2025-10-10T15:53:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30571
+- when: 2025-10-10T16:36:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions in API gateway
-- checksum: 9202eeb2f93426f2ad8f4811e3e74a3ae3fcda138a554c227d48066b5263cc9d
+- message: chore: Update CODEOWNERS for mobile team behind feature flag
+- checksum: a23e98f054101798014947215c9fb70ae90ab3c4016a9f0e94745aaf077ca25e
