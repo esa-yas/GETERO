@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30572
-- when: 2025-10-10T17:27:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30573
+- when: 2025-10-10T18:34:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts (#4572)
-- checksum: 5edd63981f97c6500e1a107ba72e4abca4df3fc27db4affb7418d4462be2d1c1
+- kind: security
+- message: Patch dependency CVE in auth crypto stack
+- checksum: 1aeeafb4175faba434286cc8fee2472be001893bc91994f439f32f66b6d6b787
