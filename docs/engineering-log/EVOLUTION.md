@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30563 / 37897
+Progress: 30564 / 37897
 
-- `2025-10-08T20:25:42Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes in API gateway
 - `2025-10-08T20:49:10Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub
 - `2025-10-08T22:12:44Z` — **Leo Petrov**: Add enterprise SCIM user provisioning stub for multi-tenant path
 - `2025-10-09T01:03:35Z` — **Noah Okonkwo**: test: Add e2e smoke for production compose profile after incident review
@@ -44,3 +43,4 @@ Progress: 30563 / 37897
 - `2025-10-10T10:01:38Z` — **Elena Rossi**: feat: Add multi-region failover documentation with better error codes
 - `2025-10-10T10:53:29Z` — **Ava Chen**: refactor: Refactor mobile networking interceptors
 - `2025-10-10T11:02:47Z` — **Marcus Webb**: feat: Add session device management policies
+- `2025-10-10T12:07:02Z` — **Marcus Webb**: Bump infrastructure base images behind feature flag
