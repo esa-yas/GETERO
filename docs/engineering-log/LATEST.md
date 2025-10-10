@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30552
-- when: 2025-10-10T03:36:46Z
+- commit_index: 30553
+- when: 2025-10-10T04:40:35Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add enterprise SCIM user provisioning stub after incident review
-- checksum: 011ea69be7053994e385ba700cdba814b23bdcd3800cd92f38f4a31193a37ac9
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: c664a1e4318152e0450bd6585fa836ac7dfea4b31d15ecee4b2c8a6490b555e1
