@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30565
-- when: 2025-10-10T12:44:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30566
+- when: 2025-10-10T12:49:13Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile after incident review
-- checksum: 6a1e6408ddfe2c1150bb2b2e5ba239666ed13fb277f8d85b3c7230cadaf8f690
+- kind: refactor
+- message: refactor: Normalize observability label cardinality for multi-tenant path
+- checksum: 946ccaba8cc3d8230acb281763715525146d6e68d5e37f0cc916b05aa253bfca
