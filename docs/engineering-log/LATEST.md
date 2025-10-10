@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30562
-- when: 2025-10-10T10:53:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30563
+- when: 2025-10-10T11:02:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: bc20a3c2d55338e451cf89606880ddeeaff4df08ae05e0fe459c9538bc377b94
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: dfb9e27a19137c813b674b0081890c40cca44c73b27adbd1e87c4bf4f7843a4f
