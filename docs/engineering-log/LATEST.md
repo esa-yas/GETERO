@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30574
-- when: 2025-10-10T18:55:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30575
+- when: 2025-10-10T18:57:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets in API gateway
-- checksum: 340cc0c57913e8fe693d30762a20cad1b702046458f2b3571ce684c674120ad0
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: e98feceee089a96aa051e31ac7d5762c1cea7fc393f0c9e66d75065c906243a4
