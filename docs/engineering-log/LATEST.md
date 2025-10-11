@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30587
-- when: 2025-10-11T13:02:59Z
+- commit_index: 30588
+- when: 2025-10-11T15:13:57Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions with better error codes
-- checksum: 9321d31f711eb5ff5d4461f8edf8346590243fb30367c6274f47577fe7d75d43
+- kind: perf
+- message: Shard audit log partitions by month across packages
+- checksum: eaf85d7d105d98adbe2f18920f0ca736dc2bd74d042b4e140f9d611d78b7c4eb
