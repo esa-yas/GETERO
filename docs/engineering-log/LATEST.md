@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30579
-- when: 2025-10-10T20:26:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30580
+- when: 2025-10-11T08:34:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation for multi-tenant path
-- checksum: 3fbe66bcb449726cc33daf78e927e0cf81433639803e41dda2cd77545264116a
+- kind: feat
+- message: Add chaos testing hooks for notification bus with better error codes
+- checksum: 057df767df967389b70d5b28333a2ceca740f6cb441bd2f45547775f3e3e7ebb
