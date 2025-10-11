@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30582
-- when: 2025-10-11T09:43:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30583
+- when: 2025-10-11T10:11:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 0b714bfefe6156554356cf8e1e125ce753aa0a33786bd53bbb9d65eeefe2ef5c
+- kind: fix
+- message: fix: Fix duplicate push notification delivery across packages
+- checksum: bcdccc955acc2daf2b403a48941492606f421d6a60e22abef4bf2eff7943ee7f
