@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30581 / 37897
+Progress: 30582 / 37897
 
-- `2025-10-09T18:09:54Z` — **Grace Osei**: Fix mobile deep-link auth redirect behind feature flag
 - `2025-10-09T18:10:49Z` — **Marcus Webb**: Add multi-region failover documentation
 - `2025-10-09T18:13:26Z` — **Priya Nair**: Add e2e smoke for production compose profile after incident review
 - `2025-10-09T18:57:16Z` — **Kai Nakamura**: Add multi-region failover documentation in API gateway
@@ -44,3 +43,4 @@ Progress: 30581 / 37897
 - `2025-10-10T20:26:40Z` — **Riley Brooks**: Enforce step-up auth for role elevation for multi-tenant path
 - `2025-10-11T08:34:49Z` — **Kai Nakamura**: Add chaos testing hooks for notification bus with better error codes
 - `2025-10-11T08:41:43Z` — **Hannah Lind**: docs: Improve operator runbooks for incident response
+- `2025-10-11T09:43:14Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan
