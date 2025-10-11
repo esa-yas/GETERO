@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30589
-- when: 2025-10-11T18:04:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30590
+- when: 2025-10-11T18:48:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process (#4589)
-- checksum: 26f795f9a94b722e89ab44024ee6d78044f9f6610cdde8d76a7b15bb0deaeccb
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: 0d7ed0c48e35495c37d5e1f0280cf5d036fad55c9e19a65dc2fd96b49e30f5ea
