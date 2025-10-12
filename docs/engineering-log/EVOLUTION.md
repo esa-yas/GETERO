@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30603 / 37897
+Progress: 30604 / 37897
 
-- `2025-10-10T12:07:02Z` — **Marcus Webb**: Bump infrastructure base images behind feature flag
 - `2025-10-10T12:44:50Z` — **Priya Nair**: Add e2e smoke for production compose profile after incident review
 - `2025-10-10T12:49:13Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality for multi-tenant path
 - `2025-10-10T14:47:48Z` — **Ava Chen**: Add mobile CRM customer list screens
@@ -44,3 +43,4 @@ Progress: 30603 / 37897
 - `2025-10-12T13:32:44Z` — **Diego Alvarez**: perf: Improve CDN cache headers for web assets with better error codes
 - `2025-10-12T14:09:32Z` — **Ava Chen**: security: Add virus-scan hook interface for uploads
 - `2025-10-12T16:16:55Z` — **Hannah Lind**: Add advanced SSO OIDC enterprise mappings (#4603)
+- `2025-10-12T17:36:13Z` — **Leo Petrov**: feat: Add enterprise SCIM user provisioning stub with better error codes
