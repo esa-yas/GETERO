@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30598
-- when: 2025-10-12T10:58:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30599
+- when: 2025-10-12T11:08:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: f5700fa33b83625438073118f7b0d9029a8822eb612184aa2fd707f6c784b25d
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 8098368497d0d9fba7e7404b926a7dd8e227ab22660c5809dfb46b8ca8abd461
