@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30590
-- when: 2025-10-11T18:48:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30591
+- when: 2025-10-12T03:06:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC after incident review
-- checksum: 0d7ed0c48e35495c37d5e1f0280cf5d036fad55c9e19a65dc2fd96b49e30f5ea
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: 49348b6f707cd2b10b03ec2ca13022bf07b7161fab57930549a5a984e815008a
