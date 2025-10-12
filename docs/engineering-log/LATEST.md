@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30594
-- when: 2025-10-12T07:36:50Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30595
+- when: 2025-10-12T08:28:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 03611453b5115ee9c78ca46daed658060a0a148327dde401d01b9ea4dbae0713
+- message: test: Expand security regression pack for RBAC behind feature flag
+- checksum: 157b021acd439f103ba4fb3c6b18c20a1dc029a8079ff58b876a76b7dcaf5dec
