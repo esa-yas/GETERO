@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30599
-- when: 2025-10-12T11:08:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30600
+- when: 2025-10-12T12:11:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 8098368497d0d9fba7e7404b926a7dd8e227ab22660c5809dfb46b8ca8abd461
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: 86d901fb87a6ba5d96d57d080af35348e524a4c0cd15f54108d586819eb08e92
