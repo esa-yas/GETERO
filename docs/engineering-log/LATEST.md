@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30595
-- when: 2025-10-12T08:28:17Z
+- commit_index: 30596
+- when: 2025-10-12T09:17:29Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC behind feature flag
-- checksum: 157b021acd439f103ba4fb3c6b18c20a1dc029a8079ff58b876a76b7dcaf5dec
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 293e5412f7ec684cf3fc48c6dcaf8d0d2c3de6d25a3058b695a66ce6fcba65c6
