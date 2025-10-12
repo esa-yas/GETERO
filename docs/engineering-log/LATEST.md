@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30601
-- when: 2025-10-12T13:32:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30602
+- when: 2025-10-12T14:09:32Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets with better error codes
-- checksum: 8a250aa3224aeec6d7a2bef05996cbf3d174d57773e6f1eb1c166824800e803e
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: 9ea9d94764e26b41dd266477b391bf1d63cc67836b05494783111816e28449c2
