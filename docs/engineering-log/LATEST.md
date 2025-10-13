@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30639
-- when: 2025-10-13T19:04:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30640
+- when: 2025-10-13T19:12:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 527a52ce88245a1a5aa627a7c5003e33011538b36b8b6414399d43cc411034a9
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: 33a951e86283ac62a09c7e25948ec7dccc1eab8c393c67c557f048843ec70ac8
