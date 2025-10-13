@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30642 / 37897
+Progress: 30643 / 37897
 
-- `2025-10-12T16:16:55Z` — **Hannah Lind**: Add advanced SSO OIDC enterprise mappings (#4603)
 - `2025-10-12T17:36:13Z` — **Leo Petrov**: feat: Add enterprise SCIM user provisioning stub with better error codes
 - `2025-10-12T17:40:02Z` — **Grace Osei**: feat: Add bulk data export jobs with audit trail in API gateway
 - `2025-10-12T17:45:46Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout across packages
@@ -44,3 +43,4 @@ Progress: 30642 / 37897
 - `2025-10-13T19:12:26Z` — **Marcus Webb**: Bump infrastructure base images
 - `2025-10-13T19:27:20Z` — **Amira Hassan**: Add Flutter widget tests for login brand after incident review
 - `2025-10-13T19:27:55Z` — **Ava Chen**: Add contract tests for SCIM endpoints after incident review
+- `2025-10-13T19:30:53Z` — **Jonah Blake**: fix: Fix duplicate push notification delivery
