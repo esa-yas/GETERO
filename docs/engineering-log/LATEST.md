@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30614
-- when: 2025-10-13T07:20:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30615
+- when: 2025-10-13T07:25:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints after incident review
-- checksum: 4fd805a20c5546e247b18fc397e339b38a7286ecf60cbf3ae253b57241524e67
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 1890f5e4f41a6862464492473a0d741e7df369b64731b59f9146b38323ed4469
