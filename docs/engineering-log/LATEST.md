@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30643
-- when: 2025-10-13T19:30:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30644
+- when: 2025-10-13T19:42:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 60d8da43a2490fba1a421c803ce0bd225529b648ca80f132513bf15149c80e6f
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: 7ca2617f742c63eb5b0696f4e3ce1f02995d6f9795d022af468251ef0eea06ca
