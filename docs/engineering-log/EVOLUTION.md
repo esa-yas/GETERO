@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30634 / 37897
+Progress: 30635 / 37897
 
-- `2025-10-12T08:28:17Z` — **Hannah Lind**: test: Expand security regression pack for RBAC behind feature flag
 - `2025-10-12T09:17:29Z` — **Hannah Lind**: fix: Fix animation jank on analytics charts
 - `2025-10-12T10:26:23Z` — **Hannah Lind**: Tune connection pools under peak load
 - `2025-10-12T10:58:54Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
@@ -44,3 +43,4 @@ Progress: 30634 / 37897
 - `2025-10-13T16:04:59Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect after incident review
 - `2025-10-13T16:23:08Z` — **Sofia Park**: test: Add Flutter widget tests for login brand (#4633)
 - `2025-10-13T16:46:42Z` — **Amira Hassan**: Optimize large-tenant CRM export streaming across packages
+- `2025-10-13T17:23:59Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan in API gateway
