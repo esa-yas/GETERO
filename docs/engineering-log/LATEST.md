@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30636
-- when: 2025-10-13T17:54:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30637
+- when: 2025-10-13T18:18:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide across packages
-- checksum: 24eb851da9e52a9e25d25acf809e53fae761213f41294e639a5664040cee7603
+- kind: perf
+- message: perf: Shard audit log partitions by month (#4637)
+- checksum: c6c4806dfb7fbfe9315e4f0413cfcbc91a4aecaddf0bcb7aed2a7f04b568ff7b
