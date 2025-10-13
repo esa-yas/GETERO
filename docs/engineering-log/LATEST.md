@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30633
-- when: 2025-10-13T16:23:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30634
+- when: 2025-10-13T16:46:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand (#4633)
-- checksum: 2663da059191a07750831531e8127cee56c8c650034c1669e88941100d7c6a69
+- kind: perf
+- message: Optimize large-tenant CRM export streaming across packages
+- checksum: ac6c96560848f979e4ac33078938dd25258f6966a852ec059a7bf9e903e74f49
