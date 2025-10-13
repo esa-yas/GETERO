@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30635
-- when: 2025-10-13T17:23:59Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30636
+- when: 2025-10-13T17:54:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan in API gateway
-- checksum: ec5d659c6f40fdc2f0b4c9f8981dd1b4f07810068fb47403f57a3209d9a4cb5a
+- kind: docs
+- message: Finalize production readiness guide across packages
+- checksum: 24eb851da9e52a9e25d25acf809e53fae761213f41294e639a5664040cee7603
