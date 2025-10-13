@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30613
-- when: 2025-10-13T07:06:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30614
+- when: 2025-10-13T07:20:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 6b9df6b3203bc88127da31df20a0f9a9c40de3b2081ee50b93d14d6a66a5f7ca
+- kind: test
+- message: test: Add contract tests for SCIM endpoints after incident review
+- checksum: 4fd805a20c5546e247b18fc397e339b38a7286ecf60cbf3ae253b57241524e67
