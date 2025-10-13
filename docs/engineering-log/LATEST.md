@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30609
-- when: 2025-10-13T00:29:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30610
+- when: 2025-10-13T02:28:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: 196391bd77986cda754ffb41668d92fdf68838927df6c38876b838d509cf7685
+- kind: feat
+- message: Add mobile offline cache for task boards with better error codes
+- checksum: 9202e3cb577f8762ccf2e216f2baebcfde5d5fd0ff1f2beb5ad5e4d7c5215dcf
