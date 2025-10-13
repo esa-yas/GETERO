@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30628 / 37897
+Progress: 30629 / 37897
 
-- `2025-10-11T18:04:33Z` — **Amira Hassan**: docs: Document mobile release signing process (#4589)
 - `2025-10-11T18:48:37Z` — **Elena Rossi**: test: Expand security regression pack for RBAC after incident review
 - `2025-10-12T03:06:26Z` — **Grace Osei**: chore: Align semantic version to 4.0.0
 - `2025-10-12T07:01:10Z` — **Amira Hassan**: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 30628 / 37897
 - `2025-10-13T13:29:02Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes (#4626)
 - `2025-10-13T14:50:46Z` — **Hannah Lind**: refactor: Normalize observability label cardinality (#4627)
 - `2025-10-13T14:55:38Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- `2025-10-13T15:10:16Z` — **Marcus Webb**: Finalize production readiness guide
