@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30675
-- when: 2025-10-14T19:31:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30676
+- when: 2025-10-14T20:52:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors with better error codes
-- checksum: 09b4f3569f74b5fcfb0933e7907fec17695e8cedffb3d1d4ced4e943bc6b79a8
+- kind: test
+- message: test: Add chaos suite for redis failover path in API gateway
+- checksum: 25c7e1b7341cb1bca4138d0cf083977bdf84fda7648676cc13e4029f4fa087c4
