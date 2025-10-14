@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30661 / 37897
+Progress: 30662 / 37897
 
-- `2025-10-13T10:42:32Z` — **Amira Hassan**: Fix Flutter secure storage wipe on logout across packages
 - `2025-10-13T10:53:45Z` — **Leo Petrov**: feat: Add certificate PDF render pipeline hooks across packages
 - `2025-10-13T12:22:53Z` — **Leo Petrov**: chore: Refresh dependency audit suppressions
 - `2025-10-13T12:50:53Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 30661 / 37897
 - `2025-10-14T13:45:19Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2025-10-14T14:04:37Z` — **Hannah Lind**: refactor: Normalize observability label cardinality with better error codes
 - `2025-10-14T14:13:41Z` — **Ava Chen**: perf: Tune connection pools under peak load across packages
+- `2025-10-14T14:16:54Z` — **Theo Martin**: Enforce step-up auth for role elevation behind feature flag
