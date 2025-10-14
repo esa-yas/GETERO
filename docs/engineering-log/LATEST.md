@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30649
-- when: 2025-10-14T10:30:12Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30650
+- when: 2025-10-14T10:53:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: 350f27b9c8b57e6b68ff1061ce052b7fbf94d655d46d7f843428724c23563634
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile across packages
+- checksum: db62b4265d1ddec0a3f063986f1cea78bbd7d0cac96233f0f77fa84bd63dcb74
