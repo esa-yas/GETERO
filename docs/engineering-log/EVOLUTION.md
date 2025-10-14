@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30667 / 37897
+Progress: 30668 / 37897
 
-- `2025-10-13T14:55:38Z` — **Marcus Webb**: fix: Fix mobile deep-link auth redirect for multi-tenant path
 - `2025-10-13T15:10:16Z` — **Marcus Webb**: Finalize production readiness guide
 - `2025-10-13T15:34:43Z` — **Theo Martin**: docs: Clarify simulated timeline educational notice (#4630)
 - `2025-10-13T15:43:38Z` — **Noah Okonkwo**: fix: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 30667 / 37897
 - `2025-10-14T15:56:02Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout after incident review
 - `2025-10-14T16:00:18Z` — **Amira Hassan**: Normalize observability label cardinality
 - `2025-10-14T16:06:11Z` — **Ava Chen**: refactor: Simplify release train documentation structure
+- `2025-10-14T16:50:55Z` — **Hannah Lind**: Update changelog for 4.0 mature release behind feature flag

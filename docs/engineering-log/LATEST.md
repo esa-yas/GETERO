@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30667
-- when: 2025-10-14T16:06:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30668
+- when: 2025-10-14T16:50:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 17d09f4ed7fc5ad826067fcca3178c2d46fbfdce51092f26bf753689c3c50d4c
+- kind: docs
+- message: Update changelog for 4.0 mature release behind feature flag
+- checksum: 82692d77d780c7cb1f710e2cc3115b7ceca58befabc08bfbc635cc29ca552a38
