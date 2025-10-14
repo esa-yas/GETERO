@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30665
-- when: 2025-10-14T15:56:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30666
+- when: 2025-10-14T16:00:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout after incident review
-- checksum: bb88f37912f7f53d8113c57b5d23eeb18ecdbd33247feddca626518039a2b79d
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 803c4b0ebafe675e94a846ab97c6ae937d539eec4e93c6685f2bb1fb3830647c
