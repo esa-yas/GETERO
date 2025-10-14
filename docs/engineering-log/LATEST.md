@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30645
-- when: 2025-10-13T20:41:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30646
+- when: 2025-10-14T02:02:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets with better error codes
-- checksum: 5470d8b4ff01bc161a5355796e02b71404f0642ccf3b6a4817dcaf26ccc91774
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus with better error codes
+- checksum: 593ef772d40bd8819619e324fab83a8dce17d0352f3398b10e146fc232e9ae75
