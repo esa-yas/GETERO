@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30647
-- when: 2025-10-14T02:03:16Z
+- commit_index: 30648
+- when: 2025-10-14T08:52:42Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens for multi-tenant path
-- checksum: f9fdfd8b4c65ece027a76bef10d3a58f1648a1d9ca255f3127f3ce53edac36cb
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: a395f3b639f509c883d3bce6bc1d30ec0284d831e9e58d382b9c83536c3da349
