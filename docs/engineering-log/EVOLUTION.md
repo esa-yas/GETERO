@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30668 / 37897
+Progress: 30669 / 37897
 
-- `2025-10-13T15:10:16Z` — **Marcus Webb**: Finalize production readiness guide
 - `2025-10-13T15:34:43Z` — **Theo Martin**: docs: Clarify simulated timeline educational notice (#4630)
 - `2025-10-13T15:43:38Z` — **Noah Okonkwo**: fix: Fix animation jank on analytics charts
 - `2025-10-13T16:04:59Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect after incident review
@@ -44,3 +43,4 @@ Progress: 30668 / 37897
 - `2025-10-14T16:00:18Z` — **Amira Hassan**: Normalize observability label cardinality
 - `2025-10-14T16:06:11Z` — **Ava Chen**: refactor: Simplify release train documentation structure
 - `2025-10-14T16:50:55Z` — **Hannah Lind**: Update changelog for 4.0 mature release behind feature flag
+- `2025-10-14T17:18:50Z` — **Diego Alvarez**: chore: Bump infrastructure base images
