@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30689
-- when: 2025-10-15T11:17:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30690
+- when: 2025-10-15T12:07:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: refactor
-- message: Consolidate entitlement checks across modules across packages
-- checksum: e721e4019ab993693eae638afec024ee30384b1b7f095d37baf231f8217577ae
+- message: Simplify release train documentation structure
+- checksum: c031f6081bbd2d9f2e22709238141196466138757be27552805a8276bd9e3f7d
