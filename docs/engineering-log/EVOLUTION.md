@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30704 / 37897
+Progress: 30705 / 37897
 
-- `2025-10-14T15:56:02Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout after incident review
 - `2025-10-14T16:00:18Z` — **Amira Hassan**: Normalize observability label cardinality
 - `2025-10-14T16:06:11Z` — **Ava Chen**: refactor: Simplify release train documentation structure
 - `2025-10-14T16:50:55Z` — **Hannah Lind**: Update changelog for 4.0 mature release behind feature flag
@@ -44,3 +43,4 @@ Progress: 30704 / 37897
 - `2025-10-15T17:50:18Z` — **Sofia Park**: perf: Improve CDN cache headers for web assets
 - `2025-10-15T18:56:36Z` — **Sofia Park**: Bump infrastructure base images with better error codes
 - `2025-10-15T19:15:28Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus (#4704)
+- `2025-10-15T19:20:50Z` — **Hannah Lind**: chore: Upgrade Flutter SDK constraints after incident review
