@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30679
-- when: 2025-10-15T07:06:21Z
+- commit_index: 30680
+- when: 2025-10-15T08:01:22Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan after incident review
-- checksum: 996b12f59dc74febe3bc3e012517b1de9b4b1851bf334871f85935787e721e75
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: cd09079851691e9b13f11e7d1d25a4046cb8e646bed73227a0b40ed494675f79
