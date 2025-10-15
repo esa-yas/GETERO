@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30698
-- when: 2025-10-15T14:48:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30699
+- when: 2025-10-15T15:20:23Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path across packages
-- checksum: 2bf6192e6dfa4a82eff8981588515d1cb3224b055df33503064a5efa4e992ef5
+- kind: docs
+- message: docs: Improve operator runbooks for incident response across packages
+- checksum: fbd09fc432af8966a29ed9a6143e9c5f488d577f1f6e60fb5bdf24b215ec37be
