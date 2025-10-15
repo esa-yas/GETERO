@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30678
-- when: 2025-10-15T04:51:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30679
+- when: 2025-10-15T07:06:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors with better error codes
-- checksum: dfb5818bc38ae1d87c93dd46d56b56d8f3e8d2f66d0b30deeeea3dcc4424aae6
+- kind: feat
+- message: Add advanced rate limit tiers per plan after incident review
+- checksum: 996b12f59dc74febe3bc3e012517b1de9b4b1851bf334871f85935787e721e75
