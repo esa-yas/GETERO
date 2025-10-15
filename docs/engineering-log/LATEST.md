@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30696
-- when: 2025-10-15T14:17:10Z
+- commit_index: 30697
+- when: 2025-10-15T14:17:56Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 30c381d1ae3f2a9bc7eeecd253ac326dd9a6285eb4cf240a988122cb50516005
+- kind: fix
+- message: Fix animation jank on analytics charts for multi-tenant path
+- checksum: 77ff4cd058f110b5497511d29d17b01500caf79ef640911983cc6d5bb07bdbd5
