@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30690
-- when: 2025-10-15T12:07:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30691
+- when: 2025-10-15T12:12:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: c031f6081bbd2d9f2e22709238141196466138757be27552805a8276bd9e3f7d
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: 2f52b3e8799e79ce88ea6a610b215f44593d7237150e8c1044b8d1822cc304f8
