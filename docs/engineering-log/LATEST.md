@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30692
-- when: 2025-10-15T12:24:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30693
+- when: 2025-10-15T12:31:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: Add production readiness checklist automation with better error codes
-- checksum: 7eac01e497bca28ac4f1a2f1b65c78d43a23ca92e372480b6a3facdeac496b52
+- message: feat: Add mobile CRM customer list screens in API gateway
+- checksum: 4736a26d8ab65a1c584daa06cbe9a085eca1feb32718b1e682259fa6a2237254

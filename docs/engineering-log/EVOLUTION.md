@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30692 / 37897
+Progress: 30693 / 37897
 
-- `2025-10-14T12:16:16Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout across packages
 - `2025-10-14T12:35:51Z` — **Priya Nair**: docs: Improve operator runbooks for incident response
 - `2025-10-14T12:38:50Z` — **Grace Osei**: Add mobile offline cache for task boards for multi-tenant path
 - `2025-10-14T12:52:34Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 30692 / 37897
 - `2025-10-15T12:07:44Z` — **Grace Osei**: Simplify release train documentation structure
 - `2025-10-15T12:12:06Z` — **Elena Rossi**: feat: Add advanced SSO OIDC enterprise mappings after incident review
 - `2025-10-15T12:24:43Z` — **Ava Chen**: Add production readiness checklist automation with better error codes
+- `2025-10-15T12:31:29Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens in API gateway
