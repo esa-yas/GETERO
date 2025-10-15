@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30687 / 37897
+Progress: 30688 / 37897
 
-- `2025-10-14T08:52:42Z` — **Amira Hassan**: Fix mobile deep-link auth redirect
 - `2025-10-14T10:30:12Z` — **Marcus Webb**: security: Strengthen tenant isolation integration tests
 - `2025-10-14T10:53:33Z` — **Priya Nair**: Deduplicate shared DTO packages for mobile across packages
 - `2025-10-14T11:42:53Z` — **Priya Nair**: test: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 30687 / 37897
 - `2025-10-15T10:02:42Z` — **Hannah Lind**: perf: Tune connection pools under peak load after incident review
 - `2025-10-15T10:31:27Z` — **Hannah Lind**: security: Enforce step-up auth for role elevation with better error codes
 - `2025-10-15T10:33:16Z` — **Hannah Lind**: Improve operator runbooks for incident response after incident review
+- `2025-10-15T10:54:13Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
