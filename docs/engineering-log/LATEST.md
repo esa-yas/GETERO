@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30703
-- when: 2025-10-15T18:56:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30704
+- when: 2025-10-15T19:15:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images with better error codes
-- checksum: 5bbfe8c4b0c35d379729597c4a69fe37576da23a30fa53f9222d52b506a2bc43
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus (#4704)
+- checksum: 1b810cd59111f9876bda534c2f27fababd428c79d3bedd110194ec4807d501bd
