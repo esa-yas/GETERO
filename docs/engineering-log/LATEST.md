@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30702
-- when: 2025-10-15T17:50:18Z
+- commit_index: 30703
+- when: 2025-10-15T18:56:36Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 82f9c72f5bb8aabf28cf8537705581366a63cca994191d7699593c5b4b662b8d
+- kind: chore
+- message: Bump infrastructure base images with better error codes
+- checksum: 5bbfe8c4b0c35d379729597c4a69fe37576da23a30fa53f9222d52b506a2bc43
