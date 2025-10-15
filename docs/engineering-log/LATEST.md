@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30699
-- when: 2025-10-15T15:20:23Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30700
+- when: 2025-10-15T17:01:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response across packages
-- checksum: fbd09fc432af8966a29ed9a6143e9c5f488d577f1f6e60fb5bdf24b215ec37be
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants with better error codes
+- checksum: 00401e72b2a50d89da3177d3abad1f96441ac9d40ec4c0f9d06673f751afda76
