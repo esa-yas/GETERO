@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30682 / 37897
+Progress: 30683 / 37897
 
-- `2025-10-13T19:30:53Z` — **Jonah Blake**: fix: Fix duplicate push notification delivery
 - `2025-10-13T19:42:27Z` — **Elena Rossi**: Align semantic version to 4.0.0
 - `2025-10-13T20:41:12Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets with better error codes
 - `2025-10-14T02:02:05Z` — **Jonah Blake**: feat: Add chaos testing hooks for notification bus with better error codes
@@ -44,3 +43,4 @@ Progress: 30682 / 37897
 - `2025-10-15T08:01:22Z` — **Jonah Blake**: perf: Improve CDN cache headers for web assets for multi-tenant path
 - `2025-10-15T09:06:44Z` — **Elena Rossi**: Add contract tests for SCIM endpoints
 - `2025-10-15T09:20:58Z` — **Riley Brooks**: Fix export job memory spike on large tenants in API gateway
+- `2025-10-15T09:21:55Z` — **Hannah Lind**: chore: Bump infrastructure base images
