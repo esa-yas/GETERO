@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30695 / 37897
+Progress: 30696 / 37897
 
-- `2025-10-14T12:52:34Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
 - `2025-10-14T13:04:00Z` — **Sofia Park**: feat: Add Flutter mobile authentication flow
 - `2025-10-14T13:12:21Z` — **Marcus Webb**: feat: Add advanced rate limit tiers per plan
 - `2025-10-14T13:45:19Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 30695 / 37897
 - `2025-10-15T12:31:29Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens in API gateway
 - `2025-10-15T13:48:40Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-10-15T14:12:38Z` — **Marcus Webb**: Add Flutter mobile authentication flow across packages
+- `2025-10-15T14:17:10Z` — **Riley Brooks**: docs: Document mobile release signing process
