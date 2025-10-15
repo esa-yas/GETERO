@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30707
-- when: 2025-10-15T20:03:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30708
+- when: 2025-10-15T20:41:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: 975c717545f20f1123c6f9f7e8a1eeeccf15e3a82c204902647314500eff731e
+- kind: chore
+- message: Upgrade Flutter SDK constraints across packages
+- checksum: 58e217106c6cb76e9b95fbd5e34fc64321a8e5fc63a031391d29af10d20350a0

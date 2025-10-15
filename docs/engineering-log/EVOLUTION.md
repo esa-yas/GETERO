@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30707 / 37897
+Progress: 30708 / 37897
 
-- `2025-10-14T16:50:55Z` — **Hannah Lind**: Update changelog for 4.0 mature release behind feature flag
 - `2025-10-14T17:18:50Z` — **Diego Alvarez**: chore: Bump infrastructure base images
 - `2025-10-14T17:27:16Z` — **Grace Osei**: Add multi-region failover documentation across packages
 - `2025-10-14T18:17:14Z` — **Ava Chen**: Improve operator runbooks for incident response (#4671)
@@ -44,3 +43,4 @@ Progress: 30707 / 37897
 - `2025-10-15T19:20:50Z` — **Hannah Lind**: chore: Upgrade Flutter SDK constraints after incident review
 - `2025-10-15T19:42:32Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan after incident review
 - `2025-10-15T20:03:21Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect after incident review
+- `2025-10-15T20:41:35Z` — **Elena Rossi**: Upgrade Flutter SDK constraints across packages
