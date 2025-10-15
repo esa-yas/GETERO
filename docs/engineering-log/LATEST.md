@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30676
-- when: 2025-10-14T20:52:21Z
+- commit_index: 30677
+- when: 2025-10-15T03:07:57Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path in API gateway
-- checksum: 25c7e1b7341cb1bca4138d0cf083977bdf84fda7648676cc13e4029f4fa087c4
+- kind: chore
+- message: Update CODEOWNERS for mobile team for multi-tenant path
+- checksum: 629a360c69d9629c8c58d9227ea00ec026d92ff7d43e257598e165f7d4866c56
