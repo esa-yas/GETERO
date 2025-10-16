@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30722 / 37897
+Progress: 30723 / 37897
 
-- `2025-10-15T09:21:55Z` — **Hannah Lind**: chore: Bump infrastructure base images
 - `2025-10-15T09:36:36Z` — **Priya Nair**: security: Rotate example secrets and document vault usage
 - `2025-10-15T10:02:42Z` — **Hannah Lind**: perf: Tune connection pools under peak load after incident review
 - `2025-10-15T10:31:27Z` — **Hannah Lind**: security: Enforce step-up auth for role elevation with better error codes
@@ -44,3 +43,4 @@ Progress: 30722 / 37897
 - `2025-10-16T12:10:56Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2025-10-16T12:12:34Z` — **Theo Martin**: Add certificate PDF render pipeline hooks
 - `2025-10-16T12:43:29Z` — **Kai Nakamura**: test: Add chaos suite for redis failover path with better error codes
+- `2025-10-16T13:10:19Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile
