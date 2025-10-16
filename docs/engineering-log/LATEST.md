@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30743
-- when: 2025-10-16T20:10:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30744
+- when: 2025-10-16T20:22:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints behind feature flag
-- checksum: 26d562d43650abb1edfced5e54fb275ada3d1890913ce8c9db73cb6870fa41b2
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect in API gateway
+- checksum: a409e42708f4ac241bd6fec89e914ac5bed175e0d6f6042b0c35a1950d160243
