@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30713
-- when: 2025-10-16T06:56:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30714
+- when: 2025-10-16T07:14:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: a1373e834e5ddbabf91cc8858786684f3e70816c5426e19abd556e2ab6e105ed
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 9be45e72964a193d601d17be1b35b28af0eb55c9748aaa60feb35471c46e32c7
