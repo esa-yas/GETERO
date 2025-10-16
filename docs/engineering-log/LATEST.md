@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30716
-- when: 2025-10-16T08:49:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30717
+- when: 2025-10-16T08:55:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month in API gateway
-- checksum: acf8435b00b6f6bb70afef5757f6b8ddd8db3a417163a222048dd201721257a7
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan behind feature flag
+- checksum: f7b90fd186e30e2bc91727f70dae21a840f8d000ceff29d6c566cfce893abffe
