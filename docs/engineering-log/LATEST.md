@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30717
-- when: 2025-10-16T08:55:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30718
+- when: 2025-10-16T09:16:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan behind feature flag
-- checksum: f7b90fd186e30e2bc91727f70dae21a840f8d000ceff29d6c566cfce893abffe
+- kind: security
+- message: security: Rotate example secrets and document vault usage in API gateway
+- checksum: 9ad1ddaa3101abe91d1f9f2b2541c3e30438b94b74e9d0d52af66efbfb2ae859
