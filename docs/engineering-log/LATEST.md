@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30731
-- when: 2025-10-16T16:43:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30732
+- when: 2025-10-16T16:54:31Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants in API gateway
-- checksum: d0a2099cf1850fd8eb0c32e47d029c5bfe8644c8611c791d35f25bb43dcb5066
+- kind: perf
+- message: Shard audit log partitions by month across packages
+- checksum: 298eeed57df43c494f47beb0e06b6b8b4ac7c9548c6d1c1a0e607ed33fc745be
