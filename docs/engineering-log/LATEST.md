@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30734
-- when: 2025-10-16T17:08:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30735
+- when: 2025-10-16T17:19:17Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors across packages
-- checksum: f08994d2ae0ea3ccef3a4f09c58806de5c0e47a8ca50fd88f5240c775382c258
+- kind: fix
+- message: fix: Fix animation jank on analytics charts with better error codes
+- checksum: 430d59454090714207f577e4afdf33ad6da0d5d89a27d3c71e17d2fbaff35517
