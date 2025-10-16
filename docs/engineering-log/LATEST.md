@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30741
-- when: 2025-10-16T19:54:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30742
+- when: 2025-10-16T20:01:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path behind feature flag
-- checksum: 9817d144ae714ad7de66c11804e7f8b043590beb93c1e1ca0cf31255088cd2b5
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: ad0f2435dfdb8bf34bbb4894661dfb7addf482102e3759c74dbc36d0343fd6e4
