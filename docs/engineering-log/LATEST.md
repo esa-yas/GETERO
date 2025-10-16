@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30746
-- when: 2025-10-16T21:45:40Z
+- commit_index: 30747
+- when: 2025-10-16T23:44:36Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand with better error codes
-- checksum: a10da20ed7228d4e0b5d583d35df83b6718c61683118ff5fc611ad5ea0c33bc7
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 1154bd34b7ccecfa0d390271c3c6ae0a692697574b00533448bdd47687eb2ab4
