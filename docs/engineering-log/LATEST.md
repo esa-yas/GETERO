@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30732
-- when: 2025-10-16T16:54:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30733
+- when: 2025-10-16T16:56:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month across packages
-- checksum: 298eeed57df43c494f47beb0e06b6b8b4ac7c9548c6d1c1a0e607ed33fc745be
+- kind: docs
+- message: Document mobile release signing process after incident review
+- checksum: 44f58461dfb728cca1de16dc3152649dea100afcffa6ae3514077b48472008cd
