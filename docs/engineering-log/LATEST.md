@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30739
-- when: 2025-10-16T19:34:33Z
+- commit_index: 30740
+- when: 2025-10-16T19:43:01Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: f31711a90a4fdadab247364ea988aed2c5593ad40ca3e35df485625872f8ef93
+- kind: feat
+- message: feat: Add customer success health scores in API gateway
+- checksum: e4f7406094f9108b8ea51911d1a8bcdecb171f3d6225a65b6fc2acdf9bc4b8b2
