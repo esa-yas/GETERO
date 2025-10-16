@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30726 / 37897
+Progress: 30727 / 37897
 
-- `2025-10-15T10:33:16Z` — **Hannah Lind**: Improve operator runbooks for incident response after incident review
 - `2025-10-15T10:54:13Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
 - `2025-10-15T11:17:04Z` — **Amira Hassan**: Consolidate entitlement checks across modules across packages
 - `2025-10-15T12:07:44Z` — **Grace Osei**: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 30726 / 37897
 - `2025-10-16T15:16:51Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery across packages
 - `2025-10-16T15:21:30Z` — **Diego Alvarez**: Fix export job memory spike on large tenants (#4725)
 - `2025-10-16T15:22:10Z` — **Sofia Park**: Add chaos suite for redis failover path
+- `2025-10-16T15:37:53Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage
