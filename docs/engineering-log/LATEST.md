@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30724
-- when: 2025-10-16T15:16:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30725
+- when: 2025-10-16T15:21:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: a6f5f87694cbe95a711243ccbdfc04120b908a39a9f85571a489988d32abf64a
+- message: Fix export job memory spike on large tenants (#4725)
+- checksum: aeecbacc18a299b15ae04975975def9dc7275d2cc9867cb77376ee47f6aebaee
