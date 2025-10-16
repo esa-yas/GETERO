@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30744 / 37897
+Progress: 30745 / 37897
 
-- `2025-10-15T19:20:50Z` — **Hannah Lind**: chore: Upgrade Flutter SDK constraints after incident review
 - `2025-10-15T19:42:32Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan after incident review
 - `2025-10-15T20:03:21Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect after incident review
 - `2025-10-15T20:41:35Z` — **Elena Rossi**: Upgrade Flutter SDK constraints across packages
@@ -44,3 +43,4 @@ Progress: 30744 / 37897
 - `2025-10-16T20:01:59Z` — **Sofia Park**: chore: Align semantic version to 4.0.0
 - `2025-10-16T20:10:01Z` — **Grace Osei**: Add contract tests for SCIM endpoints behind feature flag
 - `2025-10-16T20:22:37Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect in API gateway
+- `2025-10-16T20:36:47Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
