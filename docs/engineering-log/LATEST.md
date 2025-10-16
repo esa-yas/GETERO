@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30733
-- when: 2025-10-16T16:56:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30734
+- when: 2025-10-16T17:08:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process after incident review
-- checksum: 44f58461dfb728cca1de16dc3152649dea100afcffa6ae3514077b48472008cd
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors across packages
+- checksum: f08994d2ae0ea3ccef3a4f09c58806de5c0e47a8ca50fd88f5240c775382c258
