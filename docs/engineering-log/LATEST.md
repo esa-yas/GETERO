@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30725
-- when: 2025-10-16T15:21:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30726
+- when: 2025-10-16T15:22:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants (#4725)
-- checksum: aeecbacc18a299b15ae04975975def9dc7275d2cc9867cb77376ee47f6aebaee
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 6142e0e6b89189a110aedb8b1d631e791ff3f2e1288e1093199d2e3de70662aa
