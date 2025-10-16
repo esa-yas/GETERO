@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30730
-- when: 2025-10-16T16:39:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30731
+- when: 2025-10-16T16:43:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 0ab5580ae49a7aa64f0f763e76873c1f9374e901a63107949a446d8eea5c41e4
+- kind: fix
+- message: Fix export job memory spike on large tenants in API gateway
+- checksum: d0a2099cf1850fd8eb0c32e47d029c5bfe8644c8611c791d35f25bb43dcb5066
