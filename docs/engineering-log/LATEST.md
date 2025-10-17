@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30755
-- when: 2025-10-17T08:00:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30756
+- when: 2025-10-17T08:08:49Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow in API gateway
-- checksum: 062b27185c59bbb41f27dab833aa3f7ea0be337ddaeba38e2dcef64a68264e2e
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: a8258cabc965630af20544e566bafa28f3af93514cfa874522d5981cf18a905f
