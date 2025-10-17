@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30752 / 37897
+Progress: 30753 / 37897
 
-- `2025-10-16T06:56:17Z` — **Jonah Blake**: chore: Align semantic version to 4.0.0
 - `2025-10-16T07:14:02Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks
 - `2025-10-16T07:39:46Z` — **Sofia Park**: Add certificate PDF render pipeline hooks
 - `2025-10-16T08:49:27Z` — **Priya Nair**: Shard audit log partitions by month in API gateway
@@ -44,3 +43,4 @@ Progress: 30752 / 37897
 - `2025-10-17T02:51:31Z` — **Riley Brooks**: chore: Update CODEOWNERS for mobile team after incident review
 - `2025-10-17T04:25:49Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-10-17T04:35:22Z` — **Leo Petrov**: feat: Add mobile CRM customer list screens
+- `2025-10-17T05:56:02Z` — **Amira Hassan**: Update changelog for 4.0 mature release with better error codes
