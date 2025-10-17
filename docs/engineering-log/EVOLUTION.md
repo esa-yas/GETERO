@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30770 / 37897
+Progress: 30771 / 37897
 
-- `2025-10-16T16:43:46Z` — **Amira Hassan**: Fix export job memory spike on large tenants in API gateway
 - `2025-10-16T16:54:31Z` — **Jonah Blake**: Shard audit log partitions by month across packages
 - `2025-10-16T16:56:08Z` — **Grace Osei**: Document mobile release signing process after incident review
 - `2025-10-16T17:08:42Z` — **Sofia Park**: refactor: Refactor mobile networking interceptors across packages
@@ -44,3 +43,4 @@ Progress: 30770 / 37897
 - `2025-10-17T11:43:50Z` — **Amira Hassan**: Add Flutter widget tests for login brand
 - `2025-10-17T11:52:33Z` — **Amira Hassan**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2025-10-17T12:17:33Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants behind feature flag
+- `2025-10-17T12:34:09Z` — **Diego Alvarez**: Finalize production readiness guide (#4771)
