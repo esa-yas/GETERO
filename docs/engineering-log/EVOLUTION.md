@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30761 / 37897
+Progress: 30762 / 37897
 
-- `2025-10-16T12:43:29Z` — **Kai Nakamura**: test: Add chaos suite for redis failover path with better error codes
 - `2025-10-16T13:10:19Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-10-16T15:16:51Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery across packages
 - `2025-10-16T15:21:30Z` — **Diego Alvarez**: Fix export job memory spike on large tenants (#4725)
@@ -44,3 +43,4 @@ Progress: 30761 / 37897
 - `2025-10-17T08:57:10Z` — **Elena Rossi**: docs: Improve operator runbooks for incident response behind feature flag
 - `2025-10-17T09:15:45Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect across packages
 - `2025-10-17T09:25:13Z` — **Theo Martin**: Patch dependency CVE in auth crypto stack
+- `2025-10-17T09:34:52Z` — **Kai Nakamura**: Simplify release train documentation structure with better error codes
