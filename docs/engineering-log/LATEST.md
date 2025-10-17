@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30764
-- when: 2025-10-17T10:10:20Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30765
+- when: 2025-10-17T10:34:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide
-- checksum: ef01400430a83d5b37d8951c5321fb45d80860214f0390c5e45cb5b7fe80c6e0
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: ea8bd0a64def61e8366e529cfd21f89ad01c1bfba9abc6e7b3ba35e8259fd538
