@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30781 / 37897
+Progress: 30782 / 37897
 
-- `2025-10-16T20:01:59Z` — **Sofia Park**: chore: Align semantic version to 4.0.0
 - `2025-10-16T20:10:01Z` — **Grace Osei**: Add contract tests for SCIM endpoints behind feature flag
 - `2025-10-16T20:22:37Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2025-10-16T20:36:47Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
@@ -44,3 +43,4 @@ Progress: 30781 / 37897
 - `2025-10-17T16:42:29Z` — **Ava Chen**: perf: Improve CDN cache headers for web assets in API gateway
 - `2025-10-17T17:30:15Z` — **Diego Alvarez**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2025-10-17T17:44:28Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes with better error codes
+- `2025-10-17T18:03:36Z` — **Sofia Park**: chore: Bump infrastructure base images
