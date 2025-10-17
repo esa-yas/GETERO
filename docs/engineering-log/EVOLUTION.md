@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30783 / 37897
+Progress: 30784 / 37897
 
-- `2025-10-16T20:22:37Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2025-10-16T20:36:47Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-10-16T21:45:40Z` — **Kai Nakamura**: test: Add Flutter widget tests for login brand with better error codes
 - `2025-10-16T23:44:36Z` — **Kai Nakamura**: feat: Add chaos testing hooks for notification bus
@@ -44,3 +43,4 @@ Progress: 30783 / 37897
 - `2025-10-17T17:44:28Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-10-17T18:03:36Z` — **Sofia Park**: chore: Bump infrastructure base images
 - `2025-10-17T18:21:17Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile
+- `2025-10-17T18:50:50Z` — **Riley Brooks**: perf: Tune connection pools under peak load

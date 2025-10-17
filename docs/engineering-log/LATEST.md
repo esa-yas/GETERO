@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30783
-- when: 2025-10-17T18:21:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30784
+- when: 2025-10-17T18:50:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: 4c278617e30e330db74a4a96747de485fe15040fe484bfdde6be19ced401b795
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: aea95919c52589d17bfba2007b959df81d1c4db3ba9b1351f3020c5ba2ca903d
