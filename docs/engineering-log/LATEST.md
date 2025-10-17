@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30773
-- when: 2025-10-17T13:13:16Z
+- commit_index: 30774
+- when: 2025-10-17T13:32:40Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: d4b27f9b1d377f48e4eec21ef01db28be6f233bde51c6b475876767e0a30fd4f
+- kind: security
+- message: Patch dependency CVE in auth crypto stack (#4774)
+- checksum: 0cfd00e829acefc66d99f2c9682787d431362dccf6b970bd08cf4ba3156ded18
