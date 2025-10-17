@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30747
-- when: 2025-10-16T23:44:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30748
+- when: 2025-10-17T02:37:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 1154bd34b7ccecfa0d390271c3c6ae0a692697574b00533448bdd47687eb2ab4
+- kind: chore
+- message: Refresh dependency audit suppressions for multi-tenant path
+- checksum: e0cd19ffe3393cee70b081119039649d108c5877c2628d63f21448682f489b07
