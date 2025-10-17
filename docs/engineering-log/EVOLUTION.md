@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30749 / 37897
+Progress: 30750 / 37897
 
-- `2025-10-15T23:34:28Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes
 - `2025-10-16T05:49:59Z` — **Sofia Park**: perf: Tune connection pools under peak load (#4711)
 - `2025-10-16T06:41:32Z` — **Hannah Lind**: feat: Add mobile AI assistant chat UI after incident review
 - `2025-10-16T06:56:17Z` — **Jonah Blake**: chore: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 30749 / 37897
 - `2025-10-16T23:44:36Z` — **Kai Nakamura**: feat: Add chaos testing hooks for notification bus
 - `2025-10-17T02:37:26Z` — **Elena Rossi**: Refresh dependency audit suppressions for multi-tenant path
 - `2025-10-17T02:45:02Z` — **Grace Osei**: feat: Add mobile CRM customer list screens behind feature flag
+- `2025-10-17T02:51:31Z` — **Riley Brooks**: chore: Update CODEOWNERS for mobile team after incident review

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30749
-- when: 2025-10-17T02:45:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30750
+- when: 2025-10-17T02:51:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens behind feature flag
-- checksum: c5c4bf28b7b1206f565f4dbf4852cd2d1b7a2c11c720974220ca00e606ff1330
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team after incident review
+- checksum: 8b64c14618eb15e2135669e5448e1ce1a303aa5417b338e59c562415776c8d0e
