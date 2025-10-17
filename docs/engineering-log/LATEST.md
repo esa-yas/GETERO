@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30758
-- when: 2025-10-17T08:33:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 30759
+- when: 2025-10-17T08:57:10Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: ce6a1b8aa034af59bcd4a68eda965d28d69ffe39755e46ee4cb86c01ee4d0284
+- message: docs: Improve operator runbooks for incident response behind feature flag
+- checksum: 571fc45a7d46eb57f1e9e4cf208334ba89ece2ccc879477f00fbd2a0bd57d3fa
