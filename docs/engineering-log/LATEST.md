@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30751
-- when: 2025-10-17T04:25:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30752
+- when: 2025-10-17T04:35:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants behind feature flag
-- checksum: c76b3a29f5eb9948b8a866f7c512f66473b5095bf8c5b8f4493a437a0f1071d6
+- kind: feat
+- message: feat: Add mobile CRM customer list screens
+- checksum: b074c4a5755b6b14e89f094e8ff69683c951b818684eda6a31c2edead8fc443e
