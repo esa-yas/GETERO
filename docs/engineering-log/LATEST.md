@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30779
-- when: 2025-10-17T16:42:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30780
+- when: 2025-10-17T17:30:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets in API gateway
-- checksum: 0b81901ae8e21bda8c205861fbb5b5e0e0f6740f4673457ea1ea8626d7ce6915
+- kind: test
+- message: test: Add contract tests for SCIM endpoints behind feature flag
+- checksum: 6d0d9056bbbd39a508f051d76e21248285d1953f493adb9d4b969c847cb2de71
