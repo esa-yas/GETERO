@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30765
-- when: 2025-10-17T10:34:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30766
+- when: 2025-10-17T10:40:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: ea8bd0a64def61e8366e529cfd21f89ad01c1bfba9abc6e7b3ba35e8259fd538
+- message: fix: Fix animation jank on analytics charts with better error codes
+- checksum: 5af4c6b5e97443aa0c3c7f8d815cd5b37165d49073e35097cb8832770eaa9a9e
