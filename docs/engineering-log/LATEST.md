@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30782
-- when: 2025-10-17T18:03:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30783
+- when: 2025-10-17T18:21:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 27366884a970aa840bafd779a6d26457544fa231e57d293fde37d773ab719e7d
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 4c278617e30e330db74a4a96747de485fe15040fe484bfdde6be19ced401b795
