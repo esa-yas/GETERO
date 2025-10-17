@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30757
-- when: 2025-10-17T08:11:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30758
+- when: 2025-10-17T08:33:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens for multi-tenant path
-- checksum: 25ea4a312f4b84dbf1b6a05bb4c4ad98f187b5ef5f578e93c91a623293b45a92
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: ce6a1b8aa034af59bcd4a68eda965d28d69ffe39755e46ee4cb86c01ee4d0284
