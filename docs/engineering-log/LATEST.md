@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30753
-- when: 2025-10-17T05:56:02Z
+- commit_index: 30754
+- when: 2025-10-17T06:12:55Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release with better error codes
-- checksum: 9cc0b40a646b42b6a3454d02b1d964447d3a4d9d1523f3bf801f05edb340b51a
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: f6aa83580c7e8214b7e8bb227c2615c5fb355764432efff981e33424a012f407
