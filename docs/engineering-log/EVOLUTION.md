@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30759 / 37897
+Progress: 30760 / 37897
 
-- `2025-10-16T12:10:56Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2025-10-16T12:12:34Z` — **Theo Martin**: Add certificate PDF render pipeline hooks
 - `2025-10-16T12:43:29Z` — **Kai Nakamura**: test: Add chaos suite for redis failover path with better error codes
 - `2025-10-16T13:10:19Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile
@@ -44,3 +43,4 @@ Progress: 30759 / 37897
 - `2025-10-17T08:11:39Z` — **Leo Petrov**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2025-10-17T08:33:21Z` — **Noah Okonkwo**: docs: Finalize production readiness guide
 - `2025-10-17T08:57:10Z` — **Elena Rossi**: docs: Improve operator runbooks for incident response behind feature flag
+- `2025-10-17T09:15:45Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect across packages

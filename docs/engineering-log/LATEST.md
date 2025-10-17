@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30759
-- when: 2025-10-17T08:57:10Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30760
+- when: 2025-10-17T09:15:45Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response behind feature flag
-- checksum: 571fc45a7d46eb57f1e9e4cf208334ba89ece2ccc879477f00fbd2a0bd57d3fa
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect across packages
+- checksum: f41f41ce230a53cf719c83c66556b69c7aae7e576ec88781f1546352f4754bd7
