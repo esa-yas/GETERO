@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30771
-- when: 2025-10-17T12:34:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30772
+- when: 2025-10-17T13:09:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide (#4771)
-- checksum: b9c7acf0d3cd6e64687db990279e68188f41a8ddcb6f059e14f900cf3bed116a
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings (#4772)
+- checksum: 4adba70861933ca102bbf0b39acd4938dc3f8823990a092bd3ae8efdc0451a96
