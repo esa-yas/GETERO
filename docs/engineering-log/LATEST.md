@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30785
-- when: 2025-10-17T19:37:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30786
+- when: 2025-10-17T22:22:15Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants (#4785)
-- checksum: e645ffe22ea0eaa2be36a2c912e51f36a047793eeebcdd90ae0169914db16f63
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: dba4d984f8a8c1e6a4d79637d69788db32a7ae3e319fcd27cbc32eeab1634d12
