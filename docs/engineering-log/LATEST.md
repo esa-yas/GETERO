@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30784
-- when: 2025-10-17T18:50:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30785
+- when: 2025-10-17T19:37:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: aea95919c52589d17bfba2007b959df81d1c4db3ba9b1351f3020c5ba2ca903d
+- kind: fix
+- message: Fix export job memory spike on large tenants (#4785)
+- checksum: e645ffe22ea0eaa2be36a2c912e51f36a047793eeebcdd90ae0169914db16f63
