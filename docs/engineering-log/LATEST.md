@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30754
-- when: 2025-10-17T06:12:55Z
+- commit_index: 30755
+- when: 2025-10-17T08:00:00Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: f6aa83580c7e8214b7e8bb227c2615c5fb355764432efff981e33424a012f407
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow in API gateway
+- checksum: 062b27185c59bbb41f27dab833aa3f7ea0be337ddaeba38e2dcef64a68264e2e

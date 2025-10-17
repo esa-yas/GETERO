@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30754 / 37897
+Progress: 30755 / 37897
 
-- `2025-10-16T07:39:46Z` — **Sofia Park**: Add certificate PDF render pipeline hooks
 - `2025-10-16T08:49:27Z` — **Priya Nair**: Shard audit log partitions by month in API gateway
 - `2025-10-16T08:55:46Z` — **Noah Okonkwo**: feat: Add advanced rate limit tiers per plan behind feature flag
 - `2025-10-16T09:16:50Z` — **Elena Rossi**: security: Rotate example secrets and document vault usage in API gateway
@@ -44,3 +43,4 @@ Progress: 30754 / 37897
 - `2025-10-17T04:35:22Z` — **Leo Petrov**: feat: Add mobile CRM customer list screens
 - `2025-10-17T05:56:02Z` — **Amira Hassan**: Update changelog for 4.0 mature release with better error codes
 - `2025-10-17T06:12:55Z` — **Amira Hassan**: refactor: Normalize observability label cardinality with better error codes
+- `2025-10-17T08:00:00Z` — **Amira Hassan**: feat: Add Flutter mobile authentication flow in API gateway
