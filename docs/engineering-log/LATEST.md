@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30760
-- when: 2025-10-17T09:15:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30761
+- when: 2025-10-17T09:25:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect across packages
-- checksum: f41f41ce230a53cf719c83c66556b69c7aae7e576ec88781f1546352f4754bd7
+- kind: security
+- message: Patch dependency CVE in auth crypto stack
+- checksum: 88532396933e1becabdb0c2c11ea037130dd46b3c1b3143a549d86da90495282
