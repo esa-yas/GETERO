@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30792
-- when: 2025-10-18T16:39:36Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30793
+- when: 2025-10-18T16:53:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 2f67f4c66555d3336a30a1d33cc9a19b495901c1afbb837c7f1ed6d06f027c30
+- message: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
+- checksum: bc4c951a1d5e0023205e8908dce88a79152e805a826601c93cd377338d972f5b
