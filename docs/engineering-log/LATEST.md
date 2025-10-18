@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30794
-- when: 2025-10-18T17:04:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30795
+- when: 2025-10-18T17:52:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: d877f744a476cadbded7740c163a7406a2400ff8c7c5b02e093c0c1b9e0b78b3
+- kind: feat
+- message: feat: Add production readiness checklist automation (#4795)
+- checksum: 7c60ce493b06598248ad6541606c8168bb9e4723ae2dbfe7e5f7128f0ff03ac6
