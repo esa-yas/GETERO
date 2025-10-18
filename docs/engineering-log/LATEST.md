@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30787
-- when: 2025-10-18T05:06:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30788
+- when: 2025-10-18T07:22:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: 10bd0bd87ebdd0907c167be58f759d0b85e34c41a691c45dcd919cd981bc079c
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice (#4788)
+- checksum: 9d1e1a2107411cb0979fed133603105eef0a8b65f0bec463b6c311e24b945b35
