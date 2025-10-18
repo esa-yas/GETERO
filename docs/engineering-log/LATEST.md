@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30793
-- when: 2025-10-18T16:53:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30794
+- when: 2025-10-18T17:04:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
-- checksum: bc4c951a1d5e0023205e8908dce88a79152e805a826601c93cd377338d972f5b
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: d877f744a476cadbded7740c163a7406a2400ff8c7c5b02e093c0c1b9e0b78b3
