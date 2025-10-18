@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30795
-- when: 2025-10-18T17:52:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30796
+- when: 2025-10-18T20:37:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation (#4795)
-- checksum: 7c60ce493b06598248ad6541606c8168bb9e4723ae2dbfe7e5f7128f0ff03ac6
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets behind feature flag
+- checksum: 554d80a3d00a23d602e052486d025cd3182c34c7e49c5fdf46b2542cc0bb6632
