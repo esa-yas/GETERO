@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30814
-- when: 2025-10-20T10:58:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30815
+- when: 2025-10-20T11:08:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens (#4814)
-- checksum: 8ada57512beb8a6923d0e6b285c0ad58529dacfbcc92f12cc8bc97c19a3a8f15
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: e798eed3d101b5a2ac103a249cff554309858769823aab6a42ac3e88c48554e5
