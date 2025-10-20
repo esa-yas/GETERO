@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30816 / 37897
+Progress: 30817 / 37897
 
-- `2025-10-17T14:16:46Z` — **Hannah Lind**: Fix export job memory spike on large tenants with better error codes
 - `2025-10-17T15:55:54Z` — **Sofia Park**: Add Flutter mobile authentication flow across packages
 - `2025-10-17T16:42:29Z` — **Ava Chen**: perf: Improve CDN cache headers for web assets in API gateway
 - `2025-10-17T17:30:15Z` — **Diego Alvarez**: test: Add contract tests for SCIM endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 30816 / 37897
 - `2025-10-20T10:58:04Z` — **Riley Brooks**: Add mobile CRM customer list screens (#4814)
 - `2025-10-20T11:08:50Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants after incident review
 - `2025-10-20T12:05:18Z` — **Grace Osei**: Normalize observability label cardinality across packages
+- `2025-10-20T12:25:38Z` — **Grace Osei**: Align semantic version to 4.0.0 across packages
