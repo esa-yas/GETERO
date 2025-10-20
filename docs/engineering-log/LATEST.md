@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30812
-- when: 2025-10-20T10:16:14Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30813
+- when: 2025-10-20T10:55:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand in API gateway
-- checksum: c3c38f080fa4993ed84db3966c2929e8713b2d49c946fbc6c066f78aba9ef691
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan for multi-tenant path
+- checksum: 7799e618803d37bb3fa8848f062cfd791a0087fa1ba1987d924b25d1e2e1da6f
