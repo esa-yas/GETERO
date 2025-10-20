@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30823
-- when: 2025-10-20T14:12:51Z
+- commit_index: 30824
+- when: 2025-10-20T14:49:09Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: e9b17eecb8ae57482863fab7b6ba82be0e145474b6705732610c1dd0e4561a13
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: eb096b57b95d189a47a0b6ab3cda8674adf0be805ced4b97c8af71aa73b27000
