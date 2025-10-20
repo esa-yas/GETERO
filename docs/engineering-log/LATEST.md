@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30804
-- when: 2025-10-19T22:51:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30805
+- when: 2025-10-20T04:18:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Consolidate entitlement checks across modules (#4804)
-- checksum: 82cf128acc1a2e8606ec15972e85e05b17c29fa9350d9e02fb9d335295577a60
+- message: refactor: Consolidate entitlement checks across modules (#4805)
+- checksum: dede39e27fbebb5a3ebcb2e425e0f9514ab87d3ce100f9e297b21803cad9ca92
