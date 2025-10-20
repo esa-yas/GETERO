@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30826
-- when: 2025-10-20T15:31:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30827
+- when: 2025-10-20T15:31:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: a81497eb60f9d886ec5b45a56f9a746fd8ad0ed00dd57d702a68bfec8d128e76
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 4901733ce18060860a7ef1c451523770140efc5ad1b663379ea0d78226dd8094
