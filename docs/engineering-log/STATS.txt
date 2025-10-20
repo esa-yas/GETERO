@@ -1,5 +1,5 @@
-commits=30810
+commits=30811
 era=3
 year=2025
-kind=docs
-hash=aa579e108eeae712
+kind=security
+hash=3636480d058ad8ba
