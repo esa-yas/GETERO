@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30825
-- when: 2025-10-20T15:08:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30826
+- when: 2025-10-20T15:31:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path in API gateway
-- checksum: 8f830fdeb81f6ddbe66fa77ec6d6f17e69ad664b5541de55004806052bbd290d
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: a81497eb60f9d886ec5b45a56f9a746fd8ad0ed00dd57d702a68bfec8d128e76
