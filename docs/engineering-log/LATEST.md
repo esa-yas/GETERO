@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30820
-- when: 2025-10-20T13:27:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30821
+- when: 2025-10-20T13:52:00Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: 96ddda36d138426c683f79c4232131b4d15069ae063ff5c7d3c54c9d165be4d9
+- kind: docs
+- message: Improve operator runbooks for incident response (#4821)
+- checksum: 2d938533eec1fd422656eeafed772793fefee602b449042728b5f4115c88b91f

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30820 / 37897
+Progress: 30821 / 37897
 
-- `2025-10-17T17:44:28Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-10-17T18:03:36Z` — **Sofia Park**: chore: Bump infrastructure base images
 - `2025-10-17T18:21:17Z` — **Theo Martin**: Deduplicate shared DTO packages for mobile
 - `2025-10-17T18:50:50Z` — **Riley Brooks**: perf: Tune connection pools under peak load
@@ -44,3 +43,4 @@ Progress: 30820 / 37897
 - `2025-10-20T12:26:27Z` — **Jonah Blake**: refactor: Normalize observability label cardinality behind feature flag
 - `2025-10-20T13:22:02Z` — **Sofia Park**: fix: Fix animation jank on analytics charts
 - `2025-10-20T13:27:02Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect after incident review
+- `2025-10-20T13:52:00Z` — **Elena Rossi**: Improve operator runbooks for incident response (#4821)
