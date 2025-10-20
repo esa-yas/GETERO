@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30835
-- when: 2025-10-20T20:42:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30836
+- when: 2025-10-20T23:58:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors behind feature flag
-- checksum: 16948a9cca4a990c956226b63b20959cc8d15ab49d43d4f72d78015c1022f000
+- kind: test
+- message: Add Flutter widget tests for login brand
+- checksum: 3b4823878b8a10656594adbf23ebdd21b593d30a268f326e126664ab49b01048
