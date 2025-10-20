@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30813
-- when: 2025-10-20T10:55:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30814
+- when: 2025-10-20T10:58:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced rate limit tiers per plan for multi-tenant path
-- checksum: 7799e618803d37bb3fa8848f062cfd791a0087fa1ba1987d924b25d1e2e1da6f
+- message: Add mobile CRM customer list screens (#4814)
+- checksum: 8ada57512beb8a6923d0e6b285c0ad58529dacfbcc92f12cc8bc97c19a3a8f15

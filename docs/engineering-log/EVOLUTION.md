@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30813 / 37897
+Progress: 30814 / 37897
 
-- `2025-10-17T13:32:40Z` — **Ava Chen**: Patch dependency CVE in auth crypto stack (#4774)
 - `2025-10-17T13:58:23Z` — **Theo Martin**: perf: Shard audit log partitions by month behind feature flag
 - `2025-10-17T14:09:05Z` — **Ava Chen**: fix: Fix animation jank on analytics charts
 - `2025-10-17T14:16:46Z` — **Hannah Lind**: Fix export job memory spike on large tenants with better error codes
@@ -44,3 +43,4 @@ Progress: 30813 / 37897
 - `2025-10-20T10:08:01Z` — **Priya Nair**: security: Enforce step-up auth for role elevation
 - `2025-10-20T10:16:14Z` — **Priya Nair**: test: Add Flutter widget tests for login brand in API gateway
 - `2025-10-20T10:55:55Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan for multi-tenant path
+- `2025-10-20T10:58:04Z` — **Riley Brooks**: Add mobile CRM customer list screens (#4814)
