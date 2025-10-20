@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30824 / 37897
+Progress: 30825 / 37897
 
-- `2025-10-17T19:37:23Z` — **Kai Nakamura**: Fix export job memory spike on large tenants (#4785)
 - `2025-10-17T22:22:15Z` — **Jonah Blake**: Consolidate entitlement checks across modules
 - `2025-10-18T05:06:22Z` — **Jonah Blake**: chore: Update CODEOWNERS for mobile team
 - `2025-10-18T07:22:03Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice (#4788)
@@ -44,3 +43,4 @@ Progress: 30824 / 37897
 - `2025-10-20T13:55:53Z` — **Hannah Lind**: test: Add chaos suite for redis failover path across packages
 - `2025-10-20T14:12:51Z` — **Diego Alvarez**: Add enterprise SCIM user provisioning stub
 - `2025-10-20T14:49:09Z` — **Diego Alvarez**: Enforce step-up auth for role elevation
+- `2025-10-20T15:08:57Z` — **Kai Nakamura**: test: Add chaos suite for redis failover path in API gateway
