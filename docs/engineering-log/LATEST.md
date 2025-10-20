@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30809
-- when: 2025-10-20T08:51:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30810
+- when: 2025-10-20T09:34:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests behind feature flag
-- checksum: 69921907aff95f301d5405a6c9466b3de887ad22c742d8ecf57b44b806a56f4b
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice in API gateway
+- checksum: aa579e108eeae71217b7e17c788bd825189d113a36fc0891a38244067221cf75
