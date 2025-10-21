@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30854
-- when: 2025-10-21T13:38:35Z
+- commit_index: 30855
+- when: 2025-10-21T13:41:52Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts in API gateway
-- checksum: d7c186118ae8b2cc740fc140fe5abd078bdbd507ff559f353083e6655ac51032
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 1308764cb87a9b9a507202a8eec3b702b269770db09c497b8efe3d5ce881ec51
