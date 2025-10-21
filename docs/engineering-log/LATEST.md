@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30863
-- when: 2025-10-21T18:21:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30864
+- when: 2025-10-21T19:16:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming (#4863)
-- checksum: eb109a5e2b2df498e58fedd023adf64d62be94c99fc26ef2dd958b7abe646a47
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile (#4864)
+- checksum: 9ffb8fb6656caf15513201093a7b739fb9563b063c20210165bd263a68e2d72d
