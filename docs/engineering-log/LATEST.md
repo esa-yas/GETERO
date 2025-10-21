@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30867
-- when: 2025-10-21T21:25:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30868
+- when: 2025-10-21T23:57:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add customer success health scores
-- checksum: 9e3d91d6a6f7a637c5fd3e12c75a7b94d25e39ac5c7ec937f31d759b20b9e6d5
+- message: feat: Add session device management policies
+- checksum: 154ccb7640c95efdd3a3cd21a046dec99beaca8f3cb28e5929530c0f53bd9997
