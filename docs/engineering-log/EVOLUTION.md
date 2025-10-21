@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30838 / 37897
+Progress: 30839 / 37897
 
-- `2025-10-19T08:02:24Z` — **Ava Chen**: Simplify release train documentation structure
 - `2025-10-19T09:27:38Z` — **Ava Chen**: security: Enforce step-up auth for role elevation behind feature flag
 - `2025-10-19T12:00:44Z` — **Ava Chen**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2025-10-19T13:21:42Z` — **Amira Hassan**: Add virus-scan hook interface for uploads
@@ -44,3 +43,4 @@ Progress: 30838 / 37897
 - `2025-10-20T23:58:27Z` — **Diego Alvarez**: Add Flutter widget tests for login brand
 - `2025-10-21T01:23:19Z` — **Diego Alvarez**: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-10-21T03:06:35Z` — **Kai Nakamura**: Add chaos suite for redis failover path with better error codes
+- `2025-10-21T03:40:09Z` — **Priya Nair**: Update CODEOWNERS for mobile team

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30838
-- when: 2025-10-21T03:06:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30839
+- when: 2025-10-21T03:40:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path with better error codes
-- checksum: 3ca3ececc03b3d9fcf1e50e6af23b8198081943b9f7dea6bead61b922fc26a9c
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: a46426bcba5bbec0a4b5418d5ab97274d70a9432e4cf68b25bf996bdb07b6606
