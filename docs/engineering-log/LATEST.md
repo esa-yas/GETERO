@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30855
-- when: 2025-10-21T13:41:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30856
+- when: 2025-10-21T13:52:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 1308764cb87a9b9a507202a8eec3b702b269770db09c497b8efe3d5ce881ec51
+- kind: feat
+- message: Add bulk data export jobs with audit trail
+- checksum: 7a737552a18e7ce3f1b013e89c16bbb528cdfc6b53c17c97273f08dc79c66f23
