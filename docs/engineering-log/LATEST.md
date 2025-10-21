@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30852
-- when: 2025-10-21T12:22:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30853
+- when: 2025-10-21T13:37:44Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile after incident review
-- checksum: 46bbcd63cd6b04c861cea1978d8bf050516924954f8fdb5e95210d76ec0646be
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 476302f6b73ded564fc35a8e014a7c23f1dfc713c2c1f6e7c9e0eedb7a316900
