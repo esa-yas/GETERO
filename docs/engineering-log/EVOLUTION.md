@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30853 / 37897
+Progress: 30854 / 37897
 
-- `2025-10-20T10:58:04Z` — **Riley Brooks**: Add mobile CRM customer list screens (#4814)
 - `2025-10-20T11:08:50Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants after incident review
 - `2025-10-20T12:05:18Z` — **Grace Osei**: Normalize observability label cardinality across packages
 - `2025-10-20T12:25:38Z` — **Grace Osei**: Align semantic version to 4.0.0 across packages
@@ -44,3 +43,4 @@ Progress: 30853 / 37897
 - `2025-10-21T12:05:40Z` — **Grace Osei**: security: Rotate example secrets and document vault usage behind feature flag
 - `2025-10-21T12:22:09Z` — **Kai Nakamura**: test: Add e2e smoke for production compose profile after incident review
 - `2025-10-21T13:37:44Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout
+- `2025-10-21T13:38:35Z` — **Jonah Blake**: Fix animation jank on analytics charts in API gateway

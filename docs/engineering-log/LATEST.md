@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30853
-- when: 2025-10-21T13:37:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30854
+- when: 2025-10-21T13:38:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 476302f6b73ded564fc35a8e014a7c23f1dfc713c2c1f6e7c9e0eedb7a316900
+- message: Fix animation jank on analytics charts in API gateway
+- checksum: d7c186118ae8b2cc740fc140fe5abd078bdbd507ff559f353083e6655ac51032
