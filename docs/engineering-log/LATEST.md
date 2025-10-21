@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30864
-- when: 2025-10-21T19:16:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30865
+- when: 2025-10-21T19:46:03Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile (#4864)
-- checksum: 9ffb8fb6656caf15513201093a7b739fb9563b063c20210165bd263a68e2d72d
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 5cb4018d3e0a649ab897711f819a3924ecc36f34ae398266dc75c772e046c8dd
