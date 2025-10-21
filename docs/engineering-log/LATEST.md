@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30850
-- when: 2025-10-21T11:17:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30851
+- when: 2025-10-21T12:05:40Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: 365b9bf98906177208435609a5d2f43507ad555332496cdd3a5763e0067908a9
+- kind: security
+- message: security: Rotate example secrets and document vault usage behind feature flag
+- checksum: 2a9dee93d28488deaab5e13015b8a7382f02b925f608059b6d25489dc7503ad4
