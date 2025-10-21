@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30856 / 37897
+Progress: 30857 / 37897
 
-- `2025-10-20T12:25:38Z` — **Grace Osei**: Align semantic version to 4.0.0 across packages
 - `2025-10-20T12:26:27Z` — **Jonah Blake**: refactor: Normalize observability label cardinality behind feature flag
 - `2025-10-20T13:22:02Z` — **Sofia Park**: fix: Fix animation jank on analytics charts
 - `2025-10-20T13:27:02Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect after incident review
@@ -44,3 +43,4 @@ Progress: 30856 / 37897
 - `2025-10-21T13:38:35Z` — **Jonah Blake**: Fix animation jank on analytics charts in API gateway
 - `2025-10-21T13:41:52Z` — **Jonah Blake**: refactor: Consolidate entitlement checks across modules
 - `2025-10-21T13:52:28Z` — **Marcus Webb**: Add bulk data export jobs with audit trail
+- `2025-10-21T14:05:16Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect with better error codes
