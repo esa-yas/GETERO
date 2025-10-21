@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30851
-- when: 2025-10-21T12:05:40Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30852
+- when: 2025-10-21T12:22:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage behind feature flag
-- checksum: 2a9dee93d28488deaab5e13015b8a7382f02b925f608059b6d25489dc7503ad4
+- kind: test
+- message: test: Add e2e smoke for production compose profile after incident review
+- checksum: 46bbcd63cd6b04c861cea1978d8bf050516924954f8fdb5e95210d76ec0646be
