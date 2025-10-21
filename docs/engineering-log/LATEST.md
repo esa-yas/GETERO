@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30860
-- when: 2025-10-21T17:16:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30861
+- when: 2025-10-21T17:44:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect after incident review
-- checksum: 4732fab1d295ba6ce69264eb72229b65500e0a5fe44ddf47963afcaca9f5c68a
+- kind: feat
+- message: feat: Add customer success health scores
+- checksum: 82541c6f5aa37e42a391a2200db6e4eb5d594be2484f679d4cdde29f55a178a3
