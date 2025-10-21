@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30841
-- when: 2025-10-21T07:13:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30842
+- when: 2025-10-21T07:53:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: 1ca95064c75a86673a9fb85c863db785a97f42fd853dcc850608315b7ee034bc
+- kind: security
+- message: security: Enforce step-up auth for role elevation across packages
+- checksum: ebf7de38675c6f0c92cb91901d7cdfbf9a9d0be06ef5516b24aa67522538951d
