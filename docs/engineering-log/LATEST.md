@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30887
-- when: 2025-10-22T13:36:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30888
+- when: 2025-10-22T13:40:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: b4aeb3a32afd3d97b95e2990955f7eb791237fee7c2c9bd132f077a43c33b00c
+- kind: test
+- message: test: Add e2e smoke for production compose profile in API gateway
+- checksum: 17ac705ed5c488ba5bdd04fe8d7edf06be1857ae2d78f5903b12de8079f0fd9e
