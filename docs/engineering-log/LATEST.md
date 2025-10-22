@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30886
-- when: 2025-10-22T13:10:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30887
+- when: 2025-10-22T13:36:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load (#4886)
-- checksum: cddf3040c74e95d075af9ee22c98b722b75dc05c328665c4061eb0d394822238
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: b4aeb3a32afd3d97b95e2990955f7eb791237fee7c2c9bd132f077a43c33b00c
