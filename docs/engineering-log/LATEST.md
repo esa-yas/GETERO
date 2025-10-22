@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30871
-- when: 2025-10-22T07:09:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30872
+- when: 2025-10-22T07:19:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide (#4871)
-- checksum: 2403cb80bb7f32b9f9b05914662882308bb52b7216066efad3d24b99e0437063
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 7adcc27f17690284931b5f587e3d4659f20fdf401f25af25f249ef69ed9cb218
