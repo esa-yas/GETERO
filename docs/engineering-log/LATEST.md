@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30890
-- when: 2025-10-22T17:06:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30891
+- when: 2025-10-22T17:20:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: test
-- message: Add chaos suite for redis failover path behind feature flag
-- checksum: df68f0d7719a31e24358fa45b26589a3569d7a749eb2cdb392db9d06ff360ccc
+- message: test: Add Flutter widget tests for login brand across packages
+- checksum: 9acbc773571574bf5f25f7ec0bf0a609d215a5c012174bd27785024186dd953b
