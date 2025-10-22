@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30891
-- when: 2025-10-22T17:20:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30892
+- when: 2025-10-22T17:35:07Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand across packages
-- checksum: 9acbc773571574bf5f25f7ec0bf0a609d215a5c012174bd27785024186dd953b
+- kind: feat
+- message: Add multi-region failover documentation (#4892)
+- checksum: 84fff6e54dd4a078b760fa80ccf7452ecc244b0327d6eedde6515b883c41c841
