@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30868
-- when: 2025-10-21T23:57:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30869
+- when: 2025-10-22T00:58:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add session device management policies
-- checksum: 154ccb7640c95efdd3a3cd21a046dec99beaca8f3cb28e5929530c0f53bd9997
+- message: feat: Add chaos testing hooks for notification bus after incident review
+- checksum: aaa14dda4cb35c50cf8d1232fa6d182af438e5d2f6131a2cc818fd73d3730c7d
