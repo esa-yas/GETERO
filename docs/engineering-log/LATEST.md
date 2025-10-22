@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30879
-- when: 2025-10-22T09:51:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30880
+- when: 2025-10-22T10:03:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 in API gateway
-- checksum: 8e9e15a112d5d99461239dab8b23148752309af11e6cb7509a17f57213496668
+- kind: perf
+- message: Shard audit log partitions by month with better error codes
+- checksum: aa7531b95502a133c0a5a93e2bf341b26766eee9e236aab8aeb2f61c1069772f
