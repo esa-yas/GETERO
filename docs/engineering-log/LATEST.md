@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30877
-- when: 2025-10-22T08:30:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30878
+- when: 2025-10-22T09:43:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings (#4877)
-- checksum: 8806e7e2c59df9aacd118fbf11463ef21b83c94b4f5041b45e32d041019c543b
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: dffcad82988778d0c8c902a0c8a33c37d960253c17d286d67a38a3c843cef370
