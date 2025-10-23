@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30906
-- when: 2025-10-23T07:37:41Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30907
+- when: 2025-10-23T08:23:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests in API gateway
-- checksum: 5f5d3168bc8ae8f0e1195bd17d88461cfc544ed092ce8acb5b4709d01926bb8e
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 4db176c970f67eb865603d242fce8b10f4c5bedb3ed58e15f03b8d81a480305b
