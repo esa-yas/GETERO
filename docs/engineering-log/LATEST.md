@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30929
-- when: 2025-10-23T16:32:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30930
+- when: 2025-10-23T16:33:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: f1b5441919e7a8f7e5dd2d45f75d0cfab56a35e3fe7ae5c5efdb3514b1862ea4
+- message: test: Expand security regression pack for RBAC
+- checksum: 00ee1e8e76f88ed8db286d856434dccbc7f117633bc3716e003a8ad1654c990c
