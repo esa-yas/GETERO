@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30915
-- when: 2025-10-23T10:45:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 30916
+- when: 2025-10-23T10:59:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice across packages
-- checksum: a41236c80be28e83e890f03b55bc7733f9b7d1c7a5b7010ca292a95a5d102167
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 41097c8f801aa6442105e7839a8298d701f72a6d537562e8e74520c3a608c8f5
