@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30917
-- when: 2025-10-23T11:23:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30918
+- when: 2025-10-23T11:31:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints with better error codes
-- checksum: e10835b5f034bd2b00d4c7a482d80536e72d0e849922f33daa0b36f3c2e246cd
+- kind: docs
+- message: docs: Improve operator runbooks for incident response after incident review
+- checksum: 13d7e882a1db5c148f842e5c0af023077d0ebc460ad41b714959aceb8e530958
