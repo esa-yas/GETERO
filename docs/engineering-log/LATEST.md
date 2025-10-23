@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30901
-- when: 2025-10-22T20:59:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30902
+- when: 2025-10-23T02:32:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: d55ce66489514b2a833420125475388ce80569210e74ed4ae43c8cd113027f52
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 1081af952ac3fdd56a00f0738c51045f2442a3d2da65b89cb47207dd24ec3d4c
