@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30923
-- when: 2025-10-23T14:12:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30924
+- when: 2025-10-23T14:31:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings
-- checksum: d09c39201a03cca4001d4ff6671f5a57fa4f5b6e09e2c4a6528dc23638e2a3ce
+- kind: docs
+- message: docs: Finalize production readiness guide across packages
+- checksum: f5a55d372eaf40e21d6216c5f9912c0ae22cac1b853ec83e9ce1590e7ca1852f
