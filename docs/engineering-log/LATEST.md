@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30925
-- when: 2025-10-23T14:47:25Z
+- commit_index: 30926
+- when: 2025-10-23T15:44:30Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC in API gateway
-- checksum: c9c62e543b2863cdaf56365403f5f99b078e9e80c7c706385e8a9668fb8ce7d6
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan after incident review
+- checksum: a925e0d2090cbe7e5b02fa1cfed28b355280ed9ca69da1e52bdf5377fdbc312e
