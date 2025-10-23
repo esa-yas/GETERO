@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30935
-- when: 2025-10-23T18:47:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30936
+- when: 2025-10-23T18:51:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 687741f9c89ee09ff57e78ae228ba094480a461025afafe5fc2d88a5453ff205
+- kind: chore
+- message: Bump infrastructure base images with better error codes
+- checksum: 1d699d59e4af0930bffa350f64072691a2df25bc5273b9dc5105dfe3602a1089
