@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30934
-- when: 2025-10-23T17:46:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30935
+- when: 2025-10-23T18:47:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: bc924f005b7772a52ac5c7f88d4a517423815682a2cf9ca0c43900d345a5b046
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: 687741f9c89ee09ff57e78ae228ba094480a461025afafe5fc2d88a5453ff205
