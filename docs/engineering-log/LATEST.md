@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30924
-- when: 2025-10-23T14:31:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30925
+- when: 2025-10-23T14:47:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide across packages
-- checksum: f5a55d372eaf40e21d6216c5f9912c0ae22cac1b853ec83e9ce1590e7ca1852f
+- kind: test
+- message: test: Expand security regression pack for RBAC in API gateway
+- checksum: c9c62e543b2863cdaf56365403f5f99b078e9e80c7c706385e8a9668fb8ce7d6
