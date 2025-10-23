@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30910
-- when: 2025-10-23T09:08:38Z
+- commit_index: 30911
+- when: 2025-10-23T09:11:49Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path across packages
-- checksum: 91f8aec30d4b25c7dbbc20f4560063a88e85a2b112aa31fcdfda3a39c56a6085
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 577aed0925a6e58fea46562dac7f3ba277fd6fc3e8ec2271af08b5d73bbb2579
