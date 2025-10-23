@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30941
-- when: 2025-10-23T20:24:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30942
+- when: 2025-10-23T20:47:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions across packages
-- checksum: 4fb3448d5cf113f9c6f57d9ffe352de33fce6bf86f26bae7766f980d2a117c14
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 1d253bba2d67daf6e97e563a9e1e66906068eeb18b927b064dc9fc2923d09881
