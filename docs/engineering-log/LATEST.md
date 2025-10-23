@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30932
-- when: 2025-10-23T16:45:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30933
+- when: 2025-10-23T17:29:59Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: c50692c45ef48c5885fa7ecff8b6bf16ac26c20376b900bd013fdcc1c35841aa
+- kind: feat
+- message: Add bulk data export jobs with audit trail with better error codes
+- checksum: 0f7f3e881d05bc8b5ef0cf1f754f58ea4c465c6e8b7551cef247158e1c0b2586
