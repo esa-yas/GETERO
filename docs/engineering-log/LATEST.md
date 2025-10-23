@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30905
-- when: 2025-10-23T07:27:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30906
+- when: 2025-10-23T07:37:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 407b19135a2ae81c828c5d4e14d52f22532c8a61cab6a5da52cfb1861ef60c0f
+- kind: security
+- message: security: Strengthen tenant isolation integration tests in API gateway
+- checksum: 5f5d3168bc8ae8f0e1195bd17d88461cfc544ed092ce8acb5b4709d01926bb8e
