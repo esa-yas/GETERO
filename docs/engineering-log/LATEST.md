@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30930
-- when: 2025-10-23T16:33:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30931
+- when: 2025-10-23T16:44:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 00ee1e8e76f88ed8db286d856434dccbc7f117633bc3716e003a8ad1654c990c
+- message: test: Add chaos suite for redis failover path in API gateway
+- checksum: 446c1c0439497f9ccfd6c1b8b2b75fd7f992b13d12f5a999acae5c474eaa92bb
