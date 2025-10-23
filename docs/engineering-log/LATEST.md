@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30911
-- when: 2025-10-23T09:11:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 30912
+- when: 2025-10-23T09:26:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 577aed0925a6e58fea46562dac7f3ba277fd6fc3e8ec2271af08b5d73bbb2579
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: a24ecc1c293d447c78c38cc667902ffc0677d5dce1937f30a34ca397771a17e6
