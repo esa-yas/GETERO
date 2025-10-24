@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30961
-- when: 2025-10-24T12:58:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 30962
+- when: 2025-10-24T14:45:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 3a07a9695a196581fe7e9b34e0f5c8952af632fb8148c0b5e43c62051b9d58f9
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: 7b83fabf8171ec755b64b00f9ce28731b1abd9c0f8037fdf8d068e591f0202d0

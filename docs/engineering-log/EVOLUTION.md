@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30961 / 37897
+Progress: 30962 / 37897
 
-- `2025-10-23T13:50:23Z` — **Jonah Blake**: Fix duplicate push notification delivery with better error codes
 - `2025-10-23T14:12:43Z` — **Hannah Lind**: Add advanced SSO OIDC enterprise mappings
 - `2025-10-23T14:31:39Z` — **Leo Petrov**: docs: Finalize production readiness guide across packages
 - `2025-10-23T14:47:25Z` — **Sofia Park**: test: Expand security regression pack for RBAC in API gateway
@@ -44,3 +43,4 @@ Progress: 30961 / 37897
 - `2025-10-24T11:14:47Z` — **Amira Hassan**: perf: Improve CDN cache headers for web assets
 - `2025-10-24T11:28:24Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-10-24T12:58:16Z` — **Sofia Park**: docs: Document mobile release signing process
+- `2025-10-24T14:45:40Z` — **Riley Brooks**: Optimize large-tenant CRM export streaming
