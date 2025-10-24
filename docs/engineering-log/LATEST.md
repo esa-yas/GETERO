@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30963
-- when: 2025-10-24T14:48:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30964
+- when: 2025-10-24T15:18:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: a897f23bcde3a5aa1901e193cf39f1dded55427403ae2e1be7bdad9a0a6b5136
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 8a417e62cec74f970eb24cdfada8ba22b50d1b03fe940918c15d69dce2bd7241
