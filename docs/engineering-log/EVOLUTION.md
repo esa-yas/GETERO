@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30947 / 37897
+Progress: 30948 / 37897
 
-- `2025-10-23T08:52:06Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand with better error codes
 - `2025-10-23T09:05:24Z` — **Marcus Webb**: Deduplicate shared DTO packages for mobile in API gateway
 - `2025-10-23T09:08:38Z` — **Diego Alvarez**: Add chaos suite for redis failover path across packages
 - `2025-10-23T09:11:49Z` — **Diego Alvarez**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 30947 / 37897
 - `2025-10-23T23:02:40Z` — **Amira Hassan**: fix: Fix Flutter secure storage wipe on logout
 - `2025-10-24T02:25:12Z` — **Hannah Lind**: fix: Fix animation jank on analytics charts
 - `2025-10-24T03:43:36Z` — **Hannah Lind**: chore: Refresh dependency audit suppressions for multi-tenant path
+- `2025-10-24T05:11:22Z` — **Ava Chen**: Fix mobile deep-link auth redirect
