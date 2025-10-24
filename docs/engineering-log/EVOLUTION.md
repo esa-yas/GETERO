@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30954 / 37897
+Progress: 30955 / 37897
 
-- `2025-10-23T10:45:54Z` — **Marcus Webb**: Clarify simulated timeline educational notice across packages
 - `2025-10-23T10:59:47Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout
 - `2025-10-23T11:23:52Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints with better error codes
 - `2025-10-23T11:31:57Z` — **Diego Alvarez**: docs: Improve operator runbooks for incident response after incident review
@@ -44,3 +43,4 @@ Progress: 30954 / 37897
 - `2025-10-24T09:02:36Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
 - `2025-10-24T09:21:45Z` — **Riley Brooks**: Add advanced rate limit tiers per plan after incident review
 - `2025-10-24T09:30:58Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- `2025-10-24T09:34:11Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks in API gateway
