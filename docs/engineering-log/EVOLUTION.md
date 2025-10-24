@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30956 / 37897
+Progress: 30957 / 37897
 
-- `2025-10-23T11:23:52Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints with better error codes
 - `2025-10-23T11:31:57Z` — **Diego Alvarez**: docs: Improve operator runbooks for incident response after incident review
 - `2025-10-23T13:04:15Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout across packages
 - `2025-10-23T13:20:18Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions
@@ -44,3 +43,4 @@ Progress: 30956 / 37897
 - `2025-10-24T09:30:58Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-10-24T09:34:11Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks in API gateway
 - `2025-10-24T09:34:12Z` — **Noah Okonkwo**: refactor: Consolidate entitlement checks across modules
+- `2025-10-24T09:36:59Z` — **Leo Petrov**: refactor: Simplify release train documentation structure
