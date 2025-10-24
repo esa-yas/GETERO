@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30957
-- when: 2025-10-24T09:36:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30958
+- when: 2025-10-24T10:35:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: b20537d8be724c9cd0442501ebcee7dc3e73fa9436968c4118005a7a13f355ce
+- kind: docs
+- message: docs: Improve operator runbooks for incident response with better error codes
+- checksum: 7f96b69c4ca4434cba3b72c9181b067547a99bdb0b634638b40e7e5ab000ddea
