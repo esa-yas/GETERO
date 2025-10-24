@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30966
-- when: 2025-10-24T17:00:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 30967
+- when: 2025-10-24T17:43:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team in API gateway
-- checksum: 575f10560ee4d66345d0b0b8c5e6299532ebce48b7352f63a0f9468aa9073251
+- kind: feat
+- message: feat: Add mobile CRM customer list screens
+- checksum: d0a31943e05bf5c3ac6248f19f1004332564c1fed405904432cdc129ea1a2015

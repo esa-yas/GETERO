@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30966 / 37897
+Progress: 30967 / 37897
 
-- `2025-10-23T16:15:00Z` — **Priya Nair**: chore: Refresh dependency audit suppressions for multi-tenant path
 - `2025-10-23T16:31:01Z` — **Diego Alvarez**: chore: Refresh dependency audit suppressions
 - `2025-10-23T16:32:23Z` — **Priya Nair**: test: Add e2e smoke for production compose profile
 - `2025-10-23T16:33:09Z` — **Jonah Blake**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 30966 / 37897
 - `2025-10-24T15:18:57Z` — **Priya Nair**: security: Enforce step-up auth for role elevation
 - `2025-10-24T15:32:22Z` — **Priya Nair**: test: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-10-24T17:00:14Z` — **Jonah Blake**: chore: Update CODEOWNERS for mobile team in API gateway
+- `2025-10-24T17:43:16Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens
