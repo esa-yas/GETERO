@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30950 / 37897
+Progress: 30951 / 37897
 
-- `2025-10-23T09:11:49Z` — **Diego Alvarez**: feat: Add enterprise SCIM user provisioning stub
 - `2025-10-23T09:26:26Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-10-23T10:15:10Z` — **Sofia Park**: feat: Add Flutter mobile authentication flow in API gateway
 - `2025-10-23T10:33:10Z` — **Sofia Park**: Improve CDN cache headers for web assets with better error codes
@@ -44,3 +43,4 @@ Progress: 30950 / 37897
 - `2025-10-24T05:11:22Z` — **Ava Chen**: Fix mobile deep-link auth redirect
 - `2025-10-24T05:22:37Z` — **Noah Okonkwo**: docs: Document mobile release signing process in API gateway
 - `2025-10-24T08:07:13Z` — **Sofia Park**: Add Flutter widget tests for login brand
+- `2025-10-24T08:27:13Z` — **Noah Okonkwo**: Expand security regression pack for RBAC behind feature flag
