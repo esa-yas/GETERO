@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30951 / 37897
+Progress: 30952 / 37897
 
-- `2025-10-23T09:26:26Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2025-10-23T10:15:10Z` — **Sofia Park**: feat: Add Flutter mobile authentication flow in API gateway
 - `2025-10-23T10:33:10Z` — **Sofia Park**: Improve CDN cache headers for web assets with better error codes
 - `2025-10-23T10:45:54Z` — **Marcus Webb**: Clarify simulated timeline educational notice across packages
@@ -44,3 +43,4 @@ Progress: 30951 / 37897
 - `2025-10-24T05:22:37Z` — **Noah Okonkwo**: docs: Document mobile release signing process in API gateway
 - `2025-10-24T08:07:13Z` — **Sofia Park**: Add Flutter widget tests for login brand
 - `2025-10-24T08:27:13Z` — **Noah Okonkwo**: Expand security regression pack for RBAC behind feature flag
+- `2025-10-24T09:02:36Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
