@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30973 / 37897
+Progress: 30974 / 37897
 
-- `2025-10-23T17:46:51Z` — **Theo Martin**: Improve CDN cache headers for web assets
 - `2025-10-23T18:47:03Z` — **Sofia Park**: perf: Optimize large-tenant CRM export streaming
 - `2025-10-23T18:51:21Z` — **Leo Petrov**: Bump infrastructure base images with better error codes
 - `2025-10-23T19:17:56Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules (#4937)
@@ -44,3 +43,4 @@ Progress: 30973 / 37897
 - `2025-10-24T19:24:46Z` — **Kai Nakamura**: Add advanced SSO OIDC enterprise mappings after incident review
 - `2025-10-24T20:18:43Z` — **Ava Chen**: Update changelog for 4.0 mature release behind feature flag
 - `2025-10-24T20:34:35Z` — **Sofia Park**: feat: Add Flutter mobile authentication flow in API gateway
+- `2025-10-24T20:53:56Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
