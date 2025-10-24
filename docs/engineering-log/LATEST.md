@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30965
-- when: 2025-10-24T15:32:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30966
+- when: 2025-10-24T17:00:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: 4f15295b5acfeb36b9040b0bd070f168da7d186cb9aef53875c3a81ba81e3601
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team in API gateway
+- checksum: 575f10560ee4d66345d0b0b8c5e6299532ebce48b7352f63a0f9468aa9073251
