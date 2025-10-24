@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30960
-- when: 2025-10-24T11:28:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30961
+- when: 2025-10-24T12:58:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants behind feature flag
-- checksum: 0a75d83d2bee50520440ef82019456e56052c279c1be56816e9c78ecee20caad
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 3a07a9695a196581fe7e9b34e0f5c8952af632fb8148c0b5e43c62051b9d58f9
