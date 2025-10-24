@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30952
-- when: 2025-10-24T09:02:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 30953
+- when: 2025-10-24T09:21:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 25f3ae011a1e04f3cc88006b087d6515832db126bac1fe5a5853bdb0b9848f37
+- kind: feat
+- message: Add advanced rate limit tiers per plan after incident review
+- checksum: 7d7a0b9a4f7bc4bdda0a8ca79a7fe4c94bc647f554d647c4a80b1cd7251b41f5
