@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30945
-- when: 2025-10-23T23:02:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 30946
+- when: 2025-10-24T02:25:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 3a0accc5ede881316be4994ee730f0d50d312e4151480c47d889ea0b5f18bc09
+- message: fix: Fix animation jank on analytics charts
+- checksum: 7f767bb4fba1cdc91d12f4866152881a83724c0fd4f9e70c1b3d7c6dc2461633
