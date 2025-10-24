@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30970
-- when: 2025-10-24T18:33:46Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 30971
+- when: 2025-10-24T19:24:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings across packages
-- checksum: f5c4737924bad6e6994067b3fd51b6c1fe0e850eb906bf74f62477ee511d7238
+- message: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: fb69da107e00723142330cef6b463740f061caf5a9306f519dd43883a1826338
