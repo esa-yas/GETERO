@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30977
-- when: 2025-10-25T03:37:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30978
+- when: 2025-10-25T16:36:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation
-- checksum: 0207cca0118cdb6c76cd6c629fd96e35b7a797ef6a88bcee5e8a37dfbc1e7f2a
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: a408237002aedaf20bbaa4d4aef84e95932ea4e460d28183d528c5340b570e66
