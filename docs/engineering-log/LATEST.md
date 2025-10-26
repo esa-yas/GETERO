@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30983
-- when: 2025-10-26T07:26:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 30984
+- when: 2025-10-26T08:12:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 292f94a9b2fb036ea54ba90016ff7bad978c61e83e29d56976a4c235cc310eee
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: e24d39d8177fb918b0e2854a767e39fc65a4505590f1d32167ef238625287c5e
