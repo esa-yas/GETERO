@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30985
-- when: 2025-10-26T10:06:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 30986
+- when: 2025-10-26T11:56:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail behind feature flag
-- checksum: a3f95531bcfe6265304fe6b69ad58b819616116c496d7afb531af12e3e21fe2a
+- message: feat: Add multi-region failover documentation
+- checksum: b652905def59fd45ea3c59dfb979aa9d8b6b5d7e365936761f2397733b2c283c
