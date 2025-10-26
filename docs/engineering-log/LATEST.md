@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30982
-- when: 2025-10-26T07:07:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 30983
+- when: 2025-10-26T07:26:28Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: 215975d1cc010fe789be8e01c944462a2c61aa620efc4c978bbbc2f0069088df
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 292f94a9b2fb036ea54ba90016ff7bad978c61e83e29d56976a4c235cc310eee
