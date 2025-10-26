@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30980
-- when: 2025-10-25T17:15:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 30981
+- when: 2025-10-26T04:43:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: f660df9b57572ba66a97bc359f8c311899baefa9d9d2f1e0b286b7406bb5e956
+- kind: docs
+- message: Update changelog for 4.0 mature release with better error codes
+- checksum: bd67f0ba97047cbb2fb5c4bfcb1992b3560d25ed09bc5802dc4448832acf3136
