@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 30984 / 37897
+Progress: 30985 / 37897
 
-- `2025-10-23T23:02:40Z` — **Amira Hassan**: fix: Fix Flutter secure storage wipe on logout
 - `2025-10-24T02:25:12Z` — **Hannah Lind**: fix: Fix animation jank on analytics charts
 - `2025-10-24T03:43:36Z` — **Hannah Lind**: chore: Refresh dependency audit suppressions for multi-tenant path
 - `2025-10-24T05:11:22Z` — **Ava Chen**: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 30984 / 37897
 - `2025-10-26T07:07:23Z` — **Leo Petrov**: Expand security regression pack for RBAC
 - `2025-10-26T07:26:28Z` — **Riley Brooks**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-10-26T08:12:38Z` — **Kai Nakamura**: docs: Document mobile release signing process
+- `2025-10-26T10:06:17Z` — **Hannah Lind**: feat: Add bulk data export jobs with audit trail behind feature flag
