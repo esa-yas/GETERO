@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30995
-- when: 2025-10-27T01:19:54Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 30996
+- when: 2025-10-27T01:42:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: chore
-- message: Update CODEOWNERS for mobile team in API gateway
-- checksum: 208d97a70dbb1dcde25c7259b95f8668400141dd6e9899f0cab76024c1846c22
+- message: Bump infrastructure base images in API gateway
+- checksum: d3379b448de77a4e27b211861156f3d8382581643aab02da96dc2d671e8f4e73
