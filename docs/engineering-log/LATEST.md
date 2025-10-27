@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31019
-- when: 2025-10-27T15:43:39Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31020
+- when: 2025-10-27T16:01:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes with better error codes
-- checksum: 4ff9b0dab7576a27730060e4e330da478bd2748927e052ef27438595b216b68e
+- kind: docs
+- message: docs: Improve operator runbooks for incident response in API gateway
+- checksum: 3fff2a1f819894ea9dcf9a7640ac72b5752a8bdefc414bfa152ecba2f1c3c7a4
