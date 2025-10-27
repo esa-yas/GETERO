@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30998
-- when: 2025-10-27T03:26:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 30999
+- when: 2025-10-27T05:12:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month (#4998)
-- checksum: 7d377b34611a35b76cab24f5c2658a47ec78d5c4c5601df8832f6755b1d91890
+- kind: docs
+- message: docs: Finalize production readiness guide behind feature flag
+- checksum: c5594ad460714570801fc71b8dc3a871664fdc79a1e2238fd96248ae07201280
