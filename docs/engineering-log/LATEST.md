@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31030
-- when: 2025-10-27T20:56:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31031
+- when: 2025-10-27T23:18:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming for multi-tenant path
-- checksum: 54fcfacdbcb349cc0241ce01d49b9bbb0755a3adbff36073431d5823a30719e0
+- kind: feat
+- message: Add session device management policies
+- checksum: 529a4fdd456a19b931c8cbc46bc7897643037d528f5156f6a81e3ae5cbfb7647
