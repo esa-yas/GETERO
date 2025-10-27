@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31025
-- when: 2025-10-27T19:31:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31026
+- when: 2025-10-27T20:02:23Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards after incident review
-- checksum: 1cdffbe4b7b0dd895c0f227029ce66037cae46f5414e3e077e4e82e8a65e825d
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 01673659681cadeb6e8c04c1b00ada68fcc01828cf8728e1513b62585e734c15
