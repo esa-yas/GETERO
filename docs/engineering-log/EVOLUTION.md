@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31004 / 37897
+Progress: 31005 / 37897
 
-- `2025-10-24T15:32:22Z` — **Priya Nair**: test: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-10-24T17:00:14Z` — **Jonah Blake**: chore: Update CODEOWNERS for mobile team in API gateway
 - `2025-10-24T17:43:16Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens
 - `2025-10-24T17:50:10Z` — **Kai Nakamura**: Add session device management policies in API gateway
@@ -44,3 +43,4 @@ Progress: 31004 / 37897
 - `2025-10-27T08:02:55Z` — **Grace Osei**: feat: Add mobile AI assistant chat UI
 - `2025-10-27T08:36:00Z` — **Jonah Blake**: Upgrade Flutter SDK constraints behind feature flag
 - `2025-10-27T08:43:48Z` — **Sofia Park**: Document mobile release signing process
+- `2025-10-27T09:05:42Z` — **Leo Petrov**: chore: Update CODEOWNERS for mobile team after incident review
