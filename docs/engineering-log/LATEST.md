@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31029
-- when: 2025-10-27T20:50:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31030
+- when: 2025-10-27T20:56:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: 4d8105ec7e67725760ef3d90d3aff0169e8321a0208a0f391cf39cb2bb7406a8
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming for multi-tenant path
+- checksum: 54fcfacdbcb349cc0241ce01d49b9bbb0755a3adbff36073431d5823a30719e0
