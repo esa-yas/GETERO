@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31003 / 37897
+Progress: 31004 / 37897
 
-- `2025-10-24T15:18:57Z` — **Priya Nair**: security: Enforce step-up auth for role elevation
 - `2025-10-24T15:32:22Z` — **Priya Nair**: test: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-10-24T17:00:14Z` — **Jonah Blake**: chore: Update CODEOWNERS for mobile team in API gateway
 - `2025-10-24T17:43:16Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens
@@ -44,3 +43,4 @@ Progress: 31003 / 37897
 - `2025-10-27T06:57:28Z` — **Grace Osei**: Normalize observability label cardinality in API gateway
 - `2025-10-27T08:02:55Z` — **Grace Osei**: feat: Add mobile AI assistant chat UI
 - `2025-10-27T08:36:00Z` — **Jonah Blake**: Upgrade Flutter SDK constraints behind feature flag
+- `2025-10-27T08:43:48Z` — **Sofia Park**: Document mobile release signing process
