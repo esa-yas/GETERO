@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31009
-- when: 2025-10-27T10:07:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31010
+- when: 2025-10-27T10:39:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets after incident review
-- checksum: d4288dc0df7afcf3a4bcafa9913b92b516057f2aa16810968170b2e1fdca47e8
+- kind: feat
+- message: Add bulk data export jobs with audit trail after incident review
+- checksum: 00259128958a4a3b259279674cb1bedd4e1e74901e31b60cbfdd5654c8a76166
