@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30999
-- when: 2025-10-27T05:12:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31000
+- when: 2025-10-27T06:07:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide behind feature flag
-- checksum: c5594ad460714570801fc71b8dc3a871664fdc79a1e2238fd96248ae07201280
+- kind: test
+- message: test: Add chaos suite for redis failover path in API gateway
+- checksum: 01822facaf7f58bbe0e9ef59040091906b9cd859583dc3b47196050bbe7e50e5
