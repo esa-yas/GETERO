@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31027
-- when: 2025-10-27T20:04:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31028
+- when: 2025-10-27T20:48:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules with better error codes
-- checksum: 6d279b00273e71b714aa9a9c44e593a2be161c409768abbdce59ac2f3f09a8d9
+- kind: test
+- message: Add e2e smoke for production compose profile in API gateway
+- checksum: 95a00883eb5c51fe8b9aaf45b6c235fc0ca45048090bb40c23f2ef3b7f84d381
