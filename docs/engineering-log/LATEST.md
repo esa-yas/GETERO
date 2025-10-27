@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31018
-- when: 2025-10-27T15:28:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31019
+- when: 2025-10-27T15:43:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: de63043832c8a2ab760802e4dc4cd457cee3cf08b4cf8efe6b2881998cc677b1
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: 4ff9b0dab7576a27730060e4e330da478bd2748927e052ef27438595b216b68e
