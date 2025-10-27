@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31028
-- when: 2025-10-27T20:48:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31029
+- when: 2025-10-27T20:50:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile in API gateway
-- checksum: 95a00883eb5c51fe8b9aaf45b6c235fc0ca45048090bb40c23f2ef3b7f84d381
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 4d8105ec7e67725760ef3d90d3aff0169e8321a0208a0f391cf39cb2bb7406a8
