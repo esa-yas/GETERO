@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 30994
-- when: 2025-10-27T00:36:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 30995
+- when: 2025-10-27T01:19:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: efedf6c8406f5c366c677a9779759226d8e2698695b443d8cd931728ce305803
+- kind: chore
+- message: Update CODEOWNERS for mobile team in API gateway
+- checksum: 208d97a70dbb1dcde25c7259b95f8668400141dd6e9899f0cab76024c1846c22
