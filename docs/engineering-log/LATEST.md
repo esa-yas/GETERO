@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31023
-- when: 2025-10-27T18:53:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31024
+- when: 2025-10-27T19:18:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage in API gateway
-- checksum: 9718c0cd556de9b1fc1e0661b36a425ff185714513b4a69cf604ddc7b757b51f
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 51e7bdb218394871ae81974216e6099d2069645e6293d24b4f2b200508ee6f5a
