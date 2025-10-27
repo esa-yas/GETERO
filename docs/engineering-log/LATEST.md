@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31016
-- when: 2025-10-27T14:30:37Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31017
+- when: 2025-10-27T15:16:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: f8bb85abd3ab3af92442093d7082bba6cb962869e493a6a833d07fcd3f95cb8f
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: b42197d9fcb390cdf5d1d415b10a435fa6bd2c458435ad48fbd908f9b92b73c6
