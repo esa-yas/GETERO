@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31022
-- when: 2025-10-27T16:47:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31023
+- when: 2025-10-27T18:53:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan with better error codes
-- checksum: 652f8220a6d57d317024a9c80538ddf7586a14bbbeecd8a96403c6c9d25caf07
+- kind: security
+- message: security: Rotate example secrets and document vault usage in API gateway
+- checksum: 9718c0cd556de9b1fc1e0661b36a425ff185714513b4a69cf604ddc7b757b51f
