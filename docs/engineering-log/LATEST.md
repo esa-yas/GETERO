@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31002
-- when: 2025-10-27T08:02:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31003
+- when: 2025-10-27T08:36:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: b6865ec4b6f3aa554c36ecde485aae5f0bd01bde390b774ef5f16df20cef643b
+- kind: chore
+- message: Upgrade Flutter SDK constraints behind feature flag
+- checksum: 6bca011a64f99043989b7c8f1a0a418594498815d4cd18b1e842fdb8453e6200
