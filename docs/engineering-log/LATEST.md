@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31014
-- when: 2025-10-27T13:55:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31015
+- when: 2025-10-27T14:21:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings across packages
-- checksum: e8793d04ae9d354ddfad4c1942897d0e458f5b79fe60a5db2375b2efef1cbb33
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 62b8a6a442dffb117a082dabb039c3d0cbecc424096d27bfc90fd699f7c4d213
