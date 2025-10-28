@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31046
-- when: 2025-10-28T14:58:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31047
+- when: 2025-10-28T15:00:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 6f1f90ab78f49d94599c809f7cf64690fabcd322050b9a83d402325f5e916f84
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release across packages
+- checksum: 68af7f0239179e6024ee654b7fcec28b0bbc83a56bcb90260eba2ef48b63def8
