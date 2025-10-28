@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31058
-- when: 2025-10-28T21:38:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31059
+- when: 2025-10-28T23:40:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images across packages
-- checksum: a2e56a538c636306327a1e5fcde513e9b920a632724df22dda81e505988e7361
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 36624cb88df9ca2a74decbb6adda0d3f28d0d434844d58b158f36d22055f0a2d
