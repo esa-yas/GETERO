@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31054
-- when: 2025-10-28T17:56:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31055
+- when: 2025-10-28T18:57:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 904ebb14eedbffa3cc4b4498ca79e4029a11a87524b45b338546a70d12239225
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile for multi-tenant path
+- checksum: a5ca4a868ab6c1148f7a41fa65b4a893916643019867d1cd7c0ce111f7fa2358
