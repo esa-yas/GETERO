@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31050
-- when: 2025-10-28T16:28:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31051
+- when: 2025-10-28T17:06:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month
-- checksum: f815a15626567a405fba9d950d97e1d43143ae9876f0206a81981e44afd66ea6
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 94f15281428d03d6835fc436e0961a1f8f07adef1273bdaabc620cfd5c0b4a98
