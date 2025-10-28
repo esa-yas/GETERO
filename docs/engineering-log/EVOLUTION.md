@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31039 / 37897
+Progress: 31040 / 37897
 
-- `2025-10-27T06:07:18Z` — **Theo Martin**: test: Add chaos suite for redis failover path in API gateway
 - `2025-10-27T06:57:28Z` — **Grace Osei**: Normalize observability label cardinality in API gateway
 - `2025-10-27T08:02:55Z` — **Grace Osei**: feat: Add mobile AI assistant chat UI
 - `2025-10-27T08:36:00Z` — **Jonah Blake**: Upgrade Flutter SDK constraints behind feature flag
@@ -44,3 +43,4 @@ Progress: 31039 / 37897
 - `2025-10-28T09:57:14Z` — **Jonah Blake**: perf: Tune connection pools under peak load
 - `2025-10-28T10:17:04Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants
 - `2025-10-28T10:37:13Z` — **Theo Martin**: perf: Optimize large-tenant CRM export streaming with better error codes
+- `2025-10-28T10:47:52Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes in API gateway

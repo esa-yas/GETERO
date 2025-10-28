@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31039
-- when: 2025-10-28T10:37:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31040
+- when: 2025-10-28T10:47:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming with better error codes
-- checksum: 9b703f8db26f0ac3981c9fff746792d92c264cd1695326c1c0e179058f421d91
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 9ff6df8aac5054b04bf99c1f3795100df008d400bad9d44857a04856b9c53c84
