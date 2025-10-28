@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31033
-- when: 2025-10-28T02:28:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31034
+- when: 2025-10-28T04:15:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: c7378613d94a4e8275f1e0f1384f44194e00953e42a57e23870bef5e306d1387
+- kind: test
+- message: Add Flutter widget tests for login brand
+- checksum: 0d85cb5a370cb14f8836ab3d364b2db28fa91480037ff35882723e2163ef82ce
