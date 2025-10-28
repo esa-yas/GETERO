@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31049 / 37897
+Progress: 31050 / 37897
 
-- `2025-10-27T10:39:51Z` — **Hannah Lind**: Add bulk data export jobs with audit trail after incident review
 - `2025-10-27T11:16:34Z` — **Hannah Lind**: feat: Add production readiness checklist automation with better error codes
 - `2025-10-27T13:14:11Z` — **Ava Chen**: perf: Shard audit log partitions by month after incident review
 - `2025-10-27T13:47:47Z` — **Jonah Blake**: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 31049 / 37897
 - `2025-10-28T15:00:01Z` — **Hannah Lind**: docs: Update changelog for 4.0 mature release across packages
 - `2025-10-28T15:18:55Z` — **Theo Martin**: Improve CDN cache headers for web assets across packages
 - `2025-10-28T15:59:52Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes with better error codes
+- `2025-10-28T16:28:24Z` — **Sofia Park**: perf: Shard audit log partitions by month
