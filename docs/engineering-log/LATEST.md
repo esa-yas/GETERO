@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31053
-- when: 2025-10-28T17:46:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31054
+- when: 2025-10-28T17:56:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide
-- checksum: 0b5251098a4ff12e7b8783ac12d3d7469c10970848a3945579dbe739e2e6abd0
+- kind: fix
+- message: Fix export job memory spike on large tenants
+- checksum: 904ebb14eedbffa3cc4b4498ca79e4029a11a87524b45b338546a70d12239225
