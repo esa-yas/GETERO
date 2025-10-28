@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31059
-- when: 2025-10-28T23:40:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31060
+- when: 2025-10-28T23:51:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: 36624cb88df9ca2a74decbb6adda0d3f28d0d434844d58b158f36d22055f0a2d
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: e6bd90554f0a638ae2504a24b896b87d66a0a418ad9ac3d746df94941037211b
