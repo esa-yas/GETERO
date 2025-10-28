@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31048
-- when: 2025-10-28T15:18:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31049
+- when: 2025-10-28T15:59:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets across packages
-- checksum: 28c48e87af9dcf56085e753d70e0ff7aa514d08e0d1972b97152e39ea0396f40
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: a958bbff6c781dc0a45de3534e33d4f65d7464e68b78ef5e05963abd19799ddf
