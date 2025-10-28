@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31045
-- when: 2025-10-28T14:06:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31046
+- when: 2025-10-28T14:58:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: d578cedecf90c178d09e3c4a0492342c413ddca3108201712766c006f5055144
+- kind: feat
+- message: Add session device management policies
+- checksum: 6f1f90ab78f49d94599c809f7cf64690fabcd322050b9a83d402325f5e916f84
