@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31057
-- when: 2025-10-28T21:27:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31058
+- when: 2025-10-28T21:38:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand across packages
-- checksum: 4660fcfbfd42643e31e284222e51403c61e2296b1d894b039ebc10232ec6d468
+- kind: chore
+- message: Bump infrastructure base images across packages
+- checksum: a2e56a538c636306327a1e5fcde513e9b920a632724df22dda81e505988e7361
