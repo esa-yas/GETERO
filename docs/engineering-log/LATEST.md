@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31041
-- when: 2025-10-28T10:48:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31042
+- when: 2025-10-28T11:47:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: 5ded37e870e893004aac97f541f6998019c477e4ba6d4becbceb53e5bd537d2c
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: 6fbfdf76f7e3c89b49e6e674128b244ec2c162be3093d655e91d8ed039c3ed1a
