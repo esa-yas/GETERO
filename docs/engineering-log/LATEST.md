@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31032
-- when: 2025-10-28T00:58:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31033
+- when: 2025-10-28T02:28:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect in API gateway
-- checksum: f9e7c40fe588df67b9b1bac9c9e8bbe0616c4326da3ad3ac23ace7bb8fa27cc5
+- message: fix: Fix mobile deep-link auth redirect after incident review
+- checksum: c7378613d94a4e8275f1e0f1384f44194e00953e42a57e23870bef5e306d1387
