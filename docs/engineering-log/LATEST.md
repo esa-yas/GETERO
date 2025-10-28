@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31044
-- when: 2025-10-28T13:17:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31045
+- when: 2025-10-28T14:06:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: db848ac9265e53c681373512ca337b8c2f323915a59e2b7e1c6543c76d30f32f
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: d578cedecf90c178d09e3c4a0492342c413ddca3108201712766c006f5055144
