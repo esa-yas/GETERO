@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31047
-- when: 2025-10-28T15:00:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31048
+- when: 2025-10-28T15:18:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release across packages
-- checksum: 68af7f0239179e6024ee654b7fcec28b0bbc83a56bcb90260eba2ef48b63def8
+- kind: perf
+- message: Improve CDN cache headers for web assets across packages
+- checksum: 28c48e87af9dcf56085e753d70e0ff7aa514d08e0d1972b97152e39ea0396f40
