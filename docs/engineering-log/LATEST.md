@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31042
-- when: 2025-10-28T11:47:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31043
+- when: 2025-10-28T13:05:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: 6fbfdf76f7e3c89b49e6e674128b244ec2c162be3093d655e91d8ed039c3ed1a
+- kind: docs
+- message: docs: Document mobile release signing process (#5043)
+- checksum: 074f9001ee8d5167d92fae3435e4a0a50138cfa66282fa3a3339a1a349a7c6e7
