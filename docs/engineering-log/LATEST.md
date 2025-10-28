@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31056
-- when: 2025-10-28T19:13:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31057
+- when: 2025-10-28T21:27:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile (#5056)
-- checksum: 265a74798900f312691590f1c8be0186a15021a6d13a059f82549164d3e2f646
+- kind: test
+- message: Add Flutter widget tests for login brand across packages
+- checksum: 4660fcfbfd42643e31e284222e51403c61e2296b1d894b039ebc10232ec6d468
