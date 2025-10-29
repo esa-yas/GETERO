@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31082
-- when: 2025-10-29T18:52:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31083
+- when: 2025-10-29T19:25:59Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: e6faba8ea7f4ccd2c2d543cf3ffd3dc66d73bfc0ba236859220b3254916b6892
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: db3d21958eff9365440c34557dbdd960ee6df7a7c64a0217221e153faf449e0b

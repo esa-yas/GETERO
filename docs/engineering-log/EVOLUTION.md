@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31082 / 37897
+Progress: 31083 / 37897
 
-- `2025-10-28T13:05:51Z` — **Amira Hassan**: docs: Document mobile release signing process (#5043)
 - `2025-10-28T13:17:22Z` — **Amira Hassan**: fix: Fix duplicate push notification delivery across packages
 - `2025-10-28T14:06:39Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming
 - `2025-10-28T14:58:49Z` — **Priya Nair**: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 31082 / 37897
 - `2025-10-29T17:30:43Z` — **Hannah Lind**: Add bulk data export jobs with audit trail
 - `2025-10-29T18:30:49Z` — **Priya Nair**: test: Expand security regression pack for RBAC
 - `2025-10-29T18:52:32Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality behind feature flag
+- `2025-10-29T19:25:59Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes in API gateway
