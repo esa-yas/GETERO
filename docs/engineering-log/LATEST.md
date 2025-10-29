@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31069
-- when: 2025-10-29T08:34:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31070
+- when: 2025-10-29T10:17:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month in API gateway
-- checksum: e655a99f72276c182e331604fe8cad376f86217c61aa15cb87acf8d6a5a29906
+- kind: test
+- message: Add chaos suite for redis failover path across packages
+- checksum: f9c13651f7af72625a9cc65df805f2157838e4be920900a3fd70bba3865a48dd
