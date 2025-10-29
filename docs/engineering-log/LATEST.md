@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31077
-- when: 2025-10-29T16:20:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31078
+- when: 2025-10-29T17:20:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts behind feature flag
-- checksum: c555a04cc01685f50b47358fa070a5e05120e5d01688c551ae3c2ef4e9ce3f79
+- kind: docs
+- message: docs: Finalize production readiness guide for multi-tenant path
+- checksum: 36e17fb09b68234ee26698acf7c9ae7215292f3b03d2d8dcd35abb43190d7976
