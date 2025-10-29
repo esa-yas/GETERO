@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31060 / 37897
+Progress: 31061 / 37897
 
-- `2025-10-27T16:25:28Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2025-10-27T16:47:32Z` — **Grace Osei**: Add advanced rate limit tiers per plan with better error codes
 - `2025-10-27T18:53:27Z` — **Hannah Lind**: security: Rotate example secrets and document vault usage in API gateway
 - `2025-10-27T19:18:26Z` — **Jonah Blake**: test: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 31060 / 37897
 - `2025-10-28T21:38:34Z` — **Grace Osei**: Bump infrastructure base images across packages
 - `2025-10-28T23:40:44Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile
 - `2025-10-28T23:51:42Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes after incident review
+- `2025-10-29T03:44:16Z` — **Amira Hassan**: test: Add e2e smoke for production compose profile for multi-tenant path
