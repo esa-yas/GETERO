@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31071
-- when: 2025-10-29T10:36:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31072
+- when: 2025-10-29T10:40:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: b773f8f7713d74495e47b6187a3b165578dc1e0a60c87452ec96021b2d56f35f
+- kind: security
+- message: Rotate example secrets and document vault usage across packages
+- checksum: e18a9c826a7af2ccae8aa5625cd4e153cdfcd39f0970582f42dafa5a419655e3
