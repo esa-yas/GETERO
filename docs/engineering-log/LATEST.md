@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31063
-- when: 2025-10-29T04:41:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31064
+- when: 2025-10-29T05:22:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation with better error codes
-- checksum: 792f33a417d537ea03785547c00571d87503f4c15b9552bac9e38693e3646d20
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: bdc4762c8cac0a09b392540ca3577be5abc4678e9227705e7b7da01c0ddf2824
