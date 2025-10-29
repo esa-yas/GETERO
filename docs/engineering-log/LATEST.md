@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31067
-- when: 2025-10-29T07:35:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31068
+- when: 2025-10-29T07:42:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure for multi-tenant path
-- checksum: f14fb09a926b6e23c188488e6a808e1c0d0c3f5b8a2c99daef04dbd12274cf35
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: 6449fe251ef3602aa881175d3d21bd5b21a2af7781a3a38e7c5c40f14bf7635d
