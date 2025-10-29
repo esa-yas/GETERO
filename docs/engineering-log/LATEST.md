@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31076
-- when: 2025-10-29T16:01:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31077
+- when: 2025-10-29T16:20:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 7693642f8e25a28f47ba142a7ac24c2bb6514805ed0c734b003b24cf0c888284
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: c555a04cc01685f50b47358fa070a5e05120e5d01688c551ae3c2ef4e9ce3f79
