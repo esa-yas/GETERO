@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31072
-- when: 2025-10-29T10:40:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31073
+- when: 2025-10-29T11:08:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage across packages
-- checksum: e18a9c826a7af2ccae8aa5625cd4e153cdfcd39f0970582f42dafa5a419655e3
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants in API gateway
+- checksum: 84ab4bedd8c0eb67dbd5144cad77e83f7523fe67c297db70d4ace5dde0cd8fd1
