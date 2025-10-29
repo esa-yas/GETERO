@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31087 / 37897
+Progress: 31088 / 37897
 
-- `2025-10-28T15:18:55Z` — **Theo Martin**: Improve CDN cache headers for web assets across packages
 - `2025-10-28T15:59:52Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-10-28T16:28:24Z` — **Sofia Park**: perf: Shard audit log partitions by month
 - `2025-10-28T17:06:32Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 31087 / 37897
 - `2025-10-29T19:58:16Z` — **Jonah Blake**: test: Add e2e smoke for production compose profile after incident review
 - `2025-10-29T20:48:26Z` — **Amira Hassan**: Fix mobile deep-link auth redirect
 - `2025-10-29T22:23:53Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions in API gateway
+- `2025-10-29T23:11:05Z` — **Grace Osei**: feat: Add mobile CRM customer list screens
