@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31086 / 37897
+Progress: 31087 / 37897
 
-- `2025-10-28T15:00:01Z` — **Hannah Lind**: docs: Update changelog for 4.0 mature release across packages
 - `2025-10-28T15:18:55Z` — **Theo Martin**: Improve CDN cache headers for web assets across packages
 - `2025-10-28T15:59:52Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-10-28T16:28:24Z` — **Sofia Park**: perf: Shard audit log partitions by month
@@ -44,3 +43,4 @@ Progress: 31086 / 37897
 - `2025-10-29T19:28:23Z` — **Amira Hassan**: Fix animation jank on analytics charts with better error codes
 - `2025-10-29T19:58:16Z` — **Jonah Blake**: test: Add e2e smoke for production compose profile after incident review
 - `2025-10-29T20:48:26Z` — **Amira Hassan**: Fix mobile deep-link auth redirect
+- `2025-10-29T22:23:53Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions in API gateway
