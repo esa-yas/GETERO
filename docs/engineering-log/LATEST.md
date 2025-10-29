@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31081
-- when: 2025-10-29T18:30:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31082
+- when: 2025-10-29T18:52:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 73f85ed0d1ee28c86a00e115382957d300a834fe461b489783f106431ba7294a
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: e6faba8ea7f4ccd2c2d543cf3ffd3dc66d73bfc0ba236859220b3254916b6892
