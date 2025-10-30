@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31100
-- when: 2025-10-30T09:12:37Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31101
+- when: 2025-10-30T09:45:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints after incident review
-- checksum: 5b9ed2380f4b6a472c6cb35d4f706ceb5a1e82ea16cac71fe292ae0131ea7866
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks (#5101)
+- checksum: 1477701e925dbfad20badd60a66a19eb355c0768547cde855f55733fdda75e59
