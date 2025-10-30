@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31092
-- when: 2025-10-30T03:26:47Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31093
+- when: 2025-10-30T03:36:50Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout (#5092)
-- checksum: 2d46a1bf807208f2f2467f3366242c966d14c2f926531d1af04893259e9e1aae
+- kind: test
+- message: test: Add chaos suite for redis failover path for multi-tenant path
+- checksum: c6eb0226a12e40fe3fdb9a2f3dec80fb10398f0a43c999e0e64ba1e0f2af2955
