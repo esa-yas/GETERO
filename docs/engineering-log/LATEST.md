@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31097
-- when: 2025-10-30T08:06:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31098
+- when: 2025-10-30T08:13:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Document mobile release signing process after incident review
-- checksum: fc1957dc39165f3aa8faa168acbe1aac270f95b5f3de3d78a2d9ea82669312b8
+- message: Clarify simulated timeline educational notice with better error codes
+- checksum: a0ca4ad9b802b3f3d08bc3a69bf3365f2ac6c9dcb2520655bc4ca03d88a224ca
