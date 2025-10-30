@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31121
-- when: 2025-10-30T20:37:01Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31122
+- when: 2025-10-30T20:59:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 for multi-tenant path
-- checksum: 9150766a1714509d9b55012c385f3aae3f46556cb5488e29e9b267e9fa19f124
+- kind: feat
+- message: feat: Add mobile CRM customer list screens
+- checksum: ed7f7ea3e7ae783c25f93243c2da4cfa2c979d1080f5e0ba203654a05ace0d59
