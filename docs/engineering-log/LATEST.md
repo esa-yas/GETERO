@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31103
-- when: 2025-10-30T10:00:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31104
+- when: 2025-10-30T10:39:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores with better error codes
-- checksum: 7183af1589d87d06d61158b15cc21fe37c53c729a38d638b34227b1ba0a44fdf
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 across packages
+- checksum: 0f46920e2d7a7ce00426d12d5c0abdd84be0bd94ad1a866377b8e071923bdb90
