@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31089
-- when: 2025-10-30T02:02:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31090
+- when: 2025-10-30T02:38:46Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 5ac427bbdea60a71cc2eb344a138563ecdf04696e0f85d4626b15c189446ae86
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: b3e0f1e82d964b348f42f88714e134c7a85acf8ca031d7aa4eca26fdd3c62757
