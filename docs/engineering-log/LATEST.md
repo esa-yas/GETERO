@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31095
-- when: 2025-10-30T05:16:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31096
+- when: 2025-10-30T07:17:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC after incident review
-- checksum: b774028c271fa19f75fead5bdafc9a9e03726355f6f007d78bb368285a6295d4
+- kind: refactor
+- message: Simplify release train documentation structure with better error codes
+- checksum: 2643bfd12f397ded7533a845c68bcb69a4cb5bda340cb205af21105b5f2264e3
