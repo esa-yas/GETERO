@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31098 / 37897
+Progress: 31099 / 37897
 
-- `2025-10-28T23:40:44Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile
 - `2025-10-28T23:51:42Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-10-29T03:44:16Z` — **Amira Hassan**: test: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-10-29T04:38:29Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile (#5062)
@@ -44,3 +43,4 @@ Progress: 31098 / 37897
 - `2025-10-30T07:17:27Z` — **Theo Martin**: Simplify release train documentation structure with better error codes
 - `2025-10-30T08:06:52Z` — **Leo Petrov**: docs: Document mobile release signing process after incident review
 - `2025-10-30T08:13:53Z` — **Sofia Park**: Clarify simulated timeline educational notice with better error codes
+- `2025-10-30T08:45:29Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect after incident review
