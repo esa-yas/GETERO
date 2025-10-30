@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31091
-- when: 2025-10-30T02:46:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31092
+- when: 2025-10-30T03:26:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus for multi-tenant path
-- checksum: 5d0f3852cd637127e281e65005f744237609933846bfe8c61e4e45c4f2947e74
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#5092)
+- checksum: 2d46a1bf807208f2f2467f3366242c966d14c2f926531d1af04893259e9e1aae
