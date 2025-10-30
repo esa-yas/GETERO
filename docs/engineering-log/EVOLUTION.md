@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31088 / 37897
+Progress: 31089 / 37897
 
-- `2025-10-28T15:59:52Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-10-28T16:28:24Z` — **Sofia Park**: perf: Shard audit log partitions by month
 - `2025-10-28T17:06:32Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules
 - `2025-10-28T17:07:24Z` — **Priya Nair**: feat: Add session device management policies for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 31088 / 37897
 - `2025-10-29T20:48:26Z` — **Amira Hassan**: Fix mobile deep-link auth redirect
 - `2025-10-29T22:23:53Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions in API gateway
 - `2025-10-29T23:11:05Z` — **Grace Osei**: feat: Add mobile CRM customer list screens
+- `2025-10-30T02:02:58Z` — **Priya Nair**: feat: Add advanced rate limit tiers per plan
