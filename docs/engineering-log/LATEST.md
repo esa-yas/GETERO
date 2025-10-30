@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31119
-- when: 2025-10-30T17:26:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31120
+- when: 2025-10-30T18:57:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 6ffcf16503bec594ea3b3d5f9f83ff8c37a307f3509242efac8b70426b03860e
+- kind: perf
+- message: perf: Tune connection pools under peak load behind feature flag
+- checksum: 18b5d75dba3a885fa9609a92fb11c386ac938753f2caf813dd76d8cae7ac51fe
