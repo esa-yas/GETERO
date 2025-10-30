@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31114
-- when: 2025-10-30T15:09:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31115
+- when: 2025-10-30T15:28:59Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand behind feature flag
-- checksum: f6c34d013d4f46f3542fdeb7a62d17a765fdfaba46c63a6d9d8c86959c44ecf1
+- kind: security
+- message: Strengthen tenant isolation integration tests
+- checksum: 08bf6f3904f2e6b337679b5a9518dfd13650548f2fd965e9946a0da4307d2c6a
