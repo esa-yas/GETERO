@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31093
-- when: 2025-10-30T03:36:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31094
+- when: 2025-10-30T04:24:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path for multi-tenant path
-- checksum: c6eb0226a12e40fe3fdb9a2f3dec80fb10398f0a43c999e0e64ba1e0f2af2955
+- kind: security
+- message: Enforce step-up auth for role elevation behind feature flag
+- checksum: 8ebe716cbe1a5243ec616899c2a5583a2ce57f7a1b15a5e26b9858a706d79b09
