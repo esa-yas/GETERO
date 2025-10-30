@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31113
-- when: 2025-10-30T14:26:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31114
+- when: 2025-10-30T15:09:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 28a234f0c0a3cb7281faa0cbea8215283eda28962b0998de24d549e367d7675a
+- kind: test
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: f6c34d013d4f46f3542fdeb7a62d17a765fdfaba46c63a6d9d8c86959c44ecf1
