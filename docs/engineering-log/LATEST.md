@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31109
-- when: 2025-10-30T13:26:11Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31110
+- when: 2025-10-30T13:26:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies in API gateway
-- checksum: 70b3ce4b0e44a0bd964c4a7443af38dbcdbabbc467fab748b726413bf92f655f
+- kind: docs
+- message: Document mobile release signing process behind feature flag
+- checksum: 8437f89a8fe8fddf19560e062e15dfd1217b0a6463aef5f6b8589458faf7e7b9
