@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31145
-- when: 2025-10-31T16:36:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31146
+- when: 2025-10-31T18:50:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: c77ffd7353905b35e041474b5617f271c6c717e059c177efc13e33089a666d41
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 60236145dc37c43d45c660b4cd6ac074eb62c29e9f67d514a515eee60feda8bc
