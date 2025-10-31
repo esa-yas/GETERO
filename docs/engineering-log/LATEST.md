@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31137
-- when: 2025-10-31T12:00:14Z
+- commit_index: 31138
+- when: 2025-10-31T12:08:17Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: 25f5fdff89bb2644bdd4b392afc4b16c15591e288aa6facad187cc259858db92
+- kind: test
+- message: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: 4ce3cf843714ce38dbeb280b3bdc45d1e6cde5d22e353056e599e7e1e3197df4
