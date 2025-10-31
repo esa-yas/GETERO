@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31132
-- when: 2025-10-31T09:36:51Z
+- commit_index: 31133
+- when: 2025-10-31T09:44:57Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path for multi-tenant path
-- checksum: 03c7acf80bc0576599e7d9354f5deb21c83f3a0d02e902500ea10687882b4036
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 for multi-tenant path
+- checksum: f109658fe5c6f4ca78180f37e852fae9a50503e15bfae3a7c80678995ff6db81
