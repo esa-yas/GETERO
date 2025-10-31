@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31131
-- when: 2025-10-31T07:40:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31132
+- when: 2025-10-31T09:36:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#5131)
-- checksum: 59092f4a02cceb59a6547bfc1acd875128d0a20d58485022b3db2490c9965c03
+- kind: test
+- message: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 03c7acf80bc0576599e7d9354f5deb21c83f3a0d02e902500ea10687882b4036
