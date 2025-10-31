@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31139
-- when: 2025-10-31T12:24:00Z
+- commit_index: 31140
+- when: 2025-10-31T14:01:51Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints across packages
-- checksum: a736c5f483176eae8364dbf4a5c89d51139f6ca1999bdca8b67b210cfa86ecf5
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: b622c222b3fd4db31831282f464e6913840927718a3d6b1d74b21f0031eb6c7d
