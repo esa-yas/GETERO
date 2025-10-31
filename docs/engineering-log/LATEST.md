@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31125
-- when: 2025-10-31T01:58:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31126
+- when: 2025-10-31T02:04:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies across packages
-- checksum: e88a187f055d0b4b957c8a15c86dc49b292901f8ff0c64af84556e4354503367
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: a2be64b3af2de2f4f56265c949846f75106f4bfa0a304ba469616ac17373b8ac
