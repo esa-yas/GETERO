@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31140
-- when: 2025-10-31T14:01:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31141
+- when: 2025-10-31T15:04:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: b622c222b3fd4db31831282f464e6913840927718a3d6b1d74b21f0031eb6c7d
+- kind: security
+- message: security: Strengthen tenant isolation integration tests after incident review
+- checksum: 79a8780d2d8a9ffc8882fba517e9cd8a57095af0db5a395da37c0c21a29c68ae
