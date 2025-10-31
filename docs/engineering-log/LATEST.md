@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31136
-- when: 2025-10-31T11:40:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31137
+- when: 2025-10-31T12:00:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: Add AI automation agent orchestration (#5136)
-- checksum: d6070dd19c0347e096ac6ceb51789c1e5a9dc388a9796c43212a602ef803a5e6
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 25f5fdff89bb2644bdd4b392afc4b16c15591e288aa6facad187cc259858db92
