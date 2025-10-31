@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31122
-- when: 2025-10-30T20:59:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31123
+- when: 2025-10-31T00:46:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: ed7f7ea3e7ae783c25f93243c2da4cfa2c979d1080f5e0ba203654a05ace0d59
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 43ad53a5a442ba9b217ea8c7cbec1bdb5fe80fc0cd4997d8b9cf287f8f519a7e
