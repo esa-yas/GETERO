@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31124
-- when: 2025-10-31T00:56:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31125
+- when: 2025-10-31T01:58:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: f9e1ef576254b457af3a026e2f669d96230002da7828f0cda0ad56ea4f0d488f
+- message: feat: Add session device management policies across packages
+- checksum: e88a187f055d0b4b957c8a15c86dc49b292901f8ff0c64af84556e4354503367
