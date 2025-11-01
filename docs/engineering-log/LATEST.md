@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31153
-- when: 2025-11-01T07:13:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31154
+- when: 2025-11-01T11:10:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 632a70522e9d70299bdbbc154354e4b3143ef0605986c5771f5beddae7155d1e
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: afe6213821e50fd1cf60167476dbb1bbd8e68fbad8ea62126cc86b3ce54f274f
