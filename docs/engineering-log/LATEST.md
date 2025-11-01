@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31161
-- when: 2025-11-01T17:32:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31162
+- when: 2025-11-01T17:46:04Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile
-- checksum: 06fb3997d17dfcb12e6eb71ff2d25ba33c24cc01b1e0dcecab293c7c399f85df
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 4eb0088f35918034a7b9e708837edc9c839a94e3bec589ec756d3ba9a00b9bf8
