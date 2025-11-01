@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31156
-- when: 2025-11-01T12:41:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31157
+- when: 2025-11-01T14:05:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 1e80a3b3c82facef801232cc74714e6970fb8426ebe9dfaa93efdbc56c22159b
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: 2a1a9528b903a96158e537dcc37ef4e11ec2315065449726a6623c7de2c4958f
