@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31162
-- when: 2025-11-01T17:46:04Z
+- commit_index: 31163
+- when: 2025-11-01T19:02:56Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 4eb0088f35918034a7b9e708837edc9c839a94e3bec589ec756d3ba9a00b9bf8
+- kind: feat
+- message: Add multi-region failover documentation (#5163)
+- checksum: 783c640670756fa37e270b3da6c419b5affb51e33883d3e8b093164aae7d3d90
