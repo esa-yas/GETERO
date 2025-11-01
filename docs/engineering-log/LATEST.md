@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31151
-- when: 2025-10-31T23:29:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31152
+- when: 2025-11-01T05:42:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: e4b4bfba9a63f9c89986cbca562760df5c4b83c771f5a16b966fa1a7fc8285de
+- kind: refactor
+- message: Simplify release train documentation structure across packages
+- checksum: bcbef1ca40f2b498e6e218b45baeaee3d94e7cf34c3e084c41fdf99d4388ad2d
