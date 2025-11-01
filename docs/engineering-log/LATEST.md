@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31152
-- when: 2025-11-01T05:42:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31153
+- when: 2025-11-01T07:13:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure across packages
-- checksum: bcbef1ca40f2b498e6e218b45baeaee3d94e7cf34c3e084c41fdf99d4388ad2d
+- kind: feat
+- message: Add session device management policies
+- checksum: 632a70522e9d70299bdbbc154354e4b3143ef0605986c5771f5beddae7155d1e
