@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31155
-- when: 2025-11-01T11:29:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31156
+- when: 2025-11-01T12:41:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies across packages
-- checksum: 83355f672ae702dce03c9a4c5d92146945fca1421ea6f3ba55219d9f6a6ee845
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 1e80a3b3c82facef801232cc74714e6970fb8426ebe9dfaa93efdbc56c22159b
