@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31154
-- when: 2025-11-01T11:10:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31155
+- when: 2025-11-01T11:29:07Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: afe6213821e50fd1cf60167476dbb1bbd8e68fbad8ea62126cc86b3ce54f274f
+- kind: feat
+- message: Add session device management policies across packages
+- checksum: 83355f672ae702dce03c9a4c5d92146945fca1421ea6f3ba55219d9f6a6ee845
