@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31159 / 37897
+Progress: 31160 / 37897
 
-- `2025-10-30T18:57:18Z` — **Riley Brooks**: perf: Tune connection pools under peak load behind feature flag
 - `2025-10-30T20:37:01Z` — **Amira Hassan**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2025-10-30T20:59:24Z` — **Leo Petrov**: feat: Add mobile CRM customer list screens
 - `2025-10-31T00:46:46Z` — **Riley Brooks**: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 31159 / 37897
 - `2025-11-01T14:05:34Z` — **Marcus Webb**: Improve CDN cache headers for web assets
 - `2025-11-01T14:20:04Z` — **Noah Okonkwo**: Add customer success health scores in API gateway
 - `2025-11-01T15:31:05Z` — **Priya Nair**: Add e2e smoke for production compose profile
+- `2025-11-01T16:25:15Z` — **Sofia Park**: fix: Fix duplicate push notification delivery for multi-tenant path
