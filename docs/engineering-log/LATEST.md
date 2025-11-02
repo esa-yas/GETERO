@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31164
-- when: 2025-11-02T03:52:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31165
+- when: 2025-11-02T04:57:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 77a367d748265f3d9146005191e9d9502ff495d67b54203f3b9a8fbb18f3b084
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 4a08b6200c57a2a0bca2c5e06da7fd92eb8f10dbde48dc77a9ef6615cb763ce4
