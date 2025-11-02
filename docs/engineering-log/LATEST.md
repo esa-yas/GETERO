@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31166
-- when: 2025-11-02T06:14:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31167
+- when: 2025-11-02T07:34:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 944a2afaa3149295908e7e8ca998a7b646f101ab26ccfb8b1d4187745af297d7
+- message: test: Add contract tests for SCIM endpoints with better error codes
+- checksum: d9ee09c75c3079b339ce0d542e73ad92c9a716191027e339094c655bb896fb3b
