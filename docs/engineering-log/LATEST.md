@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31187
-- when: 2025-11-03T12:00:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31188
+- when: 2025-11-03T13:37:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants after incident review
-- checksum: 37bdf2be1a4ee7bbc1d7d7ac7122d6285940e3564fcbb1371d9e2eff67387a06
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
+- checksum: 3f0741473fc93f28cc76a9bf9c444b5f92b2015e5836a87bc141c9ce4296a8f2
