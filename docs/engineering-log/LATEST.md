@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31183
-- when: 2025-11-03T11:05:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31184
+- when: 2025-11-03T11:13:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response after incident review
-- checksum: a06fccc765beffd4796623b6d276b7861eb657eadcc20d495b4c606bac04eb2b
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: ee3e5a6028f6691c5eaa3ab4033f214b476ea5fe56f606c427f1f1b0e93f048a
