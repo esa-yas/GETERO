@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31196
-- when: 2025-11-03T20:20:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31197
+- when: 2025-11-03T20:23:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: f6b520ec0477e7b699958a2622ea04795d9f1600c95811a0a5359a36f5fc7073
+- kind: refactor
+- message: Normalize observability label cardinality behind feature flag
+- checksum: cef48e831d955c01973723147bef78023656bb999b4763077e53d99b7090de9f
