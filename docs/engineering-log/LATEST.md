@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31178
-- when: 2025-11-03T08:40:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31179
+- when: 2025-11-03T09:36:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 1c3e6d3b2a2a51684bee92e4e3d65a6f720a4d5b29f307992c0fd67d1271bb79
+- kind: test
+- message: test: Expand security regression pack for RBAC behind feature flag
+- checksum: 94609d9b2f68ac30158f1574e62f5cd62652ffad0cd2b5f0ded32ea22b8fe8dd
