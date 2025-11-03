@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31182
-- when: 2025-11-03T10:36:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31183
+- when: 2025-11-03T11:05:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads for multi-tenant path
-- checksum: 600d95ab23c56402100820e84bfb40ab7d23dc64968e8111716684d66e308160
+- kind: docs
+- message: Improve operator runbooks for incident response after incident review
+- checksum: a06fccc765beffd4796623b6d276b7861eb657eadcc20d495b4c606bac04eb2b
