@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31171
-- when: 2025-11-03T01:33:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31172
+- when: 2025-11-03T04:05:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 459f475ac63cce76d0e6f0334d5783690f9bea966b7a3dc99c448a91d6a6959d
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: 0db6b095fc1a0868a3088990ccb74227517326989c5168ad3c303587401dd31b
