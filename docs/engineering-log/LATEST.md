@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31179
-- when: 2025-11-03T09:36:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31180
+- when: 2025-11-03T10:07:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC behind feature flag
-- checksum: 94609d9b2f68ac30158f1574e62f5cd62652ffad0cd2b5f0ded32ea22b8fe8dd
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: 35eb15a98cc0145761f10cdf65e9c674d35823da2ca261b2fe159a41fbbf420e
