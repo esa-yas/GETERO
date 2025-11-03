@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31193 / 37897
+Progress: 31194 / 37897
 
-- `2025-11-01T11:10:24Z` — **Elena Rossi**: security: Rotate example secrets and document vault usage
 - `2025-11-01T11:29:07Z` — **Theo Martin**: Add session device management policies across packages
 - `2025-11-01T12:41:28Z` — **Hannah Lind**: Fix mobile deep-link auth redirect
 - `2025-11-01T14:05:34Z` — **Marcus Webb**: Improve CDN cache headers for web assets
@@ -44,3 +43,4 @@ Progress: 31193 / 37897
 - `2025-11-03T18:12:05Z` — **Leo Petrov**: Add mobile AI assistant chat UI
 - `2025-11-03T18:20:58Z` — **Ava Chen**: Simplify release train documentation structure
 - `2025-11-03T19:07:03Z` — **Grace Osei**: docs: Clarify simulated timeline educational notice
+- `2025-11-03T19:31:16Z` — **Riley Brooks**: Fix duplicate push notification delivery behind feature flag
