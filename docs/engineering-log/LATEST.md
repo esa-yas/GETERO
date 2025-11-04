@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31200
-- when: 2025-11-03T23:43:19Z
+- commit_index: 31201
+- when: 2025-11-04T00:56:54Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies (#5200)
-- checksum: 122f4cfdc726133698e0d0ac611faa0511afc65c2f97ef40b1f87091ac7262f7
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: ca69174b9735a457645701e5e534842c66640a38dd2e813851e006497b02edbe
