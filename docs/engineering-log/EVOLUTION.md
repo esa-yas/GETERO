@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31204 / 37897
+Progress: 31205 / 37897
 
-- `2025-11-02T04:57:11Z` — **Marcus Webb**: Normalize observability label cardinality
 - `2025-11-02T06:14:09Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
 - `2025-11-02T07:34:31Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints with better error codes
 - `2025-11-02T11:59:25Z` — **Hannah Lind**: chore: Upgrade Flutter SDK constraints with better error codes
@@ -44,3 +43,4 @@ Progress: 31204 / 37897
 - `2025-11-04T01:08:12Z` — **Theo Martin**: test: Add e2e smoke for production compose profile in API gateway
 - `2025-11-04T04:00:11Z` — **Riley Brooks**: perf: Reduce mobile startup frame cost after incident review
 - `2025-11-04T04:50:42Z` — **Priya Nair**: Refactor mobile networking interceptors
+- `2025-11-04T05:51:34Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes
