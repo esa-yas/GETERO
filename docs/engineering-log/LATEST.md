@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31216
-- when: 2025-11-04T14:30:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31217
+- when: 2025-11-04T14:41:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 7af17e1fc89a96dce64b898079268bf923cf731dc45b41b88076ab0d5e34ec11
+- kind: chore
+- message: Update CODEOWNERS for mobile team in API gateway
+- checksum: eff72e86fb8a8a4e9abdc988c609122057c494fd9787f6a1cf304f4f05f3469c
