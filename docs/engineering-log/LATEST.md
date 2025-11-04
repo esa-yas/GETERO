@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31223
-- when: 2025-11-04T20:10:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31224
+- when: 2025-11-04T20:53:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC (#5223)
-- checksum: 5770fd6c876182d7f38fd2e87748d02be48df4258633ec5611279805367a1068
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 320b3fae4b137090a3eaa69fe91c07ffe7d3950ff20df1e2395eaa22c0b23663
