@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31202
-- when: 2025-11-04T01:08:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31203
+- when: 2025-11-04T04:00:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile in API gateway
-- checksum: a6599e1659b9cbfcb0da15cf79f3cf4a3ab84c9fe89285cd09189bd237506e12
+- kind: perf
+- message: perf: Reduce mobile startup frame cost after incident review
+- checksum: 1ecc46bb0ee52c661ec6eb97f6617cf0d48f87b695c6ee584b0241a358d82aaf
