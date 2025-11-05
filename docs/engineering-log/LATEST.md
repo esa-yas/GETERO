@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31253
-- when: 2025-11-05T18:17:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31254
+- when: 2025-11-05T19:41:17Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: f52ad8ffc11a6180400b4afaac72ebadcc5ca1369dd269e5dac2efce23eb7e7f
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan for multi-tenant path
+- checksum: 9c3bb8664ff3eae7aab76b36ea4a761e88a73eb6c8200263636e85b9cae2ada5
