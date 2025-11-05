@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31257
-- when: 2025-11-05T21:02:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31258
+- when: 2025-11-05T23:25:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation with better error codes
-- checksum: d5a1fba006b446a4d9bc6f27c87af68091708c618382fde5ff35f01f9dccd897
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 25856f53aa02272d916f84bc18b2247c2975c6c573b8985afacef9f6a93fe9ee
