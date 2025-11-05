@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31255
-- when: 2025-11-05T20:11:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31256
+- when: 2025-11-05T20:33:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 84b8a071115e48b1cba2b243df9a30bab3286fc6ce858f7d338d57ee99927bc7
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: 816405baf9ac8eee3d02a8507ef5d16406b19666eba59c969f2378ba9c54ce7f
