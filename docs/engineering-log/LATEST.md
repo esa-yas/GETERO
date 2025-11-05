@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31233
-- when: 2025-11-05T09:50:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31234
+- when: 2025-11-05T10:25:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests for multi-tenant path
-- checksum: 939e4ca0d740a40060e6b8f77cf00baa6facef447150f4f7d9a7d28585733b48
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: 5029f20ec722735a1a304c7b4fde82c9483feed5384af19af2720623b19fb872
