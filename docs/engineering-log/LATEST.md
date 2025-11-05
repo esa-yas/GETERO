@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31231
-- when: 2025-11-05T08:29:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31232
+- when: 2025-11-05T08:56:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: 8f25e684041de375b60ebcb75da7ab96002dece4829d9a1e2c5f26e2c03bf101
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: ddc0ab91576fa8e0327f8959f98190c33f54dae6b5dd46857c4dfb5327df47ea
