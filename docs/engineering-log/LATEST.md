@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31249
-- when: 2025-11-05T16:22:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31250
+- when: 2025-11-05T17:05:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation across packages
-- checksum: 61712be65965b4b4baef39a4c9d1f189291556b8bebaffcaeb358d5eda7d2519
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: a5f64ecfc90941a1d21589cf2517a448e173958ac75c365b244df3d98aeac1cf
