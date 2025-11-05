@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31242
-- when: 2025-11-05T13:07:32Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31243
+- when: 2025-11-05T13:09:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 81e7566f9d086fd61172fda8f351f8e90415698d3e4b7f823942426db3535187
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: 4490844273a884c44dc30b94faf79b2a7924e976704830789ea31ffb7cabb2fa
