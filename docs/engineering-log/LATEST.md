@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31232
-- when: 2025-11-05T08:56:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31233
+- when: 2025-11-05T09:50:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: ddc0ab91576fa8e0327f8959f98190c33f54dae6b5dd46857c4dfb5327df47ea
+- kind: security
+- message: security: Strengthen tenant isolation integration tests for multi-tenant path
+- checksum: 939e4ca0d740a40060e6b8f77cf00baa6facef447150f4f7d9a7d28585733b48
