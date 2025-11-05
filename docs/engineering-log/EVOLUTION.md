@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31234 / 37897
+Progress: 31235 / 37897
 
-- `2025-11-03T19:32:47Z` — **Marcus Webb**: chore: Align semantic version to 4.0.0
 - `2025-11-03T20:20:53Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-11-03T20:23:32Z` — **Amira Hassan**: Normalize observability label cardinality behind feature flag
 - `2025-11-03T20:44:33Z` — **Priya Nair**: Add customer success health scores
@@ -44,3 +43,4 @@ Progress: 31234 / 37897
 - `2025-11-05T08:56:08Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
 - `2025-11-05T09:50:41Z` — **Hannah Lind**: security: Strengthen tenant isolation integration tests for multi-tenant path
 - `2025-11-05T10:25:58Z` — **Jonah Blake**: Improve operator runbooks for incident response
+- `2025-11-05T10:36:31Z` — **Priya Nair**: Update CODEOWNERS for mobile team behind feature flag
