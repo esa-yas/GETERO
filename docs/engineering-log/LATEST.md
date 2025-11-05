@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31228
-- when: 2025-11-05T06:14:15Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31229
+- when: 2025-11-05T07:16:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 5c5e483094e7e8956fe7aa1f5689eb87ca6fabd8aaf7291168bdc24033fb8a53
+- kind: feat
+- message: Add mobile CRM customer list screens in API gateway
+- checksum: 0caf7c40a86d9cff757d9106937c1b802b635fca2a6c3e1df22d37cdeb9c05de
