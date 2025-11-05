@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31243
-- when: 2025-11-05T13:09:43Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31244
+- when: 2025-11-05T13:15:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings
-- checksum: 4490844273a884c44dc30b94faf79b2a7924e976704830789ea31ffb7cabb2fa
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: 0f72e75c25cadd2359aebf6700e863d4b55be532eb3c6b794988f098f7640957
