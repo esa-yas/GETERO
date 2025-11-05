@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31252
-- when: 2025-11-05T17:23:08Z
+- commit_index: 31253
+- when: 2025-11-05T18:17:24Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens across packages
-- checksum: b6c305d973704f18ee68b7e6733e3a16b009928bc0032c82a635e8c70540b6b4
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: f52ad8ffc11a6180400b4afaac72ebadcc5ca1369dd269e5dac2efce23eb7e7f
