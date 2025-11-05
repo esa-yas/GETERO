@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31244 / 37897
+Progress: 31245 / 37897
 
-- `2025-11-04T05:51:34Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes
 - `2025-11-04T07:49:17Z` — **Elena Rossi**: refactor: Normalize observability label cardinality with better error codes
 - `2025-11-04T09:01:32Z` — **Riley Brooks**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-11-04T09:14:20Z` — **Sofia Park**: fix: Fix duplicate push notification delivery in API gateway
@@ -44,3 +43,4 @@ Progress: 31244 / 37897
 - `2025-11-05T13:07:32Z` — **Sofia Park**: perf: Tune connection pools under peak load
 - `2025-11-05T13:09:43Z` — **Kai Nakamura**: Add advanced SSO OIDC enterprise mappings
 - `2025-11-05T13:15:57Z` — **Hannah Lind**: docs: Improve operator runbooks for incident response
+- `2025-11-05T14:51:57Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants

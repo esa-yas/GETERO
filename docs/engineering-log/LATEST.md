@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31244
-- when: 2025-11-05T13:15:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31245
+- when: 2025-11-05T14:51:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 0f72e75c25cadd2359aebf6700e863d4b55be532eb3c6b794988f098f7640957
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 809c9a7d2f60f534c17df619d2577ef2536434185de7d7a871956e8bae57d118
