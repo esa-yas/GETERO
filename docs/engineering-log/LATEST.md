@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31267
-- when: 2025-11-06T08:54:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31268
+- when: 2025-11-06T09:14:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 27c430b0e44f7472489f91a9e485d21912da9a8adabc44de0c9b6fbb3ac9d4aa
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan in API gateway
+- checksum: ed62f75642de52f4308f9914c1b8c952bde002ea9ad699a9914cc336f17e30c6
