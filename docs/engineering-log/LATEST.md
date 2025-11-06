@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31261
-- when: 2025-11-06T02:00:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31262
+- when: 2025-11-06T03:52:05Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants in API gateway
-- checksum: ee3423c91ed8dc946f6ad526cb7d4001317cfe01f73cccee3537ea68eed21308
+- kind: test
+- message: Add Flutter widget tests for login brand after incident review
+- checksum: 4560845114724ce7efafc3dbc0cfa08ac039d790d09bd0ba4a6893bfb4ddd089
