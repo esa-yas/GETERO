@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31288 / 37897
+Progress: 31289 / 37897
 
-- `2025-11-05T16:22:34Z` — **Amira Hassan**: Add multi-region failover documentation across packages
 - `2025-11-05T17:05:18Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes
 - `2025-11-05T17:09:05Z` — **Grace Osei**: security: Rotate example secrets and document vault usage with better error codes
 - `2025-11-05T17:23:08Z` — **Priya Nair**: feat: Add mobile CRM customer list screens across packages
@@ -44,3 +43,4 @@ Progress: 31288 / 37897
 - `2025-11-06T20:06:24Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes
 - `2025-11-06T20:09:54Z` — **Grace Osei**: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-11-06T20:21:37Z` — **Leo Petrov**: feat: Add chaos testing hooks for notification bus
+- `2025-11-06T21:33:02Z` — **Kai Nakamura**: Fix duplicate push notification delivery across packages
