@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31277
-- when: 2025-11-06T15:51:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31278
+- when: 2025-11-06T15:52:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery with better error codes
-- checksum: 059582999984a91d90470d98123cd8f14ca0f4c22f80188e5d08b764ce8653ad
+- message: fix: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: ee9028b17c7eb97264f5350ebad09921e525c19c10908add0a1c934b77c4e1b2
