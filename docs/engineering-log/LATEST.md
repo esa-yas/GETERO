@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31278
-- when: 2025-11-06T15:52:09Z
+- commit_index: 31279
+- when: 2025-11-06T16:09:41Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: ee9028b17c7eb97264f5350ebad09921e525c19c10908add0a1c934b77c4e1b2
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: 227377d46bda23f6944e795504233ed70507b689af275d9b8e42132a6a56a781
