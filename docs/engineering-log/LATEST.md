@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31276
-- when: 2025-11-06T14:47:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31277
+- when: 2025-11-06T15:51:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation behind feature flag
-- checksum: ff63b3b414b2eccd02c46953d7bdd774dd161fa93e950df400db07d14b75b84a
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: 059582999984a91d90470d98123cd8f14ca0f4c22f80188e5d08b764ce8653ad
