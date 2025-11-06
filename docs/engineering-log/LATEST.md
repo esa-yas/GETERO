@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31273
-- when: 2025-11-06T12:01:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31274
+- when: 2025-11-06T13:17:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration for multi-tenant path
-- checksum: 2b9877f2e3db83f50540241303f59a1d8455bf4511f0b5d002ad0bbcaf25368d
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 across packages
+- checksum: 355d60260cc30b4de0317f39fc03953d8526453d0c66d256e5b7dd56e39bf165
