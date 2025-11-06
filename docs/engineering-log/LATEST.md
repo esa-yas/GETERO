@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31282
-- when: 2025-11-06T17:54:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31283
+- when: 2025-11-06T18:06:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens across packages
-- checksum: dcb614540460a58eba3057601f40b2588406a1c72e0a7853b1a86d13cd7ad8e3
+- message: Add session device management policies
+- checksum: c457c5f5c541b35924aaf046016e4e559f88498845406272720863abcc28378c
