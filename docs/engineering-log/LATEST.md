@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31263
-- when: 2025-11-06T04:52:07Z
+- commit_index: 31264
+- when: 2025-11-06T05:38:00Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery (#5263)
-- checksum: 93b8836be6612755d270d4e1b3e377beaeaf406ec6023aaedee88611fce73776
+- kind: test
+- message: test: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: 2b36a7778d10b948d0e366e86855aa1db9dea28cdc1d2de58a73e1d0479cb38e
