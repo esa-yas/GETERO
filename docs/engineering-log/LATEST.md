@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31280
-- when: 2025-11-06T16:13:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31281
+- when: 2025-11-06T17:28:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC after incident review
-- checksum: 5bf57a11fb1c58f9d3fee53156d25058f5b767ac55fd491561d134130fa1de3b
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: 266a16f074028a07df9b29167658583474dda6712351fd81dca7842872888bdd
