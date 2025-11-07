@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31300
-- when: 2025-11-07T11:37:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31301
+- when: 2025-11-07T11:44:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice (#5300)
-- checksum: 6c03266564d2f883b8d1a49a5643f8fd3bb70a83e8cfae95f8bfc799ae001909
+- kind: fix
+- message: fix: Fix duplicate push notification delivery (#5301)
+- checksum: 2beffc416a3ec612679a9247d7766d703398c4e98e4936b4cf0b9cd04f52ecd0
