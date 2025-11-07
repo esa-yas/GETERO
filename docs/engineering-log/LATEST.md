@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31313
-- when: 2025-11-07T16:17:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31314
+- when: 2025-11-07T16:37:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: 38f97b22526cba976a6e99f1381c0ad289d0508c54da119c11f0c68371c5f857
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: 4f2e3c1f613ca778abda9f2497ef9df73b3413baaa700ac16d615c2fd00a5400
