@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31311
-- when: 2025-11-07T15:48:26Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31312
+- when: 2025-11-07T16:07:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation behind feature flag
-- checksum: 1200e8a1349185f048fd513cd3b0030910db31277ed147017d1e594d4d1cda52
+- kind: chore
+- message: Refresh dependency audit suppressions for multi-tenant path
+- checksum: b6ccb27164edd50cd9c2d15b20129f4d79d522198e6f0e11dd7324af4ce7a1a5
