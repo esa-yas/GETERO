@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31309
-- when: 2025-11-07T13:52:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31310
+- when: 2025-11-07T14:14:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints in API gateway
-- checksum: b43b1780b92c9d5703e3db4a3b9f6527a42f85eba00519f3193aadcd10d21137
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile (#5310)
+- checksum: 950fc8699efb60d3e1765b9b35c2e00618854a5197f3d14db423395edecf337e
