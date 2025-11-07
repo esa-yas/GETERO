@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31317
-- when: 2025-11-07T18:31:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31318
+- when: 2025-11-07T20:15:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation
-- checksum: 54d9414e4624c3d4c1d696490ffb0d39efc54cb61dacc4b9aa1c816005ac381c
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 8109798ad74334d1bcb8e898d1e131b96a56b051b9b011c60748c73f50c7b3d7
