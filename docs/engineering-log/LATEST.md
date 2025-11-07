@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31312
-- when: 2025-11-07T16:07:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31313
+- when: 2025-11-07T16:17:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions for multi-tenant path
-- checksum: b6ccb27164edd50cd9c2d15b20129f4d79d522198e6f0e11dd7324af4ce7a1a5
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: 38f97b22526cba976a6e99f1381c0ad289d0508c54da119c11f0c68371c5f857
