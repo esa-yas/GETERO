@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31295
-- when: 2025-11-07T07:03:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31296
+- when: 2025-11-07T07:03:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 1b4c66f78f64c964ac759adbe68bc60125ac67dc0544fb6778a66d55fca812fc
+- kind: test
+- message: Expand security regression pack for RBAC after incident review
+- checksum: 6c1d62496a5ebeae61e6df33ac04a68c6d40b75092234fc20280a652f1b467c1
