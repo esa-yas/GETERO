@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31301
-- when: 2025-11-07T11:44:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31302
+- when: 2025-11-07T11:54:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery (#5301)
-- checksum: 2beffc416a3ec612679a9247d7766d703398c4e98e4936b4cf0b9cd04f52ecd0
+- kind: test
+- message: Add e2e smoke for production compose profile after incident review
+- checksum: 799e5eb64fdc0a69f341cfd06e958c56a35d8a2539cb3a166f41a8ffdf132bfe
