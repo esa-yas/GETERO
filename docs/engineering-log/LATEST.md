@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31305
-- when: 2025-11-07T12:11:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31306
+- when: 2025-11-07T12:44:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan (#5305)
-- checksum: 0e8fa213437c3b7bd089d245a9f7ca3549f904e35ae9def6889513abcc5824b8
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 38a041149ecba6be47dac295febf0bb36522c3292f4776d29ca089d8152cd5b3
