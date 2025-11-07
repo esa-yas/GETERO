@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31298
-- when: 2025-11-07T08:32:39Z
+- commit_index: 31299
+- when: 2025-11-07T10:33:58Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets (#5298)
-- checksum: 96177a9c416b15d4064f4c8d58ee15e992c9b17e26f01b2f48cb6fa4b632f2ab
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: e53b6686c0a07642ce05c63277d76c4071975615fff4942d1eab6027a58e0581
