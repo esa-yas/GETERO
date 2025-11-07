@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31306
-- when: 2025-11-07T12:44:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31307
+- when: 2025-11-07T12:56:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: 38a041149ecba6be47dac295febf0bb36522c3292f4776d29ca089d8152cd5b3
+- kind: test
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: 2c5374ff70cada04ee0bf89abd9d935551f3e7f00801769464f7a4e5856b8e2c
