@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31294 / 37897
+Progress: 31295 / 37897
 
-- `2025-11-05T20:11:50Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-11-05T20:33:08Z` — **Jonah Blake**: chore: Update CODEOWNERS for mobile team
 - `2025-11-05T21:02:20Z` — **Grace Osei**: security: Enforce step-up auth for role elevation with better error codes
 - `2025-11-05T23:25:28Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes in API gateway
@@ -44,3 +43,4 @@ Progress: 31294 / 37897
 - `2025-11-07T04:07:19Z` — **Leo Petrov**: refactor: Consolidate entitlement checks across modules
 - `2025-11-07T04:08:52Z` — **Diego Alvarez**: Add chaos suite for redis failover path (#5293)
 - `2025-11-07T04:48:32Z` — **Ava Chen**: feat: Add multi-region failover documentation
+- `2025-11-07T07:03:35Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan
