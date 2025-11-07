@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31297 / 37897
+Progress: 31298 / 37897
 
-- `2025-11-05T23:25:28Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes in API gateway
 - `2025-11-05T23:46:06Z` — **Sofia Park**: chore: Update CODEOWNERS for mobile team for multi-tenant path
 - `2025-11-06T00:41:33Z` — **Grace Osei**: Add chaos suite for redis failover path
 - `2025-11-06T02:00:05Z` — **Grace Osei**: Fix export job memory spike on large tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 31297 / 37897
 - `2025-11-07T07:03:35Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan
 - `2025-11-07T07:03:48Z` — **Theo Martin**: Expand security regression pack for RBAC after incident review
 - `2025-11-07T08:11:51Z` — **Sofia Park**: Add production readiness checklist automation
+- `2025-11-07T08:32:39Z` — **Noah Okonkwo**: Improve CDN cache headers for web assets (#5298)
