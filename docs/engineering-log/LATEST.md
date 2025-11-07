@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31290
-- when: 2025-11-06T21:54:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31291
+- when: 2025-11-07T01:27:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery (#5290)
-- checksum: 1d353038f797d1ce21491a2d8b0f3e7a6ef7bca0f67a25ef237ee06de70c9c5e
+- kind: test
+- message: test: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 27d27f4deb202562ebd289c69124049eb4dd6f1f2d6e24640c60725c5c84becb
