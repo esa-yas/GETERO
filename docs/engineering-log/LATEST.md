@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31304
-- when: 2025-11-07T11:57:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31305
+- when: 2025-11-07T12:11:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide across packages
-- checksum: 50e3a331a120616016f562794faf21adc04beaab303a7726549005c1d597e3ae
+- kind: feat
+- message: Add advanced rate limit tiers per plan (#5305)
+- checksum: 0e8fa213437c3b7bd089d245a9f7ca3549f904e35ae9def6889513abcc5824b8
