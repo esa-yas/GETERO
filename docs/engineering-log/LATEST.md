@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31325
-- when: 2025-11-08T09:24:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31326
+- when: 2025-11-08T10:13:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan in API gateway
-- checksum: 0902bd9fd6684c385a71dbe76509c1a8a8ac1ddd9fd30546ef8abdb804927bbf
+- kind: fix
+- message: Fix mobile deep-link auth redirect after incident review
+- checksum: e70a6f5bfc4859600484554dd655099ef1dcb152eb4dc5a6bae0d54dbe3751f8
