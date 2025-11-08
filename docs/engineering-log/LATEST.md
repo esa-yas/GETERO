@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31328
-- when: 2025-11-08T17:02:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31329
+- when: 2025-11-08T19:57:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores
-- checksum: 8a5ec79d4f197c840da3254975e3535e5220ec5273169f7044fae34078686433
+- kind: fix
+- message: Fix export job memory spike on large tenants
+- checksum: a9ccf96b1ff98e050d187b9c5ca8396841dccf0a1204dc8b1e9b45b69f4e2291
