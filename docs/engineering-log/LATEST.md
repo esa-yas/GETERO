@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31324
-- when: 2025-11-08T09:20:49Z
+- commit_index: 31325
+- when: 2025-11-08T09:24:55Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies
-- checksum: b6a1630f7ea3222ef85bfc93373b4773c33ea304b3fdcb4b23db5391cfebd6f7
+- message: Add advanced rate limit tiers per plan in API gateway
+- checksum: 0902bd9fd6684c385a71dbe76509c1a8a8ac1ddd9fd30546ef8abdb804927bbf
