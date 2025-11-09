@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31340 / 37897
+Progress: 31341 / 37897
 
-- `2025-11-07T11:44:56Z` — **Hannah Lind**: fix: Fix duplicate push notification delivery (#5301)
 - `2025-11-07T11:54:02Z` — **Sofia Park**: Add e2e smoke for production compose profile after incident review
 - `2025-11-07T11:56:22Z` — **Sofia Park**: Normalize observability label cardinality
 - `2025-11-07T11:57:27Z` — **Jonah Blake**: Finalize production readiness guide across packages
@@ -44,3 +43,4 @@ Progress: 31340 / 37897
 - `2025-11-09T16:16:58Z` — **Ava Chen**: Add mobile AI assistant chat UI behind feature flag
 - `2025-11-09T18:12:15Z` — **Sofia Park**: security: Patch dependency CVE in auth crypto stack
 - `2025-11-09T18:18:41Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect
+- `2025-11-09T19:05:58Z` — **Priya Nair**: Align semantic version to 4.0.0 (#5341)
