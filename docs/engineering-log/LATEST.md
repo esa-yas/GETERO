@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31342
-- when: 2025-11-09T19:50:23Z
+- commit_index: 31343
+- when: 2025-11-09T20:32:24Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: cee431d3b20ae120cf48e28ea3db66a8ac7fc719ac8629e53ef080350842ff0d
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 4016ad9e8bfe41244cd98d7df126143029d2349bc22060f3880b76df5c0f33a8
