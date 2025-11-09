@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31329
-- when: 2025-11-08T19:57:40Z
+- commit_index: 31330
+- when: 2025-11-09T04:14:52Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: a9ccf96b1ff98e050d187b9c5ca8396841dccf0a1204dc8b1e9b45b69f4e2291
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 4c335a3cfafb92f9e73a4ae14bc55eaa2f23ff9d72a089d756e2694c8708af9d
