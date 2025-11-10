@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31365
-- when: 2025-11-10T14:54:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31366
+- when: 2025-11-10T15:08:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow after incident review
-- checksum: b467f348bc6aa310db6bdf2692bec9dec22a0f78ee25b601a1d84791595da21e
+- kind: docs
+- message: Improve operator runbooks for incident response in API gateway
+- checksum: 2baab95ba9fe1241ce5a1274b8692f637b82b7aa8050bfb0a7eed283aed6944f
