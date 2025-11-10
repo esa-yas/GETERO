@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31378
-- when: 2025-11-10T19:05:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31379
+- when: 2025-11-10T20:14:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 7b0be9b847dc49f164a9684be27833369da89ef6088581184758d21d16e5dac2
+- kind: perf
+- message: Reduce mobile startup frame cost (#5379)
+- checksum: 6be728d11cd7629f1dfb0f4631d35721aa03acae90ad344e1f8724540af6fe63

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31378 / 37897
+Progress: 31379 / 37897
 
-- `2025-11-09T18:12:15Z` — **Sofia Park**: security: Patch dependency CVE in auth crypto stack
 - `2025-11-09T18:18:41Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect
 - `2025-11-09T19:05:58Z` — **Priya Nair**: Align semantic version to 4.0.0 (#5341)
 - `2025-11-09T19:50:23Z` — **Priya Nair**: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 31378 / 37897
 - `2025-11-10T17:57:39Z` — **Ava Chen**: Document mobile release signing process
 - `2025-11-10T18:26:32Z` — **Jonah Blake**: Improve CDN cache headers for web assets
 - `2025-11-10T19:05:46Z` — **Jonah Blake**: Fix mobile deep-link auth redirect
+- `2025-11-10T20:14:34Z` — **Hannah Lind**: Reduce mobile startup frame cost (#5379)
