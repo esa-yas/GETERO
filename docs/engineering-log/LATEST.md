@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31356
-- when: 2025-11-10T10:50:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31357
+- when: 2025-11-10T10:57:29Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 4fe05b39b77636ed88284ec87825473ec10cc78dd3ff9d86d1783696d2572251
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks after incident review
+- checksum: 1b0c73fd778ed2ee840e71f98251a52d37add50e53719bfde86aeaea6e6da8c0
