@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31344 / 37897
+Progress: 31345 / 37897
 
-- `2025-11-07T12:11:12Z` — **Noah Okonkwo**: Add advanced rate limit tiers per plan (#5305)
 - `2025-11-07T12:44:23Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-11-07T12:56:58Z` — **Grace Osei**: Add Flutter widget tests for login brand behind feature flag
 - `2025-11-07T13:42:01Z` — **Priya Nair**: Add Flutter mobile authentication flow behind feature flag
@@ -44,3 +43,4 @@ Progress: 31344 / 37897
 - `2025-11-09T19:50:23Z` — **Priya Nair**: Simplify release train documentation structure
 - `2025-11-09T20:32:24Z` — **Priya Nair**: Add e2e smoke for production compose profile
 - `2025-11-09T22:19:56Z` — **Leo Petrov**: fix: Fix mobile deep-link auth redirect
+- `2025-11-10T03:38:08Z` — **Leo Petrov**: fix: Fix mobile deep-link auth redirect across packages
