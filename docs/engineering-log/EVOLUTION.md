@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31345 / 37897
+Progress: 31346 / 37897
 
-- `2025-11-07T12:44:23Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-11-07T12:56:58Z` — **Grace Osei**: Add Flutter widget tests for login brand behind feature flag
 - `2025-11-07T13:42:01Z` — **Priya Nair**: Add Flutter mobile authentication flow behind feature flag
 - `2025-11-07T13:52:32Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 31345 / 37897
 - `2025-11-09T20:32:24Z` — **Priya Nair**: Add e2e smoke for production compose profile
 - `2025-11-09T22:19:56Z` — **Leo Petrov**: fix: Fix mobile deep-link auth redirect
 - `2025-11-10T03:38:08Z` — **Leo Petrov**: fix: Fix mobile deep-link auth redirect across packages
+- `2025-11-10T05:15:50Z` — **Elena Rossi**: Fix Flutter secure storage wipe on logout

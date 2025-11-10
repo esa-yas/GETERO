@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31345
-- when: 2025-11-10T03:38:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31346
+- when: 2025-11-10T05:15:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect across packages
-- checksum: fc0132076008bcdef53354cb9af2c2ba183b98488b11291d04b1452a6dcb1338
+- message: Fix Flutter secure storage wipe on logout
+- checksum: fb5340c89c7236520cf9c2d8bd45e9582c8a315b9a583555bc73184f22217a06
