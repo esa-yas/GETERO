@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31357
-- when: 2025-11-10T10:57:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31358
+- when: 2025-11-10T11:15:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks after incident review
-- checksum: 1b0c73fd778ed2ee840e71f98251a52d37add50e53719bfde86aeaea6e6da8c0
+- kind: security
+- message: security: Enforce step-up auth for role elevation behind feature flag
+- checksum: dd159146f3e917ed89fdf9a72067230ca380596538289fe3d115289fdd9fe3c2
