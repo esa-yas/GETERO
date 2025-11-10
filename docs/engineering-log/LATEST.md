@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31350
-- when: 2025-11-10T07:49:42Z
+- commit_index: 31351
+- when: 2025-11-10T08:09:17Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 behind feature flag
-- checksum: 5beba0f82f06e9e16438c8623346bf54a3be1d06dfff85b3e6938a4b01e611be
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: 5ea56b05aeb54dd0eaf6282ece5698e6ed28d1a9c222c91e2d6f489c9d54b853
