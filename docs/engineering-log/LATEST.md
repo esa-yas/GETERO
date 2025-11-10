@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31347
-- when: 2025-11-10T05:43:55Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31348
+- when: 2025-11-10T05:47:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team after incident review
-- checksum: 97f1526db5a09be78664f1d7ec97152ea08ba6616c09cda5a37d8938f3f40cca
+- kind: feat
+- message: Add multi-region failover documentation after incident review
+- checksum: 7b9490a8f06cbae3d85d5474e4485518ffb747504a6fe64de00973efd45e65b7
