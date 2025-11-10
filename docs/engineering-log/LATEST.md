@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31376
-- when: 2025-11-10T17:57:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31377
+- when: 2025-11-10T18:26:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: cef0714b8063f8669ce17ba49af6e4f97a6deac6f8a204e136e16c478c2b1032
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: ddb9c8945818f0b34d7b02633b2b4a904eecb6a8c97935d1234a38aaa236409a
