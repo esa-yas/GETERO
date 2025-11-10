@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31360
-- when: 2025-11-10T12:25:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31361
+- when: 2025-11-10T12:35:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: d96708ddb1eff812075975f8ae5e3c79c10af85dcea4e1a9e103d873b9deb2a9
+- kind: fix
+- message: Fix duplicate push notification delivery in API gateway
+- checksum: 7bb4f44e29f96be74671b1281c422e95688345e58ce07355dd718501e2ac5029
