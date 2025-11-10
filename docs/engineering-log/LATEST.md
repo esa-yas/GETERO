@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31375
-- when: 2025-11-10T17:17:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31376
+- when: 2025-11-10T17:57:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: a6fb410bcc01d6d4192633c2ea7d9b8b16462389f1058a620b9f39840713b73d
+- kind: docs
+- message: Document mobile release signing process
+- checksum: cef0714b8063f8669ce17ba49af6e4f97a6deac6f8a204e136e16c478c2b1032
