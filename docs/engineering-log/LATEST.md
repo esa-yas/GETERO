@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31366
-- when: 2025-11-10T15:08:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31367
+- when: 2025-11-10T15:18:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response in API gateway
-- checksum: 2baab95ba9fe1241ce5a1274b8692f637b82b7aa8050bfb0a7eed283aed6944f
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 152e5aafa63fff9a2d40d9611cb433328dbed7c34f699b88e3ccd785fcefada1
