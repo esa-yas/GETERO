@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31353
-- when: 2025-11-10T08:29:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31354
+- when: 2025-11-10T08:54:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration in API gateway
-- checksum: cad49589ac2ac30c8a33c134287e3d377f22fb9f6005a97ac3bbd2fba061861b
+- kind: fix
+- message: fix: Fix duplicate push notification delivery after incident review
+- checksum: 502404138dba3e0d59fa1594c25e134cfe36e6dd7d4995a0f81f3a40e59625c1
