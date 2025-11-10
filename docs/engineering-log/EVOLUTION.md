@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31377 / 37897
+Progress: 31378 / 37897
 
-- `2025-11-09T16:16:58Z` — **Ava Chen**: Add mobile AI assistant chat UI behind feature flag
 - `2025-11-09T18:12:15Z` — **Sofia Park**: security: Patch dependency CVE in auth crypto stack
 - `2025-11-09T18:18:41Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect
 - `2025-11-09T19:05:58Z` — **Priya Nair**: Align semantic version to 4.0.0 (#5341)
@@ -44,3 +43,4 @@ Progress: 31377 / 37897
 - `2025-11-10T17:17:28Z` — **Jonah Blake**: test: Add e2e smoke for production compose profile
 - `2025-11-10T17:57:39Z` — **Ava Chen**: Document mobile release signing process
 - `2025-11-10T18:26:32Z` — **Jonah Blake**: Improve CDN cache headers for web assets
+- `2025-11-10T19:05:46Z` — **Jonah Blake**: Fix mobile deep-link auth redirect
