@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31369
-- when: 2025-11-10T16:08:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31370
+- when: 2025-11-10T16:22:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide across packages
-- checksum: f46d70c43da67b2fd846c32669e310a211aa9022f6e0d5d26e69788bf3fb0692
+- kind: refactor
+- message: Simplify release train documentation structure behind feature flag
+- checksum: 3752734e15691c78bcba4b5a5942bed77a37621bd30628f08ea65a0d72386717
