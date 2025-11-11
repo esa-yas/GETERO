@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31389
-- when: 2025-11-11T08:12:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31390
+- when: 2025-11-11T08:29:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand with better error codes
-- checksum: 191d47730f63053177e3960b153c74b4829946d11d4f7f8a17351e6363e8be5f
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: c0ad5c733e3cd4a565c2afb306225d0f66e33afecd784c9c8017c8523a7f1689
