@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31398
-- when: 2025-11-11T11:39:57Z
+- commit_index: 31399
+- when: 2025-11-11T12:14:34Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions for multi-tenant path
-- checksum: a83c37865a622f2f756a84fbc247e2a14618e7814cd3a680530851be06a73583
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 636b95e298f4568ab65e478dbeec0e0eea509285c572a61676b7559ca95f75ef
