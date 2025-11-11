@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31403
-- when: 2025-11-11T14:02:41Z
+- commit_index: 31404
+- when: 2025-11-11T14:31:15Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints (#5403)
-- checksum: 3a7e8fdfa5b113329c3b832e9ab98b26dc1dea89460f76b1488525b96e9d8f07
+- kind: feat
+- message: Add mobile AI assistant chat UI for multi-tenant path
+- checksum: 6e2c89956e58fad270d89dd62d6f51c5ad2bec06d486a5920cdf571ca9c87610
