@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31387
-- when: 2025-11-11T07:19:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31388
+- when: 2025-11-11T07:34:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus in API gateway
-- checksum: 109b62604e0251ddcb5738d8b2aae3f449ca8530690ea12002bd188bbbc0b54c
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes after incident review
+- checksum: 4b0ab4a6dc7370cf1a9e7f3fbb6204fe888f69acdbd679b235befcbbfe3c6440
