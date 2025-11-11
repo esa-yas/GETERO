@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31409 / 37897
+Progress: 31410 / 37897
 
-- `2025-11-10T16:22:47Z` — **Sofia Park**: Simplify release train documentation structure behind feature flag
 - `2025-11-10T16:38:28Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect across packages
 - `2025-11-10T16:40:59Z` — **Priya Nair**: feat: Add customer success health scores for multi-tenant path
 - `2025-11-10T17:09:10Z` — **Priya Nair**: feat: Add customer success health scores (#5373)
@@ -44,3 +43,4 @@ Progress: 31409 / 37897
 - `2025-11-11T16:00:32Z` — **Jonah Blake**: docs: Document mobile release signing process with better error codes
 - `2025-11-11T17:42:51Z` — **Sofia Park**: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2025-11-11T19:06:05Z` — **Diego Alvarez**: Add Flutter widget tests for login brand
+- `2025-11-11T19:11:18Z` — **Jonah Blake**: Consolidate entitlement checks across modules with better error codes

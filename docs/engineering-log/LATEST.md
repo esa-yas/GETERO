@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31409
-- when: 2025-11-11T19:06:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31410
+- when: 2025-11-11T19:11:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: dcd21b05cd1e2bc9b4b50f264ca18bba23c847e1dd816431c13d0d3abb4817fb
+- kind: refactor
+- message: Consolidate entitlement checks across modules with better error codes
+- checksum: 9483969de97eacfd45caa4d404de342adddbd0ba1c18f2cc60de7a3dc848c5e1
