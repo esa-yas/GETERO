@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31381
-- when: 2025-11-11T00:08:57Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31382
+- when: 2025-11-11T01:03:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 5ab70d90e8bc154e922fb6794c3e945108fcdc70d6d82b0569a004db2a1323da
+- kind: refactor
+- message: Consolidate entitlement checks across modules behind feature flag
+- checksum: d28c7ac283228d0daa9a2b5759958cbad3cc5652ed4c75aa0b75e7e2a7868b52
