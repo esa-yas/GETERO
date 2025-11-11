@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31382
-- when: 2025-11-11T01:03:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31383
+- when: 2025-11-11T02:13:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules behind feature flag
-- checksum: d28c7ac283228d0daa9a2b5759958cbad3cc5652ed4c75aa0b75e7e2a7868b52
+- kind: feat
+- message: Add session device management policies for multi-tenant path
+- checksum: e4145c68d0bdfb28bf35c5c419835d9eb40d0811023e4aefd53c086350a12a66
