@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31388
-- when: 2025-11-11T07:34:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31389
+- when: 2025-11-11T08:12:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 4b0ab4a6dc7370cf1a9e7f3fbb6204fe888f69acdbd679b235befcbbfe3c6440
+- kind: test
+- message: test: Add Flutter widget tests for login brand with better error codes
+- checksum: 191d47730f63053177e3960b153c74b4829946d11d4f7f8a17351e6363e8be5f
