@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31402
-- when: 2025-11-11T13:32:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31403
+- when: 2025-11-11T14:02:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests (#5402)
-- checksum: ff719152a8188c2b94604f0b4a9904413271b6212c51beee5ee9b4bb0ca9f505
+- kind: chore
+- message: Upgrade Flutter SDK constraints (#5403)
+- checksum: 3a7e8fdfa5b113329c3b832e9ab98b26dc1dea89460f76b1488525b96e9d8f07
