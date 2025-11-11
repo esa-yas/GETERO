@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31383
-- when: 2025-11-11T02:13:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31384
+- when: 2025-11-11T05:24:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies for multi-tenant path
-- checksum: e4145c68d0bdfb28bf35c5c419835d9eb40d0811023e4aefd53c086350a12a66
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 4e86c3b1cf6f4bdb18885e41e37f8c0dfb67ead63135f9d9c02222d6050e5eb8
