@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31380
-- when: 2025-11-10T20:29:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31381
+- when: 2025-11-11T00:08:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 2371574382394777c468e7cb3b8b3278ffe131a7c7f1631c139eff307c61ed03
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: 5ab70d90e8bc154e922fb6794c3e945108fcdc70d6d82b0569a004db2a1323da
