@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31390
-- when: 2025-11-11T08:29:00Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31391
+- when: 2025-11-11T08:58:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: c0ad5c733e3cd4a565c2afb306225d0f66e33afecd784c9c8017c8523a7f1689
+- kind: security
+- message: Rotate example secrets and document vault usage in API gateway
+- checksum: 7fba93231332878c3fe18910e7e808e063ffbc81f3aeaefe91ef3e77711a018a
