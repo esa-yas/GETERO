@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31448
-- when: 2025-11-12T20:01:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31449
+- when: 2025-11-12T20:12:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: e898c638af3c781502df1a0f6aa87a7a234fb64fae448db445364b786d7c637e
+- kind: perf
+- message: perf: Shard audit log partitions by month with better error codes
+- checksum: e638b0b803b11f4e71a7014388a68f955cdd0d2fc44cf00b9742c69dd2cfeee6
