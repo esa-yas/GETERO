@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31450
-- when: 2025-11-12T20:19:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31451
+- when: 2025-11-12T20:21:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies (#5450)
-- checksum: 1997b35f7f66ee2c0f12b6d3f2e00e19b2a865633b80cfc56590745a34edd78a
+- message: Add session device management policies in API gateway
+- checksum: 995d534938a9bfe6c236fabaf5942ebb0bbdd4ec7674bd6b581c1ba217205e29
