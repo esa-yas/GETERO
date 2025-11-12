@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31441
-- when: 2025-11-12T17:08:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31442
+- when: 2025-11-12T17:15:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile for multi-tenant path
-- checksum: 4f7572ed8bd52e2c58f2cb07cac5c64e34ee1bc0969fca7fc5d8b36ca481f62d
+- kind: feat
+- message: Add multi-region failover documentation in API gateway
+- checksum: 88b4af1deb246270adc933ca0ed1feaa41a015ef77690a96ac4c07df66760da2
