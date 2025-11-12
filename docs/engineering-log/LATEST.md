@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31431
-- when: 2025-11-12T13:12:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31432
+- when: 2025-11-12T13:33:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 9daba5216c8d082a5cd86fde6da5170d11a4fe956b4190d2bf91614643a48110
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 0cae5857921ff79d82afe826cbb9b830d472678aab362bf87a684431f0794a87
