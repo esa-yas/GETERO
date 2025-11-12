@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31424
-- when: 2025-11-12T12:09:07Z
+- commit_index: 31425
+- when: 2025-11-12T12:21:36Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 4b12f248c1e3a8c84b8ef7c02d321699ea4a92df7749391cddea5d43e5fc2e9e
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes (#5425)
+- checksum: 2feae678db2537c567a90a524c2c102a22e3231a1a413db2c19d78cc4a8ee953
