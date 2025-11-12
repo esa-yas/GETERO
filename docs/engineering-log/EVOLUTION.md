@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31445 / 37897
+Progress: 31446 / 37897
 
-- `2025-11-11T15:56:33Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants after incident review
 - `2025-11-11T16:00:32Z` — **Jonah Blake**: docs: Document mobile release signing process with better error codes
 - `2025-11-11T17:42:51Z` — **Sofia Park**: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2025-11-11T19:06:05Z` — **Diego Alvarez**: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 31445 / 37897
 - `2025-11-12T17:50:43Z` — **Riley Brooks**: refactor: Normalize observability label cardinality
 - `2025-11-12T17:51:49Z` — **Diego Alvarez**: Strengthen tenant isolation integration tests across packages
 - `2025-11-12T18:24:56Z` — **Ava Chen**: Improve CDN cache headers for web assets (#5445)
+- `2025-11-12T19:28:26Z` — **Ava Chen**: fix: Fix duplicate push notification delivery
