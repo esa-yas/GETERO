@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31416 / 37897
+Progress: 31417 / 37897
 
-- `2025-11-10T18:26:32Z` — **Jonah Blake**: Improve CDN cache headers for web assets
 - `2025-11-10T19:05:46Z` — **Jonah Blake**: Fix mobile deep-link auth redirect
 - `2025-11-10T20:14:34Z` — **Hannah Lind**: Reduce mobile startup frame cost (#5379)
 - `2025-11-10T20:29:24Z` — **Hannah Lind**: Expand security regression pack for RBAC for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 31416 / 37897
 - `2025-11-11T22:41:09Z` — **Kai Nakamura**: perf: Improve CDN cache headers for web assets after incident review
 - `2025-11-12T03:33:04Z` — **Hannah Lind**: security: Rotate example secrets and document vault usage
 - `2025-11-12T06:28:37Z` — **Priya Nair**: Add session device management policies after incident review
+- `2025-11-12T08:24:14Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery
