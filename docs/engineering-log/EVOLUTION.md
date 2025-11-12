@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31419 / 37897
+Progress: 31420 / 37897
 
-- `2025-11-10T20:29:24Z` — **Hannah Lind**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-11-11T00:08:57Z` — **Priya Nair**: perf: Optimize large-tenant CRM export streaming
 - `2025-11-11T01:03:24Z` — **Hannah Lind**: Consolidate entitlement checks across modules behind feature flag
 - `2025-11-11T02:13:35Z` — **Kai Nakamura**: Add session device management policies for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 31419 / 37897
 - `2025-11-12T08:24:14Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery
 - `2025-11-12T09:15:55Z` — **Kai Nakamura**: docs: Improve operator runbooks for incident response in API gateway
 - `2025-11-12T09:29:58Z` — **Elena Rossi**: Improve CDN cache headers for web assets after incident review
+- `2025-11-12T10:06:15Z` — **Grace Osei**: Update changelog for 4.0 mature release
