@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31439
-- when: 2025-11-12T16:45:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31440
+- when: 2025-11-12T17:01:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: 6f5db1a663a1b8946043443550abcbd4518a2f3f3cf320ee2eff5682d7b7e3f5
+- kind: test
+- message: test: Add contract tests for SCIM endpoints with better error codes
+- checksum: 47546c495856fb942259da03fc48fe3d93bdfa436072b339fcedd90edfec0f22
