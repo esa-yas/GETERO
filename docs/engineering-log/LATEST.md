@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31436
-- when: 2025-11-12T15:14:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31437
+- when: 2025-11-12T15:58:06Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets behind feature flag
-- checksum: 11b5a95dbf455d828e0c539592407f601436d91cc1f328b11dd498d98a82b06e
+- kind: feat
+- message: feat: Add mobile offline cache for task boards
+- checksum: 4aa840496460b85748231492751de3363a5b526a142a4d7c82498bcc463fd720
