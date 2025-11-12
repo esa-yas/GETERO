@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31428
-- when: 2025-11-12T12:36:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31429
+- when: 2025-11-12T12:42:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: 730ca7cce60537e1081fa7402b4eb9ce199fd09f18419a5707cb65ef6f729b0d
+- kind: chore
+- message: Update CODEOWNERS for mobile team for multi-tenant path
+- checksum: 2bd58fdcb53fdd2fc2e70c7bbb49fd75de19611450e45120dacd6096ab22c6df
