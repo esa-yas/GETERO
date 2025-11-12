@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31414
-- when: 2025-11-11T22:41:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31415
+- when: 2025-11-12T03:33:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets after incident review
-- checksum: 237496f70660d857393fedca75247278a79d497a61a466377bb5028f30e39e30
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 40f0cfaf59672f6504f65db7532bd161c97f857c279e7d4d94939fc0dfa460e2
