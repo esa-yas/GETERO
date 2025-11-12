@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31437
-- when: 2025-11-12T15:58:06Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31438
+- when: 2025-11-12T16:06:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: 4aa840496460b85748231492751de3363a5b526a142a4d7c82498bcc463fd720
+- kind: test
+- message: Expand security regression pack for RBAC for multi-tenant path
+- checksum: df68e73eab5bb10701f90f65456b1b67f619b374a4eda0c694faf784bee34d53
