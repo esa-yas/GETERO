@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31420
-- when: 2025-11-12T10:06:15Z
+- commit_index: 31421
+- when: 2025-11-12T10:32:53Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: 0051164954bb092f7e5b7120df347cac47574a8ec9718fe945562e3221c3ed84
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 2880d611744445c0e7aa0d790d18f75c94332524270a4a75030fe11503742ba4
