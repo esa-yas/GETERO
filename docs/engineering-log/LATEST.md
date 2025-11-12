@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31432
-- when: 2025-11-12T13:33:55Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31433
+- when: 2025-11-12T14:19:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: 0cae5857921ff79d82afe826cbb9b830d472678aab362bf87a684431f0794a87
+- message: Update CODEOWNERS for mobile team in API gateway
+- checksum: cb1f160a847dfc3a1f0b3f139f5eae225b79b5436aeb01aebf3ebf8f45552e83
