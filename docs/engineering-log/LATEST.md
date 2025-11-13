@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31478
-- when: 2025-11-13T17:29:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31479
+- when: 2025-11-13T17:59:48Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process in API gateway
-- checksum: 8653e1ec77d5bf277785375763d70718b18cd4464501b82bf7c22551d398c719
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: 1e28885ddcf09041c4a7e2b4ae176bab6c03fa4f71774f6bb603e0531da1cc41
