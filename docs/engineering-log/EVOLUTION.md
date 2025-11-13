@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31462 / 37897
+Progress: 31463 / 37897
 
-- `2025-11-12T10:56:00Z` — **Sofia Park**: Fix mobile deep-link auth redirect with better error codes
 - `2025-11-12T12:09:07Z` — **Kai Nakamura**: Document mobile release signing process
 - `2025-11-12T12:21:36Z` — **Kai Nakamura**: Fix SCIM patch merge for nested attributes (#5425)
 - `2025-11-12T12:23:27Z` — **Sofia Park**: refactor: Normalize observability label cardinality after incident review
@@ -44,3 +43,4 @@ Progress: 31462 / 37897
 - `2025-11-13T08:41:04Z` — **Sofia Park**: feat: Add chaos testing hooks for notification bus for multi-tenant path
 - `2025-11-13T09:08:55Z` — **Marcus Webb**: Deduplicate shared DTO packages for mobile across packages
 - `2025-11-13T09:29:48Z` — **Sofia Park**: feat: Add AI automation agent orchestration after incident review
+- `2025-11-13T09:40:56Z` — **Theo Martin**: refactor: Simplify release train documentation structure behind feature flag
