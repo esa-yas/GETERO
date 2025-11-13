@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31480 / 37897
+Progress: 31481 / 37897
 
-- `2025-11-12T17:08:33Z` — **Amira Hassan**: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-11-12T17:15:21Z` — **Diego Alvarez**: Add multi-region failover documentation in API gateway
 - `2025-11-12T17:50:43Z` — **Riley Brooks**: refactor: Normalize observability label cardinality
 - `2025-11-12T17:51:49Z` — **Diego Alvarez**: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 31480 / 37897
 - `2025-11-13T17:29:47Z` — **Jonah Blake**: docs: Document mobile release signing process in API gateway
 - `2025-11-13T17:59:48Z` — **Sofia Park**: Consolidate entitlement checks across modules
 - `2025-11-13T18:12:28Z` — **Amira Hassan**: Shard audit log partitions by month
+- `2025-11-13T18:13:42Z` — **Riley Brooks**: Rotate example secrets and document vault usage (#5481)

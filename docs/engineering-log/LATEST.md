@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31480
-- when: 2025-11-13T18:12:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31481
+- when: 2025-11-13T18:13:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month
-- checksum: cd7b8b19674984ecf7b317642440879b4d2f4fabee174013c5c44f6146c67df1
+- kind: security
+- message: Rotate example secrets and document vault usage (#5481)
+- checksum: 0c66a3e4f689f7ba5790ce27cab2e14fabc0549018765876905175268163fee8
