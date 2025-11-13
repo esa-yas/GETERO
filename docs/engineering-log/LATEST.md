@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31466
-- when: 2025-11-13T11:02:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31467
+- when: 2025-11-13T11:05:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: d077b1fc7143425a9ae89a1d348878821e214712d4464bfdf0a884f6f38c1c66
+- kind: docs
+- message: Clarify simulated timeline educational notice after incident review
+- checksum: 3b3da37267d7ee734187abc4fb9a470afe2ed859fbeab13ba9b5b4b160e910e0
