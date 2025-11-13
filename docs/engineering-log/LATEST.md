@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31481
-- when: 2025-11-13T18:13:42Z
+- commit_index: 31482
+- when: 2025-11-13T18:57:51Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage (#5481)
-- checksum: 0c66a3e4f689f7ba5790ce27cab2e14fabc0549018765876905175268163fee8
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes after incident review
+- checksum: 1ecd6ba300ec04021fa22168226c54456216f3671123ad3ab7e7970460dd3309
