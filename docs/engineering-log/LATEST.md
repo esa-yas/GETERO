@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31459
-- when: 2025-11-13T08:17:52Z
+- commit_index: 31460
+- when: 2025-11-13T08:41:04Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 3da24d321b17de984e07339481a491ce8aab1d8c4de3db7199d7e2041ac8efd4
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus for multi-tenant path
+- checksum: f791aec930ad91bbe1b81cc2db306f27c00b0634952835c5c6e634acb8834ab6

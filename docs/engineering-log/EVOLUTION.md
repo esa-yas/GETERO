@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31459 / 37897
+Progress: 31460 / 37897
 
-- `2025-11-12T10:06:15Z` — **Grace Osei**: Update changelog for 4.0 mature release
 - `2025-11-12T10:32:53Z` — **Grace Osei**: test: Add chaos suite for redis failover path
 - `2025-11-12T10:48:40Z` — **Marcus Webb**: fix: Fix animation jank on analytics charts
 - `2025-11-12T10:56:00Z` — **Sofia Park**: Fix mobile deep-link auth redirect with better error codes
@@ -44,3 +43,4 @@ Progress: 31459 / 37897
 - `2025-11-13T08:08:36Z` — **Riley Brooks**: Optimize large-tenant CRM export streaming after incident review
 - `2025-11-13T08:11:59Z` — **Jonah Blake**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-11-13T08:17:52Z` — **Sofia Park**: docs: Finalize production readiness guide
+- `2025-11-13T08:41:04Z` — **Sofia Park**: feat: Add chaos testing hooks for notification bus for multi-tenant path
