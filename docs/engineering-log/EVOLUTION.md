@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31485 / 37897
+Progress: 31486 / 37897
 
-- `2025-11-12T19:28:26Z` — **Ava Chen**: fix: Fix duplicate push notification delivery
 - `2025-11-12T19:30:56Z` — **Ava Chen**: Add virus-scan hook interface for uploads across packages
 - `2025-11-12T20:01:44Z` — **Elena Rossi**: test: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-11-12T20:12:49Z` — **Priya Nair**: perf: Shard audit log partitions by month with better error codes
@@ -44,3 +43,4 @@ Progress: 31485 / 37897
 - `2025-11-13T19:47:44Z` — **Theo Martin**: Add Flutter mobile authentication flow after incident review
 - `2025-11-13T19:56:02Z` — **Sofia Park**: Add certificate PDF render pipeline hooks
 - `2025-11-13T22:06:35Z` — **Sofia Park**: Add production readiness checklist automation (#5485)
+- `2025-11-13T22:36:19Z` — **Theo Martin**: chore: Update CODEOWNERS for mobile team across packages
