@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31455
-- when: 2025-11-13T07:08:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31456
+- when: 2025-11-13T07:53:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts in API gateway
-- checksum: e64069ce0002b1daae8eae2a7e9e4c7d60b05150bceb331d71e77eabe9958642
+- kind: chore
+- message: chore: Refresh dependency audit suppressions behind feature flag
+- checksum: c9bb52e916157f2d95d931fdcd2b30b3da0b89714fa6220ebec2f2049390737e
