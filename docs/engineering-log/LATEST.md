@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31482
-- when: 2025-11-13T18:57:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31483
+- when: 2025-11-13T19:47:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 1ecd6ba300ec04021fa22168226c54456216f3671123ad3ab7e7970460dd3309
+- kind: feat
+- message: Add Flutter mobile authentication flow after incident review
+- checksum: 93cd66c8b6aadea96838e9e8fe1c89e5e5d5af9336a7ba1dee6dac8914d08b05
