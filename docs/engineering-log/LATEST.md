@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31458
-- when: 2025-11-13T08:11:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31459
+- when: 2025-11-13T08:17:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 9864eab546830c16b91be35469266fa0aef2831581cfb2b42a0bd7a2c7e2fb97
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: 3da24d321b17de984e07339481a491ce8aab1d8c4de3db7199d7e2041ac8efd4
