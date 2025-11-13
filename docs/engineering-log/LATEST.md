@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31475
-- when: 2025-11-13T15:06:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31476
+- when: 2025-11-13T15:54:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery behind feature flag
-- checksum: 2b46682378911a6fa6ada25ae452d5555d11afa3bb7da92371eece7864faac22
+- kind: docs
+- message: Clarify simulated timeline educational notice
+- checksum: ea3b726c2636b220ec65841250e5c7a456d3484c5ca376ac500065ef0ce58886
