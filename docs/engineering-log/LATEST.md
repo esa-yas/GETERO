@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31463
-- when: 2025-11-13T09:40:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31464
+- when: 2025-11-13T10:44:33Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure behind feature flag
-- checksum: 8d6f1f5587712f6c3d9bdad143fa3fd8f76d6db41ca84f5bd4df97a5dd7caffb
+- kind: feat
+- message: Add session device management policies in API gateway
+- checksum: 73f4a8a46be7efa0fb8ed54d400bcb48038ab8bcb6e774c6ef388db5727dd778
