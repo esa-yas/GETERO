@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31513 / 37897
+Progress: 31514 / 37897
 
-- `2025-11-13T15:01:50Z` — **Priya Nair**: Add session device management policies with better error codes
 - `2025-11-13T15:06:58Z` — **Priya Nair**: fix: Fix duplicate push notification delivery behind feature flag
 - `2025-11-13T15:54:17Z` — **Kai Nakamura**: Clarify simulated timeline educational notice
 - `2025-11-13T17:02:31Z` — **Leo Petrov**: feat: Add production readiness checklist automation
@@ -44,3 +43,4 @@ Progress: 31513 / 37897
 - `2025-11-14T16:06:34Z` — **Priya Nair**: chore: Update CODEOWNERS for mobile team in API gateway
 - `2025-11-14T16:41:23Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout
 - `2025-11-14T17:30:18Z` — **Priya Nair**: Fix duplicate push notification delivery
+- `2025-11-14T17:30:34Z` — **Priya Nair**: security: Rotate example secrets and document vault usage behind feature flag
