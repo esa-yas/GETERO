@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31510
-- when: 2025-11-14T15:56:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31511
+- when: 2025-11-14T16:06:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC after incident review
-- checksum: fd1a11f810d43e6eca806b82c15e7f2fdd909224179de6b5864f9a0e924b9adf
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team in API gateway
+- checksum: 4e87f83f74f2f36248beed7ca4634b9942a5afed7194141cb8341078ea4d1bb5
