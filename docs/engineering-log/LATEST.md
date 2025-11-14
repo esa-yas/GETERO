@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31496
-- when: 2025-11-14T10:01:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31497
+- when: 2025-11-14T10:34:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation across packages
-- checksum: 02267503ca3ed5436ccdc9074245d8e58b3948cd2a196323eefbbdf108741a96
+- kind: chore
+- message: Align semantic version to 4.0.0 with better error codes
+- checksum: 592c9942cd1e6dd74223ed40fb9e2ec4d574bea931b772da8a03bdc7477d3e5e
