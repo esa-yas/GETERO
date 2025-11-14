@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31514
-- when: 2025-11-14T17:30:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31515
+- when: 2025-11-14T18:11:31Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage behind feature flag
-- checksum: b622dbb93f8e9384bcc51ea4dc748081f3af413c00d1a8ccc65032972e1d2201
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: fb9f6950619b16737a302f5864fdd7bdf1dde5ad3dea4a78b735474415e75068
