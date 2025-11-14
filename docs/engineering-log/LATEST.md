@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31498
-- when: 2025-11-14T11:18:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31499
+- when: 2025-11-14T11:28:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure (#5498)
-- checksum: 8c3e40d7d56c690083cdfc335dd94121429b8faa2ddc7c2b34d1ecbadd2a7a87
+- kind: feat
+- message: Add mobile AI assistant chat UI with better error codes
+- checksum: d65075c66b5321ad2b0c3f98669adb45d580d5941044851110b403f2c3188d1b
