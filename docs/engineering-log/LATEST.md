@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31487
-- when: 2025-11-14T02:47:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31488
+- when: 2025-11-14T05:11:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail (#5487)
-- checksum: ce88b4fcc62de94794471564d1824246836a33b5bf67722fd5003eb9ff21834d
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout (#5488)
+- checksum: 935bf648fa629871923a7891b4c56429ee91773485e803f32e3d4237f5b22a7f
