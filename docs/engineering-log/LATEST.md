@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31511
-- when: 2025-11-14T16:06:34Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31512
+- when: 2025-11-14T16:41:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team in API gateway
-- checksum: 4e87f83f74f2f36248beed7ca4634b9942a5afed7194141cb8341078ea4d1bb5
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 3ea0b01119b3147c1d908c49c45d69fdcf7c13f2970e22dcb56d5dc7800f82e5
