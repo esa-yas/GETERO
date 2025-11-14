@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31497 / 37897
+Progress: 31498 / 37897
 
-- `2025-11-13T08:11:59Z` — **Jonah Blake**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-11-13T08:17:52Z` — **Sofia Park**: docs: Finalize production readiness guide
 - `2025-11-13T08:41:04Z` — **Sofia Park**: feat: Add chaos testing hooks for notification bus for multi-tenant path
 - `2025-11-13T09:08:55Z` — **Marcus Webb**: Deduplicate shared DTO packages for mobile across packages
@@ -44,3 +43,4 @@ Progress: 31497 / 37897
 - `2025-11-14T09:39:59Z` — **Amira Hassan**: Strengthen tenant isolation integration tests for multi-tenant path
 - `2025-11-14T10:01:15Z` — **Priya Nair**: Enforce step-up auth for role elevation across packages
 - `2025-11-14T10:34:54Z` — **Amira Hassan**: Align semantic version to 4.0.0 with better error codes
+- `2025-11-14T11:18:22Z` — **Theo Martin**: Simplify release train documentation structure (#5498)
