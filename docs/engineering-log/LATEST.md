@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31488
-- when: 2025-11-14T05:11:17Z
+- commit_index: 31489
+- when: 2025-11-14T05:44:13Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout (#5488)
-- checksum: 935bf648fa629871923a7891b4c56429ee91773485e803f32e3d4237f5b22a7f
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan with better error codes
+- checksum: ee798ff5c3124cddd682e7cf4e93cf4e99c16db3bb7a27252bf4026eac3e91a4
