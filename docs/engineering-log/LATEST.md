@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31517
-- when: 2025-11-14T19:17:40Z
+- commit_index: 31518
+- when: 2025-11-14T22:19:42Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: 8ee79de1b21b09dffc8ae16f761e1279439cb92f9333cd5c4e5040075f6d5308
+- kind: feat
+- message: feat: Add session device management policies with better error codes
+- checksum: 72c5ffe8dd645c22c4eaafdfb87035e3412b4c598cedaab090695a0b5f7a44e1
