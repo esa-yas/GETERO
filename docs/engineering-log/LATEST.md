@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31500
-- when: 2025-11-14T11:29:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31501
+- when: 2025-11-14T11:33:48Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: aaed6765bb3e8f5109aee07bdc900904f46f300334b7eadf30c861dae7a66718
+- kind: perf
+- message: perf: Tune connection pools under peak load in API gateway
+- checksum: e1af62028dd1ba213f153c584cc880ac1e6737bf32f369f66c7f0cdd1cbe7396
