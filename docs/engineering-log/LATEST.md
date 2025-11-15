@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31527
-- when: 2025-11-15T13:24:39Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31528
+- when: 2025-11-15T13:26:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 2a1f12a9501356b621fbd3baabd2c9120eece9e2a7a77589ac67231718ab30a0
+- message: feat: Add session device management policies with better error codes
+- checksum: 3f2b98692b8e18b3046b6781da32801353b328befc765190fb6ca55c520fe398

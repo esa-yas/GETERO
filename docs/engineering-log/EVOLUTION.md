@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31527 / 37897
+Progress: 31528 / 37897
 
-- `2025-11-14T05:11:17Z` — **Amira Hassan**: Fix Flutter secure storage wipe on logout (#5488)
 - `2025-11-14T05:44:13Z` — **Amira Hassan**: feat: Add advanced rate limit tiers per plan with better error codes
 - `2025-11-14T07:01:35Z` — **Amira Hassan**: Add production readiness checklist automation
 - `2025-11-14T07:16:11Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 31527 / 37897
 - `2025-11-15T11:14:55Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect
 - `2025-11-15T13:04:25Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-11-15T13:24:39Z` — **Jonah Blake**: feat: Add chaos testing hooks for notification bus
+- `2025-11-15T13:26:40Z` — **Riley Brooks**: feat: Add session device management policies with better error codes
