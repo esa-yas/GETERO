@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31523
-- when: 2025-11-15T10:50:38Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31524
+- when: 2025-11-15T11:12:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus in API gateway
-- checksum: 4bfad23201ce5784c839654d68d4336e7776c7a13a211af03c98f78dc8f0b72f
+- kind: test
+- message: Add e2e smoke for production compose profile across packages
+- checksum: 50cad30218f1594ec6152ac0b4406b9ab914f514c15247bc2e166763253b0849
