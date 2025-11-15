@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31525
-- when: 2025-11-15T11:14:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31526
+- when: 2025-11-15T13:04:25Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: da2826c59e2a98c01508e660dfdc69a0c5b5932079fc7145b320edb2f00830b0
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: a93a80e2defeed51d7d7ed339b490446cca3c6b46e4b68e8c14fa8e3196b2a64
