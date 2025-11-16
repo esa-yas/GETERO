@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31534
-- when: 2025-11-16T02:55:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31535
+- when: 2025-11-16T04:11:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: c2ea31a652924cae63cd694464a58dbd126478e5e0341dc28bb6206883243469
+- message: Normalize observability label cardinality (#5535)
+- checksum: 54eb586604477e8cd1d16afa32ab6afefd71250bc08909d025961b9cb10d9d5e
