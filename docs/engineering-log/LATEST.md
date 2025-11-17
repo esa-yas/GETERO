@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31542
-- when: 2025-11-17T01:18:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31543
+- when: 2025-11-17T01:31:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts across packages
-- checksum: 5714866d8c1be05db7ce600107aae90f21ce1bacd60dfe0f3d433cfc3b128d79
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice across packages
+- checksum: 8eec520e03c0e3277e0983b23fd87138b40ffb59b605ae90e3033b6a0945a119
