@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31564 / 37897
+Progress: 31565 / 37897
 
-- `2025-11-15T11:14:55Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect
 - `2025-11-15T13:04:25Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-11-15T13:24:39Z` — **Jonah Blake**: feat: Add chaos testing hooks for notification bus
 - `2025-11-15T13:26:40Z` — **Riley Brooks**: feat: Add session device management policies with better error codes
@@ -44,3 +43,4 @@ Progress: 31564 / 37897
 - `2025-11-17T10:20:26Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants in API gateway
 - `2025-11-17T10:27:56Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC after incident review
 - `2025-11-17T11:44:04Z` — **Priya Nair**: test: Add chaos suite for redis failover path for multi-tenant path
+- `2025-11-17T14:43:58Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice (#5565)
