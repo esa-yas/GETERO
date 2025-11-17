@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31568
-- when: 2025-11-17T15:42:54Z
+- commit_index: 31569
+- when: 2025-11-17T16:18:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards in API gateway
-- checksum: 1c6a6cac8a9a1fd3a858ee7bd318665c7d8d905a023be73021abb90ab78a5cad
+- kind: docs
+- message: docs: Finalize production readiness guide across packages
+- checksum: f24b1fc73f374d0b28d9d02d40cd241c6de0503aeed3d66d33dfd5528d1d1c3c
