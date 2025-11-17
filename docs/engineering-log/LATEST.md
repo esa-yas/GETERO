@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31550
-- when: 2025-11-17T07:29:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31551
+- when: 2025-11-17T07:47:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 54287ba7e880bb3316b0496eb0e99ea264b57e18e7dfa5cba1381b5fd57ef805
+- kind: feat
+- message: feat: Add multi-region failover documentation across packages
+- checksum: bbaf467c8c2de1103993ca260d9017bc3617ba02140b98392d5df3b14679fc74
