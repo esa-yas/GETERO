@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31548
-- when: 2025-11-17T06:02:48Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31549
+- when: 2025-11-17T07:00:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores after incident review
-- checksum: 653bacbbb3f637decc2c42168e08ac612f5ab8edd7d299043125b7f6320b7a21
+- kind: fix
+- message: Fix mobile deep-link auth redirect with better error codes
+- checksum: 7cac057ad16bb1a466670536179731b4abda3c29d410fc410a6f4376205d36bf
