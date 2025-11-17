@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31549
-- when: 2025-11-17T07:00:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31550
+- when: 2025-11-17T07:29:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect with better error codes
-- checksum: 7cac057ad16bb1a466670536179731b4abda3c29d410fc410a6f4376205d36bf
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: 54287ba7e880bb3316b0496eb0e99ea264b57e18e7dfa5cba1381b5fd57ef805
