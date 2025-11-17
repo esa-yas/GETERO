@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31546 / 37897
+Progress: 31547 / 37897
 
-- `2025-11-14T13:51:27Z` — **Riley Brooks**: Normalize observability label cardinality in API gateway
 - `2025-11-14T14:30:23Z` — **Jonah Blake**: Add chaos testing hooks for notification bus in API gateway
 - `2025-11-14T14:38:07Z` — **Jonah Blake**: Add advanced rate limit tiers per plan after incident review
 - `2025-11-14T15:56:20Z` — **Amira Hassan**: test: Expand security regression pack for RBAC after incident review
@@ -44,3 +43,4 @@ Progress: 31546 / 37897
 - `2025-11-17T02:31:43Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout after incident review
 - `2025-11-17T03:53:23Z` — **Elena Rossi**: Add session device management policies (#5545)
 - `2025-11-17T04:26:42Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets across packages
+- `2025-11-17T05:53:14Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery
