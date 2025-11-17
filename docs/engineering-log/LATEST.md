@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31552
-- when: 2025-11-17T07:50:37Z
+- commit_index: 31553
+- when: 2025-11-17T08:23:16Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 89c74b6c1a7fbe4f8b306039a8dac8ba3c3b2e36d641d24e52722af4f8b5bf6c
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: af6ded17eeefd75f275d9d8b133e56a5241189b703dd481de29841dbb59bee2b
