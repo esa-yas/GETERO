@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31577 / 37897
+Progress: 31578 / 37897
 
-- `2025-11-16T21:36:07Z` — **Grace Osei**: fix: Fix duplicate push notification delivery
 - `2025-11-16T23:53:16Z` — **Grace Osei**: test: Add e2e smoke for production compose profile behind feature flag
 - `2025-11-17T00:20:10Z` — **Marcus Webb**: fix: Fix animation jank on analytics charts
 - `2025-11-17T00:25:07Z` — **Marcus Webb**: refactor: Deduplicate shared DTO packages for mobile
@@ -44,3 +43,4 @@ Progress: 31577 / 37897
 - `2025-11-17T18:44:26Z` — **Sofia Park**: Rotate example secrets and document vault usage
 - `2025-11-17T19:12:42Z` — **Sofia Park**: chore: Refresh dependency audit suppressions
 - `2025-11-17T19:26:12Z` — **Theo Martin**: security: Add virus-scan hook interface for uploads (#5577)
+- `2025-11-17T20:14:33Z` — **Ava Chen**: fix: Fix duplicate push notification delivery

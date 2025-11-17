@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31577
-- when: 2025-11-17T19:26:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31578
+- when: 2025-11-17T20:14:33Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads (#5577)
-- checksum: b43655a3ed79cbb4f29010e153b1d338ad45333de0f331311ca12415e9f80adb
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 3f134966b0d724883f2c7195d0a31e82c00e59210cd12cd25b2cf1b6391a5f53
