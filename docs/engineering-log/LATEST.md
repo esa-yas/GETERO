@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31574
-- when: 2025-11-17T18:07:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31575
+- when: 2025-11-17T18:44:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail in API gateway
-- checksum: 418f22a1be0b04a252839e01d82238d2003eb98b3226fe454d2cdc1db0d148d3
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 34fb529fcd07394130854c270d3652e6e885b4b900237dfe858f85163377f09d
