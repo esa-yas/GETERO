@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31566
-- when: 2025-11-17T15:20:52Z
+- commit_index: 31567
+- when: 2025-11-17T15:26:35Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail
-- checksum: 20ef281636c966d4c7a98b798959aa5fe41078e771d9c383e5769a0a463e5956
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: 18180dbdbb30454e210d710b73aa65ae6ee6a4fbfecfcf7fb28e1efcbb658d60
