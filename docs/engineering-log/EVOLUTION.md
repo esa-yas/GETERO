@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31551 / 37897
+Progress: 31552 / 37897
 
-- `2025-11-14T16:41:23Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout
 - `2025-11-14T17:30:18Z` — **Priya Nair**: Fix duplicate push notification delivery
 - `2025-11-14T17:30:34Z` — **Priya Nair**: security: Rotate example secrets and document vault usage behind feature flag
 - `2025-11-14T18:11:31Z` — **Diego Alvarez**: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 31551 / 37897
 - `2025-11-17T07:00:27Z` — **Marcus Webb**: Fix mobile deep-link auth redirect with better error codes
 - `2025-11-17T07:29:56Z` — **Hannah Lind**: Align semantic version to 4.0.0
 - `2025-11-17T07:47:20Z` — **Leo Petrov**: feat: Add multi-region failover documentation across packages
+- `2025-11-17T07:50:37Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
