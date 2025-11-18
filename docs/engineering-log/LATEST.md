@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31586
-- when: 2025-11-18T07:51:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31587
+- when: 2025-11-18T08:42:41Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path behind feature flag
-- checksum: 1deec82c3e7959b291e656f883a66dd54903d72bcc36dab3364c035f27eed078
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 57445777f52888e7c7e9a38be27d9015495c38f59a7efdf3fef14a11054cbe00

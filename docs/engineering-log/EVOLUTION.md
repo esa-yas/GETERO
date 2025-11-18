@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31586 / 37897
+Progress: 31587 / 37897
 
-- `2025-11-17T05:53:14Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery
 - `2025-11-17T06:02:48Z` — **Elena Rossi**: feat: Add customer success health scores after incident review
 - `2025-11-17T07:00:27Z` — **Marcus Webb**: Fix mobile deep-link auth redirect with better error codes
 - `2025-11-17T07:29:56Z` — **Hannah Lind**: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 31586 / 37897
 - `2025-11-18T05:49:30Z` — **Diego Alvarez**: Align semantic version to 4.0.0
 - `2025-11-18T06:56:11Z` — **Jonah Blake**: Add enterprise SCIM user provisioning stub (#5585)
 - `2025-11-18T07:51:45Z` — **Theo Martin**: test: Add chaos suite for redis failover path behind feature flag
+- `2025-11-18T08:42:41Z` — **Ava Chen**: Simplify release train documentation structure
