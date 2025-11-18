@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31595
-- when: 2025-11-18T11:43:41Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31596
+- when: 2025-11-18T12:52:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 6bb930efee74f0c06269073bad0e8724d411af296a61603c5c0eaba373c2b91d
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints behind feature flag
+- checksum: 1ca6e11fe060736229cd2d30be8fbda44d1cb221b677b1d19eeb6843b7507b1e
