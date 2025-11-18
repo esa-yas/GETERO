@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31600
-- when: 2025-11-18T14:57:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31601
+- when: 2025-11-18T15:42:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation (#5600)
-- checksum: 14b687e6286e196bedeb2350147cd8dcf27a51fc054215f56072576c19c013a5
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: ba9147a3a78d55c6d9192e972954f2ca60175ff6e28ac5d2e99d101de7532718
