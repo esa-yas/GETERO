@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31613
-- when: 2025-11-18T21:36:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31614
+- when: 2025-11-18T21:54:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 7bbe016c8b7efe13332fd9ebe17a27d55767bb798fcecf4b0732233c1d5a1b9e
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: ab04d02f480e28f1006f0c64c3c28c76d3b895205d7926d4b4980acca1dc1012
