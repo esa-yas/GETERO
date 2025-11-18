@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31606 / 37897
+Progress: 31607 / 37897
 
-- `2025-11-17T15:26:35Z` — **Marcus Webb**: perf: Tune connection pools under peak load
 - `2025-11-17T15:42:54Z` — **Elena Rossi**: Add mobile offline cache for task boards in API gateway
 - `2025-11-17T16:18:41Z` — **Elena Rossi**: docs: Finalize production readiness guide across packages
 - `2025-11-17T16:28:51Z` — **Elena Rossi**: Clarify simulated timeline educational notice (#5570)
@@ -44,3 +43,4 @@ Progress: 31606 / 37897
 - `2025-11-18T17:45:57Z` — **Theo Martin**: security: Patch dependency CVE in auth crypto stack across packages
 - `2025-11-18T18:52:03Z` — **Theo Martin**: Add Flutter widget tests for login brand across packages
 - `2025-11-18T18:58:09Z` — **Theo Martin**: security: Enforce step-up auth for role elevation in API gateway
+- `2025-11-18T19:06:43Z` — **Riley Brooks**: Improve CDN cache headers for web assets with better error codes
