@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31594
-- when: 2025-11-18T11:34:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31595
+- when: 2025-11-18T11:43:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming in API gateway
-- checksum: 6c5a1b9013b72fdca78119de6630c9df61e14ad4d98173ab0cc8657cb9b14a2b
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 6bb930efee74f0c06269073bad0e8724d411af296a61603c5c0eaba373c2b91d
