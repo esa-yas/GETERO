@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31593
-- when: 2025-11-18T11:14:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31594
+- when: 2025-11-18T11:34:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 505410c6f18e7c2b1c2da59f30833a0add1ade862db8eb677038f59c416c3ab7
+- kind: perf
+- message: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 6c5a1b9013b72fdca78119de6630c9df61e14ad4d98173ab0cc8657cb9b14a2b
