@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31587
-- when: 2025-11-18T08:42:41Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31588
+- when: 2025-11-18T08:55:57Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 57445777f52888e7c7e9a38be27d9015495c38f59a7efdf3fef14a11054cbe00
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 2cfb109ecffb87ec89e171781d34b240bba32671a1ac1737bb575a6af5a65135
