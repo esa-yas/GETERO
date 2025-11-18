@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31602
-- when: 2025-11-18T15:48:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31603
+- when: 2025-11-18T17:45:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions behind feature flag
-- checksum: e5c1ab4e58ad92655a31f0746a2636a3c29c936b6cff1941421906c2f6817651
+- message: Align semantic version to 4.0.0
+- checksum: 79b17a9c770ce461066a665f6d67dcc199fbfd803231095ed2a4d819ddb453b2
