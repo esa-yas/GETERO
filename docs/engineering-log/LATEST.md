@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31603
-- when: 2025-11-18T17:45:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31604
+- when: 2025-11-18T17:45:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 79b17a9c770ce461066a665f6d67dcc199fbfd803231095ed2a4d819ddb453b2
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack across packages
+- checksum: 747c71923c4ed01940ecafe728446585f15435d557da281d92aa05a16d132e39
