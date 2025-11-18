@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31585
-- when: 2025-11-18T06:56:11Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31586
+- when: 2025-11-18T07:51:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub (#5585)
-- checksum: 2659cc790d6d77b067d9f6fe67bdf4f84e3c60ee2c7d3212b99e2480406c0d44
+- kind: test
+- message: test: Add chaos suite for redis failover path behind feature flag
+- checksum: 1deec82c3e7959b291e656f883a66dd54903d72bcc36dab3364c035f27eed078
