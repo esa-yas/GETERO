@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31588
-- when: 2025-11-18T08:55:57Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31589
+- when: 2025-11-18T09:16:06Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 2cfb109ecffb87ec89e171781d34b240bba32671a1ac1737bb575a6af5a65135
+- message: Fix mobile deep-link auth redirect
+- checksum: 98e1898bfdeb9467162f3247fe9a4ac0fa0636976da6a54867e21669b79151af

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31588 / 37897
+Progress: 31589 / 37897
 
-- `2025-11-17T07:00:27Z` — **Marcus Webb**: Fix mobile deep-link auth redirect with better error codes
 - `2025-11-17T07:29:56Z` — **Hannah Lind**: Align semantic version to 4.0.0
 - `2025-11-17T07:47:20Z` — **Leo Petrov**: feat: Add multi-region failover documentation across packages
 - `2025-11-17T07:50:37Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 31588 / 37897
 - `2025-11-18T07:51:45Z` — **Theo Martin**: test: Add chaos suite for redis failover path behind feature flag
 - `2025-11-18T08:42:41Z` — **Ava Chen**: Simplify release train documentation structure
 - `2025-11-18T08:55:57Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes
+- `2025-11-18T09:16:06Z` — **Elena Rossi**: Fix mobile deep-link auth redirect
