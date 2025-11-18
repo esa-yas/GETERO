@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31610
-- when: 2025-11-18T20:08:07Z
+- commit_index: 31611
+- when: 2025-11-18T20:42:14Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 605643df8f21a73df4e3bc21d3ef55083057a966235104874902125847e58117
+- kind: feat
+- message: feat: Add session device management policies in API gateway
+- checksum: 1c178a7c7491b8cc97f67012a3e25d6500d80bcc38f6f889d519c35e87a837e7
