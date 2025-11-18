@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31582
-- when: 2025-11-18T01:54:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31583
+- when: 2025-11-18T03:22:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests after incident review
-- checksum: 9626a5ad0c6b1a67f7a06d52bd31b4280fa7515a5fc052f9296df74bad68cce6
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: ab36a78d9b99f8a6ffdb6458b67c5b9c06a502f20f5abea055174fcf11e45121
