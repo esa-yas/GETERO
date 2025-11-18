@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31605
-- when: 2025-11-18T18:52:03Z
+- commit_index: 31606
+- when: 2025-11-18T18:58:09Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand across packages
-- checksum: 705f07f0e4ef6353d077587e453a75350be36ceccd9c7f1494be3dd0a47a7da4
+- kind: security
+- message: security: Enforce step-up auth for role elevation in API gateway
+- checksum: 81d1df59fba49327f8281d5786faaba02656b8dbaaea548eab94ee5580ffb61e

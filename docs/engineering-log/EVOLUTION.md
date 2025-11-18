@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31605 / 37897
+Progress: 31606 / 37897
 
-- `2025-11-17T15:20:52Z` — **Marcus Webb**: Add bulk data export jobs with audit trail
 - `2025-11-17T15:26:35Z` — **Marcus Webb**: perf: Tune connection pools under peak load
 - `2025-11-17T15:42:54Z` — **Elena Rossi**: Add mobile offline cache for task boards in API gateway
 - `2025-11-17T16:18:41Z` — **Elena Rossi**: docs: Finalize production readiness guide across packages
@@ -44,3 +43,4 @@ Progress: 31605 / 37897
 - `2025-11-18T17:45:29Z` — **Amira Hassan**: Align semantic version to 4.0.0
 - `2025-11-18T17:45:57Z` — **Theo Martin**: security: Patch dependency CVE in auth crypto stack across packages
 - `2025-11-18T18:52:03Z` — **Theo Martin**: Add Flutter widget tests for login brand across packages
+- `2025-11-18T18:58:09Z` — **Theo Martin**: security: Enforce step-up auth for role elevation in API gateway
