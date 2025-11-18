@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31591
-- when: 2025-11-18T11:00:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31592
+- when: 2025-11-18T11:08:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail after incident review
-- checksum: aab4f03d7f6f41ca992feb06158fe5d86b66002711d230cfce6bf17f83c75caa
+- kind: test
+- message: Add contract tests for SCIM endpoints in API gateway
+- checksum: 405d0d5175a7a907acd8be31c174091a6ddfc6fd201c7acaae31b925e32df8ef
