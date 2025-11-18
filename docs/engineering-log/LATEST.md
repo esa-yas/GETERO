@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31589
-- when: 2025-11-18T09:16:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31590
+- when: 2025-11-18T09:56:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 98e1898bfdeb9467162f3247fe9a4ac0fa0636976da6a54867e21669b79151af
+- message: Fix animation jank on analytics charts for multi-tenant path
+- checksum: be922de9d5fbb60189a6c6b6924a0dbc61b748bb2e3bff8a24cfabe326c053c6
