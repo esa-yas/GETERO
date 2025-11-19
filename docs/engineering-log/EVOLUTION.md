@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31634 / 37897
+Progress: 31635 / 37897
 
-- `2025-11-18T11:43:41Z` — **Marcus Webb**: test: Add chaos suite for redis failover path
 - `2025-11-18T12:52:11Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2025-11-18T14:13:01Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-11-18T14:55:35Z` — **Amira Hassan**: feat: Add AI automation agent orchestration with better error codes
@@ -44,3 +43,4 @@ Progress: 31634 / 37897
 - `2025-11-19T15:08:08Z` — **Kai Nakamura**: Improve CDN cache headers for web assets
 - `2025-11-19T15:20:16Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-11-19T17:02:42Z` — **Riley Brooks**: Add contract tests for SCIM endpoints
+- `2025-11-19T18:54:15Z` — **Marcus Webb**: Update changelog for 4.0 mature release after incident review
