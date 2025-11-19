@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31625
-- when: 2025-11-19T09:12:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31626
+- when: 2025-11-19T09:50:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets across packages
-- checksum: c75ee4a11438fa56702630760cdcf64ec2bedf2a96e5addb4ab887cbbf26fb34
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 54a3d77ce29fcf857cd18dc1e5a70dde95194234ab88775dea27e75bdeb08038
