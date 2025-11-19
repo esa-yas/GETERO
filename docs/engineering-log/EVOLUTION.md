@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31630 / 37897
+Progress: 31631 / 37897
 
-- `2025-11-18T11:00:11Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail after incident review
 - `2025-11-18T11:08:18Z` — **Marcus Webb**: Add contract tests for SCIM endpoints in API gateway
 - `2025-11-18T11:14:01Z` — **Theo Martin**: feat: Add advanced rate limit tiers per plan
 - `2025-11-18T11:34:53Z` — **Jonah Blake**: Optimize large-tenant CRM export streaming in API gateway
@@ -44,3 +43,4 @@ Progress: 31630 / 37897
 - `2025-11-19T12:18:27Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks
 - `2025-11-19T12:32:35Z` — **Noah Okonkwo**: Consolidate entitlement checks across modules behind feature flag
 - `2025-11-19T12:53:03Z` — **Noah Okonkwo**: test: Expand security regression pack for RBAC
+- `2025-11-19T13:36:31Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants across packages
