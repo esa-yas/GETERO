@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31628
-- when: 2025-11-19T12:18:27Z
+- commit_index: 31629
+- when: 2025-11-19T12:32:35Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: c09a429014422611c8dcef3806c48388f5fb1a0f433a5dce376640262bd7c302
+- kind: refactor
+- message: Consolidate entitlement checks across modules behind feature flag
+- checksum: 5765fd9f3799dbcd2a44e58f74720521bcf39294896f425cc45b2aa714b5df26
