@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31615
-- when: 2025-11-19T00:36:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31616
+- when: 2025-11-19T00:40:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI behind feature flag
-- checksum: 0338fdef0d4c20d1a56b26634fbddfe3bb0fc593f3ee62e5d427a145b6181a18
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: f9b094a936e7f2cf3ba4b50997c210ade2b3c70aaaa94c6b9b7fac383405edf5
