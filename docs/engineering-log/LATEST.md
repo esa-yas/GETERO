@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31623
-- when: 2025-11-19T08:42:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31624
+- when: 2025-11-19T08:45:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 497e6544eafa0a816011534ec9017821a8fbe53ea0afdd34d3681022284109dd
+- kind: feat
+- message: feat: Add mobile CRM customer list screens in API gateway
+- checksum: f0d7c2cd0949f29a1205722104f9ca340d913dd7a6622bc1f6b48d8dc798a67a
