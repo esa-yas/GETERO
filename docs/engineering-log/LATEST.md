@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31619
-- when: 2025-11-19T03:12:53Z
+- commit_index: 31620
+- when: 2025-11-19T05:27:07Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors after incident review
-- checksum: 18adb2af8a322a9d91aa7f9bf7674a00460c656d430a442ac6b409854fc4b44b
+- kind: perf
+- message: Improve CDN cache headers for web assets (#5620)
+- checksum: e4826c7b520f590a047c2d7d0c31f97a0f53a8532292eebf952d42d5d8bdcfb4
