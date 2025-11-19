@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31614
-- when: 2025-11-18T21:54:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31615
+- when: 2025-11-19T00:36:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: ab04d02f480e28f1006f0c64c3c28c76d3b895205d7926d4b4980acca1dc1012
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI behind feature flag
+- checksum: 0338fdef0d4c20d1a56b26634fbddfe3bb0fc593f3ee62e5d427a145b6181a18
