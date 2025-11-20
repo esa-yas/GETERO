@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31661 / 37897
+Progress: 31662 / 37897
 
-- `2025-11-19T07:58:12Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2025-11-19T08:42:44Z` — **Marcus Webb**: perf: Optimize large-tenant CRM export streaming
 - `2025-11-19T08:45:32Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens in API gateway
 - `2025-11-19T09:12:07Z` — **Grace Osei**: perf: Improve CDN cache headers for web assets across packages
@@ -44,3 +43,4 @@ Progress: 31661 / 37897
 - `2025-11-20T19:10:04Z` — **Theo Martin**: security: Rotate example secrets and document vault usage
 - `2025-11-20T19:31:41Z` — **Noah Okonkwo**: feat: Add chaos testing hooks for notification bus after incident review
 - `2025-11-20T20:49:46Z` — **Diego Alvarez**: Document mobile release signing process with better error codes
+- `2025-11-20T21:11:55Z` — **Jonah Blake**: Upgrade Flutter SDK constraints for multi-tenant path
