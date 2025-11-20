@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31650 / 37897
+Progress: 31651 / 37897
 
-- `2025-11-18T20:42:14Z` — **Sofia Park**: feat: Add session device management policies in API gateway
 - `2025-11-18T20:46:26Z` — **Amira Hassan**: fix: Fix animation jank on analytics charts
 - `2025-11-18T21:36:06Z` — **Amira Hassan**: fix: Fix Flutter secure storage wipe on logout
 - `2025-11-18T21:54:22Z` — **Sofia Park**: perf: Tune connection pools under peak load
@@ -44,3 +43,4 @@ Progress: 31650 / 37897
 - `2025-11-20T08:42:17Z` — **Sofia Park**: Clarify simulated timeline educational notice with better error codes
 - `2025-11-20T09:40:57Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect (#5649)
 - `2025-11-20T09:46:57Z` — **Kai Nakamura**: Clarify simulated timeline educational notice across packages
+- `2025-11-20T10:11:26Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release behind feature flag
