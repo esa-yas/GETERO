@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31659
-- when: 2025-11-20T19:10:04Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31660
+- when: 2025-11-20T19:31:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: fbf156572d99cc9796ef717fd91d6929b55c2f64af0fcf83121ee3c52328ecd2
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus after incident review
+- checksum: ef132e7a1ea123453691e5ce200f109ba6d2a27270ebff921bf071d6e433fb9c
