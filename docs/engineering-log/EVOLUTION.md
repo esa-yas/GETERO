@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31656 / 37897
+Progress: 31657 / 37897
 
-- `2025-11-19T01:14:19Z` — **Theo Martin**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-11-19T02:59:11Z` — **Hannah Lind**: Refactor mobile networking interceptors behind feature flag
 - `2025-11-19T03:12:53Z` — **Noah Okonkwo**: refactor: Refactor mobile networking interceptors after incident review
 - `2025-11-19T05:27:07Z` — **Noah Okonkwo**: Improve CDN cache headers for web assets (#5620)
@@ -44,3 +43,4 @@ Progress: 31656 / 37897
 - `2025-11-20T16:02:35Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes
 - `2025-11-20T16:52:46Z` — **Priya Nair**: feat: Add mobile CRM customer list screens behind feature flag
 - `2025-11-20T17:22:33Z` — **Elena Rossi**: Expand security regression pack for RBAC
+- `2025-11-20T18:13:28Z` — **Elena Rossi**: Clarify simulated timeline educational notice for multi-tenant path
