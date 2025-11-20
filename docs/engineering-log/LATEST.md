@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31645
-- when: 2025-11-20T06:24:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31646
+- when: 2025-11-20T07:22:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add e2e smoke for production compose profile with better error codes
-- checksum: 299c4757043d09599fa22c270d60e04dfdcee6926dd26fddb294b60a1992bb10
+- message: Expand security regression pack for RBAC across packages
+- checksum: 3dded7e59cb8c1dca94e8837a517d306669c4df9e42ab155160fdf2efbb73267
