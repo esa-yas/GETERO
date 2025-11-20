@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31651
-- when: 2025-11-20T10:11:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31652
+- when: 2025-11-20T11:15:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release behind feature flag
-- checksum: 984d1310411486bd76a4932cb23cbecf044ca066f45167c795f9541365c5b67f
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus after incident review
+- checksum: 925ecb2d70ee61fe64a8aed308a6c1d7c33a8bdbbd07f46e6b7bca68519b714f
