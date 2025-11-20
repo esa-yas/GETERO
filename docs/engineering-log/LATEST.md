@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31660
-- when: 2025-11-20T19:31:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31661
+- when: 2025-11-20T20:49:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus after incident review
-- checksum: ef132e7a1ea123453691e5ce200f109ba6d2a27270ebff921bf071d6e433fb9c
+- kind: docs
+- message: Document mobile release signing process with better error codes
+- checksum: c1e896d55b678ade7acefe0bdccaa453a1607288c688a3ad0ec0f74d23a23455
