@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31653
-- when: 2025-11-20T13:25:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31654
+- when: 2025-11-20T16:02:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration
-- checksum: 9785344cfc9305b942b5d8dbbc301ee34e3781f37b42a8c5957c91f83d959793
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 95c9da83e8faf1ab91f5d1dbb7d86e27d24333374f2feda2ff1deb5d607c7548
