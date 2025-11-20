@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31658
-- when: 2025-11-20T18:15:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31659
+- when: 2025-11-20T19:10:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: 63f43d1bc7fcb469903ed57601984100362ec2d0e2d96cce398d3b5c0624119f
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: fbf156572d99cc9796ef717fd91d6929b55c2f64af0fcf83121ee3c52328ecd2
