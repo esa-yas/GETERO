@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31640
-- when: 2025-11-19T20:02:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31641
+- when: 2025-11-20T00:12:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: e96df46a79fbac048554e332f3753c831cb76c8eb39d5094462100918240d186
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: d1b8fa934099c0fef982b68c2131b489de54fb7e2180112475d363361841487f
