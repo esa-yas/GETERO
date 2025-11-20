@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31644
-- when: 2025-11-20T04:31:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31645
+- when: 2025-11-20T06:24:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts across packages
-- checksum: b822ef9c06a530aae42fd832cddb00f3a3fe06a1e1e03085a27da722fe76451b
+- kind: test
+- message: test: Add e2e smoke for production compose profile with better error codes
+- checksum: 299c4757043d09599fa22c270d60e04dfdcee6926dd26fddb294b60a1992bb10
