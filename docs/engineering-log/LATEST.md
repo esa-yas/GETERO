@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31642
-- when: 2025-11-20T00:16:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31643
+- when: 2025-11-20T00:47:24Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts with better error codes
-- checksum: aa6bd6a121d00a8697b06f6883a8f1a42a2e22a56a3aeece754aaec44b4605dc
+- kind: refactor
+- message: Normalize observability label cardinality behind feature flag
+- checksum: f2c3259f3478d6dfef533619beca7fb81d8936d6936d289e054fa8ecc8be74d0
