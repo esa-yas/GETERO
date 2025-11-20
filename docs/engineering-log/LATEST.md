@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31641
-- when: 2025-11-20T00:12:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31642
+- when: 2025-11-20T00:16:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: d1b8fa934099c0fef982b68c2131b489de54fb7e2180112475d363361841487f
+- kind: fix
+- message: fix: Fix animation jank on analytics charts with better error codes
+- checksum: aa6bd6a121d00a8697b06f6883a8f1a42a2e22a56a3aeece754aaec44b4605dc
