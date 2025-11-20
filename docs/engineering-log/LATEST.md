@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31648
-- when: 2025-11-20T08:42:17Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31649
+- when: 2025-11-20T09:40:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice with better error codes
-- checksum: 43d10b83b3249111e21dcb7ebadff0fee920d3fffa4249d322e7a84fb3d5ef47
+- kind: fix
+- message: Fix mobile deep-link auth redirect (#5649)
+- checksum: 455e3850cdcd519511151e923e524f400c28e4fc297cebd0ac963b5d77f46ae1
