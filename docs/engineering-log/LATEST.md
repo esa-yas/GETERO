@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31686
-- when: 2025-11-21T19:52:11Z
+- commit_index: 31687
+- when: 2025-11-21T20:07:59Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect with better error codes
-- checksum: b17841f080d8b5747537ae44465ed31ae914c0bba928b5c9fa86d5a8304e01d1
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: d6cea2e3a4a36154c04d4bb34aaf0f2796f6747fc1dcf29164425c1a6437a257
