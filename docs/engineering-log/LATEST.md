@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31671
-- when: 2025-11-21T10:43:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31672
+- when: 2025-11-21T11:13:33Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: 7b7619e7a4fa1d1ef6926d7691bc558803aa685b972ed25f79e28d1f0e1f05cf
+- kind: chore
+- message: Align semantic version to 4.0.0 (#5672)
+- checksum: 1613b4bcd792996a40a5b18260c297669599b27261d0199c56f19be56d7dcacc

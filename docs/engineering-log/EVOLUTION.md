@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31671 / 37897
+Progress: 31672 / 37897
 
-- `2025-11-19T15:08:08Z` — **Kai Nakamura**: Improve CDN cache headers for web assets
 - `2025-11-19T15:20:16Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-11-19T17:02:42Z` — **Riley Brooks**: Add contract tests for SCIM endpoints
 - `2025-11-19T18:54:15Z` — **Marcus Webb**: Update changelog for 4.0 mature release after incident review
@@ -44,3 +43,4 @@ Progress: 31671 / 37897
 - `2025-11-21T08:45:31Z` — **Ava Chen**: Add e2e smoke for production compose profile
 - `2025-11-21T10:38:50Z` — **Grace Osei**: feat: Add customer success health scores
 - `2025-11-21T10:43:15Z` — **Jonah Blake**: feat: Add multi-region failover documentation
+- `2025-11-21T11:13:33Z` — **Diego Alvarez**: Align semantic version to 4.0.0 (#5672)
