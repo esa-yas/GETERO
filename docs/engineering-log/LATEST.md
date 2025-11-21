@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31672
-- when: 2025-11-21T11:13:33Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31673
+- when: 2025-11-21T11:21:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 (#5672)
-- checksum: 1613b4bcd792996a40a5b18260c297669599b27261d0199c56f19be56d7dcacc
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan across packages
+- checksum: 7d26405a3305c791c0c74ba0979a8cd076eccca38358a31f74d7f707bb3cd304
