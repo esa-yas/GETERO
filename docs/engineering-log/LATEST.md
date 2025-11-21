@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31663
-- when: 2025-11-21T00:30:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31664
+- when: 2025-11-21T03:03:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: docs
-- message: Finalize production readiness guide behind feature flag
-- checksum: 187132c8edd8fd167d3aa6c376d5d4ce6065f75b32d10fff60d25edee4310757
+- message: Improve operator runbooks for incident response
+- checksum: 5366fe33f2aaa0e5117f47130bfa34110c611b9a6a01cfe7483a81616a99f3ec
