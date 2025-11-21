@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31687
-- when: 2025-11-21T20:07:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31688
+- when: 2025-11-21T20:32:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: d6cea2e3a4a36154c04d4bb34aaf0f2796f6747fc1dcf29164425c1a6437a257
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: 429c3003758d60c28881e9f365140926864dc20e719e03b2c814e68a0f934cce
