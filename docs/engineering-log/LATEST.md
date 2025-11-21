@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31666
-- when: 2025-11-21T07:12:27Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31667
+- when: 2025-11-21T07:16:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 7e9243b52eea9555783f35d37649c9a7faf66f69f8b86b8fbdafcbff8e2d7568
+- kind: test
+- message: test: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 023f54a2ad4aa4e10a19013a5e1f91d32d8a4b5ba353fb1752143302dfaa0ff5
