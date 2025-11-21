@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31681
-- when: 2025-11-21T15:54:42Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31682
+- when: 2025-11-21T17:02:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: f382fd0461e29539fe77d4d72dcd34c55c9c5a4e65716a32bc92138a4059ee0e
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: 1b465ec15874948a9bc11b4bca0313c15c2dd039cb3995685ffc75230e7f024e
