@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31690 / 37897
+Progress: 31691 / 37897
 
-- `2025-11-20T10:11:26Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release behind feature flag
 - `2025-11-20T11:15:20Z` — **Kai Nakamura**: feat: Add chaos testing hooks for notification bus after incident review
 - `2025-11-20T13:25:15Z` — **Grace Osei**: feat: Add AI automation agent orchestration
 - `2025-11-20T16:02:35Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 31690 / 37897
 - `2025-11-21T20:32:46Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-11-21T20:43:09Z` — **Elena Rossi**: Enforce step-up auth for role elevation behind feature flag
 - `2025-11-21T20:45:57Z` — **Elena Rossi**: Normalize observability label cardinality across packages
+- `2025-11-21T21:27:32Z` — **Elena Rossi**: Simplify release train documentation structure
