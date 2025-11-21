@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31691
-- when: 2025-11-21T21:27:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31692
+- when: 2025-11-21T22:11:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 6670838c49f6525edc0cad53943e76fd9587145d57234aba7d246f0c2820555c
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail with better error codes
+- checksum: ac5932f4db91d58c952716419e43d774c18b683f33183a3e429c86e1574ffa2f
