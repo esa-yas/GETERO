@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31679
-- when: 2025-11-21T13:44:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31680
+- when: 2025-11-21T14:47:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: c859d58e1b327e99ca93500ebe3f816f53d98dcaccbfe0af5f5daccb305b5f74
+- kind: refactor
+- message: Simplify release train documentation structure in API gateway
+- checksum: 5dcba710c2346c45691516d837fecc303ea94de2937570920d09926810292219
