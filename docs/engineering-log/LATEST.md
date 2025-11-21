@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31665
-- when: 2025-11-21T07:01:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31666
+- when: 2025-11-21T07:12:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 628f68425b1c3444042b11627846635e2d1f3f778b188839cf82d1f8ef208875
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 7e9243b52eea9555783f35d37649c9a7faf66f69f8b86b8fbdafcbff8e2d7568
