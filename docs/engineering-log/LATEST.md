@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31698
-- when: 2025-11-22T13:15:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31699
+- when: 2025-11-22T15:21:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: 4ea220fd7fb36c8a133a05d6f7214adf3181c2eae5025b522638629bae25f023
+- kind: docs
+- message: Document mobile release signing process (#5699)
+- checksum: e0436725b85aef5a331dfc3399f0fd08c204b821f552a451abff82b8d4bd9770
