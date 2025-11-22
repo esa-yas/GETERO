@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31693
-- when: 2025-11-21T23:51:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31694
+- when: 2025-11-22T02:40:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation behind feature flag
-- checksum: 6452d55477baf0cccbb9a8aa3a7f32d6b13703d42ab7d97175ad8556d607b4af
+- kind: chore
+- message: Update CODEOWNERS for mobile team with better error codes
+- checksum: b3eb0615bbe61e8f558a9dce895f0d131048fa064cf8f5e3289c95287f957005

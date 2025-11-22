@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31693 / 37897
+Progress: 31694 / 37897
 
-- `2025-11-20T16:02:35Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes
 - `2025-11-20T16:52:46Z` — **Priya Nair**: feat: Add mobile CRM customer list screens behind feature flag
 - `2025-11-20T17:22:33Z` — **Elena Rossi**: Expand security regression pack for RBAC
 - `2025-11-20T18:13:28Z` — **Elena Rossi**: Clarify simulated timeline educational notice for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 31693 / 37897
 - `2025-11-21T21:27:32Z` — **Elena Rossi**: Simplify release train documentation structure
 - `2025-11-21T22:11:51Z` — **Priya Nair**: feat: Add bulk data export jobs with audit trail with better error codes
 - `2025-11-21T23:51:48Z` — **Theo Martin**: feat: Add production readiness checklist automation behind feature flag
+- `2025-11-22T02:40:12Z` — **Ava Chen**: Update CODEOWNERS for mobile team with better error codes
