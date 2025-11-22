@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31695
-- when: 2025-11-22T07:29:56Z
+- commit_index: 31696
+- when: 2025-11-22T08:16:50Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 048f2ea0b7db7cd85b56bf66d089431406d9a44a4d3ae25a787cf242a67db66c
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: e5ab2797fc45b6cc65e833174cbf50106d11a58a57ae90ca6860785cd67ea3b4
