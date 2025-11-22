@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31696
-- when: 2025-11-22T08:16:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31697
+- when: 2025-11-22T11:30:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide
-- checksum: e5ab2797fc45b6cc65e833174cbf50106d11a58a57ae90ca6860785cd67ea3b4
+- kind: refactor
+- message: Consolidate entitlement checks across modules behind feature flag
+- checksum: 0d8cd9e18117f2fa2d75254dbb0c0aaf2de3397d7b2430d6f9ee47af3c4d8b81
