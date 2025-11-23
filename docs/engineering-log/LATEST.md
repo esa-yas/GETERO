@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31706
-- when: 2025-11-23T17:37:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31707
+- when: 2025-11-23T17:48:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: c58c4899db01762b53f2178a328c3717bdef498f6dc70c9b8c13875cafd2acff
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 4b7886aa0e77e503eb98eca859d7565cc52407f980a19b33ea2b9d2801b99257
