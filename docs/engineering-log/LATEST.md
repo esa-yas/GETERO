@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31711
-- when: 2025-11-23T19:50:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31712
+- when: 2025-11-23T20:18:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: 099c8712b3f809c2f7b1d9fd62e77b534532454f336738be98dafabf80c534e4
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: 9a94dc291c4025b90d17c1f81830edbf099979ff502ff36d432ef52e72bf6ca8
