@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31710
-- when: 2025-11-23T18:56:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31711
+- when: 2025-11-23T19:50:56Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail (#5710)
-- checksum: d75e6525afc86393c2abfc104320de84eaa661873e12d0d04f0e418092178a0b
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile in API gateway
+- checksum: 099c8712b3f809c2f7b1d9fd62e77b534532454f336738be98dafabf80c534e4
