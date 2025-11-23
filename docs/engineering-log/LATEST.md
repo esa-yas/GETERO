@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31703
-- when: 2025-11-22T23:06:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31704
+- when: 2025-11-23T10:41:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions across packages
-- checksum: 00fd73b158d32d70aa1b0b240ef41bcba2e640259abe356f997715f73b6e5640
+- kind: perf
+- message: Tune connection pools under peak load with better error codes
+- checksum: 42d507a03d0cd766a30564c95114e187bbba4128e3395c312a763144d2c4d9e5
