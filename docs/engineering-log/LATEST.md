@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31704
-- when: 2025-11-23T10:41:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31705
+- when: 2025-11-23T14:47:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load with better error codes
-- checksum: 42d507a03d0cd766a30564c95114e187bbba4128e3395c312a763144d2c4d9e5
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: f91da88dafdcf72d249253db69c2679584a94d35b0f80ca3602a973979d22980
