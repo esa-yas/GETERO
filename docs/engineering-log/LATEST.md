@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31745
-- when: 2025-11-24T19:22:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31746
+- when: 2025-11-24T19:28:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile (#5745)
-- checksum: 6e25730d38223aa5c3e490fc96ee966c7fb2c58e5dd902c599b28a3de12631ed
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 901a0665f1c3ee9a07941477ce9b0f7f02ce092cd01c51b16b0bf9d11caa63b3
