@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31716
-- when: 2025-11-24T07:18:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31717
+- when: 2025-11-24T07:23:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 10bf432cfb56723205f288c4a49bec1153a100cf44430bfecff6d7714132ab1e
+- kind: fix
+- message: fix: Fix duplicate push notification delivery after incident review
+- checksum: 29e13d0ae1a1aa157551c67051f1969ead0bffb2eff079a5480c7beace8d516e
