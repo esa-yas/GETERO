@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31734
-- when: 2025-11-24T13:14:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31735
+- when: 2025-11-24T13:25:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub with better error codes
-- checksum: 24a0bb354aeb3afd668f6bc85a3c233da01a6d12b112c18fefaac7b7e0450fde
+- kind: security
+- message: security: Add virus-scan hook interface for uploads in API gateway
+- checksum: 31ca47f140c8ecf1c8be247700515c78869c1b614b5d156690d4498d3373bd13
