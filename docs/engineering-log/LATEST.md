@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31713
-- when: 2025-11-23T20:51:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31714
+- when: 2025-11-24T02:39:51Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: ee60c4cf11ed205426c7abebab4c9d9f7fe3cc3db76f65dd51b8638120c09df2
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 1d2d4169cfed42ebe84bc38df3666e5fc3eb821c824a1c9e2cb689cbbf930541
