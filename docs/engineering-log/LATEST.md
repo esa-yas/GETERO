@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31737
-- when: 2025-11-24T13:38:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31738
+- when: 2025-11-24T14:29:53Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 47eaac681d5c53a380f86750a7a58120c0791d7fc3f262d9762bdedd1e3c95ac
+- kind: fix
+- message: Fix mobile deep-link auth redirect across packages
+- checksum: 89975e038e9737d50bbc5c4930d01fcefd0e672289b7dade0fe3aa11fc02d8b5
