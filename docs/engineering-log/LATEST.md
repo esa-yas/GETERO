@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31749
-- when: 2025-11-24T20:20:37Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31750
+- when: 2025-11-24T21:00:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules across packages
-- checksum: ab7523b7f6c8cc5142a41ddc2329c16b2c33c711c94fe3d892be0ff9131453f8
+- kind: docs
+- message: Document mobile release signing process
+- checksum: a6d4167fb87bdb15bcfd476cefae754061a5366297b1a503ca0a1b9d8fa5686a
