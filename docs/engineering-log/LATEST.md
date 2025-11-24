@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31747
-- when: 2025-11-24T19:44:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31748
+- when: 2025-11-24T19:49:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost in API gateway
-- checksum: e0d106c01f6ce35c90a285b0cf2ae09463325bc1a5af14e47999c4d86ed52818
+- kind: test
+- message: Add Flutter widget tests for login brand (#5748)
+- checksum: b536b68677280192f536c40a3c0416aab20a461268ba485a39894d5bd74ac7e1
