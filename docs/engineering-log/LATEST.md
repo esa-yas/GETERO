@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31736
-- when: 2025-11-24T13:37:15Z
+- commit_index: 31737
+- when: 2025-11-24T13:38:45Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: eb5ea096225d3fd543b7c6725e4cc841df738968a2051c4f773d92094920a3a2
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 47eaac681d5c53a380f86750a7a58120c0791d7fc3f262d9762bdedd1e3c95ac
