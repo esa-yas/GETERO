@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31738
-- when: 2025-11-24T14:29:53Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31739
+- when: 2025-11-24T15:19:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect across packages
-- checksum: 89975e038e9737d50bbc5c4930d01fcefd0e672289b7dade0fe3aa11fc02d8b5
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: cfd9f715e06967f49a27b704f0ce9e52deecff752149c47c15e9cb5141af826e
