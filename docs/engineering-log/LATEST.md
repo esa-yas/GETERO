@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31726
-- when: 2025-11-24T09:11:42Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31727
+- when: 2025-11-24T09:25:56Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand in API gateway
-- checksum: f85b3774f278d2dacadc852570051c29e6ed164634b9c1e0a6f684f046c6855d
+- kind: security
+- message: Strengthen tenant isolation integration tests for multi-tenant path
+- checksum: e62519aada29d93c26be68521bc2c9883324fc008515141dc3e0579651907d40
