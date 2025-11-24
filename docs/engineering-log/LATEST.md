@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31732
-- when: 2025-11-24T11:34:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31733
+- when: 2025-11-24T12:04:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow with better error codes
-- checksum: 2658e1cdf46fb236a625e53df0450a479e138f1a91f2d7895aaec8d41c66ffdd
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release behind feature flag
+- checksum: 3ade4be13cd95c06d9095e5d54c203f311e1cb8abcf54563208566cc458b8fde

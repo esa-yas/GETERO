@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31732 / 37897
+Progress: 31733 / 37897
 
-- `2025-11-21T23:51:48Z` — **Theo Martin**: feat: Add production readiness checklist automation behind feature flag
 - `2025-11-22T02:40:12Z` — **Ava Chen**: Update CODEOWNERS for mobile team with better error codes
 - `2025-11-22T07:29:56Z` — **Hannah Lind**: test: Add chaos suite for redis failover path
 - `2025-11-22T08:16:50Z` — **Hannah Lind**: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 31732 / 37897
 - `2025-11-24T09:52:06Z` — **Ava Chen**: Upgrade Flutter SDK constraints
 - `2025-11-24T10:48:19Z` — **Diego Alvarez**: Optimize large-tenant CRM export streaming
 - `2025-11-24T11:34:58Z` — **Diego Alvarez**: feat: Add Flutter mobile authentication flow with better error codes
+- `2025-11-24T12:04:40Z` — **Marcus Webb**: docs: Update changelog for 4.0 mature release behind feature flag
