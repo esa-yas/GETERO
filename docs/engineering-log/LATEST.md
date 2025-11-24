@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31741
-- when: 2025-11-24T17:37:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31742
+- when: 2025-11-24T18:01:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 9d1382d92fb5bea1fb768507f0c784dba7210cae29d3e8aaad94c9765102af3f
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: e8d2fc535c5a3e61209865244f0d5ed73b0b690d9b7e05a28d0230146130c7c1
