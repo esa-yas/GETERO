@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31729
+- commit_index: 31730
 - when: 2025-11-24T09:52:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions across packages
-- checksum: b46cd7258b7c783915f369bf67ca6effde9126a77dd7494e44a3d85ac011e155
+- message: Upgrade Flutter SDK constraints
+- checksum: 6b4042b3bde6d024d7e658a16d5d06e0d40e3df34f56ec19107964c085151a5b
