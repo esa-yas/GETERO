@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31746
-- when: 2025-11-24T19:28:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31747
+- when: 2025-11-24T19:44:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 901a0665f1c3ee9a07941477ce9b0f7f02ce092cd01c51b16b0bf9d11caa63b3
+- kind: perf
+- message: Reduce mobile startup frame cost in API gateway
+- checksum: e0d106c01f6ce35c90a285b0cf2ae09463325bc1a5af14e47999c4d86ed52818
