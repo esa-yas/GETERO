@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31723 / 37897
+Progress: 31724 / 37897
 
-- `2025-11-21T18:05:36Z` — **Noah Okonkwo**: Add session device management policies (#5684)
 - `2025-11-21T19:11:11Z` — **Theo Martin**: chore: Refresh dependency audit suppressions after incident review
 - `2025-11-21T19:52:11Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2025-11-21T20:07:59Z` — **Jonah Blake**: feat: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 31723 / 37897
 - `2025-11-24T08:05:27Z` — **Elena Rossi**: security: Enforce step-up auth for role elevation
 - `2025-11-24T08:11:36Z` — **Sofia Park**: perf: Improve CDN cache headers for web assets across packages
 - `2025-11-24T08:15:58Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout after incident review
+- `2025-11-24T08:23:17Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail behind feature flag
