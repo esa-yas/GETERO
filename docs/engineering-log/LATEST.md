@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31715
-- when: 2025-11-24T02:48:35Z
+- commit_index: 31716
+- when: 2025-11-24T07:18:25Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month
-- checksum: 4c9439a2d9d4d89bc6b40e4d1817f0b79487f368b9f793d35dd3d91912003601
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 10bf432cfb56723205f288c4a49bec1153a100cf44430bfecff6d7714132ab1e
