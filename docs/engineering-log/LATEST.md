@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31777
-- when: 2025-11-25T20:51:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31778
+- when: 2025-11-25T21:12:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions after incident review
-- checksum: efea27b1a01df8312b2d5d0b214606ebffa76d7e90b699fada3eb7b36fae84c5
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: 85757b8b91cb7b5d778408df164c270c2597d1338c7775063bd09e1cdcae8abd
