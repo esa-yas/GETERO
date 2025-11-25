@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31751
-- when: 2025-11-25T01:06:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31752
+- when: 2025-11-25T01:32:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: ef40d8190e794f9693d3fa27de0500127f9a84e20ec68c52e36b5cba6c30fdc1
+- kind: fix
+- message: fix: Fix animation jank on analytics charts for multi-tenant path
+- checksum: 8b6f7d6478994110261b846d7b95f35e561ad2ef9e34d044f6000b55e1773000
