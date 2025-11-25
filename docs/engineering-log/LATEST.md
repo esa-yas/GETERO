@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31772
-- when: 2025-11-25T17:58:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31773
+- when: 2025-11-25T18:21:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail behind feature flag
-- checksum: 10524c26152aee08d991b45d53a05867083bfc8c2790a553d8e72a613cfbd3f5
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 934b1839c8eb9b6ce7f66c4a9b91607c5d538a6f649604cb4ca305c657504e03

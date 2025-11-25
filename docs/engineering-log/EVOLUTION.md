@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31772 / 37897
+Progress: 31773 / 37897
 
-- `2025-11-24T12:04:40Z` — **Marcus Webb**: docs: Update changelog for 4.0 mature release behind feature flag
 - `2025-11-24T13:14:13Z` — **Marcus Webb**: Add enterprise SCIM user provisioning stub with better error codes
 - `2025-11-24T13:25:32Z` — **Sofia Park**: security: Add virus-scan hook interface for uploads in API gateway
 - `2025-11-24T13:37:15Z` — **Marcus Webb**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 31772 / 37897
 - `2025-11-25T16:57:30Z` — **Hannah Lind**: docs: Improve operator runbooks for incident response
 - `2025-11-25T17:15:29Z` — **Amira Hassan**: chore: Bump infrastructure base images behind feature flag
 - `2025-11-25T17:58:08Z` — **Leo Petrov**: Add bulk data export jobs with audit trail behind feature flag
+- `2025-11-25T18:21:02Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout after incident review
