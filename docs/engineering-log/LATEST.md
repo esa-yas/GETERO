@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31763
-- when: 2025-11-25T11:54:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31764
+- when: 2025-11-25T12:02:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards (#5763)
-- checksum: 6bd72fe9da8d02b2b5f8509fb398b92ccc4947392e4fcc7e10987dc30ae38e40
+- kind: perf
+- message: Shard audit log partitions by month
+- checksum: 602c06b01fd1e33fd762c7e88d973bca73e5c81fbbf27ec65f4ec6b4638d1d46
