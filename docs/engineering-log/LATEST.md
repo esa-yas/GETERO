@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31769
-- when: 2025-11-25T16:08:10Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31770
+- when: 2025-11-25T16:57:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts in API gateway
-- checksum: 689385fa2df117513c670a06585dae843cf962780628a26277b461a4c82b8963
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: 7d802e5cc150ab84ebc0d853d9d595fc432a2d833d725f074cd7ccf0621488bf
