@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31750
-- when: 2025-11-24T21:00:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31751
+- when: 2025-11-25T01:06:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: a6d4167fb87bdb15bcfd476cefae754061a5366297b1a503ca0a1b9d8fa5686a
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: ef40d8190e794f9693d3fa27de0500127f9a84e20ec68c52e36b5cba6c30fdc1

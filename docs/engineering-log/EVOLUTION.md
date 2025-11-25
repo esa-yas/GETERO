@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31750 / 37897
+Progress: 31751 / 37897
 
-- `2025-11-23T19:50:56Z` — **Riley Brooks**: Deduplicate shared DTO packages for mobile in API gateway
 - `2025-11-23T20:18:04Z` — **Priya Nair**: test: Add e2e smoke for production compose profile
 - `2025-11-23T20:51:08Z` — **Priya Nair**: security: Add virus-scan hook interface for uploads
 - `2025-11-24T02:39:51Z` — **Marcus Webb**: Document mobile release signing process
@@ -44,3 +43,4 @@ Progress: 31750 / 37897
 - `2025-11-24T19:49:02Z` — **Ava Chen**: Add Flutter widget tests for login brand (#5748)
 - `2025-11-24T20:20:37Z` — **Noah Okonkwo**: Consolidate entitlement checks across modules across packages
 - `2025-11-24T21:00:09Z` — **Diego Alvarez**: Document mobile release signing process
+- `2025-11-25T01:06:18Z` — **Sofia Park**: Update CODEOWNERS for mobile team
