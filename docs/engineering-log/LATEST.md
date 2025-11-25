@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31755
-- when: 2025-11-25T07:47:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31756
+- when: 2025-11-25T07:59:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 63ac3f7c7e21f636e3d4ffbb341a261b01d8ecb50252c4fc77e8f0960104e75b
+- kind: perf
+- message: Optimize large-tenant CRM export streaming after incident review
+- checksum: f95d61b64fa5225ecf9bcbc219897814c158dcfde2a2a723a804c58075ca8ef8
