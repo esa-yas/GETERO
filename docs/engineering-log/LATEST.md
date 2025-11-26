@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31808
-- when: 2025-11-26T18:44:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31809
+- when: 2025-11-26T18:44:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile behind feature flag
-- checksum: 4771b9b091bfabe89117470f82938aa62d3c24fc98692df470487f6b2deb022d
+- kind: feat
+- message: Add mobile AI assistant chat UI for multi-tenant path
+- checksum: 5736538d8cddc99528278c61aada682e78def6eba5a31b3dc6abb64be6d578a2
