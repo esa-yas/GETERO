@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31790
-- when: 2025-11-26T10:46:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31791
+- when: 2025-11-26T13:08:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 8d06d9ea0b213103b53fe2259de640fddc281b5ec542b48a0a5efcb6982f90a9
+- kind: feat
+- message: Add session device management policies
+- checksum: 3b414ef0e221047edef17ebe10e1b759ab4fa0eac91ce25120121930fb90dfef
