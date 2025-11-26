@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31817
-- when: 2025-11-26T23:07:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31818
+- when: 2025-11-26T23:14:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: ce6b4b43ee3585b3ef0e933aafd1e3793d0bfa8ce2ca74704f6e636beb6d722c
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: 0a69847f7abf597e36316c407ab22b5d65d359731618150ec5b752aa470aae9d
