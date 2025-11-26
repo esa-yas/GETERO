@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31795
-- when: 2025-11-26T14:26:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31796
+- when: 2025-11-26T14:46:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile for multi-tenant path
-- checksum: 2897678f3c5c2d383482940b807249117204dd6c024524bc6899f782fa99713c
+- kind: chore
+- message: Align semantic version to 4.0.0 with better error codes
+- checksum: 0e54ba76500ba332ab8c6b685c79b01c8455d2c3cf49b81fdbafe285702bd908
