@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31816
-- when: 2025-11-26T19:51:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31817
+- when: 2025-11-26T23:07:51Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes with better error codes
-- checksum: 17a6494595ead98347d306b498665ee1d468627d60d1401d6180a40b93d3738f
+- kind: feat
+- message: Add multi-region failover documentation
+- checksum: ce6b4b43ee3585b3ef0e933aafd1e3793d0bfa8ce2ca74704f6e636beb6d722c
