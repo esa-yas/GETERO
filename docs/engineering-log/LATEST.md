@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31780
-- when: 2025-11-25T22:19:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31781
+- when: 2025-11-26T04:04:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand in API gateway
-- checksum: 40c4dc827866c512e74be2965b615c3fa87f55711be740b4347de57eadd98854
+- kind: feat
+- message: feat: Add multi-region failover documentation in API gateway
+- checksum: 5aa12219050ca25860709c14ba55999825d33da4275f8782893e9a925659a3be
