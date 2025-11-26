@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31785
-- when: 2025-11-26T07:21:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31786
+- when: 2025-11-26T07:41:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team after incident review
-- checksum: c2a08fb250d85b588c690de2150dd8581e702905db99797e1a235cc8df793020
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: caf7ce668f8c6c037ac90ae55f9d7a751f00ea00184fd608fbb9d7f1fb27b6f2
