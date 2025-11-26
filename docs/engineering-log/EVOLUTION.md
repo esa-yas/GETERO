@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31796 / 37897
+Progress: 31797 / 37897
 
-- `2025-11-25T09:08:04Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path after incident review
 - `2025-11-25T09:33:27Z` — **Elena Rossi**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-11-25T10:23:24Z` — **Leo Petrov**: Add Flutter widget tests for login brand for multi-tenant path
 - `2025-11-25T10:25:25Z` — **Diego Alvarez**: feat: Add Flutter mobile authentication flow with better error codes
@@ -44,3 +43,4 @@ Progress: 31796 / 37897
 - `2025-11-26T13:54:08Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-11-26T14:26:40Z` — **Theo Martin**: test: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-11-26T14:46:19Z` — **Leo Petrov**: Align semantic version to 4.0.0 with better error codes
+- `2025-11-26T15:22:54Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect (#5797)
