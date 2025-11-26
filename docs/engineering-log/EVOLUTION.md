@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31815 / 37897
+Progress: 31816 / 37897
 
-- `2025-11-25T20:42:20Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2025-11-25T20:51:54Z` — **Elena Rossi**: Refresh dependency audit suppressions after incident review
 - `2025-11-25T21:12:09Z` — **Ava Chen**: test: Expand security regression pack for RBAC across packages
 - `2025-11-25T21:20:01Z` — **Ava Chen**: Document mobile release signing process
@@ -44,3 +43,4 @@ Progress: 31815 / 37897
 - `2025-11-26T19:10:47Z` — **Hannah Lind**: docs: Finalize production readiness guide
 - `2025-11-26T19:16:36Z` — **Hannah Lind**: security: Enforce step-up auth for role elevation
 - `2025-11-26T19:22:15Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan
+- `2025-11-26T19:51:07Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes with better error codes
