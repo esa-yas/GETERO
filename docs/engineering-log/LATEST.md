@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31791
-- when: 2025-11-26T13:08:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31792
+- when: 2025-11-26T13:16:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 3b414ef0e221047edef17ebe10e1b759ab4fa0eac91ce25120121930fb90dfef
+- kind: fix
+- message: fix: Fix duplicate push notification delivery in API gateway
+- checksum: ed7a3a281169621b8b90623e5428c2395e53b0b95c4402fc8d523f90290f5dc2
