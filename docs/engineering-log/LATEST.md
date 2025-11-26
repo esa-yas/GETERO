@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31787
-- when: 2025-11-26T07:43:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31788
+- when: 2025-11-26T09:26:34Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: d57a559bec4629bb138bf6e94d1b1df7cbf603ed8f6d93df6c127b07889d7dc2
+- kind: feat
+- message: feat: Add session device management policies (#5788)
+- checksum: 7a7611918dcd2c35874b4406e0a30414a4a6fa4c016282f817d1788093d02945
