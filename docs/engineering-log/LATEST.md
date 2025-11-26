@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31813
-- when: 2025-11-26T19:10:47Z
+- commit_index: 31814
+- when: 2025-11-26T19:16:36Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 666907e8cee2dbffb6e754c6f5284e8ec67d16aeff6f599cdc542f57cd3fe855
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 658b92f4ac3dc925f382f697251cb301ba7f2eb28377213f4ee3bd266fc7fe19
