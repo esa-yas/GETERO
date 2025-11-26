@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31794
-- when: 2025-11-26T13:54:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31795
+- when: 2025-11-26T14:26:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: 24db47eb61c6366cd74d8152a86e571be1c2b789c358c392a79a523e651f2f38
+- kind: test
+- message: test: Add e2e smoke for production compose profile for multi-tenant path
+- checksum: 2897678f3c5c2d383482940b807249117204dd6c024524bc6899f782fa99713c
