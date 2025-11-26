@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31784
-- when: 2025-11-26T07:09:22Z
+- commit_index: 31785
+- when: 2025-11-26T07:21:18Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 73d867cd67ad485ce1627eb47eb530c5ca6dcd02a9ee8d4807a00e6160f8e975
+- kind: chore
+- message: Update CODEOWNERS for mobile team after incident review
+- checksum: c2a08fb250d85b588c690de2150dd8581e702905db99797e1a235cc8df793020
