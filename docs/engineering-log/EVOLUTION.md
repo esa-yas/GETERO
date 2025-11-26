@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31793 / 37897
+Progress: 31794 / 37897
 
-- `2025-11-25T05:44:49Z` — **Elena Rossi**: feat: Add advanced SSO OIDC enterprise mappings
 - `2025-11-25T07:47:49Z` — **Leo Petrov**: test: Expand security regression pack for RBAC
 - `2025-11-25T07:59:47Z` — **Diego Alvarez**: Optimize large-tenant CRM export streaming after incident review
 - `2025-11-25T09:08:04Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path after incident review
@@ -44,3 +43,4 @@ Progress: 31793 / 37897
 - `2025-11-26T13:08:45Z` — **Hannah Lind**: Add session device management policies
 - `2025-11-26T13:16:03Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery in API gateway
 - `2025-11-26T13:29:55Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub (#5793)
+- `2025-11-26T13:54:08Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
