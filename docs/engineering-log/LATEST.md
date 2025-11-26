@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31804
-- when: 2025-11-26T17:12:52Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31805
+- when: 2025-11-26T17:18:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add AI automation agent orchestration (#5804)
-- checksum: 91052964144a7cf89011295f20434183c8400245456f13c691da05ef0c5e14db
+- message: feat: Add mobile CRM customer list screens in API gateway
+- checksum: 69d6e72f61716923b4cc554f7478a1be982f60b93e5f64b4bf186eb97e5b3424
