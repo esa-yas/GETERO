@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31814
-- when: 2025-11-26T19:16:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31815
+- when: 2025-11-26T19:22:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: 658b92f4ac3dc925f382f697251cb301ba7f2eb28377213f4ee3bd266fc7fe19
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 338628a21f23e2d5dd26069321933b79e79b0ab5335b1b2799ba1b103ce951e5
