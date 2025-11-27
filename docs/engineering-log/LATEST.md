@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31831
-- when: 2025-11-27T14:39:17Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31832
+- when: 2025-11-27T15:51:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure (#5831)
-- checksum: 22216b19b754ca7ef63ef8972fb7f2f61991cdcf9c8349a47d5ebb7c57b4d15e
+- kind: test
+- message: test: Add Flutter widget tests for login brand (#5832)
+- checksum: 293123e4c0b49da8f6eafadca155246d93ba314ea19fdc431fcad021bd27896c
