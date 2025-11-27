@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31830
-- when: 2025-11-27T13:38:03Z
+- commit_index: 31831
+- when: 2025-11-27T14:39:17Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 280cd25e9dbb2e4db24e3511d0a2580068a8db19241e775de38d4f63307ce00f
+- kind: refactor
+- message: refactor: Simplify release train documentation structure (#5831)
+- checksum: 22216b19b754ca7ef63ef8972fb7f2f61991cdcf9c8349a47d5ebb7c57b4d15e
