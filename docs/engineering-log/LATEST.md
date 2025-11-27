@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31818
-- when: 2025-11-26T23:14:19Z
+- commit_index: 31819
+- when: 2025-11-27T03:14:10Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 0a69847f7abf597e36316c407ab22b5d65d359731618150ec5b752aa470aae9d
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: 969c05f12a4edd1004c8e0f942657b880028e82033be25c47389628fb12b572a
