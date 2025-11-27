@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31819
-- when: 2025-11-27T03:14:10Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31820
+- when: 2025-11-27T04:02:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 969c05f12a4edd1004c8e0f942657b880028e82033be25c47389628fb12b572a
+- kind: chore
+- message: Bump infrastructure base images after incident review
+- checksum: 30ba4fa8705eef58c5e0159fca1f3fa183f89a0807d798e972891b4fbdc25d59
