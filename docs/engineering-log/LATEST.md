@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31823
-- when: 2025-11-27T10:28:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31824
+- when: 2025-11-27T10:56:52Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: b3aa88e3f901c8689d159779dbdee73034c641cff735553d5fe7087449fc251c
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 3f92c72f163e3080343c8f80a8a4fd3d44e385b46be2d6d51df1da98950ff3b2
