@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31826
-- when: 2025-11-27T11:25:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31827
+- when: 2025-11-27T13:13:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response after incident review
-- checksum: 0470507744d88cba121fc023d918fe61afada2f925a39bd772dcfa0c72708944
+- kind: security
+- message: Strengthen tenant isolation integration tests (#5827)
+- checksum: b26be21c8a7fe391d081da9d39f7415802421caa75ba334b2a2e7be906f7978c
