@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31829 / 37897
+Progress: 31830 / 37897
 
-- `2025-11-26T10:46:55Z` — **Kai Nakamura**: docs: Clarify simulated timeline educational notice
 - `2025-11-26T13:08:45Z` — **Hannah Lind**: Add session device management policies
 - `2025-11-26T13:16:03Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery in API gateway
 - `2025-11-26T13:29:55Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub (#5793)
@@ -44,3 +43,4 @@ Progress: 31829 / 37897
 - `2025-11-27T13:13:57Z` — **Theo Martin**: Strengthen tenant isolation integration tests (#5827)
 - `2025-11-27T13:34:18Z` — **Grace Osei**: feat: Add Flutter mobile authentication flow
 - `2025-11-27T13:36:05Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes with better error codes
+- `2025-11-27T13:38:03Z` — **Priya Nair**: Rotate example secrets and document vault usage
