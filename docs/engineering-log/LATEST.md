@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31838
-- when: 2025-11-27T20:39:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31839
+- when: 2025-11-27T20:42:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: 68a61b61652121c9e01352eed12e4b1437041e5e4b8ed70d424798d8f0e8b12d
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: b4b6d413931787d929f330010269b648be3895ae831193479110c545ce1289a7

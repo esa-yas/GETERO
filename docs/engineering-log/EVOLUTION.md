@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31838 / 37897
+Progress: 31839 / 37897
 
-- `2025-11-26T15:53:08Z` — **Priya Nair**: Fix export job memory spike on large tenants after incident review
 - `2025-11-26T16:23:08Z` — **Hannah Lind**: Align semantic version to 4.0.0 after incident review
 - `2025-11-26T16:25:48Z` — **Riley Brooks**: perf: Tune connection pools under peak load
 - `2025-11-26T16:39:45Z` — **Noah Okonkwo**: Reduce mobile startup frame cost after incident review
@@ -44,3 +43,4 @@ Progress: 31838 / 37897
 - `2025-11-27T17:48:21Z` — **Jonah Blake**: Add production readiness checklist automation in API gateway
 - `2025-11-27T18:04:03Z` — **Jonah Blake**: feat: Add AI automation agent orchestration
 - `2025-11-27T20:39:52Z` — **Jonah Blake**: Add mobile AI assistant chat UI
+- `2025-11-27T20:42:12Z` — **Theo Martin**: Fix mobile deep-link auth redirect
