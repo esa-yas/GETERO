@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31822 / 37897
+Progress: 31823 / 37897
 
-- `2025-11-26T07:07:15Z` — **Kai Nakamura**: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-11-26T07:09:22Z` — **Hannah Lind**: docs: Document mobile release signing process
 - `2025-11-26T07:21:18Z` — **Hannah Lind**: Update CODEOWNERS for mobile team after incident review
 - `2025-11-26T07:41:40Z` — **Amira Hassan**: Fix duplicate push notification delivery
@@ -44,3 +43,4 @@ Progress: 31822 / 37897
 - `2025-11-27T04:02:14Z` — **Diego Alvarez**: Bump infrastructure base images after incident review
 - `2025-11-27T06:12:31Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
 - `2025-11-27T08:26:26Z` — **Kai Nakamura**: docs: Finalize production readiness guide
+- `2025-11-27T10:28:20Z` — **Amira Hassan**: chore: Update CODEOWNERS for mobile team

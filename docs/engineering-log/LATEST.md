@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31822
-- when: 2025-11-27T08:26:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31823
+- when: 2025-11-27T10:28:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: d1e27d123ba343a5f372474a250961b4861bab17c94a81b21af2b3465b9bd400
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: b3aa88e3f901c8689d159779dbdee73034c641cff735553d5fe7087449fc251c
