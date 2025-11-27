@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31832 / 37897
+Progress: 31833 / 37897
 
-- `2025-11-26T13:29:55Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub (#5793)
 - `2025-11-26T13:54:08Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-11-26T14:26:40Z` — **Theo Martin**: test: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-11-26T14:46:19Z` — **Leo Petrov**: Align semantic version to 4.0.0 with better error codes
@@ -44,3 +43,4 @@ Progress: 31832 / 37897
 - `2025-11-27T13:38:03Z` — **Priya Nair**: Rotate example secrets and document vault usage
 - `2025-11-27T14:39:17Z` — **Priya Nair**: refactor: Simplify release train documentation structure (#5831)
 - `2025-11-27T15:51:26Z` — **Diego Alvarez**: test: Add Flutter widget tests for login brand (#5832)
+- `2025-11-27T15:56:23Z` — **Sofia Park**: Add bulk data export jobs with audit trail
