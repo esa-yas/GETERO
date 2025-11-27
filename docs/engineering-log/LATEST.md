@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31821
-- when: 2025-11-27T06:12:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31822
+- when: 2025-11-27T08:26:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards with better error codes
-- checksum: 8da282e2fbceb9097e6bf01f110256c17a9ad3be3d5585a7b62a603513080f7f
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: d1e27d123ba343a5f372474a250961b4861bab17c94a81b21af2b3465b9bd400
