@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31857
-- when: 2025-11-28T11:24:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31858
+- when: 2025-11-28T12:15:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand in API gateway
-- checksum: 87984f3c3d0b6300be2ac5379584d981125d8f1529fd49f5f9c09958ddcccbaa
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 9e6fd2b2e10734e350e6f0a802986cbff0197dd3ff5e9339bc3e90182319cb93
