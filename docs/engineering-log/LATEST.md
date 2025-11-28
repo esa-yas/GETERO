@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31874
-- when: 2025-11-28T17:21:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31875
+- when: 2025-11-28T17:34:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery across packages
-- checksum: beca4390ce9b3c14d7871cae9d0a7f6fbddd88b2cb8c794c674795d24760885f
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release for multi-tenant path
+- checksum: 9204b6bf56bc232d89216be1e665f2fdf21b5210c0eb37fb2487532cb78f28b6

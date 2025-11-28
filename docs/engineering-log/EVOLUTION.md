@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31874 / 37897
+Progress: 31875 / 37897
 
-- `2025-11-27T16:53:10Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout
 - `2025-11-27T17:48:21Z` — **Jonah Blake**: Add production readiness checklist automation in API gateway
 - `2025-11-27T18:04:03Z` — **Jonah Blake**: feat: Add AI automation agent orchestration
 - `2025-11-27T20:39:52Z` — **Jonah Blake**: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 31874 / 37897
 - `2025-11-28T16:28:38Z` — **Riley Brooks**: chore: Align semantic version to 4.0.0
 - `2025-11-28T17:13:10Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect across packages
 - `2025-11-28T17:21:26Z` — **Noah Okonkwo**: Fix duplicate push notification delivery across packages
+- `2025-11-28T17:34:27Z` — **Theo Martin**: docs: Update changelog for 4.0 mature release for multi-tenant path
