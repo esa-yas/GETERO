@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31876
-- when: 2025-11-28T18:00:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31877
+- when: 2025-11-28T18:31:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: b18f95db335297c3208bb5d414074f2c0f9d8c97ba3b34dee822a681f9d8a37a
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: f2e133f5f5ea8f0c771addc4d835402f414b89207d1d7f65a8dc73eeaf15d1bc
