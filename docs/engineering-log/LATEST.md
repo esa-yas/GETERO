@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31877
-- when: 2025-11-28T18:31:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31878
+- when: 2025-11-28T18:50:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: f2e133f5f5ea8f0c771addc4d835402f414b89207d1d7f65a8dc73eeaf15d1bc
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub after incident review
+- checksum: 2271a7483497559975537d39d636b0500231b42ae41a5fccb1c15886ef6f23e5
