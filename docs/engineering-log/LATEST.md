@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31845
-- when: 2025-11-28T03:38:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31846
+- when: 2025-11-28T04:40:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path behind feature flag
-- checksum: 154baf8257c6a33d3a1e6da7f63ab7a74279e0a95929926d168188e03c55441e
+- kind: security
+- message: Patch dependency CVE in auth crypto stack behind feature flag
+- checksum: e7b1b082b3d87c9ee581a1765b0ec8917b992782bbef202c212d1456648745f4
