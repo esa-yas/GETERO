@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31840
-- when: 2025-11-27T21:41:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31841
+- when: 2025-11-28T01:46:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 5043b1bde001cfbb5427b140906b6ea0f4e384c720eea693fd7510044109f578
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 91eb741ec9cc017e489372cc25c778793fd3aa9d4d623f3fdfbd0205d4b385ea
