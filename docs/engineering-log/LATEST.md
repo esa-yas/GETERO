@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31861
-- when: 2025-11-28T13:44:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31862
+- when: 2025-11-28T13:49:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions after incident review
-- checksum: 82d9b75b2764931ab153834f795c390e37b9bcdd68b9c63b654523176f8a269c
+- kind: security
+- message: Rotate example secrets and document vault usage behind feature flag
+- checksum: d6eb5e2de7a2939c297366fa9fed25f9144d2245289f334dc37807d31f370cab
