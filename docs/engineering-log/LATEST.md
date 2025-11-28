@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31875
-- when: 2025-11-28T17:34:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31876
+- when: 2025-11-28T18:00:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release for multi-tenant path
-- checksum: 9204b6bf56bc232d89216be1e665f2fdf21b5210c0eb37fb2487532cb78f28b6
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: b18f95db335297c3208bb5d414074f2c0f9d8c97ba3b34dee822a681f9d8a37a
