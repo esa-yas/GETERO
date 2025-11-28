@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31853
-- when: 2025-11-28T10:47:27Z
+- commit_index: 31854
+- when: 2025-11-28T11:04:31Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: ddd14c4b187ec8b46d3486ebd7ff51b38b05fe720c2f08e91af196173d97c87d
+- kind: perf
+- message: Reduce mobile startup frame cost for multi-tenant path
+- checksum: c703b04c43a5d91a5b35b04256d8d7f2d8443faed1935f5e2da238863c1fad2b
