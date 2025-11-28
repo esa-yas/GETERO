@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31852
-- when: 2025-11-28T10:41:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31853
+- when: 2025-11-28T10:47:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies behind feature flag
-- checksum: 5050d4319ce55fa0afb1d9d1e281b836aeabed7ab02a6a20d78a69288d976664
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: ddd14c4b187ec8b46d3486ebd7ff51b38b05fe720c2f08e91af196173d97c87d

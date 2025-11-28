@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31852 / 37897
+Progress: 31853 / 37897
 
-- `2025-11-26T19:10:47Z` — **Hannah Lind**: docs: Finalize production readiness guide
 - `2025-11-26T19:16:36Z` — **Hannah Lind**: security: Enforce step-up auth for role elevation
 - `2025-11-26T19:22:15Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan
 - `2025-11-26T19:51:07Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 31852 / 37897
 - `2025-11-28T08:28:14Z` — **Marcus Webb**: Add Flutter widget tests for login brand behind feature flag
 - `2025-11-28T10:38:46Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints
 - `2025-11-28T10:41:18Z` — **Riley Brooks**: feat: Add session device management policies behind feature flag
+- `2025-11-28T10:47:27Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect
