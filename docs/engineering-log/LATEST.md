@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31842
-- when: 2025-11-28T02:57:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31843
+- when: 2025-11-28T03:22:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 445a841ac04581c2ed7c388e1a3697cf7ac4a835bba70377e957f20823197a85
+- kind: docs
+- message: Document mobile release signing process
+- checksum: ee236ade2908469130fa687cc4f2f0e0c0d9a98c75fd6babb235c0b877fc9f52
