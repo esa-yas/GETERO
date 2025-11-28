@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31870
-- when: 2025-11-28T16:03:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31871
+- when: 2025-11-28T16:04:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules across packages
-- checksum: 06c600dfb0cc187e553b5d58e3081a0eeb2030834b941a834f902a8eaa87c954
+- kind: test
+- message: test: Add chaos suite for redis failover path for multi-tenant path
+- checksum: b434b54c94d2124b9c9377ee1d8da3789a7112b625efaa5cbaab2dad8ca5c85e
