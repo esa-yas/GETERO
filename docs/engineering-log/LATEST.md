@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31854
-- when: 2025-11-28T11:04:31Z
+- commit_index: 31855
+- when: 2025-11-28T11:21:02Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost for multi-tenant path
-- checksum: c703b04c43a5d91a5b35b04256d8d7f2d8443faed1935f5e2da238863c1fad2b
+- kind: docs
+- message: docs: Document mobile release signing process with better error codes
+- checksum: 12ac4df7b413f39b5308858bfc0de02873eae4de85c88b8fff847849376a0436
