@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31866
-- when: 2025-11-28T14:37:55Z
+- commit_index: 31867
+- when: 2025-11-28T15:44:57Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Clarify simulated timeline educational notice for multi-tenant path
-- checksum: f89cd4ae65c2687c89dfa1825103a560f496af06d2f1e7a806f29052357f16d1
+- message: docs: Improve operator runbooks for incident response
+- checksum: 7d30df37f9a9492806806dbf38086ead9e4fdb1805eb3c382dd1cad7a87eac99
