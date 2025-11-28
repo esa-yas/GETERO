@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31865
-- when: 2025-11-28T14:37:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31866
+- when: 2025-11-28T14:37:55Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: c1a267f69665b942852a72c2e712bfac4f2b00eda33c8050752cc0cfde90352c
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice for multi-tenant path
+- checksum: f89cd4ae65c2687c89dfa1825103a560f496af06d2f1e7a806f29052357f16d1
