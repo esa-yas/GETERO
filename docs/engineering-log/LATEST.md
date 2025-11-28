@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31846
-- when: 2025-11-28T04:40:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31847
+- when: 2025-11-28T07:03:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack behind feature flag
-- checksum: e7b1b082b3d87c9ee581a1765b0ec8917b992782bbef202c212d1456648745f4
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: f935a9c6d553c01a3df2d18689a3d057670c388aadfaaed530f2deafa19c7ca2
