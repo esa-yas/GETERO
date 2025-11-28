@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31856
-- when: 2025-11-28T11:22:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31857
+- when: 2025-11-28T11:24:32Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules across packages
-- checksum: f0d8baead0abe232ff8203825ff92c37c0adb9ccd1efff3fa6ca5e5fc25d256b
+- kind: test
+- message: Add Flutter widget tests for login brand in API gateway
+- checksum: 87984f3c3d0b6300be2ac5379584d981125d8f1529fd49f5f9c09958ddcccbaa
