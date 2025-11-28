@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31848
-- when: 2025-11-28T08:17:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31849
+- when: 2025-11-28T08:25:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#5848)
-- checksum: e5fcda614149e0e20d48a70ce0254bcefdbbacccab280a79edf1afc6dba24c28
+- kind: fix
+- message: fix: Fix duplicate push notification delivery for multi-tenant path
+- checksum: afa9afd4fe7bab65cc0f378f0de70888614d15de58076077f5b22569ef16576a
