@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31855
-- when: 2025-11-28T11:21:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31856
+- when: 2025-11-28T11:22:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process with better error codes
-- checksum: 12ac4df7b413f39b5308858bfc0de02873eae4de85c88b8fff847849376a0436
+- kind: refactor
+- message: Consolidate entitlement checks across modules across packages
+- checksum: f0d8baead0abe232ff8203825ff92c37c0adb9ccd1efff3fa6ca5e5fc25d256b
