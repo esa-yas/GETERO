@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31844
-- when: 2025-11-28T03:37:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31845
+- when: 2025-11-28T03:38:18Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: fec55cac66ea5f6e90b8c0154603cb3f8efefd0a22c337cd8cbefda887bf6b0a
+- kind: test
+- message: Add chaos suite for redis failover path behind feature flag
+- checksum: 154baf8257c6a33d3a1e6da7f63ab7a74279e0a95929926d168188e03c55441e
