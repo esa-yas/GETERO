@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31851
-- when: 2025-11-28T10:38:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31852
+- when: 2025-11-28T10:41:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 7e86ac10e6329754c4be8c010d844e7d160facb37f86b500bd954a7805ec9768
+- kind: feat
+- message: feat: Add session device management policies behind feature flag
+- checksum: 5050d4319ce55fa0afb1d9d1e281b836aeabed7ab02a6a20d78a69288d976664
