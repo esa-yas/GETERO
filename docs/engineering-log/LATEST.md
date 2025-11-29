@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31895
-- when: 2025-11-29T18:37:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31896
+- when: 2025-11-29T20:47:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation with better error codes
-- checksum: 5c86aa6213a7451d6a486c627298bfb75326ef7340e9b6b182282d11083145f4
+- kind: chore
+- message: Upgrade Flutter SDK constraints with better error codes
+- checksum: 9c1f2682e07ca68644c23a60aea0dcc6f1ca6f13b1ffd9fc5bdd653e038356a6
