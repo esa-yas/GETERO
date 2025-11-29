@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31893
-- when: 2025-11-29T16:35:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31894
+- when: 2025-11-29T17:24:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 5da6b1262eb752ddbed11b7bffafa39fc00828286e4ae48aad4d555f2b9aac33
+- message: test: Add contract tests for SCIM endpoints (#5894)
+- checksum: d97c262610f68685fd0b92d61d2c16d9566effcc0d9de1aae656df03b012b714
