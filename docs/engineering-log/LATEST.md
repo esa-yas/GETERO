@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31887
-- when: 2025-11-29T12:43:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31888
+- when: 2025-11-29T12:50:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: fbb4071ed90e698460a04c508afbf2d886e5339485fa154ce69f4c19a34800e0
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 466e4d86202cad9b90f71558569e216966bd7362b807f45e9bf9cc252e884882
