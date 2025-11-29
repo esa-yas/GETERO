@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31885
-- when: 2025-11-29T09:04:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31886
+- when: 2025-11-29T11:47:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality with better error codes
-- checksum: ccf0f622b8b3bbcca1d2895b99f695babb63a041f7ce0176a6ecc1b4b8a69897
+- kind: chore
+- message: Refresh dependency audit suppressions across packages
+- checksum: cdf8d00a52beacb131c2b2e17dd7e6d98b605aa00489d6893400c80563b08530
