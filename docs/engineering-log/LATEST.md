@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31881
-- when: 2025-11-28T23:18:58Z
+- commit_index: 31882
+- when: 2025-11-29T07:12:10Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 375dad426b46bf7a363c82a6ff1fd812f4944d900cd2e66e0a913360be4e0cb1
+- message: feat: Add Flutter mobile authentication flow
+- checksum: 652772c025db0e3ed3ef738293d738814f47fd9693fbf15572f17b1aff217a7a
