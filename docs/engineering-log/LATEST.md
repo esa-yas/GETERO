@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31889
-- when: 2025-11-29T14:03:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31890
+- when: 2025-11-29T14:31:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
-- checksum: 99cf31594c448a82b07f1fb04e053787f7b686842c666721e2b35740b2b37c3d
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team across packages
+- checksum: 96d1e4b1c8b4de0c46bfc1c8a5f1d55f1b26cbd2c4abe9c48e0cb5f165f45992

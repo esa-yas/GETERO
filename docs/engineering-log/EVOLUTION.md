@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31889 / 37897
+Progress: 31890 / 37897
 
-- `2025-11-28T08:28:14Z` — **Marcus Webb**: Add Flutter widget tests for login brand behind feature flag
 - `2025-11-28T10:38:46Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints
 - `2025-11-28T10:41:18Z` — **Riley Brooks**: feat: Add session device management policies behind feature flag
 - `2025-11-28T10:47:27Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 31889 / 37897
 - `2025-11-29T12:43:43Z` — **Leo Petrov**: fix: Fix mobile deep-link auth redirect
 - `2025-11-29T12:50:52Z` — **Hannah Lind**: Expand security regression pack for RBAC
 - `2025-11-29T14:03:48Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- `2025-11-29T14:31:10Z` — **Amira Hassan**: chore: Update CODEOWNERS for mobile team across packages
