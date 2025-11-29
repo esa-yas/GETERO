@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31886
-- when: 2025-11-29T11:47:24Z
+- commit_index: 31887
+- when: 2025-11-29T12:43:43Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions across packages
-- checksum: cdf8d00a52beacb131c2b2e17dd7e6d98b605aa00489d6893400c80563b08530
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: fbb4071ed90e698460a04c508afbf2d886e5339485fa154ce69f4c19a34800e0
