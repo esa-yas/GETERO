@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31890
-- when: 2025-11-29T14:31:10Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31891
+- when: 2025-11-29T14:33:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team across packages
-- checksum: 96d1e4b1c8b4de0c46bfc1c8a5f1d55f1b26cbd2c4abe9c48e0cb5f165f45992
+- kind: feat
+- message: Add chaos testing hooks for notification bus for multi-tenant path
+- checksum: 110b07b5dab47b6d63dc299ade85565e265fde298469778c0aa9f57f48aa8418
