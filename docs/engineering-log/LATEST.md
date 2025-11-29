@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31888
-- when: 2025-11-29T12:50:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31889
+- when: 2025-11-29T14:03:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: 466e4d86202cad9b90f71558569e216966bd7362b807f45e9bf9cc252e884882
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: 99cf31594c448a82b07f1fb04e053787f7b686842c666721e2b35740b2b37c3d
