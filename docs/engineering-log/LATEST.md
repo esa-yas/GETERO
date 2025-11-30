@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31898
-- when: 2025-11-30T07:33:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31899
+- when: 2025-11-30T08:24:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: f574c10286a6aefb04a03d764861110156cbedb12f1ac3fda4c6ab49ed6cf9d9
+- kind: security
+- message: security: Add virus-scan hook interface for uploads behind feature flag
+- checksum: 1fd3127dd3c17edc892f9dcb419e55d1105bf269e18395377fedca78218fa39d
