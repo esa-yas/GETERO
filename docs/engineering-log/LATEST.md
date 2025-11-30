@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31901
-- when: 2025-11-30T12:05:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31902
+- when: 2025-11-30T15:29:26Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation after incident review
-- checksum: d4f6d38dee7e3eb79671ac0438ffb5c39d15da78d4e9ae6fd0b888aaebd9c3a6
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: cec850241f0ac7afba0cf81d6e8e33a74ef40ee5ce208755ab385eae30fdd1a7
