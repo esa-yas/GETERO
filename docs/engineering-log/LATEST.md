@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31897
-- when: 2025-11-30T04:01:30Z
+- commit_index: 31898
+- when: 2025-11-30T07:33:25Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: aae15e3493b6253fd7a2b6a03a2ed737f805bb1affd8f9b105c38dd16fce3944
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: f574c10286a6aefb04a03d764861110156cbedb12f1ac3fda4c6ab49ed6cf9d9
