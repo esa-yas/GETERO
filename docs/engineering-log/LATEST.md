@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31899
-- when: 2025-11-30T08:24:54Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31900
+- when: 2025-11-30T08:54:42Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads behind feature flag
-- checksum: 1fd3127dd3c17edc892f9dcb419e55d1105bf269e18395377fedca78218fa39d
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: e5a2efe0320e6953b123da789545e5847e0b784127440a541011c7ca1452c84a
