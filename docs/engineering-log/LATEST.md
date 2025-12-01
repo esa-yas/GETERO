@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31913
-- when: 2025-12-01T09:44:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31914
+- when: 2025-12-01T09:51:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC in API gateway
-- checksum: 4328f878780a1c05d7f821e20eeff33aa2adfd5bc0499ec77fd8407375f34b07
+- kind: perf
+- message: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: fabfa89f8b15595b723d7adfb684bb0a1774393925f647bab4df33ee080f2fd8

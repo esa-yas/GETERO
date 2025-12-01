@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31913 / 37897
+Progress: 31914 / 37897
 
-- `2025-11-28T17:21:26Z` — **Noah Okonkwo**: Fix duplicate push notification delivery across packages
 - `2025-11-28T17:34:27Z` — **Theo Martin**: docs: Update changelog for 4.0 mature release for multi-tenant path
 - `2025-11-28T18:00:20Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout
 - `2025-11-28T18:31:54Z` — **Noah Okonkwo**: docs: Improve operator runbooks for incident response
@@ -44,3 +43,4 @@ Progress: 31913 / 37897
 - `2025-12-01T08:20:30Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
 - `2025-12-01T08:29:51Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2025-12-01T09:44:39Z` — **Priya Nair**: Expand security regression pack for RBAC in API gateway
+- `2025-12-01T09:51:40Z` — **Amira Hassan**: Improve CDN cache headers for web assets for multi-tenant path
