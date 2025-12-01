@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31929
-- when: 2025-12-01T19:36:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31930
+- when: 2025-12-01T19:45:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery (#5929)
-- checksum: ec12e1fb926dffc47f98cc48f063efc0e6f63dacd6d3a037deb96c931e4a74d8
+- kind: chore
+- message: Upgrade Flutter SDK constraints for multi-tenant path
+- checksum: 87087c261dd1875015223bb6fe331af2352d888ee895a83001abfbc3f8940b76
