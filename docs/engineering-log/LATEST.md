@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31905
-- when: 2025-12-01T00:11:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31906
+- when: 2025-12-01T01:04:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 49ba19bfe1e1b4cea389d245c06a5c3f4f1454452f63a13f3bf854e8861fba9d
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team behind feature flag
+- checksum: 855b66d63280c2d5f98eb0b05210cc51b1fb6479ecf9df39d688a7d79085e45a
