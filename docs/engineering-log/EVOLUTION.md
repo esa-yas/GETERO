@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31924 / 37897
+Progress: 31925 / 37897
 
-- `2025-11-29T09:04:55Z` — **Diego Alvarez**: Normalize observability label cardinality with better error codes
 - `2025-11-29T11:47:24Z` — **Leo Petrov**: Refresh dependency audit suppressions across packages
 - `2025-11-29T12:43:43Z` — **Leo Petrov**: fix: Fix mobile deep-link auth redirect
 - `2025-11-29T12:50:52Z` — **Hannah Lind**: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 31924 / 37897
 - `2025-12-01T15:05:07Z` — **Hannah Lind**: docs: Finalize production readiness guide (#5922)
 - `2025-12-01T15:12:40Z` — **Ava Chen**: Add contract tests for SCIM endpoints in API gateway
 - `2025-12-01T17:31:12Z` — **Ava Chen**: Add production readiness checklist automation (#5924)
+- `2025-12-01T17:43:32Z` — **Leo Petrov**: Finalize production readiness guide (#5925)
