@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31919
-- when: 2025-12-01T13:54:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31920
+- when: 2025-12-01T14:01:32Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming across packages
-- checksum: 46034406ca7d1d87a5a0301ee4d3e331dae5457e6e65a6011890501c7547606c
+- kind: test
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: 5dfc0597ee140185e798a460fdd4e0059f1d1666e3eb8f72bb95eade9d47e4b2
