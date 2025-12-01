@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31925
-- when: 2025-12-01T17:43:32Z
+- commit_index: 31926
+- when: 2025-12-01T18:00:48Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide (#5925)
-- checksum: e0337f9c43986034013750e0f658b2f1b5a9b28cbae07252f25465a19b59b257
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 21857c27dcb829c8f45088329ffbd9fd3e0edb3cbb77c8fd75e1586e9115d9b9
