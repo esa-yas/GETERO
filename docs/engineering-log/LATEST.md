@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31906
-- when: 2025-12-01T01:04:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31907
+- when: 2025-12-01T02:10:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Update CODEOWNERS for mobile team behind feature flag
-- checksum: 855b66d63280c2d5f98eb0b05210cc51b1fb6479ecf9df39d688a7d79085e45a
+- message: Update CODEOWNERS for mobile team (#5907)
+- checksum: 59883fcc3ba6d515f9efbd6b6df1718eb0b8ed5d885f5c615e18f20a50524c6f
