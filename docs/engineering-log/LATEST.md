@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31908
-- when: 2025-12-01T02:12:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31909
+- when: 2025-12-01T07:46:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: f098d16041084ec64e327026dd0ea3abaf1d4b09e061a29b6a1e540c8b1d1dcb
+- message: fix: Fix SCIM patch merge for nested attributes (#5909)
+- checksum: 098b5eb6987a1bba524b28940c95ef23adf6fabe9dfead927602414c04213970
