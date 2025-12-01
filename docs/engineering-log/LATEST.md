@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31920
-- when: 2025-12-01T14:01:32Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31921
+- when: 2025-12-01T14:44:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand behind feature flag
-- checksum: 5dfc0597ee140185e798a460fdd4e0059f1d1666e3eb8f72bb95eade9d47e4b2
+- kind: docs
+- message: docs: Improve operator runbooks for incident response across packages
+- checksum: 952df57a3daca6edd55150f17a6c40bf165eba06c7793181dfead5fede76fe81
