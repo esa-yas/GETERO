@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31907
-- when: 2025-12-01T02:10:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 31908
+- when: 2025-12-01T02:12:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team (#5907)
-- checksum: 59883fcc3ba6d515f9efbd6b6df1718eb0b8ed5d885f5c615e18f20a50524c6f
+- kind: fix
+- message: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: f098d16041084ec64e327026dd0ea3abaf1d4b09e061a29b6a1e540c8b1d1dcb
