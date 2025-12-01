@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31931 / 37897
+Progress: 31932 / 37897
 
-- `2025-11-29T14:46:00Z` — **Noah Okonkwo**: test: Add e2e smoke for production compose profile
 - `2025-11-29T16:35:26Z` — **Noah Okonkwo**: Add chaos suite for redis failover path
 - `2025-11-29T17:24:37Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints (#5894)
 - `2025-11-29T18:37:45Z` — **Ava Chen**: Add production readiness checklist automation with better error codes
@@ -44,3 +43,4 @@ Progress: 31931 / 37897
 - `2025-12-01T19:36:53Z` — **Jonah Blake**: fix: Fix duplicate push notification delivery (#5929)
 - `2025-12-01T19:45:59Z` — **Amira Hassan**: Upgrade Flutter SDK constraints for multi-tenant path
 - `2025-12-01T20:04:59Z` — **Noah Okonkwo**: Add customer success health scores
+- `2025-12-01T22:15:33Z` — **Riley Brooks**: Expand security regression pack for RBAC (#5932)
