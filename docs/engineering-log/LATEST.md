@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31914
-- when: 2025-12-01T09:51:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31915
+- when: 2025-12-01T10:08:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: fabfa89f8b15595b723d7adfb684bb0a1774393925f647bab4df33ee080f2fd8
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: 4eab1c6a74fc28654e95ec67ac09b1c8d2f9fcc8c2ac17639da923e59fa0b647
