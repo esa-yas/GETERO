@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31915
-- when: 2025-12-01T10:08:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 31916
+- when: 2025-12-01T10:09:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 4eab1c6a74fc28654e95ec67ac09b1c8d2f9fcc8c2ac17639da923e59fa0b647
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice after incident review
+- checksum: c68916651ce36ed11c0f359657c5014ee1246fe3794062378e912544d3b512e6
