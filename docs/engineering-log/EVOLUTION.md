@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31912 / 37897
+Progress: 31913 / 37897
 
-- `2025-11-28T17:13:10Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect across packages
 - `2025-11-28T17:21:26Z` — **Noah Okonkwo**: Fix duplicate push notification delivery across packages
 - `2025-11-28T17:34:27Z` — **Theo Martin**: docs: Update changelog for 4.0 mature release for multi-tenant path
 - `2025-11-28T18:00:20Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 31912 / 37897
 - `2025-12-01T08:16:58Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests
 - `2025-12-01T08:20:30Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
 - `2025-12-01T08:29:51Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints in API gateway
+- `2025-12-01T09:44:39Z` — **Priya Nair**: Expand security regression pack for RBAC in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31912
-- when: 2025-12-01T08:29:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31913
+- when: 2025-12-01T09:44:39Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints in API gateway
-- checksum: 46c051da64f73f387bc925b56f7fdaaddbfa5fa510f58a4f8335068127109784
+- kind: test
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: 4328f878780a1c05d7f821e20eeff33aa2adfd5bc0499ec77fd8407375f34b07
