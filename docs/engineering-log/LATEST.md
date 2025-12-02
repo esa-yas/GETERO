@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31954
-- when: 2025-12-02T13:13:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31955
+- when: 2025-12-02T13:58:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect across packages
-- checksum: e4885f8e5ad832a63c205d758de52708a0a0d4e56b3bbaf033f901b7564a6c31
+- kind: feat
+- message: Add production readiness checklist automation (#5955)
+- checksum: 0f3ab549c80baff44f61b4115eb5fd8e5bf588d860d3dd110864179ed5cad18f
