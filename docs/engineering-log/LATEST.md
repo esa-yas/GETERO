@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31958
-- when: 2025-12-02T15:56:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31959
+- when: 2025-12-02T17:02:51Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: 48c84bdf7d49d7680cecf65a0d447d6a265843d31686d9ab1f5bc0589b5a7b5f
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 5d627038d5dffa50eae13d1c71e5c3090d779d396caedbf604426b9641b0f8d0

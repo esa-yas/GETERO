@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31958 / 37897
+Progress: 31959 / 37897
 
-- `2025-12-01T13:54:35Z` — **Noah Okonkwo**: perf: Optimize large-tenant CRM export streaming across packages
 - `2025-12-01T14:01:32Z` — **Kai Nakamura**: Add Flutter widget tests for login brand behind feature flag
 - `2025-12-01T14:44:47Z` — **Elena Rossi**: docs: Improve operator runbooks for incident response across packages
 - `2025-12-01T15:05:07Z` — **Hannah Lind**: docs: Finalize production readiness guide (#5922)
@@ -44,3 +43,4 @@ Progress: 31958 / 37897
 - `2025-12-02T14:39:20Z` — **Amira Hassan**: perf: Shard audit log partitions by month behind feature flag
 - `2025-12-02T15:43:09Z` — **Theo Martin**: Finalize production readiness guide behind feature flag
 - `2025-12-02T15:56:46Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants for multi-tenant path
+- `2025-12-02T17:02:51Z` — **Amira Hassan**: Deduplicate shared DTO packages for mobile
