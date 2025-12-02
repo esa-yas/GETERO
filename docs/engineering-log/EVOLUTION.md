@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31949 / 37897
+Progress: 31950 / 37897
 
-- `2025-12-01T08:16:58Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests
 - `2025-12-01T08:20:30Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
 - `2025-12-01T08:29:51Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2025-12-01T09:44:39Z` — **Priya Nair**: Expand security regression pack for RBAC in API gateway
@@ -44,3 +43,4 @@ Progress: 31949 / 37897
 - `2025-12-02T10:40:49Z` — **Marcus Webb**: chore: Bump infrastructure base images with better error codes
 - `2025-12-02T10:52:00Z` — **Hannah Lind**: Bump infrastructure base images
 - `2025-12-02T11:05:38Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints in API gateway
+- `2025-12-02T11:34:37Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
