@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31953 / 37897
+Progress: 31954 / 37897
 
-- `2025-12-01T09:51:40Z` — **Amira Hassan**: Improve CDN cache headers for web assets for multi-tenant path
 - `2025-12-01T10:08:15Z` — **Ava Chen**: Add certificate PDF render pipeline hooks
 - `2025-12-01T10:09:54Z` — **Diego Alvarez**: docs: Clarify simulated timeline educational notice after incident review
 - `2025-12-01T10:43:24Z` — **Leo Petrov**: test: Add Flutter widget tests for login brand with better error codes
@@ -44,3 +43,4 @@ Progress: 31953 / 37897
 - `2025-12-02T12:15:45Z` — **Priya Nair**: refactor: Consolidate entitlement checks across modules for multi-tenant path
 - `2025-12-02T12:50:14Z` — **Diego Alvarez**: Add advanced SSO OIDC enterprise mappings across packages
 - `2025-12-02T12:51:39Z` — **Diego Alvarez**: docs: Finalize production readiness guide for multi-tenant path
+- `2025-12-02T13:13:06Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect across packages
