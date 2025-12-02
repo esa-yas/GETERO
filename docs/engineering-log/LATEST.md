@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31955
-- when: 2025-12-02T13:58:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 31956
+- when: 2025-12-02T14:39:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation (#5955)
-- checksum: 0f3ab549c80baff44f61b4115eb5fd8e5bf588d860d3dd110864179ed5cad18f
+- kind: perf
+- message: perf: Shard audit log partitions by month behind feature flag
+- checksum: 7c7bfa9c0196e9dbced3c5f54fffe727fc3466a7fedbf41c827526697baa5054
