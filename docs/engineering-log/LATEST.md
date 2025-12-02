@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31938
-- when: 2025-12-02T03:11:04Z
+- commit_index: 31939
+- when: 2025-12-02T04:52:07Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: c625f6dcabd54f76c1525a602f4ee71b2d4c8f0e934157914b99d35762f8a62a
+- kind: perf
+- message: perf: Reduce mobile startup frame cost in API gateway
+- checksum: 7b8da70104265d173ad1a51cb768bf787f627d1232f3849e2aeb81878761d7c6
