@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31967
-- when: 2025-12-02T20:38:52Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 31968
+- when: 2025-12-02T20:59:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: dad4417959647297d71d043b43e5ebe757ccab0d9c826a76e9adc800a4b5dbec
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 61ee01b0b0a8a50e7e0da5108a47b12385d46dbc87999a270554d4f01dd491c8
