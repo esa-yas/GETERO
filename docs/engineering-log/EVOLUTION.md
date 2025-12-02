@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31956 / 37897
+Progress: 31957 / 37897
 
-- `2025-12-01T10:43:24Z` — **Leo Petrov**: test: Add Flutter widget tests for login brand with better error codes
 - `2025-12-01T11:23:13Z` — **Hannah Lind**: Reduce mobile startup frame cost after incident review
 - `2025-12-01T13:54:35Z` — **Noah Okonkwo**: perf: Optimize large-tenant CRM export streaming across packages
 - `2025-12-01T14:01:32Z` — **Kai Nakamura**: Add Flutter widget tests for login brand behind feature flag
@@ -44,3 +43,4 @@ Progress: 31956 / 37897
 - `2025-12-02T13:13:06Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect across packages
 - `2025-12-02T13:58:30Z` — **Sofia Park**: Add production readiness checklist automation (#5955)
 - `2025-12-02T14:39:20Z` — **Amira Hassan**: perf: Shard audit log partitions by month behind feature flag
+- `2025-12-02T15:43:09Z` — **Theo Martin**: Finalize production readiness guide behind feature flag
