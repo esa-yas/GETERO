@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31934
-- when: 2025-12-02T01:01:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 31935
+- when: 2025-12-02T01:38:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings (#5934)
-- checksum: 0957f1c780dcdf67d1a741b4c100fa547e7a054680eaf5dc6782b5d2da5b6c81
+- kind: perf
+- message: perf: Reduce mobile startup frame cost after incident review
+- checksum: 771165a9f8bd97ed552fc5b6a853c8211da6aeb625be6ddd055cfa908139ee3a
