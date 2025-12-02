@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31939
-- when: 2025-12-02T04:52:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31940
+- when: 2025-12-02T06:00:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost in API gateway
-- checksum: 7b8da70104265d173ad1a51cb768bf787f627d1232f3849e2aeb81878761d7c6
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team for multi-tenant path
+- checksum: 78dc8c5d4c699fdd2921ffb4763a0339653f68ae8feffe3897781485d308717a
