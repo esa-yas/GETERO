@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31936 / 37897
+Progress: 31937 / 37897
 
-- `2025-11-30T04:01:30Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens
 - `2025-11-30T07:33:25Z` — **Noah Okonkwo**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2025-11-30T08:24:54Z` — **Theo Martin**: security: Add virus-scan hook interface for uploads behind feature flag
 - `2025-11-30T08:54:42Z` — **Jonah Blake**: fix: Fix Flutter secure storage wipe on logout in API gateway
@@ -44,3 +43,4 @@ Progress: 31936 / 37897
 - `2025-12-02T01:01:26Z` — **Jonah Blake**: feat: Add advanced SSO OIDC enterprise mappings (#5934)
 - `2025-12-02T01:38:50Z` — **Kai Nakamura**: perf: Reduce mobile startup frame cost after incident review
 - `2025-12-02T02:46:03Z` — **Noah Okonkwo**: docs: Document mobile release signing process
+- `2025-12-02T03:05:50Z` — **Leo Petrov**: perf: Optimize large-tenant CRM export streaming (#5937)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31936
-- when: 2025-12-02T02:46:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31937
+- when: 2025-12-02T03:05:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 53c92da0a77473ba6e16d756715763d2392254e42a0a930090c5a3b4c741c977
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming (#5937)
+- checksum: a8d67ef30543e1925204634a48b3834d66f03fefac04babb055b063be20d67bb
