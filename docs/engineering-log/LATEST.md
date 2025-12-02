@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31964
-- when: 2025-12-02T19:32:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31965
+- when: 2025-12-02T19:46:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack across packages
-- checksum: b492ae209c544c01bc45c7b259179ca9f12a300a7c6d74df2c0a1b87ff60c47c
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#5965)
+- checksum: ed131b9b051e6754507701651cf8ba7012d86cae32864d231a4294237af0a4ae
