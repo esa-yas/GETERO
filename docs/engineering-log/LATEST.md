@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31932
-- when: 2025-12-01T22:15:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 31933
+- when: 2025-12-02T00:37:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC (#5932)
-- checksum: 52a0560bc85a4fac177ec7e76d3ae5d0148ca1c78a2d3dd06af9961caeaa1401
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release across packages
+- checksum: 71875180fdbc54039e2f67eee8ade5af7cfa66ba6929118f677772bde33b4e6c
