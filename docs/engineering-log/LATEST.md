@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31992
-- when: 2025-12-03T15:38:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31993
+- when: 2025-12-03T16:11:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand with better error codes
-- checksum: 98c2500fe6f63a92613356dc14c20476f323c1d872ccd061c653cdd371d2ab46
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 780b9723fb91d0cd887ac4dc89621c0b7398f8c2f7dcae3234fc11482f4ec5b3
