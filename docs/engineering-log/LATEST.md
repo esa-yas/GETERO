@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32003
-- when: 2025-12-03T19:33:17Z
+- commit_index: 32004
+- when: 2025-12-03T19:38:44Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions after incident review
-- checksum: 5961f3abaf275ebb7f01b6130c979c0e8c183b25ff4245c95f780e1a8c5f16b4
+- message: Refresh dependency audit suppressions (#6004)
+- checksum: fadb8ab29211d6bb53abd57c2b4abcfa777c32ed029216d787b881922e5c8109

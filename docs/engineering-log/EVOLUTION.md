@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32003 / 37897
+Progress: 32004 / 37897
 
-- `2025-12-02T19:32:40Z` — **Hannah Lind**: security: Patch dependency CVE in auth crypto stack across packages
 - `2025-12-02T19:46:09Z` — **Jonah Blake**: chore: Refresh dependency audit suppressions (#5965)
 - `2025-12-02T20:30:24Z` — **Theo Martin**: Add enterprise SCIM user provisioning stub (#5966)
 - `2025-12-02T20:38:52Z` — **Marcus Webb**: test: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 32003 / 37897
 - `2025-12-03T19:20:27Z` — **Jonah Blake**: test: Expand security regression pack for RBAC
 - `2025-12-03T19:23:53Z` — **Jonah Blake**: Expand security regression pack for RBAC across packages
 - `2025-12-03T19:33:17Z` — **Riley Brooks**: chore: Refresh dependency audit suppressions after incident review
+- `2025-12-03T19:38:44Z` — **Riley Brooks**: Refresh dependency audit suppressions (#6004)
