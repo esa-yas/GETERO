@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31979
-- when: 2025-12-03T11:30:16Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 31980
+- when: 2025-12-03T12:01:19Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: chore
-- message: Refresh dependency audit suppressions with better error codes
-- checksum: 8a0370097c2ba81afa5dd36ba4880b9d26c1bef98210fde4f8c83da617f065dd
+- message: chore: Bump infrastructure base images
+- checksum: c243cbfef66163312b1e7311d63e3bc512d32cb7c6f876f4f877ff5a457122fa
