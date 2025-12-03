@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31995
-- when: 2025-12-03T17:08:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 31996
+- when: 2025-12-03T17:19:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 9e6c32f6541f3d5da1ee1909de47ade74b7c6336176bb0dc5e8c7323e635b93b
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 24bbb4d601174a2a9ccaccbc8421cfa3f4000056f77afa3ca86afa4f4211f827

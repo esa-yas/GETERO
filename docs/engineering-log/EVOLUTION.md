@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31995 / 37897
+Progress: 31996 / 37897
 
-- `2025-12-02T14:39:20Z` — **Amira Hassan**: perf: Shard audit log partitions by month behind feature flag
 - `2025-12-02T15:43:09Z` — **Theo Martin**: Finalize production readiness guide behind feature flag
 - `2025-12-02T15:56:46Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-12-02T17:02:51Z` — **Amira Hassan**: Deduplicate shared DTO packages for mobile
@@ -44,3 +43,4 @@ Progress: 31995 / 37897
 - `2025-12-03T16:11:27Z` — **Diego Alvarez**: Fix duplicate push notification delivery
 - `2025-12-03T16:31:01Z` — **Diego Alvarez**: Add enterprise SCIM user provisioning stub after incident review
 - `2025-12-03T17:08:06Z` — **Diego Alvarez**: docs: Update changelog for 4.0 mature release
+- `2025-12-03T17:19:55Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect
