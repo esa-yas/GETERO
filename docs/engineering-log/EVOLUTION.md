@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31981 / 37897
+Progress: 31982 / 37897
 
-- `2025-12-02T09:12:33Z` — **Noah Okonkwo**: chore: Update CODEOWNERS for mobile team across packages
 - `2025-12-02T09:13:45Z` — **Grace Osei**: Add multi-region failover documentation behind feature flag
 - `2025-12-02T09:28:08Z` — **Grace Osei**: Fix animation jank on analytics charts
 - `2025-12-02T09:58:51Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus with better error codes
@@ -44,3 +43,4 @@ Progress: 31981 / 37897
 - `2025-12-03T11:30:16Z` — **Noah Okonkwo**: Refresh dependency audit suppressions with better error codes
 - `2025-12-03T12:01:19Z` — **Hannah Lind**: chore: Bump infrastructure base images
 - `2025-12-03T12:03:40Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests
+- `2025-12-03T12:06:29Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect (#5982)
