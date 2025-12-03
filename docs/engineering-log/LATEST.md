@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31986
-- when: 2025-12-03T13:13:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 31987
+- when: 2025-12-03T13:16:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: c14f413e6361b2328b565c520603a32c01981b2cb96d13634aa2330d76034b87
+- message: chore: Bump infrastructure base images after incident review
+- checksum: baa320fef612b073fcead4648ca2657dbaa046e92449fbc2bbe707d7ca02e3bf
