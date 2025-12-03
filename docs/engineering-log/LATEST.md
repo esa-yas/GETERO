@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31990
-- when: 2025-12-03T15:07:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 31991
+- when: 2025-12-03T15:25:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide behind feature flag
-- checksum: d4d330ffdc58ecd83df976100e9b923fd24d0c68c58f77bf472d9604847b4df7
+- kind: chore
+- message: chore: Bump infrastructure base images with better error codes
+- checksum: 0eca20dd07a8438e19b7158b217d4ef3a2f6c8d656c428c46d5ada4420914790
