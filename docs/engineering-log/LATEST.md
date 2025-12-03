@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31987
-- when: 2025-12-03T13:16:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 31988
+- when: 2025-12-03T13:36:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images after incident review
-- checksum: baa320fef612b073fcead4648ca2657dbaa046e92449fbc2bbe707d7ca02e3bf
+- kind: feat
+- message: feat: Add customer success health scores with better error codes
+- checksum: 1be384679e6c8c86222d27524128ef5b036da01e35508f7e081ea07f3aa47d25
