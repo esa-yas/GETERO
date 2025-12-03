@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31997 / 37897
+Progress: 31998 / 37897
 
-- `2025-12-02T15:56:46Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-12-02T17:02:51Z` — **Amira Hassan**: Deduplicate shared DTO packages for mobile
 - `2025-12-02T17:42:56Z` — **Amira Hassan**: test: Add contract tests for SCIM endpoints for multi-tenant path
 - `2025-12-02T18:33:05Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts after incident review
@@ -44,3 +43,4 @@ Progress: 31997 / 37897
 - `2025-12-03T17:08:06Z` — **Diego Alvarez**: docs: Update changelog for 4.0 mature release
 - `2025-12-03T17:19:55Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect
 - `2025-12-03T17:45:06Z` — **Ava Chen**: Refactor mobile networking interceptors across packages
+- `2025-12-03T18:48:05Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail across packages
