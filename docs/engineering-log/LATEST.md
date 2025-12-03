@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32002
-- when: 2025-12-03T19:23:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32003
+- when: 2025-12-03T19:33:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC across packages
-- checksum: 1b846dceeb143c18c47f28c7296f3b24097040ca2ae05a92a379c27225d55b15
+- kind: chore
+- message: chore: Refresh dependency audit suppressions after incident review
+- checksum: 5961f3abaf275ebb7f01b6130c979c0e8c183b25ff4245c95f780e1a8c5f16b4
