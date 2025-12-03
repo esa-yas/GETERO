@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 31993 / 37897
+Progress: 31994 / 37897
 
-- `2025-12-02T13:13:06Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect across packages
 - `2025-12-02T13:58:30Z` — **Sofia Park**: Add production readiness checklist automation (#5955)
 - `2025-12-02T14:39:20Z` — **Amira Hassan**: perf: Shard audit log partitions by month behind feature flag
 - `2025-12-02T15:43:09Z` — **Theo Martin**: Finalize production readiness guide behind feature flag
@@ -44,3 +43,4 @@ Progress: 31993 / 37897
 - `2025-12-03T15:25:35Z` — **Noah Okonkwo**: chore: Bump infrastructure base images with better error codes
 - `2025-12-03T15:38:52Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand with better error codes
 - `2025-12-03T16:11:27Z` — **Diego Alvarez**: Fix duplicate push notification delivery
+- `2025-12-03T16:31:01Z` — **Diego Alvarez**: Add enterprise SCIM user provisioning stub after incident review

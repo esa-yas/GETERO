@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31993
-- when: 2025-12-03T16:11:27Z
+- commit_index: 31994
+- when: 2025-12-03T16:31:01Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 780b9723fb91d0cd887ac4dc89621c0b7398f8c2f7dcae3234fc11482f4ec5b3
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub after incident review
+- checksum: e2586c436915f7ed4d0f7d1cfb40d9d64f5a765995081a1eeedbe3d49391d3cf
