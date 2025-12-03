@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31985
-- when: 2025-12-03T12:55:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 31986
+- when: 2025-12-03T13:13:15Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation (#5985)
-- checksum: 2d5d4df1506aae3985e4367a7a2decdab45cb9b2d089643bbfd8897754298cd7
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: c14f413e6361b2328b565c520603a32c01981b2cb96d13634aa2330d76034b87
