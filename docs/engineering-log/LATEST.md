@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31984
-- when: 2025-12-03T12:19:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 31985
+- when: 2025-12-03T12:55:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile AI assistant chat UI after incident review
-- checksum: 3e474d8adc005cb1dfb7bf6615671333c9d5399d1b996ebf892c83d39e6d0713
+- message: feat: Add multi-region failover documentation (#5985)
+- checksum: 2d5d4df1506aae3985e4367a7a2decdab45cb9b2d089643bbfd8897754298cd7
