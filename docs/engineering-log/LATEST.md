@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31976
-- when: 2025-12-03T08:59:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 31977
+- when: 2025-12-03T09:30:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost
-- checksum: b52ac5a3e53c3c68172a3ed7a9bea34c4315e356e020f37dc18d0965f3a46f34
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: 20dd0af20a52e6405dca9c55d9aceab5bc2e9618f5090bf37e064106a4f99bf8
