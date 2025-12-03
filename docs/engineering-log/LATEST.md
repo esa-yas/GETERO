@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32004
-- when: 2025-12-03T19:38:44Z
+- commit_index: 32005
+- when: 2025-12-03T20:08:31Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#6004)
-- checksum: fadb8ab29211d6bb53abd57c2b4abcfa777c32ed029216d787b881922e5c8109
+- kind: refactor
+- message: Refactor mobile networking interceptors with better error codes
+- checksum: e48dcbce12d06888e1dd34a6a4bfef8aa9661547a87a01faff8e57cc7cf17b24
