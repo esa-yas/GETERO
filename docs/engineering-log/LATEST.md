@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 31980
-- when: 2025-12-03T12:01:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 31981
+- when: 2025-12-03T12:03:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: c243cbfef66163312b1e7311d63e3bc512d32cb7c6f876f4f877ff5a457122fa
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 7b8edadc908b7c2b551231274dd639aae7f09e664135fbbab19196df35e31287
