@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32019
-- when: 2025-12-04T09:53:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32020
+- when: 2025-12-04T09:55:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost across packages
-- checksum: 7f78058bf1c8d0b51c279c3862696f9f818c1328abb56ad7767f9d1eab57f441
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: c602f2c268b331a561994f374997f02492ee4d521bc5bc07c7275a663d3a822e
