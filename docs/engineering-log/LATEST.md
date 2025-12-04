@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32033
-- when: 2025-12-04T17:38:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32034
+- when: 2025-12-04T18:28:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions in API gateway
-- checksum: 3663e7df8fe8426cc092ea0be7727528e10494695081f886a2e38d22817d0826
+- kind: test
+- message: test: Add e2e smoke for production compose profile with better error codes
+- checksum: 62c383effa86c70350a6802a69a0e3a0c48bd9892911a986734098d5bab47877
