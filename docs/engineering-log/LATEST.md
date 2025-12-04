@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32008
-- when: 2025-12-04T00:54:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32009
+- when: 2025-12-04T02:26:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add AI automation agent orchestration (#6008)
-- checksum: 777d8e0e05d9ae861e8a21474453b1cc703817d2bcd2698e11c4762bbf5cedf3
+- message: feat: Add certificate PDF render pipeline hooks with better error codes
+- checksum: 79473845b5f0f3bdbf72995fbec8bc8a132b08197f5310b93bed96e0c58eee4a
