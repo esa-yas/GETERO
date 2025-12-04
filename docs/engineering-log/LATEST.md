@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32034
-- when: 2025-12-04T18:28:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32035
+- when: 2025-12-04T18:37:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile with better error codes
-- checksum: 62c383effa86c70350a6802a69a0e3a0c48bd9892911a986734098d5bab47877
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
+- checksum: b0d600012a5ab3092845b51d026b03e885dcc72cf5a8aec987c32c4ab860035d

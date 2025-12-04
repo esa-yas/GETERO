@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32034 / 37897
+Progress: 32035 / 37897
 
-- `2025-12-03T17:08:06Z` — **Diego Alvarez**: docs: Update changelog for 4.0 mature release
 - `2025-12-03T17:19:55Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect
 - `2025-12-03T17:45:06Z` — **Ava Chen**: Refactor mobile networking interceptors across packages
 - `2025-12-03T18:48:05Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail across packages
@@ -44,3 +43,4 @@ Progress: 32034 / 37897
 - `2025-12-04T17:25:54Z` — **Theo Martin**: security: Rotate example secrets and document vault usage after incident review
 - `2025-12-04T17:38:16Z` — **Theo Martin**: Refresh dependency audit suppressions in API gateway
 - `2025-12-04T18:28:40Z` — **Ava Chen**: test: Add e2e smoke for production compose profile with better error codes
+- `2025-12-04T18:37:23Z` — **Sofia Park**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
