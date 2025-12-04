@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32036
-- when: 2025-12-04T19:45:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32037
+- when: 2025-12-04T19:48:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: Add Flutter mobile authentication flow after incident review
-- checksum: 683f2f08ed8dbfaf4aca1e8204efb10b65a1043592b4d15427ffa3ba2a4436f0
+- message: Add session device management policies in API gateway
+- checksum: f552107bb25f3264a2f77b794b1f5b165edb5aac6c8c9da2d24a45f306e454d8
