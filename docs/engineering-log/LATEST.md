@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32023
-- when: 2025-12-04T10:34:15Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32024
+- when: 2025-12-04T10:43:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: dbb13fea066e93ca7da5bca488f37a60f0bfe7c811083792b39b98c94c17053d
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 052c7cd6760791c4b9600ac12e944e788ec659cda26c83a0cd05221bd7b1d689
