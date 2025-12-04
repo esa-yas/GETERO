@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32024
-- when: 2025-12-04T10:43:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32025
+- when: 2025-12-04T11:42:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 052c7cd6760791c4b9600ac12e944e788ec659cda26c83a0cd05221bd7b1d689
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: 9a1e688e77d2415cca1d00a15062468c851ce52cc47784ae06122139ceea2d9c
