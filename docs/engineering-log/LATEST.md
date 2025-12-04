@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32029
-- when: 2025-12-04T14:39:02Z
+- commit_index: 32030
+- when: 2025-12-04T16:49:17Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes (#6029)
-- checksum: 841cedd36c394c89a59c9d36a7cc18b2d2739653aaaf0241a777976fb75556d0
+- kind: security
+- message: Add virus-scan hook interface for uploads in API gateway
+- checksum: 63b8866ebd4901cd3e3d34661a55b9cb4ab0b8cc6eb0115a8b8c65e747f1d62d
