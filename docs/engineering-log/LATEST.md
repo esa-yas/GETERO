@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32021
-- when: 2025-12-04T09:56:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32022
+- when: 2025-12-04T10:03:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 21afa020c2e6b238bdc7745596ee75b214bb30a408a29eb3e490516c06233bfb
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: c459d91cfcb0ed05fe9309434e4f6c52441e31e021657ec17f625d4b64ec3c3b
