@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32031 / 37897
+Progress: 32032 / 37897
 
-- `2025-12-03T15:38:52Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand with better error codes
 - `2025-12-03T16:11:27Z` — **Diego Alvarez**: Fix duplicate push notification delivery
 - `2025-12-03T16:31:01Z` — **Diego Alvarez**: Add enterprise SCIM user provisioning stub after incident review
 - `2025-12-03T17:08:06Z` — **Diego Alvarez**: docs: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 32031 / 37897
 - `2025-12-04T14:39:02Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes (#6029)
 - `2025-12-04T16:49:17Z` — **Priya Nair**: Add virus-scan hook interface for uploads in API gateway
 - `2025-12-04T16:49:45Z` — **Amira Hassan**: docs: Document mobile release signing process across packages
+- `2025-12-04T17:25:54Z` — **Theo Martin**: security: Rotate example secrets and document vault usage after incident review
