@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32026
-- when: 2025-12-04T12:47:38Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32027
+- when: 2025-12-04T13:35:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release with better error codes
-- checksum: 9dfd5727342a6be5dba3c19ad609f26200e14acfa78e3007f8f1e86a8e0c8625
+- kind: refactor
+- message: Refactor mobile networking interceptors (#6027)
+- checksum: 4066305bf0dd7efb772f3440b0e78d1e51f8a07947792016e50b50fd8adcebf7
