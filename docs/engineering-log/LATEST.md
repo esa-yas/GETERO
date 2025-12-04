@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32011
-- when: 2025-12-04T03:41:22Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32012
+- when: 2025-12-04T06:08:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints after incident review
-- checksum: ff380b3f025363dc6dd75bae1d9782ed8078c1bc27996fda0d32385bd23edf59
+- kind: feat
+- message: Add mobile AI assistant chat UI for multi-tenant path
+- checksum: ccb6919163dbb55f87a3230427849c6f20fa6eeb984c52c1b7e35b21865f43ee
