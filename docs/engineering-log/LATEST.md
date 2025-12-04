@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32010
-- when: 2025-12-04T03:29:08Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32011
+- when: 2025-12-04T03:41:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail with better error codes
-- checksum: 624b24758e4786dd8e6f10ff8a2ea1320d95107fbbf77b323c1237cec87f95e7
+- kind: chore
+- message: Upgrade Flutter SDK constraints after incident review
+- checksum: ff380b3f025363dc6dd75bae1d9782ed8078c1bc27996fda0d32385bd23edf59
