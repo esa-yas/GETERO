@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32018
-- when: 2025-12-04T09:52:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32019
+- when: 2025-12-04T09:53:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 after incident review
-- checksum: 97a1193af09361362c755000fd4b7114062db201db01a7b5ca8db06672133381
+- kind: perf
+- message: Reduce mobile startup frame cost across packages
+- checksum: 7f78058bf1c8d0b51c279c3862696f9f818c1328abb56ad7767f9d1eab57f441
