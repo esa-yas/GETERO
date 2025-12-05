@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32057
-- when: 2025-12-05T11:39:23Z
+- commit_index: 32058
+- when: 2025-12-05T12:07:07Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response across packages
-- checksum: ddf001a087be7fbc22ee5f1c32aa50c96b105b4997bb54ac941100a6d2a6edeb
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 0a6d168743ed191985b4c7b072882037fb7dbc90cb1b3087139975aab4f96dec
