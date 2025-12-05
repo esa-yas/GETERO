@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32050
-- when: 2025-12-05T08:37:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32051
+- when: 2025-12-05T10:05:52Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants in API gateway
-- checksum: 5a2822d810ec5e7be883b5508a7ddadd81bc0376af313eeabd17a7bc6e147d68
+- kind: security
+- message: security: Rotate example secrets and document vault usage (#6051)
+- checksum: 43394745650ec710ebdfe6e8ba9df11b4ef84f08cab5899e7a34bd2d6d6f3706
