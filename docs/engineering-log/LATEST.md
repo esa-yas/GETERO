@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32047
-- when: 2025-12-05T07:14:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32048
+- when: 2025-12-05T07:29:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#6047)
-- checksum: f3a874a86a5dcf99163cc62395efb265a3f55aafdf5b4c37c6835818782162c8
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 710f60d69ac298f87dc5d5b702c7c94aac78f909dede4c2f2e043f3941b42184
