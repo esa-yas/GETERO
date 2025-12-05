@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32052
-- when: 2025-12-05T10:14:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32053
+- when: 2025-12-05T10:25:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores with better error codes
-- checksum: 76bcc0f079aeeec2008de5498250202d451555c8bf1abeccf1378672d2f08d83
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice behind feature flag
+- checksum: 8ae550bf2d6a37419b7c693f867db9c356771a669a7ebc002b2cfb8c49d6396f
