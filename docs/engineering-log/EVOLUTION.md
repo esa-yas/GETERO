@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32065 / 37897
+Progress: 32066 / 37897
 
-- `2025-12-04T12:47:38Z` — **Jonah Blake**: docs: Update changelog for 4.0 mature release with better error codes
 - `2025-12-04T13:35:50Z` — **Priya Nair**: Refactor mobile networking interceptors (#6027)
 - `2025-12-04T14:12:17Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes after incident review
 - `2025-12-04T14:39:02Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes (#6029)
@@ -44,3 +43,4 @@ Progress: 32065 / 37897
 - `2025-12-05T15:03:23Z` — **Riley Brooks**: Expand security regression pack for RBAC
 - `2025-12-05T15:30:43Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants for multi-tenant path
 - `2025-12-05T16:14:05Z` — **Priya Nair**: Add contract tests for SCIM endpoints (#6065)
+- `2025-12-05T16:41:23Z` — **Priya Nair**: test: Add e2e smoke for production compose profile in API gateway
