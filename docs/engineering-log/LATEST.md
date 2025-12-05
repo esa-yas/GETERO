@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32049
-- when: 2025-12-05T08:24:34Z
+- commit_index: 32050
+- when: 2025-12-05T08:37:06Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC in API gateway
-- checksum: f754926dd23650c59b8f4be7d7657a3b3375ef931a2e84e0bf09f079d65e822c
+- kind: fix
+- message: Fix export job memory spike on large tenants in API gateway
+- checksum: 5a2822d810ec5e7be883b5508a7ddadd81bc0376af313eeabd17a7bc6e147d68
