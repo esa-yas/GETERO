@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32054
-- when: 2025-12-05T10:35:21Z
+- commit_index: 32055
+- when: 2025-12-05T10:41:38Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: e4d0a174893e0860f4fdcbd7f4a016472fd97260a3d244553ead0d679dff7eb1
+- kind: refactor
+- message: refactor: Normalize observability label cardinality for multi-tenant path
+- checksum: e3e420db0ef029e48857c9b8965762aac138aadfb70ee9fc9cd9d990fd0ceab9
