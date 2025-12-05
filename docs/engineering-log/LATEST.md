@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32063
-- when: 2025-12-05T15:03:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32064
+- when: 2025-12-05T15:30:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: 2773566298be4c731f3483b0169a499a866243f106511a9a91cbc40b48b38852
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants for multi-tenant path
+- checksum: 027f03a267a4276fc15f01992bcec507fd5ade4fb3fc6489de797e1592e20b2c
