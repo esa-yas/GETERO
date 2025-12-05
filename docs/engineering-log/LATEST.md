@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32072
-- when: 2025-12-05T19:11:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32073
+- when: 2025-12-05T20:28:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: c6bbdaa71c4098118ea4117f23a1fc0862e191858cff4058a55eed7a20ccb0d0
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: 42a63a0b9b5bdfccf1548cbe9a3ec5f912e0dc3194e06fc887f47ed32bc271fb

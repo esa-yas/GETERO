@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32072 / 37897
+Progress: 32073 / 37897
 
-- `2025-12-04T17:38:16Z` — **Theo Martin**: Refresh dependency audit suppressions in API gateway
 - `2025-12-04T18:28:40Z` — **Ava Chen**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-12-04T18:37:23Z` — **Sofia Park**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
 - `2025-12-04T19:45:48Z` — **Noah Okonkwo**: Add Flutter mobile authentication flow after incident review
@@ -44,3 +43,4 @@ Progress: 32072 / 37897
 - `2025-12-05T18:36:48Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice for multi-tenant path
 - `2025-12-05T19:07:19Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
 - `2025-12-05T19:11:24Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes
+- `2025-12-05T20:28:47Z` — **Theo Martin**: feat: Add advanced rate limit tiers per plan
