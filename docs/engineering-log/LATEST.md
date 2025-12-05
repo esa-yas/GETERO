@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32073
-- when: 2025-12-05T20:28:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32074
+- when: 2025-12-05T22:49:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 42a63a0b9b5bdfccf1548cbe9a3ec5f912e0dc3194e06fc887f47ed32bc271fb
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: 1869c4ec32dbc63c84cfc68a0628031af2880fab6cab0a3d077995579d12e0b2
