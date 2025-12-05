@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32071 / 37897
+Progress: 32072 / 37897
 
-- `2025-12-04T17:25:54Z` — **Theo Martin**: security: Rotate example secrets and document vault usage after incident review
 - `2025-12-04T17:38:16Z` — **Theo Martin**: Refresh dependency audit suppressions in API gateway
 - `2025-12-04T18:28:40Z` — **Ava Chen**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-12-04T18:37:23Z` — **Sofia Park**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
@@ -44,3 +43,4 @@ Progress: 32071 / 37897
 - `2025-12-05T17:07:47Z` — **Priya Nair**: feat: Add mobile offline cache for task boards across packages
 - `2025-12-05T18:36:48Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice for multi-tenant path
 - `2025-12-05T19:07:19Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
+- `2025-12-05T19:11:24Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes
