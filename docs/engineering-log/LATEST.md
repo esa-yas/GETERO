@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32045
-- when: 2025-12-05T04:13:06Z
+- commit_index: 32046
+- when: 2025-12-05T05:23:25Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack with better error codes
-- checksum: 8146fd8ba10a55220f24ba8b516f78f4a155364e538bfabf5bf3cc1671b8a78f
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan in API gateway
+- checksum: bf1eecfa66f76dd6e8053be93d7ba9b580c00a5e5c6e7423b6b851760959ad09
