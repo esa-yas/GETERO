@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32062
-- when: 2025-12-05T15:02:58Z
+- commit_index: 32063
+- when: 2025-12-05T15:03:23Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow with better error codes
-- checksum: a3176299a9a549fbc126b6aaf38e375c3ff1fb6aa229d81cfab33467cabf5134
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 2773566298be4c731f3483b0169a499a866243f106511a9a91cbc40b48b38852
