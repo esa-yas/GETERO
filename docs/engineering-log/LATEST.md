@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32067
-- when: 2025-12-05T16:43:46Z
+- commit_index: 32068
+- when: 2025-12-05T17:00:58Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards in API gateway
-- checksum: 05ac931620708de0673ef5ea0b53da8154c807461bf1e2e7950bec6d07e3ede8
+- kind: chore
+- message: Upgrade Flutter SDK constraints (#6068)
+- checksum: 74168a15906338043a9abd7c3c0e010d0dc31628ede869fc0c0352c0d708f304

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32067 / 37897
+Progress: 32068 / 37897
 
-- `2025-12-04T14:12:17Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes after incident review
 - `2025-12-04T14:39:02Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes (#6029)
 - `2025-12-04T16:49:17Z` — **Priya Nair**: Add virus-scan hook interface for uploads in API gateway
 - `2025-12-04T16:49:45Z` — **Amira Hassan**: docs: Document mobile release signing process across packages
@@ -44,3 +43,4 @@ Progress: 32067 / 37897
 - `2025-12-05T16:14:05Z` — **Priya Nair**: Add contract tests for SCIM endpoints (#6065)
 - `2025-12-05T16:41:23Z` — **Priya Nair**: test: Add e2e smoke for production compose profile in API gateway
 - `2025-12-05T16:43:46Z` — **Priya Nair**: Add mobile offline cache for task boards in API gateway
+- `2025-12-05T17:00:58Z` — **Priya Nair**: Upgrade Flutter SDK constraints (#6068)
