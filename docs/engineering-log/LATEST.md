@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32055
-- when: 2025-12-05T10:41:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32056
+- when: 2025-12-05T11:39:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality for multi-tenant path
-- checksum: e3e420db0ef029e48857c9b8965762aac138aadfb70ee9fc9cd9d990fd0ceab9
+- kind: fix
+- message: Fix animation jank on analytics charts behind feature flag
+- checksum: 0005de0b4f29d8165868815dcfd228b432d19c2ec2486b6f98a8802c74aa1efb
