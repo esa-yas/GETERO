@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32077
-- when: 2025-12-06T08:58:37Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32078
+- when: 2025-12-06T12:57:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost across packages
-- checksum: ae323b0d00db59cba1eb8e36b2f5a6c65a7015c48749cdfe140a1da838171c10
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 3e32e6636276beb797cd79abd63854f9255026a582c026eb1ad473302a10a1b5
