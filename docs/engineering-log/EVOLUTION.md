@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32079 / 37897
+Progress: 32080 / 37897
 
-- `2025-12-04T20:50:44Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes after incident review
 - `2025-12-04T21:28:27Z` — **Grace Osei**: feat: Add bulk data export jobs with audit trail
 - `2025-12-04T22:15:06Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-12-05T02:13:05Z` — **Noah Okonkwo**: Add virus-scan hook interface for uploads
@@ -44,3 +43,4 @@ Progress: 32079 / 37897
 - `2025-12-06T08:58:37Z` — **Riley Brooks**: perf: Reduce mobile startup frame cost across packages
 - `2025-12-06T12:57:12Z` — **Noah Okonkwo**: test: Add contract tests for SCIM endpoints
 - `2025-12-06T13:03:26Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery
+- `2025-12-06T17:05:38Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub (#6080)

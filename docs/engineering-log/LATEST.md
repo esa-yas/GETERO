@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32079
-- when: 2025-12-06T13:03:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32080
+- when: 2025-12-06T17:05:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: bb57163aa2eb9740804004b62895c48f030972100b236dc3eb2f8104d0d9af23
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub (#6080)
+- checksum: 5cd87e079ec278695c6e0d1e7baa60bb3618dd50100d27319b144423f7c02a57
