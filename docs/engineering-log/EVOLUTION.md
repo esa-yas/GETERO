@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32081 / 37897
+Progress: 32082 / 37897
 
-- `2025-12-04T22:15:06Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2025-12-05T02:13:05Z` — **Noah Okonkwo**: Add virus-scan hook interface for uploads
 - `2025-12-05T03:05:45Z` — **Grace Osei**: Add advanced rate limit tiers per plan
 - `2025-12-05T04:13:06Z` — **Sofia Park**: security: Patch dependency CVE in auth crypto stack with better error codes
@@ -44,3 +43,4 @@ Progress: 32081 / 37897
 - `2025-12-06T13:03:26Z` — **Kai Nakamura**: fix: Fix duplicate push notification delivery
 - `2025-12-06T17:05:38Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub (#6080)
 - `2025-12-06T18:16:20Z` — **Elena Rossi**: feat: Add multi-region failover documentation after incident review
+- `2025-12-06T18:23:41Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens
