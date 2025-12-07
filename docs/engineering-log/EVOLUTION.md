@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32085 / 37897
+Progress: 32086 / 37897
 
-- `2025-12-05T05:23:25Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan in API gateway
 - `2025-12-05T07:14:35Z` — **Grace Osei**: chore: Refresh dependency audit suppressions (#6047)
 - `2025-12-05T07:29:48Z` — **Diego Alvarez**: security: Strengthen tenant isolation integration tests
 - `2025-12-05T08:24:34Z` — **Marcus Webb**: test: Expand security regression pack for RBAC in API gateway
@@ -44,3 +43,4 @@ Progress: 32085 / 37897
 - `2025-12-06T20:56:13Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect
 - `2025-12-07T01:50:49Z` — **Diego Alvarez**: Normalize observability label cardinality behind feature flag
 - `2025-12-07T04:14:08Z` — **Diego Alvarez**: test: Add e2e smoke for production compose profile (#6085)
+- `2025-12-07T07:00:53Z` — **Diego Alvarez**: docs: Clarify simulated timeline educational notice for multi-tenant path
