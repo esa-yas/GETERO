@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32088
-- when: 2025-12-07T10:02:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32089
+- when: 2025-12-07T10:35:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: bb4d2be16fc4b05d0752976342eea3f9f943c5ee6719a10660dc624f5803b701
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: f8c529ba22a730767ff7a1612ea5e23be04aa0b80c6a7ffc5a24b3b717e3bfdf
