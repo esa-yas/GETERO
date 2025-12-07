@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32091
-- when: 2025-12-07T14:34:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32092
+- when: 2025-12-07T15:24:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout after incident review
-- checksum: 40ed0349f77c343bc59d42275f85e40e202e63fe860dae7b357ff294c6d8db0b
+- kind: chore
+- message: Update CODEOWNERS for mobile team across packages
+- checksum: 0573270f990a74d197a9ff3d845866cf2ad3dc47596eaea091e9bb09ca29edd6
