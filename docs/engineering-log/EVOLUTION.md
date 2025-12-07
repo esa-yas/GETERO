@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32093 / 37897
+Progress: 32094 / 37897
 
-- `2025-12-05T10:35:21Z` — **Amira Hassan**: feat: Add advanced rate limit tiers per plan
 - `2025-12-05T10:41:38Z` — **Amira Hassan**: refactor: Normalize observability label cardinality for multi-tenant path
 - `2025-12-05T11:39:19Z` — **Grace Osei**: Fix animation jank on analytics charts behind feature flag
 - `2025-12-05T11:39:23Z` — **Theo Martin**: docs: Improve operator runbooks for incident response across packages
@@ -44,3 +43,4 @@ Progress: 32093 / 37897
 - `2025-12-07T14:34:56Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout after incident review
 - `2025-12-07T15:24:08Z` — **Diego Alvarez**: Update CODEOWNERS for mobile team across packages
 - `2025-12-07T15:35:41Z` — **Sofia Park**: test: Add chaos suite for redis failover path (#6093)
+- `2025-12-07T16:45:21Z` — **Noah Okonkwo**: Update changelog for 4.0 mature release (#6094)

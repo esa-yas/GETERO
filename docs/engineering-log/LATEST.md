@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32093
-- when: 2025-12-07T15:35:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32094
+- when: 2025-12-07T16:45:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path (#6093)
-- checksum: 3d9ed47d16efff250cfd473f2c866abb3519436b373d9a714cf5e1f52086eb85
+- kind: docs
+- message: Update changelog for 4.0 mature release (#6094)
+- checksum: 897adc2be7d078938f5ebbc0c474f7e6b1c905e30e8941a0d463c3b608d12805
