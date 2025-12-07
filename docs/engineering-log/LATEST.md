@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32095
-- when: 2025-12-07T17:05:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32096
+- when: 2025-12-07T20:42:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions behind feature flag
-- checksum: e64c673e0b11813899e60892e3c74f5462dbef3d92e1668cae326e3c9af8d5a1
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 654642cc50f985f39708a47ddc700f119989b2f05095facd78e0311e96960a35
