@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32107
-- when: 2025-12-08T09:05:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32108
+- when: 2025-12-08T09:57:06Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants with better error codes
-- checksum: 38f2dd447beef4d6b3191d67f436794100dda86a4ce48df40083b38e3f573979
+- kind: feat
+- message: Add certificate PDF render pipeline hooks in API gateway
+- checksum: 3a82b67b6c88dfac68e46c6f743109b28fbe44790e4fbcc5ab9894a563b693c4

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32107 / 37897
+Progress: 32108 / 37897
 
-- `2025-12-05T17:00:58Z` — **Priya Nair**: Upgrade Flutter SDK constraints (#6068)
 - `2025-12-05T17:07:47Z` — **Priya Nair**: feat: Add mobile offline cache for task boards across packages
 - `2025-12-05T18:36:48Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice for multi-tenant path
 - `2025-12-05T19:07:19Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 32107 / 37897
 - `2025-12-08T08:19:58Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes across packages
 - `2025-12-08T08:46:43Z` — **Noah Okonkwo**: docs: Clarify simulated timeline educational notice
 - `2025-12-08T09:05:55Z` — **Ava Chen**: Fix export job memory spike on large tenants with better error codes
+- `2025-12-08T09:57:06Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks in API gateway
