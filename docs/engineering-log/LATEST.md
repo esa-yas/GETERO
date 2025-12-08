@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32124
-- when: 2025-12-08T18:54:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32125
+- when: 2025-12-08T19:54:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: 271e285b383e545fa8efc94fd971243834016a2b307bf9b7f7e30c8b3de76d73
+- kind: docs
+- message: docs: Document mobile release signing process across packages
+- checksum: 4af0d8063f6df8ffefc4879d2148c2d12345b8ddf156ebe784fa18195708f851
