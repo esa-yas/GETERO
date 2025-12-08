@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32122
-- when: 2025-12-08T18:15:04Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32123
+- when: 2025-12-08T18:17:48Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards (#6122)
-- checksum: 081d8b6ca9e3999dfb18730ef33a54a18932f7d8236f97d9cec83c387a77d6bd
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: dbd732a86205245c9aa1d34cadd8492b5d30cabea8e7952f8f8b6ea226820468
