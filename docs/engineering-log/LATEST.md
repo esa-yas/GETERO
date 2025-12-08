@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32099
-- when: 2025-12-08T02:43:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32100
+- when: 2025-12-08T04:44:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response across packages
-- checksum: 5e99f06c6e2f0f4f33b12dcc627fd10fbc56fd09eaf81521420bab5296cd4a0c
+- kind: feat
+- message: feat: Add production readiness checklist automation in API gateway
+- checksum: 184cb37d95a770fbf66326f2394d83a35b2282f76a393df370f7c96a42223b14
