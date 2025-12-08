@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32123
-- when: 2025-12-08T18:17:48Z
+- commit_index: 32124
+- when: 2025-12-08T18:54:29Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: dbd732a86205245c9aa1d34cadd8492b5d30cabea8e7952f8f8b6ea226820468
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 271e285b383e545fa8efc94fd971243834016a2b307bf9b7f7e30c8b3de76d73
