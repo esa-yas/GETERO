@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32104
-- when: 2025-12-08T07:06:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32105
+- when: 2025-12-08T08:19:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation in API gateway
-- checksum: 7f7d7fd8d0946e70d79868b8caee23c38c13ce214292ac8bb8ec7da8f1cfc518
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: 6a3fe8404ecbb383c1ee00d31587c1c990242cf11c12ce985ee37b1c25a6a820
