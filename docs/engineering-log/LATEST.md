@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32125
-- when: 2025-12-08T19:54:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32126
+- when: 2025-12-08T20:46:33Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process across packages
-- checksum: 4af0d8063f6df8ffefc4879d2148c2d12345b8ddf156ebe784fa18195708f851
+- kind: test
+- message: test: Add Flutter widget tests for login brand with better error codes
+- checksum: 5cbc21cbd36ca9fb973884d5729292f0ae2f8a75b7ee1081903976140e30c606
