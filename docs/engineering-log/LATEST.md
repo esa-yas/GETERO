@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32097
-- when: 2025-12-08T00:57:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32098
+- when: 2025-12-08T02:28:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: b530d7efa8eea43cb753b913858f9d438d068c0a9531baa0a85567e06bda4fbc
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#6098)
+- checksum: 0b4acbeca5da7223d6e17d55c804324b862b1bc6e6488aabc2c40311e554d746
