@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32105
-- when: 2025-12-08T08:19:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32106
+- when: 2025-12-08T08:46:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: 6a3fe8404ecbb383c1ee00d31587c1c990242cf11c12ce985ee37b1c25a6a820
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: fdbbf6599ee4f649ee64695cc3c4c9bad128b71e0bc5c95bbe36d43082e81adb
