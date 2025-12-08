@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32103
-- when: 2025-12-08T07:05:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32104
+- when: 2025-12-08T07:06:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: 946c54e2608ac981cf057af4a3efbdee0ddca49c1d956019c199e9f20ce27c4a
+- message: Add multi-region failover documentation in API gateway
+- checksum: 7f7d7fd8d0946e70d79868b8caee23c38c13ce214292ac8bb8ec7da8f1cfc518
