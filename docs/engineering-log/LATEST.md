@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32121
-- when: 2025-12-08T17:10:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32122
+- when: 2025-12-08T18:15:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile (#6121)
-- checksum: 2e28f72a7c396e2a8398a33f7f64e66693706fa269085db695a6dbc20af9ebe4
+- kind: feat
+- message: Add mobile offline cache for task boards (#6122)
+- checksum: 081d8b6ca9e3999dfb18730ef33a54a18932f7d8236f97d9cec83c387a77d6bd
