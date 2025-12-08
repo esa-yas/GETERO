@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32113
-- when: 2025-12-08T12:15:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32114
+- when: 2025-12-08T12:39:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies behind feature flag
-- checksum: 8ceceab4af7229a26f986a7ed62d7bf2d36f83833b4a2b52f2044b12657cbd74
+- message: feat: Add chaos testing hooks for notification bus behind feature flag
+- checksum: c582169931f17c768938f54f92635b66ac737375214f4b92407121a347cdca83
