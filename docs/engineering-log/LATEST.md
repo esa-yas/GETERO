@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32116
-- when: 2025-12-08T12:53:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32117
+- when: 2025-12-08T13:20:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: 0d4671dd3b94b52021bfaa920b2e02860ee406954abff80a528396b4efcb7f55
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 095a001b2b49969e318c654cd1dbffb7c7b2099a7ddfb949e2ede6852615d6e8
