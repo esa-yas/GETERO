@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32132
-- when: 2025-12-09T08:11:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32133
+- when: 2025-12-09T08:44:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: 1f65f24edb0bd9a4672353ffe6efada52cf5692923a021df23adb7f4eec73293
+- kind: fix
+- message: Fix animation jank on analytics charts with better error codes
+- checksum: 22eab33794af3a1c7c5ce2c92a0dbfed4ac35b192556ba13cd1d56d1b0bc06d1
