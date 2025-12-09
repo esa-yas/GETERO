@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32141
-- when: 2025-12-09T11:55:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32142
+- when: 2025-12-09T14:24:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants in API gateway
-- checksum: 1479625e3d5d66053b3b4dda7077e2d2f694e7d72ffa4ef832be83822a627cba
+- kind: perf
+- message: Optimize large-tenant CRM export streaming (#6142)
+- checksum: f999ea16ea2b6d1b8208c20085d1283df510895e03a27e2e8b192fce7542ccc3
