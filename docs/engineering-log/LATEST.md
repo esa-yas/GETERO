@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32146
-- when: 2025-12-09T19:13:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32147
+- when: 2025-12-09T19:27:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 6aea4d7c6679e9f7b0fad0c589498a622e181bcbc03c5580b90fd5199ca07db3
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: 010f1a67cb0353d0b74263fcc66a30ccfd0250bff91122e10aeaf983f476be7e
