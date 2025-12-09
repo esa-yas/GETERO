@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32133
-- when: 2025-12-09T08:44:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32134
+- when: 2025-12-09T08:45:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts with better error codes
-- checksum: 22eab33794af3a1c7c5ce2c92a0dbfed4ac35b192556ba13cd1d56d1b0bc06d1
+- message: fix: Fix duplicate push notification delivery after incident review
+- checksum: 92da917a2c50c0dcb576cd162d9b67a1a0cd94011ee5b99e984dd3338ea8c697
