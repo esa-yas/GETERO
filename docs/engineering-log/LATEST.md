@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32149
-- when: 2025-12-10T08:01:03Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32150
+- when: 2025-12-10T08:27:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: a29b2b7a6df8835a018f3b3384968af5e396f0c870eab5caf45e5bc5b27f258a
+- kind: feat
+- message: Add mobile CRM customer list screens behind feature flag
+- checksum: cc6b75aacc64fa3c1cdf5ddbaa8db02c3456d47102c0caaacd554a31fbd3b619
