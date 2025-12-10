@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32154
-- when: 2025-12-10T09:08:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32155
+- when: 2025-12-10T10:10:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration for multi-tenant path
-- checksum: 69c48899bfba4c989428c6de663bb28f89e20b99d772167ca7279105094be741
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 031392f0447529b876f8a3919e01e9cdd1e3fc3534cb739917fb88cd0c9bb243
