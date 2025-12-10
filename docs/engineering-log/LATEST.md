@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32173
-- when: 2025-12-10T16:27:55Z
+- commit_index: 32174
+- when: 2025-12-10T17:05:41Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts for multi-tenant path
-- checksum: 6d57b2f42c27567f101cc4000a04ea4d1e1353bcf77aa77d499e462ef8256680
+- kind: chore
+- message: chore: Refresh dependency audit suppressions across packages
+- checksum: 781d72fc68218c96780f24c37815ce840602f1712512cbe259b4dacd5f561380
