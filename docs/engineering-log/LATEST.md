@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32160
-- when: 2025-12-10T12:24:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32161
+- when: 2025-12-10T12:33:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation after incident review
-- checksum: 3dc5964fbb92a65d13ecf1a37bdb890b13166245a32fae8270b60ecd2c73144c
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 92e85a63bc63563aea20ecc8a5eeb7cf5349929f0873c5c164bd9a3f312e530f
