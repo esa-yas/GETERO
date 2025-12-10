@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32171 / 37897
+Progress: 32172 / 37897
 
-- `2025-12-09T08:11:45Z` — **Theo Martin**: Add virus-scan hook interface for uploads
 - `2025-12-09T08:44:16Z` — **Hannah Lind**: Fix animation jank on analytics charts with better error codes
 - `2025-12-09T08:45:58Z` — **Priya Nair**: fix: Fix duplicate push notification delivery after incident review
 - `2025-12-09T09:35:15Z` — **Hannah Lind**: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 32171 / 37897
 - `2025-12-10T15:15:35Z` — **Noah Okonkwo**: Add Flutter mobile authentication flow
 - `2025-12-10T16:01:22Z` — **Noah Okonkwo**: Add virus-scan hook interface for uploads across packages
 - `2025-12-10T16:02:02Z` — **Marcus Webb**: feat: Add mobile AI assistant chat UI (#6171)
+- `2025-12-10T16:24:32Z` — **Noah Okonkwo**: docs: Update changelog for 4.0 mature release
