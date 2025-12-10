@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32176
-- when: 2025-12-10T17:10:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32177
+- when: 2025-12-10T18:05:21Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 0736a4a0303d56f4fffe5f7c15b95ca240a497b8d2f106e8d1db57882182e495
+- kind: perf
+- message: Improve CDN cache headers for web assets across packages
+- checksum: 04c32c8bb668c0c0280821180044371a06350a8c99579ad981b9b63e165753c0
