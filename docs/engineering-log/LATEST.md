@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32183
-- when: 2025-12-10T20:27:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32184
+- when: 2025-12-10T23:52:46Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
-- checksum: fdcc9b6f8f00ab202f012acad72038bf207b4df6f180d1b4c83da1160a376b83
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 69d9941dede2279a08237ac5fb0e6f18354aa38ad58ac857701da7c13acfe8fd
