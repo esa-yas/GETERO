@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32155
-- when: 2025-12-10T10:10:32Z
+- commit_index: 32156
+- when: 2025-12-10T10:19:38Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: 031392f0447529b876f8a3919e01e9cdd1e3fc3534cb739917fb88cd0c9bb243
+- kind: test
+- message: Expand security regression pack for RBAC for multi-tenant path
+- checksum: a0fcfc4e3d5f66e8c3617fd260d42cc276cbd4d7e8ac34325ff080fdbba52ad2
