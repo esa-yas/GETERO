@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32161
-- when: 2025-12-10T12:33:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32162
+- when: 2025-12-10T12:44:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 92e85a63bc63563aea20ecc8a5eeb7cf5349929f0873c5c164bd9a3f312e530f
+- kind: chore
+- message: Refresh dependency audit suppressions with better error codes
+- checksum: fa42903350e389994272af4ec046e28cbf6eed872db78f00ba7ad954fa69bee8
