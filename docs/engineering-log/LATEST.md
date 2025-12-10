@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32150
-- when: 2025-12-10T08:27:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32151
+- when: 2025-12-10T08:54:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens behind feature flag
-- checksum: cc6b75aacc64fa3c1cdf5ddbaa8db02c3456d47102c0caaacd554a31fbd3b619
+- message: Add chaos testing hooks for notification bus with better error codes
+- checksum: 491a83cc5f434a7002b3c44f3a90aa46bacf8599140bd1b7c2a53269224349f4
