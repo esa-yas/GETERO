@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32163 / 37897
+Progress: 32164 / 37897
 
-- `2025-12-08T18:54:29Z` — **Priya Nair**: Deduplicate shared DTO packages for mobile
 - `2025-12-08T19:54:27Z` — **Diego Alvarez**: docs: Document mobile release signing process across packages
 - `2025-12-08T20:46:33Z` — **Hannah Lind**: test: Add Flutter widget tests for login brand with better error codes
 - `2025-12-08T20:54:53Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect in API gateway
@@ -44,3 +43,4 @@ Progress: 32163 / 37897
 - `2025-12-10T12:33:10Z` — **Riley Brooks**: Fix animation jank on analytics charts
 - `2025-12-10T12:44:51Z` — **Priya Nair**: Refresh dependency audit suppressions with better error codes
 - `2025-12-10T13:05:22Z` — **Hannah Lind**: Improve operator runbooks for incident response
+- `2025-12-10T13:14:11Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout with better error codes
