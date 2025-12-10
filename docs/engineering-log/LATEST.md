@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32162
-- when: 2025-12-10T12:44:51Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32163
+- when: 2025-12-10T13:05:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions with better error codes
-- checksum: fa42903350e389994272af4ec046e28cbf6eed872db78f00ba7ad954fa69bee8
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: e52800e15fc42cb5d1cf49bc9d4f46d70215043566f009be14a5a12daff74f45
