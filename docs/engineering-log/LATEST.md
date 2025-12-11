@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32184
-- when: 2025-12-10T23:52:46Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32185
+- when: 2025-12-11T03:35:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 69d9941dede2279a08237ac5fb0e6f18354aa38ad58ac857701da7c13acfe8fd
+- kind: docs
+- message: Improve operator runbooks for incident response (#6185)
+- checksum: 2dec2669b16669fe4b5c472205d48ecc4dd698c1f37de1e28a913bf65bc2bdea
