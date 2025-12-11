@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32196
-- when: 2025-12-11T12:20:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32197
+- when: 2025-12-11T13:04:06Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: test
-- message: Add Flutter widget tests for login brand behind feature flag
-- checksum: 36673f7524a9ca7efc55d22ec7cd93423322ae297efd601d5678c0a22c6dd1b6
+- message: Expand security regression pack for RBAC with better error codes
+- checksum: 1c159145bd4043bc9e73ab1d3ea7074becbc57211f48816efd0f743c8f2cc1ac
