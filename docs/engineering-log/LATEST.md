@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32202
-- when: 2025-12-11T14:37:00Z
+- commit_index: 32203
+- when: 2025-12-11T14:48:27Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail in API gateway
-- checksum: 7702215c090a515e174f19298c14866ca80457233aecee0e8f51cd7845ad000f
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect (#6203)
+- checksum: 9e39d662ddbf2a8b6404f2436398b42431741e8e3e4337ba40db0ef4781ac13b
