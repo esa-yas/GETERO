@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32212
-- when: 2025-12-11T18:40:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32213
+- when: 2025-12-11T18:41:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests in API gateway
-- checksum: 99c34ba075654b7378973550112296735eb4a8f9ec889f68d63a6067f0ee4973
+- kind: feat
+- message: Add mobile offline cache for task boards after incident review
+- checksum: ff2e49eb2680f1fc996cf27655c8c3cda7de9ee78beed44ad0d7cbe34ed18461
