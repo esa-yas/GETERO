@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32185
-- when: 2025-12-11T03:35:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32186
+- when: 2025-12-11T07:22:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response (#6185)
-- checksum: 2dec2669b16669fe4b5c472205d48ecc4dd698c1f37de1e28a913bf65bc2bdea
+- kind: chore
+- message: Refresh dependency audit suppressions with better error codes
+- checksum: 8a79fba9afc823fb0c54f99e53a632825ce97cc904b0048af39303ee06ae2e00
