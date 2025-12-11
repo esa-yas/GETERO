@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32209
-- when: 2025-12-11T17:53:58Z
+- commit_index: 32210
+- when: 2025-12-11T18:07:13Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: e02e7e6877d84cf2fb1665e730e10b76db61069d6bed90b404e2863169961efd
+- kind: perf
+- message: perf: Reduce mobile startup frame cost
+- checksum: f8d1802e55e6fb60ec2b39e6524f8b596136a888f2a1d42d6fd0d1c7b5455ca5
