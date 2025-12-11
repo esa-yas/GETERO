@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32215
-- when: 2025-12-11T19:00:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32216
+- when: 2025-12-11T19:15:34Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 5120e13cb9548295db7f5b03ac567cab4b947ab7ca3fda6aa01d4f0eda4eb14a
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: 40eb4566214fd26c04087f30fb64e161f2115142303bd96a34dbde84a3113482
