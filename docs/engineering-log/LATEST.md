@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32198
-- when: 2025-12-11T13:13:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32199
+- when: 2025-12-11T13:33:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: b8fab874ac41d413202a0a2df344ddb36f0482e20f3a24031007167e58278efd
+- kind: fix
+- message: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: f6a756a575d351bd608729aec4b197c857e99cdba82a30f01266eefdb4cc3622
