@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32214
-- when: 2025-12-11T18:52:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32215
+- when: 2025-12-11T19:00:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: 739e54a6e6f02ef091aaf760897b50f3fbcb83fe85717d84ef5039890e7d7d26
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 5120e13cb9548295db7f5b03ac567cab4b947ab7ca3fda6aa01d4f0eda4eb14a

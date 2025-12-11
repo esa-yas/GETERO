@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32214 / 37897
+Progress: 32215 / 37897
 
-- `2025-12-10T17:10:06Z` — **Priya Nair**: Add enterprise SCIM user provisioning stub
 - `2025-12-10T17:10:43Z` — **Riley Brooks**: Add Flutter widget tests for login brand
 - `2025-12-10T18:05:21Z` — **Theo Martin**: Improve CDN cache headers for web assets across packages
 - `2025-12-10T18:10:15Z` — **Riley Brooks**: docs: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 32214 / 37897
 - `2025-12-11T18:40:42Z` — **Sofia Park**: Strengthen tenant isolation integration tests in API gateway
 - `2025-12-11T18:41:59Z` — **Theo Martin**: Add mobile offline cache for task boards after incident review
 - `2025-12-11T18:52:31Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes in API gateway
+- `2025-12-11T19:00:33Z` — **Noah Okonkwo**: docs: Document mobile release signing process
