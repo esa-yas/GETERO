@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32193
-- when: 2025-12-11T10:46:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32194
+- when: 2025-12-11T11:21:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: security
-- message: Enforce step-up auth for role elevation with better error codes
-- checksum: 32ee351198b84feea4b1e9eb1828b536e6b807f91b35b2113dd038edb03732aa
+- message: security: Strengthen tenant isolation integration tests across packages
+- checksum: 6bb71ac13c1e46ae553de822faec311a64f3ddfb7316b936140237b28f1191cf
