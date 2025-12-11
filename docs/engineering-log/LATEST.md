@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32213
-- when: 2025-12-11T18:41:59Z
+- commit_index: 32214
+- when: 2025-12-11T18:52:31Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards after incident review
-- checksum: ff2e49eb2680f1fc996cf27655c8c3cda7de9ee78beed44ad0d7cbe34ed18461
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 739e54a6e6f02ef091aaf760897b50f3fbcb83fe85717d84ef5039890e7d7d26
