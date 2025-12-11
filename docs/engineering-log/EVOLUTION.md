@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32194 / 37897
+Progress: 32195 / 37897
 
-- `2025-12-10T10:10:32Z` — **Hannah Lind**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-12-10T10:19:38Z` — **Hannah Lind**: Expand security regression pack for RBAC for multi-tenant path
 - `2025-12-10T10:20:52Z` — **Elena Rossi**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2025-12-10T10:25:49Z` — **Leo Petrov**: Add virus-scan hook interface for uploads with better error codes
@@ -44,3 +43,4 @@ Progress: 32194 / 37897
 - `2025-12-11T10:42:12Z` — **Sofia Park**: Add customer success health scores behind feature flag
 - `2025-12-11T10:46:24Z` — **Leo Petrov**: Enforce step-up auth for role elevation with better error codes
 - `2025-12-11T11:21:32Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests across packages
+- `2025-12-11T12:05:53Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
