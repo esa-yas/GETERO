@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32200
-- when: 2025-12-11T14:01:59Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32201
+- when: 2025-12-11T14:27:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions with better error codes
-- checksum: ea41ae5233fa353727ddded81ca0287e6717e4a2f62415f313b998a8d8861d5d
+- kind: perf
+- message: Reduce mobile startup frame cost after incident review
+- checksum: a0f1753f4b928955533250034896a7a1daeb14ebb52f94920990aef4eb5ae7a7
