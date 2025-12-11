@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32210
-- when: 2025-12-11T18:07:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32211
+- when: 2025-12-11T18:23:05Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost
-- checksum: f8d1802e55e6fb60ec2b39e6524f8b596136a888f2a1d42d6fd0d1c7b5455ca5
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: 795f80210c0d4f80c363990565d07699a0fc2f09c6a8d6368a6659477870a110
