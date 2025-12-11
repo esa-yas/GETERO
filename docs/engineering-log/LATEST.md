@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32197
-- when: 2025-12-11T13:04:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32198
+- when: 2025-12-11T13:13:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: 1c159145bd4043bc9e73ab1d3ea7074becbc57211f48816efd0f743c8f2cc1ac
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: b8fab874ac41d413202a0a2df344ddb36f0482e20f3a24031007167e58278efd
