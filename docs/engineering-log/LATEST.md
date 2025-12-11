@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32188
-- when: 2025-12-11T09:10:21Z
+- commit_index: 32189
+- when: 2025-12-11T09:15:14Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: af5fc849114e5a17aa912941b0c4d6ebfde8b8f1e66c3cbfc9b7620e69c03348
+- kind: docs
+- message: Document mobile release signing process for multi-tenant path
+- checksum: 873cc92ccaed7f0c1e429abc98f26129c25f9e95dc4cfd1ce88627829134635d
