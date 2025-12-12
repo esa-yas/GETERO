@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32226
-- when: 2025-12-12T11:02:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32227
+- when: 2025-12-12T11:14:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
-- checksum: 7b01673e2918b8a178471ef21d22c3e40865f8453170db4ff7745c32168bd6bc
+- kind: test
+- message: test: Expand security regression pack for RBAC in API gateway
+- checksum: 91a24433fbeab632b732ef337a9123219ee7083ea48645231c309d118dbd81c5
