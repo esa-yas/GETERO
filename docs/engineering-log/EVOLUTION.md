@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32239 / 37897
+Progress: 32240 / 37897
 
-- `2025-12-11T14:01:59Z` — **Diego Alvarez**: Refresh dependency audit suppressions with better error codes
 - `2025-12-11T14:27:41Z` — **Jonah Blake**: Reduce mobile startup frame cost after incident review
 - `2025-12-11T14:37:00Z` — **Jonah Blake**: Add bulk data export jobs with audit trail in API gateway
 - `2025-12-11T14:48:27Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect (#6203)
@@ -44,3 +43,4 @@ Progress: 32239 / 37897
 - `2025-12-12T18:26:10Z` — **Sofia Park**: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
 - `2025-12-12T19:15:13Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout
 - `2025-12-12T20:14:00Z` — **Amira Hassan**: perf: Tune connection pools under peak load
+- `2025-12-12T20:51:35Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release behind feature flag
