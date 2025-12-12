@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32233
-- when: 2025-12-12T15:05:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32234
+- when: 2025-12-12T15:37:28Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile for multi-tenant path
-- checksum: 73745c1c7017eb1665b9e84e7121785895002fd9bb02fa8ba5a9283782787a51
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 3659bfeaf1e562faaa52b643d7cc91eb9cf6a39ab759b785ae21d6042997ce60
