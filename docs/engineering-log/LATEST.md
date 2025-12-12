@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32230
-- when: 2025-12-12T13:06:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32231
+- when: 2025-12-12T14:09:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow in API gateway
-- checksum: 04674c39dc2c5525cbef8862ec7668287658c1c8a99e2021dcb3c9e6436beeb2
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 9cd935915e848ea07e88c05df5d6f5a249e7f95bfbfa2ee0978ea24bdcf98b45
