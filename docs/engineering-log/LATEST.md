@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32228
-- when: 2025-12-12T11:17:45Z
+- commit_index: 32229
+- when: 2025-12-12T12:19:12Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images after incident review
-- checksum: 5474c987858d1cd79eabcb383252ea54e269c4506815a48bdb10b54a19e39952
+- kind: docs
+- message: Document mobile release signing process across packages
+- checksum: 5c0f6e5822fd89f748b59b3494dfff0279ca784ae71ab1344bda788dd500f994
