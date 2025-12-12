@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32241
-- when: 2025-12-12T21:10:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32242
+- when: 2025-12-12T22:31:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: f94b7e4f94bc98d712d14fb9803a01751fe36a3912848252e3cd45d6fa78a3d9
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 448cb3bd39fbc62b18e371ddf6e10f967a3bbbc74f15d10d76bf869969337d8f
