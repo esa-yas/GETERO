@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32234
-- when: 2025-12-12T15:37:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32235
+- when: 2025-12-12T16:50:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 3659bfeaf1e562faaa52b643d7cc91eb9cf6a39ab759b785ae21d6042997ce60
+- message: Fix export job memory spike on large tenants across packages
+- checksum: fda1ecace8d8b94e86bec130f646cab667254d64facff04ffbe21cb911ecb503
