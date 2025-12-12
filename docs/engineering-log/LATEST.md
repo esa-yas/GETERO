@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32236
-- when: 2025-12-12T18:14:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32237
+- when: 2025-12-12T18:26:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile AI assistant chat UI in API gateway
-- checksum: b1c45291a5d3ba4751012f954fe14bc641a15c27721fd7a6baaf62d2cf13298b
+- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: 4aecd5563bd08d21dbc3e641d302f120e88193c5f2ebc98677d481b8d9c02935
