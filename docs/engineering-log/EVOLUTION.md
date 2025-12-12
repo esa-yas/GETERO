@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32227 / 37897
+Progress: 32228 / 37897
 
-- `2025-12-11T09:10:21Z` — **Marcus Webb**: Fix SCIM patch merge for nested attributes
 - `2025-12-11T09:15:14Z` — **Marcus Webb**: Document mobile release signing process for multi-tenant path
 - `2025-12-11T09:57:12Z` — **Grace Osei**: Fix animation jank on analytics charts (#6190)
 - `2025-12-11T10:34:37Z` — **Riley Brooks**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 32227 / 37897
 - `2025-12-12T10:37:51Z` — **Marcus Webb**: docs: Improve operator runbooks for incident response for multi-tenant path
 - `2025-12-12T11:02:22Z` — **Marcus Webb**: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
 - `2025-12-12T11:14:59Z` — **Jonah Blake**: test: Expand security regression pack for RBAC in API gateway
+- `2025-12-12T11:17:45Z` — **Kai Nakamura**: chore: Bump infrastructure base images after incident review

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32227
-- when: 2025-12-12T11:14:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32228
+- when: 2025-12-12T11:17:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC in API gateway
-- checksum: 91a24433fbeab632b732ef337a9123219ee7083ea48645231c309d118dbd81c5
+- kind: chore
+- message: chore: Bump infrastructure base images after incident review
+- checksum: 5474c987858d1cd79eabcb383252ea54e269c4506815a48bdb10b54a19e39952
