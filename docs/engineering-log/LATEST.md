@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32219
-- when: 2025-12-12T01:35:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32220
+- when: 2025-12-12T07:44:54Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
-- checksum: e79389e0ca758a7067016bd7143042a10e40c2d281b57a75ac2711ddfa589bd6
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 01327e584c983fd6cee808b6c27bbf6a4b2ff97739a12f32bdad6ba4f85719e1
