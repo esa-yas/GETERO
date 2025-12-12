@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32240 / 37897
+Progress: 32241 / 37897
 
-- `2025-12-11T14:27:41Z` — **Jonah Blake**: Reduce mobile startup frame cost after incident review
 - `2025-12-11T14:37:00Z` — **Jonah Blake**: Add bulk data export jobs with audit trail in API gateway
 - `2025-12-11T14:48:27Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect (#6203)
 - `2025-12-11T15:34:36Z` — **Priya Nair**: Enforce step-up auth for role elevation (#6204)
@@ -44,3 +43,4 @@ Progress: 32240 / 37897
 - `2025-12-12T19:15:13Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout
 - `2025-12-12T20:14:00Z` — **Amira Hassan**: perf: Tune connection pools under peak load
 - `2025-12-12T20:51:35Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release behind feature flag
+- `2025-12-12T21:10:29Z` — **Marcus Webb**: feat: Add advanced rate limit tiers per plan after incident review
