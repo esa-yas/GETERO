@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32248
-- when: 2025-12-13T09:30:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32249
+- when: 2025-12-13T11:54:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 06508d1ee5e59a44864eaa4bfe5504298ed786158ce1af73e0dfb8915b4aeb60
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: 16bbdeb6e7bdf94f910214fd31b92a328524d05f1cd38bfdf794f9b4b2ac79aa
