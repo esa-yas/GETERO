@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32249
-- when: 2025-12-13T11:54:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32250
+- when: 2025-12-13T12:33:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: 16bbdeb6e7bdf94f910214fd31b92a328524d05f1cd38bfdf794f9b4b2ac79aa
+- kind: refactor
+- message: Consolidate entitlement checks across modules across packages
+- checksum: 2233144ae43a5f14572454388ad586a7798c9a48fcff94dc2a626fa46e5fc4bd
