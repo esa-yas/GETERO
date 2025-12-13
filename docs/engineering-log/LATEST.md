@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32245
-- when: 2025-12-13T05:14:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32246
+- when: 2025-12-13T07:09:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: f92feb4273d87cab44da8ac9825670b1e7c80b3a8a82cf47b9a45b356b2367a9
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: 848b0acec94265fa137bd453d110e57c4eb8651ca00529c870c1fbe40aef6970
