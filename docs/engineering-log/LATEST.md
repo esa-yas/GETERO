@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32253
-- when: 2025-12-13T15:06:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32254
+- when: 2025-12-13T21:39:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: test
-- message: test: Expand security regression pack for RBAC (#6253)
-- checksum: d9d5ceffff3add7e40425f6a02f67a4c0c0b4194d4aaa49f0c9b0bc5c2359f5e
+- message: test: Add e2e smoke for production compose profile with better error codes
+- checksum: bbd1e3c3eb8203588901eff52412f1f7b852ff04222bac8f126055b8a726a6dd

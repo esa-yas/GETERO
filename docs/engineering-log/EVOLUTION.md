@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32253 / 37897
+Progress: 32254 / 37897
 
-- `2025-12-11T18:52:31Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes in API gateway
 - `2025-12-11T19:00:33Z` — **Noah Okonkwo**: docs: Document mobile release signing process
 - `2025-12-11T19:15:34Z` — **Leo Petrov**: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
 - `2025-12-11T20:09:46Z` — **Jonah Blake**: refactor: Normalize observability label cardinality across packages
@@ -44,3 +43,4 @@ Progress: 32253 / 37897
 - `2025-12-13T12:55:30Z` — **Riley Brooks**: test: Add chaos suite for redis failover path in API gateway
 - `2025-12-13T13:42:08Z` — **Ava Chen**: refactor: Refactor mobile networking interceptors
 - `2025-12-13T15:06:08Z` — **Grace Osei**: test: Expand security regression pack for RBAC (#6253)
+- `2025-12-13T21:39:59Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile with better error codes
