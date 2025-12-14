@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32258
-- when: 2025-12-14T07:52:29Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32259
+- when: 2025-12-14T07:54:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team across packages
-- checksum: 8aead6126eafeda720c33208ba8d050f00d87bd3c7be98651dc1e8b740113b64
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: fc33a8b987cdf4b23c9f7edcce87a0fb2e6773c99e8f133d1a267b7d234ab05f
