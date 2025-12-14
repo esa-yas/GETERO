@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32255
-- when: 2025-12-14T05:48:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32256
+- when: 2025-12-14T06:16:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery behind feature flag
-- checksum: 7e9d69d3960da6c7b8566a7bdcd0d57cb3e6943ae96cfdc4d17eb753f09b215a
+- kind: chore
+- message: Upgrade Flutter SDK constraints (#6256)
+- checksum: e4d0474391c3a57b62c646deef54e4c0e4ef367f67137fea345d44aaf08b0554
