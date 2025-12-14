@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32261
-- when: 2025-12-14T09:40:15Z
+- commit_index: 32262
+- when: 2025-12-14T13:49:19Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 3e0331ce2879e60cc2dfd5980320c7e715333d62cb10d77719c74754be5582fc
+- message: security: Add virus-scan hook interface for uploads (#6262)
+- checksum: debf8c01c563298fdb5abd6c930bcd91427d9f92eb4054f99e9306a5f0248999
