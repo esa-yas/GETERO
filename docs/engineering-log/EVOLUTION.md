@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32265 / 37897
+Progress: 32266 / 37897
 
-- `2025-12-12T11:02:22Z` — **Marcus Webb**: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
 - `2025-12-12T11:14:59Z` — **Jonah Blake**: test: Expand security regression pack for RBAC in API gateway
 - `2025-12-12T11:17:45Z` — **Kai Nakamura**: chore: Bump infrastructure base images after incident review
 - `2025-12-12T12:19:12Z` — **Kai Nakamura**: Document mobile release signing process across packages
@@ -44,3 +43,4 @@ Progress: 32265 / 37897
 - `2025-12-14T14:29:20Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-12-14T17:04:48Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens
 - `2025-12-14T18:18:17Z` — **Marcus Webb**: Add Flutter widget tests for login brand (#6265)
+- `2025-12-14T18:52:37Z` — **Marcus Webb**: feat: Add mobile offline cache for task boards behind feature flag
