@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32260
-- when: 2025-12-14T08:44:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32261
+- when: 2025-12-14T09:40:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand after incident review
-- checksum: 7ef4ad693ea592010f4c3069ce826e048783a8e80af3839b0e105b5fb96d0fb1
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 3e0331ce2879e60cc2dfd5980320c7e715333d62cb10d77719c74754be5582fc
