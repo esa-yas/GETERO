@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32256
-- when: 2025-12-14T06:16:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32257
+- when: 2025-12-14T07:04:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints (#6256)
-- checksum: e4d0474391c3a57b62c646deef54e4c0e4ef367f67137fea345d44aaf08b0554
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 0eaac2e2df76acfb8ee9b74c6583dd7eb819e5a6efa09afc23265bb04b8c6262
