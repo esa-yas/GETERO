@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32292
-- when: 2025-12-15T17:35:50Z
+- commit_index: 32293
+- when: 2025-12-15T17:40:19Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: 69a2a8c3c311c8df573e0a600f3fe8d32d98d4fed163a6510522ddd9ea1c2eb2
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: baf0cac952b31469fa4d7455007c62cfc90c217a30dcb716852c2b3264eb803d
