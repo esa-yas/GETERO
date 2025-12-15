@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32285 / 37897
+Progress: 32286 / 37897
 
-- `2025-12-13T07:09:06Z` — **Sofia Park**: perf: Improve CDN cache headers for web assets for multi-tenant path
 - `2025-12-13T08:54:08Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
 - `2025-12-13T09:30:48Z` — **Marcus Webb**: feat: Add chaos testing hooks for notification bus
 - `2025-12-13T11:54:50Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes across packages
@@ -44,3 +43,4 @@ Progress: 32285 / 37897
 - `2025-12-15T13:22:26Z` — **Kai Nakamura**: feat: Add enterprise SCIM user provisioning stub behind feature flag
 - `2025-12-15T13:31:35Z` — **Jonah Blake**: Strengthen tenant isolation integration tests across packages
 - `2025-12-15T14:50:47Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes behind feature flag
+- `2025-12-15T15:32:41Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes across packages
