@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32272
-- when: 2025-12-15T07:43:49Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32273
+- when: 2025-12-15T09:04:17Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions for multi-tenant path
-- checksum: 925c4ce61adabeb8b9c6dbbca14e05b2ab2ce8f115b48865b6345663a35e5951
+- kind: test
+- message: test: Add chaos suite for redis failover path in API gateway
+- checksum: b0f182c9d586ebe7423ab3ddc986eb6039a64b4e9679c2ebfeb4569c6ca42cc3
