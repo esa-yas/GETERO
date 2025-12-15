@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32281
+- commit_index: 32282
 - when: 2025-12-15T13:18:40Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month behind feature flag
-- checksum: 4a6ff031b805ddbb5d4ab843f1fcb819baced18c9a789dfa4bfb5623c35c7247
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: 2ea7ef81f99bfa96ac0a1c7b2b80f6d90bb6b9d49271c12ddc4dae2a8e5cac81
