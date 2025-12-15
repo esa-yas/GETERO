@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32268
-- when: 2025-12-15T01:55:28Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32269
+- when: 2025-12-15T06:08:20Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile across packages
-- checksum: bd4dfe820af2a882bd2c25cdfa8f64cf9665f4da549e3abce83572550d72507a
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: b6cb5ffbc4e0650fe45d05d4c6b0d130fda9522854638b6e25c3237a2d45f951
