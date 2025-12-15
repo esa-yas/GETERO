@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32286
-- when: 2025-12-15T15:32:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32287
+- when: 2025-12-15T16:00:27Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: d4c66246d42381f475866213dafdb35bcde2daebc64ad70dee0a64f1c02c439f
+- kind: feat
+- message: feat: Add customer success health scores across packages
+- checksum: ae2716a7970cecb6fca6baab6f62cf79210148e9b2e2d38439e0f0de261f303c
