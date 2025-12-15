@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32270
-- when: 2025-12-15T07:04:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32271
+- when: 2025-12-15T07:09:13Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants behind feature flag
-- checksum: d11587af9de023f0acabb07423666315854315b5bb2e0fd464268878b7d5f483
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: b2349516695fc8571d276bb782c3f792dcd84866bc7a7dc518299b04ffb91746
