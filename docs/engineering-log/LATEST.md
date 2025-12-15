@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32287
-- when: 2025-12-15T16:00:27Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32288
+- when: 2025-12-15T16:07:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores across packages
-- checksum: ae2716a7970cecb6fca6baab6f62cf79210148e9b2e2d38439e0f0de261f303c
+- kind: fix
+- message: fix: Fix animation jank on analytics charts for multi-tenant path
+- checksum: d7ba88af4f12c283d06648abc873f8ab1e54ec111e07fa23f6c92d6a6dc53733
