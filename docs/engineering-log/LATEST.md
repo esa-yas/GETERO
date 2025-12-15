@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32284
-- when: 2025-12-15T13:31:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32285
+- when: 2025-12-15T14:50:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests across packages
-- checksum: 7132c7526c3eb485b199d098f2f257e7f9eec40b6d26f0c0762de26db29d6ac6
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 295e362fc78a3a7458ddfa068e5619295ecbef004bfa31e784da554507bdcd06
