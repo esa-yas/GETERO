@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32289
-- when: 2025-12-15T16:34:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32290
+- when: 2025-12-15T16:52:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: Add multi-region failover documentation in API gateway
-- checksum: e124ab58d419bac3bf6040ff2cdc2c4f1e20edc1976ff4ae6e4e62345be20c5e
+- message: Add session device management policies
+- checksum: aa436ee98021540c7d740553e9fab09022c1812de4cc94861be414a131c4bb63
