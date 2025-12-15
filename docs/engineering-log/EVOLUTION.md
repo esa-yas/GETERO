@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32293 / 37897
+Progress: 32294 / 37897
 
-- `2025-12-13T21:39:59Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile with better error codes
 - `2025-12-14T05:48:41Z` — **Riley Brooks**: Fix duplicate push notification delivery behind feature flag
 - `2025-12-14T06:16:43Z` — **Priya Nair**: Upgrade Flutter SDK constraints (#6256)
 - `2025-12-14T07:04:21Z` — **Grace Osei**: security: Rotate example secrets and document vault usage
@@ -44,3 +43,4 @@ Progress: 32293 / 37897
 - `2025-12-15T17:26:49Z` — **Marcus Webb**: test: Add e2e smoke for production compose profile for multi-tenant path
 - `2025-12-15T17:35:50Z` — **Diego Alvarez**: test: Add contract tests for SCIM endpoints
 - `2025-12-15T17:40:19Z` — **Diego Alvarez**: Align semantic version to 4.0.0
+- `2025-12-15T17:50:41Z` — **Kai Nakamura**: Fix export job memory spike on large tenants
