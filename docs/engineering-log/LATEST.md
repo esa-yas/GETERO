@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32297
-- when: 2025-12-15T19:11:06Z
+- commit_index: 32298
+- when: 2025-12-15T19:12:03Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 1d3832e447c8961f34d4d64cc0da233a6b433487b24265e82da00342a6d2127b
+- kind: fix
+- message: Fix mobile deep-link auth redirect (#6298)
+- checksum: 00d9596216a6e81330bdb39b7cadd32eda2091f78c4ddc57765e1e5ea3dfbcab
