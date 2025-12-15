@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32299
-- when: 2025-12-15T19:19:00Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32300
+- when: 2025-12-15T22:28:39Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure after incident review
-- checksum: ab7b74ff5c72fa2c651cf1ed630eafdb904d8b8d3340e38479bd803352267b85
+- kind: test
+- message: test: Add contract tests for SCIM endpoints behind feature flag
+- checksum: 4ffbab2dc34db2ce471db0aa0ce31898088fb242192fbf7388370a4396968fea
