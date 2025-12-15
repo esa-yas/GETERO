@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32296
-- when: 2025-12-15T19:03:34Z
+- commit_index: 32297
+- when: 2025-12-15T19:11:06Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors with better error codes
-- checksum: 957cf38377884d898503506525ae6c2332ace105a13dd1981aaa52c5866b7c58
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 1d3832e447c8961f34d4d64cc0da233a6b433487b24265e82da00342a6d2127b
