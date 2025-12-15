@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32298 / 37897
+Progress: 32299 / 37897
 
-- `2025-12-14T07:54:31Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes across packages
 - `2025-12-14T08:44:34Z` — **Leo Petrov**: test: Add Flutter widget tests for login brand after incident review
 - `2025-12-14T09:40:15Z` — **Riley Brooks**: security: Patch dependency CVE in auth crypto stack
 - `2025-12-14T13:49:19Z` — **Riley Brooks**: security: Add virus-scan hook interface for uploads (#6262)
@@ -44,3 +43,4 @@ Progress: 32298 / 37897
 - `2025-12-15T19:03:34Z` — **Ava Chen**: refactor: Refactor mobile networking interceptors with better error codes
 - `2025-12-15T19:11:06Z` — **Ava Chen**: feat: Add chaos testing hooks for notification bus
 - `2025-12-15T19:12:03Z` — **Ava Chen**: Fix mobile deep-link auth redirect (#6298)
+- `2025-12-15T19:19:00Z` — **Priya Nair**: Simplify release train documentation structure after incident review
