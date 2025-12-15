@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32294
-- when: 2025-12-15T17:50:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32295
+- when: 2025-12-15T17:54:45Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 659f2652a0e8830f5dd09c157af9f1943607a5b0ef8ba3e23dd34f72ef2b011b
+- message: Fix Flutter secure storage wipe on logout across packages
+- checksum: 27bd771688a0021da7b5b3201786484a599627836d89dea59184eac4e7714796
