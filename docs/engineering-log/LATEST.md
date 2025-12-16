@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32324
-- when: 2025-12-16T13:54:46Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32325
+- when: 2025-12-16T14:17:08Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Bump infrastructure base images in API gateway
-- checksum: a5f4fb0cadd63cf6ecbd95698098f5e9be4b541d16a623ffeee3954b1e1008f8
+- message: Bump infrastructure base images across packages
+- checksum: cbc4476f3790e298e83217c85a505c869613ccd2bc66129e4b1af5f81e1e256b
