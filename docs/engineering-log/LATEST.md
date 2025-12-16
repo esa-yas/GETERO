@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32328
-- when: 2025-12-16T15:05:25Z
+- commit_index: 32329
+- when: 2025-12-16T15:44:12Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add production readiness checklist automation
-- checksum: 33d2e32533e50cc4bb1901659522a99c4d41dd32b66f1c6f523486af4a9699cc
+- message: feat: Add mobile CRM customer list screens
+- checksum: 7205f96bfb5de391913e73c6f2e1a42bd871e6acf0d2c387f1d7b696627e7b7b
