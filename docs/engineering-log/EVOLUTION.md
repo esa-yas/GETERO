@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32322 / 37897
+Progress: 32323 / 37897
 
-- `2025-12-15T13:22:26Z` — **Kai Nakamura**: feat: Add enterprise SCIM user provisioning stub behind feature flag
 - `2025-12-15T13:31:35Z` — **Jonah Blake**: Strengthen tenant isolation integration tests across packages
 - `2025-12-15T14:50:47Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2025-12-15T15:32:41Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes across packages
@@ -44,3 +43,4 @@ Progress: 32322 / 37897
 - `2025-12-16T11:04:47Z` — **Leo Petrov**: feat: Add mobile AI assistant chat UI across packages
 - `2025-12-16T11:33:52Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan after incident review
 - `2025-12-16T12:28:41Z` — **Grace Osei**: Normalize observability label cardinality (#6322)
+- `2025-12-16T12:32:37Z` — **Theo Martin**: Add e2e smoke for production compose profile behind feature flag

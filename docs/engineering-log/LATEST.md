@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32322
-- when: 2025-12-16T12:28:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32323
+- when: 2025-12-16T12:32:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality (#6322)
-- checksum: a4890aa43fe104aa36e4bc7435f5b09da5d0c862c96d6a2d7b4fbd5f36931272
+- kind: test
+- message: Add e2e smoke for production compose profile behind feature flag
+- checksum: 6d4b417445388d288c737184de71c71cc6b5a443f9ea3a870e4a4c5f5c834d92
