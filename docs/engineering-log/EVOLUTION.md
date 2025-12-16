@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32306 / 37897
+Progress: 32307 / 37897
 
-- `2025-12-15T01:47:16Z` — **Marcus Webb**: Add Flutter widget tests for login brand behind feature flag
 - `2025-12-15T01:55:28Z` — **Priya Nair**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2025-12-15T06:08:20Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2025-12-15T07:04:50Z` — **Jonah Blake**: Fix export job memory spike on large tenants behind feature flag
@@ -44,3 +43,4 @@ Progress: 32306 / 37897
 - `2025-12-16T03:14:07Z` — **Leo Petrov**: Add mobile CRM customer list screens
 - `2025-12-16T03:22:22Z` — **Ava Chen**: Add contract tests for SCIM endpoints
 - `2025-12-16T03:46:48Z` — **Noah Okonkwo**: feat: Add Flutter mobile authentication flow
+- `2025-12-16T05:44:35Z` — **Noah Okonkwo**: Fix duplicate push notification delivery for multi-tenant path
