@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32337
-- when: 2025-12-16T19:24:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32338
+- when: 2025-12-16T20:35:08Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC after incident review
-- checksum: 7c5774c4762f695649c423aa98b69759e8241c68013c0790ebe70db6c85e3222
+- kind: perf
+- message: perf: Tune connection pools under peak load (#6338)
+- checksum: d3226707c10143aa9edb1e9318881ec3e62cde3d248e2441074c2f3a0854c441
