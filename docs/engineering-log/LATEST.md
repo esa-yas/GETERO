@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32330
-- when: 2025-12-16T16:34:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32331
+- when: 2025-12-16T16:44:44Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: 0e9db50ae89442a3a3dbed767f69de5bd5ebafcbc9ef9b18539e593345fa9180
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile in API gateway
+- checksum: 9b505ac598a398cacdbef133bbe943741990cc2c42ce8d35ba7feb83396ff4d7
