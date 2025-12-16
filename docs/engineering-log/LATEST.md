@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32311
-- when: 2025-12-16T07:40:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32312
+- when: 2025-12-16T07:59:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints with better error codes
-- checksum: 3ebf1611a16a43704e0475769caf91a15ac9f9bde2989d3d7b14a685ae49c535
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: 56b14ad525cbd3bd0ea5759152f226ad0732441aadd4af198a92163adf6caf6c
