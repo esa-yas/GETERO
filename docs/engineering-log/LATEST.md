@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32340
-- when: 2025-12-16T20:54:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32341
+- when: 2025-12-16T20:57:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images behind feature flag
-- checksum: 226c90e5a619b0c0c2f2f19d599de329e17b25bf267a527682a1b0ab10a10df5
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: cf8c354ec410301c26be61629c143ae31354d1240a4ff938a90d590a736955a3
