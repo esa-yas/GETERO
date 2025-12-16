@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32321
-- when: 2025-12-16T11:33:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32322
+- when: 2025-12-16T12:28:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: 3ddb7f16e287a829d474cb4e94969027f765c80faddb2d2639990e3e53aa3f3a
+- kind: refactor
+- message: Normalize observability label cardinality (#6322)
+- checksum: a4890aa43fe104aa36e4bc7435f5b09da5d0c862c96d6a2d7b4fbd5f36931272
