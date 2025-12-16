@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32336
-- when: 2025-12-16T19:07:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32337
+- when: 2025-12-16T19:24:35Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors (#6336)
-- checksum: 0165e72b7edf2778aed66a9f8b1241063efda8be9eb0a8b21c0995d0c6e19607
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: 7c5774c4762f695649c423aa98b69759e8241c68013c0790ebe70db6c85e3222
