@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32316
-- when: 2025-12-16T09:33:53Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32317
+- when: 2025-12-16T10:21:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 773bf84904b6ac7d638abec186cb6799ac8e9029f12814f252b0e8c7ef993449
+- kind: security
+- message: Strengthen tenant isolation integration tests in API gateway
+- checksum: c70e891d601b752903ee1849028862c424300e74070f9690e460f590e862dd62
