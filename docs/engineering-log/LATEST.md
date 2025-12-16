@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32333
-- when: 2025-12-16T17:13:56Z
+- commit_index: 32334
+- when: 2025-12-16T18:03:13Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors across packages
-- checksum: 4e85ebb43b299a9c2e7e8db0fb5ce599a23efaf9af1002f21645425817e08073
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: ea73a85c471174b578e1f6bd7c9391c4bbaf07c5d0eef50cb68ce103c2e75f43
