@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32325
-- when: 2025-12-16T14:17:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32326
+- when: 2025-12-16T14:33:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images across packages
-- checksum: cbc4476f3790e298e83217c85a505c869613ccd2bc66129e4b1af5f81e1e256b
+- kind: refactor
+- message: Refactor mobile networking interceptors
+- checksum: 8d0a0de7d342e78248321e69e034fce81135de62bf07206a7025380a14ca309f
