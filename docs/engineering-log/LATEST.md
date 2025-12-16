@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32323
-- when: 2025-12-16T12:32:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32324
+- when: 2025-12-16T13:54:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile behind feature flag
-- checksum: 6d4b417445388d288c737184de71c71cc6b5a443f9ea3a870e4a4c5f5c834d92
+- kind: chore
+- message: chore: Bump infrastructure base images in API gateway
+- checksum: a5f4fb0cadd63cf6ecbd95698098f5e9be4b541d16a623ffeee3954b1e1008f8
