@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32362 / 37897
+Progress: 32363 / 37897
 
-- `2025-12-16T12:32:37Z` — **Theo Martin**: Add e2e smoke for production compose profile behind feature flag
 - `2025-12-16T13:54:46Z` — **Sofia Park**: chore: Bump infrastructure base images in API gateway
 - `2025-12-16T14:17:08Z` — **Grace Osei**: Bump infrastructure base images across packages
 - `2025-12-16T14:33:08Z` — **Diego Alvarez**: Refactor mobile networking interceptors
@@ -44,3 +43,4 @@ Progress: 32362 / 37897
 - `2025-12-17T14:32:57Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile
 - `2025-12-17T14:41:07Z` — **Sofia Park**: perf: Optimize large-tenant CRM export streaming
 - `2025-12-17T15:06:20Z` — **Amira Hassan**: Strengthen tenant isolation integration tests across packages
+- `2025-12-17T15:14:15Z` — **Amira Hassan**: refactor: Consolidate entitlement checks across modules (#6363)
