@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32371
-- when: 2025-12-17T20:40:44Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32372
+- when: 2025-12-17T20:44:41Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: 66481671a027da7f59950887054c2c31a8caff262f7370efa6ff5a9ff14e013b
+- kind: test
+- message: Expand security regression pack for RBAC behind feature flag
+- checksum: 78f7316c078b1a5168bdd04f2fe17ae97722bcabf7afee63f67b9056efc1bc00
