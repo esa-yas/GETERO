@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32342 / 37897
+Progress: 32343 / 37897
 
-- `2025-12-16T03:06:53Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
 - `2025-12-16T03:14:07Z` — **Leo Petrov**: Add mobile CRM customer list screens
 - `2025-12-16T03:22:22Z` — **Ava Chen**: Add contract tests for SCIM endpoints
 - `2025-12-16T03:46:48Z` — **Noah Okonkwo**: feat: Add Flutter mobile authentication flow
@@ -44,3 +43,4 @@ Progress: 32342 / 37897
 - `2025-12-16T20:54:54Z` — **Elena Rossi**: chore: Bump infrastructure base images behind feature flag
 - `2025-12-16T20:57:25Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks
 - `2025-12-16T23:33:05Z` — **Sofia Park**: test: Expand security regression pack for RBAC
+- `2025-12-17T01:59:39Z` — **Sofia Park**: Update CODEOWNERS for mobile team for multi-tenant path

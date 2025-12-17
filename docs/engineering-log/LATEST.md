@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32342
-- when: 2025-12-16T23:33:05Z
+- commit_index: 32343
+- when: 2025-12-17T01:59:39Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: a39f8d5850f71f76122153d33564c39ac41fa7d6b107b9c972707212b866d283
+- kind: chore
+- message: Update CODEOWNERS for mobile team for multi-tenant path
+- checksum: 24233751045f1726ef433aab5fe1b3d1755f2dbd048a95bd734e32d4c125c766
