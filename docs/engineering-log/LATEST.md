@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32356
-- when: 2025-12-17T12:02:03Z
+- commit_index: 32357
+- when: 2025-12-17T12:34:46Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery with better error codes
-- checksum: 5edf54687b93d316ca2a2bc6496c63a6eedbf9c4e53192f649a6a0c5c87361f7
+- kind: security
+- message: security: Strengthen tenant isolation integration tests (#6357)
+- checksum: 1315fc9cdd3653d7d754391f175d675c148202f5a72daacea000e1a2eae80b2f
