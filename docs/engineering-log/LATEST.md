@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32343
-- when: 2025-12-17T01:59:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32344
+- when: 2025-12-17T03:05:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team for multi-tenant path
-- checksum: 24233751045f1726ef433aab5fe1b3d1755f2dbd048a95bd734e32d4c125c766
+- kind: security
+- message: Patch dependency CVE in auth crypto stack with better error codes
+- checksum: 2c49ad293b6fbc79f3f6ea44645665fdb9ced86b96717e3666788130ffb439fa
