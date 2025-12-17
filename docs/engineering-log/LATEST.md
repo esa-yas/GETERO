@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32365
-- when: 2025-12-17T15:51:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32366
+- when: 2025-12-17T15:53:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery behind feature flag
-- checksum: 7488e3c58d0f950e52165b356db445f15d45af26d0fbce774069e68299d6795d
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: 51c401689f246d8655ffd074388fdde685ed987ee3cda1ddcb20f1ef3e5aa1f5
