@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32358
-- when: 2025-12-17T13:34:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32359
+- when: 2025-12-17T14:28:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: ca19b3027c93e5bc91f6799bbbf13fc8330f320b8a06e87420966e95bda93dfb
+- kind: docs
+- message: Update changelog for 4.0 mature release across packages
+- checksum: 702eda95b21824d5e7bebeb29eb5a5828955b423fe8bd429f84aa18864c27a7e
