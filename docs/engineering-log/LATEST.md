@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32361
-- when: 2025-12-17T14:41:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32362
+- when: 2025-12-17T15:06:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 8580d95e144b8da61321ddd75fc753a908277537b6c336543ffafc767542946c
+- kind: security
+- message: Strengthen tenant isolation integration tests across packages
+- checksum: ec2fc452858ab9293e20dd17143c6784e912eb0281770117e16719c1561e0cfe
