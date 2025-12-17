@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32366
-- when: 2025-12-17T15:53:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32367
+- when: 2025-12-17T16:05:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: 51c401689f246d8655ffd074388fdde685ed987ee3cda1ddcb20f1ef3e5aa1f5
+- kind: fix
+- message: fix: Fix duplicate push notification delivery (#6367)
+- checksum: 2a82fee312b570f41ce8c9e2677d7d9ee10877cdee90846819de344342157de1

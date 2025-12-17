@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32366 / 37897
+Progress: 32367 / 37897
 
-- `2025-12-16T15:00:16Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
 - `2025-12-16T15:05:25Z` — **Grace Osei**: Add production readiness checklist automation
 - `2025-12-16T15:44:12Z` — **Grace Osei**: feat: Add mobile CRM customer list screens
 - `2025-12-16T16:34:30Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub in API gateway
@@ -44,3 +43,4 @@ Progress: 32366 / 37897
 - `2025-12-17T15:34:59Z` — **Jonah Blake**: Rotate example secrets and document vault usage
 - `2025-12-17T15:51:16Z` — **Marcus Webb**: Fix duplicate push notification delivery behind feature flag
 - `2025-12-17T15:53:24Z` — **Diego Alvarez**: Refresh dependency audit suppressions
+- `2025-12-17T16:05:02Z` — **Grace Osei**: fix: Fix duplicate push notification delivery (#6367)
