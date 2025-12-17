@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32344
-- when: 2025-12-17T03:05:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32345
+- when: 2025-12-17T03:49:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack with better error codes
-- checksum: 2c49ad293b6fbc79f3f6ea44645665fdb9ced86b96717e3666788130ffb439fa
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 34e2f63d8271f5010ed77d1d0d2b25daa7e5fcb604f7037349fd8f2f2d543de6
