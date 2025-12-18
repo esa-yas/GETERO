@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32409
-- when: 2025-12-18T17:18:19Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32410
+- when: 2025-12-18T19:02:29Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: befe97b711ccabd92f922309478fc7ac02624cd1d350e0d5e3090646a58fbef4
+- kind: chore
+- message: Refresh dependency audit suppressions across packages
+- checksum: 4f5c7d16f8e0ed71afddb273ae5f9133a7d942b648351f3be02f01992faf70e2
