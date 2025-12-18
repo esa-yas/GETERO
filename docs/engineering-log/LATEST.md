@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32379
-- when: 2025-12-18T05:22:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32380
+- when: 2025-12-18T06:23:49Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 371643ba5bd21805ae790fc12aa2443ef3988ff125143bd51a796859e6ac2c97
+- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: c582182e82b0805284381836eda8c075994bb37cb65251efc1b07d0b2ceaafab

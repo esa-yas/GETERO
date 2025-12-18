@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32379 / 37897
+Progress: 32380 / 37897
 
-- `2025-12-16T20:54:54Z` — **Elena Rossi**: chore: Bump infrastructure base images behind feature flag
 - `2025-12-16T20:57:25Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks
 - `2025-12-16T23:33:05Z` — **Sofia Park**: test: Expand security regression pack for RBAC
 - `2025-12-17T01:59:39Z` — **Sofia Park**: Update CODEOWNERS for mobile team for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 32379 / 37897
 - `2025-12-18T01:48:27Z` — **Marcus Webb**: perf: Improve CDN cache headers for web assets behind feature flag
 - `2025-12-18T04:09:10Z` — **Noah Okonkwo**: security: Add virus-scan hook interface for uploads
 - `2025-12-18T05:22:24Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
+- `2025-12-18T06:23:49Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
