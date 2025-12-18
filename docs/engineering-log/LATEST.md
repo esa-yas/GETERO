@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32374
-- when: 2025-12-17T21:25:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32375
+- when: 2025-12-18T00:31:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 483870099dda22c4d1bf61b77541e210efd0391d45f52b28aed5b9c8f90a066e
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#6375)
+- checksum: 86722612755732f05511bd7cfaac5841858747c491e6f6dd909495301b5c308d
