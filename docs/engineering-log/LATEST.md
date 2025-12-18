@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32413
-- when: 2025-12-18T21:19:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32414
+- when: 2025-12-18T23:57:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: e1bc057757d364ce2d56dcec0e2faed22f2cadf731fc3ea75c3c980852f49f55
+- kind: refactor
+- message: Simplify release train documentation structure after incident review
+- checksum: 0833e101f9d3b9ef0a62b7ba882cbe1093c4c13232730efa4406c1f3f7d20440
