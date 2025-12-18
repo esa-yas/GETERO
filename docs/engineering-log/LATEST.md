@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32382
-- when: 2025-12-18T07:56:10Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32383
+- when: 2025-12-18T07:58:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests behind feature flag
-- checksum: 24243ca9b74d2139e9de472248f30eec325d335b30edf680fe96d8c807301289
+- kind: feat
+- message: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: 0c5492c3a306c7fad0bb638a34515b1d3313913bea53ffe9130fe45c58d139a6
