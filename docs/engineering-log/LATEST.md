@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32389
-- when: 2025-12-18T09:22:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32390
+- when: 2025-12-18T09:32:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints after incident review
-- checksum: dde2b22b2e65dde94d3d0f6c52333e08cbcab4a7b787d47ac700b7713474ea97
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 89fc3d6a2d870818921cd03a6a0f937594aa436a25a940ccddcc0b585bfada31
