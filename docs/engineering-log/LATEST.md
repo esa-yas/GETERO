@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32410
-- when: 2025-12-18T19:02:29Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32411
+- when: 2025-12-18T19:38:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions across packages
-- checksum: 4f5c7d16f8e0ed71afddb273ae5f9133a7d942b648351f3be02f01992faf70e2
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: b3949ac2464963d8bd3d378f235f432debff54cf5ae8ac710b35b0dc6c982889
