@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32391
-- when: 2025-12-18T10:07:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32392
+- when: 2025-12-18T10:14:00Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: c7eff7abb6e8ff9d9ef669bdecfcaeb0ff30c2d1af1a03d8583a125deb6fbc81
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: 398bf0b9fd8eeb1cff58160bd8d8f599ada1c2a0422f9a49c458edb593635ac2
