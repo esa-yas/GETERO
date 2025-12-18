@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32378
-- when: 2025-12-18T04:09:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32379
+- when: 2025-12-18T05:22:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: a25879fb478ff72d03763129cb6262aa42fca02f23fe334b4a8ef44ca944bc5f
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 371643ba5bd21805ae790fc12aa2443ef3988ff125143bd51a796859e6ac2c97
