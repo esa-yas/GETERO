@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32400 / 37897
+Progress: 32401 / 37897
 
-- `2025-12-17T14:41:07Z` — **Sofia Park**: perf: Optimize large-tenant CRM export streaming
 - `2025-12-17T15:06:20Z` — **Amira Hassan**: Strengthen tenant isolation integration tests across packages
 - `2025-12-17T15:14:15Z` — **Amira Hassan**: refactor: Consolidate entitlement checks across modules (#6363)
 - `2025-12-17T15:34:59Z` — **Jonah Blake**: Rotate example secrets and document vault usage
@@ -44,3 +43,4 @@ Progress: 32400 / 37897
 - `2025-12-18T12:03:11Z` — **Sofia Park**: feat: Add advanced SSO OIDC enterprise mappings across packages
 - `2025-12-18T12:33:41Z` — **Grace Osei**: security: Rotate example secrets and document vault usage
 - `2025-12-18T12:35:53Z` — **Leo Petrov**: Add mobile AI assistant chat UI
+- `2025-12-18T13:23:20Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect

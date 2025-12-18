@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32400
-- when: 2025-12-18T12:35:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32401
+- when: 2025-12-18T13:23:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: 597bfe2e83415324ccb137b5794ba4a59eb6a536f9b78382fddcf16d7b598de4
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: d35435ff758b39fc78c1ff51f064a4c8bbc2bdb89b73d716295be7e7be456dd3
