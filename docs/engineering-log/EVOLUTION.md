@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32376 / 37897
+Progress: 32377 / 37897
 
-- `2025-12-16T19:24:35Z` — **Leo Petrov**: test: Expand security regression pack for RBAC after incident review
 - `2025-12-16T20:35:08Z` — **Sofia Park**: perf: Tune connection pools under peak load (#6338)
 - `2025-12-16T20:45:15Z` — **Noah Okonkwo**: Add e2e smoke for production compose profile with better error codes
 - `2025-12-16T20:54:54Z` — **Elena Rossi**: chore: Bump infrastructure base images behind feature flag
@@ -44,3 +43,4 @@ Progress: 32376 / 37897
 - `2025-12-17T21:25:19Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules
 - `2025-12-18T00:31:52Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout (#6375)
 - `2025-12-18T01:17:49Z` — **Hannah Lind**: docs: Finalize production readiness guide in API gateway
+- `2025-12-18T01:48:27Z` — **Marcus Webb**: perf: Improve CDN cache headers for web assets behind feature flag

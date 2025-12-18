@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32376
-- when: 2025-12-18T01:17:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32377
+- when: 2025-12-18T01:48:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide in API gateway
-- checksum: f93d5e07f4d5de7e6450c887b57d5b90c951a931231037aad55acc280a637bbb
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets behind feature flag
+- checksum: 1b13fe45d7c8535a9b4c5c3afdd676ffdf02487fc2728626b815873bc43f3f03
