@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32394
-- when: 2025-12-18T10:27:47Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32395
+- when: 2025-12-18T10:50:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 436dc84d229547f5acdd1786e931b48d6c0cd17fa88c52679e939568d03a3538
+- kind: test
+- message: test: Expand security regression pack for RBAC with better error codes
+- checksum: 8ede596fd2273c13d742e98d9d939a3cad747cb0f1b09a8667d54a9cf330a789
