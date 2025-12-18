@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32407 / 37897
+Progress: 32408 / 37897
 
-- `2025-12-17T18:08:29Z` — **Amira Hassan**: Bump infrastructure base images
 - `2025-12-17T19:59:49Z` — **Kai Nakamura**: refactor: Refactor mobile networking interceptors with better error codes
 - `2025-12-17T20:21:06Z` — **Diego Alvarez**: feat: Add chaos testing hooks for notification bus
 - `2025-12-17T20:40:44Z` — **Theo Martin**: Add customer success health scores
@@ -44,3 +43,4 @@ Progress: 32407 / 37897
 - `2025-12-18T14:56:42Z` — **Sofia Park**: security: Strengthen tenant isolation integration tests (#6405)
 - `2025-12-18T15:22:36Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants (#6406)
 - `2025-12-18T15:57:00Z` — **Hannah Lind**: perf: Reduce mobile startup frame cost (#6407)
+- `2025-12-18T17:07:47Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants for multi-tenant path
