@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32398 / 37897
+Progress: 32399 / 37897
 
-- `2025-12-17T14:28:58Z` — **Jonah Blake**: Update changelog for 4.0 mature release across packages
 - `2025-12-17T14:32:57Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile
 - `2025-12-17T14:41:07Z` — **Sofia Park**: perf: Optimize large-tenant CRM export streaming
 - `2025-12-17T15:06:20Z` — **Amira Hassan**: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 32398 / 37897
 - `2025-12-18T11:28:53Z` — **Amira Hassan**: Finalize production readiness guide after incident review
 - `2025-12-18T11:46:51Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub after incident review
 - `2025-12-18T12:03:11Z` — **Sofia Park**: feat: Add advanced SSO OIDC enterprise mappings across packages
+- `2025-12-18T12:33:41Z` — **Grace Osei**: security: Rotate example secrets and document vault usage
