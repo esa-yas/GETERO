@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32405
-- when: 2025-12-18T14:56:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32406
+- when: 2025-12-18T15:22:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests (#6405)
-- checksum: 88af039c61a28a1ddaff0c6a5853585baab679f0e363b22323f7a369a8568458
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants (#6406)
+- checksum: 8a6d2cd9701a3e387626f0a6c7f66464d6bae633cc2acb05ea93825ac6205cd5
