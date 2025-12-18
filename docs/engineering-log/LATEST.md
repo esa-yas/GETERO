@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32383
-- when: 2025-12-18T07:58:45Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32384
+- when: 2025-12-18T08:09:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: Add Flutter mobile authentication flow for multi-tenant path
-- checksum: 0c5492c3a306c7fad0bb638a34515b1d3313913bea53ffe9130fe45c58d139a6
+- message: Add session device management policies across packages
+- checksum: fbeaf1f935e1acb99d507dbf62a454e54fe8d8d860996f02febb4280d1270cda
