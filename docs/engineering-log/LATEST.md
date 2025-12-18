@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32377
-- when: 2025-12-18T01:48:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32378
+- when: 2025-12-18T04:09:10Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets behind feature flag
-- checksum: 1b13fe45d7c8535a9b4c5c3afdd676ffdf02487fc2728626b815873bc43f3f03
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: a25879fb478ff72d03763129cb6262aa42fca02f23fe334b4a8ef44ca944bc5f
