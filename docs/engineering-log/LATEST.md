@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32403
-- when: 2025-12-18T14:17:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32404
+- when: 2025-12-18T14:21:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month with better error codes
-- checksum: e02062438c15da36a842439e26468f9a1ae923d83efa47eea59889a91a8e740d
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: fdf7ac6b29e5052fa53888ee7038d0ae689b9077b814f7aabf0f54fb4a3174ae
