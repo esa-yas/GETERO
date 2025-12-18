@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32375
-- when: 2025-12-18T00:31:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32376
+- when: 2025-12-18T01:17:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout (#6375)
-- checksum: 86722612755732f05511bd7cfaac5841858747c491e6f6dd909495301b5c308d
+- kind: docs
+- message: docs: Finalize production readiness guide in API gateway
+- checksum: f93d5e07f4d5de7e6450c887b57d5b90c951a931231037aad55acc280a637bbb
