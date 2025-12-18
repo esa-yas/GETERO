@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32406
-- when: 2025-12-18T15:22:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32407
+- when: 2025-12-18T15:57:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants (#6406)
-- checksum: 8a6d2cd9701a3e387626f0a6c7f66464d6bae633cc2acb05ea93825ac6205cd5
+- kind: perf
+- message: perf: Reduce mobile startup frame cost (#6407)
+- checksum: 5d16a582cece20a0bc7df05d4d8c808307811b4b609c2ba8ef9d48725b1585e3
