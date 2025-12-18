@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32404
-- when: 2025-12-18T14:21:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32405
+- when: 2025-12-18T14:56:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: fdf7ac6b29e5052fa53888ee7038d0ae689b9077b814f7aabf0f54fb4a3174ae
+- kind: security
+- message: security: Strengthen tenant isolation integration tests (#6405)
+- checksum: 88af039c61a28a1ddaff0c6a5853585baab679f0e363b22323f7a369a8568458
