@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32384
-- when: 2025-12-18T08:09:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32385
+- when: 2025-12-18T08:20:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies across packages
-- checksum: fbeaf1f935e1acb99d507dbf62a454e54fe8d8d860996f02febb4280d1270cda
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: 10706f6a34232214b7ceeb6186200aacf3f0b7a31840b5455951a4d769a08bc7
