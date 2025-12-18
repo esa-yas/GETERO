@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32381 / 37897
+Progress: 32382 / 37897
 
-- `2025-12-16T23:33:05Z` — **Sofia Park**: test: Expand security regression pack for RBAC
 - `2025-12-17T01:59:39Z` — **Sofia Park**: Update CODEOWNERS for mobile team for multi-tenant path
 - `2025-12-17T03:05:28Z` — **Amira Hassan**: Patch dependency CVE in auth crypto stack with better error codes
 - `2025-12-17T03:49:37Z` — **Hannah Lind**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 32381 / 37897
 - `2025-12-18T05:22:24Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
 - `2025-12-18T06:23:49Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2025-12-18T07:04:28Z` — **Leo Petrov**: Rotate example secrets and document vault usage in API gateway
+- `2025-12-18T07:56:10Z` — **Riley Brooks**: security: Strengthen tenant isolation integration tests behind feature flag
