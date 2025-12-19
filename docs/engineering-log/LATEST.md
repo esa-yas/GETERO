@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32431
-- when: 2025-12-19T15:48:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32432
+- when: 2025-12-19T16:08:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: cac7d601cdc0a58a3d6d105f4bcb9a76d3345a4bed93db585b53711b963b0615
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 0b144ef6d3f59287f9429cbdb471c7b6ab5a168b25a6dcd8305544cb13bbad00
