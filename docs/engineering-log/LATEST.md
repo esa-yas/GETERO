@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32435
-- when: 2025-12-19T17:23:31Z
+- commit_index: 32436
+- when: 2025-12-19T18:13:40Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 after incident review
-- checksum: 4722ce73cb2a9929cf3e1697866b3965d1f58dc37b40a76c16a3dc41f59c7cd8
+- kind: test
+- message: Add Flutter widget tests for login brand after incident review
+- checksum: f7bf3efb2862623b8a990a531467c2417805bf671e38a06f0145cd3a54311bdf
