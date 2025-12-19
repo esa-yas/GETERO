@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32433
-- when: 2025-12-19T16:11:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32434
+- when: 2025-12-19T17:12:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 11ab04cf424457478da79ff0805a9fb8dc5cef83c2e43ea9a89446960d41bc0c
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release in API gateway
+- checksum: d3e55643e394b4ed45226a38262120a18c9bbb1e7e562e1c8ffc3ae911821e0d

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32433 / 37897
+Progress: 32434 / 37897
 
-- `2025-12-18T10:27:47Z` — **Kai Nakamura**: Improve CDN cache headers for web assets
 - `2025-12-18T10:50:30Z` — **Amira Hassan**: test: Expand security regression pack for RBAC with better error codes
 - `2025-12-18T11:28:53Z` — **Amira Hassan**: Finalize production readiness guide after incident review
 - `2025-12-18T11:46:51Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub after incident review
@@ -44,3 +43,4 @@ Progress: 32433 / 37897
 - `2025-12-19T15:48:43Z` — **Ava Chen**: test: Add contract tests for SCIM endpoints
 - `2025-12-19T16:08:32Z` — **Theo Martin**: refactor: Simplify release train documentation structure
 - `2025-12-19T16:11:03Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout
+- `2025-12-19T17:12:59Z` — **Noah Okonkwo**: docs: Update changelog for 4.0 mature release in API gateway
