@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32440
-- when: 2025-12-19T22:41:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32441
+- when: 2025-12-19T22:51:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration behind feature flag
-- checksum: 7bb7ea22f29b901577c5db8a75cbeca076ad2da2b8670a74ac7ae177f42d4944
+- kind: refactor
+- message: refactor: Simplify release train documentation structure behind feature flag
+- checksum: ad0e234caca76218f3ed025b7aa251b76837ce01e2067610414024c5b6047eaa
