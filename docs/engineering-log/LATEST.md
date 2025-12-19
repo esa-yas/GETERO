@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32416
-- when: 2025-12-19T07:16:52Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32417
+- when: 2025-12-19T07:21:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: db981a039079778c17bb670561e5836f49850c679b9cdaed60503bf37605cbc4
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 9270d38600c5fcd6907086a9360c1f08689365743d25683009d780509c778be0
