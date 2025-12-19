@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32426
-- when: 2025-12-19T12:48:29Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32427
+- when: 2025-12-19T13:39:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets (#6426)
-- checksum: 5510a96f57b44cdd91c822727e5343b54f32a6c5a4ca87d9e15d5eec56acd99c
+- kind: feat
+- message: Add customer success health scores for multi-tenant path
+- checksum: ba1ac032ff85e268432fd01c1fa4dadd3cecfa2f6b7d78e005893e604467f262
