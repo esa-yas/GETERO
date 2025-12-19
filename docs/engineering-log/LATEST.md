@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32432
-- when: 2025-12-19T16:08:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32433
+- when: 2025-12-19T16:11:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 0b144ef6d3f59287f9429cbdb471c7b6ab5a168b25a6dcd8305544cb13bbad00
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 11ab04cf424457478da79ff0805a9fb8dc5cef83c2e43ea9a89446960d41bc0c
