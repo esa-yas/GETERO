@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32428
-- when: 2025-12-19T14:28:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32429
+- when: 2025-12-19T14:38:48Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 behind feature flag
-- checksum: e7ba2d9e43a94b2a8e243fa2559baf9ca64e1f4585575c1b475a9bce5e3cba96
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: f9eceda7b193ba74b76b212d7037b7c780758b1df7547b9084146de79f33c25a
