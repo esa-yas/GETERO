@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32422
-- when: 2025-12-19T10:12:49Z
+- commit_index: 32423
+- when: 2025-12-19T10:40:35Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: 038baa34c208db14afb059739ac4cc2d17ac246cc58a40635c19501045398ab2
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub after incident review
+- checksum: d9050565012478b439ff719cd79b4dcd5bcbd1be171e69da5d75e7b6dc5fade9
