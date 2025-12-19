@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32438
-- when: 2025-12-19T20:25:22Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32439
+- when: 2025-12-19T22:29:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints behind feature flag
-- checksum: 69f42b3500c9e363ecf1d7100258d4e4bb21fe276794ab1c43c3e8f971cdecdf
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: c5bb6d842085b7d09a837acb6956b8a79d61ec57adad6b23da4bf46eb92ba064
