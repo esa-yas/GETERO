@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32436
-- when: 2025-12-19T18:13:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32437
+- when: 2025-12-19T19:00:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand after incident review
-- checksum: f7bf3efb2862623b8a990a531467c2417805bf671e38a06f0145cd3a54311bdf
+- kind: feat
+- message: feat: Add mobile CRM customer list screens across packages
+- checksum: dd6672341ff97b8e4025e50170e3a90b1796e30fee45e4f7d705b2842c66fada
