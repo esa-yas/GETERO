@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32441
-- when: 2025-12-19T22:51:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32442
+- when: 2025-12-20T04:23:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure behind feature flag
-- checksum: ad0e234caca76218f3ed025b7aa251b76837ce01e2067610414024c5b6047eaa
+- kind: fix
+- message: Fix duplicate push notification delivery across packages
+- checksum: ae1c5b035a720e20ff8a46f6a07c120510ac3c591a8fb049b67c44a9be2a2c27
