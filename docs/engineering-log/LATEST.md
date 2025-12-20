@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32442
-- when: 2025-12-20T04:23:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32443
+- when: 2025-12-20T07:32:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery across packages
-- checksum: ae1c5b035a720e20ff8a46f6a07c120510ac3c591a8fb049b67c44a9be2a2c27
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks after incident review
+- checksum: a31a32f5508bac77fd4b6ab810bc1308ab7f16a1ac0ff49f5ff47a27b5e95a21
