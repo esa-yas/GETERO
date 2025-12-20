@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32446
-- when: 2025-12-20T14:02:23Z
+- commit_index: 32447
+- when: 2025-12-20T14:16:19Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings in API gateway
-- checksum: ea9e5ae3e3b9a53d5989112ae4d3d7a258ff1f96907c0959d8bc2ea9cb96cbed
+- kind: refactor
+- message: refactor: Simplify release train documentation structure with better error codes
+- checksum: ef4f783076ca47728e810f9e314243bca22764fbc42f68fb67be04964aafedfa
