@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32459
-- when: 2025-12-21T19:28:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32460
+- when: 2025-12-21T21:30:57Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect after incident review
-- checksum: 6655b79d571a80bcf3bb3771877c5e768ec9f284c7002a026d3fbbcc3ca23f10
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: c1ec0deb757a2cd644167cc082e97c46488a6fd6ce50728f756373e2195ef51b
