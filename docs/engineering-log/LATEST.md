@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32455
-- when: 2025-12-21T08:47:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32456
+- when: 2025-12-21T14:59:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 0e60463f864cd2dbac652eb4a6b9af1b081208800d78d25670ac49d7299be277
+- kind: fix
+- message: Fix animation jank on analytics charts behind feature flag
+- checksum: b0f1d3010fcab168e27d59c9b418e0b766d4113cc3adc30eaa29991cb2ebbb20
