@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32462
-- when: 2025-12-22T07:22:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32463
+- when: 2025-12-22T09:39:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release behind feature flag
-- checksum: 2754083ea6b5b6959996ee129267bed16ce9c3f8cf2da363481d86d3855adad9
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 0bbd1607c37d12b30c0325cbc1f8274577a76a989df4ce8bdc919eb29f0768a7
