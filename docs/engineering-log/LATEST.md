@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32479
-- when: 2025-12-22T19:37:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32480
+- when: 2025-12-22T20:47:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 after incident review
-- checksum: 05ead256b3e3f93a75cc75d1193d8d396f67733f8408f1bfec4d0b62e0ce311a
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: b9a539fa6710b240f7db91385392b156485a6693485ab672d85feddf2c332b19
