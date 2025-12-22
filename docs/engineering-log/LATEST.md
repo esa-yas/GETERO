@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32461
-- when: 2025-12-22T00:58:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32462
+- when: 2025-12-22T07:22:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect (#6461)
-- checksum: a9b63f8387a570ae2ed3c0f8a6cbed868d6a637ed470993c42b126019cb69012
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release behind feature flag
+- checksum: 2754083ea6b5b6959996ee129267bed16ce9c3f8cf2da363481d86d3855adad9
