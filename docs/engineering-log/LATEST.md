@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32474
-- when: 2025-12-22T15:50:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32475
+- when: 2025-12-22T15:52:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: refactor
-- message: Consolidate entitlement checks across modules in API gateway
-- checksum: 45b4d870dc2a1fd18b3f3e845b290bcb3cc69f43673d9eac10618fddd73d609e
+- message: refactor: Refactor mobile networking interceptors after incident review
+- checksum: ff2e8add5c122e9606031d4fcefa76ab5c24d145baecbbe375f8b4be0213d882
