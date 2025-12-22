@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32472
-- when: 2025-12-22T13:04:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32473
+- when: 2025-12-22T14:30:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release (#6472)
-- checksum: a81e84ba9a18e8df6344a7632e2dc6855c1ebe499689fc93a0d4c8a29773d3ce
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: d432bb5de53051a45e2b474044efecb1f73ac9072f8dbc649dc63358e5337444
