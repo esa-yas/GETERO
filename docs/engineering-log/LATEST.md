@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32464
-- when: 2025-12-22T10:04:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32465
+- when: 2025-12-22T10:29:55Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 0b802d42b7509eadcded556147f297c75fa8636fb449ec546e3c6ddf334af9be
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: c07d6a4dfc57caf9f090ce6eebfd97e61d598d92273030ee618bba57b682d4e9
