@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32473
-- when: 2025-12-22T14:30:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32474
+- when: 2025-12-22T15:50:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: d432bb5de53051a45e2b474044efecb1f73ac9072f8dbc649dc63358e5337444
+- kind: refactor
+- message: Consolidate entitlement checks across modules in API gateway
+- checksum: 45b4d870dc2a1fd18b3f3e845b290bcb3cc69f43673d9eac10618fddd73d609e
