@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32475
-- when: 2025-12-22T15:52:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32476
+- when: 2025-12-22T16:37:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors after incident review
-- checksum: ff2e8add5c122e9606031d4fcefa76ab5c24d145baecbbe375f8b4be0213d882
+- kind: fix
+- message: fix: Fix duplicate push notification delivery behind feature flag
+- checksum: 9d8e88fb372532c45c3c725de4645d11c5b665023213e1dba8252370d4fbe9db
