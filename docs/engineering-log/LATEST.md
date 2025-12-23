@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32516
-- when: 2025-12-23T18:27:30Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32517
+- when: 2025-12-23T20:01:38Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path across packages
-- checksum: aa8f48ab81fe990b611bcca2bcc9be6aceeaad71af05b37302b7328de4d15a85
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 07bbc28991f89bd87bb49a6dcfabaa6c249ba97aa76b8ff30a33413de83c13e9
