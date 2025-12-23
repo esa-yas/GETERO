@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32501 / 37897
+Progress: 32502 / 37897
 
-- `2025-12-22T07:22:44Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release behind feature flag
 - `2025-12-22T09:39:43Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout after incident review
 - `2025-12-22T10:04:53Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints
 - `2025-12-22T10:29:55Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 32501 / 37897
 - `2025-12-23T12:49:15Z` — **Elena Rossi**: Fix duplicate push notification delivery (#6499)
 - `2025-12-23T13:08:06Z` — **Jonah Blake**: Patch dependency CVE in auth crypto stack
 - `2025-12-23T13:38:56Z` — **Marcus Webb**: chore: Bump infrastructure base images in API gateway
+- `2025-12-23T13:40:11Z` — **Leo Petrov**: fix: Fix animation jank on analytics charts for multi-tenant path

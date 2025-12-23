@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32501
-- when: 2025-12-23T13:38:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32502
+- when: 2025-12-23T13:40:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images in API gateway
-- checksum: 5c81c0f0e87a984278b32d36504b1f9eda41cd442a96591a8b04a96ea172da27
+- kind: fix
+- message: fix: Fix animation jank on analytics charts for multi-tenant path
+- checksum: bf9f5eb6f57b88ac410dfe98e15ebfa74c7226bf97924646d196c6693d84c93b
