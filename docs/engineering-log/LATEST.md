@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32487
-- when: 2025-12-23T07:02:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32488
+- when: 2025-12-23T07:51:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming across packages
-- checksum: 057c2d5462b926ef9a64bc9d9c72199ed397bff800d8111fa9c97acc76a404e0
+- kind: test
+- message: test: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 7f4a714afeb230e1847f88cb27f508308db9ad83f3c269e272207fbc06e2df3a
