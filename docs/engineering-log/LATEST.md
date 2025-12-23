@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32498
-- when: 2025-12-23T12:20:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32499
+- when: 2025-12-23T12:49:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards across packages
-- checksum: 327a2a4ac78ff873e80fb89a64e476c648d920bbe56fe1c356bf6636d59fd16b
+- kind: fix
+- message: Fix duplicate push notification delivery (#6499)
+- checksum: a635b6da12a0d41bd8dbc7ebc58ddeb47d179e8cf8be3bb9f03ec77c85ba1bcc
