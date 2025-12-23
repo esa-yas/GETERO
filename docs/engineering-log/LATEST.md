@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32485
-- when: 2025-12-23T03:41:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32486
+- when: 2025-12-23T06:47:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: dc07bceb0da17dfa774363a2c342c560b73dfdafb25ce05cf996a9819735c79a
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 2e5598727712b6fbc901db87439c68dde2b5923133404c50a6fef2babcf8b254
