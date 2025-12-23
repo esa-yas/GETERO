@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32510
-- when: 2025-12-23T16:36:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32511
+- when: 2025-12-23T17:20:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 5a10b4c59e4290e941f36782e6e28f38b4e048478972aa8bc5cc72143e9d2bff
+- kind: fix
+- message: Fix export job memory spike on large tenants across packages
+- checksum: 10199ca849458d0ade26a044e7cb4a90e1a2bb2cf66ac4ee2d8e4af8769e6054
