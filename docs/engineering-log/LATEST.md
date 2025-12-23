@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32481
-- when: 2025-12-22T21:41:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32482
+- when: 2025-12-23T00:53:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts behind feature flag
-- checksum: 285e7313984c8a38e6c3437c46f7d2b3c555a9860218afe61c0a04c395723925
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub with better error codes
+- checksum: f1ef4dd7975fc2c02133d1aa2a9447b480006a1cb90f9f6b8756735dc2461f8c
