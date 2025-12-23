@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32507
-- when: 2025-12-23T16:13:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32508
+- when: 2025-12-23T16:15:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost with better error codes
-- checksum: 299603ca710c12d5fe390c6f62653b9616b0d8bf760f25d68532ea8443fc172d
+- kind: feat
+- message: Add chaos testing hooks for notification bus behind feature flag
+- checksum: 7bc3c04f5ba0731777f28050b959f9b6cf54d67ee05a35e79a7b3c3a73c9bed4
