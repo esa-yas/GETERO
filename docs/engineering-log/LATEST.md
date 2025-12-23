@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32484
-- when: 2025-12-23T01:38:31Z
+- commit_index: 32485
+- when: 2025-12-23T03:41:22Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: f8fd8bd7539cc5c49d962426c913b75de39b246e084a816ffc0bc987276fd4bb
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: dc07bceb0da17dfa774363a2c342c560b73dfdafb25ce05cf996a9819735c79a
