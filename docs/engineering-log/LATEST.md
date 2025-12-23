@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32491
-- when: 2025-12-23T08:59:57Z
+- commit_index: 32492
+- when: 2025-12-23T09:36:45Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile
-- checksum: 5a8c170f3a25a9c45dc0dcc2eba66c1d2a6642be64749f3577df7237296d4068
+- kind: refactor
+- message: refactor: Simplify release train documentation structure after incident review
+- checksum: 161110730706839fe0bd1a5e94ca2d0eb2daa735b4d43adbbbb682084c98444b
