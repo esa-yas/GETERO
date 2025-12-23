@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32500
-- when: 2025-12-23T13:08:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32501
+- when: 2025-12-23T13:38:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack
-- checksum: b48cbf631166aaa2774135ba60ae0a884f72c638a5cf31a65bbfb6ff7d3838dd
+- kind: chore
+- message: chore: Bump infrastructure base images in API gateway
+- checksum: 5c81c0f0e87a984278b32d36504b1f9eda41cd442a96591a8b04a96ea172da27
