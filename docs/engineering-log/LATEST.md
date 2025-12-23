@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32496
-- when: 2025-12-23T11:40:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32497
+- when: 2025-12-23T12:08:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: fa73a1566ed15673ce95e34f00f303b5102e2875ef596cf98471670f99816997
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants with better error codes
+- checksum: 2f2982c031741e882c04676384447c8ffd4c8747412aca80a06f8c198b2ad6b9
