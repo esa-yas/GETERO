@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32509
-- when: 2025-12-23T16:23:39Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32510
+- when: 2025-12-23T16:36:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: 2b5c0978c593e0e4c68cb004e378d8417f66c76424242c622ee6533206fd7fa7
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 5a10b4c59e4290e941f36782e6e28f38b4e048478972aa8bc5cc72143e9d2bff
