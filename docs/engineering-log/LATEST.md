@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32511
-- when: 2025-12-23T17:20:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32512
+- when: 2025-12-23T17:49:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants across packages
-- checksum: 10199ca849458d0ade26a044e7cb4a90e1a2bb2cf66ac4ee2d8e4af8769e6054
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: bf0ce3e7833643d877e79077c65a288dc71f929fc42db8a0b5e50895772c5e0c
