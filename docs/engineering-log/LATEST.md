@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32528
-- when: 2025-12-24T10:26:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32529
+- when: 2025-12-24T10:52:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: a9ded89ad217e1cdc2543d778135cb67c00c28d62d49530a550d86ee34de13b6
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: fe14624848aadbe4aa3023dd261dca899f3fe9352e22fbde82472703f0f4ff4c
