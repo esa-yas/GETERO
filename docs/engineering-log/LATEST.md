@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32533
-- when: 2025-12-24T12:55:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32534
+- when: 2025-12-24T13:52:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage for multi-tenant path
-- checksum: b75b2bcb88371b0fcbe2dfcb6263c1b1bfb21e1c6b22b566a32f67f40d19c526
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 967425974f2322bfcce7804473a0570560857b1a570df87e5ac0c7d1d530d8db
