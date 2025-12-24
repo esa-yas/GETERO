@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32538
-- when: 2025-12-24T17:57:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32539
+- when: 2025-12-24T18:01:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 43f7315d71292d6e376e3c81f97d0467f260c6e96572adde8bad58be3c80c247
+- kind: security
+- message: Enforce step-up auth for role elevation with better error codes
+- checksum: 58fb85b4598c7792010840a6af6ddce890c4db865cccadcdc2820537896b7ee4
