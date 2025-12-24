@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32541
-- when: 2025-12-24T18:26:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32542
+- when: 2025-12-24T18:56:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC across packages
-- checksum: 44026862e0153a914d3a4417a82e0d1b1b1c5c0e446369ab0c9fe49e7d0269ef
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: 7491aae2ff50a5648977afaa88f0bfbfa4ad2b59d547fe1df2a531c1be6e8d47
