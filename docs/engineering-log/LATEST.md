@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32529
-- when: 2025-12-24T10:52:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32530
+- when: 2025-12-24T11:33:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: fe14624848aadbe4aa3023dd261dca899f3fe9352e22fbde82472703f0f4ff4c
+- kind: fix
+- message: fix: Fix animation jank on analytics charts for multi-tenant path
+- checksum: 2dc5233a623c87a9590e25636a404eca3393d4e4cc768278d31affa0db6f3eaa
