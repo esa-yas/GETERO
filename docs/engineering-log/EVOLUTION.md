@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32536 / 37897
+Progress: 32537 / 37897
 
-- `2025-12-23T12:08:11Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants with better error codes
 - `2025-12-23T12:20:08Z` — **Priya Nair**: Add mobile offline cache for task boards across packages
 - `2025-12-23T12:49:15Z` — **Elena Rossi**: Fix duplicate push notification delivery (#6499)
 - `2025-12-23T13:08:06Z` — **Jonah Blake**: Patch dependency CVE in auth crypto stack
@@ -44,3 +43,4 @@ Progress: 32536 / 37897
 - `2025-12-24T13:52:05Z` — **Hannah Lind**: refactor: Consolidate entitlement checks across modules
 - `2025-12-24T15:01:22Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes
 - `2025-12-24T15:21:43Z` — **Hannah Lind**: Add Flutter widget tests for login brand for multi-tenant path
+- `2025-12-24T16:57:51Z` — **Riley Brooks**: Fix mobile deep-link auth redirect
