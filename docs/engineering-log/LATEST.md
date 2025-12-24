@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32531
-- when: 2025-12-24T11:58:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32532
+- when: 2025-12-24T12:24:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints with better error codes
-- checksum: 8df512ae5edaec69bc35857890231d05913f4e5094570c5a55b7f88e20fb4018
+- kind: chore
+- message: Upgrade Flutter SDK constraints behind feature flag
+- checksum: fbb42597299cd23d1ccbe223089dda1147677fba6b21ff00568f3af485b3e900
