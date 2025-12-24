@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32527
-- when: 2025-12-24T09:12:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32528
+- when: 2025-12-24T10:26:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints (#6527)
-- checksum: 8b359e45a3550d463a1e6ed5e02554e114a0be8179fc30ca72fab5d4f5816d0a
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: a9ded89ad217e1cdc2543d778135cb67c00c28d62d49530a550d86ee34de13b6
