@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32523
-- when: 2025-12-24T08:27:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32524
+- when: 2025-12-24T08:34:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 299b1ebd2e4c4a06bda721b42ba02bf73af2d73bd18ad14d9697b3d68127f115
+- kind: refactor
+- message: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: 1a050f43b5e112552421359b3e78fe3b40779f25edf69acd7af8320e4d68611f
