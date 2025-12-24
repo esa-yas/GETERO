@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32545
-- when: 2025-12-24T20:35:02Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32546
+- when: 2025-12-24T20:57:06Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan across packages
-- checksum: d0efe4d965087ffe64dfc82bb12467ec41885f5b8e5e04c60cbfe0e521360596
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 652407c45c67964e0e2717dc0d801869da568102091899c40638c66330908214
