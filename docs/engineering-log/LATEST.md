@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32532
-- when: 2025-12-24T12:24:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32533
+- when: 2025-12-24T12:55:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints behind feature flag
-- checksum: fbb42597299cd23d1ccbe223089dda1147677fba6b21ff00568f3af485b3e900
+- kind: security
+- message: security: Rotate example secrets and document vault usage for multi-tenant path
+- checksum: b75b2bcb88371b0fcbe2dfcb6263c1b1bfb21e1c6b22b566a32f67f40d19c526
