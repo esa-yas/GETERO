@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32534 / 37897
+Progress: 32535 / 37897
 
-- `2025-12-23T11:08:01Z` — **Hannah Lind**: security: Enforce step-up auth for role elevation for multi-tenant path
 - `2025-12-23T11:40:12Z` — **Hannah Lind**: feat: Add production readiness checklist automation
 - `2025-12-23T12:08:11Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants with better error codes
 - `2025-12-23T12:20:08Z` — **Priya Nair**: Add mobile offline cache for task boards across packages
@@ -44,3 +43,4 @@ Progress: 32534 / 37897
 - `2025-12-24T12:24:54Z` — **Amira Hassan**: Upgrade Flutter SDK constraints behind feature flag
 - `2025-12-24T12:55:49Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2025-12-24T13:52:05Z` — **Hannah Lind**: refactor: Consolidate entitlement checks across modules
+- `2025-12-24T15:01:22Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes
