@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32558
-- when: 2025-12-25T13:46:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32559
+- when: 2025-12-25T14:16:00Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery behind feature flag
-- checksum: cf79111b25713ec21d2119396c46467630c854ee7714fac6b26bd3c9fb5629d7
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: de171187746ca9bf6a59b408ac60cb7a40325eda5aa93ad203da4cdbbb2b41de
