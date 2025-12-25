@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32575
-- when: 2025-12-25T20:01:25Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32576
+- when: 2025-12-25T20:12:16Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery behind feature flag
-- checksum: e32d10d23e78bc5c909e3f833a62f5281123e5bb8e9a0edd15572c0e55c7680c
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 8a4729e4d958e54ae0f9e394a525ebdde8a910d457433b0509884a8d65defa46
