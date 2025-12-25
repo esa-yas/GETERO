@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32567
-- when: 2025-12-25T16:32:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32568
+- when: 2025-12-25T17:30:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores across packages
-- checksum: b5b88f983a4f91c31020ee8a3243cd92dd64b678243e41d3cfffe1ca8e9f6bd3
+- kind: refactor
+- message: refactor: Normalize observability label cardinality after incident review
+- checksum: 8020b60f56d21fef6794adaa5dc7ba31bdb96da3012f619960e102f736f22d3e
