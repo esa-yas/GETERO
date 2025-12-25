@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32561
-- when: 2025-12-25T14:43:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32562
+- when: 2025-12-25T14:45:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality across packages
-- checksum: 76063632e9eab8fb1a1e00255d63d5907fe3318bd629cfc039a93f51592d8373
+- kind: security
+- message: Strengthen tenant isolation integration tests
+- checksum: 9462386449f5d99dc397ad853d6fe0c7c8e0f816fd6a71bf3a59db911a7f98c0
