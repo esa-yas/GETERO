@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32555
-- when: 2025-12-25T12:55:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32556
+- when: 2025-12-25T13:06:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: e6cbfbb89d90fc18cc8068cd76e588dad0adc1b0628acbf3356b74d66cdd67c0
+- kind: test
+- message: test: Add e2e smoke for production compose profile for multi-tenant path
+- checksum: 77727dd44e92aa808e7caa7c6527a3912b68006e0c9d963c04c93737fc0d748b
