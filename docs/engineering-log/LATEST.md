@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32557
-- when: 2025-12-25T13:15:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32558
+- when: 2025-12-25T13:46:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions for multi-tenant path
-- checksum: 71723e90753e75fc55154d752352f170bf731886a7dc19bb1636f6146d89c3a8
+- kind: fix
+- message: Fix duplicate push notification delivery behind feature flag
+- checksum: cf79111b25713ec21d2119396c46467630c854ee7714fac6b26bd3c9fb5629d7
