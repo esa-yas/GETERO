@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32571
-- when: 2025-12-25T18:23:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32572
+- when: 2025-12-25T18:37:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: 17520b14a85e8d977001b09c17cddf2d117c34cb549246daf88c540351e64c07
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile in API gateway
+- checksum: d69d9b4c4cd6d92e32230b57cb871f65ce32528274cd5aeda12c8ac4317aa72f
