@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32560
-- when: 2025-12-25T14:32:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32561
+- when: 2025-12-25T14:43:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 20c7136e26e7be23c3e82827f0b8b8458f31b8fd127bb8998bd7e397f8239352
+- message: refactor: Normalize observability label cardinality across packages
+- checksum: 76063632e9eab8fb1a1e00255d63d5907fe3318bd629cfc039a93f51592d8373
