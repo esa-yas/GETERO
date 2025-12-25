@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32578
-- when: 2025-12-25T23:17:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32579
+- when: 2025-12-25T23:26:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 765bfc5261f7e6d992463e65fd2362f6a2f743d70832e2c66dfc3e3546ef8357
+- message: fix: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: ac156994e62d82ac84872c04c1d720efef948808a9ba751fa3e2ae653ed25079
