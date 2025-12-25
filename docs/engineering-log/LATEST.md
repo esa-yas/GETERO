@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32574
-- when: 2025-12-25T19:17:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32575
+- when: 2025-12-25T20:01:25Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow (#6574)
-- checksum: 62bcb5f70e13995db8f1eef1c252cf00c40b5bb9c27babeed0e2155045603e21
+- kind: fix
+- message: fix: Fix duplicate push notification delivery behind feature flag
+- checksum: e32d10d23e78bc5c909e3f833a62f5281123e5bb8e9a0edd15572c0e55c7680c
