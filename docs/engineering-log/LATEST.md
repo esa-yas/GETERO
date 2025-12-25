@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32573
-- when: 2025-12-25T18:46:45Z
+- commit_index: 32574
+- when: 2025-12-25T19:17:43Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 2be02ba1f673d2910881fdcebe2e98ef0ad3961782dd758c0e0b46f9617500ce
+- message: feat: Add Flutter mobile authentication flow (#6574)
+- checksum: 62bcb5f70e13995db8f1eef1c252cf00c40b5bb9c27babeed0e2155045603e21
