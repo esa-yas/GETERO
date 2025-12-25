@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32548
-- when: 2025-12-25T00:01:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32549
+- when: 2025-12-25T03:14:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost across packages
-- checksum: 95693c2beb8f87545083e28bf10439c4a70beb214ec3c6702045d3a2d5ece7c8
+- kind: test
+- message: Add e2e smoke for production compose profile with better error codes
+- checksum: 805a44f2bdcdc55986be4e0cb798e4d00aa17d49ae2c3944d6a026d9aadbf02d
