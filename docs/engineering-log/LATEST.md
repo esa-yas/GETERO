@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32602
-- when: 2025-12-26T16:31:44Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32603
+- when: 2025-12-26T16:44:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan in API gateway
-- checksum: 859357d0549acbfaeee75c416a95d9e05581ea52a87cb76f87a5a5e8fdc9ed2e
+- kind: chore
+- message: Upgrade Flutter SDK constraints after incident review
+- checksum: 7f16e1cf1e1ca6c7fbfd81a70be0b0de0dc6a6557b93510f39e7060718ceb926
