@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32584
-- when: 2025-12-26T01:59:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32585
+- when: 2025-12-26T02:17:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile
-- checksum: 90813190e05491a012d3af686bcb57f4ed21f90e632f6bf34c780851a6667867
+- kind: chore
+- message: Align semantic version to 4.0.0 with better error codes
+- checksum: 595ae3c42e1bb11bf656375651ad8c76028c0cf4d37808a874e953209ebfa5ee
