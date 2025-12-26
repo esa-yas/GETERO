@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32595
-- when: 2025-12-26T11:26:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32596
+- when: 2025-12-26T11:31:50Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens for multi-tenant path
-- checksum: 643f2b8672eff7586c9ddb22729dddf2539314fa77039a24e501868438e22faa
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming (#6596)
+- checksum: 5e3f9ed2fbcd381ed73ac68ebc6f29e94daf1ed6dee43b99016b342bd1ace56f
