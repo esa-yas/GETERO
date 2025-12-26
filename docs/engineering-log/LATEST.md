@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32592
-- when: 2025-12-26T10:38:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32593
+- when: 2025-12-26T11:01:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks after incident review
-- checksum: c4b9a382b67c11dcec0f233ea5b79e5569dbfd8b2750369dba21ef5e0a7718b0
+- kind: security
+- message: Enforce step-up auth for role elevation with better error codes
+- checksum: 7951e9746cff04104a161995ad9c478cb56d0358c83b31c66a33d9f274cbf752
