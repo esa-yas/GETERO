@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32586
-- when: 2025-12-26T04:17:24Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32587
+- when: 2025-12-26T05:59:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: 304b356f6ec4149c507782fa4920a149b38c1f02dd4d457aaefe17573b241d8c
+- kind: chore
+- message: Update CODEOWNERS for mobile team after incident review
+- checksum: eb788120c824c0f14745a6fe930bb1fd4897f35647c516bb338ebccca688f8fa
