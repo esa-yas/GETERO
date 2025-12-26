@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32585
-- when: 2025-12-26T02:17:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32586
+- when: 2025-12-26T04:17:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 with better error codes
-- checksum: 595ae3c42e1bb11bf656375651ad8c76028c0cf4d37808a874e953209ebfa5ee
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 304b356f6ec4149c507782fa4920a149b38c1f02dd4d457aaefe17573b241d8c
