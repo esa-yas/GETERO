@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32589
-- when: 2025-12-26T07:18:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32590
+- when: 2025-12-26T07:37:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: 811abae16ac156327dad7e3b4882bef21844a4cbafc6653a109759aaa966d794
+- kind: test
+- message: Add e2e smoke for production compose profile (#6590)
+- checksum: 2de4c2f5ed8885f46524585914ee8bf630b83347677163abcb01d24295075ef8
