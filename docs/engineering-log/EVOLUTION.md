@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32608 / 37897
+Progress: 32609 / 37897
 
-- `2025-12-25T17:43:38Z` — **Leo Petrov**: refactor: Simplify release train documentation structure across packages
 - `2025-12-25T18:04:04Z` — **Leo Petrov**: Add session device management policies
 - `2025-12-25T18:23:39Z` — **Leo Petrov**: Bump infrastructure base images
 - `2025-12-25T18:37:21Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile in API gateway
@@ -44,3 +43,4 @@ Progress: 32608 / 37897
 - `2025-12-26T17:24:25Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints
 - `2025-12-26T17:36:08Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes
 - `2025-12-26T17:41:13Z` — **Riley Brooks**: feat: Add mobile offline cache for task boards
+- `2025-12-26T18:04:17Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release (#6609)

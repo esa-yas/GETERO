@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32608
-- when: 2025-12-26T17:41:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32609
+- when: 2025-12-26T18:04:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: 3e8d452d5c280fbf5ffd9ae3babf9f7af6ce0ed400f2bb010e11cf02531a5686
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release (#6609)
+- checksum: ec1a5f226655acd9a0d35a159a733bfaae4692d4873ca74258c944dd084dba8f
