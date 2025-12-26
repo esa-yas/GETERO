@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32599
-- when: 2025-12-26T12:27:55Z
+- commit_index: 32600
+- when: 2025-12-26T13:25:52Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation in API gateway
-- checksum: ee9c91f88a570ab71b460a1b07f32a4a167a893a56e99591b12806b462e8f863
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 6174892e5a590979893a91c96024c098d3a7d0fa9ae4053dc6a642f9b65e95bf
