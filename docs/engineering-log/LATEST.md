@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32591
-- when: 2025-12-26T08:35:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32592
+- when: 2025-12-26T10:38:28Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: 9f059aa9bddcc51966929904717e230e5953647e3de39cb76b8794351801f145
+- kind: feat
+- message: Add certificate PDF render pipeline hooks after incident review
+- checksum: c4b9a382b67c11dcec0f233ea5b79e5569dbfd8b2750369dba21ef5e0a7718b0
