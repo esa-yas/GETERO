@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32614 / 37897
+Progress: 32615 / 37897
 
-- `2025-12-25T20:01:25Z` — **Grace Osei**: fix: Fix duplicate push notification delivery behind feature flag
 - `2025-12-25T20:12:16Z` — **Jonah Blake**: Add advanced rate limit tiers per plan
 - `2025-12-25T20:36:36Z` — **Leo Petrov**: Fix duplicate push notification delivery in API gateway
 - `2025-12-25T23:17:28Z` — **Jonah Blake**: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 32614 / 37897
 - `2025-12-26T19:13:20Z` — **Elena Rossi**: security: Rotate example secrets and document vault usage across packages
 - `2025-12-26T19:32:00Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout
 - `2025-12-26T22:18:10Z` — **Noah Okonkwo**: Enforce step-up auth for role elevation
+- `2025-12-26T23:09:37Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes across packages

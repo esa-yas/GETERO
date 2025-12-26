@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32614
-- when: 2025-12-26T22:18:10Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32615
+- when: 2025-12-26T23:09:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: ffbc1e28899cfde8028e96d16d5e3a0fc07fffcb7452a74eacf210c24aa04548
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: 261a5e42d9a50c8ba5366ed858f794f3ae5a11f7f6511d01de45a9433d5f2b8e
