@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32615
-- when: 2025-12-26T23:09:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32616
+- when: 2025-12-26T23:36:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes across packages
-- checksum: 261a5e42d9a50c8ba5366ed858f794f3ae5a11f7f6511d01de45a9433d5f2b8e
+- kind: test
+- message: Add Flutter widget tests for login brand with better error codes
+- checksum: 6a6503964479deba0331cea82e6561cba5484a87f1b285671df269adcaa18f02
