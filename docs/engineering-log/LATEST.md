@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32606
-- when: 2025-12-26T17:24:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32607
+- when: 2025-12-26T17:36:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: 6033128f6088691d2292be837ce70d1417706e28b3c283c3c0b5dbd074358f91
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 4bf9a165a7bb8a42459fcb74bf3221ddfc8c0665bd617f44e97cce16b151b291
