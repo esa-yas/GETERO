@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32628 / 37897
+Progress: 32629 / 37897
 
-- `2025-12-26T07:18:36Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan
 - `2025-12-26T07:37:14Z` — **Leo Petrov**: Add e2e smoke for production compose profile (#6590)
 - `2025-12-26T08:35:05Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile
 - `2025-12-26T10:38:28Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks after incident review
@@ -44,3 +43,4 @@ Progress: 32628 / 37897
 - `2025-12-27T18:33:26Z` — **Elena Rossi**: test: Expand security regression pack for RBAC across packages
 - `2025-12-27T18:56:24Z` — **Jonah Blake**: Add bulk data export jobs with audit trail after incident review
 - `2025-12-27T19:11:46Z` — **Leo Petrov**: feat: Add mobile offline cache for task boards behind feature flag
+- `2025-12-27T20:46:35Z` — **Leo Petrov**: Upgrade Flutter SDK constraints across packages
