@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32625
-- when: 2025-12-27T17:57:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32626
+- when: 2025-12-27T18:33:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: a76c20bc36e1eba591a0d42ffe33f669a5b1fecefce44d8ec23b24fdc55702d7
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: e9f47c5944335b769aba44c916187d2afee9d0ad7b74a30bc2d91b344f8a3676
