@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32619
-- when: 2025-12-27T12:52:34Z
+- commit_index: 32620
+- when: 2025-12-27T13:00:41Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost across packages
-- checksum: 70c17d88b6e0bd52b2a78d51fc1bc8d1796b75f64e60c800e9c2c2c4e970b08a
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: bfdd51af60f7ddf44abd53ed439df0f0cf979190a09b8057dc3f20b475ee39f4
