@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32629
-- when: 2025-12-27T20:46:35Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32630
+- when: 2025-12-27T21:54:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints across packages
-- checksum: 334d45bdf5ed0de9ce82bfbf498eefdacc08b7e893450ae1e2d1aca073801630
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 90862f54112e41689f1f1c51475c70fc06ff7625d5378ec85eba65f201ed7cbb
