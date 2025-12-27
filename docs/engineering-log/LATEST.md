@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32622
-- when: 2025-12-27T14:04:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32623
+- when: 2025-12-27T14:41:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release across packages
-- checksum: 0efa749bd2ea9d6231a3e20d92dc7c091b610ab800601b0a6af81c226cd13836
+- kind: feat
+- message: Add Flutter mobile authentication flow
+- checksum: 7e259621e0d52fd9aff51766473d7ed403bcc91d1b3347ba32a45529eb2456d4
