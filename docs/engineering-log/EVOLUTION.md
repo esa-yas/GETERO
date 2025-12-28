@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32643 / 37897
+Progress: 32644 / 37897
 
-- `2025-12-26T16:48:18Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
 - `2025-12-26T16:55:08Z` — **Amira Hassan**: Add contract tests for SCIM endpoints with better error codes
 - `2025-12-26T17:24:25Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints
 - `2025-12-26T17:36:08Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 32643 / 37897
 - `2025-12-28T11:05:45Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-12-28T12:40:48Z` — **Marcus Webb**: Refactor mobile networking interceptors
 - `2025-12-28T17:06:16Z` — **Sofia Park**: Simplify release train documentation structure across packages
+- `2025-12-28T20:28:23Z` — **Sofia Park**: fix: Fix duplicate push notification delivery
