@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32632
-- when: 2025-12-28T00:24:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32633
+- when: 2025-12-28T01:37:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: 0ae645307d64fa9edabd6a456803e3197b6e9ee8f2386a4113c51d8cdebfc32a
+- kind: test
+- message: Add chaos suite for redis failover path across packages
+- checksum: b1e00baab9ef09c10bf7d9c3bcb6e7a0808d1ef6ecfd680c73eb4a04948b6a54
