@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32642
-- when: 2025-12-28T12:40:48Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32643
+- when: 2025-12-28T17:06:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: e2a5bb524c31b7ea55e50ecfdd19bd0107c5dd83a1c405c82c6323a593e18457
+- message: Simplify release train documentation structure across packages
+- checksum: 2ec3a1ba40da132d1c11aaad9ab34fdf685553960e0061dfa9726ba6142d75c8
