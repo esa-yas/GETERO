@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32640 / 37897
+Progress: 32641 / 37897
 
-- `2025-12-26T16:01:06Z` — **Elena Rossi**: feat: Add mobile offline cache for task boards
 - `2025-12-26T16:31:44Z` — **Amira Hassan**: Add advanced rate limit tiers per plan in API gateway
 - `2025-12-26T16:44:40Z` — **Jonah Blake**: Upgrade Flutter SDK constraints after incident review
 - `2025-12-26T16:48:18Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 32640 / 37897
 - `2025-12-28T09:03:05Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-12-28T09:29:25Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice
 - `2025-12-28T09:30:37Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes with better error codes
+- `2025-12-28T11:05:45Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes with better error codes
