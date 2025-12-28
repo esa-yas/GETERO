@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32633
-- when: 2025-12-28T01:37:08Z
+- commit_index: 32634
+- when: 2025-12-28T07:29:43Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path across packages
-- checksum: b1e00baab9ef09c10bf7d9c3bcb6e7a0808d1ef6ecfd680c73eb4a04948b6a54
+- kind: refactor
+- message: refactor: Normalize observability label cardinality for multi-tenant path
+- checksum: 1ed6c0e7e3d673c20f7b83c6c7cdabef7a5a91b9b95164679d10e02c32fca0f3
