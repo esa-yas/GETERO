@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32634
-- when: 2025-12-28T07:29:43Z
+- commit_index: 32635
+- when: 2025-12-28T07:40:32Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality for multi-tenant path
-- checksum: 1ed6c0e7e3d673c20f7b83c6c7cdabef7a5a91b9b95164679d10e02c32fca0f3
+- kind: docs
+- message: Document mobile release signing process across packages
+- checksum: a67783220258eb08163359b9b2da55db96b8a6f9b05b9476086b14a52af28918
