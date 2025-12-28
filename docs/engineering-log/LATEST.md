@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32631
-- when: 2025-12-27T22:14:40Z
+- commit_index: 32632
+- when: 2025-12-28T00:24:40Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 4f95e9fe9237f435e892fc2bec4ff1756088e5277c6856d03dfbf9b923058c5d
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: 0ae645307d64fa9edabd6a456803e3197b6e9ee8f2386a4113c51d8cdebfc32a

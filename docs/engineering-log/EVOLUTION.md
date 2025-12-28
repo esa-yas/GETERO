@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32631 / 37897
+Progress: 32632 / 37897
 
-- `2025-12-26T10:38:28Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks after incident review
 - `2025-12-26T11:01:19Z` — **Marcus Webb**: Enforce step-up auth for role elevation with better error codes
 - `2025-12-26T11:14:41Z` — **Theo Martin**: Expand security regression pack for RBAC in API gateway
 - `2025-12-26T11:26:21Z` — **Grace Osei**: feat: Add mobile CRM customer list screens for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 32631 / 37897
 - `2025-12-27T20:46:35Z` — **Leo Petrov**: Upgrade Flutter SDK constraints across packages
 - `2025-12-27T21:54:19Z` — **Ava Chen**: security: Enforce step-up auth for role elevation
 - `2025-12-27T22:14:40Z` — **Leo Petrov**: Fix export job memory spike on large tenants
+- `2025-12-28T00:24:40Z` — **Leo Petrov**: Optimize large-tenant CRM export streaming
