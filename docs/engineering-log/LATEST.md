@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32662
-- when: 2025-12-29T18:18:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32663
+- when: 2025-12-29T18:21:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality (#6662)
-- checksum: 3138b1de05c673a5a8456ffbb319c31dc9440556da67357a7a541175ef33f90e
+- kind: feat
+- message: feat: Add mobile CRM customer list screens
+- checksum: 05b2a2ebc0ecf802b23b2717fed904e01876dd397c24720470b769e02ae95ace
