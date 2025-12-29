@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32659
-- when: 2025-12-29T16:43:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32660
+- when: 2025-12-29T16:50:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens in API gateway
-- checksum: 94472d959fb1ce1786a73e8b11a09cb19349454feab90a5dfedbccb44dea6ef3
+- kind: test
+- message: Expand security regression pack for RBAC across packages
+- checksum: a0922a6ddf857fd45a4c512959b5b6d31cdd915d86fb18757def878b956f0ad1
