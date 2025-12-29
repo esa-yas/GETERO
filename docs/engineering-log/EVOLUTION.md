@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32653 / 37897
+Progress: 32654 / 37897
 
-- `2025-12-26T22:18:10Z` — **Noah Okonkwo**: Enforce step-up auth for role elevation
 - `2025-12-26T23:09:37Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes across packages
 - `2025-12-26T23:36:42Z` — **Kai Nakamura**: Add Flutter widget tests for login brand with better error codes
 - `2025-12-27T10:23:43Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 32653 / 37897
 - `2025-12-29T09:21:48Z` — **Grace Osei**: Strengthen tenant isolation integration tests in API gateway
 - `2025-12-29T11:52:21Z` — **Kai Nakamura**: feat: Add mobile AI assistant chat UI
 - `2025-12-29T13:30:52Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice
+- `2025-12-29T14:44:04Z` — **Priya Nair**: Document mobile release signing process
