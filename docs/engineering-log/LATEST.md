@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32663
-- when: 2025-12-29T18:21:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32664
+- when: 2025-12-29T20:08:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 05b2a2ebc0ecf802b23b2717fed904e01876dd397c24720470b769e02ae95ace
+- kind: perf
+- message: Reduce mobile startup frame cost for multi-tenant path
+- checksum: 2a16b34f7d2dc7577bdf77fb7e42651fb0553ff9ff715d40d9bf44c1dea0f499
