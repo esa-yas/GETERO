@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32658 / 37897
+Progress: 32659 / 37897
 
-- `2025-12-27T12:52:34Z` — **Amira Hassan**: perf: Reduce mobile startup frame cost across packages
 - `2025-12-27T13:00:41Z` — **Amira Hassan**: Align semantic version to 4.0.0
 - `2025-12-27T13:28:57Z` — **Jonah Blake**: Fix export job memory spike on large tenants
 - `2025-12-27T14:04:42Z` — **Grace Osei**: Update changelog for 4.0 mature release across packages
@@ -44,3 +43,4 @@ Progress: 32658 / 37897
 - `2025-12-29T15:51:55Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens behind feature flag
 - `2025-12-29T16:00:39Z` — **Marcus Webb**: Fix export job memory spike on large tenants across packages
 - `2025-12-29T16:17:29Z` — **Priya Nair**: Add chaos suite for redis failover path (#6658)
+- `2025-12-29T16:43:14Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens in API gateway

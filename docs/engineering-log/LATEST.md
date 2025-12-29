@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32658
-- when: 2025-12-29T16:17:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32659
+- when: 2025-12-29T16:43:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path (#6658)
-- checksum: b713f9d2814107a850916204da489bf6fb694c0d3492a1af83ee7778843f534c
+- kind: feat
+- message: feat: Add mobile CRM customer list screens in API gateway
+- checksum: 94472d959fb1ce1786a73e8b11a09cb19349454feab90a5dfedbccb44dea6ef3
