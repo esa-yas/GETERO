@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32649
-- when: 2025-12-29T08:40:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32650
+- when: 2025-12-29T08:42:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: e6aa13efc28d8a9f8f7b96c4fe6f8031c11276a7da2083db9d00dc3dbdb81f47
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 1de1c8a783850ea36bb94841873deb8fc566445ef25ad972bba442bcad4d5ba3
