@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32660 / 37897
+Progress: 32661 / 37897
 
-- `2025-12-27T13:28:57Z` — **Jonah Blake**: Fix export job memory spike on large tenants
 - `2025-12-27T14:04:42Z` — **Grace Osei**: Update changelog for 4.0 mature release across packages
 - `2025-12-27T14:41:24Z` — **Riley Brooks**: Add Flutter mobile authentication flow
 - `2025-12-27T17:13:20Z` — **Marcus Webb**: fix: Fix duplicate push notification delivery with better error codes
@@ -44,3 +43,4 @@ Progress: 32660 / 37897
 - `2025-12-29T16:17:29Z` — **Priya Nair**: Add chaos suite for redis failover path (#6658)
 - `2025-12-29T16:43:14Z` — **Kai Nakamura**: feat: Add mobile CRM customer list screens in API gateway
 - `2025-12-29T16:50:43Z` — **Marcus Webb**: Expand security regression pack for RBAC across packages
+- `2025-12-29T18:01:36Z` — **Marcus Webb**: Expand security regression pack for RBAC in API gateway
