@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32687
-- when: 2025-12-30T15:02:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32688
+- when: 2025-12-30T15:25:54Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 91dfd10d1ff19850d2f2dc216d90a03f93371fd4655009e542909f04d6373546
+- kind: refactor
+- message: Simplify release train documentation structure (#6688)
+- checksum: e456f8f93d13b3fe9065940d3e71f7f2975ea195308d0470b4c4fbed6ad55a41
