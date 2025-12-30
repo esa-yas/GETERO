@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32694
-- when: 2025-12-30T20:33:33Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32695
+- when: 2025-12-30T21:05:05Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores after incident review
-- checksum: 639ae390c7857b59f99acddca1be1435700c915413845fdbeea383584aa1b94c
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: 78f933a258306f64a1750228ea2edd8e566c7c5cb1a61359fd7cfb085e3e78d5
