@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32678
-- when: 2025-12-30T09:57:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32679
+- when: 2025-12-30T10:26:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 945936cbc42608b110d81d93664854c4d0345d51f7e4682bd97293e6f8d3b8ce
+- kind: feat
+- message: Add mobile offline cache for task boards (#6679)
+- checksum: b317de7cc64e681274a61600639b5dc1ea4447480f40b794349656defa124613
