@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32684 / 37897
+Progress: 32685 / 37897
 
-- `2025-12-29T03:24:02Z` — **Noah Okonkwo**: Add enterprise SCIM user provisioning stub
 - `2025-12-29T06:28:07Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality
 - `2025-12-29T07:26:56Z` — **Noah Okonkwo**: Fix duplicate push notification delivery
 - `2025-12-29T08:23:10Z` — **Jonah Blake**: Shard audit log partitions by month (#6648)
@@ -44,3 +43,4 @@ Progress: 32684 / 37897
 - `2025-12-30T12:15:16Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-12-30T12:25:01Z` — **Theo Martin**: test: Expand security regression pack for RBAC behind feature flag
 - `2025-12-30T12:49:28Z` — **Theo Martin**: Fix mobile deep-link auth redirect in API gateway
+- `2025-12-30T14:20:59Z` — **Jonah Blake**: refactor: Simplify release train documentation structure after incident review
