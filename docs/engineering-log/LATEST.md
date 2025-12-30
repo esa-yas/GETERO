@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32668
-- when: 2025-12-30T04:52:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32669
+- when: 2025-12-30T05:08:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts across packages
-- checksum: a211300b8fc28e798879a13a89013a7e751eca33c5adec92b1a50509e84cdbd3
+- kind: security
+- message: Add virus-scan hook interface for uploads across packages
+- checksum: a8606db8004df27f85dcd0abf33d49fefdb564dfff214061ad42a07caf9dc7f7
