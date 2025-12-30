@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32667
-- when: 2025-12-30T04:19:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32668
+- when: 2025-12-30T04:52:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage for multi-tenant path
-- checksum: 407345025fe1ab1688a3f365b2f5c683e31028ff28f4a5157820bea4768389e0
+- kind: fix
+- message: fix: Fix animation jank on analytics charts across packages
+- checksum: a211300b8fc28e798879a13a89013a7e751eca33c5adec92b1a50509e84cdbd3
