@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32665 / 37897
+Progress: 32666 / 37897
 
-- `2025-12-27T18:33:26Z` — **Elena Rossi**: test: Expand security regression pack for RBAC across packages
 - `2025-12-27T18:56:24Z` — **Jonah Blake**: Add bulk data export jobs with audit trail after incident review
 - `2025-12-27T19:11:46Z` — **Leo Petrov**: feat: Add mobile offline cache for task boards behind feature flag
 - `2025-12-27T20:46:35Z` — **Leo Petrov**: Upgrade Flutter SDK constraints across packages
@@ -44,3 +43,4 @@ Progress: 32665 / 37897
 - `2025-12-29T18:21:18Z` — **Sofia Park**: feat: Add mobile CRM customer list screens
 - `2025-12-29T20:08:40Z` — **Marcus Webb**: Reduce mobile startup frame cost for multi-tenant path
 - `2025-12-29T21:10:23Z` — **Grace Osei**: feat: Add production readiness checklist automation
+- `2025-12-30T03:05:51Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes across packages
