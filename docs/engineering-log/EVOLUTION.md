@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32677 / 37897
+Progress: 32678 / 37897
 
-- `2025-12-28T09:03:05Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2025-12-28T09:29:25Z` — **Ava Chen**: docs: Clarify simulated timeline educational notice
 - `2025-12-28T09:30:37Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes with better error codes
 - `2025-12-28T11:05:45Z` — **Riley Brooks**: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 32677 / 37897
 - `2025-12-30T08:46:41Z` — **Theo Martin**: docs: Improve operator runbooks for incident response after incident review
 - `2025-12-30T08:51:22Z` — **Kai Nakamura**: feat: Add multi-region failover documentation
 - `2025-12-30T09:18:03Z` — **Amira Hassan**: Add multi-region failover documentation behind feature flag
+- `2025-12-30T09:57:50Z` — **Diego Alvarez**: chore: Bump infrastructure base images
