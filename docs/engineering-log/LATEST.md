@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32670
-- when: 2025-12-30T05:18:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32671
+- when: 2025-12-30T06:02:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: f555026233f8004d28e25ed63b5263e59427662a205a6f7ac11b458117915c6e
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: 7a3c39916f6e5b73dd1d8fac0cfca0a5dc2fe936415808fadfe82d20936828fc
