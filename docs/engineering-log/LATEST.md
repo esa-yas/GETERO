@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32671
-- when: 2025-12-30T06:02:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32672
+- when: 2025-12-30T06:13:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 7a3c39916f6e5b73dd1d8fac0cfca0a5dc2fe936415808fadfe82d20936828fc
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 8b810ed3c89ea94407b785a7d20e0c766ec087617a314075dfb1296e774b638c
