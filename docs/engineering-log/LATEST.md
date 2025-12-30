@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32679
-- when: 2025-12-30T10:26:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32680
+- when: 2025-12-30T11:37:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards (#6679)
-- checksum: b317de7cc64e681274a61600639b5dc1ea4447480f40b794349656defa124613
+- kind: fix
+- message: Fix mobile deep-link auth redirect behind feature flag
+- checksum: 7ad9102329ba53950224ecf26a13005207cdcbe99515b73b7a4a6552f4571199
