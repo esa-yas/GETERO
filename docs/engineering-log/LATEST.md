@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32672
-- when: 2025-12-30T06:13:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32673
+- when: 2025-12-30T08:33:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 8b810ed3c89ea94407b785a7d20e0c766ec087617a314075dfb1296e774b638c
+- kind: feat
+- message: feat: Add mobile CRM customer list screens for multi-tenant path
+- checksum: 914a16df6048cf5f03b8ad3ce1ad8ff1638e01bda95033732a3808aef216ec6e
