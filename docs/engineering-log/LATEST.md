@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32692
-- when: 2025-12-30T18:10:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32693
+- when: 2025-12-30T18:35:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration after incident review
-- checksum: 256c949bbce005e43fc4d772ebf894287a9e14e62960cdfd355fd07d08aab445
+- kind: docs
+- message: Improve operator runbooks for incident response in API gateway
+- checksum: f803dea04316a191a4872fb6b9f79be02d5947e57850b74aed81ea51087fdc6d
