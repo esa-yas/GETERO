@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32685
-- when: 2025-12-30T14:20:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32686
+- when: 2025-12-30T14:32:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure after incident review
-- checksum: 9801b25a3ecfb98ea3ea6cb9909ba992e698947b88f70703cbca2a479c158ea0
+- kind: feat
+- message: feat: Add session device management policies after incident review
+- checksum: ac0d842affb7496be090f6e934d26d200c01c348265dc0df7b470fcce52949ea
