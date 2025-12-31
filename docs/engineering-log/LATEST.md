@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32727
-- when: 2025-12-31T23:08:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32728
+- when: 2025-12-31T23:11:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings with better error codes
-- checksum: c6bfd7dc77ec7c5811aff67708a7beb839d58d1040dbd71f6ab0cf46d9c3d209
+- kind: chore
+- message: chore: Refresh dependency audit suppressions across packages
+- checksum: e54d8e43f11d62e75881c73e935014d81d2632bdbf4af9de59a2476d3194a9d5
