@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32709
-- when: 2025-12-31T09:47:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32710
+- when: 2025-12-31T09:53:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores
-- checksum: d14dbb449f502f77a9a2654c062f1c7a62addb74aca7129bb25cc80c83daf72e
+- kind: perf
+- message: Tune connection pools under peak load (#6710)
+- checksum: 149a57040d54f456ee24497f616d7a9aeaf73a08c666b5f6474033e2448177f0
