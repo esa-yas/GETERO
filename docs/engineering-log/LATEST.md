@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32706
-- when: 2025-12-31T08:56:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32707
+- when: 2025-12-31T09:05:47Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: fb0ee849dffce637a5166a0ba8cd0663b39ba780a017ee979fdbdae23d947a6a
+- message: test: Add chaos suite for redis failover path with better error codes
+- checksum: 85b3cf7b298b7ecce21b2c286c75612bfb57e699e1d577fb3011cfd1b6dc8f7a
