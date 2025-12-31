@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32721
-- when: 2025-12-31T16:08:54Z
+- commit_index: 32722
+- when: 2025-12-31T16:17:32Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: fa3cb77affb4174b7388da8f2349e45fef57a093c32eddb7798c9bc4675396e4
+- kind: feat
+- message: Add mobile CRM customer list screens behind feature flag
+- checksum: 3ff8f2b6853ec270c6dbac9be440d3d16a214822814e48df18c7ab13e0363379
