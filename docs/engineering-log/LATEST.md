@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32717
-- when: 2025-12-31T13:42:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32718
+- when: 2025-12-31T15:02:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: c35a51068ccbeac95ccbae2d76dd11dc6007d376ef79de609eb7c02af8b3fb0c
+- kind: test
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: 7cd9e719114d11b8279a4acbed5e6fa84ec9985daba7144e3779f35a29329136
