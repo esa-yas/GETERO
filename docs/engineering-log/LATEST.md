@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32699
-- when: 2025-12-31T01:13:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32700
+- when: 2025-12-31T05:23:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: 9c90936c0c451e246773473753c6dd50ff7f35f34c13058e902d6b9b58c1b185
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#6700)
+- checksum: d2007ca31c34bea46a7023dd06fb41810e1a1167cf8918b4a38d051744c81514
