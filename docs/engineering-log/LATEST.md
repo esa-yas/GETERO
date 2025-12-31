@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32712
-- when: 2025-12-31T11:13:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32713
+- when: 2025-12-31T11:53:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming in API gateway
-- checksum: 6a094b1506489d7a1db94ab219727ced73e8af3e2a55350e45bb8566c007ed9b
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: d80e852c7a37facc136655e94b1ef5511c593b255a20379285b8824b2ab09b68
