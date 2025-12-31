@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32722
-- when: 2025-12-31T16:17:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32723
+- when: 2025-12-31T17:21:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens behind feature flag
-- checksum: 3ff8f2b6853ec270c6dbac9be440d3d16a214822814e48df18c7ab13e0363379
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: a7071e85407175679f406bed3d965cade518374ec9fd23768eb1aff8748f8dba
