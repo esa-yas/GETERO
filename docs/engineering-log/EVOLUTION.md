@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32720 / 37897
+Progress: 32721 / 37897
 
-- `2025-12-30T12:00:36Z` — **Priya Nair**: feat: Add production readiness checklist automation with better error codes
 - `2025-12-30T12:15:16Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2025-12-30T12:25:01Z` — **Theo Martin**: test: Expand security regression pack for RBAC behind feature flag
 - `2025-12-30T12:49:28Z` — **Theo Martin**: Fix mobile deep-link auth redirect in API gateway
@@ -44,3 +43,4 @@ Progress: 32720 / 37897
 - `2025-12-31T15:02:10Z` — **Marcus Webb**: Expand security regression pack for RBAC in API gateway
 - `2025-12-31T15:24:18Z` — **Kai Nakamura**: Fix duplicate push notification delivery in API gateway
 - `2025-12-31T15:28:03Z` — **Leo Petrov**: Refresh dependency audit suppressions in API gateway
+- `2025-12-31T16:08:54Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes
