@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32697
-- when: 2025-12-31T00:03:33Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32698
+- when: 2025-12-31T00:39:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality
-- checksum: d3ece65da6da6262be18f2fe71830b6f02ab4168e2fe51c9b49661807f8b4346
+- kind: fix
+- message: fix: Fix animation jank on analytics charts across packages
+- checksum: 4d09a8d86f52510774283100bda90c34abcc679afd6ba23a6c5d18cd4ef529a2
