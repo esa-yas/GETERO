@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32700
-- when: 2025-12-31T05:23:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32701
+- when: 2025-12-31T07:40:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#6700)
-- checksum: d2007ca31c34bea46a7023dd06fb41810e1a1167cf8918b4a38d051744c81514
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules across packages
+- checksum: 379a560fcf2b14312ff366f4b7351360074fba1271fb5dcb873fc020f40f93a4
