@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32711
-- when: 2025-12-31T10:58:08Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32712
+- when: 2025-12-31T11:13:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: perf
-- message: Improve CDN cache headers for web assets behind feature flag
-- checksum: bf7868b4f98fd79674ff6eb71889efe8fad75b62dd6d1de5c92b6cdece6317c0
+- message: perf: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 6a094b1506489d7a1db94ab219727ced73e8af3e2a55350e45bb8566c007ed9b

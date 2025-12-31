@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32711 / 37897
+Progress: 32712 / 37897
 
-- `2025-12-30T06:13:15Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes
 - `2025-12-30T08:33:49Z` — **Hannah Lind**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2025-12-30T08:45:28Z` — **Kai Nakamura**: test: Add Flutter widget tests for login brand
 - `2025-12-30T08:46:41Z` — **Theo Martin**: docs: Improve operator runbooks for incident response after incident review
@@ -44,3 +43,4 @@ Progress: 32711 / 37897
 - `2025-12-31T09:47:13Z` — **Theo Martin**: feat: Add customer success health scores
 - `2025-12-31T09:53:46Z` — **Ava Chen**: Tune connection pools under peak load (#6710)
 - `2025-12-31T10:58:08Z` — **Kai Nakamura**: Improve CDN cache headers for web assets behind feature flag
+- `2025-12-31T11:13:24Z` — **Theo Martin**: perf: Optimize large-tenant CRM export streaming in API gateway
