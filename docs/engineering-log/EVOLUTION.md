@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32723 / 37897
+Progress: 32724 / 37897
 
-- `2025-12-30T12:49:28Z` — **Theo Martin**: Fix mobile deep-link auth redirect in API gateway
 - `2025-12-30T14:20:59Z` — **Jonah Blake**: refactor: Simplify release train documentation structure after incident review
 - `2025-12-30T14:32:24Z` — **Theo Martin**: feat: Add session device management policies after incident review
 - `2025-12-30T15:02:48Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 32723 / 37897
 - `2025-12-31T16:08:54Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes
 - `2025-12-31T16:17:32Z` — **Jonah Blake**: Add mobile CRM customer list screens behind feature flag
 - `2025-12-31T17:21:23Z` — **Sofia Park**: Expand security regression pack for RBAC
+- `2025-12-31T18:40:34Z` — **Ava Chen**: Expand security regression pack for RBAC in API gateway

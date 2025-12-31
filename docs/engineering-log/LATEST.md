@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32723
-- when: 2025-12-31T17:21:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32724
+- when: 2025-12-31T18:40:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: test
-- message: Expand security regression pack for RBAC
-- checksum: a7071e85407175679f406bed3d965cade518374ec9fd23768eb1aff8748f8dba
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: 0ae3a756c7c80a68af3283e9febb2969dadcfd77f8af126cc13a1d9266ae2f51
