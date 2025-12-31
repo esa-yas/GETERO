@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32715
-- when: 2025-12-31T12:42:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32716
+- when: 2025-12-31T13:29:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: 5a913c2a259b70ce928d4d58cc3ebb8ce4144b4366df865ee7ded0fd1210446c
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 for multi-tenant path
+- checksum: 514ec165d30fe3a1e62c901095528aaa64e82c9528aea960f63e10493b026435
