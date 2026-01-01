@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32742
-- when: 2026-01-01T12:25:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32743
+- when: 2026-01-01T13:31:18Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes across packages
-- checksum: 40b58e109c2e7ecdae9752a98c08cd55389f8be714cc920f7f5cc64a2fc2f76d
+- kind: feat
+- message: Add customer success health scores in API gateway
+- checksum: 17a6474b05c5a841d6f8e71026f264c75ac84f1b18b81027764cc71cb965594e
