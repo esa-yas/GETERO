@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32741
-- when: 2026-01-01T11:50:19Z
+- commit_index: 32742
+- when: 2026-01-01T12:25:31Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration
-- checksum: b90e2ac8b5dc485faffc41514f45465d492576d2f9ab909c0c7197358c7fa83a
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: 40b58e109c2e7ecdae9752a98c08cd55389f8be714cc920f7f5cc64a2fc2f76d
