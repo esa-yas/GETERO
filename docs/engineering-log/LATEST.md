@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32745
-- when: 2026-01-01T14:30:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32746
+- when: 2026-01-01T16:02:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming after incident review
-- checksum: be139c2acc21379ddde564ea9d28be55b9ac8c12900b9403b2489f4ed9f3d317
+- kind: security
+- message: security: Strengthen tenant isolation integration tests with better error codes
+- checksum: 60d91d98e13f6e0377eafcda65946276ca718cad6e5d9e5466cbe7dc3f681259
