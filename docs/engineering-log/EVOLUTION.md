@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32753 / 37897
+Progress: 32754 / 37897
 
-- `2025-12-31T12:33:39Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile behind feature flag
 - `2025-12-31T12:42:50Z` — **Priya Nair**: security: Add virus-scan hook interface for uploads
 - `2025-12-31T13:29:47Z` — **Theo Martin**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2025-12-31T13:42:05Z` — **Elena Rossi**: feat: Add production readiness checklist automation
@@ -44,3 +43,4 @@ Progress: 32753 / 37897
 - `2026-01-01T19:24:16Z` — **Leo Petrov**: refactor: Consolidate entitlement checks across modules after incident review
 - `2026-01-01T20:13:52Z` — **Elena Rossi**: feat: Add AI automation agent orchestration across packages
 - `2026-01-01T20:18:35Z` — **Elena Rossi**: feat: Add advanced SSO OIDC enterprise mappings
+- `2026-01-01T20:35:50Z` — **Theo Martin**: fix: Fix duplicate push notification delivery in API gateway
