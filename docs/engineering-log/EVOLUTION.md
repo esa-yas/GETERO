@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32749 / 37897
+Progress: 32750 / 37897
 
-- `2025-12-31T09:53:46Z` — **Ava Chen**: Tune connection pools under peak load (#6710)
 - `2025-12-31T10:58:08Z` — **Kai Nakamura**: Improve CDN cache headers for web assets behind feature flag
 - `2025-12-31T11:13:24Z` — **Theo Martin**: perf: Optimize large-tenant CRM export streaming in API gateway
 - `2025-12-31T11:53:04Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 32749 / 37897
 - `2026-01-01T18:03:54Z` — **Marcus Webb**: security: Add virus-scan hook interface for uploads behind feature flag
 - `2026-01-01T18:36:52Z` — **Noah Okonkwo**: test: Add e2e smoke for production compose profile across packages
 - `2026-01-01T18:44:45Z` — **Noah Okonkwo**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
+- `2026-01-01T19:17:27Z` — **Leo Petrov**: Fix duplicate push notification delivery

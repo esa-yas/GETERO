@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32749
-- when: 2026-01-01T18:44:45Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32750
+- when: 2026-01-01T19:17:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
-- checksum: da7770d4c969ee2effbd893baf71215a71191cafd881149ed98ae3e72537e4fa
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: bd97ceac669226f153f292a09e2168a39827a8937aa7742c7a631c736fb0a041
