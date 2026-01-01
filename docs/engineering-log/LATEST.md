@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32731
-- when: 2026-01-01T07:04:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32732
+- when: 2026-01-01T08:10:46Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: 79ac0fb9965d3313ffb2b7dd45adbecf65bbd2ad9d5fd26ade892845050ddd4a
+- kind: refactor
+- message: refactor: Simplify release train documentation structure behind feature flag
+- checksum: 059cd5fda10bbaf29003a6b468548eed81f581824ea968c9f4202379d67b7cbe
