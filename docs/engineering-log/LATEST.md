@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32737
-- when: 2026-01-01T10:50:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32738
+- when: 2026-01-01T10:58:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: bda33690b329396cdec609b7ddc723831ac21fb4b3231a92a464f6490a823e5c
+- kind: fix
+- message: Fix animation jank on analytics charts in API gateway
+- checksum: ecd36b2ae888096e4756945053745ba69821db4c20cb2391c5c4178f41363a37
