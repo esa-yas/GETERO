@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32735
-- when: 2026-01-01T09:36:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32736
+- when: 2026-01-01T10:32:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect behind feature flag
-- checksum: 0bbef38fd28cf1005542168a0e7abff60ef638b9e2a4e747f2f3f53fc0e4ae3d
+- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: d7281612a4cd513f24274eb0c6d7bf3f61b5ce5ab5310c1afbe565525e3029d4
