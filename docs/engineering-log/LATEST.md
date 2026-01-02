@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32759
-- when: 2026-01-02T02:30:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32760
+- when: 2026-01-02T05:35:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints across packages
-- checksum: 6f21f7f373d8bb2948bbc99fd0dc2d0cb8adde81a5bef375f87e9dde16538bbc
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: 3c7fdbebf67570303713be0942cf7ded39eb1d932dc02d4baa769b32f7471303
