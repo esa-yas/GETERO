@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32773 / 37897
+Progress: 32774 / 37897
 
-- `2026-01-01T08:53:39Z` — **Priya Nair**: docs: Update changelog for 4.0 mature release for multi-tenant path
 - `2026-01-01T09:36:07Z` — **Theo Martin**: Fix mobile deep-link auth redirect behind feature flag
 - `2026-01-01T10:32:12Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-01-01T10:50:44Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 32773 / 37897
 - `2026-01-02T10:21:56Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout with better error codes
 - `2026-01-02T10:42:35Z` — **Elena Rossi**: feat: Add production readiness checklist automation
 - `2026-01-02T11:14:50Z` — **Elena Rossi**: chore: Update CODEOWNERS for mobile team
+- `2026-01-02T13:25:53Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile with better error codes
