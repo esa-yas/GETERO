@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32775
-- when: 2026-01-02T13:50:36Z
+- commit_index: 32776
+- when: 2026-01-02T14:03:06Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: a089ea904b6563fdf207fde76eda4992a840872f3c9370217da52597dc44a3d9
+- kind: docs
+- message: docs: Improve operator runbooks for incident response (#6776)
+- checksum: 86ee7917743f9a51b956da7fffebb1dc07bbf6941e621f04f26ef89472a3f2c5
