@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32780
-- when: 2026-01-02T16:21:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32781
+- when: 2026-01-02T17:56:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests
-- checksum: 34a1727a05b50e0112703abb89fb11b8e82fe0e822c59536d845abd1ff848ccf
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 1a590f8845462568ae144a7d203e3e0cf218c0911c45ee4999a5618f12b7d6be
