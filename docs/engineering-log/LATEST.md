@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32768
-- when: 2026-01-02T08:58:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32769
+- when: 2026-01-02T09:17:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 9046515b1664766e11642bd370fe965eb963dd48826c7e47306e244199b0e53f
+- kind: test
+- message: Add e2e smoke for production compose profile with better error codes
+- checksum: 10c629a5d42b70447a691630201c51d7a5aa70e5ee927d8dd3aface05f800d2a
