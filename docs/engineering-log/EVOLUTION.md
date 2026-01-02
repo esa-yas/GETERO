@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32786 / 37897
+Progress: 32787 / 37897
 
-- `2026-01-01T18:03:54Z` — **Marcus Webb**: security: Add virus-scan hook interface for uploads behind feature flag
 - `2026-01-01T18:36:52Z` — **Noah Okonkwo**: test: Add e2e smoke for production compose profile across packages
 - `2026-01-01T18:44:45Z` — **Noah Okonkwo**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2026-01-01T19:17:27Z` — **Leo Petrov**: Fix duplicate push notification delivery
@@ -44,3 +43,4 @@ Progress: 32786 / 37897
 - `2026-01-02T19:36:22Z` — **Jonah Blake**: test: Expand security regression pack for RBAC (#6784)
 - `2026-01-02T19:57:42Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile after incident review
 - `2026-01-02T20:38:24Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants
+- `2026-01-02T20:41:54Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release across packages
