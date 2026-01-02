@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32762
-- when: 2026-01-02T07:31:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32763
+- when: 2026-01-02T08:25:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions for multi-tenant path
-- checksum: 5d2d590e9717c963fbe4a37c054c2b213a2bf13992adf06aa3afc9b3ff47250f
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout after incident review
+- checksum: e9a6bd18b56a5e7824b89590dc67d86e52f9a01daac40a3bdbe4c08859fc35ba
