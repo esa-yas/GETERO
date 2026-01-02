@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32767
-- when: 2026-01-02T08:50:12Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32768
+- when: 2026-01-02T08:58:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: 8375e9350b939aeefa883e249d11cc62f98279c291c95da4add9644a7b54068a
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 9046515b1664766e11642bd370fe965eb963dd48826c7e47306e244199b0e53f
