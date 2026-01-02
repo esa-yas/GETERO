@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32783
-- when: 2026-01-02T18:39:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32784
+- when: 2026-01-02T19:36:22Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery in API gateway
-- checksum: 5c9aa15c8bb622f234b85b7b45e56b7487f5ff4230dc582b0e907288ded5babe
+- kind: test
+- message: test: Expand security regression pack for RBAC (#6784)
+- checksum: 12c27f4fd24766b06f70ac8f51b0d29a397369c8a09f0ba64202f32a36deee88
