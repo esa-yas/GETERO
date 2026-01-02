@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32785
-- when: 2026-01-02T19:57:42Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32786
+- when: 2026-01-02T20:38:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile after incident review
-- checksum: dcdcf0eb543dd60ad5c5b35f786be7282834e134687232f36c6190b9cf70d8ab
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 2f24593b1dc2bf15fb7a16de0d17414abcd4c096aec0a243901171500fed9e20
