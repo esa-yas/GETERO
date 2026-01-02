@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32766
-- when: 2026-01-02T08:49:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32767
+- when: 2026-01-02T08:50:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery behind feature flag
-- checksum: 06183775febd15b00880aa47b4d67e4c6ccd6ce4f42d25d20e6e3b58245e6ebb
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: 8375e9350b939aeefa883e249d11cc62f98279c291c95da4add9644a7b54068a
