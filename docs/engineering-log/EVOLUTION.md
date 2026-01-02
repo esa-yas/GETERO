@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32787 / 37897
+Progress: 32788 / 37897
 
-- `2026-01-01T18:36:52Z` — **Noah Okonkwo**: test: Add e2e smoke for production compose profile across packages
 - `2026-01-01T18:44:45Z` — **Noah Okonkwo**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2026-01-01T19:17:27Z` — **Leo Petrov**: Fix duplicate push notification delivery
 - `2026-01-01T19:24:16Z` — **Leo Petrov**: refactor: Consolidate entitlement checks across modules after incident review
@@ -44,3 +43,4 @@ Progress: 32787 / 37897
 - `2026-01-02T19:57:42Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile after incident review
 - `2026-01-02T20:38:24Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants
 - `2026-01-02T20:41:54Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release across packages
+- `2026-01-02T20:44:08Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
