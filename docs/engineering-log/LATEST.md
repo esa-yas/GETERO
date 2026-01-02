@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32769
-- when: 2026-01-02T09:17:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32770
+- when: 2026-01-02T10:15:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile with better error codes
-- checksum: 10c629a5d42b70447a691630201c51d7a5aa70e5ee927d8dd3aface05f800d2a
+- kind: chore
+- message: chore: Refresh dependency audit suppressions behind feature flag
+- checksum: f569b630a042739a445e5e3b13494c36bf7042cab839bdaa1234c217effd76d2
