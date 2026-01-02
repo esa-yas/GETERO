@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32777
-- when: 2026-01-02T14:43:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32778
+- when: 2026-01-02T16:08:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: d92500c5e99b609433b539fa6c344389e9d1237f86a163bf1a955e3c14029ae8
+- kind: fix
+- message: fix: Fix duplicate push notification delivery in API gateway
+- checksum: 8710f4837cd57a163b431e25c45d1652f7c2cbe0b29e7f6ae29b432cd40a6e9c
