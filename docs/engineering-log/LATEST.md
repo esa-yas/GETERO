@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32765
-- when: 2026-01-02T08:38:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32766
+- when: 2026-01-02T08:49:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 948c8ff7e63d085123bc3a61e29875bf7e3c9018a86c4a28413b20a6f84a6af3
+- message: fix: Fix duplicate push notification delivery behind feature flag
+- checksum: 06183775febd15b00880aa47b4d67e4c6ccd6ce4f42d25d20e6e3b58245e6ebb

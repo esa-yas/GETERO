@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32765 / 37897
+Progress: 32766 / 37897
 
-- `2025-12-31T22:26:16Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants across packages
 - `2025-12-31T23:08:56Z` — **Riley Brooks**: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2025-12-31T23:11:55Z` — **Marcus Webb**: chore: Refresh dependency audit suppressions across packages
 - `2025-12-31T23:57:58Z` — **Noah Okonkwo**: Enforce step-up auth for role elevation with better error codes
@@ -44,3 +43,4 @@ Progress: 32765 / 37897
 - `2026-01-02T08:25:38Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout after incident review
 - `2026-01-02T08:29:18Z` — **Elena Rossi**: feat: Add multi-region failover documentation
 - `2026-01-02T08:38:07Z` — **Elena Rossi**: Fix Flutter secure storage wipe on logout
+- `2026-01-02T08:49:58Z` — **Priya Nair**: fix: Fix duplicate push notification delivery behind feature flag
