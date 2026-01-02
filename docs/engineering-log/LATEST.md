@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32764
-- when: 2026-01-02T08:29:18Z
+- commit_index: 32765
+- when: 2026-01-02T08:38:07Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: 1e348cfe0c05794154dadfb7030c02fec8d90f9b17e39a6511f69e975597630c
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 948c8ff7e63d085123bc3a61e29875bf7e3c9018a86c4a28413b20a6f84a6af3
