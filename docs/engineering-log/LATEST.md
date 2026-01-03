@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32789
-- when: 2026-01-02T21:20:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32790
+- when: 2026-01-03T01:36:08Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release across packages
-- checksum: e984330baf41a9356437f652cc458710282238c18276867551cbbf760ebda99a
+- kind: feat
+- message: Add advanced rate limit tiers per plan behind feature flag
+- checksum: a40ef8f7277fd20fbc70cc4c0e92e64d05855d9ac581a72a73a253c803e6f38b
