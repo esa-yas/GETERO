@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32799
-- when: 2026-01-03T13:00:55Z
+- commit_index: 32800
+- when: 2026-01-03T15:20:26Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: df253f27ab556d6316be45e832b07d4c363ca1e31411ff39157ed0c25661a927
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: c5f1d89d3b1db5e479c69d933a77a2b937a1becd3f1b7b334fe8f4462dbcd0e6
