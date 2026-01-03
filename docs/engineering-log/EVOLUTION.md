@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32795 / 37897
+Progress: 32796 / 37897
 
-- `2026-01-02T00:07:58Z` — **Ava Chen**: fix: Fix export job memory spike on large tenants
 - `2026-01-02T00:49:04Z` — **Jonah Blake**: Strengthen tenant isolation integration tests
 - `2026-01-02T01:03:06Z` — **Diego Alvarez**: Add chaos suite for redis failover path across packages
 - `2026-01-02T02:30:09Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints across packages
@@ -44,3 +43,4 @@ Progress: 32795 / 37897
 - `2026-01-03T08:21:33Z` — **Hannah Lind**: refactor: Consolidate entitlement checks across modules
 - `2026-01-03T08:59:53Z` — **Elena Rossi**: Add advanced rate limit tiers per plan with better error codes
 - `2026-01-03T09:02:41Z` — **Elena Rossi**: Expand security regression pack for RBAC behind feature flag
+- `2026-01-03T09:54:39Z` — **Riley Brooks**: Document mobile release signing process behind feature flag
