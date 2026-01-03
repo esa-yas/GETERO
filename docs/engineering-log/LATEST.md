@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32796
-- when: 2026-01-03T09:54:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32797
+- when: 2026-01-03T09:57:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process behind feature flag
-- checksum: 1f05f2f13687e97f3e2e2ce9cddc9dddf45730d419cb2f4463c2d4f0eaac033f
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 after incident review
+- checksum: 50b019001b9becc8e43dfcb6e4771015717d337220fa3d263b0acdba96e016d1
