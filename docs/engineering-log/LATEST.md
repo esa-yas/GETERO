@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32794
-- when: 2026-01-03T08:59:53Z
+- commit_index: 32795
+- when: 2026-01-03T09:02:41Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan with better error codes
-- checksum: 8950b30d5375cca9b40ad6ec578e6df6e57bf97190aae5829cfd8097b9a991e0
+- kind: test
+- message: Expand security regression pack for RBAC behind feature flag
+- checksum: bd1caab27183f059bd422efa5997daabef3ace016921d75f6d05e325ab0a9977
