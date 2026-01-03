@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32802
-- when: 2026-01-03T19:27:17Z
+- commit_index: 32803
+- when: 2026-01-03T20:37:38Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path in API gateway
-- checksum: cc060a20ad3fb4c1427033d99da3abdbe8f66a0d1e231a091dd7735605885341
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: f6a175a6fcef652d8c553a1ebf8f8389a19e1b534c2846428a43373a1780ff0d
