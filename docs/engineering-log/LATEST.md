@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32798
-- when: 2026-01-03T10:29:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32799
+- when: 2026-01-03T13:00:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Refactor mobile networking interceptors (#6798)
-- checksum: 2e582bb06d55c30b90aacb9d3e0e3bed16ef5a19271fa5d58102336005771554
+- message: refactor: Simplify release train documentation structure
+- checksum: df253f27ab556d6316be45e832b07d4c363ca1e31411ff39157ed0c25661a927
