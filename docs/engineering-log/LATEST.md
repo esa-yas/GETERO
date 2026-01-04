@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32804
-- when: 2026-01-04T03:40:25Z
+- commit_index: 32805
+- when: 2026-01-04T07:30:44Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: 3d1b03561ffcbe92959926edabbf13a79e8aab047cc4e5d2f753bf115421bb88
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 147ed72ed7706d3047514e96b393e49e1da608ac7462ca260104767f2a010390
