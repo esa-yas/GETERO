@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32819
-- when: 2026-01-04T22:51:04Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32820
+- when: 2026-01-04T23:16:23Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality after incident review
-- checksum: ea62647f05228eec7d24a9a5562aeecb2cafc6f2f9b11b22871eb37940b02fb2
+- kind: chore
+- message: chore: Refresh dependency audit suppressions in API gateway
+- checksum: 7831e3913269d0be1b19555a69d7330c86b5c0fe72efe6ec4ba17b8fb2d92dad
