@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32806
-- when: 2026-01-04T07:50:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32807
+- when: 2026-01-04T10:28:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores after incident review
-- checksum: 616acd56050937440479ae8c6666145f636ee2996eec57b94a0fab8052a1e7cc
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: c66b3188525bdeb8fe89a2df8e51760a3e29aa264faacb464af1b5aee4f129a9
