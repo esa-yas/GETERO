@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32807 / 37897
+Progress: 32808 / 37897
 
-- `2026-01-02T08:58:20Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-01-02T09:17:25Z` — **Sofia Park**: Add e2e smoke for production compose profile with better error codes
 - `2026-01-02T10:15:21Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions behind feature flag
 - `2026-01-02T10:21:56Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout with better error codes
@@ -44,3 +43,4 @@ Progress: 32807 / 37897
 - `2026-01-04T07:30:44Z` — **Priya Nair**: Update changelog for 4.0 mature release
 - `2026-01-04T07:50:33Z` — **Priya Nair**: Add customer success health scores after incident review
 - `2026-01-04T10:28:52Z` — **Kai Nakamura**: Simplify release train documentation structure
+- `2026-01-04T10:46:07Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile across packages
