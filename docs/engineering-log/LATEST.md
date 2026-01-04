@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32812
-- when: 2026-01-04T16:39:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32813
+- when: 2026-01-04T18:32:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path behind feature flag
-- checksum: 3ea3e9a81788eb152d2e6daa51ca67b4eed988d561fe5bef722564479e5f054d
+- kind: feat
+- message: feat: Add mobile offline cache for task boards with better error codes
+- checksum: 1a2d8661ffa7fd909b4dd502dbd82c1bc7e8b916e5433b2f21d4be7897edd5f2
