@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32803
-- when: 2026-01-03T20:37:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32804
+- when: 2026-01-04T03:40:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: f6a175a6fcef652d8c553a1ebf8f8389a19e1b534c2846428a43373a1780ff0d
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes across packages
+- checksum: 3d1b03561ffcbe92959926edabbf13a79e8aab047cc4e5d2f753bf115421bb88
