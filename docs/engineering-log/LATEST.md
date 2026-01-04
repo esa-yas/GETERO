@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32816
-- when: 2026-01-04T20:06:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32817
+- when: 2026-01-04T20:37:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks after incident review
-- checksum: 9c9218286279535ba3647ddb6bbf73e9c864ec5416552bf8eaa2e6ae881cfd2e
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 6c12d7b4f4c35d8a0db6c827bed0c6897e0749c733899dedacaa4fa6447d9f63
