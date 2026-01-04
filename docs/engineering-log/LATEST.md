@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32815
-- when: 2026-01-04T19:39:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32816
+- when: 2026-01-04T20:06:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions across packages
-- checksum: e42268209a1560293160e81e8e718fd065d8ebbd7cdb9d3730ad59a92121ba0d
+- kind: feat
+- message: Add certificate PDF render pipeline hooks after incident review
+- checksum: 9c9218286279535ba3647ddb6bbf73e9c864ec5416552bf8eaa2e6ae881cfd2e
