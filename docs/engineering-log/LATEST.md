@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32843
-- when: 2026-01-05T17:34:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32844
+- when: 2026-01-05T18:19:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: 3564637267573ff4bb6c8995d69db286b92216484401c9ce6b8bb688aa844592
+- kind: perf
+- message: perf: Tune connection pools under peak load for multi-tenant path
+- checksum: 0d4771a2c47a951b517ad0421e3bcd88ef8870ae84fe3d441db409f03d219052
