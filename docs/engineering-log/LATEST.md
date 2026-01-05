@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32845
-- when: 2026-01-05T18:42:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32846
+- when: 2026-01-05T18:48:14Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies with better error codes
-- checksum: 727d6dd77f41ea30c333542b5651e80085c917ceb11a5a14599bc684429d747c
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: ec1d32c861b5b63c4ec781a10952b6581923484de9b622843637eaf5ec082f79
