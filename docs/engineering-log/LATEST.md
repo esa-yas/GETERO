@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32855
-- when: 2026-01-05T21:17:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32856
+- when: 2026-01-05T23:01:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: 0773f67f7a4ed222f329addcb13c8b5db6ac143bd0bfeb12d063d669c0c259ef
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: 310e5aad383072caf90bd27e0f6de6a9a21cbf3d9e97ab665ded634152cb52d1
