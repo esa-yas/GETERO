@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32827 / 37897
+Progress: 32828 / 37897
 
-- `2026-01-02T20:44:08Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-01-02T21:20:07Z` — **Noah Okonkwo**: docs: Update changelog for 4.0 mature release across packages
 - `2026-01-03T01:36:08Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan behind feature flag
 - `2026-01-03T04:30:48Z` — **Kai Nakamura**: perf: Reduce mobile startup frame cost
@@ -44,3 +43,4 @@ Progress: 32827 / 37897
 - `2026-01-05T07:29:33Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout
 - `2026-01-05T07:33:47Z` — **Kai Nakamura**: feat: Add multi-region failover documentation (#6826)
 - `2026-01-05T07:44:41Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage
+- `2026-01-05T08:41:09Z` — **Priya Nair**: Add enterprise SCIM user provisioning stub
