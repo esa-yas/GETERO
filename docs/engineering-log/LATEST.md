@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32839
-- when: 2026-01-05T15:27:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32840
+- when: 2026-01-05T16:49:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: df3818dc636af6480dd9f3ccc6a66806766166e97afbac116627803c2ff27f61
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: 99a663011598a9d4f990b6f20a25f71cd35d3af463de13811b611d0a42dc3181
