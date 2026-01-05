@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32823 / 37897
+Progress: 32824 / 37897
 
-- `2026-01-02T19:36:22Z` — **Jonah Blake**: test: Expand security regression pack for RBAC (#6784)
 - `2026-01-02T19:57:42Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile after incident review
 - `2026-01-02T20:38:24Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants
 - `2026-01-02T20:41:54Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release across packages
@@ -44,3 +43,4 @@ Progress: 32823 / 37897
 - `2026-01-05T01:17:35Z` — **Ava Chen**: Add chaos suite for redis failover path
 - `2026-01-05T02:12:08Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts across packages
 - `2026-01-05T07:04:44Z` — **Theo Martin**: refactor: Simplify release train documentation structure across packages
+- `2026-01-05T07:06:09Z` — **Jonah Blake**: Fix export job memory spike on large tenants (#6824)
