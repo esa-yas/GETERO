@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32837
-- when: 2026-01-05T13:03:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32838
+- when: 2026-01-05T13:17:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 behind feature flag
-- checksum: 9307504e4878c9df538e29892f6860f8789d5fa9a24078f8d12e224642715f49
+- kind: fix
+- message: Fix mobile deep-link auth redirect behind feature flag
+- checksum: 62c004fb7936fa0d0aff1175dc4a0db7f83e8dffd6d92b2d0c7c1a2a03541f58
