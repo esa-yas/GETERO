@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32840
-- when: 2026-01-05T16:49:13Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32841
+- when: 2026-01-05T17:00:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants behind feature flag
-- checksum: 99a663011598a9d4f990b6f20a25f71cd35d3af463de13811b611d0a42dc3181
+- kind: perf
+- message: Optimize large-tenant CRM export streaming with better error codes
+- checksum: 61811c4417aa2949b229d48b4c07fb9a2ff646f3d7888ba3a4e02b8b1736881a

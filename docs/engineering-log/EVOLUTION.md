@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32840 / 37897
+Progress: 32841 / 37897
 
-- `2026-01-03T16:18:14Z` — **Marcus Webb**: Add e2e smoke for production compose profile (#6801)
 - `2026-01-03T19:27:17Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path in API gateway
 - `2026-01-03T20:37:38Z` — **Diego Alvarez**: docs: Document mobile release signing process
 - `2026-01-04T03:40:25Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes across packages
@@ -44,3 +43,4 @@ Progress: 32840 / 37897
 - `2026-01-05T13:17:18Z` — **Ava Chen**: Fix mobile deep-link auth redirect behind feature flag
 - `2026-01-05T15:27:07Z` — **Noah Okonkwo**: Fix animation jank on analytics charts
 - `2026-01-05T16:49:13Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants behind feature flag
+- `2026-01-05T17:00:31Z` — **Elena Rossi**: Optimize large-tenant CRM export streaming with better error codes
