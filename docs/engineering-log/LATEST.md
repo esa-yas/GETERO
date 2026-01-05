@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32835
-- when: 2026-01-05T12:20:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32836
+- when: 2026-01-05T13:02:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus across packages
-- checksum: 2ace9d3ded7e8229d2236daafdd43cd813e9c4677b5d67725179bbde22dfb17b
+- kind: test
+- message: Add contract tests for SCIM endpoints across packages
+- checksum: 540bc0afba9a6fd7b1d05684d0516b34c5738569cb4b2de0e131acf2bbf1e9a7
