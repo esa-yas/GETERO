@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32841
-- when: 2026-01-05T17:00:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32842
+- when: 2026-01-05T17:28:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming with better error codes
-- checksum: 61811c4417aa2949b229d48b4c07fb9a2ff646f3d7888ba3a4e02b8b1736881a
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile across packages
+- checksum: 57f1644a6847a6bee296425d2651b2496f25b36b28e3bc19956127683ed17fb9
