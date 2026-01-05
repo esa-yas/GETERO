@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32849
-- when: 2026-01-05T19:06:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32850
+- when: 2026-01-05T19:20:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: cde6b2123a93642cb84f669430ca12f32d1c0a235f8ce22624e94e2a64f87623
+- kind: security
+- message: security: Rotate example secrets and document vault usage (#6850)
+- checksum: 398bdf3b47eea44f8f5204d4985fe5e0cce9e8699f334d44b71096e4c0838e42
