@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32847
-- when: 2026-01-05T18:48:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 32848
+- when: 2026-01-05T19:00:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process behind feature flag
-- checksum: 99424d617f50842f258986591bbd2f9ecb5370a78a52702eea463db400824bf6
+- kind: perf
+- message: perf: Shard audit log partitions by month
+- checksum: 0dd566bd2a54f84c931ba01a98144909f3fe2ff5970fbef82b5c980dedfc60b8
