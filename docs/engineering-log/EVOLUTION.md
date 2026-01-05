@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32842 / 37897
+Progress: 32843 / 37897
 
-- `2026-01-03T20:37:38Z` — **Diego Alvarez**: docs: Document mobile release signing process
 - `2026-01-04T03:40:25Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes across packages
 - `2026-01-04T07:30:44Z` — **Priya Nair**: Update changelog for 4.0 mature release
 - `2026-01-04T07:50:33Z` — **Priya Nair**: Add customer success health scores after incident review
@@ -44,3 +43,4 @@ Progress: 32842 / 37897
 - `2026-01-05T16:49:13Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2026-01-05T17:00:31Z` — **Elena Rossi**: Optimize large-tenant CRM export streaming with better error codes
 - `2026-01-05T17:28:12Z` — **Priya Nair**: refactor: Deduplicate shared DTO packages for mobile across packages
+- `2026-01-05T17:34:52Z` — **Priya Nair**: Clarify simulated timeline educational notice
