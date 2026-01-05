@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32846 / 37897
+Progress: 32847 / 37897
 
-- `2026-01-04T10:28:52Z` — **Kai Nakamura**: Simplify release train documentation structure
 - `2026-01-04T10:46:07Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2026-01-04T15:30:06Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub for multi-tenant path
 - `2026-01-04T15:41:22Z` — **Noah Okonkwo**: Add chaos suite for redis failover path for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 32846 / 37897
 - `2026-01-05T18:19:01Z` — **Jonah Blake**: perf: Tune connection pools under peak load for multi-tenant path
 - `2026-01-05T18:42:18Z` — **Ava Chen**: Add session device management policies with better error codes
 - `2026-01-05T18:48:14Z` — **Noah Okonkwo**: feat: Add chaos testing hooks for notification bus
+- `2026-01-05T18:48:28Z` — **Theo Martin**: docs: Document mobile release signing process behind feature flag
