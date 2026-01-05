@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32844
-- when: 2026-01-05T18:19:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32845
+- when: 2026-01-05T18:42:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load for multi-tenant path
-- checksum: 0d4771a2c47a951b517ad0421e3bcd88ef8870ae84fe3d441db409f03d219052
+- kind: feat
+- message: Add session device management policies with better error codes
+- checksum: 727d6dd77f41ea30c333542b5651e80085c917ceb11a5a14599bc684429d747c
