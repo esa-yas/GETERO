@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32875
-- when: 2026-01-06T20:18:00Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32876
+- when: 2026-01-06T20:18:18Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation across packages
-- checksum: d71eb7bcaf82a0b6a85ed6138535e290b48968161c96840859306ee145d00631
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: ec0e9c668d101d758ed76393bc04649be1f650007c5f8ee38ea3b6cba20c1063
