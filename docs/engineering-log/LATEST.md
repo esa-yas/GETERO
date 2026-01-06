@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32877
-- when: 2026-01-06T20:23:50Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32878
+- when: 2026-01-06T20:55:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: b7f92870e7609b5d0c4608c4d720d8b402653cfdf1ee4e3a75d4654323463d0b
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: 2da4a93fecd30f56252f328f37c6eec5c7daa7524eece1f9c99610c0e0b05155
