@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32856
-- when: 2026-01-05T23:01:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32857
+- when: 2026-01-06T01:18:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 310e5aad383072caf90bd27e0f6de6a9a21cbf3d9e97ab665ded634152cb52d1
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 1d92f723441f63663362df6871164c04a374bbe33de2e8130ec1f3c73c22571d
