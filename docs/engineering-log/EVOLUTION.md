@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32867 / 37897
+Progress: 32868 / 37897
 
-- `2026-01-05T08:41:09Z` — **Priya Nair**: Add enterprise SCIM user provisioning stub
 - `2026-01-05T09:37:28Z` — **Elena Rossi**: feat: Add mobile AI assistant chat UI across packages
 - `2026-01-05T10:07:08Z` — **Ava Chen**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-01-05T10:13:25Z` — **Hannah Lind**: Enforce step-up auth for role elevation across packages
@@ -44,3 +43,4 @@ Progress: 32867 / 37897
 - `2026-01-06T12:18:51Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts
 - `2026-01-06T12:40:16Z` — **Marcus Webb**: Simplify release train documentation structure behind feature flag
 - `2026-01-06T13:43:22Z` — **Leo Petrov**: Upgrade Flutter SDK constraints after incident review
+- `2026-01-06T13:43:45Z` — **Amira Hassan**: Fix duplicate push notification delivery

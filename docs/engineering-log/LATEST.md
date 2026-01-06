@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32867
-- when: 2026-01-06T13:43:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32868
+- when: 2026-01-06T13:43:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints after incident review
-- checksum: 6c2916bbd2b0923f152edb59bd9c553973b0fbe58f4d79327618586fb55a85dc
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: f3b3761db5aa5664398579c99d01fd33f97a5fda84f1b248824b6e520a40ab6d
