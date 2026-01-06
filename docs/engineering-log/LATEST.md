@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32872
-- when: 2026-01-06T17:12:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32873
+- when: 2026-01-06T17:27:24Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery for multi-tenant path
-- checksum: c13da9dec2c8e121facd615a05eea29815fdf956016e26b643d77cec115ea9cf
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: cb073fadf1aac6673135b261a965fbac52b6b4a114b6eed61a7a10d27b84040d
