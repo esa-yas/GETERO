@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32876
-- when: 2026-01-06T20:18:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32877
+- when: 2026-01-06T20:23:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: ec0e9c668d101d758ed76393bc04649be1f650007c5f8ee38ea3b6cba20c1063
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: b7f92870e7609b5d0c4608c4d720d8b402653cfdf1ee4e3a75d4654323463d0b
