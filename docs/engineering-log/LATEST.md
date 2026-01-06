@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32878
-- when: 2026-01-06T20:55:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32879
+- when: 2026-01-06T22:16:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: 2da4a93fecd30f56252f328f37c6eec5c7daa7524eece1f9c99610c0e0b05155
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: 34c4d5039df144404a641a2e03a1f1181fbce135bf5212aba3412c86df5253b4
