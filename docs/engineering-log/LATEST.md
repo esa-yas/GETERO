@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32869
-- when: 2026-01-06T15:03:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32870
+- when: 2026-01-06T15:45:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice across packages
-- checksum: dafb2b28cdd6179da1ec92e205ae29b53c57dada4b117802b853f81496d9a75b
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: eeb8ff0a56de4faaea2333c5a8f0b1f070203ce3468ff99f3a4b0ac80b099be0
