@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32861
-- when: 2026-01-06T11:35:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32862
+- when: 2026-01-06T11:57:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints (#6861)
-- checksum: 44c91ab32fc04cabc92e19cadf7e79ebb9eaf99f2e678c2ca2db3cdc5c331d5c
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 357c5f0e7e5afcee86b731b6e326462e54f88ceb00e10fdb2f44484e044698c2
