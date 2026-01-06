@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32868
-- when: 2026-01-06T13:43:45Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32869
+- when: 2026-01-06T15:03:58Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: f3b3761db5aa5664398579c99d01fd33f97a5fda84f1b248824b6e520a40ab6d
+- kind: docs
+- message: Clarify simulated timeline educational notice across packages
+- checksum: dafb2b28cdd6179da1ec92e205ae29b53c57dada4b117802b853f81496d9a75b
