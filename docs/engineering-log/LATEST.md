@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32859
-- when: 2026-01-06T07:15:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32860
+- when: 2026-01-06T10:39:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack behind feature flag
-- checksum: 43562778d1a1e581c736c3d1fc12776adf69027004e0c04d22baaceb77860611
+- kind: perf
+- message: perf: Tune connection pools under peak load with better error codes
+- checksum: 96862fd3b9baf49a3d0d893af070623f091ff9b35d4d5f85800b65ad28d2c4b4
