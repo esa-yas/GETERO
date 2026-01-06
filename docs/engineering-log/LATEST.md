@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32865
-- when: 2026-01-06T12:18:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32866
+- when: 2026-01-06T12:40:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 8442cf7fb24b10def156bbfc87ce5f1991320480341cf2b5dd75f0fb5c8ef5bd
+- kind: refactor
+- message: Simplify release train documentation structure behind feature flag
+- checksum: ab7758a2c7ec28aebe19fa5d79ab9844dfc6dd0202d14387f32bcfd97e938bfe

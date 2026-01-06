@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32865 / 37897
+Progress: 32866 / 37897
 
-- `2026-01-05T07:33:47Z` — **Kai Nakamura**: feat: Add multi-region failover documentation (#6826)
 - `2026-01-05T07:44:41Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage
 - `2026-01-05T08:41:09Z` — **Priya Nair**: Add enterprise SCIM user provisioning stub
 - `2026-01-05T09:37:28Z` — **Elena Rossi**: feat: Add mobile AI assistant chat UI across packages
@@ -44,3 +43,4 @@ Progress: 32865 / 37897
 - `2026-01-06T12:15:47Z` — **Diego Alvarez**: chore: Align semantic version to 4.0.0 behind feature flag
 - `2026-01-06T12:18:31Z` — **Marcus Webb**: feat: Add multi-region failover documentation
 - `2026-01-06T12:18:51Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts
+- `2026-01-06T12:40:16Z` — **Marcus Webb**: Simplify release train documentation structure behind feature flag
