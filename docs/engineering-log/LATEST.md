@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32863
-- when: 2026-01-06T12:15:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32864
+- when: 2026-01-06T12:18:31Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 behind feature flag
-- checksum: bee8462b2d6e1c2834920a81a64d482033c1632d58d7c998df8b4c9f655ecafd
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: e4d1b711eb8e3f5f905fdd55d6d70ab58569f9d392341cddb5ff3f690fcd7223
