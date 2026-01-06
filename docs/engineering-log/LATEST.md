@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32874
-- when: 2026-01-06T17:40:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32875
+- when: 2026-01-06T20:18:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: 94fe78407ed0b6535662b989cf514c4012c20db1dbd5638a65c68136a4fad9e0
+- kind: feat
+- message: feat: Add multi-region failover documentation across packages
+- checksum: d71eb7bcaf82a0b6a85ed6138535e290b48968161c96840859306ee145d00631
