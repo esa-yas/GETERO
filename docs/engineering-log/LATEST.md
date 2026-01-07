@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32904
-- when: 2026-01-07T18:38:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32905
+- when: 2026-01-07T19:35:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response in API gateway
-- checksum: 258e3d79cbc1803b8415f9510ba5a247d925a932d6580700cbb6b3ffe85227be
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: 3ba6b6eda551b2cbe16880b6c2dc8e0c39d960d1fdd29db552d1294ba56cf17a
