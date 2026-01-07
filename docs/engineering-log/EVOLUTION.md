@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32899 / 37897
+Progress: 32900 / 37897
 
-- `2026-01-06T10:39:05Z` — **Elena Rossi**: perf: Tune connection pools under peak load with better error codes
 - `2026-01-06T11:35:30Z` — **Elena Rossi**: test: Add contract tests for SCIM endpoints (#6861)
 - `2026-01-06T11:57:20Z` — **Kai Nakamura**: docs: Clarify simulated timeline educational notice
 - `2026-01-06T12:15:47Z` — **Diego Alvarez**: chore: Align semantic version to 4.0.0 behind feature flag
@@ -44,3 +43,4 @@ Progress: 32899 / 37897
 - `2026-01-07T16:09:17Z` — **Elena Rossi**: Add e2e smoke for production compose profile
 - `2026-01-07T16:24:36Z` — **Ava Chen**: Add session device management policies behind feature flag
 - `2026-01-07T16:34:20Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
+- `2026-01-07T16:41:24Z` — **Priya Nair**: fix: Fix duplicate push notification delivery in API gateway
