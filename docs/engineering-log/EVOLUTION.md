@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32902 / 37897
+Progress: 32903 / 37897
 
-- `2026-01-06T12:15:47Z` — **Diego Alvarez**: chore: Align semantic version to 4.0.0 behind feature flag
 - `2026-01-06T12:18:31Z` — **Marcus Webb**: feat: Add multi-region failover documentation
 - `2026-01-06T12:18:51Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts
 - `2026-01-06T12:40:16Z` — **Marcus Webb**: Simplify release train documentation structure behind feature flag
@@ -44,3 +43,4 @@ Progress: 32902 / 37897
 - `2026-01-07T16:41:24Z` — **Priya Nair**: fix: Fix duplicate push notification delivery in API gateway
 - `2026-01-07T16:42:26Z` — **Sofia Park**: Bump infrastructure base images with better error codes
 - `2026-01-07T16:54:55Z` — **Theo Martin**: Add Flutter mobile authentication flow (#6902)
+- `2026-01-07T18:05:03Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes after incident review
