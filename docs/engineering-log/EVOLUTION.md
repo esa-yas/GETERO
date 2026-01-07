@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32886 / 37897
+Progress: 32887 / 37897
 
-- `2026-01-05T18:48:28Z` — **Theo Martin**: docs: Document mobile release signing process behind feature flag
 - `2026-01-05T19:00:58Z` — **Diego Alvarez**: perf: Shard audit log partitions by month
 - `2026-01-05T19:06:14Z` — **Leo Petrov**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-01-05T19:20:25Z` — **Marcus Webb**: security: Rotate example secrets and document vault usage (#6850)
@@ -44,3 +43,4 @@ Progress: 32886 / 37897
 - `2026-01-07T07:47:53Z` — **Priya Nair**: feat: Add enterprise SCIM user provisioning stub
 - `2026-01-07T09:54:31Z` — **Priya Nair**: Fix mobile deep-link auth redirect
 - `2026-01-07T10:48:55Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub across packages
+- `2026-01-07T11:49:59Z` — **Priya Nair**: Enforce step-up auth for role elevation
