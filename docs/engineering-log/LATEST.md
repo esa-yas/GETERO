@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32891
-- when: 2026-01-07T13:43:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32892
+- when: 2026-01-07T13:58:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release for multi-tenant path
-- checksum: eb7fc5055ad683f17d97a9182007c6603583e9e9330d08138ae631f799c51b55
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI behind feature flag
+- checksum: 7c20c15e9b827bebd95643112a4aee877a1a332f2c0f5c6cea8995d0b5a15419
