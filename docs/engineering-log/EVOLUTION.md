@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32895 / 37897
+Progress: 32896 / 37897
 
-- `2026-01-05T23:01:43Z` — **Priya Nair**: Align semantic version to 4.0.0
 - `2026-01-06T01:18:31Z` — **Kai Nakamura**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-01-06T02:06:37Z` — **Grace Osei**: test: Expand security regression pack for RBAC (#6858)
 - `2026-01-06T07:15:38Z` — **Marcus Webb**: Patch dependency CVE in auth crypto stack behind feature flag
@@ -44,3 +43,4 @@ Progress: 32895 / 37897
 - `2026-01-07T14:07:28Z` — **Amira Hassan**: Add customer success health scores (#6893)
 - `2026-01-07T14:18:27Z` — **Amira Hassan**: Update changelog for 4.0 mature release for multi-tenant path
 - `2026-01-07T14:36:24Z` — **Amira Hassan**: Improve CDN cache headers for web assets
+- `2026-01-07T16:02:30Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
