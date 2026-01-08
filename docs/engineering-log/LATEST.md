@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32930
-- when: 2026-01-08T13:39:27Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32931
+- when: 2026-01-08T13:50:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout across packages
-- checksum: 83162649db9728226f9d29e359bf4ed9f45efe4f96dbc99c85e0f9dbf20e4782
+- message: Fix animation jank on analytics charts
+- checksum: 86e30a25f984ddec94f4129909b884149c1ba02a9527173a7b57f0be2a2e80e3
