@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32927
-- when: 2026-01-08T13:06:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 32928
+- when: 2026-01-08T13:31:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 8f1213ac93b12ae475d358edba7bebdacca106bc73c3ee723175e1ae970ed730
+- kind: docs
+- message: docs: Finalize production readiness guide for multi-tenant path
+- checksum: 2ae99812f3f467dc4e7955d8b6d1457b590b7cac467023f69e73307f55df4564
