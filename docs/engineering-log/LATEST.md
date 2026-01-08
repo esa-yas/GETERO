@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32929
-- when: 2026-01-08T13:37:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32930
+- when: 2026-01-08T13:39:27Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: de36163401a3884b8ae5b166ffc3be11fde165d3fec70884ce51162e290390fe
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout across packages
+- checksum: 83162649db9728226f9d29e359bf4ed9f45efe4f96dbc99c85e0f9dbf20e4782
