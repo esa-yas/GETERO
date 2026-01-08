@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32936
-- when: 2026-01-08T16:29:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32937
+- when: 2026-01-08T17:17:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 83825b242f307dbcd4dab973e04f42c98fdc3c2216762f6429883d40748dfd21
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: 345fcd8efe24222349df858692b268fe8a1eff4769629c4d8c396318ca241d51
