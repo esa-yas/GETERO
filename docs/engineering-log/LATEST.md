@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32939
-- when: 2026-01-08T18:17:02Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32940
+- when: 2026-01-08T19:16:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 24093afaa0a1c979f20a618b64653ee4b74054b2cedef79031de2cdaef135d45
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 64f56f269208841537de73089ad01e798d4fb6bc8e39f725dc53d265f9e1f71c
