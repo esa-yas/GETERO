@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32934
-- when: 2026-01-08T15:59:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32935
+- when: 2026-01-08T16:13:56Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost behind feature flag
-- checksum: 013d73dc75ef0cf6699420519d762cd8e3a896d81185779bf84b389d35127c89
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 9ec0d44936f9830ec2f31abf25601798e7f912a63732e3f6017b0e756a15d1ae
