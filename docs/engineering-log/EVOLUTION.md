@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32923 / 37897
+Progress: 32924 / 37897
 
-- `2026-01-07T07:47:53Z` — **Priya Nair**: feat: Add enterprise SCIM user provisioning stub
 - `2026-01-07T09:54:31Z` — **Priya Nair**: Fix mobile deep-link auth redirect
 - `2026-01-07T10:48:55Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub across packages
 - `2026-01-07T11:49:59Z` — **Priya Nair**: Enforce step-up auth for role elevation
@@ -44,3 +43,4 @@ Progress: 32923 / 37897
 - `2026-01-08T10:22:01Z` — **Elena Rossi**: Document mobile release signing process in API gateway
 - `2026-01-08T10:23:02Z` — **Leo Petrov**: Patch dependency CVE in auth crypto stack
 - `2026-01-08T10:27:59Z` — **Leo Petrov**: security: Strengthen tenant isolation integration tests with better error codes
+- `2026-01-08T10:48:21Z` — **Riley Brooks**: Bump infrastructure base images in API gateway

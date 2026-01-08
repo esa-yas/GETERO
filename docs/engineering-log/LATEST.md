@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32923
-- when: 2026-01-08T10:27:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32924
+- when: 2026-01-08T10:48:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests with better error codes
-- checksum: 38c261b6c43e3943b20ed2f5d32e259b211be3fa10242b11104e900b383d5fee
+- kind: chore
+- message: Bump infrastructure base images in API gateway
+- checksum: 60ae5b8a0bc76aff6b4a74aa90e1006543a9ad4f0c0cf054ab15af3b19662791
