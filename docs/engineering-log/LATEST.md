@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32942
-- when: 2026-01-08T20:37:40Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 32943
+- when: 2026-01-08T21:40:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 859593cae2b95e69d8eeb8702f65e215fb20dc4c1aae829b6f9813a8025819ad
+- kind: test
+- message: test: Add chaos suite for redis failover path after incident review
+- checksum: 2924b2aa283be47494e675d50b4c2a7828b25fdd61eb02b423aa5a209e1bf96b
