@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32921
-- when: 2026-01-08T10:22:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32922
+- when: 2026-01-08T10:23:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process in API gateway
-- checksum: 1d72e0bcd3339fca1d70548db05773936c83b08ca6a25fedc7d98eb28616ae8c
+- kind: security
+- message: Patch dependency CVE in auth crypto stack
+- checksum: e27f01b2af64ed3951eaa015c9c58f1767d2a6dd008d5e33d9fae5ae01caa3b9
