@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32935 / 37897
+Progress: 32936 / 37897
 
-- `2026-01-07T16:02:30Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-01-07T16:09:17Z` — **Elena Rossi**: Add e2e smoke for production compose profile
 - `2026-01-07T16:24:36Z` — **Ava Chen**: Add session device management policies behind feature flag
 - `2026-01-07T16:34:20Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 32935 / 37897
 - `2026-01-08T14:30:35Z` — **Priya Nair**: Add chaos testing hooks for notification bus with better error codes
 - `2026-01-08T15:59:17Z` — **Elena Rossi**: perf: Reduce mobile startup frame cost behind feature flag
 - `2026-01-08T16:13:56Z` — **Kai Nakamura**: security: Rotate example secrets and document vault usage
+- `2026-01-08T16:29:29Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes after incident review
