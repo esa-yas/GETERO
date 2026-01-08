@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32940
-- when: 2026-01-08T19:16:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32941
+- when: 2026-01-08T20:18:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: 64f56f269208841537de73089ad01e798d4fb6bc8e39f725dc53d265f9e1f71c
+- kind: test
+- message: test: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 89aeedb4421dc831707f84f6343981e2ea4667dc6c43cd75c5a51c8ddbd25b76
