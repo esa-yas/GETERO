@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32937
-- when: 2026-01-08T17:17:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32938
+- when: 2026-01-08T17:56:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: 345fcd8efe24222349df858692b268fe8a1eff4769629c4d8c396318ca241d51
+- kind: fix
+- message: Fix export job memory spike on large tenants
+- checksum: a35b9a93ab9a740462ca7a504552cedb81892bab54b40ba317376a6f6b6dcc7c

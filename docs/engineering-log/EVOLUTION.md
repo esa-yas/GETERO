@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32937 / 37897
+Progress: 32938 / 37897
 
-- `2026-01-07T16:24:36Z` — **Ava Chen**: Add session device management policies behind feature flag
 - `2026-01-07T16:34:20Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
 - `2026-01-07T16:41:24Z` — **Priya Nair**: fix: Fix duplicate push notification delivery in API gateway
 - `2026-01-07T16:42:26Z` — **Sofia Park**: Bump infrastructure base images with better error codes
@@ -44,3 +43,4 @@ Progress: 32937 / 37897
 - `2026-01-08T16:13:56Z` — **Kai Nakamura**: security: Rotate example secrets and document vault usage
 - `2026-01-08T16:29:29Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes after incident review
 - `2026-01-08T17:17:38Z` — **Hannah Lind**: feat: Add advanced SSO OIDC enterprise mappings after incident review
+- `2026-01-08T17:56:34Z` — **Amira Hassan**: Fix export job memory spike on large tenants
