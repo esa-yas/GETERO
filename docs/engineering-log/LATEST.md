@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32924
-- when: 2026-01-08T10:48:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32925
+- when: 2026-01-08T11:03:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images in API gateway
-- checksum: 60ae5b8a0bc76aff6b4a74aa90e1006543a9ad4f0c0cf054ab15af3b19662791
+- kind: feat
+- message: Add session device management policies across packages
+- checksum: e275208e497d6fc9da35c3bcad5ab54886b0cb41f9155cf58d172c8a2a1e117b
