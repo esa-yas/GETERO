@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32938
-- when: 2026-01-08T17:56:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 32939
+- when: 2026-01-08T18:17:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: a35b9a93ab9a740462ca7a504552cedb81892bab54b40ba317376a6f6b6dcc7c
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 24093afaa0a1c979f20a618b64653ee4b74054b2cedef79031de2cdaef135d45
