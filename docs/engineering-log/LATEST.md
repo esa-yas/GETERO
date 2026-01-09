@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32968
-- when: 2026-01-09T23:20:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 32969
+- when: 2026-01-09T23:51:16Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix animation jank on analytics charts (#6968)
-- checksum: 87f49886d5ca47d03eb197960e6ab39cc46ab985a6e4b47bdda655774d952c7b
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: a7b2b53a0d258478668fae5c000366d2266f8f6cc13f83388adb0b581a101926
