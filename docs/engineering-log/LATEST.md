@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32952
-- when: 2026-01-09T09:37:57Z
+- commit_index: 32953
+- when: 2026-01-09T10:17:31Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests
-- checksum: 13939c1e7391a93b7541a57dd4919d8a1991d67899fd5eb423da7ecf9c76b030
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- checksum: 856269d09b129b276e1a23590626f2fdd7dcab718b2a52dde7aa257509433adb
