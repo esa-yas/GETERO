@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32958
-- when: 2026-01-09T14:42:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32959
+- when: 2026-01-09T14:48:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: 219ec8b3ad0150f5a9f5b3bf7e9246bbd9e62b18c3f13b1a948df0ca372d53df
+- message: Add bulk data export jobs with audit trail after incident review
+- checksum: 59b0f58cd4d82e9afefb859d3425280cb6d4a12db43af85baa36a5b80f8d1a21
