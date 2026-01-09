@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32967
-- when: 2026-01-09T23:14:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 32968
+- when: 2026-01-09T23:20:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand after incident review
-- checksum: 77558e17ecd2236689361360fb3146d3ca7cf7f2595732b3884aab6d42eafbb7
+- kind: fix
+- message: fix: Fix animation jank on analytics charts (#6968)
+- checksum: 87f49886d5ca47d03eb197960e6ab39cc46ab985a6e4b47bdda655774d952c7b
