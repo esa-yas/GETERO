@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32963
-- when: 2026-01-09T17:24:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32964
+- when: 2026-01-09T17:29:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
-- checksum: f5f69088f7b0ab0548db01556a699c8d1846ebdfca271bd23ce5339f928267a5
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules across packages
+- checksum: aaeeb2502b1348faf9d2f78523b444c3bcba36b4df99f928e87ca19e8e4a3fdd
