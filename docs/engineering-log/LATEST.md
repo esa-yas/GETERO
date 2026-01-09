@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32954
-- when: 2026-01-09T11:15:57Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32955
+- when: 2026-01-09T11:30:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 19b73642a808ad77740cee620dac37b2791151d8033e255f27b0e5600c9d7da6
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: 4945fd954f4fb4f0a6e6f0c98810da033855dd11c7033d68be2b51e7a52ec5ce

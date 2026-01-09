@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32954 / 37897
+Progress: 32955 / 37897
 
-- `2026-01-08T08:49:00Z` — **Marcus Webb**: feat: Add session device management policies with better error codes
 - `2026-01-08T09:30:37Z` — **Marcus Webb**: Expand security regression pack for RBAC with better error codes
 - `2026-01-08T09:47:52Z` — **Ava Chen**: Add mobile AI assistant chat UI
 - `2026-01-08T09:53:58Z` — **Riley Brooks**: Add contract tests for SCIM endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 32954 / 37897
 - `2026-01-09T09:37:57Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests
 - `2026-01-09T10:17:31Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2026-01-09T11:15:57Z` — **Diego Alvarez**: Add contract tests for SCIM endpoints
+- `2026-01-09T11:30:18Z` — **Priya Nair**: chore: Update CODEOWNERS for mobile team
