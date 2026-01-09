@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32953
-- when: 2026-01-09T10:17:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32954
+- when: 2026-01-09T11:15:57Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 856269d09b129b276e1a23590626f2fdd7dcab718b2a52dde7aa257509433adb
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 19b73642a808ad77740cee620dac37b2791151d8033e255f27b0e5600c9d7da6
