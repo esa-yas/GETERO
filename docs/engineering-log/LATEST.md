@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32960
-- when: 2026-01-09T14:52:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32961
+- when: 2026-01-09T16:10:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards (#6960)
-- checksum: 5796224f5c6864531848fa1bae4beeb3cfa145985544e2509ae9a12491308216
+- kind: docs
+- message: docs: Finalize production readiness guide with better error codes
+- checksum: 341f5c48c5b53e3fd575e93949d32d5c62efa410d3def6f7a6f89c767e4688da
