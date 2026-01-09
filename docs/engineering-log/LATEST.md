@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32961
-- when: 2026-01-09T16:10:11Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 32962
+- when: 2026-01-09T16:40:21Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide with better error codes
-- checksum: 341f5c48c5b53e3fd575e93949d32d5c62efa410d3def6f7a6f89c767e4688da
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings with better error codes
+- checksum: 6149df1ee5b50c7212a139d6e9fb9122d3bff2daad87e622e6e5b12d11d41b31
