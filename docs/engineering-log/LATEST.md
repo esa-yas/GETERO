@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32957
-- when: 2026-01-09T13:57:10Z
+- commit_index: 32958
+- when: 2026-01-09T14:42:08Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced SSO OIDC enterprise mappings across packages
-- checksum: 7abb70dbe40071974824efe865103bcc0c0f560a10273a8e2c9de8967b97ceda
+- message: feat: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: 219ec8b3ad0150f5a9f5b3bf7e9246bbd9e62b18c3f13b1a948df0ca372d53df
