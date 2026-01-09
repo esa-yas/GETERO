@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32962
-- when: 2026-01-09T16:40:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 32963
+- when: 2026-01-09T17:24:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced SSO OIDC enterprise mappings with better error codes
-- checksum: 6149df1ee5b50c7212a139d6e9fb9122d3bff2daad87e622e6e5b12d11d41b31
+- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: f5f69088f7b0ab0548db01556a699c8d1846ebdfca271bd23ce5339f928267a5
