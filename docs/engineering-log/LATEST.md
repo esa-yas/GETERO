@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32948
-- when: 2026-01-09T06:19:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 32949
+- when: 2026-01-09T07:03:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: f47e661fe26fc32729e160116ab7431e230701ce93b9da166a1ba630da6a3fc9
+- kind: test
+- message: test: Add chaos suite for redis failover path with better error codes
+- checksum: abca8ac1693cb58027320efba2735de36eb74cbf998d5570e6ac8946ab13fb9d
