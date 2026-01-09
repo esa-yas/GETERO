@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32947
-- when: 2026-01-09T05:56:22Z
+- commit_index: 32948
+- when: 2026-01-09T06:19:03Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: aac42962944d2b33031b10395af232b2e9853a4e53a9f17b3254843e89d8200d
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: f47e661fe26fc32729e160116ab7431e230701ce93b9da166a1ba630da6a3fc9
