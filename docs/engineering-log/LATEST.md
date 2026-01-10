@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32972
-- when: 2026-01-10T09:08:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 32973
+- when: 2026-01-10T10:50:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 3f93f1d09eb6ab3af0daf051e7c9465e95533667f47195d708f187ea3d5ba692
+- kind: perf
+- message: Tune connection pools under peak load in API gateway
+- checksum: ea20145c799f80cd1a8917b47aab0bfc07979527fd5832839264480abfaf524a
