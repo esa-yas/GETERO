@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32975 / 37897
+Progress: 32976 / 37897
 
-- `2026-01-08T16:29:29Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes after incident review
 - `2026-01-08T17:17:38Z` — **Hannah Lind**: feat: Add advanced SSO OIDC enterprise mappings after incident review
 - `2026-01-08T17:56:34Z` — **Amira Hassan**: Fix export job memory spike on large tenants
 - `2026-01-08T18:17:02Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 32975 / 37897
 - `2026-01-10T10:50:43Z` — **Noah Okonkwo**: Tune connection pools under peak load in API gateway
 - `2026-01-10T18:54:12Z` — **Ava Chen**: Rotate example secrets and document vault usage
 - `2026-01-10T19:14:39Z` — **Marcus Webb**: Consolidate entitlement checks across modules after incident review
+- `2026-01-10T22:23:47Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants for multi-tenant path
