@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32982
-- when: 2026-01-11T19:04:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 32983
+- when: 2026-01-11T22:28:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub (#6982)
-- checksum: 96e07b42c6f0e2c728fd0c9120b0ea3ef28b504179e6446d500dc08a8e150134
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: aac6105a9184027a967df3eb14795348a748b041026aa767086e91732e41b739
