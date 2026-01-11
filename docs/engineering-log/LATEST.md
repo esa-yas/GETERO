@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32979
-- when: 2026-01-11T10:05:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 32980
+- when: 2026-01-11T14:05:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions behind feature flag
-- checksum: 8e52ee9638a9475322d063044203149ff5c357efe3d36e9568fbe71e256a0ba2
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors with better error codes
+- checksum: be53e157fc9ff6d5d34b18039fa5705477ccb11a198e1e8e5107b893af0fbece
