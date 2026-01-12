@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32994
-- when: 2026-01-12T13:25:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 32995
+- when: 2026-01-12T14:02:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: b5412af08d9b88a8c3ecb557c8ba7901a152fd33c66597257326f96bb30bce58
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: 79365b2b944c5f6005813778cea2c8a97fd95b42099a59bd9866ca5c445f3337
