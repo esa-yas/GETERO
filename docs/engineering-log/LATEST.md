@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32996
-- when: 2026-01-12T14:35:47Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 32997
+- when: 2026-01-12T14:59:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints across packages
-- checksum: 4807f09483c18c51c502a4b43045d437ce0975194e6cbe741fc5028a98539e0c
+- kind: test
+- message: test: Add Flutter widget tests for login brand with better error codes
+- checksum: 7c7a8bd3635a000fbbfca093aa7f093dd3b5a014feda3a80eb91069c3fbfde01
