@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33011
-- when: 2026-01-12T22:26:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33012
+- when: 2026-01-12T23:25:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 64e104f75a2b3420dc1911d72c396a9ec674a27960c70bb0f44b87c162901861
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 67879d5bdd985fcecf8d7faa18bc70cd3ad208e7fc71b59996cec18efaa1227b
