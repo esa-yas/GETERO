@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 32989 / 37897
+Progress: 32990 / 37897
 
-- `2026-01-09T08:17:00Z` — **Priya Nair**: Add mobile CRM customer list screens
 - `2026-01-09T08:53:36Z` — **Leo Petrov**: feat: Add bulk data export jobs with audit trail for multi-tenant path
 - `2026-01-09T09:37:57Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests
 - `2026-01-09T10:17:31Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout behind feature flag
@@ -44,3 +43,4 @@ Progress: 32989 / 37897
 - `2026-01-12T10:08:44Z` — **Grace Osei**: Refresh dependency audit suppressions after incident review
 - `2026-01-12T10:13:09Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming in API gateway
 - `2026-01-12T11:13:01Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
+- `2026-01-12T11:32:27Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes (#6990)
