@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33009
-- when: 2026-01-12T19:06:45Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33010
+- when: 2026-01-12T19:17:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 69854c5b9f1ed81d67fee383adb876274545fc759df5d5f5337fdfe64ab9e85c
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 3d13d327fcdb682b4d6a3d402a0b891c87b0dceca2c29bd78b2045d4cdac0dde
