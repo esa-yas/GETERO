@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32995
-- when: 2026-01-12T14:02:34Z
+- commit_index: 32996
+- when: 2026-01-12T14:35:47Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: 79365b2b944c5f6005813778cea2c8a97fd95b42099a59bd9866ca5c445f3337
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints across packages
+- checksum: 4807f09483c18c51c502a4b43045d437ce0975194e6cbe741fc5028a98539e0c
