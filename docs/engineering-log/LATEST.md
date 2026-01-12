@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33007
-- when: 2026-01-12T18:23:53Z
+- commit_index: 33008
+- when: 2026-01-12T18:59:56Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: d4480b1a2685c4ff351a3b267b36751957e631be851ece55eb6b14bf6a27bea5
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: 32d8c2204529e578dbd1b3e4f9f6680d33a5042445082c8e5dfdd48137512ec2
