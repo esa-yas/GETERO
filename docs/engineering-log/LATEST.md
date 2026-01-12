@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33001
-- when: 2026-01-12T15:49:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33002
+- when: 2026-01-12T16:06:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 246c2b1a1cde8f48b12c504683d08856a2f003d9ffd1a84908769077f96b7a32
+- kind: chore
+- message: Upgrade Flutter SDK constraints across packages
+- checksum: 4f644c187950b06c94f2925ab08c3cbe883958e772ad3a5a4e4e08eb9f778fb5
