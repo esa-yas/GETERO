@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 32987
-- when: 2026-01-12T10:08:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 32988
+- when: 2026-01-12T10:13:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions after incident review
-- checksum: d49c0a9e4cad5dd0d69d1143e7ec793ba0d9371a49db482921af4b2e605210c4
+- kind: perf
+- message: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 3e655044b1ec7d57da88e9a2d5157297581cac89fc4ee3d18ea840fa6ddb6816
