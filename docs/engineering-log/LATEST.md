@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33037
-- when: 2026-01-13T15:00:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33038
+- when: 2026-01-13T15:09:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 6092c40780a7efffe3c6764056af907768b60917f923fb386c71319c6e87c997
+- kind: feat
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: f5a006f7b1b8663cbb998aed9e94b05de854b467ca9dc96f1b4674f57ca3d3b3
