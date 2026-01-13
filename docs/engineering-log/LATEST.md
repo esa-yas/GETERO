@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33031
-- when: 2026-01-13T12:56:58Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33032
+- when: 2026-01-13T13:10:29Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response (#7031)
-- checksum: b7ce5439644f12d35242b9cb6543dcc48814fbfd271ac894b1052da56c534017
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: da4a269941f308d937a39019628d4e8dc40435b6061f8ea12994b1b03b737ab9
