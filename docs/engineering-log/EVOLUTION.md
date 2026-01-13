@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33029 / 37897
+Progress: 33030 / 37897
 
-- `2026-01-12T11:32:27Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes (#6990)
 - `2026-01-12T12:15:09Z` — **Priya Nair**: perf: Shard audit log partitions by month
 - `2026-01-12T12:48:36Z` — **Priya Nair**: perf: Improve CDN cache headers for web assets across packages
 - `2026-01-12T13:04:18Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 33029 / 37897
 - `2026-01-13T09:55:57Z` — **Riley Brooks**: fix: Fix animation jank on analytics charts after incident review
 - `2026-01-13T10:38:28Z` — **Priya Nair**: Add mobile AI assistant chat UI
 - `2026-01-13T10:45:46Z` — **Marcus Webb**: Expand security regression pack for RBAC with better error codes
+- `2026-01-13T11:58:00Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan after incident review
