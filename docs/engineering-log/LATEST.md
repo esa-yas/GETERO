@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33033
-- when: 2026-01-13T13:17:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33034
+- when: 2026-01-13T13:25:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 9bf2aed82c7ae8b2b7f44df02627f71aa32585ff69448193fcce0b1a55296b5c
+- kind: test
+- message: test: Expand security regression pack for RBAC behind feature flag
+- checksum: 6d687449c1d05a35666d40a2d06937c532880d47ca48a1edaedefd9344687929
