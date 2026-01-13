@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33021
-- when: 2026-01-13T05:55:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33022
+- when: 2026-01-13T06:18:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images with better error codes
-- checksum: 59a6d75098d2c7396b74bc1f0a6c8f00dd36e0d4bc5ea44aa46d7c901b09da17
+- kind: docs
+- message: docs: Finalize production readiness guide in API gateway
+- checksum: 802cb81838e0e902e3c30e5ad443da943137a82c7bef10326947b6171a303ba9
