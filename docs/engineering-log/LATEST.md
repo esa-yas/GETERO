@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33018
-- when: 2026-01-13T03:41:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33019
+- when: 2026-01-13T03:42:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images with better error codes
-- checksum: 7805195b394d4d2c3c7594d9ed6899270ba8d9d2fe0fa223f3e2f8cc3bf12960
+- kind: perf
+- message: Reduce mobile startup frame cost in API gateway
+- checksum: 8389444cd7c696c0dcbdee1d9d0dd157f1dad2bdffbe37f0624855899fb4bc47
