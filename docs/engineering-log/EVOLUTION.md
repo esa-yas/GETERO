@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33028 / 37897
+Progress: 33029 / 37897
 
-- `2026-01-12T11:13:01Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
 - `2026-01-12T11:32:27Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes (#6990)
 - `2026-01-12T12:15:09Z` — **Priya Nair**: perf: Shard audit log partitions by month
 - `2026-01-12T12:48:36Z` — **Priya Nair**: perf: Improve CDN cache headers for web assets across packages
@@ -44,3 +43,4 @@ Progress: 33028 / 37897
 - `2026-01-13T08:53:50Z` — **Marcus Webb**: feat: Add bulk data export jobs with audit trail after incident review
 - `2026-01-13T09:55:57Z` — **Riley Brooks**: fix: Fix animation jank on analytics charts after incident review
 - `2026-01-13T10:38:28Z` — **Priya Nair**: Add mobile AI assistant chat UI
+- `2026-01-13T10:45:46Z` — **Marcus Webb**: Expand security regression pack for RBAC with better error codes
