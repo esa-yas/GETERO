@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33026
-- when: 2026-01-13T08:53:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33027
+- when: 2026-01-13T09:55:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail after incident review
-- checksum: ccd595ce8df18c8d486c3973c0328ef5f57042446c70a265c579f6ec4c763cad
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: ac8f7aeecc78b2eeddabe15644a86993b838fa14a047b6a11e95b52df2e521fd
