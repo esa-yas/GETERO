@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33030
-- when: 2026-01-13T11:58:00Z
+- commit_index: 33031
+- when: 2026-01-13T12:56:58Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: b062e25ae83bb9a915b46eb7cb8f2e78af3202c2c555855163a976a4bf585247
+- kind: docs
+- message: Improve operator runbooks for incident response (#7031)
+- checksum: b7ce5439644f12d35242b9cb6543dcc48814fbfd271ac894b1052da56c534017
