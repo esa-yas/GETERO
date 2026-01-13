@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33042
-- when: 2026-01-13T18:18:58Z
+- commit_index: 33043
+- when: 2026-01-13T19:23:09Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 5d6048fe558ff93e36e6338da8f3628c90a1e110f0fa8474f85af0dd849cfea8
+- kind: test
+- message: Expand security regression pack for RBAC after incident review
+- checksum: 68373b757edf2efc145a2d92fcd5c69cc1e40965cfc9f2c83dbc1a40f17f7d51
