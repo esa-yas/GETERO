@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33017
-- when: 2026-01-13T01:04:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33018
+- when: 2026-01-13T03:41:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: 980ec19039ae6276b0c000b967a2dc810c8a7eface6f4bf2c29eb29fd0c4f456
+- kind: chore
+- message: chore: Bump infrastructure base images with better error codes
+- checksum: 7805195b394d4d2c3c7594d9ed6899270ba8d9d2fe0fa223f3e2f8cc3bf12960
