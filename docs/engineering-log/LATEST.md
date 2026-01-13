@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33043
-- when: 2026-01-13T19:23:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33044
+- when: 2026-01-13T19:56:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC after incident review
-- checksum: 68373b757edf2efc145a2d92fcd5c69cc1e40965cfc9f2c83dbc1a40f17f7d51
+- kind: refactor
+- message: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: 38ed67df304286f8df8d3d732ad6efa330b7d476d165799d6ae1309132e297b7
