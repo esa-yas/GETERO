@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33045
-- when: 2026-01-13T20:28:55Z
+- commit_index: 33046
+- when: 2026-01-13T20:59:00Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add chaos testing hooks for notification bus after incident review
-- checksum: c5ee5b4f07a87e0572bc23d8b504ca4a011731ee6e07fa9e8f02f013e491cf9d
+- message: Add advanced rate limit tiers per plan
+- checksum: c3760cd450b1eb28df5eca6418484ca7e8b46708ae4d67713efe933381dc6567
