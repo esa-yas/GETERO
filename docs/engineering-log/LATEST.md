@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33046
-- when: 2026-01-13T20:59:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33047
+- when: 2026-01-13T22:04:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: c3760cd450b1eb28df5eca6418484ca7e8b46708ae4d67713efe933381dc6567
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect across packages
+- checksum: 6d8cc090dc61a8a41845ed0c4b1f9e1513af09bfda4f9279d77b7d4d0cf62213

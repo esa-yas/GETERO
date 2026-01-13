@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33046 / 37897
+Progress: 33047 / 37897
 
-- `2026-01-12T18:23:53Z` — **Grace Osei**: fix: Fix duplicate push notification delivery
 - `2026-01-12T18:59:56Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-01-12T19:06:45Z` — **Priya Nair**: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-01-12T19:17:58Z` — **Grace Osei**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 33046 / 37897
 - `2026-01-13T19:56:30Z` — **Riley Brooks**: Consolidate entitlement checks across modules for multi-tenant path
 - `2026-01-13T20:28:55Z` — **Grace Osei**: Add chaos testing hooks for notification bus after incident review
 - `2026-01-13T20:59:00Z` — **Grace Osei**: Add advanced rate limit tiers per plan
+- `2026-01-13T22:04:21Z` — **Kai Nakamura**: fix: Fix mobile deep-link auth redirect across packages
