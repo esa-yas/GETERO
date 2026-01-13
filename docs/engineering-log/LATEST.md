@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33047
-- when: 2026-01-13T22:04:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33048
+- when: 2026-01-13T23:13:01Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect across packages
-- checksum: 6d8cc090dc61a8a41845ed0c4b1f9e1513af09bfda4f9279d77b7d4d0cf62213
+- message: fix: Fix export job memory spike on large tenants (#7048)
+- checksum: de1ac077361461ec26e1c1e54015099042b921b67daa7141df2c89c4ebe69f43
