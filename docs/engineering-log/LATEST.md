@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33068
-- when: 2026-01-14T20:12:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33069
+- when: 2026-01-14T20:22:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 19606a046422ab62f830d1f464bcd469ce32b73371eb4ffd25a0d8f9dc0542ce
+- kind: test
+- message: test: Add chaos suite for redis failover path with better error codes
+- checksum: 80197b5ef40dddbb8917d0d61bece1ef93116f1304fc01770896a59866ddb231
