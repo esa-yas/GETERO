@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33062
-- when: 2026-01-14T18:02:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33063
+- when: 2026-01-14T18:15:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect (#7062)
-- checksum: 0fc312760726583885d06583e1eff8ade9d7de85f8841ef8dec6b0119655bbf5
+- message: Fix export job memory spike on large tenants with better error codes
+- checksum: fa079ee0cc3ba202bc0f6c63d74e13282b2d3bf02c53d3b2e5689efb87f40f51
