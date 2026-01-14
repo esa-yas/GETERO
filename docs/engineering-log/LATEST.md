@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33058
-- when: 2026-01-14T14:58:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33059
+- when: 2026-01-14T15:10:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus with better error codes
-- checksum: 63e4bca19c140ccc69b0177ac607f52b72fe9da0b63da0d6f172284add58ca7f
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 6bdab957e0bf5f768a88b8a8fb4175bbfc69c7d39c0d8405463785c2bcc28975
