@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33055
-- when: 2026-01-14T09:04:46Z
+- commit_index: 33056
+- when: 2026-01-14T10:50:47Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration (#7055)
-- checksum: 57a785399adb03df3908edc010081e9a36b8a809b427d01bbcf37e218252ea5f
+- kind: refactor
+- message: refactor: Simplify release train documentation structure after incident review
+- checksum: 052820260b4e8525e21c154358f849bb8e1d2907d3593ddc2d6324fef9cdf038
