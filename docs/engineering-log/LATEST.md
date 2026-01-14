@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33064
-- when: 2026-01-14T18:23:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33065
+- when: 2026-01-14T18:46:33Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail across packages
-- checksum: 342a7192d025ccacfd6080b5217091652ce5c1e183109299a2069f4b56c0072d
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 365705c7a112ef5c7371dedd6a08a44b76483c24f185f37b10658e686e77e87e
