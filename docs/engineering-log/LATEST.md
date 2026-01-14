@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33051
-- when: 2026-01-14T04:07:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33052
+- when: 2026-01-14T06:09:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: d0f0d04ff2ac73fa04bb978e2f9165010d1ba1037e928da59d26b55c55c8b391
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: 6ae66351127402c7bf508ce9ad75dfef134a91501873b59d8ddd99a3ef0d6199
