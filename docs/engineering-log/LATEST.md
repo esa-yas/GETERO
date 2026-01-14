@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33057
-- when: 2026-01-14T11:57:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33058
+- when: 2026-01-14T14:58:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand with better error codes
-- checksum: f5b50b6e2230a4597dc5e8b6ba2011f67bb7a31c478cc66886da760bcfc23438
+- kind: feat
+- message: Add chaos testing hooks for notification bus with better error codes
+- checksum: 63e4bca19c140ccc69b0177ac607f52b72fe9da0b63da0d6f172284add58ca7f
