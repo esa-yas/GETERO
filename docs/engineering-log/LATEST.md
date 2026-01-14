@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33048
-- when: 2026-01-13T23:13:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33049
+- when: 2026-01-14T00:39:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants (#7048)
-- checksum: de1ac077361461ec26e1c1e54015099042b921b67daa7141df2c89c4ebe69f43
+- kind: perf
+- message: perf: Shard audit log partitions by month after incident review
+- checksum: 9f99eb8015023578ac4e2e818cdcbedcdb4d3e0e90dc41c57e809346f89816f7
