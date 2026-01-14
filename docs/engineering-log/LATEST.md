@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33053
-- when: 2026-01-14T06:54:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33054
+- when: 2026-01-14T09:03:06Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack in API gateway
-- checksum: 35470d7104a7c8068296b8d2c648095a4a7739eb8c4ba96211b1000dbe390d72
+- kind: feat
+- message: Add bulk data export jobs with audit trail behind feature flag
+- checksum: 2cb535fa9550bb3ee6e4b38d257252a5bafe27e00c63ed48c99ffedffd0d70e9
