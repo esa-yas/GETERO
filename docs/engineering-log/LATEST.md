@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33049
-- when: 2026-01-14T00:39:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33050
+- when: 2026-01-14T02:11:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month after incident review
-- checksum: 9f99eb8015023578ac4e2e818cdcbedcdb4d3e0e90dc41c57e809346f89816f7
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 7b208fe0bd88be25a8528cea94d08cfc4ff270c89b62293811b56d07a8c6caac
