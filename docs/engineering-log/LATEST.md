@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33080
-- when: 2026-01-15T10:39:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33081
+- when: 2026-01-15T11:06:35Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide in API gateway
-- checksum: 95b75dc2865d252bb7757c34eca714874f895aa7caf3c6ec2c019bd531746361
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets with better error codes
+- checksum: 5605a347b17f56fce70e0b0e55242226f4785f271d2934f685b114688c821490
