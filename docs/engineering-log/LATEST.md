@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33100
-- when: 2026-01-15T22:39:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33101
+- when: 2026-01-15T23:02:51Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: 59cd4ba3e73db06e2f125a055673d4b8884c419b04b1fa75e057de625540c2cc
+- kind: test
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: 5619e36b834840ff8f1673845f9820c4699252f5cbb894e1a190e94ef9640ba5
