@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33071
-- when: 2026-01-14T22:32:11Z
+- commit_index: 33072
+- when: 2026-01-15T01:13:36Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: perf
-- message: perf: Shard audit log partitions by month across packages
-- checksum: 373c5e707304bfa1924fd44196df6d6a8b7f6e762c796dc998ea8ad4a7cf1862
+- message: perf: Reduce mobile startup frame cost
+- checksum: 91e949aa445638636038b0351db4f9fb8d300382a6c08fd53cf51a27fd7ede01
