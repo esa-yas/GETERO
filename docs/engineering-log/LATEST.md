@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33075
-- when: 2026-01-15T08:20:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33076
+- when: 2026-01-15T09:40:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery (#7075)
-- checksum: 8200b8f57c54a4e3d51bb52cf7233ff4193fc343cd6a472626e4d694d17e2c62
+- kind: feat
+- message: Add mobile offline cache for task boards for multi-tenant path
+- checksum: 2ac813283201aa99160460e875798dd51a564d77e43874472787a3f82a154148
