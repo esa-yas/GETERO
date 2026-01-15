@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33089
-- when: 2026-01-15T17:15:01Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33090
+- when: 2026-01-15T17:53:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery with better error codes
-- checksum: 441ecab190d6cc981cae8d4c85538e021e8b863c7d45c8f327a999b011e5cca4
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow with better error codes
+- checksum: 94e5f305dd0e541ee6cb7b2e688dad4b12a7c81532e9e2b07d3f4c7b6350511c
