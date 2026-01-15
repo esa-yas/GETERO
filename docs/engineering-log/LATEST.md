@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33090
-- when: 2026-01-15T17:53:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33091
+- when: 2026-01-15T18:22:34Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add Flutter mobile authentication flow with better error codes
-- checksum: 94e5f305dd0e541ee6cb7b2e688dad4b12a7c81532e9e2b07d3f4c7b6350511c
+- message: Add bulk data export jobs with audit trail after incident review
+- checksum: 77bf0aa7cf1da67cbaadf56e2e654e5127dd197457904918212d663c17822b2e
