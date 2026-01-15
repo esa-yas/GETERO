@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33088
-- when: 2026-01-15T16:32:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33089
+- when: 2026-01-15T17:15:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints in API gateway
-- checksum: fe67f2f377f0250a3bced98074e344a391cc7c1aa3f862e141bae97bc465a694
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: 441ecab190d6cc981cae8d4c85538e021e8b863c7d45c8f327a999b011e5cca4
