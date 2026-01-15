@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33084
-- when: 2026-01-15T13:15:56Z
+- commit_index: 33085
+- when: 2026-01-15T14:48:22Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: cdcc142df45c707356731227532832cad8e44c38fbdc702628ad3f5361ae9b8f
+- kind: security
+- message: Rotate example secrets and document vault usage after incident review
+- checksum: e7f10a97031c82fc76f4d58cbf3d2f6bbeb6d22e5e61e6de594ca9243f01256b
