@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33116
-- when: 2026-01-16T11:43:22Z
+- commit_index: 33117
+- when: 2026-01-16T12:12:54Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile with better error codes
-- checksum: 9487dff4ba6f4dbde1452ef9a0781083edf06c5d35375e5ee761a9dbdee9caef
+- kind: chore
+- message: chore: Refresh dependency audit suppressions
+- checksum: c4c98733d136e35c3a3990096dcb313db9c9fc8c4e36ad6fc458d6f1ea58119e
