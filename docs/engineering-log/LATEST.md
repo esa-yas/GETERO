@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33133
-- when: 2026-01-16T20:32:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33134
+- when: 2026-01-16T21:37:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 7e1afff433528e6f3f8560787adaa69633fa2fdb6d4c7d543d8dd6aeda38c093
+- message: fix: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: 3b270a3c0d08d5321775173045412cbba2d31f169fd1412f2f40c0494e4bf657
