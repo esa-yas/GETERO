@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33126
-- when: 2026-01-16T17:09:25Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33127
+- when: 2026-01-16T18:06:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack (#7126)
-- checksum: 2fb19ef0325cfc46a0af6f62e5388a0129bc1bbe932620118d9deae9a5c4776d
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail across packages
+- checksum: c15813e775ddc9a9336acc5882a21fd3bf7def8c6b13eaaabaf2a4e04b0dd957
