@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33122
-- when: 2026-01-16T15:36:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33123
+- when: 2026-01-16T15:42:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow after incident review
-- checksum: ecbbcce4e2cc8c04274715c2dd885ddb96c5e296fa21b762fa9a78b8a1f404f0
+- kind: chore
+- message: chore: Refresh dependency audit suppressions with better error codes
+- checksum: fe837ee4d47147fff8a3182c9912bf1f8773d45ca146dc23ff54e9738ffb0ffc
