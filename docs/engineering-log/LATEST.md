@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33101
-- when: 2026-01-15T23:02:51Z
+- commit_index: 33102
+- when: 2026-01-16T01:06:28Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC in API gateway
-- checksum: 5619e36b834840ff8f1673845f9820c4699252f5cbb894e1a190e94ef9640ba5
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 4ee7c79d3290ce2d02248a83fe48bde28fb2368aa909690483aa2acd8172e49a
