@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33123
-- when: 2026-01-16T15:42:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33124
+- when: 2026-01-16T16:37:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions with better error codes
-- checksum: fe837ee4d47147fff8a3182c9912bf1f8773d45ca146dc23ff54e9738ffb0ffc
+- kind: test
+- message: test: Add chaos suite for redis failover path (#7124)
+- checksum: 8d4cf97b929a2b94ce4484ad1a6b9b81995df1b051e8bb78482155ab3fd9c8d0
