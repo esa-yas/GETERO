@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33111
-- when: 2026-01-16T08:11:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33112
+- when: 2026-01-16T09:22:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process (#7111)
-- checksum: bdc65b6f56770ee60a8744cb1d64a8e30a12d819d14ffb26c0a11dd37dc31aa0
+- kind: feat
+- message: Add bulk data export jobs with audit trail (#7112)
+- checksum: 7f0e751994e95b71bccce390babf63ea703dba4c1c473b3ac22b1a7ec1ac3d44
