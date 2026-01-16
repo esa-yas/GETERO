@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33115
-- when: 2026-01-16T10:34:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33116
+- when: 2026-01-16T11:43:22Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack in API gateway
-- checksum: da0db039c527efb73394a588443a5110f7837ede7fa4fbae1552c37d460d30a8
+- kind: test
+- message: Add e2e smoke for production compose profile with better error codes
+- checksum: 9487dff4ba6f4dbde1452ef9a0781083edf06c5d35375e5ee761a9dbdee9caef
