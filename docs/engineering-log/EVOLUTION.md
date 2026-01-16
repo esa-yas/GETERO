@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33134 / 37897
+Progress: 33135 / 37897
 
-- `2026-01-15T19:13:17Z` — **Noah Okonkwo**: Add advanced SSO OIDC enterprise mappings after incident review
 - `2026-01-15T20:14:07Z` — **Noah Okonkwo**: feat: Add advanced rate limit tiers per plan after incident review
 - `2026-01-15T20:35:07Z` — **Marcus Webb**: Update CODEOWNERS for mobile team (#7097)
 - `2026-01-15T20:52:08Z` — **Amira Hassan**: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 33134 / 37897
 - `2026-01-16T20:32:32Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-01-16T20:32:55Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes
 - `2026-01-16T21:37:06Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes with better error codes
+- `2026-01-16T21:57:10Z` — **Sofia Park**: Patch dependency CVE in auth crypto stack after incident review

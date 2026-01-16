@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33134
-- when: 2026-01-16T21:37:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33135
+- when: 2026-01-16T21:57:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes with better error codes
-- checksum: 3b270a3c0d08d5321775173045412cbba2d31f169fd1412f2f40c0494e4bf657
+- kind: security
+- message: Patch dependency CVE in auth crypto stack after incident review
+- checksum: fbd04a76ce96d6d7467139f625ea880fb50e62f17ce5a1a63baed6ab548ad1a6
