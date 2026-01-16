@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33117
-- when: 2026-01-16T12:12:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33118
+- when: 2026-01-16T12:44:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: c4c98733d136e35c3a3990096dcb313db9c9fc8c4e36ad6fc458d6f1ea58119e
+- kind: refactor
+- message: Consolidate entitlement checks across modules (#7118)
+- checksum: fb96710f1307e12149d17232c48478e587e402f8b9590f24b34d4219c1f7807a
