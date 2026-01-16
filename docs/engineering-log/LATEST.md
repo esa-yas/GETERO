@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33125
-- when: 2026-01-16T16:52:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33126
+- when: 2026-01-16T17:09:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images behind feature flag
-- checksum: 8b11c3e9ecdcb9f9d698a2369bf39a0bc822887088bc1b7a652a52b0b6a16675
+- kind: security
+- message: Patch dependency CVE in auth crypto stack (#7126)
+- checksum: 2fb19ef0325cfc46a0af6f62e5388a0129bc1bbe932620118d9deae9a5c4776d
