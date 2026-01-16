@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33106
-- when: 2026-01-16T02:38:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33107
+- when: 2026-01-16T04:37:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 98ccbb7d038b470bd3f41137825f980eb903758fe07c2bc66ecb5910dc50bf2b
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 2c85831e993690399e08a01aa54d43eb67ed77da0053672dffea6a7f46ddf0fd
