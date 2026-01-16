@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33110
-- when: 2026-01-16T07:48:39Z
+- commit_index: 33111
+- when: 2026-01-16T08:11:14Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile (#7110)
-- checksum: aed0d8776ede0a166ad599077ed643c13a5d4d31a5a7a8ff9b96e70d027292fa
+- kind: docs
+- message: docs: Document mobile release signing process (#7111)
+- checksum: bdc65b6f56770ee60a8744cb1d64a8e30a12d819d14ffb26c0a11dd37dc31aa0
