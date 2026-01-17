@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33141
-- when: 2026-01-17T12:54:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33142
+- when: 2026-01-17T16:11:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: c7601aec46e625ceb64445d8b021666dad202d039ded75b6ddcdd70face78d50
+- message: feat: Add bulk data export jobs with audit trail with better error codes
+- checksum: 2224cd915a8a65a2474797c9581124932279e2f2195da74db145380702b01a28
