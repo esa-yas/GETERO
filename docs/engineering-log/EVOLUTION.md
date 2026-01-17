@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33145 / 37897
+Progress: 33146 / 37897
 
-- `2026-01-16T02:38:55Z` — **Elena Rossi**: docs: Update changelog for 4.0 mature release
 - `2026-01-16T04:37:26Z` — **Amira Hassan**: fix: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-01-16T06:30:06Z` — **Jonah Blake**: Bump infrastructure base images
 - `2026-01-16T07:31:51Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 33145 / 37897
 - `2026-01-17T16:31:44Z` — **Priya Nair**: chore: Update CODEOWNERS for mobile team (#7143)
 - `2026-01-17T19:31:41Z` — **Priya Nair**: Add production readiness checklist automation
 - `2026-01-17T20:01:43Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards for multi-tenant path
+- `2026-01-17T20:30:57Z` — **Riley Brooks**: Document mobile release signing process

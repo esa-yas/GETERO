@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33145
-- when: 2026-01-17T20:01:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33146
+- when: 2026-01-17T20:30:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards for multi-tenant path
-- checksum: d0caa34607cff16a424aca6839733866b751a3ce6d1b56516baa7e62e4f78ae4
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 7d01553cd05f14e13d173f3581401c941cc4c77f25e6519cb54a990006f30fec
