@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33159
-- when: 2026-01-18T20:26:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33160
+- when: 2026-01-18T22:15:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: ff73d9447d625ce872aa29f53ceb9f7453dbe9e26130610bf4d73200bdbdb601
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 0029d0bc290627d1f0d9bb67781d56d2bd547d287d6a5f57cfe67f94f2a52e85
