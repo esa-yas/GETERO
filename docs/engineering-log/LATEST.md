@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33151
-- when: 2026-01-18T10:10:02Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33152
+- when: 2026-01-18T10:14:44Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 9bbe019aa204cdae7b1a1385310c8240b4b3d09e8ac2179704020afe34f4bb5b
+- kind: refactor
+- message: Simplify release train documentation structure across packages
+- checksum: c0a36760f2c64c51afc02732de5ef37b07c2186b7a2a53ef01fd7fd3e2a2127f
