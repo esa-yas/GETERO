@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33157
-- when: 2026-01-18T17:07:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33158
+- when: 2026-01-18T19:14:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect in API gateway
-- checksum: 3be8334bd79b5726f1d41abc418b186aae767a2a944e4a942f881f4b4b3a5728
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#7158)
+- checksum: 89d79d0bbca27f89bbe4b71ab2a53ace7674a040dec084118cb6e9ac70af2d89
