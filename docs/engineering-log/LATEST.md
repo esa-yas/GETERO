@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33147
-- when: 2026-01-18T04:37:18Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33148
+- when: 2026-01-18T07:09:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 7122a722f969b9f1a065af252f01ca68ecdc73289ad04cad4cc8de776bfbae73
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail after incident review
+- checksum: 037d30a95dae8972296885a8626c7963695238695ac4124525d919e5cf1b7697
