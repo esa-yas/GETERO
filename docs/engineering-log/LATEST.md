@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33162
-- when: 2026-01-19T01:07:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33163
+- when: 2026-01-19T05:58:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards
-- checksum: 23aaaa6e0e2fcfee7c2d91aea8ab8acb2ae74c389c5ba9059d5829535e53ff44
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes after incident review
+- checksum: 1f4aaf84809cea686a6d0714f72f12e7f3863bde54ffaa9caa27fed17c675265
