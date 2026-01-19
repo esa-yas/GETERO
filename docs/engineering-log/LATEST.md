@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33164
-- when: 2026-01-19T07:43:48Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33165
+- when: 2026-01-19T08:47:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery (#7164)
-- checksum: a0ec2ef19be03faaed7a806393f0e25f375e236d04afd1a28a5ee91dbd9bc43d
+- kind: feat
+- message: Add Flutter mobile authentication flow after incident review
+- checksum: 3a7f1c2d3d8609f5a65fa47c43736cb678edb04bcde6445cd7167f6eb4bf1521
