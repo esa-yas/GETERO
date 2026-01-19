@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33183 / 37897
+Progress: 33184 / 37897
 
-- `2026-01-17T19:31:41Z` — **Priya Nair**: Add production readiness checklist automation
 - `2026-01-17T20:01:43Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards for multi-tenant path
 - `2026-01-17T20:30:57Z` — **Riley Brooks**: Document mobile release signing process
 - `2026-01-18T04:37:18Z` — **Amira Hassan**: test: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 33183 / 37897
 - `2026-01-19T16:24:22Z` — **Sofia Park**: Add AI automation agent orchestration after incident review
 - `2026-01-19T17:13:02Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants
 - `2026-01-19T18:05:04Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
+- `2026-01-19T19:58:56Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes behind feature flag
