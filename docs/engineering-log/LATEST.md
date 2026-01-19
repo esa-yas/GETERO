@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33167
-- when: 2026-01-19T10:39:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33168
+- when: 2026-01-19T11:11:18Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: refactor
-- message: Normalize observability label cardinality in API gateway
-- checksum: 36849dc7ad5dd0da17c73a9558b5daa99ead993b3ddb8f639b6fb9e19187984e
+- message: refactor: Simplify release train documentation structure after incident review
+- checksum: cb1cfacb3e8aa6e9f20e6f643a7c73276f08b730de4c262c43155fc5a5ddad4a
