@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33160
-- when: 2026-01-18T22:15:10Z
+- commit_index: 33161
+- when: 2026-01-19T00:20:16Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 0029d0bc290627d1f0d9bb67781d56d2bd547d287d6a5f57cfe67f94f2a52e85
+- kind: test
+- message: test: Add contract tests for SCIM endpoints in API gateway
+- checksum: a03ecad34da7ea31cbf5c570c07bbc6c141f025823880b4b681e96f645588cf7
