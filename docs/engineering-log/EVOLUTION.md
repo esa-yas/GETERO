@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33170 / 37897
+Progress: 33171 / 37897
 
-- `2026-01-16T20:20:00Z` — **Sofia Park**: security: Strengthen tenant isolation integration tests behind feature flag
 - `2026-01-16T20:32:32Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-01-16T20:32:55Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes
 - `2026-01-16T21:37:06Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 33170 / 37897
 - `2026-01-19T11:11:18Z` — **Ava Chen**: refactor: Simplify release train documentation structure after incident review
 - `2026-01-19T13:04:54Z` — **Elena Rossi**: feat: Add multi-region failover documentation
 - `2026-01-19T13:14:47Z` — **Sofia Park**: Add enterprise SCIM user provisioning stub across packages
+- `2026-01-19T13:19:05Z` — **Theo Martin**: Add bulk data export jobs with audit trail

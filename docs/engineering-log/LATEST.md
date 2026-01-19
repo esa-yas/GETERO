@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33170
-- when: 2026-01-19T13:14:47Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33171
+- when: 2026-01-19T13:19:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add enterprise SCIM user provisioning stub across packages
-- checksum: 29bd7b589fad2db7d0fdf982e97cd20f9b9bb9ba39278d0a7c17ae9e5a3fc6c2
+- message: Add bulk data export jobs with audit trail
+- checksum: ea02b6a8cc8aebb0a05cf6405dc402a632e5c161ee47243e352e463c0a8c6904
