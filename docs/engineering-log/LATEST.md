@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33171
-- when: 2026-01-19T13:19:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33172
+- when: 2026-01-19T13:41:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail
-- checksum: ea02b6a8cc8aebb0a05cf6405dc402a632e5c161ee47243e352e463c0a8c6904
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints in API gateway
+- checksum: 76d8d689b0b3db9c32bce38ddcda7f09c712242ca0dba3dad926d3f2a30b39ac
