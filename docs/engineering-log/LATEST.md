@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33196
-- when: 2026-01-20T07:20:46Z
+- commit_index: 33197
+- when: 2026-01-20T07:36:40Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints with better error codes
-- checksum: a05ddbdb65a35b39944e1bc77b7a096591bbbc7979c6c4cca0754cb25e62f3bc
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub after incident review
+- checksum: 9f4d70de5d88ae3da2b4757247d164ce33de8b755848a2d9429ec2b5e01f5048
