@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33204
-- when: 2026-01-20T11:52:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33205
+- when: 2026-01-20T13:22:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: 1a577fccfc0dd5075f1a04c1e3cbfaf08ccde263478c12ffe314c5e376d58178
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: b5566d15544d1b407f16204085b43a36e2324257e9782505294d5073626fee56
