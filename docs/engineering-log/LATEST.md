@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33206
-- when: 2026-01-20T13:44:21Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33207
+- when: 2026-01-20T13:45:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints after incident review
-- checksum: 11159093060fa4a52fa96caa8c6757827a83f0cc69f81bfbbc2977fd78f96585
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus in API gateway
+- checksum: cba482b4ebd79bda71c12084626e016ca79d37eb7268462217974cd7a4a31bd7
