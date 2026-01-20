@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33192
-- when: 2026-01-20T06:35:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33193
+- when: 2026-01-20T06:58:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation in API gateway
-- checksum: 37f77ea8e1b260dcb7ada91197f020349c3293194723bff3df01b22ec0105615
+- kind: feat
+- message: feat: Add multi-region failover documentation across packages
+- checksum: 24d631714f5013fbf316312c47f1d2bf66c918bd8bcbb50d67599bb970eed70e
