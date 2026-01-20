@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33202
-- when: 2026-01-20T10:56:20Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33203
+- when: 2026-01-20T10:59:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: 1629b73eaa20b9df8d42940b96eac76a39111596b95654cf82a8e599bc7fc86b
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants in API gateway
+- checksum: 2acfa63a973c09cfd6273e323af4f5b5f12298953bb0489023db08d35b3f17e9
