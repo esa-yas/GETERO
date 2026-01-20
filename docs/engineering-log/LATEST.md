@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33195
-- when: 2026-01-20T07:16:43Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33196
+- when: 2026-01-20T07:20:46Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack for multi-tenant path
-- checksum: 4080bd2edf6205bb7630c7dbdf194c46e6f420cd127018cf01ef23e267de3933
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints with better error codes
+- checksum: a05ddbdb65a35b39944e1bc77b7a096591bbbc7979c6c4cca0754cb25e62f3bc
