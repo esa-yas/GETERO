@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33190
-- when: 2026-01-19T23:30:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33191
+- when: 2026-01-20T04:23:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC behind feature flag
-- checksum: b2de059720a97190f06e6c6d06d8f83d96603b865cfe07c53006b48b177d5f1e
+- kind: fix
+- message: fix: Fix animation jank on analytics charts for multi-tenant path
+- checksum: fddef66d745db442ca6be3aacf25ed7e6893cdd6a51052cb032e307f95244372
