@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33203
-- when: 2026-01-20T10:59:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33204
+- when: 2026-01-20T11:52:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants in API gateway
-- checksum: 2acfa63a973c09cfd6273e323af4f5b5f12298953bb0489023db08d35b3f17e9
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 1a577fccfc0dd5075f1a04c1e3cbfaf08ccde263478c12ffe314c5e376d58178
