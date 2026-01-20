@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33211
-- when: 2026-01-20T15:14:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33212
+- when: 2026-01-20T15:40:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile behind feature flag
-- checksum: 4eaa47dc4c42cfe5fff20749780965a22d0289b897116b1b7139b369dd8f375a
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice across packages
+- checksum: 898f7991b5f5a55dd00efc89abd8ab41ae31dee6fff499d73c717339bb5357d4
