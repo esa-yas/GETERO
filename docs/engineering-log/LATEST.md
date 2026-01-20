@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33205
-- when: 2026-01-20T13:22:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33206
+- when: 2026-01-20T13:44:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: b5566d15544d1b407f16204085b43a36e2324257e9782505294d5073626fee56
+- kind: test
+- message: Add contract tests for SCIM endpoints after incident review
+- checksum: 11159093060fa4a52fa96caa8c6757827a83f0cc69f81bfbbc2977fd78f96585
