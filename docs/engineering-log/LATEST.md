@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33215
-- when: 2026-01-20T18:58:55Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33216
+- when: 2026-01-20T19:00:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: 3c359854a1bd8d5a8d864188aa74dafcb0f39cabb2fc2edbec9290f13c638371
+- kind: feat
+- message: Add production readiness checklist automation behind feature flag
+- checksum: 1c5efad133ca0ef002a72fec441cd05ce33f79531777ab7b643375acc98e0583
