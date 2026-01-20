@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33210
-- when: 2026-01-20T14:59:05Z
+- commit_index: 33211
+- when: 2026-01-20T15:14:12Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI (#7210)
-- checksum: 175014e1ce08de56ab86d59ec6bcbe93db5c33d52411c1b6852a3decbb13b225
+- kind: test
+- message: test: Add e2e smoke for production compose profile behind feature flag
+- checksum: 4eaa47dc4c42cfe5fff20749780965a22d0289b897116b1b7139b369dd8f375a
