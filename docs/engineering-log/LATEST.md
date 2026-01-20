@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33217
-- when: 2026-01-20T20:54:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33218
+- when: 2026-01-20T23:13:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming with better error codes
-- checksum: 8a4d4aaf5a0ed9249dab132f386cd3c5f43ad3bcc9e72608e6b831684c61c364
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 5dbb11f1cbab7b09c3d06a179511d996dfd871438313bed048f8b62d235ed13e
