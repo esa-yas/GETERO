@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33250
-- when: 2026-01-21T20:25:17Z
+- commit_index: 33251
+- when: 2026-01-21T20:59:54Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 074f5e9f44db4473a1b45df487672c2901f6e17e885026ee3c27d65a995a555a
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack for multi-tenant path
+- checksum: 4b7f477077e0ac4b61ad9b818e172cc27d7f0351517469bab2c43a466df75403
