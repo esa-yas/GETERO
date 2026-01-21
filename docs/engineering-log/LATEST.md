@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33246
-- when: 2026-01-21T15:03:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33247
+- when: 2026-01-21T15:44:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery for multi-tenant path
-- checksum: 2761638fcd31edc0996f562636a89626b04ad2830e6e8978992865d39e4fd8b6
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: aefe97e4686dbd3f96a9f065ba0baf63e1bdf9c0e85d4ace89f31d38cdfd9572
