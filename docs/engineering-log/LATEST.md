@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33241
-- when: 2026-01-21T13:21:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33242
+- when: 2026-01-21T13:37:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors for multi-tenant path
-- checksum: 110db039bfc2d4a27105c481a14beb282f8ce6f47396a5062a0dbd5ffe60746c
+- kind: chore
+- message: chore: Bump infrastructure base images (#7242)
+- checksum: ef42e9243f6df6bc077e139a86f71eabba66862327ee3a8383b2ac3637da497e
