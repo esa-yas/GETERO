@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33249
-- when: 2026-01-21T17:32:21Z
+- commit_index: 33250
+- when: 2026-01-21T20:25:17Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 812953dc0a97e5cf75ca5abbf875d2d3f78bfb6887e28e979405d7b4d54a0db1
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: 074f5e9f44db4473a1b45df487672c2901f6e17e885026ee3c27d65a995a555a
