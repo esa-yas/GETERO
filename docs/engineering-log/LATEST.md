@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33231
-- when: 2026-01-21T10:42:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33232
+- when: 2026-01-21T10:42:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images after incident review
-- checksum: c56de26a4c7a85289f577ec72acfc6621d5e686477d1e4e234acc6e3e45850c3
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: 6fd74c65ebc0e18308aac8e5b9ab8a8e7259b8bd78ed0191cf957a2b6ee8ff6d
