@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33237
-- when: 2026-01-21T12:15:09Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33238
+- when: 2026-01-21T12:24:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: ecc51502bd4f4b040ee76a6ce71e13c0876fdf1e4d864d640b26a3fef536f6d2
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 01aa23d37d5dbf3b51039d958e7d5074f3f560a700604c43a8a7d28224ba9384
