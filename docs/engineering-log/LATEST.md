@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33232
-- when: 2026-01-21T10:42:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33233
+- when: 2026-01-21T11:26:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: 6fd74c65ebc0e18308aac8e5b9ab8a8e7259b8bd78ed0191cf957a2b6ee8ff6d
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 04fbffa3327a2f23a410f502bcb84de353551d51d570c203fe7e5043d31f3106
