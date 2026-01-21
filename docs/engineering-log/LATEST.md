@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33230
-- when: 2026-01-21T10:28:58Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33231
+- when: 2026-01-21T10:42:23Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response across packages
-- checksum: 55b7a266db05234f7d612080d87a53923f65e420be5571efc0175924b51e6810
+- kind: chore
+- message: chore: Bump infrastructure base images after incident review
+- checksum: c56de26a4c7a85289f577ec72acfc6621d5e686477d1e4e234acc6e3e45850c3
