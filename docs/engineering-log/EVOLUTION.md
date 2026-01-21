@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33223 / 37897
+Progress: 33224 / 37897
 
-- `2026-01-19T19:58:56Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-01-19T19:59:40Z` — **Marcus Webb**: security: Rotate example secrets and document vault usage in API gateway
 - `2026-01-19T20:04:59Z` — **Diego Alvarez**: refactor: Refactor mobile networking interceptors
 - `2026-01-19T20:18:23Z` — **Priya Nair**: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 33223 / 37897
 - `2026-01-21T04:21:19Z` — **Elena Rossi**: Optimize large-tenant CRM export streaming (#7221)
 - `2026-01-21T06:20:03Z` — **Elena Rossi**: chore: Align semantic version to 4.0.0
 - `2026-01-21T07:07:51Z` — **Elena Rossi**: Fix animation jank on analytics charts in API gateway
+- `2026-01-21T08:14:48Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect with better error codes
