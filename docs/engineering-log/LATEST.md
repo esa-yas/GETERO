@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33245
-- when: 2026-01-21T14:51:51Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33246
+- when: 2026-01-21T15:03:04Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes (#7245)
-- checksum: c0bd3629e4b35ca9f2f9303d32c347955c15749c0878bb9a92b4c126c90667f7
+- message: Fix duplicate push notification delivery for multi-tenant path
+- checksum: 2761638fcd31edc0996f562636a89626b04ad2830e6e8978992865d39e4fd8b6
