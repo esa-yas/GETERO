@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33239
-- when: 2026-01-21T12:27:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33240
+- when: 2026-01-21T13:06:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks after incident review
-- checksum: 962fd7878217d3f45cff3ad63b31ace564943a78acd8e0462fe85846069191fd
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints with better error codes
+- checksum: fe4dcd20334746ccc99810da802f58bb1166be30b42724f30edcb91f87c55d72
