@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33220
-- when: 2026-01-21T03:09:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33221
+- when: 2026-01-21T04:21:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: perf
-- message: Tune connection pools under peak load after incident review
-- checksum: 15bc1050928f4643961fb665a70be90bd6387d7199f2ed3488f14376720fc33a
+- message: Optimize large-tenant CRM export streaming (#7221)
+- checksum: 7f4f10d9f3883dfcdc5fab234ae163f842efa55eb4dfdc0b23643dd2d8d32a80
