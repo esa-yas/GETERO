@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33247
-- when: 2026-01-21T15:44:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33248
+- when: 2026-01-21T15:45:30Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: aefe97e4686dbd3f96a9f065ba0baf63e1bdf9c0e85d4ace89f31d38cdfd9572
+- kind: docs
+- message: Clarify simulated timeline educational notice for multi-tenant path
+- checksum: 2db0f72650ed2a613474e6e397c6e229bda93e18f1d095304fa7535d337a4e36
