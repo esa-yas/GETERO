@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33222 / 37897
+Progress: 33223 / 37897
 
-- `2026-01-19T18:05:04Z` — **Leo Petrov**: Update changelog for 4.0 mature release across packages
 - `2026-01-19T19:58:56Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-01-19T19:59:40Z` — **Marcus Webb**: security: Rotate example secrets and document vault usage in API gateway
 - `2026-01-19T20:04:59Z` — **Diego Alvarez**: refactor: Refactor mobile networking interceptors
@@ -44,3 +43,4 @@ Progress: 33222 / 37897
 - `2026-01-21T03:09:06Z` — **Leo Petrov**: Tune connection pools under peak load after incident review
 - `2026-01-21T04:21:19Z` — **Elena Rossi**: Optimize large-tenant CRM export streaming (#7221)
 - `2026-01-21T06:20:03Z` — **Elena Rossi**: chore: Align semantic version to 4.0.0
+- `2026-01-21T07:07:51Z` — **Elena Rossi**: Fix animation jank on analytics charts in API gateway
