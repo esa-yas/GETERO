@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33253
-- when: 2026-01-21T22:46:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33254
+- when: 2026-01-21T22:48:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan in API gateway
-- checksum: e3b50cc09edfb64a81226aa98881574e1f43388adec91e818f6a5c2e5590dea5
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: 4240439555b2ac23989c28194d37ea70a8223ff12f46b242bcddf89f22f8159e
