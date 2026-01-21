@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33228
-- when: 2026-01-21T09:30:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33229
+- when: 2026-01-21T09:43:51Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 21349f14a5d1f872ce8384c2704f88b422f73dcf91ff586bab01744a99ce10ba
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: 0bd4c81efbf2c09fb83222ae84afa4b7429d3e4c484507ec2c39a095ea5b4bd1
