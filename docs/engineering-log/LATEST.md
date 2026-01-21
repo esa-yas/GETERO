@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33235
-- when: 2026-01-21T12:03:43Z
+- commit_index: 33236
+- when: 2026-01-21T12:07:20Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: 02cc2f35269f16e6682a7b6ee413866cc36bb006a541021b4b4006d3c4e46e0f
+- kind: perf
+- message: perf: Shard audit log partitions by month in API gateway
+- checksum: 92ec53532140ac18806596d799636aa0e5bc71cb22fe06587856875d43ad58ec
