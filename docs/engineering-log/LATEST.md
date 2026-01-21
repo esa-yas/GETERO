@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33225
-- when: 2026-01-21T08:22:58Z
+- commit_index: 33226
+- when: 2026-01-21T08:48:47Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: e3f8692e520c47768e955890df530d7d367a72c9202286e2e2308216bc550998
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: d68ae0455a7aa6c0714ff9142200e2475c926cdfc83cd29f501377bea1aa5d28
