@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33229
-- when: 2026-01-21T09:43:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33230
+- when: 2026-01-21T10:28:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 0bd4c81efbf2c09fb83222ae84afa4b7429d3e4c484507ec2c39a095ea5b4bd1
+- message: Improve operator runbooks for incident response across packages
+- checksum: 55b7a266db05234f7d612080d87a53923f65e420be5571efc0175924b51e6810
