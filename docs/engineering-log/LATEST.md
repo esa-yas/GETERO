@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33252
-- when: 2026-01-21T22:04:29Z
+- commit_index: 33253
+- when: 2026-01-21T22:46:34Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts across packages
-- checksum: ba8732bdda26cf36d1b5f1403317b1e82c95b1c5601c302f837d1794cebf14c2
+- kind: feat
+- message: Add advanced rate limit tiers per plan in API gateway
+- checksum: e3b50cc09edfb64a81226aa98881574e1f43388adec91e818f6a5c2e5590dea5
