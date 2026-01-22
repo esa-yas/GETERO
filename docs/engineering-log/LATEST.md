@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33280
-- when: 2026-01-22T16:26:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33281
+- when: 2026-01-22T16:46:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration with better error codes
-- checksum: 62ba06ba47e09660d3721fa3fafb8e6f725b60ee5d767038c99e894db625c6b0
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes (#7281)
+- checksum: 58cbdcd1a153bd85482348569b55c6dfa85a0fd124f3503e2d74277bda8c4562
