@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33291
-- when: 2026-01-22T19:01:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33292
+- when: 2026-01-22T19:23:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: chore
-- message: Refresh dependency audit suppressions behind feature flag
-- checksum: f94949243ee6728d2a405ca3fb54b3d4792667b8d84bc3d5ed4e345e08ef8533
+- message: Align semantic version to 4.0.0 in API gateway
+- checksum: 1b067d0482f6604b89cf8ca849fb98e85abc582a62b0256c628d17424cc3bae8
