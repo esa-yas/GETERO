@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33255
-- when: 2026-01-22T01:11:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33256
+- when: 2026-01-22T01:39:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: da92c66b30463f99efcee7305fd1ba635261bbc86094b2834386d334df27e211
+- kind: fix
+- message: fix: Fix duplicate push notification delivery after incident review
+- checksum: 13d87f37ddb6eeb68b07cc5e77a177bf9eaefa8f9534bf519c63bb7349126dc6
