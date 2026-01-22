@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33293
-- when: 2026-01-22T20:29:41Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33294
+- when: 2026-01-22T20:30:51Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 1a5c4ed41a870adf09ea2b7e7cc3f29802fde2dcec76bb006275f1ff975d2c5f
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: c964228506a21f7e52a3b5da1607c51873daf615d92bc95413df760ceb73a100
