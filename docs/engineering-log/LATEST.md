@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33270
-- when: 2026-01-22T09:56:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33271
+- when: 2026-01-22T10:11:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets in API gateway
-- checksum: d40adf0563bf16e0c01ad0e19c1bc769ba0a567a8ce69227553a52fc7cee783b
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 84ed41fc3649b3a0d787647e7cf49731b040080c55a4c65aec64435ff441ff61
