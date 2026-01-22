@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33264
-- when: 2026-01-22T07:54:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33265
+- when: 2026-01-22T08:21:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation for multi-tenant path
-- checksum: 57df4094bdc620c49f0026c727bbfd9fe503f3666d60fb4051d8649975686965
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team across packages
+- checksum: 396f30c85dfc5c8cc06f7b894afb1bb16bba3c3515e631859cabbec50cf1f4d6
