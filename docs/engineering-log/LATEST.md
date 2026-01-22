@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33274
-- when: 2026-01-22T11:56:57Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33275
+- when: 2026-01-22T12:50:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors (#7274)
-- checksum: 034fdd92b14541ee4ec0ef69382b2a6d15a7e7f4439c50d6eb0641517c1dbc75
+- kind: security
+- message: Patch dependency CVE in auth crypto stack with better error codes
+- checksum: 8582f322cb533aab0b6a00e471763356a2f1632d39a898c42da181804186131f
