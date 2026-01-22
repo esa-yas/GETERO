@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33295
-- when: 2026-01-22T20:51:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33296
+- when: 2026-01-22T20:51:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules behind feature flag
-- checksum: 41ce8a7d25776bb3991edeacb4a7c8113301c5d4a808fb48a114b87cbdd28ef7
+- kind: feat
+- message: feat: Add production readiness checklist automation
+- checksum: 5b7bb7759b168f494d408a49844fde18ea8136828d16b8880322223751b2ca56
