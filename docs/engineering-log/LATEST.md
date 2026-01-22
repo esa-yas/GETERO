@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33277
-- when: 2026-01-22T14:40:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33278
+- when: 2026-01-22T15:00:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 8b294a8462dae504407a084cc86218bef9a476239230c2f97f43cee7cd46e8e9
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: ed3534c4b86093dbc3ab9447eb80a2349ba719a0cbda227ac8236b990a71a70d
