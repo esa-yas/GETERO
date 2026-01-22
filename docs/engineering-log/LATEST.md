@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33262
-- when: 2026-01-22T05:57:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33263
+- when: 2026-01-22T07:19:32Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: b697f19e57d7ce450aa715690011b3e2c6cf6a8707636e9c77eb63073609503b
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: f89000a65a45fd92e15f53cf7f962462b4e83e5356567ecdb96f4b35371d66b6
