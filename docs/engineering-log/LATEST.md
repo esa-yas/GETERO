@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33292
-- when: 2026-01-22T19:23:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33293
+- when: 2026-01-22T20:29:41Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 in API gateway
-- checksum: 1b067d0482f6604b89cf8ca849fb98e85abc582a62b0256c628d17424cc3bae8
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 1a5c4ed41a870adf09ea2b7e7cc3f29802fde2dcec76bb006275f1ff975d2c5f
