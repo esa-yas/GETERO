@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33265
-- when: 2026-01-22T08:21:12Z
+- commit_index: 33266
+- when: 2026-01-22T08:35:48Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team across packages
-- checksum: 396f30c85dfc5c8cc06f7b894afb1bb16bba3c3515e631859cabbec50cf1f4d6
+- kind: refactor
+- message: Consolidate entitlement checks across modules behind feature flag
+- checksum: d0059bbd4bcdcfa8003b27248caae42bd43f5352ae2bffa22b98c5668b9be7de
