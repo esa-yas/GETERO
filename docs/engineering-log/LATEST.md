@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33278
-- when: 2026-01-22T15:00:23Z
+- commit_index: 33279
+- when: 2026-01-22T15:07:59Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: ed3534c4b86093dbc3ab9447eb80a2349ba719a0cbda227ac8236b990a71a70d
+- kind: refactor
+- message: Normalize observability label cardinality across packages
+- checksum: 36cc4745750d68dc1c40733d38591cde61170d7f3a64401fba27e26e45db2704
