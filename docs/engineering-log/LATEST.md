@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33290
-- when: 2026-01-22T18:52:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33291
+- when: 2026-01-22T19:01:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect across packages
-- checksum: 7d1f8db19118593fb81d2aafc1dbff58b3ff52f6c8ffe634a546e6730c4de16b
+- kind: chore
+- message: Refresh dependency audit suppressions behind feature flag
+- checksum: f94949243ee6728d2a405ca3fb54b3d4792667b8d84bc3d5ed4e345e08ef8533
