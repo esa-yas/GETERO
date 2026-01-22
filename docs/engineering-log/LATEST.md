@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33261
-- when: 2026-01-22T05:35:21Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33262
+- when: 2026-01-22T05:57:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 behind feature flag
-- checksum: e32d16c5ec61fb25112339072b2f151d50428aff20e2486ffdb3e226901f7ca1
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: b697f19e57d7ce450aa715690011b3e2c6cf6a8707636e9c77eb63073609503b
