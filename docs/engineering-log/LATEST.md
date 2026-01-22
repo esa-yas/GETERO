@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33257
-- when: 2026-01-22T01:42:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33258
+- when: 2026-01-22T03:47:39Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 7f8c91e0eac3e216d57c312bd910aa70e2f61fdfde1e2c5d0aac2641f14e6ac4
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints for multi-tenant path
+- checksum: bd599439bbe6871fcc22ed3dbe7aeaaf69a49f1b8def07de8a8854d91dd7722c
