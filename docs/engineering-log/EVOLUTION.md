@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33285 / 37897
+Progress: 33286 / 37897
 
-- `2026-01-21T15:03:04Z` — **Amira Hassan**: Fix duplicate push notification delivery for multi-tenant path
 - `2026-01-21T15:44:25Z` — **Ava Chen**: fix: Fix mobile deep-link auth redirect
 - `2026-01-21T15:45:30Z` — **Kai Nakamura**: Clarify simulated timeline educational notice for multi-tenant path
 - `2026-01-21T17:32:21Z` — **Kai Nakamura**: Add chaos testing hooks for notification bus
@@ -44,3 +43,4 @@ Progress: 33285 / 37897
 - `2026-01-22T17:31:07Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2026-01-22T17:44:43Z` — **Sofia Park**: feat: Add mobile CRM customer list screens (#7284)
 - `2026-01-22T17:52:19Z` — **Grace Osei**: Add bulk data export jobs with audit trail behind feature flag
+- `2026-01-22T17:57:20Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants behind feature flag
