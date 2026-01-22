@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33254
-- when: 2026-01-21T22:48:18Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33255
+- when: 2026-01-22T01:11:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: 4240439555b2ac23989c28194d37ea70a8223ff12f46b242bcddf89f22f8159e
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: da92c66b30463f99efcee7305fd1ba635261bbc86094b2834386d334df27e211
