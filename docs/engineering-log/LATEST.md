@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33281
-- when: 2026-01-22T16:46:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33282
+- when: 2026-01-22T17:26:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes (#7281)
-- checksum: 58cbdcd1a153bd85482348569b55c6dfa85a0fd124f3503e2d74277bda8c4562
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 27857af62c01d39982e5d3a50b78bdbefe3f72b92a71f30b9d94e633c8a977ac
