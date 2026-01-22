@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33268
-- when: 2026-01-22T09:16:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33269
+- when: 2026-01-22T09:54:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC after incident review
-- checksum: 66701c6dd74d2b2c79b41d7a09aac70842d833aa94d03dbef36277d4956d1ab4
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: ecf7f02cec425851a58a02497f5e158f07afd85183e8d80fcd20764f2c9ca887
