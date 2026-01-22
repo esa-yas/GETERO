@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33286
-- when: 2026-01-22T17:57:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33287
+- when: 2026-01-22T18:26:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants behind feature flag
-- checksum: 2bf51c965f142a77bdb336210429836cd235ebbb44fbf8a58a5ee5844464cb36
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 after incident review
+- checksum: dfa286dcd785d691c34e5db4743cf30d982a509822a4191dc350b0328050956d
