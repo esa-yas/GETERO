@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33308
-- when: 2026-01-23T10:05:12Z
+- commit_index: 33309
+- when: 2026-01-23T10:18:33Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand after incident review
-- checksum: 018917a9eb3db76b35a536ec069a8cf0f812bb78888bfdb5bf903f84b07674c2
+- kind: security
+- message: Enforce step-up auth for role elevation after incident review
+- checksum: 8b7e04eb5c086d7289b559b8b1d58d739764cd768b12749f0740c704c77dcf90
