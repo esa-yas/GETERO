@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33305
-- when: 2026-01-23T07:17:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33306
+- when: 2026-01-23T08:05:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 4f5adeb172182555801a3287689604abd6d8557537c842337c93723f51e0a0ed
+- kind: fix
+- message: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: af9007f6bf4390d9f14d814ccd7064d3d60ff87d046f0c83b10fc0fa4e7998d6
