@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33311
-- when: 2026-01-23T10:47:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33312
+- when: 2026-01-23T10:47:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus (#7311)
-- checksum: 0dc964a0b15c3e07d2e521a6e05a07d2a57c099aa8f541cbcdde585e302c74f2
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice with better error codes
+- checksum: 5ef93d0a5afc92fc135db68736066c454fba783c481473787c1b19f264a7ffe2
