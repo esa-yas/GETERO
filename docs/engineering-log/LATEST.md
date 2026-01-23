@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33322
-- when: 2026-01-23T16:06:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33323
+- when: 2026-01-23T17:07:20Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 29f558d28aacabc0d24cb5aff2faaf189fdef243e79956e6f5258d01c699dd24
+- message: docs: Clarify simulated timeline educational notice after incident review
+- checksum: df8257790d993977a59b983be519e7d48153c5b0dc1cc6faf13661ab26a742af
