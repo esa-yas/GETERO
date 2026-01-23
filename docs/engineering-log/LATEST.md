@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33323
-- when: 2026-01-23T17:07:20Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33324
+- when: 2026-01-23T17:44:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice after incident review
-- checksum: df8257790d993977a59b983be519e7d48153c5b0dc1cc6faf13661ab26a742af
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: 85eae73c783970c4b25ffa970f94215c05c61428f41bea83fdb739214a8e7ffb

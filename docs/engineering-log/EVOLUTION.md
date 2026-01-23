@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33323 / 37897
+Progress: 33324 / 37897
 
-- `2026-01-22T17:44:43Z` — **Sofia Park**: feat: Add mobile CRM customer list screens (#7284)
 - `2026-01-22T17:52:19Z` — **Grace Osei**: Add bulk data export jobs with audit trail behind feature flag
 - `2026-01-22T17:57:20Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2026-01-22T18:26:01Z` — **Diego Alvarez**: chore: Align semantic version to 4.0.0 after incident review
@@ -44,3 +43,4 @@ Progress: 33323 / 37897
 - `2026-01-23T15:54:44Z` — **Amira Hassan**: feat: Add advanced rate limit tiers per plan (#7321)
 - `2026-01-23T16:06:17Z` — **Elena Rossi**: docs: Document mobile release signing process
 - `2026-01-23T17:07:20Z` — **Sofia Park**: docs: Clarify simulated timeline educational notice after incident review
+- `2026-01-23T17:44:01Z` — **Amira Hassan**: test: Expand security regression pack for RBAC after incident review
