@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33304
-- when: 2026-01-23T07:13:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33305
+- when: 2026-01-23T07:17:58Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: cf84345a711fa4d281d66374c63d45ef756bd2b0a38f2563efa2e9da58f31f79
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: 4f5adeb172182555801a3287689604abd6d8557537c842337c93723f51e0a0ed
