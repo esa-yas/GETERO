@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33335
-- when: 2026-01-24T11:54:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33336
+- when: 2026-01-24T15:56:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 80b648ba0d0a83367d979f28dc2c9579b0fbed88124dc2437f48b971bd34ebb1
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: 9266b8bc12fb0f8e6ff8c709d5cd43bf008747a14b8ceec18b96f40dc48a5106
