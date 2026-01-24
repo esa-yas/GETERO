@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33331
-- when: 2026-01-24T03:04:52Z
+- commit_index: 33332
+- when: 2026-01-24T09:13:44Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 6ecbc3ec71794037ff77a305970f70b662096e212c62b122302140ded150fa92
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings with better error codes
+- checksum: 3e864ebc1068247bd6ab31101030d97ec6fee8fc57e31af435da1982e1000b86
