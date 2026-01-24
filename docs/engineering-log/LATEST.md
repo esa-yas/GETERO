@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33337
-- when: 2026-01-24T16:46:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33338
+- when: 2026-01-24T19:03:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: 5f3baa86c2fb08820f2032d06835ea5067fffbb93175de644ef9408b153cc89c
+- kind: docs
+- message: Clarify simulated timeline educational notice
+- checksum: 5c2f186c0cb24d22d301bd4206ef602eee5d51e392fc9a9f01964b0c8637c649
