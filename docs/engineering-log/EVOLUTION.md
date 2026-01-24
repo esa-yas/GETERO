@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33330 / 37897
+Progress: 33331 / 37897
 
-- `2026-01-22T19:01:03Z` — **Jonah Blake**: Refresh dependency audit suppressions behind feature flag
 - `2026-01-22T19:23:02Z` — **Leo Petrov**: Align semantic version to 4.0.0 in API gateway
 - `2026-01-22T20:29:41Z` — **Sofia Park**: security: Patch dependency CVE in auth crypto stack
 - `2026-01-22T20:30:51Z` — **Priya Nair**: feat: Add certificate PDF render pipeline hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 33330 / 37897
 - `2026-01-23T20:18:06Z` — **Jonah Blake**: Update CODEOWNERS for mobile team
 - `2026-01-23T20:25:33Z` — **Leo Petrov**: Upgrade Flutter SDK constraints
 - `2026-01-23T22:14:05Z` — **Diego Alvarez**: Normalize observability label cardinality
+- `2026-01-24T03:04:52Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout behind feature flag
