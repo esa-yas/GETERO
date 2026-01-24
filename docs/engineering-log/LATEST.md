@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33341
-- when: 2026-01-24T21:01:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33342
+- when: 2026-01-24T22:26:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack across packages
-- checksum: abf9ea16086b2bbf12a1a0b8c7d397878678df2c8fba86021478f3981f62f087
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: c12feca8728d99057bbf39bf9f6a3477f4c7b7631f4378f3252bea6a804261e7
