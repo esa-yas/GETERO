@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33345 / 37897
+Progress: 33346 / 37897
 
-- `2026-01-23T08:05:57Z` — **Priya Nair**: Fix mobile deep-link auth redirect for multi-tenant path
 - `2026-01-23T08:23:23Z` — **Priya Nair**: Add Flutter widget tests for login brand across packages
 - `2026-01-23T10:05:12Z` — **Elena Rossi**: test: Add Flutter widget tests for login brand after incident review
 - `2026-01-23T10:18:33Z` — **Elena Rossi**: Enforce step-up auth for role elevation after incident review
@@ -44,3 +43,4 @@ Progress: 33345 / 37897
 - `2026-01-25T03:50:59Z` — **Theo Martin**: Add certificate PDF render pipeline hooks
 - `2026-01-25T04:43:13Z` — **Ava Chen**: Upgrade Flutter SDK constraints
 - `2026-01-25T07:04:20Z` — **Leo Petrov**: Fix duplicate push notification delivery (#7345)
+- `2026-01-25T08:02:47Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile after incident review
