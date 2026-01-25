@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33349 / 37897
+Progress: 33350 / 37897
 
-- `2026-01-23T10:36:34Z` — **Jonah Blake**: test: Add Flutter widget tests for login brand
 - `2026-01-23T10:47:31Z` — **Riley Brooks**: feat: Add chaos testing hooks for notification bus (#7311)
 - `2026-01-23T10:47:46Z` — **Sofia Park**: docs: Clarify simulated timeline educational notice with better error codes
 - `2026-01-23T11:25:26Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 33349 / 37897
 - `2026-01-25T09:12:24Z` — **Theo Martin**: perf: Reduce mobile startup frame cost across packages
 - `2026-01-25T14:00:18Z` — **Kai Nakamura**: docs: Improve operator runbooks for incident response in API gateway
 - `2026-01-25T15:34:24Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants
+- `2026-01-25T18:08:58Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
