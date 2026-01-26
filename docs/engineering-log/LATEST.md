@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33376
-- when: 2026-01-26T14:25:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33377
+- when: 2026-01-26T14:33:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
-- checksum: 06e94dec36c80bfbe523567a77b2683bef40652cd1e55c8630d132a63d854da4
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 89f742e4f146d676a151f9e10836421e7e794189c08aced986632677605ed14a
