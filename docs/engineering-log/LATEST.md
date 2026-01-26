@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33375
-- when: 2026-01-26T13:33:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33376
+- when: 2026-01-26T14:25:22Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile after incident review
-- checksum: ebe67769c23dc3c1b4105bb4d1162ad04a30af6d852ec14d4e671fd3d0d30e2a
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: 06e94dec36c80bfbe523567a77b2683bef40652cd1e55c8630d132a63d854da4
