@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33381
-- when: 2026-01-26T16:35:39Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33382
+- when: 2026-01-26T17:46:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores after incident review
-- checksum: 1a33ceb667c458b5accdcacfd2de028d6b5c8eaf310f60b489602925b7adfae0
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: e0bc72a000f78496734fdbcb0ba7d1b7845a6e875b5d5984d557f56436529892

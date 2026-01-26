@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33381 / 37897
+Progress: 33382 / 37897
 
-- `2026-01-24T22:26:01Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-01-25T03:50:59Z` — **Theo Martin**: Add certificate PDF render pipeline hooks
 - `2026-01-25T04:43:13Z` — **Ava Chen**: Upgrade Flutter SDK constraints
 - `2026-01-25T07:04:20Z` — **Leo Petrov**: Fix duplicate push notification delivery (#7345)
@@ -44,3 +43,4 @@ Progress: 33381 / 37897
 - `2026-01-26T15:21:23Z` — **Theo Martin**: docs: Document mobile release signing process after incident review
 - `2026-01-26T15:35:31Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-01-26T16:35:39Z` — **Marcus Webb**: feat: Add customer success health scores after incident review
+- `2026-01-26T17:46:45Z` — **Sofia Park**: Simplify release train documentation structure
