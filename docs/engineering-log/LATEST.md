@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33352
-- when: 2026-01-26T04:47:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33353
+- when: 2026-01-26T05:32:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: 0a57b01c62100dcd9943aaec6bdbfd1dd5423d1e56bbd56a613a77fd7fc4b052
+- kind: fix
+- message: Fix mobile deep-link auth redirect with better error codes
+- checksum: ba604eec4079e513cc661fea50617f16cee72a3fa5f645594a2875ff80f02ecb
