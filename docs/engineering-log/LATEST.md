@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33383
-- when: 2026-01-26T18:02:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33384
+- when: 2026-01-26T18:11:24Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads (#7383)
-- checksum: b71a7eb57bfb4eb977e563e5bce301a8f2d4e918a54a5220fe61fbf8f3a7f4a9
+- kind: perf
+- message: perf: Shard audit log partitions by month in API gateway
+- checksum: 0c808fcb7ee540cff5cc2849d4e5ddf72948b2176c210acabbd54106c28537e3
