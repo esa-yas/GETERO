@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33382
-- when: 2026-01-26T17:46:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33383
+- when: 2026-01-26T18:02:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: e0bc72a000f78496734fdbcb0ba7d1b7845a6e875b5d5984d557f56436529892
+- kind: security
+- message: security: Add virus-scan hook interface for uploads (#7383)
+- checksum: b71a7eb57bfb4eb977e563e5bce301a8f2d4e918a54a5220fe61fbf8f3a7f4a9
