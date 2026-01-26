@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33367
-- when: 2026-01-26T11:54:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33368
+- when: 2026-01-26T12:35:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: 010dbd00162fd6dd3e2d4fc6d3dd9a86af7650e774de266688eec32b52636d8e
+- message: feat: Add mobile CRM customer list screens
+- checksum: 202e50beba9154d41217447d73d7e2f404559dd1a21e713c4a714f2a6c0e9200
