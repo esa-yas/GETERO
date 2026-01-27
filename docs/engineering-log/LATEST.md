@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33394
-- when: 2026-01-26T23:47:13Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33395
+- when: 2026-01-27T01:10:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 339df3e3eeb80475e690bd64bce4c27f5549c439b8cdacd1c02fba483818ec96
+- kind: chore
+- message: chore: Refresh dependency audit suppressions behind feature flag
+- checksum: e10f686575575c3f5b32bc91562ccbd42ecb5eb14451b87718324df99b73e8c7
