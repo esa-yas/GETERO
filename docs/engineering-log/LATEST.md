@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33398
-- when: 2026-01-27T06:29:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33399
+- when: 2026-01-27T07:19:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: 38686b57f249485e4230b5598c6666dace61eef716e5424f1cc7d4d29e95ada4
+- kind: feat
+- message: Add multi-region failover documentation
+- checksum: 7ca1de33728d574897a2282372d1bfb002a7ce6578b74015e937a169fcf545e0
