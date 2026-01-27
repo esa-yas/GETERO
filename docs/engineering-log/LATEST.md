@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33415
-- when: 2026-01-27T15:23:24Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33416
+- when: 2026-01-27T15:42:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load with better error codes
-- checksum: 81dc59e51fa7979f24d25fdddeb814409e87ec8f47284408a71e4f1df1e9a7c8
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 4230012bf1d3fbdf2f0fe48dd3fe7c3c2206afe3d453d1823b1bce5571952fb3
