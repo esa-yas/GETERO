@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33426
-- when: 2026-01-27T21:04:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33427
+- when: 2026-01-27T21:28:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus in API gateway
-- checksum: 912a7599a5581f2bcd5fd911191d23ad1804d0080e198192664e8dcf25a2f938
+- kind: perf
+- message: Reduce mobile startup frame cost behind feature flag
+- checksum: c0a7ac28ebd90fb39ec75a13bdfedc0406c78608491e2d3b6aa9da1ec2cc4b07
