@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33425
-- when: 2026-01-27T20:05:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33426
+- when: 2026-01-27T21:04:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile offline cache for task boards after incident review
-- checksum: e9f6266713a1e72829784c5e26712492083d7ce2f6e55fe8ce46f3426caa77d7
+- message: feat: Add chaos testing hooks for notification bus in API gateway
+- checksum: 912a7599a5581f2bcd5fd911191d23ad1804d0080e198192664e8dcf25a2f938
