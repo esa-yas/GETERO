@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33399
-- when: 2026-01-27T07:19:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33400
+- when: 2026-01-27T07:45:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: 7ca1de33728d574897a2282372d1bfb002a7ce6578b74015e937a169fcf545e0
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: 459cda6c578d859a6df4c104f15ba2ffb42ec3ff86f0ad4c3bdf29d85e09cb94
