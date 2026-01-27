@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33395
-- when: 2026-01-27T01:10:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33396
+- when: 2026-01-27T02:27:03Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions behind feature flag
-- checksum: e10f686575575c3f5b32bc91562ccbd42ecb5eb14451b87718324df99b73e8c7
+- message: chore: Upgrade Flutter SDK constraints in API gateway
+- checksum: c029983ae69e069f1f989f1dc3e5c9fd87d6d2f2e7880afb685698993bcf03a8
