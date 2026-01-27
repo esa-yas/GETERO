@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33414
-- when: 2026-01-27T15:05:34Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33415
+- when: 2026-01-27T15:23:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: a7e74e5cd2c88d1cb404c2d92a14e176686ae4f26fe45efcc2959d41495229bd
+- kind: perf
+- message: perf: Tune connection pools under peak load with better error codes
+- checksum: 81dc59e51fa7979f24d25fdddeb814409e87ec8f47284408a71e4f1df1e9a7c8
