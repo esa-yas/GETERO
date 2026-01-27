@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33416
-- when: 2026-01-27T15:42:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33417
+- when: 2026-01-27T16:26:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 4230012bf1d3fbdf2f0fe48dd3fe7c3c2206afe3d453d1823b1bce5571952fb3
+- kind: chore
+- message: chore: Bump infrastructure base images after incident review
+- checksum: 2be77247d630daee4d5f541ecedba6238c67ad81265fe70937a42ce09e01c47a
