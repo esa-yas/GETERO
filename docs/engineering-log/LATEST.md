@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33408
-- when: 2026-01-27T12:16:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33409
+- when: 2026-01-27T12:37:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 72104a71f0faf1109a5d664d5f7bfe044488428c1d7d4e036d09f1d16e9e9009
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: 0fa57e3166dd7e2d5b8466ea307c702506769ea4f93b12520291e1d22734bf72
