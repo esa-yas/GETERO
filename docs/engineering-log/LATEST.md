@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33435
-- when: 2026-01-28T07:37:46Z
+- commit_index: 33436
+- when: 2026-01-28T09:03:50Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks (#7435)
-- checksum: 4fafe0af4732fea226356b70e04dd04768d0e71ae0b11398b548f829aa318329
+- kind: chore
+- message: Align semantic version to 4.0.0 across packages
+- checksum: 39f9a75426a6e0682121589c5f1e31fd92bca1948b49e9f88b522649eeaddd10
