@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33449
-- when: 2026-01-28T17:02:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33450
+- when: 2026-01-28T17:03:16Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards in API gateway
-- checksum: 0c89cab8b6ef16403181ca69e00a25783f307e89007a8a35e30508efb3dc665c
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 2ac217813504acf4c0e108d0df41b064852b526ef96ccc86323426e5d65860fc
