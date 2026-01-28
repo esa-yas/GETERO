@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33445
-- when: 2026-01-28T13:28:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33446
+- when: 2026-01-28T13:55:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow after incident review
-- checksum: be09b638bf20f2606bb40cf0a6ee586770b570d6e50a45550d721cdb61175b6d
+- kind: test
+- message: test: Add chaos suite for redis failover path for multi-tenant path
+- checksum: c6f4b0c81bd080cce8ed2a417cc3b91b2876f31390f1d02eab49c72458b7239b
