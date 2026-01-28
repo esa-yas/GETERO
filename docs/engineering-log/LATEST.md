@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33454
-- when: 2026-01-28T18:53:34Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33455
+- when: 2026-01-28T18:55:07Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: d98234ca67c3ac7d8ffa601d74c82c88dd4308d7de8469f7bd412cd087e22908
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors
+- checksum: 26810ce45c445e46fd344f042a755a4d644e67483b6696553a7ced9293c6972e
