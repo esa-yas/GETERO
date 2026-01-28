@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33440
-- when: 2026-01-28T11:13:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33441
+- when: 2026-01-28T11:45:16Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: 93afd2c1aef54c9a960dcb7968bc8a01e807b8a8f2ff1c164f0aeea4b9f3ca42
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: c375fb901b29577a84dacb64df18abe8fa80abe64e846700461cc8624bd2113e
