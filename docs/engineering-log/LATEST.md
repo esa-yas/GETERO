@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33428
-- when: 2026-01-27T23:28:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33429
+- when: 2026-01-28T00:18:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 6b6b5518292ba9d194e5e5f125a3195834ecfd07de7a7edccb2b03a5f4f3e594
+- kind: security
+- message: security: Enforce step-up auth for role elevation (#7429)
+- checksum: 6dcd754a598fef203d2b2fbaa61817c2a41b85d80e06e9a02fb70290e5596c90
