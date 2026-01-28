@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33429
-- when: 2026-01-28T00:18:53Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33430
+- when: 2026-01-28T02:02:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation (#7429)
-- checksum: 6dcd754a598fef203d2b2fbaa61817c2a41b85d80e06e9a02fb70290e5596c90
+- kind: test
+- message: Expand security regression pack for RBAC (#7430)
+- checksum: 3b9f9d098b634719b3c69371652973ba8dd2aa8bf7bdf04a402145986af966f5
