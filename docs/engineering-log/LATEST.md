@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33476
-- when: 2026-01-29T15:29:20Z
+- commit_index: 33477
+- when: 2026-01-29T16:18:12Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 36dbe64cee48166657af35230d015f9a13ff7a130eaf08c9333609b96d38d607
+- kind: docs
+- message: Clarify simulated timeline educational notice for multi-tenant path
+- checksum: 79dd494ef97ff69e058d78661e43e0e25131e57404d5ecbe59be4896af85681a
