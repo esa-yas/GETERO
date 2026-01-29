@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33466
-- when: 2026-01-29T09:14:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33467
+- when: 2026-01-29T10:36:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants across packages
-- checksum: fd52d689539c6dd7c278b9dec90bdaa5be71b330eacc77c3bfc9000212288e77
+- kind: feat
+- message: Add Flutter mobile authentication flow in API gateway
+- checksum: 569936134181e92a7fe76ebb365e223420ab3e0c91c25a3e2c30cc92f5bb1a09
