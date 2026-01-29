@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33480
-- when: 2026-01-29T18:07:52Z
+- commit_index: 33481
+- when: 2026-01-29T18:37:21Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: e7037159d0c5920abdd34ea959d46a7d3e52438e73712c7e4576c8395f0a990b
+- kind: docs
+- message: Update changelog for 4.0 mature release (#7481)
+- checksum: 1a84fb6f95a082f8be5cd529210cc6a8d3314e974703e495fc5c06c32451f6aa
