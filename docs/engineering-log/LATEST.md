@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33478
-- when: 2026-01-29T16:40:45Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33479
+- when: 2026-01-29T17:41:11Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation (#7478)
-- checksum: 59514e7e310d396dbcca6d1902ec307eefe8655faa28c96fe4af1ba066b22d48
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: c922bf5dfccb1d50a1a76feb4aeec5ed171d18816fc3701c54cc59caad152da4
