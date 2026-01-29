@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33468 / 37897
+Progress: 33469 / 37897
 
-- `2026-01-28T00:18:53Z` — **Riley Brooks**: security: Enforce step-up auth for role elevation (#7429)
 - `2026-01-28T02:02:59Z` — **Hannah Lind**: Expand security regression pack for RBAC (#7430)
 - `2026-01-28T04:48:58Z` — **Hannah Lind**: perf: Tune connection pools under peak load
 - `2026-01-28T06:20:47Z` — **Sofia Park**: docs: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 33468 / 37897
 - `2026-01-29T09:14:42Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants across packages
 - `2026-01-29T10:36:04Z` — **Riley Brooks**: Add Flutter mobile authentication flow in API gateway
 - `2026-01-29T11:05:22Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets
+- `2026-01-29T11:28:08Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery behind feature flag
