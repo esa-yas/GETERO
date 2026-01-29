@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33481
-- when: 2026-01-29T18:37:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33482
+- when: 2026-01-29T23:16:01Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release (#7481)
-- checksum: 1a84fb6f95a082f8be5cd529210cc6a8d3314e974703e495fc5c06c32451f6aa
+- kind: test
+- message: test: Add contract tests for SCIM endpoints with better error codes
+- checksum: c63c1b971fda3022f4eb78db7f2d97673ab90065a6a208cbb304b88871f8dd94
