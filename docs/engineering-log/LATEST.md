@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33474
-- when: 2026-01-29T14:33:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33475
+- when: 2026-01-29T15:06:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack (#7474)
-- checksum: 819ae1492c64fb390633c6773a7af6304147bf0e4f49eb27f56082f5c7e461b4
+- kind: fix
+- message: Fix mobile deep-link auth redirect across packages
+- checksum: eda75655f1e457ceca6003f1c4cf92a37ad01d20e3d45d002a48aa6b82497520
