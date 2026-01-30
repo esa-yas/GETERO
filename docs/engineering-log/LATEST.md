@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33510
-- when: 2026-01-30T18:01:38Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33511
+- when: 2026-01-30T18:06:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add Flutter mobile authentication flow in API gateway
-- checksum: 3951cec9274168301e65f1aaa262bfbde3b6e0416a133e00619b405bf30a68db
+- message: feat: Add enterprise SCIM user provisioning stub behind feature flag
+- checksum: e44908a0785137e5016a9d7bb41e05afa9a21a4fc72a08b9a080b75ea68245af
