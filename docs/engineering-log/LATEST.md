@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33506
-- when: 2026-01-30T14:32:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33507
+- when: 2026-01-30T14:44:45Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month
-- checksum: ad4d1f819c43b25a72b393d28559c9f566ce3379f9000807bd4069dd0279a577
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 7ef35524bbd6ae13c730f13fa2b691b0447a221f9f2d8a890bed33d5fbe281ae
