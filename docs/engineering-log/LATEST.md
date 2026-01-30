@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33513
-- when: 2026-01-30T19:08:51Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33514
+- when: 2026-01-30T19:13:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus behind feature flag
-- checksum: fa22a2755ad5f00ff7b8a78fca1684bf694c49424d9fdf9ebcd90f68a4163fe1
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team across packages
+- checksum: 7e68fc6afa72fe3888d7d290df7660c860949fcbe964622a8c8ea97c31c7147e
