@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33484
-- when: 2026-01-30T02:35:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33485
+- when: 2026-01-30T08:04:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response in API gateway
-- checksum: 997abb808be12fc31231b881ce9110f5ca036310b84251dca5dec8ef3e2eac87
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 89f03adb8eb6fa131f99ab78500de394212b508409dcb7638b6e29a3317fe5e0
