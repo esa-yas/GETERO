@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33516
-- when: 2026-01-30T20:00:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33517
+- when: 2026-01-30T20:48:46Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors across packages
-- checksum: ccc977f2deb9c891eaa891ced6e85da35fb88f932ba60d5cf0df47fd84def966
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: 3752da68b011ffd17da44294a20895352051d4ec1993ace9dac81ca0a635a36f
