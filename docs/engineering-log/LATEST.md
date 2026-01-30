@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33485
-- when: 2026-01-30T08:04:17Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33486
+- when: 2026-01-30T08:18:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 89f03adb8eb6fa131f99ab78500de394212b508409dcb7638b6e29a3317fe5e0
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 627faf8f044cad6a7be0a53489572bed0dd5763cc49845fffc6feaf13b178ec9
