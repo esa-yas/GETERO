@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33514
-- when: 2026-01-30T19:13:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33515
+- when: 2026-01-30T19:26:21Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Update CODEOWNERS for mobile team across packages
-- checksum: 7e68fc6afa72fe3888d7d290df7660c860949fcbe964622a8c8ea97c31c7147e
+- message: chore: Bump infrastructure base images
+- checksum: f1a83617de7a17ab2fb4a166ac8b9dd2f5b613701b2022715ea4c7fdc6b5104f
