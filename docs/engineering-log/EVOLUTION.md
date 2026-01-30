@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33489 / 37897
+Progress: 33490 / 37897
 
-- `2026-01-28T17:03:16Z` — **Diego Alvarez**: Add e2e smoke for production compose profile
 - `2026-01-28T17:54:48Z` — **Priya Nair**: test: Add chaos suite for redis failover path (#7451)
 - `2026-01-28T17:59:41Z` — **Elena Rossi**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2026-01-28T18:17:51Z` — **Amira Hassan**: Clarify simulated timeline educational notice behind feature flag
@@ -44,3 +43,4 @@ Progress: 33489 / 37897
 - `2026-01-30T08:20:24Z` — **Theo Martin**: Refresh dependency audit suppressions
 - `2026-01-30T08:23:07Z` — **Jonah Blake**: Add mobile offline cache for task boards behind feature flag
 - `2026-01-30T08:36:34Z` — **Jonah Blake**: Clarify simulated timeline educational notice across packages
+- `2026-01-30T08:53:07Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants with better error codes
