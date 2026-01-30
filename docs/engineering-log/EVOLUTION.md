@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33508 / 37897
+Progress: 33509 / 37897
 
-- `2026-01-29T11:28:08Z` — **Elena Rossi**: fix: Fix duplicate push notification delivery behind feature flag
 - `2026-01-29T11:50:58Z` — **Amira Hassan**: test: Add contract tests for SCIM endpoints with better error codes
 - `2026-01-29T12:07:17Z` — **Ava Chen**: Align semantic version to 4.0.0 after incident review
 - `2026-01-29T13:17:58Z` — **Hannah Lind**: feat: Add mobile CRM customer list screens in API gateway
@@ -44,3 +43,4 @@ Progress: 33508 / 37897
 - `2026-01-30T14:32:24Z` — **Riley Brooks**: perf: Shard audit log partitions by month
 - `2026-01-30T14:44:45Z` — **Diego Alvarez**: Rotate example secrets and document vault usage
 - `2026-01-30T14:52:46Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- `2026-01-30T14:55:47Z` — **Hannah Lind**: docs: Update changelog for 4.0 mature release after incident review
