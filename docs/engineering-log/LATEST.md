@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33509
-- when: 2026-01-30T14:55:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33510
+- when: 2026-01-30T18:01:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release after incident review
-- checksum: eb82b85b9e768cbe307e5606a4ef15356eab27b52a9e75f33c2d69b4bf6d4d79
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow in API gateway
+- checksum: 3951cec9274168301e65f1aaa262bfbde3b6e0416a133e00619b405bf30a68db
