@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33503 / 37897
+Progress: 33504 / 37897
 
-- `2026-01-29T08:04:00Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2026-01-29T08:43:34Z` — **Jonah Blake**: Add mobile offline cache for task boards behind feature flag
 - `2026-01-29T09:14:42Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants across packages
 - `2026-01-29T10:36:04Z` — **Riley Brooks**: Add Flutter mobile authentication flow in API gateway
@@ -44,3 +43,4 @@ Progress: 33503 / 37897
 - `2026-01-30T12:49:39Z` — **Grace Osei**: Normalize observability label cardinality across packages
 - `2026-01-30T12:57:05Z` — **Elena Rossi**: perf: Reduce mobile startup frame cost (#7502)
 - `2026-01-30T13:05:01Z` — **Marcus Webb**: Strengthen tenant isolation integration tests for multi-tenant path
+- `2026-01-30T13:56:01Z` — **Marcus Webb**: Align semantic version to 4.0.0
