@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33490
-- when: 2026-01-30T08:53:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33491
+- when: 2026-01-30T08:58:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants with better error codes
-- checksum: dabeff8320c7b5c2b57107258afc17e8197a5e99670899a6ae86378f920ce324
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 30f576cd77d6c621113cc71a678ec223666c02f5df911981ff133dbe940f4c8c
