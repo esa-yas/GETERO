@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33512
-- when: 2026-01-30T18:12:54Z
+- commit_index: 33513
+- when: 2026-01-30T19:08:51Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: a331a03893bd3ad13178f422dbf4adea298bf428f58b669d448ab98709f3f6c7
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus behind feature flag
+- checksum: fa22a2755ad5f00ff7b8a78fca1684bf694c49424d9fdf9ebcd90f68a4163fe1
