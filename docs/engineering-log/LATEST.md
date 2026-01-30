@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33491
-- when: 2026-01-30T08:58:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33492
+- when: 2026-01-30T09:28:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
-- checksum: 30f576cd77d6c621113cc71a678ec223666c02f5df911981ff133dbe940f4c8c
+- kind: test
+- message: test: Add chaos suite for redis failover path after incident review
+- checksum: 6a16998b0b395935feffe3a222e134ec470dca600e5991d3f70ca784d320119d
