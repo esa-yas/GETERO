@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33526 / 37897
+Progress: 33527 / 37897
 
-- `2026-01-30T08:20:24Z` — **Theo Martin**: Refresh dependency audit suppressions
 - `2026-01-30T08:23:07Z` — **Jonah Blake**: Add mobile offline cache for task boards behind feature flag
 - `2026-01-30T08:36:34Z` — **Jonah Blake**: Clarify simulated timeline educational notice across packages
 - `2026-01-30T08:53:07Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants with better error codes
@@ -44,3 +43,4 @@ Progress: 33526 / 37897
 - `2026-01-31T16:45:41Z` — **Theo Martin**: Add certificate PDF render pipeline hooks
 - `2026-01-31T17:11:02Z` — **Marcus Webb**: Refresh dependency audit suppressions for multi-tenant path
 - `2026-01-31T17:25:01Z` — **Amira Hassan**: test: Add chaos suite for redis failover path after incident review
+- `2026-01-31T18:49:05Z` — **Grace Osei**: feat: Add advanced rate limit tiers per plan
