@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33524
-- when: 2026-01-31T16:45:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33525
+- when: 2026-01-31T17:11:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 0bc955a89223ef1a5cd106898503d557a9a2536d178d01433c6d72e29a7d6078
+- kind: chore
+- message: Refresh dependency audit suppressions for multi-tenant path
+- checksum: c54c38bde5d3c3accd698b53a27708bf9dfc3c69470d1646bce2d0775a998567

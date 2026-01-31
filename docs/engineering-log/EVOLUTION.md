@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33524 / 37897
+Progress: 33525 / 37897
 
-- `2026-01-30T08:04:17Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout
 - `2026-01-30T08:18:04Z` — **Theo Martin**: security: Strengthen tenant isolation integration tests
 - `2026-01-30T08:20:24Z` — **Theo Martin**: Refresh dependency audit suppressions
 - `2026-01-30T08:23:07Z` — **Jonah Blake**: Add mobile offline cache for task boards behind feature flag
@@ -44,3 +43,4 @@ Progress: 33524 / 37897
 - `2026-01-31T11:36:42Z` — **Priya Nair**: Add e2e smoke for production compose profile behind feature flag
 - `2026-01-31T15:18:59Z` — **Priya Nair**: refactor: Normalize observability label cardinality across packages
 - `2026-01-31T16:45:41Z` — **Theo Martin**: Add certificate PDF render pipeline hooks
+- `2026-01-31T17:11:02Z` — **Marcus Webb**: Refresh dependency audit suppressions for multi-tenant path
