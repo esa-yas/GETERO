@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33531
-- when: 2026-02-01T07:34:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33532
+- when: 2026-02-01T08:01:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: e8da6d8ca80904c43bbd42ee10f4c25b673927561d8d8be8e7cf71f2fbd64a6a
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: 984d72df7f5800609af5ff4f17dceed4d72cddbb745935a6dbabfd0cc82a164a
