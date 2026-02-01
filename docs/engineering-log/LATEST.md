@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33540
-- when: 2026-02-01T15:47:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33541
+- when: 2026-02-01T16:00:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: d4f8682f30dbb952d5beacd06a16a829d791c4be8661eefa79dcb5c5ea3d7acb
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: b60155912d30dafd31baad13fa07e74fc7a62cfb7f12b1b41ff3281d62b03df7
