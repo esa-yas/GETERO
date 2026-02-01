@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33534
-- when: 2026-02-01T10:12:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33535
+- when: 2026-02-01T10:23:55Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores with better error codes
-- checksum: 2a2ca6f192305e6659d80b43517b1c1f12638f8306ea704c42e966aa960645d2
+- kind: chore
+- message: Update CODEOWNERS for mobile team after incident review
+- checksum: 688feec415e15f1b056c81af859ba215bf5d5f7a43875c81ec55f341d2331678
