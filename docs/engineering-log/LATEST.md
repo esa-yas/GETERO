@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33528
-- when: 2026-01-31T19:21:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33529
+- when: 2026-02-01T00:56:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 789bdd253c1a3543d7e28a1a2ff829d5f58c6346b9e0a9eac96f3bfe93d7afb5
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: d6e5cc7dfc48686cb346c13595685ff776ab8ee085d1e34c9c535f97cb7be42c
