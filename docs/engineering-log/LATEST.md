@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33542
-- when: 2026-02-01T16:15:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33543
+- when: 2026-02-01T16:54:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: 62ebdc7fec894766984d7fd8a4b28aadcb7b513a40d9ce80938785c8cacedff1
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 6b70946678c21b3283714b87e6a2568a214fc9cb2fcd8ac119ff47407d4d8a39
