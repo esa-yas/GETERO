@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33551
-- when: 2026-02-02T10:04:36Z
+- commit_index: 33552
+- when: 2026-02-02T10:13:33Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub after incident review
-- checksum: dc095d31130fbc8da682bf875e3665bcc06f4bca68bdfa22b7fc745c8090d757
+- kind: test
+- message: Expand security regression pack for RBAC behind feature flag
+- checksum: 5403daac85be06fca0d78c6f724987c0c80d66d6c6654da48edc3c976b10d5b5
