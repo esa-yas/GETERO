@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33577
-- when: 2026-02-02T22:57:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33578
+- when: 2026-02-02T23:11:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure with better error codes
-- checksum: b7b61c95ce0df7c028b50fe646a99e4384653061dd0c1e25c9ee94b5c97f55d7
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 676853a50ee2e0326d29efc02f796c44e23108f0e939d44f8f1d7dcb4cd3a898
