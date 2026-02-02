@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33561
-- when: 2026-02-02T14:46:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33562
+- when: 2026-02-02T14:46:27Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 40b9e4b22b8883738381925cb44eb9bb2fd279a7ca7a33524380af43309f9c31
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: de072ce0ae7925f897004af0e02e73f6e8980877725263af0bcc9617dd2e121b
