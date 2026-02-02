@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33574
-- when: 2026-02-02T20:56:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33575
+- when: 2026-02-02T21:29:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions with better error codes
-- checksum: 14be83ae7a3b298599d2f2f9d7e7f36f10dcce1ed979a06af16e9730963bcd45
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: a5649ba617ffebaedaa99e0dddcb18b4264da52c17f1805ff8b7db5319b745cc
