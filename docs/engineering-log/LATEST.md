@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33549
-- when: 2026-02-02T09:34:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33550
+- when: 2026-02-02T09:54:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants after incident review
-- checksum: 363826f4aad7d7184a3ff90f660e73c334185f4462533949cc5f6a5482f704d2
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 65c7c4e3a6f1b353683a623730b371de88a2563cf6bd2401880bc423c961a42a
