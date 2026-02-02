@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33550
-- when: 2026-02-02T09:54:42Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33551
+- when: 2026-02-02T10:04:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 65c7c4e3a6f1b353683a623730b371de88a2563cf6bd2401880bc423c961a42a
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub after incident review
+- checksum: dc095d31130fbc8da682bf875e3665bcc06f4bca68bdfa22b7fc745c8090d757
