@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33566
-- when: 2026-02-02T17:12:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33567
+- when: 2026-02-02T17:21:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation with better error codes
-- checksum: 04d6103811f50c22c5b6623f6ddaf7fcdc67f7a0b03cbe93abc7a7c5b52d9975
+- kind: docs
+- message: Clarify simulated timeline educational notice
+- checksum: 67dcc9d284a126f42ddb89a5f8b55776813955a39390994049e64f8adc865c04
