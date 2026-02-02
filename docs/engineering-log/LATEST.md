@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33554
-- when: 2026-02-02T11:40:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33555
+- when: 2026-02-02T12:11:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: c82a2d3bb4ee63abc25e1e8a8602c9cc34bb0312587d4c364e0d443901cfc739
+- message: feat: Add mobile offline cache for task boards with better error codes
+- checksum: 7dd8581e3e76dcff0fd4b1124dc249b8b27383c9160bb004869e6f04fb7643bf
