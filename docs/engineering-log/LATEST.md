@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33563
-- when: 2026-02-02T15:31:13Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33564
+- when: 2026-02-02T16:45:23Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add chaos testing hooks for notification bus behind feature flag
-- checksum: 4d0747507615fd067d896933d59fdefd256080b93367011254705da969fe5147
+- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: cf1572c8d1ec8ab7b9d5d006a7ffc54816c22e11f2389f9665a8a525ed502743
