@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33558
-- when: 2026-02-02T13:52:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33559
+- when: 2026-02-02T14:12:09Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response behind feature flag
-- checksum: d411d0d7b60f76b0c5a5d0d73b54fcffb42dc953ffc9c87cbdaa462fb6f41b01
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: f8244e4dbc1fb7165e97b718a6ed03f1f19b04b325c456ce101911981b935e3b
