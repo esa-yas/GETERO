@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33548
-- when: 2026-02-02T08:26:26Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33549
+- when: 2026-02-02T09:34:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response behind feature flag
-- checksum: 3ffca90df19033693bfabc532062c7b6adda7afb3f251f911682ccb2c7b4f2d3
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: 363826f4aad7d7184a3ff90f660e73c334185f4462533949cc5f6a5482f704d2
