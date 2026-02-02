@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33575
-- when: 2026-02-02T21:29:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33576
+- when: 2026-02-02T22:44:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: a5649ba617ffebaedaa99e0dddcb18b4264da52c17f1805ff8b7db5319b745cc
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 2ac451948f8aee6599e07a69f0a63454846a21cfdbe5bb1d37af02d078102832
