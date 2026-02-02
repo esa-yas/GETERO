@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33559
-- when: 2026-02-02T14:12:09Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33560
+- when: 2026-02-02T14:15:26Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: f8244e4dbc1fb7165e97b718a6ed03f1f19b04b325c456ce101911981b935e3b
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: e0ca591f471a23479b7a01945986fb39d717d16f404313637ada5e3ee1e2a706
