@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33596
-- when: 2026-02-03T13:18:37Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33597
+- when: 2026-02-03T13:44:41Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores after incident review
-- checksum: 905dc054de7b5966e68597b2ab4aa1a67ba617e8512a27b176904e633ddfb0aa
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect behind feature flag
+- checksum: 86d2b3647345b518eb09271db3a9c75dd89f095bed781e4fdb746d3be177976c
