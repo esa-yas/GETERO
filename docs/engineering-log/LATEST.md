@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33606
-- when: 2026-02-03T19:58:11Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33607
+- when: 2026-02-03T20:14:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub for multi-tenant path
-- checksum: 98ee534922138c06a7680b8647739e7c3870a9bc810d34ed91dd1c10b859821c
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 10d14dc5252e21f3cef6df72f81a2e4f17dbab716e46d943ab33ac0dde27e55d
