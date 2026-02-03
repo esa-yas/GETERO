@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33580
-- when: 2026-02-03T00:34:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33581
+- when: 2026-02-03T00:55:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads for multi-tenant path
-- checksum: 21e57f3abc3cc74ffe044e0ad50e166b40b598a0c9526cac5a79009cfe175e00
+- kind: docs
+- message: Clarify simulated timeline educational notice in API gateway
+- checksum: 52831e26a91a04e311f3ef9083eaa48bdbffa0ab8e093a59a976b7ea160e74b7
