@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33582
-- when: 2026-02-03T01:05:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33583
+- when: 2026-02-03T02:53:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 21c2da5e87d244edfac5869bb45140cbdaa2470ede4b6a447584a61ee73b0a05
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: 2690b588595c9ba39b1e14a11f357f41422d9db3931b3d07fd04b8b44f0dcfc8
