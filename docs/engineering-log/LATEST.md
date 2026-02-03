@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33602
-- when: 2026-02-03T16:03:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33603
+- when: 2026-02-03T18:34:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 across packages
-- checksum: 05dde07962fb1edd53827b58095d103962390b88f60e3f0d68c19653337ed63c
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus behind feature flag
+- checksum: 226cdd7628036c7d8d485a0ab9178e6a8e9dbc7b6cad144d787b9ba43d0e64ba
