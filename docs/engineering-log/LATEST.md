@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33610
-- when: 2026-02-03T20:43:04Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33611
+- when: 2026-02-03T20:56:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies behind feature flag
-- checksum: 6ffe2725e55e0e8f5784c459ed8399e547e4aaa1bac7dc4bb5fd8eace42bb1d0
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: f67c31f1c09b04ac3f61fe0ab8882506c8204220abb31949e83238a7bc992637
