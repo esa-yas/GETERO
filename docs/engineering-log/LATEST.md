@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33590
-- when: 2026-02-03T10:51:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33591
+- when: 2026-02-03T11:01:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: 19f83de677376385f02bbcaa1520efdf299d82175dccbb3cd4561db92aedf2a9
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: ff1b9ebd71e897ac9a6f356339f3e8c31e08eb33ff9428d348e07b4c97f4b87e
