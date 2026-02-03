@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33608
-- when: 2026-02-03T20:21:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33609
+- when: 2026-02-03T20:39:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: 40188de2ea0af339f308367a3da9f40eeedd1afc06b8226d9854fe383394f758
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 3cb2c7289df5ddb68b74f083bf785283dd160f11099f59c6cd5c9f99befcc8a0
