@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33597 / 37897
+Progress: 33598 / 37897
 
-- `2026-02-02T13:52:43Z` — **Priya Nair**: docs: Improve operator runbooks for incident response behind feature flag
 - `2026-02-02T14:12:09Z` — **Grace Osei**: security: Rotate example secrets and document vault usage
 - `2026-02-02T14:15:26Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-02T14:46:14Z` — **Leo Petrov**: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 33597 / 37897
 - `2026-02-03T12:23:52Z` — **Marcus Webb**: security: Enforce step-up auth for role elevation
 - `2026-02-03T13:18:37Z` — **Jonah Blake**: feat: Add customer success health scores after incident review
 - `2026-02-03T13:44:41Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect behind feature flag
+- `2026-02-03T14:01:26Z` — **Amira Hassan**: chore: Upgrade Flutter SDK constraints in API gateway

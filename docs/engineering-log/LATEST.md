@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33597
-- when: 2026-02-03T13:44:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33598
+- when: 2026-02-03T14:01:26Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect behind feature flag
-- checksum: 86d2b3647345b518eb09271db3a9c75dd89f095bed781e4fdb746d3be177976c
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints in API gateway
+- checksum: 66fd5cc197dc685284fa362d008f4d0e8eab51b1884b1bf1fd8268f4b04c2836
