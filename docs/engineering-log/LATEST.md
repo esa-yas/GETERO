@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33588
-- when: 2026-02-03T10:03:46Z
+- commit_index: 33589
+- when: 2026-02-03T10:23:56Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan across packages
-- checksum: 2ab922d69fad33088ecb09c3d48a12bc4d98074c24f62e8b8738798d3693e868
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming (#7589)
+- checksum: 00ac87ca18ebe93aab3e76f3bbe194250618acb65a5bcab38b432fe13db50f15
