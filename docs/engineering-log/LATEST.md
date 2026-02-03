@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33599
-- when: 2026-02-03T14:38:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33600
+- when: 2026-02-03T14:46:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost across packages
-- checksum: 0f43458de9a42cab3c8062e38f8d5d0f93f8d43c834387715a745de5da1e785b
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: 623b3dfc27ac7e44c476c8c4b1726d16aebc2cc6d040acb52cd01aca6a7997a7
