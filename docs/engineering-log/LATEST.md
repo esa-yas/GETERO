@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33646
-- when: 2026-02-04T19:11:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33647
+- when: 2026-02-04T19:18:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation behind feature flag
-- checksum: 41b031b88d8784bc3b3e7b560aacfedb1ec0deb5f56f2932ee751c524bef1b20
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 9061c8d274b7d52a197c083ef9334b6dd2c36a9491e4e3fc94e2e8cb5d9ec964
