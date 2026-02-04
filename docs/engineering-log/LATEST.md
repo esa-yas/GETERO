@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33622
-- when: 2026-02-04T09:03:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33623
+- when: 2026-02-04T09:18:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: e5a495d09c7f03c6979218ef6410ae8370c7243a6774b2a21128f00f5b692d13
+- message: feat: Add Flutter mobile authentication flow (#7623)
+- checksum: 13dc6accdc4ca57bdfd813626068c6c902c5cc150390fd2e0ffbb2e60773fff2
