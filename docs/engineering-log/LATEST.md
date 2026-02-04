@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33645
-- when: 2026-02-04T19:05:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33646
+- when: 2026-02-04T19:11:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks in API gateway
-- checksum: 5a36ef8f00aa83a0bf6c0c5a1a1986e3b3a81aae3b2426d50623049c0080b396
+- kind: security
+- message: security: Enforce step-up auth for role elevation behind feature flag
+- checksum: 41b031b88d8784bc3b3e7b560aacfedb1ec0deb5f56f2932ee751c524bef1b20
