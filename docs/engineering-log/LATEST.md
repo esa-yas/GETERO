@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33643
-- when: 2026-02-04T18:46:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33644
+- when: 2026-02-04T18:47:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 90965a34ca061f6847eb0ec32d63b152c9399d82ed3d9125a3a822c0c3f29f05
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 33c3c98c4b2dcdd42e149086bfa669b7d114e358c14c0b69df250a91c3daa517
