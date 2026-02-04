@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33631
-- when: 2026-02-04T12:39:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33632
+- when: 2026-02-04T12:52:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores across packages
-- checksum: bd1205a3cc910f38da31257b18d7dfc055a3e01f8deb92c93da2ad91e891e2eb
+- kind: fix
+- message: Fix animation jank on analytics charts for multi-tenant path
+- checksum: 5bbdc97058803b4f89978e595b3599faf298ef2247578e825419b391fec69ad6
