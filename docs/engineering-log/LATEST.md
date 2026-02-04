@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33642
-- when: 2026-02-04T18:40:31Z
+- commit_index: 33643
+- when: 2026-02-04T18:46:08Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores behind feature flag
-- checksum: a2ff1ac7cc9785a7f98ad01dbdd0ad97f13c818a7a187a14152afb630597c9bc
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: 90965a34ca061f6847eb0ec32d63b152c9399d82ed3d9125a3a822c0c3f29f05
