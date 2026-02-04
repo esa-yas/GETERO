@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33626
-- when: 2026-02-04T10:34:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33627
+- when: 2026-02-04T10:49:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes (#7626)
-- checksum: dac4816ad3c6667837f906c353090fa5211f9399a135786245418285522a8995
+- message: Fix animation jank on analytics charts with better error codes
+- checksum: 3b2cf0dffe3da42dc96022289a726839d583ce285af4006c0191ef52c5530f4d
