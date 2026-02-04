@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33644
-- when: 2026-02-04T18:47:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33645
+- when: 2026-02-04T19:05:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 33c3c98c4b2dcdd42e149086bfa669b7d114e358c14c0b69df250a91c3daa517
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks in API gateway
+- checksum: 5a36ef8f00aa83a0bf6c0c5a1a1986e3b3a81aae3b2426d50623049c0080b396
