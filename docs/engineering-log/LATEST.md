@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33637
-- when: 2026-02-04T15:38:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33638
+- when: 2026-02-04T15:40:18Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets behind feature flag
-- checksum: 82865734a6c17f030aabd61c470ef0f952a056c9279b4e8dbf04f43cce27cbbd
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: e2a0c267c474f02e771e472dad440217400221a96b8d5fb1b476845eec75552a
