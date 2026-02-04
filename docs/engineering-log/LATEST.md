@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33623
-- when: 2026-02-04T09:18:48Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33624
+- when: 2026-02-04T09:25:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow (#7623)
-- checksum: 13dc6accdc4ca57bdfd813626068c6c902c5cc150390fd2e0ffbb2e60773fff2
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 2b52b3d2e4186a9bc73ac9ecbe05799a79ccaa92f1623fb32cbf15375b1bc17f
