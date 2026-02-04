@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33618
-- when: 2026-02-04T06:42:01Z
+- commit_index: 33619
+- when: 2026-02-04T07:23:05Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand in API gateway
-- checksum: a94396a75de1f6c40551d25b4428da8fc4c886e9c19f0bd7ef2d87b1cabab333
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect in API gateway
+- checksum: 6b6817311eaf0b602a4d48de973b303702575bd06e14bc3cdc62b44d2b8acc66
