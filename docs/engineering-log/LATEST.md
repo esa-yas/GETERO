@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33639
-- when: 2026-02-04T17:31:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33640
+- when: 2026-02-04T18:17:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: a3787b4f613fc4a2ef481d54aa1b63170e56f1304b0cfd3ba91f9f19041f2753
+- kind: feat
+- message: Add customer success health scores
+- checksum: b6c5c92e04fd3e6040432264d44d85d5f58de595354107d8409a223849801a85
