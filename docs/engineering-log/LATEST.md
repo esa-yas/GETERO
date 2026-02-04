@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33614
-- when: 2026-02-04T02:05:19Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33615
+- when: 2026-02-04T02:35:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads in API gateway
-- checksum: b28351114d324938f8d1715a5b8f63a8fee10e4f1d992b3c073d9a3241631b65
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan in API gateway
+- checksum: e9ef2537d86589835ef281ecb6ce692ff8f5e1e2964a71fee8541fa9cf6d3073
