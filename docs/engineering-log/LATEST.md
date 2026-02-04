@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33621
-- when: 2026-02-04T08:47:51Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33622
+- when: 2026-02-04T09:03:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: a827a24f3c34ae99d89557735f4341de14db445823539177bff5c650cd14c30b
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: e5a495d09c7f03c6979218ef6410ae8370c7243a6774b2a21128f00f5b692d13
