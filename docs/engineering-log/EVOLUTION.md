@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33636 / 37897
+Progress: 33637 / 37897
 
-- `2026-02-03T13:44:41Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-02-03T14:01:26Z` — **Amira Hassan**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2026-02-03T14:38:10Z` — **Ava Chen**: perf: Reduce mobile startup frame cost across packages
 - `2026-02-03T14:46:47Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants after incident review
@@ -44,3 +43,4 @@ Progress: 33636 / 37897
 - `2026-02-04T14:18:43Z` — **Ava Chen**: Add enterprise SCIM user provisioning stub
 - `2026-02-04T14:48:50Z` — **Amira Hassan**: chore: Update CODEOWNERS for mobile team behind feature flag
 - `2026-02-04T15:38:17Z` — **Ava Chen**: Align semantic version to 4.0.0
+- `2026-02-04T15:38:26Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets behind feature flag
