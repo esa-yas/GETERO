@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33668
-- when: 2026-02-05T18:52:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33669
+- when: 2026-02-05T19:13:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: 234a48425b9c6789303be8922ec918545c84ef3e00be2bcdbc9536cf046d1df4
+- kind: chore
+- message: Bump infrastructure base images in API gateway
+- checksum: 565493434ef0615df5d50011b351a4c0861d3ef2c3b0bd354e2080d61f5b4f09
