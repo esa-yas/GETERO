@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33655 / 37897
+Progress: 33656 / 37897
 
-- `2026-02-04T04:27:32Z` — **Theo Martin**: Add enterprise SCIM user provisioning stub with better error codes
 - `2026-02-04T04:45:54Z` — **Leo Petrov**: Fix duplicate push notification delivery (#7617)
 - `2026-02-04T06:42:01Z` — **Theo Martin**: Add Flutter widget tests for login brand in API gateway
 - `2026-02-04T07:23:05Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect in API gateway
@@ -44,3 +43,4 @@ Progress: 33655 / 37897
 - `2026-02-05T09:54:18Z` — **Elena Rossi**: Strengthen tenant isolation integration tests
 - `2026-02-05T09:58:05Z` — **Hannah Lind**: Add Flutter mobile authentication flow with better error codes
 - `2026-02-05T10:25:24Z` — **Theo Martin**: test: Add Flutter widget tests for login brand across packages
+- `2026-02-05T10:56:10Z` — **Priya Nair**: Fix mobile deep-link auth redirect

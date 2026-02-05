@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33655
-- when: 2026-02-05T10:25:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33656
+- when: 2026-02-05T10:56:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand across packages
-- checksum: b3f724a023745c6d5824daca8e1e0db8cab23e23879bea0c66af8de5fbd343a4
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: de4396fda1641a343f5f40c72b26aa564e68e16a6c8fa6ca9153d67bfed142ee
