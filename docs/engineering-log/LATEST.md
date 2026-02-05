@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33665
-- when: 2026-02-05T16:13:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33666
+- when: 2026-02-05T17:12:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 852973a641ccb92ba253561fc5fceb363695cfce4ff5618df1f05e20589e814b
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: da6ddedd467368d575fced110553e5a8314bcbb7037040b3c0fd40c1daecad34
