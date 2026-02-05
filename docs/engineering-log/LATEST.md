@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33650
-- when: 2026-02-05T03:41:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33651
+- when: 2026-02-05T04:51:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile after incident review
-- checksum: f88c69a18eeccac81a4eeb20f97c4fc878b6be69101f7ccaa1ab3737e7375e48
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 74aeaa326745e9291f18686e969536ca0eb4aeecb53e0492eeed61cafa789098
