@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33669
-- when: 2026-02-05T19:13:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33670
+- when: 2026-02-05T19:16:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images in API gateway
-- checksum: 565493434ef0615df5d50011b351a4c0861d3ef2c3b0bd354e2080d61f5b4f09
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: 2cedef16b84fde4f2cd163e8bb03ed4fe4f459ab292fe1e2473c12f8b151bfd3
