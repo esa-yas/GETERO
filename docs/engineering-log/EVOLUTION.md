@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33659 / 37897
+Progress: 33660 / 37897
 
-- `2026-02-04T07:33:38Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants
 - `2026-02-04T08:47:51Z` — **Riley Brooks**: Simplify release train documentation structure
 - `2026-02-04T09:03:16Z` — **Grace Osei**: feat: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2026-02-04T09:18:48Z` — **Hannah Lind**: feat: Add Flutter mobile authentication flow (#7623)
@@ -44,3 +43,4 @@ Progress: 33659 / 37897
 - `2026-02-05T11:26:06Z` — **Priya Nair**: refactor: Refactor mobile networking interceptors
 - `2026-02-05T12:19:54Z` — **Grace Osei**: Add chaos testing hooks for notification bus
 - `2026-02-05T12:56:10Z` — **Priya Nair**: feat: Add session device management policies with better error codes
+- `2026-02-05T13:46:08Z` — **Theo Martin**: chore: Update CODEOWNERS for mobile team behind feature flag
