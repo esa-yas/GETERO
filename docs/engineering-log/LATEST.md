@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33672
-- when: 2026-02-05T19:48:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33673
+- when: 2026-02-05T20:23:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add session device management policies
-- checksum: 1683f998675b09380bd4cf7e26d2c9a8b60bb1b65467bb909ef916974800c1dc
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 192efa597bd11f790cbcde0106ee029546a7bec3e4256f795f172880e74ac148
