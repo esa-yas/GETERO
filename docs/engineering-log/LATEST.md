@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33673
-- when: 2026-02-05T20:23:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33674
+- when: 2026-02-05T20:46:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 192efa597bd11f790cbcde0106ee029546a7bec3e4256f795f172880e74ac148
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 064a1dbfd561b0d579c150a00f4496d1916e771ef48622ea0f318d474b122805
