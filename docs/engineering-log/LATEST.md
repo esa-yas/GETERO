@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33662
-- when: 2026-02-05T14:14:05Z
+- commit_index: 33663
+- when: 2026-02-05T14:36:48Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect behind feature flag
-- checksum: 669063592a7ff26aa3bd644cf048b5e12164c7c2e6cff6a6fbce37c62ac2c148
+- kind: refactor
+- message: Refactor mobile networking interceptors
+- checksum: ea42fbad14254a94a291d74642a8ff9f25af6c37198ca7dae975bddf3582c306
