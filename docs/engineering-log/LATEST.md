@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33654
-- when: 2026-02-05T09:58:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33655
+- when: 2026-02-05T10:25:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow with better error codes
-- checksum: 3496ddce2e5d0514698807dc578366d143d6bc2d9097c76b611b69d27ba57e29
+- kind: test
+- message: test: Add Flutter widget tests for login brand across packages
+- checksum: b3f724a023745c6d5824daca8e1e0db8cab23e23879bea0c66af8de5fbd343a4
