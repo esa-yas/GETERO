@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33663
-- when: 2026-02-05T14:36:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33664
+- when: 2026-02-05T14:45:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: ea42fbad14254a94a291d74642a8ff9f25af6c37198ca7dae975bddf3582c306
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming (#7664)
+- checksum: 8df48b9fce1c019b3d1bcc19b433c7f027d8cf52865977fdb6a6543b1caae01a
