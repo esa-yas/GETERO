@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33701
-- when: 2026-02-06T20:20:03Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33702
+- when: 2026-02-06T20:42:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests (#7701)
-- checksum: d631aed149e45ac7aa0972d7dde5e57f539b161fd60469936aab433148601357
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 803084cfaa739b94eeb9fadb414bfaad20a721ba3d59d2c152e0ab1da8752fd5
