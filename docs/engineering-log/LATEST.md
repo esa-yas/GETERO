@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33678
-- when: 2026-02-06T01:39:11Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33679
+- when: 2026-02-06T02:11:37Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 921eea6fc506bad55731e7e78c8be47dd6b9ef436a2dc41b2a1155868b5e78a5
+- kind: feat
+- message: Add mobile CRM customer list screens
+- checksum: 3b349007e00e352520d082726acac5295d0adde10930d55550cc29cd58c8f5ea
