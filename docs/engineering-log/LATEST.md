@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33679
-- when: 2026-02-06T02:11:37Z
+- commit_index: 33680
+- when: 2026-02-06T04:23:14Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 3b349007e00e352520d082726acac5295d0adde10930d55550cc29cd58c8f5ea
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 01ab5f78795b6fee5db79fda40b3c584fcb563582ab71ab5c3f23915b7891f4a
