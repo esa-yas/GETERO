@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33681
-- when: 2026-02-06T06:21:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33682
+- when: 2026-02-06T07:14:59Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus across packages
-- checksum: 4e3960bd27ccbe6917974e10cb7f7aeb44ded586bb27e5cd799088a9341d7915
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: 8f5fac6faf3ada8ac4b47107d3dedbe6a05c5150331c79f00c2bf65d9c4d3289
