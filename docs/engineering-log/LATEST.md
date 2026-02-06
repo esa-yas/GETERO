@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33686
-- when: 2026-02-06T08:56:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33687
+- when: 2026-02-06T09:10:35Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: 6e87c6fbef80c5b1ff2e9a456a99bbded5092d3b0330788c6aa6818226dc2634
+- kind: feat
+- message: Add customer success health scores
+- checksum: 12b7897562fa2a28db085db68bd6cec7cf69bbb61c60804e47a2c274c632398a
