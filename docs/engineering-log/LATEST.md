@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33699
-- when: 2026-02-06T16:35:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33700
+- when: 2026-02-06T18:34:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: e83bcc1b20b1aa3198eea378ccdeccd55598d67fab4aa5c5a5b72449f6906e1c
+- kind: docs
+- message: Update changelog for 4.0 mature release behind feature flag
+- checksum: dbb03625dc3db82c57192ed3436b7a859568c2c1403fed41d9a0e850b866788a
