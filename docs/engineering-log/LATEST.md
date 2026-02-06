@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33688
-- when: 2026-02-06T09:21:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33689
+- when: 2026-02-06T09:49:19Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: fc187faff1c48684a7e6578b9610136c3ba5a8573ef747c75e4f18a262106f75
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: 09a688dd310249edc544f3775ff1dd4e7bf84a88736d063e0d48c195ff6c0728
