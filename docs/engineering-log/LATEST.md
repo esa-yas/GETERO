@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33687
-- when: 2026-02-06T09:10:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33688
+- when: 2026-02-06T09:21:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: 12b7897562fa2a28db085db68bd6cec7cf69bbb61c60804e47a2c274c632398a
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: fc187faff1c48684a7e6578b9610136c3ba5a8573ef747c75e4f18a262106f75
