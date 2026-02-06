@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33683
-- when: 2026-02-06T07:31:01Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33684
+- when: 2026-02-06T07:48:09Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality after incident review
-- checksum: bd11636be12937e0ab447d260dabac6a258fb3f4126d57d763c9cc08e1ebad65
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: c3984859607b1897f4e24ab22b7d4a1c344ef9ed6d59038740583b324572f1f3
