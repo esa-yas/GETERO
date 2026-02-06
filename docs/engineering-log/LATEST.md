@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33677
-- when: 2026-02-05T21:30:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33678
+- when: 2026-02-06T01:39:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path (#7677)
-- checksum: 0934509db13562a85c2a4d8910c1153d246a5ddf97ae6867f09f389aafbc5242
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 921eea6fc506bad55731e7e78c8be47dd6b9ef436a2dc41b2a1155868b5e78a5
