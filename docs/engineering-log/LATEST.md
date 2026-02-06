@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33695
-- when: 2026-02-06T13:10:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33696
+- when: 2026-02-06T14:14:04Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail across packages
-- checksum: 41b2e9d1a9215d67baa722224a9991275185e3a71c31631073b24adcd8fea117
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout after incident review
+- checksum: f2bdec20f170d9fa95d50e733aa4ddcdd3f716a86aec8a39fa3a105fb94a0f7d
