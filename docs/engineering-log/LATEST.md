@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33710
-- when: 2026-02-07T13:42:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33711
+- when: 2026-02-07T15:02:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: chore
-- message: Upgrade Flutter SDK constraints in API gateway
-- checksum: 59385cdffb9650d5085e1a07aedbc52f5d045336327355f0de8be8b4d3d1cb60
+- message: Update CODEOWNERS for mobile team (#7711)
+- checksum: ea0cc6b3b1d234baa0099c560090eba093b8c6feabc0d0465f97225ed096dd5e

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33710 / 37897
+Progress: 33711 / 37897
 
-- `2026-02-05T19:45:25Z` — **Marcus Webb**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2026-02-05T19:48:34Z` — **Jonah Blake**: Add session device management policies
 - `2026-02-05T20:23:39Z` — **Grace Osei**: feat: Add chaos testing hooks for notification bus
 - `2026-02-05T20:46:21Z` — **Riley Brooks**: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 33710 / 37897
 - `2026-02-07T11:42:34Z` — **Sofia Park**: Document mobile release signing process after incident review
 - `2026-02-07T12:53:06Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-02-07T13:42:14Z` — **Sofia Park**: Upgrade Flutter SDK constraints in API gateway
+- `2026-02-07T15:02:21Z` — **Kai Nakamura**: Update CODEOWNERS for mobile team (#7711)
