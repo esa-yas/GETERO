@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33705
-- when: 2026-02-07T03:53:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33706
+- when: 2026-02-07T07:27:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: f698400c8ac3696104c2c32c9ed1d032fae3ec3056d3f351a2b2378f633f399b
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile (#7706)
+- checksum: 3d72f3ecec0565dada907c1653ac176da009c0fd95a59a89be8e097c4308f1e2
