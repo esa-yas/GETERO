@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33708 / 37897
+Progress: 33709 / 37897
 
-- `2026-02-05T19:13:29Z` — **Amira Hassan**: Bump infrastructure base images in API gateway
 - `2026-02-05T19:16:00Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2026-02-05T19:45:25Z` — **Marcus Webb**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2026-02-05T19:48:34Z` — **Jonah Blake**: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 33708 / 37897
 - `2026-02-07T07:27:49Z` — **Riley Brooks**: Deduplicate shared DTO packages for mobile (#7706)
 - `2026-02-07T10:15:22Z` — **Noah Okonkwo**: Finalize production readiness guide for multi-tenant path
 - `2026-02-07T11:42:34Z` — **Sofia Park**: Document mobile release signing process after incident review
+- `2026-02-07T12:53:06Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes for multi-tenant path
