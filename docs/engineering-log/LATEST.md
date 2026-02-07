@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33713
-- when: 2026-02-07T16:41:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 33714
+- when: 2026-02-07T19:07:09Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests with better error codes
-- checksum: 426e68a2dbad67c1d21ebccb5f84bdcf0970901af4a11ce9260371ba4f1d63da
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 2ac31d5f3ecce8f9c20dd3882f3e38c3691f1c766b4893b26da5c6491d6dfe08
