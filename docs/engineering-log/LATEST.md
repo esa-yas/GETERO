@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33711
-- when: 2026-02-07T15:02:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33712
+- when: 2026-02-07T16:39:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team (#7711)
-- checksum: ea0cc6b3b1d234baa0099c560090eba093b8c6feabc0d0465f97225ed096dd5e
+- kind: feat
+- message: Add mobile offline cache for task boards across packages
+- checksum: 11156e7b8c258c0fc10f1e12d5f89598c6781dc5a073fb9954d0d9de744f6fc0
