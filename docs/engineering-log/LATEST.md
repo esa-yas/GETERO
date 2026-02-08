@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33718
-- when: 2026-02-08T08:49:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33719
+- when: 2026-02-08T09:22:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: d48820a3fe54baacf369b7c0f811460e58650f1b7ad675e210a068a7e2cb37e2
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: e45e7577d23fd56b9c4922a505d50731b4af2fa1d04bfb53c93844de295691bf
