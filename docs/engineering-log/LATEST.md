@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33719
-- when: 2026-02-08T09:22:21Z
+- commit_index: 33720
+- when: 2026-02-08T15:17:50Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: e45e7577d23fd56b9c4922a505d50731b4af2fa1d04bfb53c93844de295691bf
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 2591873fdb08e6a8fde62d3e64453b02b749c7b259ad6d07a8d33fdc8ce4beae
