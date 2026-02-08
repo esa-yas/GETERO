@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33722
-- when: 2026-02-08T16:18:10Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33723
+- when: 2026-02-08T17:33:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 06948dea47969de1a24b2f98bdc664b5560e9ca65319bb6033602c50f508fdd5
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 233540ff2ad7b980f8460e602d34044ffe6292643cf754d2c3cc7f3ce36ee9d4
