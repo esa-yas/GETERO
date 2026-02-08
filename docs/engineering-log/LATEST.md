@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33717
-- when: 2026-02-08T08:36:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33718
+- when: 2026-02-08T08:49:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints behind feature flag
-- checksum: c63bc8f2fe389a80f23cc590c2fd8c2b3f335de6fbcecc5878518cdcfda70546
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: d48820a3fe54baacf369b7c0f811460e58650f1b7ad675e210a068a7e2cb37e2
