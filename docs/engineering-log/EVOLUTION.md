@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33732 / 37897
+Progress: 33733 / 37897
 
-- `2026-02-06T12:17:06Z` — **Leo Petrov**: security: Patch dependency CVE in auth crypto stack across packages
 - `2026-02-06T12:52:18Z` — **Priya Nair**: Fix duplicate push notification delivery
 - `2026-02-06T13:10:31Z` — **Ava Chen**: feat: Add bulk data export jobs with audit trail across packages
 - `2026-02-06T14:14:04Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout after incident review
@@ -44,3 +43,4 @@ Progress: 33732 / 37897
 - `2026-02-09T08:24:27Z` — **Hannah Lind**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2026-02-09T09:48:09Z` — **Amira Hassan**: test: Add contract tests for SCIM endpoints
 - `2026-02-09T10:21:13Z` — **Diego Alvarez**: Fix duplicate push notification delivery
+- `2026-02-09T10:37:17Z` — **Leo Petrov**: Finalize production readiness guide behind feature flag
