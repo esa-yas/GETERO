@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33740 / 37897
+Progress: 33741 / 37897
 
-- `2026-02-06T20:20:03Z` — **Marcus Webb**: security: Strengthen tenant isolation integration tests (#7701)
 - `2026-02-06T20:42:45Z` — **Leo Petrov**: fix: Fix mobile deep-link auth redirect
 - `2026-02-06T20:52:13Z` — **Grace Osei**: docs: Finalize production readiness guide after incident review
 - `2026-02-06T22:55:53Z` — **Jonah Blake**: Finalize production readiness guide (#7704)
@@ -44,3 +43,4 @@ Progress: 33740 / 37897
 - `2026-02-09T16:42:35Z` — **Elena Rossi**: Add Flutter widget tests for login brand after incident review
 - `2026-02-09T16:52:38Z` — **Hannah Lind**: Improve CDN cache headers for web assets
 - `2026-02-09T17:10:22Z` — **Hannah Lind**: Add chaos suite for redis failover path with better error codes
+- `2026-02-09T17:52:32Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants after incident review

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33740
-- when: 2026-02-09T17:10:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33741
+- when: 2026-02-09T17:52:32Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path with better error codes
-- checksum: 31d75fae946714c7aa77cf9321e3a4b649158ab6c9407cde9270aaf4cdae9e38
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: 6e49147862714de414bb8bcdc79293fad28dfc81c88dbf3363e4861235a7a499
