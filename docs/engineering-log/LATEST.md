@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33728
-- when: 2026-02-09T06:30:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33729
+- when: 2026-02-09T07:56:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 73754b715083ec0ab35a3824bebaade9090163bdbca06895a46a5644da61d234
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: 1c38ddf0296e5370aa0ba8235afac48e9c23c02ec23ca2cfa4406b33ac494ba7
