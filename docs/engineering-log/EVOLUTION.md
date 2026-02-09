@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33744 / 37897
+Progress: 33745 / 37897
 
-- `2026-02-07T03:53:57Z` — **Kai Nakamura**: Add Flutter widget tests for login brand
 - `2026-02-07T07:27:49Z` — **Riley Brooks**: Deduplicate shared DTO packages for mobile (#7706)
 - `2026-02-07T10:15:22Z` — **Noah Okonkwo**: Finalize production readiness guide for multi-tenant path
 - `2026-02-07T11:42:34Z` — **Sofia Park**: Document mobile release signing process after incident review
@@ -44,3 +43,4 @@ Progress: 33744 / 37897
 - `2026-02-09T18:56:43Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail for multi-tenant path
 - `2026-02-09T19:24:32Z` — **Grace Osei**: Fix export job memory spike on large tenants (#7743)
 - `2026-02-09T21:48:01Z` — **Hannah Lind**: Simplify release train documentation structure with better error codes
+- `2026-02-09T22:44:56Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes

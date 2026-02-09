@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33744
-- when: 2026-02-09T21:48:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33745
+- when: 2026-02-09T22:44:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure with better error codes
-- checksum: 466da0a0a51c64c536c95b6c5b786c1edffffa6158f12f6bf516840fed5de29a
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: c780de85f03fb601cfa2495b9ce9024beebb65d989a3f0d8d74e4d034cbc6a1e
