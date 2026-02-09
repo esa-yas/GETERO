@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33743
-- when: 2026-02-09T19:24:32Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33744
+- when: 2026-02-09T21:48:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants (#7743)
-- checksum: 53a38eeb9ad1a3930ffe7bb9c7bfa24ac3da521dd1864a1dbcdaacb627af68db
+- kind: refactor
+- message: Simplify release train documentation structure with better error codes
+- checksum: 466da0a0a51c64c536c95b6c5b786c1edffffa6158f12f6bf516840fed5de29a
