@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33731
-- when: 2026-02-09T09:48:09Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33732
+- when: 2026-02-09T10:21:13Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: 1f0ec069016ac1605431547f331d7348e933a9f104659054c44228cb855a933e
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 5d167d9f319321c8197b5b3e0e80c44515195245fb41cee66ebc1b6536649a08
