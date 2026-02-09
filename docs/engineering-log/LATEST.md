@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33729
-- when: 2026-02-09T07:56:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33730
+- when: 2026-02-09T08:24:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: 1c38ddf0296e5370aa0ba8235afac48e9c23c02ec23ca2cfa4406b33ac494ba7
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints in API gateway
+- checksum: 16bf443ac56ab2711365bbb93878cfe1d25457018ac5809fd63f81347116e016
