@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33757
-- when: 2026-02-10T09:33:21Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33758
+- when: 2026-02-10T09:38:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings
-- checksum: c43a6abaf80f4dfdde635bd96eef92a4410b02b9857ae3ecd25bd1afdaff51fd
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 9558df84c11657fb004ac6662e39afda798807024696f3e8e30b9c9c8db31c7b
