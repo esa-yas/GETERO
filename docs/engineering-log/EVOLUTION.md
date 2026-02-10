@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33784 / 37897
+Progress: 33785 / 37897
 
-- `2026-02-09T22:44:56Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-09T23:21:44Z` — **Marcus Webb**: Align semantic version to 4.0.0 with better error codes
 - `2026-02-10T00:18:42Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes
 - `2026-02-10T03:16:03Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery with better error codes
@@ -44,3 +43,4 @@ Progress: 33784 / 37897
 - `2026-02-10T20:03:12Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout after incident review
 - `2026-02-10T20:46:43Z` — **Grace Osei**: test: Expand security regression pack for RBAC
 - `2026-02-10T21:06:57Z` — **Priya Nair**: Simplify release train documentation structure after incident review
+- `2026-02-10T21:26:02Z` — **Grace Osei**: feat: Add bulk data export jobs with audit trail in API gateway
