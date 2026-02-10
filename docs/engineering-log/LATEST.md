@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33774
-- when: 2026-02-10T18:41:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33775
+- when: 2026-02-10T18:50:00Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure across packages
-- checksum: c337dfb305022177344bc056a0b7761296c07ac9e18cb02692ff53d59f1cff73
+- kind: docs
+- message: Improve operator runbooks for incident response behind feature flag
+- checksum: 33fd3ffbf3ad2778f4a965e8efee0dac17dacc466f0f990066b09a7d6016d980
