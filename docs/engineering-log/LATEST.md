@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33780
-- when: 2026-02-10T19:35:00Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33781
+- when: 2026-02-10T19:38:52Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: perf
-- message: Reduce mobile startup frame cost
-- checksum: 3efba1a88cf1776226329005a8b67015a0d8dc1ecb4779a25260db456ecc7e87
+- message: perf: Shard audit log partitions by month across packages
+- checksum: 628ecda9edffa63c4ea161dc0f64c509eab03ddabd8fe9150624fbe7a5a87dc3
