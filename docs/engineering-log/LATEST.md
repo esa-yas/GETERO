@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33773
-- when: 2026-02-10T18:28:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33774
+- when: 2026-02-10T18:41:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile
-- checksum: 1980ee288be94468cd3585eb3b6df08a81f5630931077b7c704096baf622045e
+- kind: refactor
+- message: refactor: Simplify release train documentation structure across packages
+- checksum: c337dfb305022177344bc056a0b7761296c07ac9e18cb02692ff53d59f1cff73
