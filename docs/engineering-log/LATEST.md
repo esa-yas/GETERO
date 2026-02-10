@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33755
-- when: 2026-02-10T09:16:14Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33756
+- when: 2026-02-10T09:26:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: 83a0c77384075598c3cab0c2133a4273f368ebbd764f8993d2be85b4a81f1223
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub behind feature flag
+- checksum: 40be77ff8eea97763f952851ab5dd6aa1174eefc614e763bc687f40025e0d52b
