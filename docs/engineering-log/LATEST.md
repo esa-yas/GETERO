@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33781
-- when: 2026-02-10T19:38:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33782
+- when: 2026-02-10T20:03:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month across packages
-- checksum: 628ecda9edffa63c4ea161dc0f64c509eab03ddabd8fe9150624fbe7a5a87dc3
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 6881dba6beb39224c579f3682f002c653c7f2a040928b44a7d9d464375674022
