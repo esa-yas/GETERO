@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33782
-- when: 2026-02-10T20:03:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33783
+- when: 2026-02-10T20:46:43Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout after incident review
-- checksum: 6881dba6beb39224c579f3682f002c653c7f2a040928b44a7d9d464375674022
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 9cbb140e3db4f454f709301ee8128b2e1ba12d67b5e41f197a4d075c7616cef7
