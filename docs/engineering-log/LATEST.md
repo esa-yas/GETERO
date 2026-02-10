@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33767
-- when: 2026-02-10T12:46:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33768
+- when: 2026-02-10T14:42:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow after incident review
-- checksum: 162868ad41bbc8e60bf2f5021b8da9a00e5da98a2532d3dcec581ad5a689a183
+- kind: perf
+- message: Tune connection pools under peak load behind feature flag
+- checksum: ce4af317e9b7432cf6ffbb7c09bf71e7b2219fdea16010940e3bccc8764291ca
