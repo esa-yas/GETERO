@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33759
-- when: 2026-02-10T09:55:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33760
+- when: 2026-02-10T10:02:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 979a4fe9561792f71b16cd99ced7c68dc609cdef9c08b494e868cfe3d7ca78e1
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#7760)
+- checksum: 17e0e4a33392cb5133fb691caa6089525995d76c59680d07896a2d090cb10760
