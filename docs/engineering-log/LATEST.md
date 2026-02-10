@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33746
-- when: 2026-02-09T23:21:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33747
+- when: 2026-02-10T00:18:42Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 with better error codes
-- checksum: 149bb2275e4ac7e13cdecea98e6a666f52e205cd06cfa4540209df81381cd7eb
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 49d998f1dcfc6265b1cefce4ffc8bb067cc11fbc1dc0975a65ad52049a1c1dc7
