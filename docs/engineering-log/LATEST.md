@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33765
-- when: 2026-02-10T12:10:37Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33766
+- when: 2026-02-10T12:41:14Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost (#7765)
-- checksum: 36f54e794cb56652d77b3570d19cde3f6775dd022dbc93dd40bd6789ad4bc46b
+- kind: feat
+- message: Add multi-region failover documentation behind feature flag
+- checksum: 29236799c9da72bb4f5da241d1701ca74a751cdea39a520fc91e697c49438ec6
