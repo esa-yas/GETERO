@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33778
-- when: 2026-02-10T19:23:05Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33779
+- when: 2026-02-10T19:25:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost after incident review
-- checksum: 0ffc91f691f0d97c4c7046f45382cae1c649f70d6648c3e751b27c318f472689
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 96c3563cef9450c57bce632b02efec5de1c009b415a79a12ffe199740adcbde8
