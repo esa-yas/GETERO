@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33793 / 37897
+Progress: 33794 / 37897
 
-- `2026-02-10T08:52:57Z` — **Grace Osei**: test: Expand security regression pack for RBAC
 - `2026-02-10T09:16:14Z` — **Grace Osei**: Deduplicate shared DTO packages for mobile in API gateway
 - `2026-02-10T09:26:10Z` — **Kai Nakamura**: feat: Add enterprise SCIM user provisioning stub behind feature flag
 - `2026-02-10T09:33:21Z` — **Ava Chen**: Add advanced SSO OIDC enterprise mappings
@@ -44,3 +43,4 @@ Progress: 33793 / 37897
 - `2026-02-11T06:56:13Z` — **Riley Brooks**: perf: Shard audit log partitions by month after incident review
 - `2026-02-11T07:18:48Z` — **Noah Okonkwo**: Finalize production readiness guide
 - `2026-02-11T07:36:06Z` — **Elena Rossi**: Add mobile offline cache for task boards in API gateway
+- `2026-02-11T07:50:50Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes

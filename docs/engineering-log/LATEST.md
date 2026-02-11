@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33793
-- when: 2026-02-11T07:36:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33794
+- when: 2026-02-11T07:50:50Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards in API gateway
-- checksum: 94390fa48b61be77529f4e986ce5aa1594e2c705d239a67e7ee82fda4ccaff1f
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 5c3b374a51a760b0a0316a3f4d087973336ee15b0ce4e10388520b6440e8b486
