@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33811
-- when: 2026-02-11T19:27:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33812
+- when: 2026-02-11T21:19:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: c73364c9510849e1f0880d6f1f7134efcb2e6469bbda2ec8ce2da565e26de37f
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors across packages
+- checksum: 2f6bcaa12e4510d76bc962c9e66aa0ea63dd8c0bdf20d28751d17f563938004e
