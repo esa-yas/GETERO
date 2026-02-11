@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33786
-- when: 2026-02-10T22:56:31Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33787
+- when: 2026-02-11T01:00:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team across packages
-- checksum: 16558c0d203cd164cc5e60a179920ae6409018dedf0e7f2f1502feec7a78517c
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow after incident review
+- checksum: 1da0953e7946a95146ca81e4c7a54e36f67423ec1dd56bd5d6b9554146ca8db4
