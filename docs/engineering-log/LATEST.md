@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33791
-- when: 2026-02-11T06:56:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33792
+- when: 2026-02-11T07:18:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month after incident review
-- checksum: 81b5afac555a059b602606ed37c9af54664c36aaff97b22b137be8ac6bc6250d
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: dce51da4a0838db86b433654cd3b0035a56bb260f291ed2ea948e9821f79ef79
