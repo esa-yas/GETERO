@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33803
-- when: 2026-02-11T12:46:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33804
+- when: 2026-02-11T14:11:38Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens behind feature flag
-- checksum: d552c2b0002bd7a7585c2edd87e8cd029f4af0928ccaf70d7086b97f23b87951
+- kind: test
+- message: test: Add contract tests for SCIM endpoints across packages
+- checksum: 0726050e6dc5ce70ebe6fd36e4fb94b71b996e52434156232d9f50a4420aa905
