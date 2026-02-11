@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33795 / 37897
+Progress: 33796 / 37897
 
-- `2026-02-10T09:26:10Z` — **Kai Nakamura**: feat: Add enterprise SCIM user provisioning stub behind feature flag
 - `2026-02-10T09:33:21Z` — **Ava Chen**: Add advanced SSO OIDC enterprise mappings
 - `2026-02-10T09:38:25Z` — **Riley Brooks**: Deduplicate shared DTO packages for mobile after incident review
 - `2026-02-10T09:55:23Z` — **Riley Brooks**: chore: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 33795 / 37897
 - `2026-02-11T07:36:06Z` — **Elena Rossi**: Add mobile offline cache for task boards in API gateway
 - `2026-02-11T07:50:50Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-11T08:04:42Z` — **Noah Okonkwo**: Fix Flutter secure storage wipe on logout
+- `2026-02-11T08:46:54Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes behind feature flag
