@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33805
-- when: 2026-02-11T14:23:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33806
+- when: 2026-02-11T15:16:50Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: f8037c53f9dadc5ea9765d5b77deb196ccc2831c6a6705a29bc4560103f3e9e8
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 9344bcee9bb1fde1e09723ef83041dcbaec4f6943d18627ecd1d0ae376a72978
