@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33809
-- when: 2026-02-11T18:26:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33810
+- when: 2026-02-11T18:52:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 64acfcd4edfd320114a8a8715b68d26595c0b48e81ccb3278829561c7a66a2dd
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: b277214909149d742d47b2aeacee773a3aa1f13fc087429950a9cb14cf3ae6e9
