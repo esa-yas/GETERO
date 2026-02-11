@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33788
-- when: 2026-02-11T01:52:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33789
+- when: 2026-02-11T02:37:36Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints in API gateway
-- checksum: 813f6bfa655e61aa5dd703114d004e42dae8459a79dea9f2b1d4fd15f36f1432
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: 8a35560bdd6505334efb392c5220f810d471f3011eaf07c3c2231246f73d32f4
