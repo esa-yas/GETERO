@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33800 / 37897
+Progress: 33801 / 37897
 
-- `2026-02-10T10:17:42Z` — **Kai Nakamura**: Enforce step-up auth for role elevation
 - `2026-02-10T11:23:44Z` — **Theo Martin**: refactor: Refactor mobile networking interceptors across packages
 - `2026-02-10T11:29:41Z` — **Theo Martin**: fix: Fix animation jank on analytics charts across packages
 - `2026-02-10T11:45:27Z` — **Theo Martin**: Add virus-scan hook interface for uploads
@@ -44,3 +43,4 @@ Progress: 33800 / 37897
 - `2026-02-11T08:58:50Z` — **Kai Nakamura**: perf: Shard audit log partitions by month
 - `2026-02-11T09:26:36Z` — **Grace Osei**: Document mobile release signing process in API gateway
 - `2026-02-11T10:50:58Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout behind feature flag
+- `2026-02-11T12:05:01Z` — **Jonah Blake**: Simplify release train documentation structure (#7801)
