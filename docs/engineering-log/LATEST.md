@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33839
-- when: 2026-02-12T16:09:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33840
+- when: 2026-02-12T16:13:08Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: 7fad4159c6c82bcaa74fd53b7826d557262a228855d421b9344a141d4171a8b6
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: b479434163c7cbcf2b654cedae9d33a0218f3e411ed97df211300e72cf5491ed

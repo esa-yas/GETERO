@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33839 / 37897
+Progress: 33840 / 37897
 
-- `2026-02-11T10:50:58Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2026-02-11T12:05:01Z` — **Jonah Blake**: Simplify release train documentation structure (#7801)
 - `2026-02-11T12:28:46Z` — **Elena Rossi**: test: Expand security regression pack for RBAC
 - `2026-02-11T12:46:01Z` — **Grace Osei**: feat: Add mobile CRM customer list screens behind feature flag
@@ -44,3 +43,4 @@ Progress: 33839 / 37897
 - `2026-02-12T15:34:42Z` — **Hannah Lind**: docs: Improve operator runbooks for incident response with better error codes
 - `2026-02-12T15:40:14Z` — **Grace Osei**: Upgrade Flutter SDK constraints in API gateway
 - `2026-02-12T16:09:35Z` — **Grace Osei**: feat: Add session device management policies
+- `2026-02-12T16:13:08Z` — **Theo Martin**: Fix duplicate push notification delivery with better error codes
