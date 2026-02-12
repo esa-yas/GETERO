@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33849
-- when: 2026-02-12T22:28:31Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33850
+- when: 2026-02-12T22:49:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: b80bad34bf38791ae1fe80e3ab77725f151ae29aaa3ad87d2caeae8cb5d9404c
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: 4bedde93cc0a8b19c221663625df87180c7a0531f85c11eb16da66b883eaf2d3
