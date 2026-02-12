@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33824
-- when: 2026-02-12T09:31:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33825
+- when: 2026-02-12T10:33:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile for multi-tenant path
-- checksum: e61213e9e807eef177cf0ca0da22ad494d702f79d232214f07bc3a22cacabcbf
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: 969867355a6c7d0c8e63e0f029de43ae5afb3d222552409bb4e05eca28d3b601
