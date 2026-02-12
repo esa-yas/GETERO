@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33814
-- when: 2026-02-12T03:26:30Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33815
+- when: 2026-02-12T03:59:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: d45f0b94849986affe0b91ed52f00154f0a6b7ec979bcb50c889115797991fca
+- kind: test
+- message: test: Add Flutter widget tests for login brand behind feature flag
+- checksum: dad0a84ad218e6c04aff8fb67353606af33086eb8b658ddf2e190713e4f8e130
