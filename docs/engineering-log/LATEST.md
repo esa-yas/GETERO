@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33843
-- when: 2026-02-12T17:36:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33844
+- when: 2026-02-12T18:30:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality with better error codes
-- checksum: cde0e396165c2d8ee51d54d4c2c89d77c83146cff2863125a56c06d6833fbe64
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints with better error codes
+- checksum: d2aa6ae363c2de876acd492be9aaec41f0d2496a13efd6ef2c7ee737766c9b14
