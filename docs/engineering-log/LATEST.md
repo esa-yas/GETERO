@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33822
-- when: 2026-02-12T08:21:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33823
+- when: 2026-02-12T09:11:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores after incident review
-- checksum: 09c51eee0256b57e3d60124cb3419e811133057a761e497ebe502360485192c8
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 65431dd31bdae31299dcb383e4dd993f3a5855f3e7ca3add75d171b8d0428d67
