@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33844
-- when: 2026-02-12T18:30:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33845
+- when: 2026-02-12T19:01:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints with better error codes
-- checksum: d2aa6ae363c2de876acd492be9aaec41f0d2496a13efd6ef2c7ee737766c9b14
+- kind: docs
+- message: Finalize production readiness guide across packages
+- checksum: ebdebc04cd5e813c30d0068635434bcd2ecff9e2dc2ee52645525ec19954666f
