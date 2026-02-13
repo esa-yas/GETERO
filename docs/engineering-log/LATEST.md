@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33852
-- when: 2026-02-13T03:15:02Z
+- commit_index: 33853
+- when: 2026-02-13T06:26:42Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process for multi-tenant path
-- checksum: 5e083a946b4b51bb738e8307e5e1ec41a2d9a54500ad4646948014ec6be59f9e
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: e2847b1b5e77f6e16101d965bf383e382f1acf348d409578cd99cdf9503e00ca
