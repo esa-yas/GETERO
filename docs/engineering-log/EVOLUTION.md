@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33876 / 37897
+Progress: 33877 / 37897
 
-- `2026-02-12T15:34:42Z` — **Hannah Lind**: docs: Improve operator runbooks for incident response with better error codes
 - `2026-02-12T15:40:14Z` — **Grace Osei**: Upgrade Flutter SDK constraints in API gateway
 - `2026-02-12T16:09:35Z` — **Grace Osei**: feat: Add session device management policies
 - `2026-02-12T16:13:08Z` — **Theo Martin**: Fix duplicate push notification delivery with better error codes
@@ -44,3 +43,4 @@ Progress: 33876 / 37897
 - `2026-02-13T16:41:39Z` — **Elena Rossi**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2026-02-13T16:55:06Z` — **Leo Petrov**: Improve operator runbooks for incident response with better error codes
 - `2026-02-13T17:10:07Z` — **Amira Hassan**: Deduplicate shared DTO packages for mobile for multi-tenant path
+- `2026-02-13T17:13:21Z` — **Hannah Lind**: Fix mobile deep-link auth redirect
