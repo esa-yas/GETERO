@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33874
-- when: 2026-02-13T16:41:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33875
+- when: 2026-02-13T16:55:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: 6a1c52047ef6fa9485ff3ccf4b94c04639cc1325547a1979eb3d51a9dabc6134
+- kind: docs
+- message: Improve operator runbooks for incident response with better error codes
+- checksum: e6beec534642a41330eb0b07030534a4aef9a9b453271fc5c9e6ca38fcdf3b0b
