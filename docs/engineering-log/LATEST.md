@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33863
-- when: 2026-02-13T11:58:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33864
+- when: 2026-02-13T12:19:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: c0b2110134f72fea22d35a916cd11af81c0f7b15772427212c4e791963e1ac92
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile after incident review
+- checksum: aab15c6309f1bb07afa7d080ea4975052e9ef81339a7607bbb1763c55ac4bd59
