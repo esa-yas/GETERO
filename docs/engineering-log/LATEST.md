@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33870
-- when: 2026-02-13T15:49:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 33871
+- when: 2026-02-13T15:55:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month after incident review
-- checksum: aa4f6ef4501f622bb0401cf9018a43bd172388949dc625e7945461d52dc8dec2
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 1256cd5e14a2ed77bf075f011f840f993407e12f0a99802c6c0b44db87cddbff
