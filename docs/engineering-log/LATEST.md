@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33854
-- when: 2026-02-13T06:36:24Z
+- commit_index: 33855
+- when: 2026-02-13T07:24:58Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 3958c08b2926b0d244ea83c84bb0d443bdc96f6d27cf00d9ff25c4bf827ca08d
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: f465b6b63460c4c58d7958c08e89e89f31639113b4b2259bfe72cf81bc4d9a11
