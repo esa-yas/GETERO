@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33860
-- when: 2026-02-13T10:27:11Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33861
+- when: 2026-02-13T10:42:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: d0679f6b97275108e083ee792b261446af5b2367d42c19b7cf3cb0a977a73f4e
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 48e2bb15bf382ce89278939e31108dea14b088484de8591124f025917af2fd33
