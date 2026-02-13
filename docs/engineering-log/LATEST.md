@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33858
-- when: 2026-02-13T09:50:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33859
+- when: 2026-02-13T10:00:53Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 14d27febb777d8fdf95ae69bbe5afeeaed04c024b2251e7d43eee6fbb1930ef8
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout across packages
+- checksum: 47d5c2f51248d3532ade4d4c1817c80d79de093e04046684af95a854b84a8b03
