@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33857
-- when: 2026-02-13T08:21:50Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33858
+- when: 2026-02-13T09:50:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail across packages
-- checksum: ecf12bde99bbe4efd238258e7159a626f3e79d425440de7dd7a47b034067c259
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 14d27febb777d8fdf95ae69bbe5afeeaed04c024b2251e7d43eee6fbb1930ef8
