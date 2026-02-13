@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33865
-- when: 2026-02-13T12:49:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 33866
+- when: 2026-02-13T13:29:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load for multi-tenant path
-- checksum: a875e7a8e4c2f59faea44f4863b756e29bca34245f12dbe373644319709ac39f
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 52fd6719f124fc86fe9330adb8545b468667c7e79ffb3f3586178d008061240f
