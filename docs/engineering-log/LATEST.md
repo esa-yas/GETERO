@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33855
-- when: 2026-02-13T07:24:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33856
+- when: 2026-02-13T07:32:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: f465b6b63460c4c58d7958c08e89e89f31639113b4b2259bfe72cf81bc4d9a11
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack behind feature flag
+- checksum: c4259371ee72021609f2355ec738031c9100790f78f843c5b7bf6d40cad34b10
