@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33873
-- when: 2026-02-13T16:18:02Z
+- commit_index: 33874
+- when: 2026-02-13T16:41:39Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 020dd91af73f5417ab8b1ab70cde1598702358b85afe336f9bd5a849ef09559f
+- kind: feat
+- message: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: 6a1c52047ef6fa9485ff3ccf4b94c04639cc1325547a1979eb3d51a9dabc6134
