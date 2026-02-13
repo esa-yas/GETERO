@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33867
-- when: 2026-02-13T13:36:49Z
+- commit_index: 33868
+- when: 2026-02-13T14:07:12Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan behind feature flag
-- checksum: c508b0575e65a6ac220a1b71d9ec85aa787ea6ce4cca969c893a27aa1f8b9c53
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: c3b6f46fce241f6b7d4ebfc6a715a8269370a08521f43230b0e9624e8555b2a8
