@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33887
-- when: 2026-02-14T14:55:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33888
+- when: 2026-02-14T16:56:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: 34a9983b8a627dbb207f478c09633f304a1bea0bac4e5449a8e4842bf7dd1a55
+- kind: security
+- message: security: Add virus-scan hook interface for uploads across packages
+- checksum: 72a90ab98ab794ce0192072cd26d7fe61ce0f34e74a60bdb48697596414577e4
