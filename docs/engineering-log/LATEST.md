@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33885
-- when: 2026-02-13T23:44:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33886
+- when: 2026-02-14T08:02:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 6bd45cfe35100379a30f4a365bc0d00204742fdb8fd9d1ae82715a79305b836f
+- kind: perf
+- message: perf: Reduce mobile startup frame cost
+- checksum: fdf0fe4779336639d7f380674514637577dda9e0ac4aca352f41d49cabc23c8a
