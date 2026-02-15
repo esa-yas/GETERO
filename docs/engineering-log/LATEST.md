@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33895
-- when: 2026-02-15T15:37:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33896
+- when: 2026-02-15T18:38:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards
-- checksum: f538fab0281908c7211a1ea86e1ef70bee351660a84c940c080087fccabd44f4
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: 3a7a6906d4e4e1ecbb68abca36bc8abba2a4497f1bc3c7e0f26d13e96aafd0ca
