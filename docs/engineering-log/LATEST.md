@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33915
-- when: 2026-02-16T14:17:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 33916
+- when: 2026-02-16T14:46:30Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost with better error codes
-- checksum: 7a941aa37028e29b7f07306abc2c280e326fb6a6f150c97c8d7a679ecaa02161
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: d1428e01a90aafe29f1542a5e0ea6ebeda1ca95e6c004facdc56484b18de75c3
