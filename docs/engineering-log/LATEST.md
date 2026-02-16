@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33908
-- when: 2026-02-16T10:11:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33909
+- when: 2026-02-16T10:49:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: cb5b0464c0e5d747b7ce487beedbe0e9168c71e84361b59e4332f9cd5c5cd33e
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: bd592cd8ca49187aacd68b1c794f49ea3b627baba9c1f003157bee2f6801cce3
