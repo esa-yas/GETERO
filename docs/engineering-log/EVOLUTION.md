@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33907 / 37897
+Progress: 33908 / 37897
 
-- `2026-02-13T14:07:12Z` — **Hannah Lind**: Add contract tests for SCIM endpoints
 - `2026-02-13T15:35:33Z` — **Ava Chen**: Update changelog for 4.0 mature release
 - `2026-02-13T15:49:04Z` — **Diego Alvarez**: Shard audit log partitions by month after incident review
 - `2026-02-13T15:55:23Z` — **Sofia Park**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 33907 / 37897
 - `2026-02-16T09:41:50Z` — **Amira Hassan**: chore: Align semantic version to 4.0.0
 - `2026-02-16T10:10:18Z` — **Grace Osei**: chore: Align semantic version to 4.0.0 across packages
 - `2026-02-16T10:11:03Z` — **Sofia Park**: Fix duplicate push notification delivery
+- `2026-02-16T10:11:20Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
