@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33906
-- when: 2026-02-16T10:10:18Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33907
+- when: 2026-02-16T10:11:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 across packages
-- checksum: e89cbad9c37508de6c6f973060709f1c3e7e40bd3cd7ca3ef1c08118ff887248
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 52bc6d4a0cf6069ef6cb0544176d4a07b623867c7030cbe80ebc99684eb73206
