@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33919
-- when: 2026-02-16T16:11:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33920
+- when: 2026-02-16T16:23:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 0be2c14c4e5f10b0bbdbe1300bb58a319ece7db8be88e557371df7725fc7eacb
+- kind: security
+- message: Rotate example secrets and document vault usage
+- checksum: 6b0f5c685f08bf857d1814b951bb482676faeae3de93f4a4d2a13f441566d8e3
