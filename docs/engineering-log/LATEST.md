@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33923
-- when: 2026-02-16T18:34:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33924
+- when: 2026-02-16T19:05:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: f9fb9797d75cc90bc9536e5e425f33e74db297e770015b219c6f08595321357b
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: 9e2893eaa6470212e5c608e6cacb46f66b155c3322955f7b1163cc4b2715435e
