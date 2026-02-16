@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33917 / 37897
+Progress: 33918 / 37897
 
-- `2026-02-13T18:28:01Z` — **Hannah Lind**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-02-13T19:44:09Z` — **Hannah Lind**: Add mobile AI assistant chat UI after incident review
 - `2026-02-13T19:48:33Z` — **Grace Osei**: Add chaos testing hooks for notification bus
 - `2026-02-13T20:30:42Z` — **Sofia Park**: Fix export job memory spike on large tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 33917 / 37897
 - `2026-02-16T14:17:42Z` — **Ava Chen**: Reduce mobile startup frame cost with better error codes
 - `2026-02-16T14:46:30Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-16T14:56:32Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect (#7917)
+- `2026-02-16T15:44:32Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
