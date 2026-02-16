@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33922
-- when: 2026-02-16T18:30:57Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33923
+- when: 2026-02-16T18:34:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: 2a3336e5323d03457e91873125e2e34b77f34bfe090940de2495ec56e39cd4a8
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: f9fb9797d75cc90bc9536e5e425f33e74db297e770015b219c6f08595321357b
