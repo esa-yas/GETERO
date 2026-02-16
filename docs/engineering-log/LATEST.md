@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33920
-- when: 2026-02-16T16:23:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33921
+- when: 2026-02-16T17:35:03Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 6b0f5c685f08bf857d1814b951bb482676faeae3de93f4a4d2a13f441566d8e3
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team in API gateway
+- checksum: 20d123f6b9034d91693227269a735217762c7eaa46cd21f58e8ffb52145efb93

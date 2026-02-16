@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33920 / 37897
+Progress: 33921 / 37897
 
-- `2026-02-13T20:30:42Z` — **Sofia Park**: Fix export job memory spike on large tenants in API gateway
 - `2026-02-13T20:49:52Z` — **Priya Nair**: Add production readiness checklist automation across packages
 - `2026-02-13T21:29:43Z` — **Jonah Blake**: refactor: Simplify release train documentation structure for multi-tenant path
 - `2026-02-13T23:39:52Z` — **Grace Osei**: docs: Finalize production readiness guide (#7884)
@@ -44,3 +43,4 @@ Progress: 33920 / 37897
 - `2026-02-16T15:44:32Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-02-16T16:11:30Z` — **Theo Martin**: docs: Finalize production readiness guide
 - `2026-02-16T16:23:10Z` — **Kai Nakamura**: Rotate example secrets and document vault usage
+- `2026-02-16T17:35:03Z` — **Grace Osei**: chore: Update CODEOWNERS for mobile team in API gateway
