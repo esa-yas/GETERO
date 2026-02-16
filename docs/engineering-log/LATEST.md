@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33911
-- when: 2026-02-16T12:05:49Z
+- commit_index: 33912
+- when: 2026-02-16T12:27:25Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI (#7911)
-- checksum: 277bcfb35937218f423bc65ef2ce4b669e087533ef0a0e0939c766ebab75bf34
+- kind: chore
+- message: Upgrade Flutter SDK constraints behind feature flag
+- checksum: 81270c498105f93253797c61944f13488d8795cfd1a49a18571f820115fdf86a
