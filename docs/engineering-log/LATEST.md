@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33926
-- when: 2026-02-16T20:15:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33927
+- when: 2026-02-16T20:44:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 19f3424009638b1c15b145d77b5a514014d18a9a5c4c848a47849bfc612b17f3
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow with better error codes
+- checksum: 8894bd2e7dc21d9ff0775a2038797dd1218ea021f950b4e383be58b4f4789b98
