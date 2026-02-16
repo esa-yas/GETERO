@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33916
-- when: 2026-02-16T14:46:30Z
+- commit_index: 33917
+- when: 2026-02-16T14:56:32Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: d1428e01a90aafe29f1542a5e0ea6ebeda1ca95e6c004facdc56484b18de75c3
+- message: Fix mobile deep-link auth redirect (#7917)
+- checksum: fa1d65ae85cf18201945777d74b0b8bdce0f69d7ce645e36187cf452fcbc51ea
