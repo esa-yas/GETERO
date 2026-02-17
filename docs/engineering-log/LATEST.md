@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33953
-- when: 2026-02-17T16:08:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33954
+- when: 2026-02-17T16:16:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation (#7953)
-- checksum: e85b26b3daa17f0804bf4fc3d9441a8fd1210a2464b6cc201115ec938409e414
+- kind: fix
+- message: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: 62a2a749c0abc2d9e61a0e2cfd0c38a7b3dc01c1608b918fd63d434b1b42cb86
