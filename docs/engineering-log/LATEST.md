@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33961
-- when: 2026-02-17T19:56:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33962
+- when: 2026-02-17T20:15:53Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings with better error codes
-- checksum: 24d51e5a90da87372ec3bbaa59d0ae0c4cc2591cc4b00fc633087e3ba6442786
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: 095c3854fddbfc5d60411f5baec0f34628b8ced67e310e9ab002808870842958
