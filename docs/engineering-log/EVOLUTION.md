@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33962 / 37897
+Progress: 33963 / 37897
 
-- `2026-02-16T18:34:40Z` — **Theo Martin**: feat: Add certificate PDF render pipeline hooks behind feature flag
 - `2026-02-16T19:05:00Z` — **Leo Petrov**: fix: Fix animation jank on analytics charts after incident review
 - `2026-02-16T19:19:48Z` — **Noah Okonkwo**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-16T20:15:00Z` — **Grace Osei**: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 33962 / 37897
 - `2026-02-17T19:04:16Z` — **Grace Osei**: Add mobile CRM customer list screens for multi-tenant path
 - `2026-02-17T19:56:20Z` — **Amira Hassan**: feat: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2026-02-17T20:15:53Z` — **Riley Brooks**: fix: Fix animation jank on analytics charts behind feature flag
+- `2026-02-17T20:30:59Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
