@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33941
-- when: 2026-02-17T09:17:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 33942
+- when: 2026-02-17T09:37:04Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors (#7941)
-- checksum: 19276e44811efbd948698bffe836e17b653fb6ba634c93412570302346e110c9
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: 29394f27896198a85638f3827a316cd5359df31ef81117c249cbe1c5c59f39c4
