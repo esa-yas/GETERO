@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33957
-- when: 2026-02-17T17:39:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 33958
+- when: 2026-02-17T17:48:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: 252a4aee8bbf80c508f3ec267efb711ef172aae5056c1478a8c8261b8ddadfbd
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 1e45ab5b04bed20c5bea59099f80d54944f5cdce2a36f1a81fe1c8aea7c665a5
