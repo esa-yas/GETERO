@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33946
-- when: 2026-02-17T11:50:39Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33947
+- when: 2026-02-17T12:13:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery (#7946)
-- checksum: 26cb5b0384b2fc6a82f0e3ee5f0e09ad6e098a2ecfde9aa3cb9180b3cf4f6da4
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack for multi-tenant path
+- checksum: a93145fd76a510916c3198467ff2cbabf824d5362bad0918e1c5543506d3dc6a
