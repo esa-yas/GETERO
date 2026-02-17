@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33938
-- when: 2026-02-17T08:19:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33939
+- when: 2026-02-17T08:27:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice (#7938)
-- checksum: 5251ee299d197c527fe8b7f66d3f735e676d4c8520ca91e5df25a1387d377f38
+- kind: security
+- message: Patch dependency CVE in auth crypto stack (#7939)
+- checksum: c2d90ccdc692290efcebb06cd63f491f2545b9938085ff3a224e2cc3eda8276e
