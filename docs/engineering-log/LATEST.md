@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33937
-- when: 2026-02-17T08:10:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33938
+- when: 2026-02-17T08:19:39Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 693d681a562f9dba0b07e17679fce3120f3ffb1a63c2650362e602c84300ec64
+- message: docs: Clarify simulated timeline educational notice (#7938)
+- checksum: 5251ee299d197c527fe8b7f66d3f735e676d4c8520ca91e5df25a1387d377f38
