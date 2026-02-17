@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33955 / 37897
+Progress: 33956 / 37897
 
-- `2026-02-16T14:46:30Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-16T14:56:32Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect (#7917)
 - `2026-02-16T15:44:32Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-02-16T16:11:30Z` — **Theo Martin**: docs: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 33955 / 37897
 - `2026-02-17T16:08:55Z` — **Kai Nakamura**: feat: Add production readiness checklist automation (#7953)
 - `2026-02-17T16:16:54Z` — **Marcus Webb**: Fix mobile deep-link auth redirect for multi-tenant path
 - `2026-02-17T16:23:30Z` — **Jonah Blake**: Add contract tests for SCIM endpoints
+- `2026-02-17T16:23:38Z` — **Diego Alvarez**: Document mobile release signing process (#7956)
