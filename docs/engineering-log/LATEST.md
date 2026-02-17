@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33939
-- when: 2026-02-17T08:27:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 33940
+- when: 2026-02-17T09:00:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: security
-- message: Patch dependency CVE in auth crypto stack (#7939)
-- checksum: c2d90ccdc692290efcebb06cd63f491f2545b9938085ff3a224e2cc3eda8276e
+- message: security: Enforce step-up auth for role elevation
+- checksum: 2a7d6f68c5189330901cd1f1301cc22193d0c8bfa6446fec32027fe0d02dca90
