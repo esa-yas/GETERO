@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33960
-- when: 2026-02-17T19:04:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33961
+- when: 2026-02-17T19:56:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens for multi-tenant path
-- checksum: af852aa7c9e7f4ca7ee96c72ba06dcb5ca20abdcb2febb740a5e1df7d18bb093
+- message: feat: Add advanced SSO OIDC enterprise mappings with better error codes
+- checksum: 24d51e5a90da87372ec3bbaa59d0ae0c4cc2591cc4b00fc633087e3ba6442786
