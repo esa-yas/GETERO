@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33944 / 37897
+Progress: 33945 / 37897
 
-- `2026-02-16T09:41:50Z` — **Amira Hassan**: chore: Align semantic version to 4.0.0
 - `2026-02-16T10:10:18Z` — **Grace Osei**: chore: Align semantic version to 4.0.0 across packages
 - `2026-02-16T10:11:03Z` — **Sofia Park**: Fix duplicate push notification delivery
 - `2026-02-16T10:11:20Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 33944 / 37897
 - `2026-02-17T09:37:04Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2026-02-17T10:02:49Z` — **Ava Chen**: Add contract tests for SCIM endpoints with better error codes
 - `2026-02-17T10:15:42Z` — **Grace Osei**: fix: Fix mobile deep-link auth redirect
+- `2026-02-17T11:49:00Z` — **Grace Osei**: Deduplicate shared DTO packages for mobile
