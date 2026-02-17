@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33929
-- when: 2026-02-17T00:18:18Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 33930
+- when: 2026-02-17T02:15:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: d39864c0e4bf5f4de1394dddbe88c12f99c63f87ae0d7dc51a77f6832d635f0e
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 520ef0c52e7f12240ce8ef1ab645a4c97a0a6cbfb540b3ca6eabcf69d64fd0b8
