@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33947 / 37897
+Progress: 33948 / 37897
 
-- `2026-02-16T10:11:20Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
 - `2026-02-16T10:49:06Z` — **Diego Alvarez**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2026-02-16T11:22:38Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2026-02-16T12:05:49Z` — **Sofia Park**: Add mobile AI assistant chat UI (#7911)
@@ -44,3 +43,4 @@ Progress: 33947 / 37897
 - `2026-02-17T11:49:00Z` — **Grace Osei**: Deduplicate shared DTO packages for mobile
 - `2026-02-17T11:50:39Z` — **Theo Martin**: fix: Fix duplicate push notification delivery (#7946)
 - `2026-02-17T12:13:36Z` — **Jonah Blake**: security: Patch dependency CVE in auth crypto stack for multi-tenant path
+- `2026-02-17T12:38:26Z` — **Noah Okonkwo**: chore: Update CODEOWNERS for mobile team across packages

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33947
-- when: 2026-02-17T12:13:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33948
+- when: 2026-02-17T12:38:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack for multi-tenant path
-- checksum: a93145fd76a510916c3198467ff2cbabf824d5362bad0918e1c5543506d3dc6a
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team across packages
+- checksum: 6ae3de6d545c02e20cb5b7e19891e4fbd4586c8f06baa825cf00ffdf1cbc2a5f
