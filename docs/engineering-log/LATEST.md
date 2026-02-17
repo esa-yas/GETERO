@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33936
-- when: 2026-02-17T08:03:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 33937
+- when: 2026-02-17T08:10:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: a3cb271252ae562f801abf9d0023eb72b338dc61c92115f53316d5a97ebd121d
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: 693d681a562f9dba0b07e17679fce3120f3ffb1a63c2650362e602c84300ec64
