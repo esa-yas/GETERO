@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33994
-- when: 2026-02-18T19:27:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 33995
+- when: 2026-02-18T20:50:11Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile behind feature flag
-- checksum: e965cb3a00fcb0f48df0cbe690b4b19683ce9db117479babdac9f191b60bc5b5
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 132dd2572e34a8c46eee94a6e7e518e2afcf8686fb837e9d0719548b9e6363c5
