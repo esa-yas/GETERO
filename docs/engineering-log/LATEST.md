@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33975
-- when: 2026-02-18T09:08:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 33976
+- when: 2026-02-18T09:16:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 2b8c988921ed720a95737f5408813167705c0b15f24454a27b657bc20ad7ea1c
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes (#7976)
+- checksum: 13718ab27a93adb9e4f94d41c51c5df9e77c75ad8709fbce51aa044bfec64528
