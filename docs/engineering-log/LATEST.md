@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33966
-- when: 2026-02-18T01:57:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 33967
+- when: 2026-02-18T03:18:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: be1d10b28d9dcfe34b876505af9e75a89a6aaede279e9be3ff03857cf6e0e3a4
+- kind: feat
+- message: feat: Add multi-region failover documentation behind feature flag
+- checksum: 0b70eb34bfd1fed18f354337237bce2cc9ebdc8ed5f3c2bd7fe16c3b20963ada
