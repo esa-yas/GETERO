@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33965
-- when: 2026-02-18T01:52:50Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33966
+- when: 2026-02-18T01:57:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions in API gateway
-- checksum: af616148abc359d45f7061e478f6b83debfad6ba3cd4f72a195ab8b84a1c33b8
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: be1d10b28d9dcfe34b876505af9e75a89a6aaede279e9be3ff03857cf6e0e3a4
