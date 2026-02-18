@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33988
-- when: 2026-02-18T15:50:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33989
+- when: 2026-02-18T16:02:43Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: 7949875efc2c729494694f070102d02801b388eeac3213b584ef8b0cff2f2d90
+- kind: feat
+- message: Add mobile offline cache for task boards
+- checksum: 0a80a2588f14d7d2521b26f87c953babaa15f6926189bdc45bd721311402008a
