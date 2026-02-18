@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33969
-- when: 2026-02-18T07:53:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 33970
+- when: 2026-02-18T07:58:10Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team with better error codes
-- checksum: 58f1427ea021ff50d9fc7e1328ce8e66df268ea8dbe02d8c35375c930725e250
+- kind: test
+- message: Add contract tests for SCIM endpoints behind feature flag
+- checksum: 28742f03faa59094387bbeec733e9709d1a6a4a5935a60aa78bf686d9c7f9850
