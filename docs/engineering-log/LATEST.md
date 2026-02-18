@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33971
-- when: 2026-02-18T08:46:06Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33972
+- when: 2026-02-18T08:49:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice across packages
-- checksum: 65858f0b64434195d334bf616953d39826dbec33a6a069872b86607790f1fc40
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings behind feature flag
+- checksum: 3d330c77cb4f4dc884299201fb5656ade0266de577886d606a837824abe52b7d
