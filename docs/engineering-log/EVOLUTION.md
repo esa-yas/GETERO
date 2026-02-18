@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 33993 / 37897
+Progress: 33994 / 37897
 
-- `2026-02-17T16:16:54Z` — **Marcus Webb**: Fix mobile deep-link auth redirect for multi-tenant path
 - `2026-02-17T16:23:30Z` — **Jonah Blake**: Add contract tests for SCIM endpoints
 - `2026-02-17T16:23:38Z` — **Diego Alvarez**: Document mobile release signing process (#7956)
 - `2026-02-17T17:39:43Z` — **Sofia Park**: Update CODEOWNERS for mobile team
@@ -44,3 +43,4 @@ Progress: 33993 / 37897
 - `2026-02-18T18:18:28Z` — **Riley Brooks**: Fix export job memory spike on large tenants in API gateway
 - `2026-02-18T18:33:57Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
 - `2026-02-18T18:46:36Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes
+- `2026-02-18T19:27:34Z` — **Theo Martin**: Add e2e smoke for production compose profile behind feature flag
