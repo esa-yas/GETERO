@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33991
-- when: 2026-02-18T18:18:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 33992
+- when: 2026-02-18T18:33:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants in API gateway
-- checksum: 790b8dae00f7ccb762600140972d87beff559a38086ecd77653df6d3ce6548bc
+- message: fix: Fix export job memory spike on large tenants
+- checksum: c9817fa33c958d2be62613d6b6db845f8b4e0472e767479142bb491ee04090f6
