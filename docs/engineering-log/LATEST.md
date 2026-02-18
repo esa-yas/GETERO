@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33973
-- when: 2026-02-18T09:00:11Z
+- commit_index: 33974
+- when: 2026-02-18T09:01:39Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: Add customer success health scores
-- checksum: 56001e2f4242ffda4ba8f682ab77313000c20fb5b5acf11da5d03a44f15bc333
+- message: feat: Add multi-region failover documentation behind feature flag
+- checksum: b20e983fcc1c342df4bb73614f0bf00308772eadbd1e4fb6b858e91ad7777ede
