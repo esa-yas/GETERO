@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33981
-- when: 2026-02-18T12:56:45Z
+- commit_index: 33982
+- when: 2026-02-18T13:03:40Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice after incident review
-- checksum: c762036fb36d67c244e3d9ba612ecd2ec51ec194f66be2100c3c7d010d7c85fb
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: 6b54b9ee3ed035633574f113ec4bb1d37f8bf3c83d5703cfb4ea5d9e69599505
