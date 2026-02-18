@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33974
-- when: 2026-02-18T09:01:39Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 33975
+- when: 2026-02-18T09:08:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add multi-region failover documentation behind feature flag
-- checksum: b20e983fcc1c342df4bb73614f0bf00308772eadbd1e4fb6b858e91ad7777ede
+- message: Add certificate PDF render pipeline hooks
+- checksum: 2b8c988921ed720a95737f5408813167705c0b15f24454a27b657bc20ad7ea1c
