@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33990
-- when: 2026-02-18T17:19:12Z
+- commit_index: 33991
+- when: 2026-02-18T18:18:28Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards across packages
-- checksum: 8860a5f226dd6e37ee6f8aa33eac3182964b9d99b47e8dbaa37228cb9977f65b
+- kind: fix
+- message: Fix export job memory spike on large tenants in API gateway
+- checksum: 790b8dae00f7ccb762600140972d87beff559a38086ecd77653df6d3ce6548bc
