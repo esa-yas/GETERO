@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34004
-- when: 2026-02-19T08:31:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34005
+- when: 2026-02-19T08:46:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads across packages
-- checksum: b478ad0638dc14094b470ad99e15131920eb24a617aa5424e406a3fd1aa7afc6
+- kind: chore
+- message: Update CODEOWNERS for mobile team (#8005)
+- checksum: 35daa91c68c73d41205db830fbb6cae83d86fca8e1a207270b130f725dac8578
