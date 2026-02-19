@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34019
-- when: 2026-02-19T16:34:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34020
+- when: 2026-02-19T16:36:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 9b977f7460f8c3de7bd8ea4c9bd1d32f804ae6d1a0328a45bc3c476b7e522859
+- message: feat: Add mobile CRM customer list screens across packages
+- checksum: 4832b1da7028f249300c6026611fe298aa8edf92a92fa603dd5182961528e1c8
