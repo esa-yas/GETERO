@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34027
-- when: 2026-02-19T20:24:57Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34028
+- when: 2026-02-19T21:33:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage for multi-tenant path
-- checksum: 66e062cd68664e5cdf863bb97a0f21b38e01cf4ed58fb13f4e8f2ab473f63be7
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: 05c3de9b36e973f7d8e73c6a594216d80057425481898bdab68d8d2f2203afa8
