@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34008
-- when: 2026-02-19T11:07:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34009
+- when: 2026-02-19T11:52:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation behind feature flag
-- checksum: 5b99251e185979e409b54dd1d79aefcb285f4299790101e8970a7a0bec875433
+- kind: test
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: 8935b6ecadeb07138dda508189891e433c567f21ceae9eb16817e69a72c4a29e
