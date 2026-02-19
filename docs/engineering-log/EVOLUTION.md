@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34005 / 37897
+Progress: 34006 / 37897
 
-- `2026-02-18T01:57:38Z` — **Amira Hassan**: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-02-18T03:18:56Z` — **Elena Rossi**: feat: Add multi-region failover documentation behind feature flag
 - `2026-02-18T03:44:11Z` — **Elena Rossi**: Refresh dependency audit suppressions with better error codes
 - `2026-02-18T07:53:04Z` — **Hannah Lind**: chore: Update CODEOWNERS for mobile team with better error codes
@@ -44,3 +43,4 @@ Progress: 34005 / 37897
 - `2026-02-19T08:13:16Z` — **Grace Osei**: Enforce step-up auth for role elevation
 - `2026-02-19T08:31:35Z` — **Amira Hassan**: Add virus-scan hook interface for uploads across packages
 - `2026-02-19T08:46:26Z` — **Jonah Blake**: Update CODEOWNERS for mobile team (#8005)
+- `2026-02-19T10:10:13Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants behind feature flag

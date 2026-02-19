@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34005
-- when: 2026-02-19T08:46:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34006
+- when: 2026-02-19T10:10:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team (#8005)
-- checksum: 35daa91c68c73d41205db830fbb6cae83d86fca8e1a207270b130f725dac8578
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: def1acfa9a589ca404732a0258b7fd0ad38ceebef9f644eece0f99cd2b4f950c
