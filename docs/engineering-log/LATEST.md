@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34012
-- when: 2026-02-19T14:46:19Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34013
+- when: 2026-02-19T14:56:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure after incident review
-- checksum: fa24663da5528f1c05d4a525db709b620523ab15465f2bc95108ce4e28ff25bb
+- kind: fix
+- message: Fix export job memory spike on large tenants for multi-tenant path
+- checksum: 75eb442252636be968dcbc19381a7e1db788a3306d694a9ed270dd4e85377554
