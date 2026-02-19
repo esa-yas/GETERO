@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34016 / 37897
+Progress: 34017 / 37897
 
-- `2026-02-18T09:30:49Z` — **Marcus Webb**: Fix duplicate push notification delivery in API gateway
 - `2026-02-18T10:53:14Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-02-18T11:01:37Z` — **Noah Okonkwo**: security: Patch dependency CVE in auth crypto stack
 - `2026-02-18T11:15:51Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand with better error codes
@@ -44,3 +43,4 @@ Progress: 34016 / 37897
 - `2026-02-19T15:18:55Z` — **Grace Osei**: perf: Tune connection pools under peak load
 - `2026-02-19T15:51:16Z` — **Grace Osei**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2026-02-19T15:51:16Z` — **Amira Hassan**: Add certificate PDF render pipeline hooks behind feature flag
+- `2026-02-19T16:11:27Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants
