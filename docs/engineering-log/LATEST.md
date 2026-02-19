@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34028
-- when: 2026-02-19T21:33:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34029
+- when: 2026-02-19T21:58:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts behind feature flag
-- checksum: 05c3de9b36e973f7d8e73c6a594216d80057425481898bdab68d8d2f2203afa8
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: dc987b190807e6178551e9ae72a0b7d16f65120096710769dd0f4864f731e1ff
