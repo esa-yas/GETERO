@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34011 / 37897
+Progress: 34012 / 37897
 
-- `2026-02-18T08:49:33Z` — **Riley Brooks**: Add advanced SSO OIDC enterprise mappings behind feature flag
 - `2026-02-18T09:00:11Z` — **Kai Nakamura**: Add customer success health scores
 - `2026-02-18T09:01:39Z` — **Kai Nakamura**: feat: Add multi-region failover documentation behind feature flag
 - `2026-02-18T09:08:29Z` — **Jonah Blake**: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 34011 / 37897
 - `2026-02-19T11:52:41Z` — **Marcus Webb**: Expand security regression pack for RBAC in API gateway
 - `2026-02-19T12:27:57Z` — **Kai Nakamura**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-02-19T14:43:44Z` — **Marcus Webb**: test: Add chaos suite for redis failover path across packages
+- `2026-02-19T14:46:19Z` — **Leo Petrov**: Simplify release train documentation structure after incident review
