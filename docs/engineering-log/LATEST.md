@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34022
-- when: 2026-02-19T18:28:12Z
+- commit_index: 34023
+- when: 2026-02-19T18:39:50Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: ab9fd7a7240f917a97937ca629f13c6ae8e8dc4101f990aa7bf334b28c35fe95
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus for multi-tenant path
+- checksum: d569241d39a5b6fede842f016a47c23363dfd25537e7d9cb85039c6abae7b19c
