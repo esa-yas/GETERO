@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34015
+- commit_index: 34016
 - when: 2026-02-19T15:51:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens for multi-tenant path
-- checksum: dac5510dac19dab36bf04361a108b7b260a3fb4cce30c6e04df80e06d10a7748
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: 8e03e4eee55c788a4c7451e6334d78071f5391d94cd24add1753d0315cab58dd
