@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 33999
-- when: 2026-02-18T23:05:19Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34000
+- when: 2026-02-19T03:56:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images with better error codes
-- checksum: 2de1fb3debdd8f0eceef4a0aa8344eedc87c6a408afcc04255244f0a97b5c342
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#8000)
+- checksum: 8f35a1a313af192cbba0c0b761370b6df277490a24034018682842474db8afca
