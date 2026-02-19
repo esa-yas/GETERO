@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34017
-- when: 2026-02-19T16:11:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34018
+- when: 2026-02-19T16:27:15Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: f587021cc4294d9b7fee16a8d18ed7be1ecc44c6231799382d14a1cd7cb49544
+- kind: security
+- message: security: Rotate example secrets and document vault usage after incident review
+- checksum: 4f97f9fd896b485092f56cdebbe4fd84ab1b49dcdebd70e95fec4cdeacd32f42

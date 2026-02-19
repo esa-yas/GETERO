@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34017 / 37897
+Progress: 34018 / 37897
 
-- `2026-02-18T10:53:14Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-02-18T11:01:37Z` — **Noah Okonkwo**: security: Patch dependency CVE in auth crypto stack
 - `2026-02-18T11:15:51Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand with better error codes
 - `2026-02-18T12:56:45Z` — **Noah Okonkwo**: Clarify simulated timeline educational notice after incident review
@@ -44,3 +43,4 @@ Progress: 34017 / 37897
 - `2026-02-19T15:51:16Z` — **Grace Osei**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2026-02-19T15:51:16Z` — **Amira Hassan**: Add certificate PDF render pipeline hooks behind feature flag
 - `2026-02-19T16:11:27Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants
+- `2026-02-19T16:27:15Z` — **Hannah Lind**: security: Rotate example secrets and document vault usage after incident review
