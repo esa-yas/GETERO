@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34051
-- when: 2026-02-20T17:40:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34052
+- when: 2026-02-20T17:43:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage across packages
-- checksum: 32dc7cf587ad0de79414c9524975d2b9c9a935a8562b040a022c88d4616ea62b
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings with better error codes
+- checksum: 705994a73e26fe5468346be4ae4c33ef313001193441d87ee2666378a55cbd44
