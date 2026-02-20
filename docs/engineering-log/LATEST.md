@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34042
-- when: 2026-02-20T14:07:07Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34043
+- when: 2026-02-20T14:27:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens (#8042)
-- checksum: 4c7202ca13d563bab34976d16e81951fbb4abf1d401184834ba2311d0ceb85c8
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: 9b88c4960c6d0e8750b6d306f8aee01fc5ed0b3c7c436e390ec10e50d72fff94
