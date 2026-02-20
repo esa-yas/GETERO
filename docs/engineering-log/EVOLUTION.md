@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34039 / 37897
+Progress: 34040 / 37897
 
-- `2026-02-19T03:56:40Z` — **Jonah Blake**: fix: Fix Flutter secure storage wipe on logout (#8000)
 - `2026-02-19T07:10:04Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes (#8001)
 - `2026-02-19T08:07:05Z` — **Priya Nair**: Add Flutter widget tests for login brand
 - `2026-02-19T08:13:16Z` — **Grace Osei**: Enforce step-up auth for role elevation
@@ -44,3 +43,4 @@ Progress: 34039 / 37897
 - `2026-02-20T12:30:33Z` — **Noah Okonkwo**: chore: Bump infrastructure base images in API gateway
 - `2026-02-20T12:40:25Z` — **Riley Brooks**: docs: Update changelog for 4.0 mature release
 - `2026-02-20T12:41:24Z` — **Priya Nair**: Fix export job memory spike on large tenants
+- `2026-02-20T12:59:29Z` — **Kai Nakamura**: Rotate example secrets and document vault usage with better error codes
