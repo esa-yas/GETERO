@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34046
-- when: 2026-02-20T15:46:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34047
+- when: 2026-02-20T16:32:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: b719fc7eaa351f5619fd34d9238076ac78d12f2234a14f84029a46e5f55c0239
+- kind: fix
+- message: Fix export job memory spike on large tenants (#8047)
+- checksum: bc89a77525578a052596fa36f2651e28f63b6ea25a19d5bbd17b5c6568e11fc9
