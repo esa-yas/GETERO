@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34030
-- when: 2026-02-20T06:41:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34031
+- when: 2026-02-20T07:14:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide (#8030)
-- checksum: a934689522a04e1f21d23aadf8d60bc3b5451ee02fedf906fbe5da3e69eab559
+- kind: security
+- message: Enforce step-up auth for role elevation in API gateway
+- checksum: 48fc999e18ee36a693a36cac5e7eeae282353e59ca18ddf5fe3612e8cb35bbcd
