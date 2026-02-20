@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34036
-- when: 2026-02-20T09:27:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34037
+- when: 2026-02-20T12:30:33Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: 173225f64f798b366b8510b47b670cd65fc069eb7bed6015f4a36c3366676692
+- kind: chore
+- message: chore: Bump infrastructure base images in API gateway
+- checksum: c018a7935cecd3673bca6ed375c09ec7da3c13caef8c969e493a39c649cc5863
