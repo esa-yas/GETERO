@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34050
-- when: 2026-02-20T17:38:36Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34051
+- when: 2026-02-20T17:40:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks in API gateway
-- checksum: 000ae816c41d00f219c7fcd7033f22c2dc9ce48e8bb0fd0d6b396dfa01ec2df3
+- kind: security
+- message: Rotate example secrets and document vault usage across packages
+- checksum: 32dc7cf587ad0de79414c9524975d2b9c9a935a8562b040a022c88d4616ea62b
