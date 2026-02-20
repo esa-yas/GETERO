@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34047
-- when: 2026-02-20T16:32:20Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34048
+- when: 2026-02-20T17:03:24Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants (#8047)
-- checksum: bc89a77525578a052596fa36f2651e28f63b6ea25a19d5bbd17b5c6568e11fc9
+- kind: refactor
+- message: refactor: Normalize observability label cardinality after incident review
+- checksum: 8b83d678f0baa46af5b6360f3920f4924aa9765ea74ca9e42836ee408e464de9
