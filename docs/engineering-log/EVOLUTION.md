@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34031 / 37897
+Progress: 34032 / 37897
 
-- `2026-02-18T18:33:57Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
 - `2026-02-18T18:46:36Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-18T19:27:34Z` — **Theo Martin**: Add e2e smoke for production compose profile behind feature flag
 - `2026-02-18T20:50:11Z` — **Kai Nakamura**: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 34031 / 37897
 - `2026-02-19T21:58:34Z` — **Theo Martin**: Bump infrastructure base images
 - `2026-02-20T06:41:06Z` — **Sofia Park**: docs: Finalize production readiness guide (#8030)
 - `2026-02-20T07:14:03Z` — **Marcus Webb**: Enforce step-up auth for role elevation in API gateway
+- `2026-02-20T07:32:25Z` — **Marcus Webb**: refactor: Deduplicate shared DTO packages for mobile with better error codes
