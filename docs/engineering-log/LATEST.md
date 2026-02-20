@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34032
-- when: 2026-02-20T07:32:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34033
+- when: 2026-02-20T08:13:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
-- checksum: a99c071589accfb091bec1009a8bd14a5127c287e87bbe4691a02a8f6709f8ce
+- kind: perf
+- message: perf: Shard audit log partitions by month in API gateway
+- checksum: c483600c3298c4457472b19976e9c29f5fecf30a93e9e46d9b55709bf89aa70e
