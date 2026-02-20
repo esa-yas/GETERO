@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34037
-- when: 2026-02-20T12:30:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34038
+- when: 2026-02-20T12:40:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images in API gateway
-- checksum: c018a7935cecd3673bca6ed375c09ec7da3c13caef8c969e493a39c649cc5863
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: 4d12a3921b0c4d8df64dc9f8e2545aba4f5757763b965717dbaecf34938c13be
