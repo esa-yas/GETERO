@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34044
-- when: 2026-02-20T15:14:21Z
+- commit_index: 34045
+- when: 2026-02-20T15:22:58Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add e2e smoke for production compose profile for multi-tenant path
-- checksum: 1efe7230cd58fa8f994fb204a8d525716540e4a4cb84e0387fe97f3f6000cd14
+- message: Expand security regression pack for RBAC (#8045)
+- checksum: e965ffeb115b6868a8a4460ee91029a3542bd04bdf791b24265533b1ade1af34
