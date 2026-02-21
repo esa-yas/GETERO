@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34060
-- when: 2026-02-21T05:59:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34061
+- when: 2026-02-21T07:01:47Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice behind feature flag
-- checksum: b670b5cbc365e3f1318ce61f8dbbace3dbb1d6db7f1b5b057c753f76d18f5538
+- kind: security
+- message: security: Rotate example secrets and document vault usage in API gateway
+- checksum: 672668c98518b9f7d652699d30195181b99adf5161fc855c0118475530fce2d5
