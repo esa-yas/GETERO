@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34073
-- when: 2026-02-21T17:31:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34074
+- when: 2026-02-21T18:13:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide for multi-tenant path
-- checksum: 8d50e0997a7e7cc28b822ae3ee9bad262a04358cd4c184b0444f940335994c8d
+- kind: fix
+- message: Fix mobile deep-link auth redirect with better error codes
+- checksum: 019a13247cb1422956f822079005f0a017f6ca2b270b1273931a055bd03f7f69
