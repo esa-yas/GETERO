@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34059 / 37897
+Progress: 34060 / 37897
 
-- `2026-02-19T16:36:19Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens across packages
 - `2026-02-19T17:02:54Z` — **Theo Martin**: refactor: Consolidate entitlement checks across modules after incident review
 - `2026-02-19T18:28:12Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
 - `2026-02-19T18:39:50Z` — **Theo Martin**: feat: Add chaos testing hooks for notification bus for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34059 / 37897
 - `2026-02-20T20:23:08Z` — **Priya Nair**: Finalize production readiness guide (#8057)
 - `2026-02-20T20:44:35Z` — **Jonah Blake**: fix: Fix duplicate push notification delivery
 - `2026-02-20T22:20:34Z` — **Grace Osei**: test: Add Flutter widget tests for login brand
+- `2026-02-21T05:59:48Z` — **Noah Okonkwo**: docs: Clarify simulated timeline educational notice behind feature flag
