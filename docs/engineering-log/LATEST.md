@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34068
-- when: 2026-02-21T11:42:13Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34069
+- when: 2026-02-21T13:19:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC for multi-tenant path
-- checksum: de0a028add3a628e7cce5552897e05ae541fa4b149fecbb759a4eb90ce219e45
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: b5ff4f40e75c7c8c065371382f095fbf0ae04fa0fad888745f868dce6e283dbb
