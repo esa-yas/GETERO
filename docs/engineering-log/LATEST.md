@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34071
-- when: 2026-02-21T16:55:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34072
+- when: 2026-02-21T17:01:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack for multi-tenant path
-- checksum: 37978aef5d900960d3462237e673119eecc6949e5a1d5b80988a2ba9f1b41ba5
+- kind: fix
+- message: Fix export job memory spike on large tenants (#8072)
+- checksum: c96192b7b83489514d06f3191ceb7c79ed4ccd9bca69e0225bd539bf86b89567
