@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34074
-- when: 2026-02-21T18:13:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34075
+- when: 2026-02-21T19:21:47Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect with better error codes
-- checksum: 019a13247cb1422956f822079005f0a017f6ca2b270b1273931a055bd03f7f69
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub across packages
+- checksum: f7682299e3e8dd062f7ce987b7a444b5d845fd8093c1a1fe120c45a3de563c62
