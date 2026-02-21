@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34066
-- when: 2026-02-21T10:28:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34067
+- when: 2026-02-21T11:34:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: ff505fb9eb89880ed1e17f1c8ec2e97154a98133032aec37a8ae9b13a06b6202
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: dfb2c42471b89806718729f88f964cb0288bd50fc551c0bf69d6b09a6f033ace
