@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34078
-- when: 2026-02-21T23:23:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34079
+- when: 2026-02-22T04:50:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes after incident review
-- checksum: ee5c548964fd87f808ef1589c42aa020cb80dae45f17ce865d3776ee5092c7c8
+- kind: feat
+- message: Add chaos testing hooks for notification bus (#8079)
+- checksum: f7133e5283d85bfdd878235af2caf5475b23c80b43b5dc3ad6941a5b72882a67
