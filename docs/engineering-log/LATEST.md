@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34079
-- when: 2026-02-22T04:50:03Z
+- commit_index: 34080
+- when: 2026-02-22T08:11:05Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus (#8079)
-- checksum: f7133e5283d85bfdd878235af2caf5475b23c80b43b5dc3ad6941a5b72882a67
+- kind: security
+- message: Add virus-scan hook interface for uploads
+- checksum: 0569bffc37e880ec7b4e648087cee8b9dc88cd7e13ca183f2346d85fda636655
