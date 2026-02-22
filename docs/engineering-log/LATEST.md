@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34087
-- when: 2026-02-22T14:10:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34088
+- when: 2026-02-22T17:29:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect after incident review
-- checksum: 600ac32fd8ae9a69375a8e37ff8b76f424099ef8a3ed2ab6bb8bcdc7ddd2928f
+- kind: security
+- message: security: Enforce step-up auth for role elevation for multi-tenant path
+- checksum: 7b4933c7e2addfa153b8dcc6324b38de17afbb9d9f84704cd7350964439568b3
