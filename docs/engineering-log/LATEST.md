@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34082
-- when: 2026-02-22T09:44:24Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34083
+- when: 2026-02-22T10:57:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect behind feature flag
-- checksum: 72e3fec03ed7c8701909c4e018c29ae5048d100d56caaf12353cbbbef09d069f
+- kind: test
+- message: Add contract tests for SCIM endpoints (#8083)
+- checksum: a13fee53966b0c6ec54fcd9d0e25e767e83a0b071103eb891a04d699e64475de
