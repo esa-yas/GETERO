@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34085
-- when: 2026-02-22T11:59:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34086
+- when: 2026-02-22T13:30:47Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 442a56a040d587cd656f480ae8b0ecfc3543e699013fc6d21f80bec4482cc826
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: b089336779bd2810bbdeef5bae4cd72272414dd3747ad93e46a00c653404345a
