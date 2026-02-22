@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34080
-- when: 2026-02-22T08:11:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34081
+- when: 2026-02-22T09:27:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: 0569bffc37e880ec7b4e648087cee8b9dc88cd7e13ca183f2346d85fda636655
+- kind: fix
+- message: Fix animation jank on analytics charts behind feature flag
+- checksum: 9e69e6d92d581d84497f66dbe382c30591df0154e5fca1b1bfbd5ced7778e143
