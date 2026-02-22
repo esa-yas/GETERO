@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34083
-- when: 2026-02-22T10:57:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34084
+- when: 2026-02-22T11:15:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints (#8083)
-- checksum: a13fee53966b0c6ec54fcd9d0e25e767e83a0b071103eb891a04d699e64475de
+- kind: docs
+- message: Clarify simulated timeline educational notice for multi-tenant path
+- checksum: e02b049ca58ba379c892e878e1a29db9661a5cc093d4ea56ddb211036f56f33e

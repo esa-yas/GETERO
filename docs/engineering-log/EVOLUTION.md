@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34083 / 37897
+Progress: 34084 / 37897
 
-- `2026-02-20T15:14:21Z` — **Diego Alvarez**: test: Add e2e smoke for production compose profile for multi-tenant path
 - `2026-02-20T15:22:58Z` — **Diego Alvarez**: Expand security regression pack for RBAC (#8045)
 - `2026-02-20T15:46:55Z` — **Diego Alvarez**: feat: Add mobile AI assistant chat UI
 - `2026-02-20T16:32:20Z` — **Elena Rossi**: Fix export job memory spike on large tenants (#8047)
@@ -44,3 +43,4 @@ Progress: 34083 / 37897
 - `2026-02-22T09:27:39Z` — **Hannah Lind**: Fix animation jank on analytics charts behind feature flag
 - `2026-02-22T09:44:24Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-02-22T10:57:27Z` — **Priya Nair**: Add contract tests for SCIM endpoints (#8083)
+- `2026-02-22T11:15:05Z` — **Elena Rossi**: Clarify simulated timeline educational notice for multi-tenant path
