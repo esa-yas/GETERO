@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34088
-- when: 2026-02-22T17:29:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34089
+- when: 2026-02-22T18:17:03Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation for multi-tenant path
-- checksum: 7b4933c7e2addfa153b8dcc6324b38de17afbb9d9f84704cd7350964439568b3
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan across packages
+- checksum: 52889723bdc251708069e515c2afee1781fb580028f3b9b98fdd6f9759ec711c
