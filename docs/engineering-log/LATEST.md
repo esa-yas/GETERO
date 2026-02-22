@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34081
-- when: 2026-02-22T09:27:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34082
+- when: 2026-02-22T09:44:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts behind feature flag
-- checksum: 9e69e6d92d581d84497f66dbe382c30591df0154e5fca1b1bfbd5ced7778e143
+- message: fix: Fix mobile deep-link auth redirect behind feature flag
+- checksum: 72e3fec03ed7c8701909c4e018c29ae5048d100d56caaf12353cbbbef09d069f
