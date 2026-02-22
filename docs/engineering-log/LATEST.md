@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34084
-- when: 2026-02-22T11:15:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34085
+- when: 2026-02-22T11:59:01Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice for multi-tenant path
-- checksum: e02b049ca58ba379c892e878e1a29db9661a5cc093d4ea56ddb211036f56f33e
+- kind: perf
+- message: perf: Tune connection pools under peak load
+- checksum: 442a56a040d587cd656f480ae8b0ecfc3543e699013fc6d21f80bec4482cc826
