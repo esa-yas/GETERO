@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34094
-- when: 2026-02-23T07:16:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34095
+- when: 2026-02-23T08:03:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 15565202f0ff54f70999b54b39bbb1603618cb54900d093f19efffc47e515af2
+- kind: feat
+- message: Add multi-region failover documentation in API gateway
+- checksum: 55a9fc6ace72a80ae33c8535a6f692cb1894be0a6d05698b642d30fe7073c444
