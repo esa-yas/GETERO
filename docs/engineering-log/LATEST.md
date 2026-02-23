@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34099
-- when: 2026-02-23T10:48:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34100
+- when: 2026-02-23T11:06:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: 9373fb219d1177968f80a75bfa796563a547f20c91aa7bdd6ae692e8ac7cb89b
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: e9150a1d64f819009eb236d3743af24073ae376b2b9a5aa4506754606ebced95
