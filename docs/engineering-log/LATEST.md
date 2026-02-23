@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34098
-- when: 2026-02-23T10:33:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34099
+- when: 2026-02-23T10:48:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: 0b9e860d7da1cc6688d9f304621fa63fb0caf829341ae64ade90534251cf6e2c
+- message: fix: Fix export job memory spike on large tenants for multi-tenant path
+- checksum: 9373fb219d1177968f80a75bfa796563a547f20c91aa7bdd6ae692e8ac7cb89b
