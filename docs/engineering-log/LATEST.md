@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34117
-- when: 2026-02-23T18:06:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34118
+- when: 2026-02-23T18:28:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: f1850dce8e4b575faa5ac027435589fce75d3f175c9f911c720799900e6e7ed6
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 in API gateway
+- checksum: 5606011b161bdecfa904da7196c4c195c3193bd7373bd1fa7ba965fce898d4da
