@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34111
-- when: 2026-02-23T15:42:27Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34112
+- when: 2026-02-23T15:47:38Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images for multi-tenant path
-- checksum: 91b1c851f02710462c31f11ffdff01ef4fe05c094d0bd05f8076dcdc74729d9c
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: bb9140bae7473d887dea0e728fb0ad5ccd61cc23c38d1d672095399a1f79c476
