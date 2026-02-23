@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34095
-- when: 2026-02-23T08:03:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34096
+- when: 2026-02-23T08:25:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation in API gateway
-- checksum: 55a9fc6ace72a80ae33c8535a6f692cb1894be0a6d05698b642d30fe7073c444
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 983aab3ba0e109356237f641e71b32a62282beb0f6f70ffc1d7da1b6d44badf5
