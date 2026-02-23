@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34107
-- when: 2026-02-23T14:41:04Z
+- commit_index: 34108
+- when: 2026-02-23T14:50:02Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout across packages
-- checksum: 47dcb90a7e295e0edef09e79a30459eb42db378adbe0db7dc11286b0dfd3ed51
+- message: fix: Fix export job memory spike on large tenants
+- checksum: a4d7cb89bf84b4f2d729e7c82d351637a45320248a6866ba750ecc91afb1b32f

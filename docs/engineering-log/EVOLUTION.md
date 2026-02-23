@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34107 / 37897
+Progress: 34108 / 37897
 
-- `2026-02-21T11:42:13Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2026-02-21T13:19:25Z` — **Theo Martin**: Fix duplicate push notification delivery
 - `2026-02-21T15:21:32Z` — **Grace Osei**: Add advanced rate limit tiers per plan
 - `2026-02-21T16:55:49Z` — **Marcus Webb**: Patch dependency CVE in auth crypto stack for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34107 / 37897
 - `2026-02-23T14:18:32Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants
 - `2026-02-23T14:25:36Z` — **Ava Chen**: perf: Improve CDN cache headers for web assets with better error codes
 - `2026-02-23T14:41:04Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout across packages
+- `2026-02-23T14:50:02Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants
