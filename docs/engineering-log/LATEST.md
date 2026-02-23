@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34118
-- when: 2026-02-23T18:28:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34119
+- when: 2026-02-23T18:42:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 in API gateway
-- checksum: 5606011b161bdecfa904da7196c4c195c3193bd7373bd1fa7ba965fce898d4da
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks with better error codes
+- checksum: beb47ebc200caa39ba8962ebe238b731565b858ef83f54ddf27d345244bed949
