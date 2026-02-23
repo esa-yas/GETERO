@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34106
-- when: 2026-02-23T14:25:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34107
+- when: 2026-02-23T14:41:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets with better error codes
-- checksum: 8819fb532ffba14a56de858f7a95229ae316952bbabe5b45adca53303c0c113d
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout across packages
+- checksum: 47dcb90a7e295e0edef09e79a30459eb42db378adbe0db7dc11286b0dfd3ed51
