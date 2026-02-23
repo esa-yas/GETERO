@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34121 / 37897
+Progress: 34122 / 37897
 
-- `2026-02-22T09:44:24Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-02-22T10:57:27Z` — **Priya Nair**: Add contract tests for SCIM endpoints (#8083)
 - `2026-02-22T11:15:05Z` — **Elena Rossi**: Clarify simulated timeline educational notice for multi-tenant path
 - `2026-02-22T11:59:01Z` — **Jonah Blake**: perf: Tune connection pools under peak load
@@ -44,3 +43,4 @@ Progress: 34121 / 37897
 - `2026-02-23T18:42:06Z` — **Theo Martin**: feat: Add certificate PDF render pipeline hooks with better error codes
 - `2026-02-23T19:05:08Z` — **Amira Hassan**: Add advanced rate limit tiers per plan with better error codes
 - `2026-02-23T19:19:18Z` — **Noah Okonkwo**: feat: Add mobile AI assistant chat UI
+- `2026-02-23T20:30:04Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery in API gateway
