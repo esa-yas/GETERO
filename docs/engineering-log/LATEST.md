@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34105
-- when: 2026-02-23T14:18:32Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34106
+- when: 2026-02-23T14:25:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 85a32bab3d0ca8e4ea2157e0d5a4c8efb82bcdfb4bfa103c3d1f9b117f056f18
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets with better error codes
+- checksum: 8819fb532ffba14a56de858f7a95229ae316952bbabe5b45adca53303c0c113d
