@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34100
-- when: 2026-02-23T11:06:06Z
+- commit_index: 34101
+- when: 2026-02-23T11:09:50Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: e9150a1d64f819009eb236d3743af24073ae376b2b9a5aa4506754606ebced95
+- kind: refactor
+- message: Normalize observability label cardinality (#8101)
+- checksum: 2a52f5d72ff48152ca633522b527291ee3034e3dea5144de5f06cedcc0ace9bf
