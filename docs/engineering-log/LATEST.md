@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34119
-- when: 2026-02-23T18:42:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34120
+- when: 2026-02-23T19:05:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks with better error codes
-- checksum: beb47ebc200caa39ba8962ebe238b731565b858ef83f54ddf27d345244bed949
+- message: Add advanced rate limit tiers per plan with better error codes
+- checksum: 1edac0f683f67e0163fecfd311e45e3dd3cee77840611377c7711ca66b39456b
