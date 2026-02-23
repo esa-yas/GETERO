@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34096
-- when: 2026-02-23T08:25:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34097
+- when: 2026-02-23T09:48:02Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 983aab3ba0e109356237f641e71b32a62282beb0f6f70ffc1d7da1b6d44badf5
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: 2bd842253b1272bcfd9b42036f53abd079f49ee6cf8ffa8f495134c611241695
