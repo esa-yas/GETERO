@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34131
-- when: 2026-02-24T07:39:52Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34132
+- when: 2026-02-24T07:51:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: e4a40748680f21c485f029bb1eea83e7851b2239ad19bbc527b13bdfc2260e5b
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: aa23467a743c601a01aef4b868b67e24c64ff8021efa7704c615143edb4b00c4
