@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34137 / 37897
+Progress: 34138 / 37897
 
-- `2026-02-23T10:33:44Z` — **Priya Nair**: Fix duplicate push notification delivery after incident review
 - `2026-02-23T10:48:51Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants for multi-tenant path
 - `2026-02-23T11:06:06Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC
 - `2026-02-23T11:09:50Z` — **Diego Alvarez**: Normalize observability label cardinality (#8101)
@@ -44,3 +43,4 @@ Progress: 34137 / 37897
 - `2026-02-24T09:19:23Z` — **Ava Chen**: Update changelog for 4.0 mature release
 - `2026-02-24T09:48:50Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads
 - `2026-02-24T11:39:57Z` — **Grace Osei**: docs: Document mobile release signing process
+- `2026-02-24T12:58:33Z` — **Grace Osei**: feat: Add bulk data export jobs with audit trail

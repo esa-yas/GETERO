@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34137
-- when: 2026-02-24T11:39:57Z
+- commit_index: 34138
+- when: 2026-02-24T12:58:33Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 6dc3b4ae831b9af38c6c9161b16458e17555074e6ea570f06ec874d9b39dbfd7
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 37db08c03af212b7d6a421da5d4c7d7d59c3377b1feddbbddccd5e5c145e82cd
