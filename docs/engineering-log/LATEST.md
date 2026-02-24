@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34140
-- when: 2026-02-24T15:23:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34141
+- when: 2026-02-24T15:24:11Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail behind feature flag
-- checksum: 1202e14a3a66103e2aa16591249f4841f1541d4071e769951893e9c8814e0b5d
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#8141)
+- checksum: 5a4457f4dc6adf6267221651a0781875999769f2c101484521a6b650076d4c5c
