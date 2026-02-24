@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34125
-- when: 2026-02-23T23:33:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34126
+- when: 2026-02-24T02:12:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand (#8125)
-- checksum: d420cedf66316f9f893eeeda7ebedec7161dfc1ec8aabe07f64e0cbe89e2a643
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: f017c0d15c58e24d0bf2e9d68cc52ea05c3c53684e6813b6a625b975db855d53
