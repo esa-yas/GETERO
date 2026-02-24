@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34139
-- when: 2026-02-24T13:23:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34140
+- when: 2026-02-24T15:23:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads (#8139)
-- checksum: 8558081c0e97c53012580c16629a97edd2543bcf8c270aee762080840c16a22d
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail behind feature flag
+- checksum: 1202e14a3a66103e2aa16591249f4841f1541d4071e769951893e9c8814e0b5d
