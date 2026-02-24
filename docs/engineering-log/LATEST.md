@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34130
-- when: 2026-02-24T07:29:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34131
+- when: 2026-02-24T07:39:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants across packages
-- checksum: 31aff36c238eac54748ca7678808cc24ecbc103adf1ec0bb406d821e03866e35
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: e4a40748680f21c485f029bb1eea83e7851b2239ad19bbc527b13bdfc2260e5b
