@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34129 / 37897
+Progress: 34130 / 37897
 
-- `2026-02-23T02:58:55Z` — **Elena Rossi**: feat: Add bulk data export jobs with audit trail with better error codes
 - `2026-02-23T05:38:24Z` — **Elena Rossi**: Enforce step-up auth for role elevation behind feature flag
 - `2026-02-23T06:17:44Z` — **Jonah Blake**: Improve CDN cache headers for web assets across packages
 - `2026-02-23T07:15:33Z` — **Jonah Blake**: Rotate example secrets and document vault usage (#8093)
@@ -44,3 +43,4 @@ Progress: 34129 / 37897
 - `2026-02-24T06:54:36Z` — **Leo Petrov**: Fix mobile deep-link auth redirect (#8127)
 - `2026-02-24T07:03:26Z` — **Grace Osei**: chore: Align semantic version to 4.0.0
 - `2026-02-24T07:08:47Z` — **Kai Nakamura**: Add customer success health scores with better error codes
+- `2026-02-24T07:29:33Z` — **Theo Martin**: Fix export job memory spike on large tenants across packages
