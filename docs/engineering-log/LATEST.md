@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34126
-- when: 2026-02-24T02:12:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34127
+- when: 2026-02-24T06:54:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery with better error codes
-- checksum: f017c0d15c58e24d0bf2e9d68cc52ea05c3c53684e6813b6a625b975db855d53
+- message: Fix mobile deep-link auth redirect (#8127)
+- checksum: ef12a6ff4e365867fcd973be179b5a27e991b4d116412ab9bfce1942385d0f8c
