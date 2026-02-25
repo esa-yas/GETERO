@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34171
-- when: 2026-02-25T17:09:00Z
+- commit_index: 34172
+- when: 2026-02-25T17:23:31Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add chaos suite for redis failover path with better error codes
-- checksum: ade0f3f003dd1c465545dc684980c31e6befe0e667db85168d2aed28bea714f7
+- message: Expand security regression pack for RBAC after incident review
+- checksum: 003dd0d54c953bd4fc676d1669ba6af212dab62d69ad3a74addcb4e7cc196269
