@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34152
-- when: 2026-02-25T01:58:43Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34153
+- when: 2026-02-25T07:10:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 7fce380afcdce6e148b1211aeaa95d5c80cb465938ef99d009c63819dffefc8e
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 70c8fe5f54a3c78d56cdde37184c22eea549279b4e9800046c4028de3a8942be
