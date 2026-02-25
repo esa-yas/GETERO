@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34159
-- when: 2026-02-25T09:31:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34160
+- when: 2026-02-25T10:10:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 42fc8c61f58831abe4ebc8f309357b3b2355d1ef29c500cdb2c5c0a928a21576
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 4a81a55c3172d4ec9adc1bb9f8377e0f381c3cdc7250780b57098d1b528d0cca
