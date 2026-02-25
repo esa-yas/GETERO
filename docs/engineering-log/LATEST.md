@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34173
-- when: 2026-02-25T17:51:58Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34174
+- when: 2026-02-25T18:25:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response behind feature flag
-- checksum: 6c8bc96e15b347360b4907630d2d0d90edfac4269f3310e6e103b6a7df6c9fb5
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: b7de8163cd540f50f45043a45e58e39345d380717d90dbafa4c4ce0f976f4721
