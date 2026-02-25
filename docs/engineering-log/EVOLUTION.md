@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34175 / 37897
+Progress: 34176 / 37897
 
-- `2026-02-24T09:48:50Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads
 - `2026-02-24T11:39:57Z` — **Grace Osei**: docs: Document mobile release signing process
 - `2026-02-24T12:58:33Z` — **Grace Osei**: feat: Add bulk data export jobs with audit trail
 - `2026-02-24T13:23:21Z` — **Noah Okonkwo**: Add virus-scan hook interface for uploads (#8139)
@@ -44,3 +43,4 @@ Progress: 34175 / 37897
 - `2026-02-25T17:51:58Z` — **Hannah Lind**: Improve operator runbooks for incident response behind feature flag
 - `2026-02-25T18:25:52Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect
 - `2026-02-25T18:59:37Z` — **Elena Rossi**: Update changelog for 4.0 mature release (#8175)
+- `2026-02-25T19:06:04Z` — **Diego Alvarez**: Fix duplicate push notification delivery behind feature flag
