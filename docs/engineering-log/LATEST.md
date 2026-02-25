@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34163
-- when: 2026-02-25T11:28:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34164
+- when: 2026-02-25T11:59:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: dce1af9a0982465f09ba687d09ab22c696e5f379600857aa4344941e8a11ded7
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants in API gateway
+- checksum: 4f6c43ba1c8ccab6ba4e556e14e1e992662f4540d7b3c39131030ed09e7fce92
