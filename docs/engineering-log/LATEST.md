@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34196
-- when: 2026-02-26T12:05:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34197
+- when: 2026-02-26T13:13:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation in API gateway
-- checksum: 299f5c346810b78b062d65f441b0fdc139938d99ad4215bb77c61b0c0c291628
+- kind: security
+- message: Rotate example secrets and document vault usage across packages
+- checksum: a2e83e0a7aa6d177681d021dd00b61bc64d5570e02ad83e841ae80930a53d972
