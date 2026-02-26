@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34207
-- when: 2026-02-26T17:06:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34208
+- when: 2026-02-26T18:42:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month after incident review
-- checksum: e6f19a4706d4f3908bf29ccbba0cd429a57db9e3a9056984e4cb28ffa87f97ef
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 09cabf8a29100b22f558a1363be0aca3c1f49ca5271bd14631770e17d3291f7e
