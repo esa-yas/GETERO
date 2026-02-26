@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34200
-- when: 2026-02-26T14:13:22Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34201
+- when: 2026-02-26T14:20:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load for multi-tenant path
-- checksum: b139b7734daf0289c4d58c3f7d09c2d263aeedb48bffd8ede39cef54cc4debfd
+- kind: test
+- message: Expand security regression pack for RBAC (#8201)
+- checksum: 27becd7c62eedb9bf765bf1d5a559ede289f237e942e2818dc35ef05ec9a4ca2
