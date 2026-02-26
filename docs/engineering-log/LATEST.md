@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34209
-- when: 2026-02-26T21:09:15Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34210
+- when: 2026-02-26T21:09:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints in API gateway
-- checksum: 5639aebbcad773a0fffdc397eca80d47b1e5100ecce58655541c440378da9239
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: 566b450d64d66ee64e4b774afbf9dc6e6879aea91863f73c0bfa01d430834149
