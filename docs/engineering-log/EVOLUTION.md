@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34187 / 37897
+Progress: 34188 / 37897
 
-- `2026-02-24T18:18:02Z` — **Jonah Blake**: Add Flutter mobile authentication flow
 - `2026-02-25T00:43:27Z` — **Priya Nair**: docs: Update changelog for 4.0 mature release behind feature flag
 - `2026-02-25T01:29:03Z` — **Priya Nair**: feat: Add enterprise SCIM user provisioning stub
 - `2026-02-25T01:41:17Z` — **Grace Osei**: feat: Add production readiness checklist automation with better error codes
@@ -44,3 +43,4 @@ Progress: 34187 / 37897
 - `2026-02-26T06:52:33Z` — **Hannah Lind**: Consolidate entitlement checks across modules after incident review
 - `2026-02-26T07:26:32Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2026-02-26T07:36:00Z` — **Hannah Lind**: Update changelog for 4.0 mature release (#8187)
+- `2026-02-26T08:07:57Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect
