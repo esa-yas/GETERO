@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34181
-- when: 2026-02-26T00:53:03Z
+- commit_index: 34182
+- when: 2026-02-26T02:59:24Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 275f86a99fc9bc1376750c1734b6c47afb0fbfdc642c26bcbd0ee19af0d47707
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: e3d7478e7baa6d28bbee9b1d6a4d4c4615d4a122ac8977889bbb70e2b12c356a
