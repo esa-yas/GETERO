@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34197
-- when: 2026-02-26T13:13:31Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34198
+- when: 2026-02-26T13:34:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage across packages
-- checksum: a2e83e0a7aa6d177681d021dd00b61bc64d5570e02ad83e841ae80930a53d972
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: 4e8b3aee49b9bd3849e67081ec24e24a5fcb00f64bcc0b60ece2ab2173506f7e
