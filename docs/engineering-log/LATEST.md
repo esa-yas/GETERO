@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34188
-- when: 2026-02-26T08:07:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34189
+- when: 2026-02-26T08:30:23Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 104e62183782185338db56cf70a4ed8b5f2773c64a3fce71031095dbdebab4ea
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 14aeac588b26f935e6bc6984c3d1dbeb9ba41cada0585dc72517c123b7913fe7
