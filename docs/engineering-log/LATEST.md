@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34205
-- when: 2026-02-26T15:53:13Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34206
+- when: 2026-02-26T15:56:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack with better error codes
-- checksum: ceca984ece598f3a164df8c7e9f46de7f6bd66326f543981f901ced94339c9d0
+- kind: feat
+- message: Add mobile CRM customer list screens behind feature flag
+- checksum: fa44c5f1e1fbe7b0c92ab7a403b166670f0b639bd9a5c8b3829c763dbf0c85dc
