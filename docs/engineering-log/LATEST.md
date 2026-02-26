@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34210
-- when: 2026-02-26T21:09:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34211
+- when: 2026-02-26T22:32:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: 566b450d64d66ee64e4b774afbf9dc6e6879aea91863f73c0bfa01d430834149
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings across packages
+- checksum: e0ebe495e6b38323c01389f6d0027e55ae6e7042e364bb04d061bcd5f521b63b
