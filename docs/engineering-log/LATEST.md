@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34185
-- when: 2026-02-26T06:52:33Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34186
+- when: 2026-02-26T07:26:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules after incident review
-- checksum: 1f998a9a6c7ea1d7ca5f3a33fb79314d49b05c6eb0e417edee641d2780fe37c0
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: 0e5a4f3036ce2b34c5d4bebbd26bc9ec177068cc95e5368ab823357144a91de5
