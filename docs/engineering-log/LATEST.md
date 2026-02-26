@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34193
-- when: 2026-02-26T11:12:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34194
+- when: 2026-02-26T11:39:00Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards with better error codes
-- checksum: a840f88186825851b6fa3fc2d985b0ebe0003c2ae10231d55d2a3d9f63cc9c67
+- kind: fix
+- message: Fix export job memory spike on large tenants for multi-tenant path
+- checksum: c51a77513c6013646fc0d3badc4c96ab504ad937f8d38b7f2a4b77049f0451ef
