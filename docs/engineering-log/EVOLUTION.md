@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34189 / 37897
+Progress: 34190 / 37897
 
-- `2026-02-25T01:29:03Z` — **Priya Nair**: feat: Add enterprise SCIM user provisioning stub
 - `2026-02-25T01:41:17Z` — **Grace Osei**: feat: Add production readiness checklist automation with better error codes
 - `2026-02-25T01:58:43Z` — **Hannah Lind**: feat: Add Flutter mobile authentication flow
 - `2026-02-25T07:10:18Z` — **Diego Alvarez**: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 34189 / 37897
 - `2026-02-26T07:36:00Z` — **Hannah Lind**: Update changelog for 4.0 mature release (#8187)
 - `2026-02-26T08:07:57Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect
 - `2026-02-26T08:30:23Z` — **Jonah Blake**: refactor: Normalize observability label cardinality
+- `2026-02-26T09:01:52Z` — **Ava Chen**: security: Patch dependency CVE in auth crypto stack
