@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34198
-- when: 2026-02-26T13:34:23Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34199
+- when: 2026-02-26T13:38:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes with better error codes
-- checksum: 4e8b3aee49b9bd3849e67081ec24e24a5fcb00f64bcc0b60ece2ab2173506f7e
+- kind: feat
+- message: Add multi-region failover documentation in API gateway
+- checksum: 858fb01193ac22e82a22dce66c80462cf6f5ecd45ddd1e42224694b1dfb9515b
