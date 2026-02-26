@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34186
-- when: 2026-02-26T07:26:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34187
+- when: 2026-02-26T07:36:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect with better error codes
-- checksum: 0e5a4f3036ce2b34c5d4bebbd26bc9ec177068cc95e5368ab823357144a91de5
+- kind: docs
+- message: Update changelog for 4.0 mature release (#8187)
+- checksum: 671ea6eefe7985416d595e55bc6625ae14fabc6563ce15fea5d6fa1b45fcaa76
