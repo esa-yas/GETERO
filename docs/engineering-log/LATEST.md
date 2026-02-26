@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34191
-- when: 2026-02-26T09:27:13Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34192
+- when: 2026-02-26T10:37:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: ac73c7e29672ac46d11916361224e4d2d732251d7027cd09e972c52a2b3cfce0
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 2f965a581a90a793cd9ddc2e2898aff9826d834ff087c0711405a63aceb66660
