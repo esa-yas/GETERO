@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34227
-- when: 2026-02-27T13:05:58Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34228
+- when: 2026-02-27T13:11:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards (#8227)
-- checksum: ff875b0280373e0ba696669c21bcb446d378d9c806042cbd5b07a715a0862a24
+- kind: chore
+- message: Align semantic version to 4.0.0 behind feature flag
+- checksum: 858644545218022f8cbef72d35915ed90bddba12df36b5a751104b727a6ef6e3

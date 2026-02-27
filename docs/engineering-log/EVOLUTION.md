@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34227 / 37897
+Progress: 34228 / 37897
 
-- `2026-02-26T08:07:57Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect
 - `2026-02-26T08:30:23Z` — **Jonah Blake**: refactor: Normalize observability label cardinality
 - `2026-02-26T09:01:52Z` — **Ava Chen**: security: Patch dependency CVE in auth crypto stack
 - `2026-02-26T09:27:13Z` — **Marcus Webb**: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 34227 / 37897
 - `2026-02-27T11:48:56Z` — **Marcus Webb**: Add contract tests for SCIM endpoints
 - `2026-02-27T11:50:29Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints across packages
 - `2026-02-27T13:05:58Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards (#8227)
+- `2026-02-27T13:11:26Z` — **Theo Martin**: Align semantic version to 4.0.0 behind feature flag
