@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34215
-- when: 2026-02-27T06:43:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34216
+- when: 2026-02-27T08:18:53Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 4680a87dbf22e470fa8bb9a8a3b9903e0336dc06586acb9e6df0a57410b0bd9d
+- kind: chore
+- message: chore: Bump infrastructure base images behind feature flag
+- checksum: b385259dac940276ba9f27474eebae336208c65cec1ce9e4a2950df9cc34a2ce
