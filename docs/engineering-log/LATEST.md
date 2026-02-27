@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34220
-- when: 2026-02-27T09:23:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34221
+- when: 2026-02-27T09:29:54Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response (#8220)
-- checksum: 0c7ad18d400850867a5ebf86b85954de4995964989d5455d9a05dfe2ee9be620
+- kind: fix
+- message: fix: Fix duplicate push notification delivery for multi-tenant path
+- checksum: 6f04bd7476e8a008cddf8eb9326347d772fc8b7fd8ec8842962494d035aba184

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34220 / 37897
+Progress: 34221 / 37897
 
-- `2026-02-26T00:53:03Z` — **Sofia Park**: feat: Add enterprise SCIM user provisioning stub
 - `2026-02-26T02:59:24Z` — **Sofia Park**: chore: Align semantic version to 4.0.0
 - `2026-02-26T04:06:45Z` — **Diego Alvarez**: Align semantic version to 4.0.0 (#8183)
 - `2026-02-26T06:15:13Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34220 / 37897
 - `2026-02-27T09:01:15Z` — **Amira Hassan**: Fix export job memory spike on large tenants
 - `2026-02-27T09:17:58Z` — **Noah Okonkwo**: Add mobile offline cache for task boards after incident review
 - `2026-02-27T09:23:08Z` — **Priya Nair**: docs: Improve operator runbooks for incident response (#8220)
+- `2026-02-27T09:29:54Z` — **Ava Chen**: fix: Fix duplicate push notification delivery for multi-tenant path
