@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34214 / 37897
+Progress: 34215 / 37897
 
-- `2026-02-25T18:59:37Z` — **Elena Rossi**: Update changelog for 4.0 mature release (#8175)
 - `2026-02-25T19:06:04Z` — **Diego Alvarez**: Fix duplicate push notification delivery behind feature flag
 - `2026-02-25T19:28:43Z` — **Elena Rossi**: Add chaos testing hooks for notification bus
 - `2026-02-25T20:18:27Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 34214 / 37897
 - `2026-02-27T02:12:18Z` — **Leo Petrov**: refactor: Normalize observability label cardinality
 - `2026-02-27T02:19:09Z` — **Sofia Park**: Add advanced SSO OIDC enterprise mappings
 - `2026-02-27T05:18:29Z` — **Priya Nair**: Refactor mobile networking interceptors after incident review
+- `2026-02-27T06:43:03Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes after incident review
