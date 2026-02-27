@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34219
-- when: 2026-02-27T09:17:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34220
+- when: 2026-02-27T09:23:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards after incident review
-- checksum: 5cf78c4179032c609cb269083a053742c12668b24e1c9ea9fe3a5967fda03781
+- kind: docs
+- message: docs: Improve operator runbooks for incident response (#8220)
+- checksum: 0c7ad18d400850867a5ebf86b85954de4995964989d5455d9a05dfe2ee9be620
