@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34230
-- when: 2026-02-27T14:34:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34231
+- when: 2026-02-27T15:41:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 5b824469d4fc6435a6b685c79a23326838ce1fbbbf1404425dfab2861df2403d
+- kind: docs
+- message: docs: Document mobile release signing process (#8231)
+- checksum: 875dece645e866cdc06211bbd80ad7d75649bb5ff2baabb30e307827bec54fc0

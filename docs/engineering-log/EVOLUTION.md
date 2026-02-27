@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34230 / 37897
+Progress: 34231 / 37897
 
-- `2026-02-26T09:27:13Z` — **Marcus Webb**: Consolidate entitlement checks across modules
 - `2026-02-26T10:37:49Z` — **Theo Martin**: Fix duplicate push notification delivery
 - `2026-02-26T11:12:13Z` — **Leo Petrov**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-02-26T11:39:00Z` — **Diego Alvarez**: Fix export job memory spike on large tenants for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34230 / 37897
 - `2026-02-27T13:11:26Z` — **Theo Martin**: Align semantic version to 4.0.0 behind feature flag
 - `2026-02-27T14:11:46Z` — **Jonah Blake**: Fix duplicate push notification delivery in API gateway
 - `2026-02-27T14:34:28Z` — **Noah Okonkwo**: perf: Optimize large-tenant CRM export streaming
+- `2026-02-27T15:41:52Z` — **Diego Alvarez**: docs: Document mobile release signing process (#8231)
