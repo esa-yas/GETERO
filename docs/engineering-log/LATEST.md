@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34242
-- when: 2026-02-28T07:19:19Z
+- commit_index: 34243
+- when: 2026-02-28T07:53:49Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced SSO OIDC enterprise mappings in API gateway
-- checksum: 79f5c95dddee0bdb4acf8e37deadea7f46edf539fae83ca914dd2a85313d2835
+- message: feat: Add multi-region failover documentation
+- checksum: 6ccb9f5ca853d0fcf663635a3085e3a580adfdea68f6fd21ff198497f465dbae
