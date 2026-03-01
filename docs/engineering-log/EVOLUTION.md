@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34254 / 37897
+Progress: 34255 / 37897
 
-- `2026-02-27T06:43:03Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2026-02-27T08:18:53Z` — **Sofia Park**: chore: Bump infrastructure base images behind feature flag
 - `2026-02-27T08:35:15Z` — **Amira Hassan**: Bump infrastructure base images behind feature flag
 - `2026-02-27T09:01:15Z` — **Amira Hassan**: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 34254 / 37897
 - `2026-03-01T12:09:58Z` — **Hannah Lind**: feat: Add multi-region failover documentation (#8252)
 - `2026-03-01T13:26:48Z` — **Ava Chen**: refactor: Normalize observability label cardinality behind feature flag
 - `2026-03-01T15:25:01Z` — **Ava Chen**: feat: Add certificate PDF render pipeline hooks
+- `2026-03-01T16:28:40Z` — **Leo Petrov**: Add multi-region failover documentation across packages
