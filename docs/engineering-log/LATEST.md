@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34253
-- when: 2026-03-01T13:26:48Z
+- commit_index: 34254
+- when: 2026-03-01T15:25:01Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: e100bbbce3eee4ea4651ddde871475b06581270d3b88ce68391a1189758fd433
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: def1b909721ece88cdfcc0170ba2789e2f2a7dc7831d5c8ce31137c8902fcf02
