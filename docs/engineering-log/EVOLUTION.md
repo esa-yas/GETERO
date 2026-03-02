@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34266 / 37897
+Progress: 34267 / 37897
 
-- `2026-02-27T13:05:58Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards (#8227)
 - `2026-02-27T13:11:26Z` — **Theo Martin**: Align semantic version to 4.0.0 behind feature flag
 - `2026-02-27T14:11:46Z` — **Jonah Blake**: Fix duplicate push notification delivery in API gateway
 - `2026-02-27T14:34:28Z` — **Noah Okonkwo**: perf: Optimize large-tenant CRM export streaming
@@ -44,3 +43,4 @@ Progress: 34266 / 37897
 - `2026-03-02T08:25:56Z` — **Leo Petrov**: feat: Add AI automation agent orchestration after incident review
 - `2026-03-02T09:11:21Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-03-02T09:20:53Z` — **Leo Petrov**: Rotate example secrets and document vault usage (#8266)
+- `2026-03-02T09:38:19Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes across packages
