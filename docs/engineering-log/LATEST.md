@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34278
-- when: 2026-03-02T12:49:06Z
+- commit_index: 34279
+- when: 2026-03-02T12:50:10Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints (#8278)
-- checksum: 73f1abad5eeb62ac7d3901e57cc6bf13ab55ecb4320587e0e64e74b2b49f7e84
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: f4a7214fa213a601307762228801c026fa50fc54314629e985f2c64b54cb6585
