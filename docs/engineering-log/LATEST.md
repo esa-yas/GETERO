@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34291
-- when: 2026-03-02T19:43:20Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34292
+- when: 2026-03-02T20:03:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: dbad1d6abaaf1b7cb85cad6a4c922887ec466817e29f44379e998744eb3e60e5
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: 99403b20ef977f9616aa32fc10e187bfb0439c626ee539d29416d05b96dd3350
