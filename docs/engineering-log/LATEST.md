@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34265
-- when: 2026-03-02T09:11:21Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34266
+- when: 2026-03-02T09:20:53Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: eb90375035a1eaad5b64d84510d02ba7a6abaf053dd5254ab43295f6628a964e
+- kind: security
+- message: Rotate example secrets and document vault usage (#8266)
+- checksum: 5122015eb4dc975c194d2f9c94def80da274321b6970bc6ae2494fdc9b068162
