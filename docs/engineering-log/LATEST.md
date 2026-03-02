@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34279
-- when: 2026-03-02T12:50:10Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34280
+- when: 2026-03-02T13:05:29Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: f4a7214fa213a601307762228801c026fa50fc54314629e985f2c64b54cb6585
+- kind: feat
+- message: Add certificate PDF render pipeline hooks across packages
+- checksum: e2ca31e6a38c966f54068f79ea76f7ceabf06fb25a3a414ff381e0ed15db1c41
