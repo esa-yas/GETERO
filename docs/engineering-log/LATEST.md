@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34284
-- when: 2026-03-02T15:22:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34285
+- when: 2026-03-02T15:53:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 226fc7673142828bdbce25dc7dc4a1ae5a1ffdadfc828340fe576c62129c74ce
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: 0dbf554e39ea2543e53cb65222816cdcc9212c64aa4f1ae170aadc2654cb0d3b
