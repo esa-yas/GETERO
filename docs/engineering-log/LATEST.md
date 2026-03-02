@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34287
-- when: 2026-03-02T17:21:12Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34288
+- when: 2026-03-02T19:12:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure with better error codes
-- checksum: d071c3061a0431d6eb4e6c40ebe459750044cf9773ff659c573e9ed309b31a85
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: e722bb49ad713368f843170795542e1fc3e1dc4f201e0793c605ff00f3259261
