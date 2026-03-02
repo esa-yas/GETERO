@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34269
-- when: 2026-03-02T10:03:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34270
+- when: 2026-03-02T11:07:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: c9b15345285dfc87d1703aca97207c51b226beaac1f1518a9d7678016c61efff
+- kind: feat
+- message: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: 121517d39c1ca8934718702149e01b4e4bebad932fdbfd06583cde7d17d6c9db
