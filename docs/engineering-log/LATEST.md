@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34270
-- when: 2026-03-02T11:07:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34271
+- when: 2026-03-02T11:12:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow for multi-tenant path
-- checksum: 121517d39c1ca8934718702149e01b4e4bebad932fdbfd06583cde7d17d6c9db
+- kind: security
+- message: Enforce step-up auth for role elevation across packages
+- checksum: 67ad5317bafdba781036761b7f9ca10b80e9bb37846bd772bc7fe60d6f8c0e43
