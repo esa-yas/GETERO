@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34264
-- when: 2026-03-02T08:25:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34265
+- when: 2026-03-02T09:11:21Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration after incident review
-- checksum: cabcc9c35cd92f50c7e38b9548b27cf4058f63f2cc64423902b50a44e205d235
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: eb90375035a1eaad5b64d84510d02ba7a6abaf053dd5254ab43295f6628a964e
