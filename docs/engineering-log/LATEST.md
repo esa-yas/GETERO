@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34282
-- when: 2026-03-02T14:24:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34283
+- when: 2026-03-02T15:21:46Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 3ead983fd4b724502006e26be9acd505dac5946c37da1436bebc0e7443736d92
+- kind: fix
+- message: Fix duplicate push notification delivery for multi-tenant path
+- checksum: 21dc964e27320d8b02d34171b59a20fe9327c74b579f652655fa0ac16b18c820
