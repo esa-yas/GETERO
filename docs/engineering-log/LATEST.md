@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34268
-- when: 2026-03-02T09:50:47Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34269
+- when: 2026-03-02T10:03:59Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery across packages
-- checksum: f4167ef862b81c155e2b2024908649f7f9830a15b7bab033bb1e8ae987dbe3ae
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: c9b15345285dfc87d1703aca97207c51b226beaac1f1518a9d7678016c61efff
