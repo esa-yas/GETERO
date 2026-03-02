@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34258
-- when: 2026-03-01T22:45:31Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34259
+- when: 2026-03-02T00:48:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints with better error codes
-- checksum: b4ed78686795d86bec7daed2c5fa807a0c5dcbbd8c2fb9f7b73279a968a228e0
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: d02707e98bffd2ca20bbc081f17d74431d00b5b04533592dc3b78fed20dc58e8
