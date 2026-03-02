@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34286
-- when: 2026-03-02T16:15:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34287
+- when: 2026-03-02T17:21:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints after incident review
-- checksum: 604a8bc5179aa10cc8b30cc4860261559b55d36bb4de785a30054ed2bf79f6d8
+- kind: refactor
+- message: refactor: Simplify release train documentation structure with better error codes
+- checksum: d071c3061a0431d6eb4e6c40ebe459750044cf9773ff659c573e9ed309b31a85
