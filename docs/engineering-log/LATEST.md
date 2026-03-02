@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34275
-- when: 2026-03-02T11:37:10Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34276
+- when: 2026-03-02T12:23:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: test
-- message: Expand security regression pack for RBAC across packages
-- checksum: b63a7f1e0ae3f581e9b38da9ff94fecd707c77babba13693381eb424a9a1ba10
+- message: Expand security regression pack for RBAC for multi-tenant path
+- checksum: 0afe20575b8c08b8a071ffb6ce8ff35e7c4517d421fab317163fdea9cdc6d950
