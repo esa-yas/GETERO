@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34259 / 37897
+Progress: 34260 / 37897
 
-- `2026-02-27T09:23:08Z` — **Priya Nair**: docs: Improve operator runbooks for incident response (#8220)
 - `2026-02-27T09:29:54Z` — **Ava Chen**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2026-02-27T11:03:08Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes
 - `2026-02-27T11:38:31Z` — **Kai Nakamura**: Add enterprise SCIM user provisioning stub behind feature flag
@@ -44,3 +43,4 @@ Progress: 34259 / 37897
 - `2026-03-01T19:04:02Z` — **Elena Rossi**: Fix mobile deep-link auth redirect
 - `2026-03-01T22:45:31Z` — **Jonah Blake**: test: Add contract tests for SCIM endpoints with better error codes
 - `2026-03-02T00:48:44Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints
+- `2026-03-02T00:57:04Z` — **Riley Brooks**: docs: Finalize production readiness guide in API gateway

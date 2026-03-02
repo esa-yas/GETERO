@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34259
-- when: 2026-03-02T00:48:44Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34260
+- when: 2026-03-02T00:57:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: d02707e98bffd2ca20bbc081f17d74431d00b5b04533592dc3b78fed20dc58e8
+- kind: docs
+- message: docs: Finalize production readiness guide in API gateway
+- checksum: b99b45bc6bc9aec9b4cb5ef579666623f546ba49bdd20310a0f1f642c5c906de
