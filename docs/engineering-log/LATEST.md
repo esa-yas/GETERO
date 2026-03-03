@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34317
-- when: 2026-03-03T15:24:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34318
+- when: 2026-03-03T16:15:01Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets across packages
-- checksum: 69a34a5c7f30ba92b46ddd9989224c5518cfa22723431c2bb1a4dd4cc9e6f001
+- kind: security
+- message: Add virus-scan hook interface for uploads behind feature flag
+- checksum: 9f4a09945d43cae2f9dfbb632b2542b4d6bba8742fe190af4d2e04e41173dc10
