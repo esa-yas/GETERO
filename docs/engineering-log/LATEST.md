@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34298
-- when: 2026-03-03T05:24:02Z
+- commit_index: 34299
+- when: 2026-03-03T07:16:33Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints with better error codes
-- checksum: 2eb863ed9b46f5b9a775a61a1d7ce873d64e5e72cb40df20d8fa44962c24dbe6
+- kind: fix
+- message: Fix animation jank on analytics charts for multi-tenant path
+- checksum: 05acdd36c499a073b8479a9f6fd75d8ff75486db8183e7a361698bf310880ccc
