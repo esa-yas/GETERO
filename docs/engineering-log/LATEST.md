@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34320
-- when: 2026-03-03T19:21:39Z
+- commit_index: 34321
+- when: 2026-03-03T19:26:18Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules after incident review
-- checksum: 501567e8c60c045be8c8563734f90b8c6c23322dd2a1adf90cad8821ff20cfc1
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: e88eafdc861c485ba5e1deb3a4076adbe2fe6ef2d2bc0f6b4a428720da49fd88
