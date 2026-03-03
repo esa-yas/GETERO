@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34310
-- when: 2026-03-03T12:00:11Z
+- commit_index: 34311
+- when: 2026-03-03T12:10:57Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images for multi-tenant path
-- checksum: 8372f496becf38246d36ddd6345b8083372ae1622ae362917d50a6cb2ca18520
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: c03e93cd338bdb28f1e635a7220f4c903b28a12fe4277ab0e3268652c80600c9
