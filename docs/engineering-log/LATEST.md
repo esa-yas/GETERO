@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34294
-- when: 2026-03-03T01:40:08Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34295
+- when: 2026-03-03T03:22:09Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: c8c53e2b97ea56af6466299e70eb472d4ddbaf36b0faca922f727496be53b9bf
+- kind: refactor
+- message: Consolidate entitlement checks across modules across packages
+- checksum: 4a9df4b39feb9c2dc04041bbf2c5fb2b8205335e9324003774683398842d958b
