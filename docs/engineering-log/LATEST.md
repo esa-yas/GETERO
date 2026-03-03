@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34309
-- when: 2026-03-03T11:54:32Z
+- commit_index: 34310
+- when: 2026-03-03T12:00:11Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub for multi-tenant path
-- checksum: a92819bf82d3ea02820c5a1864ae443ca6e3c7ac6f1ec8f4cdc82d6e251d9c2d
+- kind: chore
+- message: Bump infrastructure base images for multi-tenant path
+- checksum: 8372f496becf38246d36ddd6345b8083372ae1622ae362917d50a6cb2ca18520
