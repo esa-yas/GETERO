@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34312
-- when: 2026-03-03T12:26:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34313
+- when: 2026-03-03T12:40:45Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts behind feature flag
-- checksum: efe6bc2608a4c3f638341ea0f4615dd7f2f1acf6b5d21f3c61b9d595bc6aa8f4
+- kind: test
+- message: test: Add chaos suite for redis failover path (#8313)
+- checksum: e06e395c3579d25d42fbca9633ef22f994bde3e9f8f36eafd6b1e54865aac172
