@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34313
-- when: 2026-03-03T12:40:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34314
+- when: 2026-03-03T13:18:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path (#8313)
-- checksum: e06e395c3579d25d42fbca9633ef22f994bde3e9f8f36eafd6b1e54865aac172
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: 7999af7bc00970e75a5e7cf29553b4a0fd879d0ca10815ea60ccf7d617a7c37c
