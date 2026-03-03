@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34299
-- when: 2026-03-03T07:16:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34300
+- when: 2026-03-03T07:22:03Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts for multi-tenant path
-- checksum: 05acdd36c499a073b8479a9f6fd75d8ff75486db8183e7a361698bf310880ccc
+- kind: feat
+- message: Add mobile CRM customer list screens for multi-tenant path
+- checksum: c0af6f40b2f15abbd7e46743d167d9836370c57ed4e3e74e7ecc2bef1c4dca70
