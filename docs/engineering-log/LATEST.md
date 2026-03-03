@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34303
-- when: 2026-03-03T09:17:08Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34304
+- when: 2026-03-03T09:27:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints (#8303)
-- checksum: c057a8767020b49e7149bc08a8eab9527666cd4e2fddc0661d614ab8acfebfc4
+- kind: feat
+- message: Add bulk data export jobs with audit trail
+- checksum: bff3f05ba99343706815778a4af2746fd0225bf0e7f317cff90732313cb7682e
