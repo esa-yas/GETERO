@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34345
-- when: 2026-03-04T14:01:11Z
+- commit_index: 34346
+- when: 2026-03-04T15:37:55Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile for multi-tenant path
-- checksum: 935ceae11f6dc0e9baeee4defff9ea94db01de2c8963d713f273e0ff2f240a32
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team in API gateway
+- checksum: 4ce5aac65d2cce13e60e5d5b1637382104e02c408176b561c308337a04468b10
