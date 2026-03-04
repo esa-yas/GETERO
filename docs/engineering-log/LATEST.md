@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34352
-- when: 2026-03-04T20:12:51Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34353
+- when: 2026-03-04T20:55:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: 1228559363397b5202d452615100463953fb3a0d191bb46b3120dd0877593dd5
+- kind: test
+- message: Expand security regression pack for RBAC with better error codes
+- checksum: 1c0e2cc890a04d45496ce2232ac0c81038b9db20149950c16afc2a47c5473ae8
