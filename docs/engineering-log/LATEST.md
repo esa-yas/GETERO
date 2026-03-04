@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34334
-- when: 2026-03-04T09:42:05Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34335
+- when: 2026-03-04T09:45:45Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile across packages
-- checksum: d9a3d09640d59f8955c8ef4783bf84298de34edd97ce587ab08772996ac41005
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow
+- checksum: 57242234efbd8c54a7888b9b172347c22aea96591a27bb357db6aef2b6d0a5b7
