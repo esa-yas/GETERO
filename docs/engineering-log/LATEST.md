@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34327
-- when: 2026-03-03T22:46:45Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34328
+- when: 2026-03-04T03:06:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation in API gateway
-- checksum: 6c1e23bff3a8cfc2679beac7bfad49a794b9b153051aa2251ca662b574809652
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 3847666bf5e53c2634a2c502a27c3cc94a264595872622b120d5bae9107b2d27
