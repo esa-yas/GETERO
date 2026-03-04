@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34348
-- when: 2026-03-04T16:42:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34349
+- when: 2026-03-04T16:55:56Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: 0c8316caa958685a1126ceb083a534f5ae86c4ae95acbe0ade5008d3d4377b34
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: 54072f0e833da31bf68710ebb7904f19e31617e36181c858c24414dfa6a91912
