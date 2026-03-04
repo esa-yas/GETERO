@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34344
-- when: 2026-03-04T13:15:31Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34345
+- when: 2026-03-04T14:01:11Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage across packages
-- checksum: 220e2116575ed0af1e93fc3666d9d3fc0f22f39a9c14458a45e1de6ae924f174
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile for multi-tenant path
+- checksum: 935ceae11f6dc0e9baeee4defff9ea94db01de2c8963d713f273e0ff2f240a32
