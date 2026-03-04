@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34349
-- when: 2026-03-04T16:55:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34350
+- when: 2026-03-04T18:24:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: 54072f0e833da31bf68710ebb7904f19e31617e36181c858c24414dfa6a91912
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 82168286f9690e1db9ae427c1df325b16050c8bb3a83aea38f86690ac57d3d5f
