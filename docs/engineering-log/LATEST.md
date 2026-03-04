@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34329
-- when: 2026-03-04T03:41:40Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34330
+- when: 2026-03-04T07:24:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 57cd55af878be5eaa46178617288adb6b558d0c73ed18b5b80cd431c0e2bf077
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail behind feature flag
+- checksum: 6c280d5b2db5dd0f1514a1699ac65a99f78b43943860329b99ef46f7fd01254e
