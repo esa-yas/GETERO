@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34374
-- when: 2026-03-05T14:13:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34375
+- when: 2026-03-05T16:00:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings (#8374)
-- checksum: 14ae3ff6086b8bd3edf6235f47a1a103f79e795fd3738a340c507eef5f3f28bd
+- kind: security
+- message: security: Add virus-scan hook interface for uploads across packages
+- checksum: 9b50499ed92e4335e90bf643abf38d8488770373be3743b502514037e9b1e466
