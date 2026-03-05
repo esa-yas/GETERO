@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34353
-- when: 2026-03-04T20:55:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34354
+- when: 2026-03-05T04:58:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: 1c0e2cc890a04d45496ce2232ac0c81038b9db20149950c16afc2a47c5473ae8
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus (#8354)
+- checksum: 6ea9c7bbc3342e32552bc0b16ea8d7c7f763bbce35f81460d8df700f8235004b
