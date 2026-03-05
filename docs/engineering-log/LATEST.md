@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34360
-- when: 2026-03-05T08:37:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34361
+- when: 2026-03-05T08:38:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints with better error codes
-- checksum: 1d6cce05cb11eef2fc3a9769cb6f85736acbb75e649737cd789c92c755e4438f
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 46bdf7e980a22653a8949e2a478c87f1ce4158ffd1b85e894b4776138ca3034b
