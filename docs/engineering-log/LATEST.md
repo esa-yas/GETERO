@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34362
-- when: 2026-03-05T09:46:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34363
+- when: 2026-03-05T10:20:42Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 in API gateway
-- checksum: 3507fd7362648b8efcac43016dd1b2e7a2abd759814dd5718a20509534b2e9ba
+- kind: docs
+- message: Clarify simulated timeline educational notice across packages
+- checksum: 7a0ad72de2b88011d87270ccb5b6abe8a2cbd79ce0bb66b0dec18037149ad79d
