@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34375
-- when: 2026-03-05T16:00:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34376
+- when: 2026-03-05T18:13:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: security
-- message: security: Add virus-scan hook interface for uploads across packages
-- checksum: 9b50499ed92e4335e90bf643abf38d8488770373be3743b502514037e9b1e466
+- message: security: Strengthen tenant isolation integration tests with better error codes
+- checksum: 707b085b5d902bfe00ad9f33aa1af2b440d4e2204af107dc654202e06bce0c9f
