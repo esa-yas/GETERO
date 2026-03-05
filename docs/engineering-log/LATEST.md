@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34356
-- when: 2026-03-05T07:06:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34357
+- when: 2026-03-05T07:31:26Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors across packages
-- checksum: 9222afd8f308b95b25af55f13abf70f4c47348af159f1785091b94f9bb64e3dd
+- kind: security
+- message: security: Strengthen tenant isolation integration tests with better error codes
+- checksum: fa91c3a26cc18e12e6543505d0b93f604fc87715c5fe70630026202e69998ab6
