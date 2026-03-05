@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34373
-- when: 2026-03-05T12:33:07Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34374
+- when: 2026-03-05T14:13:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: c96e0e43c45431472b65074521948cf5aa88dbb918dd91af32698bb13b5c9441
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings (#8374)
+- checksum: 14ae3ff6086b8bd3edf6235f47a1a103f79e795fd3738a340c507eef5f3f28bd
