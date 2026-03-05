@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34354
-- when: 2026-03-05T04:58:14Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34355
+- when: 2026-03-05T06:06:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus (#8354)
-- checksum: 6ea9c7bbc3342e32552bc0b16ea8d7c7f763bbce35f81460d8df700f8235004b
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 66660b7c0abf2039bac00375ec510f9b93ec9a0e19663cbcb8602956fa48e7d9
