@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34369 / 37897
+Progress: 34370 / 37897
 
-- `2026-03-04T07:24:42Z` — **Riley Brooks**: feat: Add bulk data export jobs with audit trail behind feature flag
 - `2026-03-04T07:52:03Z` — **Riley Brooks**: feat: Add certificate PDF render pipeline hooks after incident review
 - `2026-03-04T08:48:19Z` — **Amira Hassan**: feat: Add chaos testing hooks for notification bus for multi-tenant path
 - `2026-03-04T09:10:42Z` — **Amira Hassan**: Refresh dependency audit suppressions
@@ -44,3 +43,4 @@ Progress: 34369 / 37897
 - `2026-03-05T10:45:51Z` — **Diego Alvarez**: fix: Fix Flutter secure storage wipe on logout
 - `2026-03-05T10:53:34Z` — **Theo Martin**: Add multi-region failover documentation with better error codes
 - `2026-03-05T11:11:51Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout
+- `2026-03-05T11:51:35Z` — **Ava Chen**: Fix export job memory spike on large tenants
