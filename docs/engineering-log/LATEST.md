@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34377
-- when: 2026-03-05T18:16:59Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34378
+- when: 2026-03-05T20:02:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming with better error codes
-- checksum: 5e95a5d11ca75527e9c582787251c435db4904f4484c9d2f883d7339ba1d8398
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow
+- checksum: 0e30dcf4ffbdb927f3c1185f9118dd6d9d034f7d2624ce9c3fd151934d001cbe
