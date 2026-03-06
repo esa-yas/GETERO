@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34387 / 37897
+Progress: 34388 / 37897
 
-- `2026-03-04T16:42:28Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-03-04T16:55:56Z` — **Grace Osei**: perf: Improve CDN cache headers for web assets for multi-tenant path
 - `2026-03-04T18:24:55Z` — **Theo Martin**: Fix animation jank on analytics charts
 - `2026-03-04T20:06:42Z` — **Diego Alvarez**: Strengthen tenant isolation integration tests (#8351)
@@ -44,3 +43,4 @@ Progress: 34387 / 37897
 - `2026-03-06T08:45:17Z` — **Amira Hassan**: Add e2e smoke for production compose profile
 - `2026-03-06T09:07:27Z` — **Riley Brooks**: Update CODEOWNERS for mobile team
 - `2026-03-06T09:59:26Z` — **Priya Nair**: refactor: Normalize observability label cardinality (#8387)
+- `2026-03-06T10:02:43Z` — **Leo Petrov**: Clarify simulated timeline educational notice behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34387
-- when: 2026-03-06T09:59:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34388
+- when: 2026-03-06T10:02:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality (#8387)
-- checksum: 8335c489fa2ca4cc19c2643b0bd2e021bdf45e5af68788fb123dafa3938313d2
+- kind: docs
+- message: Clarify simulated timeline educational notice behind feature flag
+- checksum: af8769a8e3030a0fdc3b8ce02d4ec866299bf0859955988b4c72fdadcd943630
