@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34388
-- when: 2026-03-06T10:02:43Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34389
+- when: 2026-03-06T10:14:39Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice behind feature flag
-- checksum: af8769a8e3030a0fdc3b8ce02d4ec866299bf0859955988b4c72fdadcd943630
+- kind: feat
+- message: Add Flutter mobile authentication flow across packages
+- checksum: 8c30ace6a21554be01c4fa38d8ea8667bc8ee109cd5d27d4a9292193bfd3f479
