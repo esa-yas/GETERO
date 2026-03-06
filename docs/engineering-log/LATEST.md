@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34381
-- when: 2026-03-06T07:31:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34382
+- when: 2026-03-06T07:36:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: f66071d36dc4953be5df24159396f3c5ef3fc14c3f583da7ca388327a81dcaec
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 5025d1df3ce1b8ace940ac737b947cccfaead48fc68b305f11b984e8f4095244
