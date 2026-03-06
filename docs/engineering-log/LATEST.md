@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34396
-- when: 2026-03-06T15:31:30Z
+- commit_index: 34397
+- when: 2026-03-06T18:37:06Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants with better error codes
-- checksum: bef798b061056da9d5cce33874ea537bf5e0d4b0d10fa66cd48f8aa04f60876d
+- kind: test
+- message: Add chaos suite for redis failover path for multi-tenant path
+- checksum: a679f5b723e9c35381b2da77ed69d95c7081b0c5635484122c383cd712546d01
