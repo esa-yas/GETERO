@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34397
-- when: 2026-03-06T18:37:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34398
+- when: 2026-03-06T19:29:05Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path for multi-tenant path
-- checksum: a679f5b723e9c35381b2da77ed69d95c7081b0c5635484122c383cd712546d01
+- kind: docs
+- message: docs: Improve operator runbooks for incident response with better error codes
+- checksum: 7f7eb6a2d78461d00011958939aad3cb34c4550f1db7f20847d7c8f1a72eac5b
