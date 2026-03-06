@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34385
-- when: 2026-03-06T08:45:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34386
+- when: 2026-03-06T09:07:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile
-- checksum: 297c77ec163d986afd361e55235918a6f0b64652656da050221b2991987c54dc
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: f8b1a2038b3bf7345b8173560762d339412a827625b41d85a14a9f2f7f14e70e
