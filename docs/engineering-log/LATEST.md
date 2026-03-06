@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34389
-- when: 2026-03-06T10:14:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34390
+- when: 2026-03-06T10:37:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow across packages
-- checksum: 8c30ace6a21554be01c4fa38d8ea8667bc8ee109cd5d27d4a9292193bfd3f479
+- kind: chore
+- message: chore: Bump infrastructure base images (#8390)
+- checksum: e388ea9ef6b62ffb4f5ee70c7d797e7f785721ea2936ccc20cb1ba5cb736661a
