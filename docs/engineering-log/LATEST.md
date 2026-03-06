@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34395
-- when: 2026-03-06T15:08:07Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34396
+- when: 2026-03-06T15:31:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: f299d214c202fd2c6d2c7c8956d3d4a40336a6e57b0175f804e6e96dd336f4d4
+- kind: fix
+- message: Fix export job memory spike on large tenants with better error codes
+- checksum: bef798b061056da9d5cce33874ea537bf5e0d4b0d10fa66cd48f8aa04f60876d
