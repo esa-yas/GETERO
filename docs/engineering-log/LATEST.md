@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34392
-- when: 2026-03-06T11:57:05Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34393
+- when: 2026-03-06T12:12:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: b344db6eef3124ac72b337aeb7bbadfdcd174040f0f8d98239a3cfc8f00c7c87
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI behind feature flag
+- checksum: 8a5d50cf6d4339c2a3be72687842ac9fcb9923a7daf70ecff0e282fce1f5c2f0
