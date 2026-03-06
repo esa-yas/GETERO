@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34382
-- when: 2026-03-06T07:36:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34383
+- when: 2026-03-06T07:54:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: 5025d1df3ce1b8ace940ac737b947cccfaead48fc68b305f11b984e8f4095244
+- message: Add chaos suite for redis failover path
+- checksum: f9e1b8ec5daf1d408513fcc1f73aefc049e85be1256800a3cfae3d1f9eea0b94
