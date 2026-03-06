@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34391
-- when: 2026-03-06T11:45:59Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34392
+- when: 2026-03-06T11:57:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: c76e8e97c532ea1fffc626887e83b6a867666876e41813fa48d0a1fed905ed42
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: b344db6eef3124ac72b337aeb7bbadfdcd174040f0f8d98239a3cfc8f00c7c87
