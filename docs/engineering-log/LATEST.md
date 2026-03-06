@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34386
-- when: 2026-03-06T09:07:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34387
+- when: 2026-03-06T09:59:26Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: f8b1a2038b3bf7345b8173560762d339412a827625b41d85a14a9f2f7f14e70e
+- kind: refactor
+- message: refactor: Normalize observability label cardinality (#8387)
+- checksum: 8335c489fa2ca4cc19c2643b0bd2e021bdf45e5af68788fb123dafa3938313d2
