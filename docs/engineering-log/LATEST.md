@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34384
-- when: 2026-03-06T08:10:42Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34385
+- when: 2026-03-06T08:45:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#8384)
-- checksum: 44d210382103276f5a68baeceb39033c143442fec6caa40e9351a5ba852573c1
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 297c77ec163d986afd361e55235918a6f0b64652656da050221b2991987c54dc
