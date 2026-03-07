@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34398
-- when: 2026-03-06T19:29:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34399
+- when: 2026-03-07T01:14:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response with better error codes
-- checksum: 7f7eb6a2d78461d00011958939aad3cb34c4550f1db7f20847d7c8f1a72eac5b
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack in API gateway
+- checksum: 54baf35e1cab2c739f843bb15a584e22ea1f739a0851b523185f90d54b4e3732
