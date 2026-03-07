@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34399
-- when: 2026-03-07T01:14:35Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34400
+- when: 2026-03-07T08:48:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack in API gateway
-- checksum: 54baf35e1cab2c739f843bb15a584e22ea1f739a0851b523185f90d54b4e3732
+- kind: chore
+- message: Refresh dependency audit suppressions (#8400)
+- checksum: beadf42c28b6629ec83cc78edb495495a3742a185f0c78a294b5ae5862d6471d
