@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34409
-- when: 2026-03-07T20:59:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34410
+- when: 2026-03-07T21:15:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies after incident review
-- checksum: 9978add21ce6dff3f6332f7368e1e1f19649bb2e47137310c405ac8870fa9e97
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints after incident review
+- checksum: ec06d88f6ba9a4f59f6aefc40f142466347d9524970f7480aec0e9e0951539a6
