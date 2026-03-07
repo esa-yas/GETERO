@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34405
-- when: 2026-03-07T14:35:06Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34406
+- when: 2026-03-07T17:51:04Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost
-- checksum: 21a14411d7557da4a1a743065dc8646a73f0fa0b32157741ca7c55fa8d081170
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: 5fd6cb9b014572bf7abdd6bc8ea92b31797c0dab33b2d1d52f11759d3e3dd585
