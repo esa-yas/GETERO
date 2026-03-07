@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34407
-- when: 2026-03-07T19:16:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34408
+- when: 2026-03-07T20:19:31Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests for multi-tenant path
-- checksum: dbc15c8d018878bf418d746609e7ee01d10bec702d75c51b70081e8a27e2aee8
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 9df8cb35371c6460e04f06751d3396bf14d60360e7dd28bbe653254d3b6b5ca7

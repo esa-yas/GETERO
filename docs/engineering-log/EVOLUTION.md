@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34407 / 37897
+Progress: 34408 / 37897
 
-- `2026-03-05T10:53:34Z` — **Theo Martin**: Add multi-region failover documentation with better error codes
 - `2026-03-05T11:11:51Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout
 - `2026-03-05T11:51:35Z` — **Ava Chen**: Fix export job memory spike on large tenants
 - `2026-03-05T12:01:14Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34407 / 37897
 - `2026-03-07T14:35:06Z` — **Amira Hassan**: Reduce mobile startup frame cost
 - `2026-03-07T17:51:04Z` — **Theo Martin**: feat: Add multi-region failover documentation
 - `2026-03-07T19:16:23Z` — **Diego Alvarez**: Strengthen tenant isolation integration tests for multi-tenant path
+- `2026-03-07T20:19:31Z` — **Amira Hassan**: Fix SCIM patch merge for nested attributes
