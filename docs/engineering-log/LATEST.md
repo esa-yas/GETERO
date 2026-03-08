@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34420
-- when: 2026-03-08T16:59:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34421
+- when: 2026-03-08T21:15:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: dd9657a1d322a528d1d07bed5de6bd3b2ae02afcaaafa92c6191e42592ef45ea
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#8421)
+- checksum: 1bbf6066d8b730e48cde1b72baa78db4d23e5f431e54275210992de798683d8c
