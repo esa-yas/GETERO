@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34411
-- when: 2026-03-07T21:31:47Z
+- commit_index: 34412
+- when: 2026-03-08T02:14:59Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images (#8411)
-- checksum: 0e187149469c37c56e6dabb2573ae0a7f5cd891d5ff601e8d631d787ea62dc6f
+- kind: test
+- message: Add e2e smoke for production compose profile after incident review
+- checksum: e92ec064dd4c75e2c98e29d25ee990bb39ec74b62947cbff2929bf6ecd263aed

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34411 / 37897
+Progress: 34412 / 37897
 
-- `2026-03-05T12:21:38Z` — **Marcus Webb**: Fix mobile deep-link auth redirect with better error codes
 - `2026-03-05T12:33:07Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect after incident review
 - `2026-03-05T14:13:55Z` — **Kai Nakamura**: feat: Add advanced SSO OIDC enterprise mappings (#8374)
 - `2026-03-05T16:00:17Z` — **Marcus Webb**: security: Add virus-scan hook interface for uploads across packages
@@ -44,3 +43,4 @@ Progress: 34411 / 37897
 - `2026-03-07T20:59:09Z` — **Hannah Lind**: feat: Add session device management policies after incident review
 - `2026-03-07T21:15:54Z` — **Jonah Blake**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-03-07T21:31:47Z` — **Jonah Blake**: chore: Bump infrastructure base images (#8411)
+- `2026-03-08T02:14:59Z` — **Jonah Blake**: Add e2e smoke for production compose profile after incident review
