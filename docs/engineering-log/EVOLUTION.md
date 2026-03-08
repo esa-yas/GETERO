@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34413 / 37897
+Progress: 34414 / 37897
 
-- `2026-03-05T14:13:55Z` — **Kai Nakamura**: feat: Add advanced SSO OIDC enterprise mappings (#8374)
 - `2026-03-05T16:00:17Z` — **Marcus Webb**: security: Add virus-scan hook interface for uploads across packages
 - `2026-03-05T18:13:59Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests with better error codes
 - `2026-03-05T18:16:59Z` — **Elena Rossi**: Optimize large-tenant CRM export streaming with better error codes
@@ -44,3 +43,4 @@ Progress: 34413 / 37897
 - `2026-03-07T21:31:47Z` — **Jonah Blake**: chore: Bump infrastructure base images (#8411)
 - `2026-03-08T02:14:59Z` — **Jonah Blake**: Add e2e smoke for production compose profile after incident review
 - `2026-03-08T06:24:50Z` — **Jonah Blake**: fix: Fix Flutter secure storage wipe on logout with better error codes
+- `2026-03-08T08:10:07Z` — **Grace Osei**: Fix duplicate push notification delivery (#8414)
