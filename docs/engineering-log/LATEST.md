@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34438
-- when: 2026-03-09T13:08:59Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34439
+- when: 2026-03-09T14:11:27Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: perf
-- message: perf: Tune connection pools under peak load across packages
-- checksum: 916014fc64b17ae3d2117e0722b62a24cd1d3388ca846e27d101652822e086bd
+- message: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: ef768d2c4e0c5809099c01ace29d9487240e226705ae34ef5a0dcaf02190adbb
