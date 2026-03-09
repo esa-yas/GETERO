@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34446
-- when: 2026-03-09T18:28:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34447
+- when: 2026-03-09T19:26:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts behind feature flag
-- checksum: 604af2772a38ed6cfcb1c1880cb27db97f0a75a8068740604ddcd9b5650361d6
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: 3081b7fc549683ff20ee418c92b504c57bb892be89ca0d521d43bb3a1124a178
