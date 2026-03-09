@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34423
-- when: 2026-03-09T03:42:09Z
+- commit_index: 34424
+- when: 2026-03-09T03:51:22Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints behind feature flag
-- checksum: a633de0005e2ed59ffbb54156bf9cce03ba4695afbc7b61dd28e9c14716e555f
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 3ddb56cc91670c42db6e82a018951b75b8024403de37aeb926e80a3991e43b80
