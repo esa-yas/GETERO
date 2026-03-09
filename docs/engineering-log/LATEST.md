@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34432
-- when: 2026-03-09T08:45:58Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34433
+- when: 2026-03-09T09:51:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation after incident review
-- checksum: b317a3221c9ec806cd42a441fa1a8d202608e419e823cb0d6e0790aaa54b1948
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#8433)
+- checksum: 629f0bb5734d0c26e5836fe6676e9d13a102c9dbc11b1c406c602d73b878fb13
