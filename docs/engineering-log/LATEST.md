@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34433
-- when: 2026-03-09T09:51:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34434
+- when: 2026-03-09T10:43:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#8433)
-- checksum: 629f0bb5734d0c26e5836fe6676e9d13a102c9dbc11b1c406c602d73b878fb13
+- kind: feat
+- message: Add bulk data export jobs with audit trail across packages
+- checksum: cc3dc03a7421642822fd7f4cc7223574c015898deb7bd2ed08aa8514eb98d94c
