@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34439
-- when: 2026-03-09T14:11:27Z
+- commit_index: 34440
+- when: 2026-03-09T15:16:22Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: perf
-- message: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: ef768d2c4e0c5809099c01ace29d9487240e226705ae34ef5a0dcaf02190adbb
+- message: Shard audit log partitions by month in API gateway
+- checksum: 252a068a44f9ed475846c4021b2252a053ea6f92dd51a387c52133d5325f4ea3
