@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34435
-- when: 2026-03-09T10:48:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34436
+- when: 2026-03-09T11:11:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 0dc904982c27a98e98a1b2a5bbdb8130fbd4d3e8ed3a371198a4abce831323b9
+- kind: security
+- message: Enforce step-up auth for role elevation with better error codes
+- checksum: 0b905eb2f06b4604cd7d0310f821630514b732199b2c0d84d313d8c56f2f63d7
