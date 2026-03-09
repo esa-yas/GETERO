@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34429
-- when: 2026-03-09T08:09:16Z
+- commit_index: 34430
+- when: 2026-03-09T08:14:03Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules behind feature flag
-- checksum: 9debe11e46f3c63dc375ed91069640619a51776e6da50479fd0b790690e39efe
+- kind: fix
+- message: Fix duplicate push notification delivery behind feature flag
+- checksum: faf8e64aa2278a1d6ba15fe37cda8fb2953bd2f9a9a18453d07422b40c80743d
