@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34436
-- when: 2026-03-09T11:11:37Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34437
+- when: 2026-03-09T12:24:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation with better error codes
-- checksum: 0b905eb2f06b4604cd7d0310f821630514b732199b2c0d84d313d8c56f2f63d7
+- kind: chore
+- message: chore: Align semantic version to 4.0.0
+- checksum: e5ea8e3f9d385d6a713aff610a3332a6a3935748b9aef62ee2cd8f73c2970fde
