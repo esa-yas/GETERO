@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34469 / 37897
+Progress: 34470 / 37897
 
-- `2026-03-09T08:14:03Z` — **Grace Osei**: Fix duplicate push notification delivery behind feature flag
 - `2026-03-09T08:41:28Z` — **Jonah Blake**: Update CODEOWNERS for mobile team behind feature flag
 - `2026-03-09T08:45:58Z` — **Jonah Blake**: security: Enforce step-up auth for role elevation after incident review
 - `2026-03-09T09:51:12Z` — **Priya Nair**: chore: Refresh dependency audit suppressions (#8433)
@@ -44,3 +43,4 @@ Progress: 34469 / 37897
 - `2026-03-10T13:57:14Z` — **Amira Hassan**: perf: Optimize large-tenant CRM export streaming across packages
 - `2026-03-10T15:31:42Z` — **Leo Petrov**: refactor: Normalize observability label cardinality (#8468)
 - `2026-03-10T16:38:30Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints after incident review
+- `2026-03-10T18:09:25Z` — **Sofia Park**: feat: Add mobile CRM customer list screens behind feature flag

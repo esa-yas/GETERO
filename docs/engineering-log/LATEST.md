@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34469
-- when: 2026-03-10T16:38:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34470
+- when: 2026-03-10T18:09:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints after incident review
-- checksum: e29cff84f468ae0769816c9f103b0934fee1602b7e9489399c792015a6df3307
+- kind: feat
+- message: feat: Add mobile CRM customer list screens behind feature flag
+- checksum: 912303170960608e5017222cbb386c7eac2fec95f542ae58a273a83f43fe2495
