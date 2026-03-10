@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34463
-- when: 2026-03-10T10:31:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34464
+- when: 2026-03-10T12:49:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards for multi-tenant path
-- checksum: 6305ee59b0c79578198f99cf0d3fa82345ef0765ae105e50f8e7249e507523a3
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#8464)
+- checksum: 47de0fa1e270614f5783e1e207ddfd4f04b1f8668cd1548e10c0f1dcd0b6e89d
