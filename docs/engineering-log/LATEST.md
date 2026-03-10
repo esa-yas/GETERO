@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34471
-- when: 2026-03-10T19:02:12Z
+- commit_index: 34472
+- when: 2026-03-10T19:03:03Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 2a540d4fe1e1640ec906e3c5783bcb2bc9e4a291a7a13a0c8e907ad7ebe0c35f
+- kind: feat
+- message: Add certificate PDF render pipeline hooks across packages
+- checksum: 89192e8cea923f5c27c0b1de7b0b170d1eb1983d02882fa75640230e342350f0
