@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34467
-- when: 2026-03-10T13:57:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34468
+- when: 2026-03-10T15:31:42Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming across packages
-- checksum: 01966188fe1898c958256203784c421b6de805cd6a4f7c0717b19ce247175777
+- kind: refactor
+- message: refactor: Normalize observability label cardinality (#8468)
+- checksum: 1e0cd91661c861e90517f65237107b9190d1a8d5255ea30f2915d6ac0a5974db
