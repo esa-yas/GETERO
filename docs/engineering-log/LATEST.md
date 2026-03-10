@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34454
-- when: 2026-03-10T01:15:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34455
+- when: 2026-03-10T04:38:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process with better error codes
-- checksum: b233ec7494464755cfd592cf5cea67d7acba64bc5ac077f2ef55d00d36711f01
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: 18790d0f9ba6304e971b7fdb238c3f17f8f5d28c616c81d028472f744a4be5db
