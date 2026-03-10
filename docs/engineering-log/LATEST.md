@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34472
-- when: 2026-03-10T19:03:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34473
+- when: 2026-03-10T19:43:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks across packages
-- checksum: 89192e8cea923f5c27c0b1de7b0b170d1eb1983d02882fa75640230e342350f0
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
+- checksum: a837209f1c0ad115f8155d90f37b4775d33b61ce76dd7999db34cdd020d841ef
