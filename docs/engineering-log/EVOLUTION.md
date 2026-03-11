@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34499 / 37897
+Progress: 34500 / 37897
 
-- `2026-03-10T09:11:28Z` — **Noah Okonkwo**: perf: Optimize large-tenant CRM export streaming
 - `2026-03-10T09:18:03Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes across packages
 - `2026-03-10T09:42:33Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes (#8462)
 - `2026-03-10T10:31:44Z` — **Grace Osei**: Add mobile offline cache for task boards for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34499 / 37897
 - `2026-03-11T16:43:42Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout
 - `2026-03-11T17:17:17Z` — **Theo Martin**: test: Add chaos suite for redis failover path
 - `2026-03-11T17:22:07Z` — **Kai Nakamura**: perf: Tune connection pools under peak load behind feature flag
+- `2026-03-11T17:25:41Z` — **Marcus Webb**: Add Flutter mobile authentication flow (#8500)
