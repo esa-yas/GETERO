@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34488
-- when: 2026-03-11T11:44:23Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34489
+- when: 2026-03-11T13:32:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: docs
-- message: Document mobile release signing process after incident review
-- checksum: 3d9a966e43f92d1166c1b21053adc69ec7046d951b755de7cef36b89bd9b3b49
+- message: docs: Improve operator runbooks for incident response behind feature flag
+- checksum: e7862b7da86bd57162ff91acb13efd2c5109c564177870974217267811891ee8
