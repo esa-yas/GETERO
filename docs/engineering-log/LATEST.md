@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34487
-- when: 2026-03-11T11:38:13Z
+- commit_index: 34488
+- when: 2026-03-11T11:44:23Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 5f49c8c90392b8372b3e6b88dabe7e06df18b58986f7248d874a06859473a53d
+- kind: docs
+- message: Document mobile release signing process after incident review
+- checksum: 3d9a966e43f92d1166c1b21053adc69ec7046d951b755de7cef36b89bd9b3b49
