@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34481
-- when: 2026-03-11T07:11:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34482
+- when: 2026-03-11T08:04:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images (#8481)
-- checksum: 93eb26abe6343228e68153396c0148de4ca2c4e94cb738bf3de8b3e2912dc3ef
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 6c4473bdfa5dd8ec5c22cfafc9eea5fccb260c70ba1e3c1a51fbf07ddc0a372f
