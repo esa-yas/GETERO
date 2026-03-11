@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34483 / 37897
+Progress: 34484 / 37897
 
-- `2026-03-09T17:48:10Z` — **Theo Martin**: chore: Align semantic version to 4.0.0 after incident review
 - `2026-03-09T18:25:04Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets with better error codes
 - `2026-03-09T18:28:45Z` — **Riley Brooks**: Fix animation jank on analytics charts behind feature flag
 - `2026-03-09T19:26:43Z` — **Leo Petrov**: feat: Add certificate PDF render pipeline hooks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34483 / 37897
 - `2026-03-11T07:11:54Z` — **Leo Petrov**: chore: Bump infrastructure base images (#8481)
 - `2026-03-11T08:04:09Z` — **Sofia Park**: Add contract tests for SCIM endpoints
 - `2026-03-11T08:12:56Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards with better error codes
+- `2026-03-11T08:44:03Z` — **Leo Petrov**: Upgrade Flutter SDK constraints
