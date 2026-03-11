@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34477
-- when: 2026-03-10T20:43:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34478
+- when: 2026-03-11T00:35:57Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: b9c6496c20233122964b3e5c17aeb922c7e156b742328d091e7d772e08c6dbfe
+- message: feat: Add mobile AI assistant chat UI with better error codes
+- checksum: 384bbf1197a7a330f8fce3bf775b60dd57ef7fd31b29f39cccf9ff1ceee420f8
