@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34506 / 37897
+Progress: 34507 / 37897
 
-- `2026-03-10T13:57:14Z` — **Amira Hassan**: perf: Optimize large-tenant CRM export streaming across packages
 - `2026-03-10T15:31:42Z` — **Leo Petrov**: refactor: Normalize observability label cardinality (#8468)
 - `2026-03-10T16:38:30Z` — **Diego Alvarez**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-03-10T18:09:25Z` — **Sofia Park**: feat: Add mobile CRM customer list screens behind feature flag
@@ -44,3 +43,4 @@ Progress: 34506 / 37897
 - `2026-03-11T20:10:33Z` — **Noah Okonkwo**: chore: Update CODEOWNERS for mobile team
 - `2026-03-11T20:26:47Z` — **Ava Chen**: docs: Finalize production readiness guide
 - `2026-03-11T20:34:04Z` — **Riley Brooks**: Document mobile release signing process with better error codes
+- `2026-03-11T23:35:13Z` — **Riley Brooks**: refactor: Simplify release train documentation structure
