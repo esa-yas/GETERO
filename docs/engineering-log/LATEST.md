@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34505
-- when: 2026-03-11T20:26:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34506
+- when: 2026-03-11T20:34:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: c33f0c3063a9c1ae5efc14fe0cca2774471c890b121ff299532e2805fbd1f542
+- message: Document mobile release signing process with better error codes
+- checksum: 3b8ceba52931f01e152855f4f9d832240e58e00de8df1eb90e14ef21a068343c
