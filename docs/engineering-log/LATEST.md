@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34484
-- when: 2026-03-11T08:44:03Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34485
+- when: 2026-03-11T10:01:37Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: 65504bf5480dbf7a6f1a2aaebb61391d274d462b5303a4b81b4b03afb972ed0b
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 77c7d7a9d82a2ba79f40adbeb8ef84e6a4e053a82511c379c2d0a22713253e9f
