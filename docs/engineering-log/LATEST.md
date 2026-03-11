@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34502
-- when: 2026-03-11T18:52:19Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34503
+- when: 2026-03-11T20:03:19Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage across packages
-- checksum: 64ddbe2abd92a2ce6ee781ed21b1eaf15c1d9cbed7ea0d03b96c8549c3689b7c
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: 67526e07c627113900de406e4856d67326010383252e16c46c32ab08b72e7327
