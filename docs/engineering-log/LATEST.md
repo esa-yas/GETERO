@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34486
-- when: 2026-03-11T11:23:11Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34487
+- when: 2026-03-11T11:38:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens for multi-tenant path
-- checksum: c720c64783837a023e5562e0452785c0ab18a6a585a14c91a13b5c48cbe7c3db
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 5f49c8c90392b8372b3e6b88dabe7e06df18b58986f7248d874a06859473a53d
