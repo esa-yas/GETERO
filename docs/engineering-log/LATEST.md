@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34478
-- when: 2026-03-11T00:35:57Z
+- commit_index: 34479
+- when: 2026-03-11T04:42:24Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI with better error codes
-- checksum: 384bbf1197a7a330f8fce3bf775b60dd57ef7fd31b29f39cccf9ff1ceee420f8
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect after incident review
+- checksum: e9ac70e8f83b721672ee446abf3611915a4bfaa6b8d0d1ae6c7661e846877414
