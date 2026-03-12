@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34511
-- when: 2026-03-12T06:21:51Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34512
+- when: 2026-03-12T07:04:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images after incident review
-- checksum: 8e37aedd31523fd304265d8952e171e176a166ec684f7aefb152eb9d5f4c7494
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 92b7de2e7ee2cec5c398de6a0e09899d7e08ccd396b0186399ec15338c7ebdce

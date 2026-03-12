@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34511 / 37897
+Progress: 34512 / 37897
 
-- `2026-03-10T19:03:03Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks across packages
 - `2026-03-10T19:43:38Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
 - `2026-03-10T19:47:42Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout
 - `2026-03-10T19:53:55Z` — **Amira Hassan**: feat: Add mobile offline cache for task boards for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34511 / 37897
 - `2026-03-12T05:26:01Z` — **Theo Martin**: Improve CDN cache headers for web assets behind feature flag
 - `2026-03-12T06:14:23Z` — **Theo Martin**: Add mobile AI assistant chat UI
 - `2026-03-12T06:21:51Z` — **Sofia Park**: chore: Bump infrastructure base images after incident review
+- `2026-03-12T07:04:39Z` — **Marcus Webb**: Fix SCIM patch merge for nested attributes for multi-tenant path
