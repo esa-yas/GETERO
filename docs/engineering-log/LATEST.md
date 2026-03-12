@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34526
-- when: 2026-03-12T13:08:39Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34527
+- when: 2026-03-12T14:15:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: 0a6c1f55435cd8df189ebcb761afc7895c4c265ef4dd0b2f5a1534810f765548
+- kind: perf
+- message: Reduce mobile startup frame cost
+- checksum: cef3ffdbb45058490d201aabe3a7476469976a7912a93eb38cd4535a941b4ccb
