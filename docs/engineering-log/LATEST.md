@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34507
-- when: 2026-03-11T23:35:13Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34508
+- when: 2026-03-12T01:37:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 5535bb458099e55563ce99e2ac256f815d028f44a88d9c88d740f160371713d3
+- message: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 53d6d570010c9974014ea084099c5875b08a2ee2c9b79abb4db7e9b7fe610867
