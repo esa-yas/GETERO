@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34510
-- when: 2026-03-12T06:14:23Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34511
+- when: 2026-03-12T06:21:51Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: af2c6d2cca76d17bece02e8de1f53bcdee35f7b80246fdccbfd73ce53c1fbaf1
+- kind: chore
+- message: chore: Bump infrastructure base images after incident review
+- checksum: 8e37aedd31523fd304265d8952e171e176a166ec684f7aefb152eb9d5f4c7494
