@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34529
-- when: 2026-03-12T15:15:34Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34530
+- when: 2026-03-12T15:46:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path after incident review
-- checksum: 03d6a84c20a91723f6bd0c3ed4d71ed486b604095ce7863f0b46419adee6595c
+- kind: docs
+- message: docs: Finalize production readiness guide with better error codes
+- checksum: 2aa1cc5f462da2c0cff4c1e6deeed378d7b3b231e88f36e6afbfbe6398a35cf5
