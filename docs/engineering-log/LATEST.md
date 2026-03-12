@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34518
-- when: 2026-03-12T09:02:12Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34519
+- when: 2026-03-12T09:37:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow after incident review
-- checksum: 182838ffbc4918d4e2ea2e049ef3aa0f1d1792eae570dd8fbaf4cdd54923192d
+- kind: security
+- message: Rotate example secrets and document vault usage with better error codes
+- checksum: 4f611b9288f207ceff9c1e2aad4c990fc9823c753704fb8ea04ac1281fb85288
