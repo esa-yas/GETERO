@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34512 / 37897
+Progress: 34513 / 37897
 
-- `2026-03-10T19:43:38Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
 - `2026-03-10T19:47:42Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout
 - `2026-03-10T19:53:55Z` — **Amira Hassan**: feat: Add mobile offline cache for task boards for multi-tenant path
 - `2026-03-10T20:39:08Z` — **Riley Brooks**: chore: Align semantic version to 4.0.0 in API gateway
@@ -44,3 +43,4 @@ Progress: 34512 / 37897
 - `2026-03-12T06:14:23Z` — **Theo Martin**: Add mobile AI assistant chat UI
 - `2026-03-12T06:21:51Z` — **Sofia Park**: chore: Bump infrastructure base images after incident review
 - `2026-03-12T07:04:39Z` — **Marcus Webb**: Fix SCIM patch merge for nested attributes for multi-tenant path
+- `2026-03-12T07:55:39Z` — **Diego Alvarez**: docs: Document mobile release signing process after incident review
