@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34521
-- when: 2026-03-12T10:29:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34522
+- when: 2026-03-12T10:52:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints (#8521)
-- checksum: b418af6cbce8342b90c761c22ccdaa16641bbe88ff45353f839394de34c494f5
+- kind: feat
+- message: Add multi-region failover documentation
+- checksum: 768d4c3209a19d027b63897ddce0dfe8770d95c063994808be8ab07a538b3983
