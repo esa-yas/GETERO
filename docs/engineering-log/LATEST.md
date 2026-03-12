@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34528
-- when: 2026-03-12T14:29:44Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34529
+- when: 2026-03-12T15:15:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets across packages
-- checksum: cbb952400899f2cec060533ee6d6ccb32e95cca5da32528db877f2f623f533dc
+- kind: test
+- message: Add chaos suite for redis failover path after incident review
+- checksum: 03d6a84c20a91723f6bd0c3ed4d71ed486b604095ce7863f0b46419adee6595c
