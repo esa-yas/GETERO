@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34531
-- when: 2026-03-12T16:18:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34532
+- when: 2026-03-12T16:27:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads across packages
-- checksum: 2f123df12274c90c40c6a5f1de0605cd3c15daa2cda4f214d708c97d94847b9a
+- kind: feat
+- message: Add bulk data export jobs with audit trail (#8532)
+- checksum: 070abdf2b90c2024cec7928a3eeefade7bf2cc20a638cc7586d80759ae776ceb
