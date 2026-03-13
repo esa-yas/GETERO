@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34563 / 37897
+Progress: 34564 / 37897
 
-- `2026-03-12T12:26:09Z` — **Riley Brooks**: chore: Refresh dependency audit suppressions (#8524)
 - `2026-03-12T12:34:21Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets with better error codes
 - `2026-03-12T13:08:39Z` — **Amira Hassan**: feat: Add certificate PDF render pipeline hooks
 - `2026-03-12T14:15:49Z` — **Sofia Park**: Reduce mobile startup frame cost
@@ -44,3 +43,4 @@ Progress: 34563 / 37897
 - `2026-03-13T16:41:33Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes
 - `2026-03-13T17:06:47Z` — **Jonah Blake**: perf: Tune connection pools under peak load
 - `2026-03-13T17:56:57Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice
+- `2026-03-13T18:25:19Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes with better error codes
