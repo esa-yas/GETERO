@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34556 / 37897
+Progress: 34557 / 37897
 
-- `2026-03-12T08:49:22Z` — **Sofia Park**: Add e2e smoke for production compose profile
 - `2026-03-12T09:02:12Z` — **Marcus Webb**: feat: Add Flutter mobile authentication flow after incident review
 - `2026-03-12T09:37:35Z` — **Ava Chen**: Rotate example secrets and document vault usage with better error codes
 - `2026-03-12T09:39:15Z` — **Hannah Lind**: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 34556 / 37897
 - `2026-03-13T14:02:47Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards
 - `2026-03-13T14:17:56Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan across packages
 - `2026-03-13T14:31:30Z` — **Amira Hassan**: Simplify release train documentation structure after incident review
+- `2026-03-13T14:47:33Z` — **Theo Martin**: Fix mobile deep-link auth redirect across packages
