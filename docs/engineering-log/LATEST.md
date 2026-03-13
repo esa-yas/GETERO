@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34544
-- when: 2026-03-13T08:31:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34545
+- when: 2026-03-13T10:32:08Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 584dea3b1c1a8638852bc36274b4a59d067415fb87e19d6c3723fb57110d2325
+- kind: perf
+- message: perf: Tune connection pools under peak load for multi-tenant path
+- checksum: 8ebd070f36175e3d36d72d5624b755ef374c62f3820fa8fc517df5c2f6ee035c
