@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34546 / 37897
+Progress: 34547 / 37897
 
-- `2026-03-11T23:35:13Z` — **Riley Brooks**: refactor: Simplify release train documentation structure
 - `2026-03-12T01:37:08Z` — **Ava Chen**: Deduplicate shared DTO packages for mobile after incident review
 - `2026-03-12T05:26:01Z` — **Theo Martin**: Improve CDN cache headers for web assets behind feature flag
 - `2026-03-12T06:14:23Z` — **Theo Martin**: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 34546 / 37897
 - `2026-03-13T08:31:37Z` — **Elena Rossi**: Fix mobile deep-link auth redirect
 - `2026-03-13T10:32:08Z` — **Ava Chen**: perf: Tune connection pools under peak load for multi-tenant path
 - `2026-03-13T12:08:35Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests for multi-tenant path
+- `2026-03-13T12:17:58Z` — **Priya Nair**: docs: Update changelog for 4.0 mature release (#8547)
