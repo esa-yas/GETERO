@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34557
-- when: 2026-03-13T14:47:33Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34558
+- when: 2026-03-13T15:40:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect across packages
-- checksum: 9fb7b433cc489c908258314017ceacd0d9da32a0c27833ef2facdb331388c565
+- message: fix: Fix duplicate push notification delivery with better error codes
+- checksum: 81fbf9f52d0c3b438101a235fdc3d209314e77d6fcc1de44c8403f96ee17cc00
