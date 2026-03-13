@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34547
-- when: 2026-03-13T12:17:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34548
+- when: 2026-03-13T12:21:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release (#8547)
-- checksum: 9cc806af6ed61e78156760f0efa07252ef2195401179fdbbcc9e89e1c7000a2e
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: d82faf0ba121381bd9057266e65a83bc68ab14d3d0cf8cef017bbd53ea4ef61a
