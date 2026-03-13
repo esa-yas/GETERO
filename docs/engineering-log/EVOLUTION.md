@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34540 / 37897
+Progress: 34541 / 37897
 
-- `2026-03-11T18:44:56Z` — **Jonah Blake**: docs: Clarify simulated timeline educational notice
 - `2026-03-11T18:52:19Z` — **Priya Nair**: Rotate example secrets and document vault usage across packages
 - `2026-03-11T20:03:19Z` — **Grace Osei**: Add chaos testing hooks for notification bus
 - `2026-03-11T20:10:33Z` — **Noah Okonkwo**: chore: Update CODEOWNERS for mobile team
@@ -44,3 +43,4 @@ Progress: 34540 / 37897
 - `2026-03-12T20:20:58Z` — **Marcus Webb**: Add contract tests for SCIM endpoints
 - `2026-03-12T21:53:39Z` — **Amira Hassan**: perf: Improve CDN cache headers for web assets
 - `2026-03-13T04:17:46Z` — **Amira Hassan**: Consolidate entitlement checks across modules in API gateway
+- `2026-03-13T04:22:14Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes behind feature flag
