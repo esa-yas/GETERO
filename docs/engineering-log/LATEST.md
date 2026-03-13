@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34541
-- when: 2026-03-13T04:22:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34542
+- when: 2026-03-13T07:06:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: d63f5d538df259e3da84a1a03c46d34c42f1333ab1921e21324ad29626da0463
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: 39bd1b0e673cf831edf30fda5fd34c8fed730834f9693de96ff69f2115978158
