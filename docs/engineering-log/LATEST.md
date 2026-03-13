@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34555
-- when: 2026-03-13T14:17:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34556
+- when: 2026-03-13T14:31:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan across packages
-- checksum: 69854aefb516fdc322b66db58af20b2355b5a98b1902dce820ef7d7b65f9e689
+- kind: refactor
+- message: Simplify release train documentation structure after incident review
+- checksum: cc48f148d1855294c93114a1ad5dc37a648836e9dda2a593b09b47f79b7bf43b
