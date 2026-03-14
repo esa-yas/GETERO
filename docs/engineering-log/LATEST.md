@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34569
-- when: 2026-03-14T02:05:44Z
+- commit_index: 34570
+- when: 2026-03-14T08:12:23Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation in API gateway
-- checksum: e7ca57086b2966dff8681d8d2b6a554c55d7269f4fb3944c938ba858150d81fa
+- kind: refactor
+- message: refactor: Simplify release train documentation structure across packages
+- checksum: 9711d447a4d1123a2d32f47225f79e79f824f479f3a3b18b696db54ee99acdf1
