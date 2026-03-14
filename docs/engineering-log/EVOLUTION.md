@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34571 / 37897
+Progress: 34572 / 37897
 
-- `2026-03-12T16:27:37Z` — **Hannah Lind**: Add bulk data export jobs with audit trail (#8532)
 - `2026-03-12T16:55:29Z` — **Sofia Park**: Upgrade Flutter SDK constraints for multi-tenant path
 - `2026-03-12T17:40:38Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2026-03-12T18:35:37Z` — **Ava Chen**: fix: Fix export job memory spike on large tenants (#8535)
@@ -44,3 +43,4 @@ Progress: 34571 / 37897
 - `2026-03-14T02:05:44Z` — **Ava Chen**: security: Enforce step-up auth for role elevation in API gateway
 - `2026-03-14T08:12:23Z` — **Ava Chen**: refactor: Simplify release train documentation structure across packages
 - `2026-03-14T09:23:38Z` — **Noah Okonkwo**: feat: Add production readiness checklist automation for multi-tenant path
+- `2026-03-14T10:01:09Z` — **Ava Chen**: Bump infrastructure base images behind feature flag
