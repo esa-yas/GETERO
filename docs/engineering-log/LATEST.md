@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34568
-- when: 2026-03-13T20:15:25Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34569
+- when: 2026-03-14T02:05:44Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 7afff2aa20d43919a24cc9cf6cc9304d33912810038a0bb1728d98b497e7045a
+- kind: security
+- message: security: Enforce step-up auth for role elevation in API gateway
+- checksum: e7ca57086b2966dff8681d8d2b6a554c55d7269f4fb3944c938ba858150d81fa
