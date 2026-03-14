@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34575
-- when: 2026-03-14T14:51:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34576
+- when: 2026-03-14T15:30:57Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes with better error codes
-- checksum: fd7499a36ad6bfac9abae3f8fd65f779f516aba86c3176fa43edf2c46622e570
+- message: fix: Fix animation jank on analytics charts
+- checksum: 03d051d01baa9cfe6c9d23a6de2a85b4cbf469075379210866cdda450817daff
