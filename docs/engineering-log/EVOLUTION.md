@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34577 / 37897
+Progress: 34578 / 37897
 
-- `2026-03-12T20:20:58Z` — **Marcus Webb**: Add contract tests for SCIM endpoints
 - `2026-03-12T21:53:39Z` — **Amira Hassan**: perf: Improve CDN cache headers for web assets
 - `2026-03-13T04:17:46Z` — **Amira Hassan**: Consolidate entitlement checks across modules in API gateway
 - `2026-03-13T04:22:14Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes behind feature flag
@@ -44,3 +43,4 @@ Progress: 34577 / 37897
 - `2026-03-14T14:51:56Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-03-14T15:30:57Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts
 - `2026-03-14T17:53:44Z` — **Priya Nair**: Add customer success health scores for multi-tenant path
+- `2026-03-14T22:47:45Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants (#8578)

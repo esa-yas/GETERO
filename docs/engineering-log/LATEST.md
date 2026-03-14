@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34577
-- when: 2026-03-14T17:53:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34578
+- when: 2026-03-14T22:47:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores for multi-tenant path
-- checksum: 4628ae7c1054b5fd05a64d01ce52b14e8487b6d08e6a90761aeeb024be0ab9eb
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants (#8578)
+- checksum: ec7b3043e101f50ad2ab764cffa63ce13f09ac448db8bbf2e2f895745169e52f
