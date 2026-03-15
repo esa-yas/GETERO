@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34588
-- when: 2026-03-15T16:50:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34589
+- when: 2026-03-15T17:36:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming across packages
-- checksum: 4b314058f62ac46aa2ce1447779a71c71cee7cbffec08faeeb87614020f12869
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI for multi-tenant path
+- checksum: 80dc669567b4ecd3576b55c40354905935a01acf70b88511b49ecefee7a55923
