@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34582
-- when: 2026-03-15T08:29:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34583
+- when: 2026-03-15T08:30:22Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts for multi-tenant path
-- checksum: 8638e863759b4557a8869a20bcc274e1300ab5321f68bc7b8b3e892bb8a585dd
+- kind: security
+- message: Enforce step-up auth for role elevation after incident review
+- checksum: a177c026ffa164c1ad14fedcd45a5f1ca4c83fc07f897ac47837a50cad28f355
