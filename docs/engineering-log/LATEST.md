@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34589
-- when: 2026-03-15T17:36:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34590
+- when: 2026-03-15T19:38:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI for multi-tenant path
-- checksum: 80dc669567b4ecd3576b55c40354905935a01acf70b88511b49ecefee7a55923
+- kind: refactor
+- message: Simplify release train documentation structure behind feature flag
+- checksum: f60c33f68b3b4c067e592be5cd3a28be8592326c04bca04c5858693360bac9fd
