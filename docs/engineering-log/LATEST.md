@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34622
-- when: 2026-03-16T17:15:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34623
+- when: 2026-03-16T17:42:35Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month
-- checksum: 0c7243f4e7a4e9430645e7531e1fdf3deb23c8c0318598c7558767e73b9cc415
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: 31719f108feaf7eac79ae97122ce1095704f85d24ab802a58287ada195dc5f6b
