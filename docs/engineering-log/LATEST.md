@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34633
-- when: 2026-03-16T23:10:50Z
+- commit_index: 34634
+- when: 2026-03-16T23:45:20Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load behind feature flag
-- checksum: aa10a147a03e9ae936dd00afc4ea4ba4b4819a2dfdafd1ea168e3f7d8a9bcb96
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 6dfd525d768486c8cbc3d97eff1747be69147d5c85b86bb6980003bf88d04f8c
