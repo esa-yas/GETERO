@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34591 / 37897
+Progress: 34592 / 37897
 
-- `2026-03-13T13:30:08Z` — **Sofia Park**: Add contract tests for SCIM endpoints after incident review
 - `2026-03-13T13:47:33Z` — **Sofia Park**: security: Rotate example secrets and document vault usage behind feature flag
 - `2026-03-13T14:02:47Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards
 - `2026-03-13T14:17:56Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan across packages
@@ -44,3 +43,4 @@ Progress: 34591 / 37897
 - `2026-03-15T17:36:35Z` — **Kai Nakamura**: feat: Add mobile AI assistant chat UI for multi-tenant path
 - `2026-03-15T19:38:03Z` — **Amira Hassan**: Simplify release train documentation structure behind feature flag
 - `2026-03-15T20:45:18Z` — **Kai Nakamura**: Add AI automation agent orchestration
+- `2026-03-16T01:23:01Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes (#8592)
