@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34603
-- when: 2026-03-16T11:02:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34604
+- when: 2026-03-16T11:41:10Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add session device management policies in API gateway
-- checksum: f2464a48475b79c970f8409678781208c5eef819643ca985d77d65967c4814b5
+- message: feat: Add multi-region failover documentation behind feature flag
+- checksum: ac5cac6d4ad3dbb19856886205a3b43720b96ba955d4971da06be094ef5b2282
