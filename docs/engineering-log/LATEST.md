@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34626
-- when: 2026-03-16T19:06:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34627
+- when: 2026-03-16T19:50:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: perf
-- message: Optimize large-tenant CRM export streaming behind feature flag
-- checksum: 07ef0c7a512b6af29916ce04c4cc5a42011df5e32f068d767c4460ebf57c8c9e
+- message: perf: Shard audit log partitions by month with better error codes
+- checksum: 60bd43451182f2d4b6ff1246c88b80bd02022e806cba975657f95440d9df5766
