@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34624
-- when: 2026-03-16T17:45:48Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34625
+- when: 2026-03-16T18:16:00Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: 3815023924e73d649d4596ede3a4b6d9a1a9440e13bdd4fd1914e55319942c3c
+- kind: chore
+- message: Align semantic version to 4.0.0 with better error codes
+- checksum: 97b71865ef4de0a8e214796fec5fc8b36d1d51c691bd96852d0e4de06ecbe5fc
