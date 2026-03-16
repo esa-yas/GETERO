@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34608
-- when: 2026-03-16T14:02:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34609
+- when: 2026-03-16T14:12:22Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: cf00e627bac04d9b1780983c6e7ef425683b43078667f5b63a2ebde537625187
+- message: test: Add e2e smoke for production compose profile behind feature flag
+- checksum: ff37d302dce43d70a57ec89ea9a271cc3e1e69aef10ae7367223f82885649502
