@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34597
-- when: 2026-03-16T07:44:20Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34598
+- when: 2026-03-16T08:21:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: eec8e2bb321e47891e3a3c7b2f5085d8c76b44608e4638adf77c566b5f018e98
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: db17b22960ba12dc17ee629d14a10e18c3eb6167f73060583e0b69d6a558fed7
