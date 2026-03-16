@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34629 / 37897
+Progress: 34630 / 37897
 
-- `2026-03-15T19:38:03Z` — **Amira Hassan**: Simplify release train documentation structure behind feature flag
 - `2026-03-15T20:45:18Z` — **Kai Nakamura**: Add AI automation agent orchestration
 - `2026-03-16T01:23:01Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes (#8592)
 - `2026-03-16T04:07:28Z` — **Theo Martin**: Document mobile release signing process
@@ -44,3 +43,4 @@ Progress: 34629 / 37897
 - `2026-03-16T19:50:20Z` — **Jonah Blake**: perf: Shard audit log partitions by month with better error codes
 - `2026-03-16T20:04:26Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules with better error codes
 - `2026-03-16T20:06:23Z` — **Ava Chen**: Add Flutter widget tests for login brand after incident review
+- `2026-03-16T21:12:28Z` — **Ava Chen**: Fix mobile deep-link auth redirect with better error codes

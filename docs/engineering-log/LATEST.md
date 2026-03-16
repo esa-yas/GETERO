@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34629
-- when: 2026-03-16T20:06:23Z
+- commit_index: 34630
+- when: 2026-03-16T21:12:28Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand after incident review
-- checksum: 1c9e74a4384940e2e18f7175f3d15300ef08652456a8b865ae43a9fc6e3803a9
+- kind: fix
+- message: Fix mobile deep-link auth redirect with better error codes
+- checksum: d20608fb2233a4c0a93f7c9d7560eec8a8426621c7ddd83b4a3b0af0d26091a6
