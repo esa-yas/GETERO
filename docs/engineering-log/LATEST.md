@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34601
-- when: 2026-03-16T09:37:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34602
+- when: 2026-03-16T10:42:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout (#8601)
-- checksum: 13873e3042a1943578a58b62f70b0112f296615515f44c2b02418a480b5935c3
+- message: Fix mobile deep-link auth redirect
+- checksum: 48ee5219f0ce97c6ebda011dbf076b9a77ed68fde44de46286b3325ca776d3cc
