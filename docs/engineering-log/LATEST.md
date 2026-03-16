@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34614
-- when: 2026-03-16T15:52:00Z
+- commit_index: 34615
+- when: 2026-03-16T15:55:13Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 82f481589bf55937bb57efc3ab7a1a36e9a2013d9bc03d6abd050cef0d860dfd
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 344382a38365e62c3ec0a39a967766e0dee4c16b6c92f015857db73f4650bd63
