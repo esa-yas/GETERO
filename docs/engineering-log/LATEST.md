@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34632
-- when: 2026-03-16T22:55:34Z
+- commit_index: 34633
+- when: 2026-03-16T23:10:50Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI in API gateway
-- checksum: 92dea63606d477e9fc37e3f8c09a5a615f5c5220e11256491f1b6f14aee7033e
+- kind: perf
+- message: Tune connection pools under peak load behind feature flag
+- checksum: aa10a147a03e9ae936dd00afc4ea4ba4b4819a2dfdafd1ea168e3f7d8a9bcb96
