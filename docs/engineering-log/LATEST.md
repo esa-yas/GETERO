@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34615
-- when: 2026-03-16T15:55:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34616
+- when: 2026-03-16T16:05:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: 344382a38365e62c3ec0a39a967766e0dee4c16b6c92f015857db73f4650bd63
+- kind: security
+- message: Strengthen tenant isolation integration tests with better error codes
+- checksum: dd08f75274d156cb7666530fff5c2f2b5c45fbf9e93347cae0b41f36d1e40823
