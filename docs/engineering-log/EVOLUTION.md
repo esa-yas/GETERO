@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34618 / 37897
+Progress: 34619 / 37897
 
-- `2026-03-14T23:36:30Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect behind feature flag
 - `2026-03-15T03:44:12Z` — **Amira Hassan**: Fix export job memory spike on large tenants across packages
 - `2026-03-15T05:48:25Z` — **Noah Okonkwo**: Align semantic version to 4.0.0 in API gateway
 - `2026-03-15T08:29:46Z` — **Diego Alvarez**: Fix animation jank on analytics charts for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34618 / 37897
 - `2026-03-16T16:05:03Z` — **Amira Hassan**: Strengthen tenant isolation integration tests with better error codes
 - `2026-03-16T16:07:35Z` — **Jonah Blake**: test: Add chaos suite for redis failover path with better error codes
 - `2026-03-16T16:19:39Z` — **Priya Nair**: Add chaos testing hooks for notification bus
+- `2026-03-16T16:25:51Z` — **Amira Hassan**: feat: Add mobile CRM customer list screens in API gateway
