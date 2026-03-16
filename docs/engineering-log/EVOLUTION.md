@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34617 / 37897
+Progress: 34618 / 37897
 
-- `2026-03-14T22:47:45Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants (#8578)
 - `2026-03-14T23:36:30Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect behind feature flag
 - `2026-03-15T03:44:12Z` — **Amira Hassan**: Fix export job memory spike on large tenants across packages
 - `2026-03-15T05:48:25Z` — **Noah Okonkwo**: Align semantic version to 4.0.0 in API gateway
@@ -44,3 +43,4 @@ Progress: 34617 / 37897
 - `2026-03-16T15:55:13Z` — **Ava Chen**: refactor: Normalize observability label cardinality
 - `2026-03-16T16:05:03Z` — **Amira Hassan**: Strengthen tenant isolation integration tests with better error codes
 - `2026-03-16T16:07:35Z` — **Jonah Blake**: test: Add chaos suite for redis failover path with better error codes
+- `2026-03-16T16:19:39Z` — **Priya Nair**: Add chaos testing hooks for notification bus
