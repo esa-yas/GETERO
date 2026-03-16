@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34594 / 37897
+Progress: 34595 / 37897
 
-- `2026-03-13T14:17:56Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan across packages
 - `2026-03-13T14:31:30Z` — **Amira Hassan**: Simplify release train documentation structure after incident review
 - `2026-03-13T14:47:33Z` — **Theo Martin**: Fix mobile deep-link auth redirect across packages
 - `2026-03-13T15:40:04Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery with better error codes
@@ -44,3 +43,4 @@ Progress: 34594 / 37897
 - `2026-03-16T01:23:01Z` — **Ava Chen**: fix: Fix SCIM patch merge for nested attributes (#8592)
 - `2026-03-16T04:07:28Z` — **Theo Martin**: Document mobile release signing process
 - `2026-03-16T04:22:38Z` — **Grace Osei**: docs: Document mobile release signing process
+- `2026-03-16T06:59:35Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout
