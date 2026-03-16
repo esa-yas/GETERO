@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34599
-- when: 2026-03-16T09:14:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34600
+- when: 2026-03-16T09:22:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: f1356e313b6b6bc7b27be06958ed8f0cad5351a52b49f29b098e35ee713843eb
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: f71f7b65bc7f8da114b761017c76702246230e4a5d6b6506020b8fb186fc1b32
