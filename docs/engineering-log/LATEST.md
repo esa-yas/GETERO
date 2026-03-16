@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34606
-- when: 2026-03-16T12:42:11Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34607
+- when: 2026-03-16T14:01:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: 1cf4789e82851cbbca6134d63e7ff8b457b56c56aa3e76e466bac6f7cae3e5bc
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: cd3bbd4aa6ad9d0a82008e577759fb5c8670a0b1694dcf12b060d47d5de2a10f
