@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34654
-- when: 2026-03-17T15:57:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34655
+- when: 2026-03-17T16:18:35Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 41a08bf7a838a6a1cc0dd2ec71b3bdd7e06b223bf823289189a872d86de95e5c
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team behind feature flag
+- checksum: be51d4254119e8d7553ff723f2eeac691630748997a7865a66b6afc05c3509e1
