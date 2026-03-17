@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34635
-- when: 2026-03-17T03:02:44Z
+- commit_index: 34636
+- when: 2026-03-17T03:57:30Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail for multi-tenant path
-- checksum: 68ab0ccc22e8989a3375a0adcf4ad9c171559492a7ae119231a506666dec08c7
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 2b006b1b516b9ee7b14983a5bfdcee287e3165bcd589d64a3c35e7e04ab38293
