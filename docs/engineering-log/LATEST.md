@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34660
-- when: 2026-03-17T17:59:11Z
+- commit_index: 34661
+- when: 2026-03-17T18:07:57Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 9f3c71b5c17d2088afa5c28d2acf5d0b54aaf21cbfd946a4d3f20621da68714f
+- kind: feat
+- message: Add bulk data export jobs with audit trail
+- checksum: 42041104269bfe79be0d86a892665d2cc2472f0fb16acae17a0e12b607eb453e
