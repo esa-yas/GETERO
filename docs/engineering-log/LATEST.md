@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34647
-- when: 2026-03-17T13:52:37Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34648
+- when: 2026-03-17T14:09:30Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide with better error codes
-- checksum: ad0f466f0b0f700bad05c07be471f64fe7f7b0659b86d161637ad5935df240b4
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: 707153631c56d5380c0a9c987e669f2cfc84eadf4c2ec8d94a64b655eb6829c4
