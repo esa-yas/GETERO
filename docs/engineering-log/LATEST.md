@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34658
-- when: 2026-03-17T17:00:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34659
+- when: 2026-03-17T17:29:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 after incident review
-- checksum: a1e2f3f92a99aa68c0457185b02e6c71421148521cc6de1898680d0f27266fcb
+- kind: docs
+- message: docs: Finalize production readiness guide across packages
+- checksum: 92885c85b82c9a2724db57a5bcccb704db9d8c29019602ba56291fed0aa87dac
