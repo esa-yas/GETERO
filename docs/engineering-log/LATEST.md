@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34653
-- when: 2026-03-17T15:10:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34654
+- when: 2026-03-17T15:57:29Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: 1c99d074f5fcf7d72725c1b139176ffaaa45d5df99dd03f727b4e524d8be3e68
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 41a08bf7a838a6a1cc0dd2ec71b3bdd7e06b223bf823289189a872d86de95e5c
