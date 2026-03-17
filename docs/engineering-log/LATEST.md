@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34651
-- when: 2026-03-17T14:34:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34652
+- when: 2026-03-17T14:50:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 30ab229cfb5df4f6dc6f0b82628ce2631f94bc0ecb34637a07f4f40934960f7d
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 8699c1adada6865d14ddab75eebfdfd856affb788b5d44b346cd081d9238a0e9
