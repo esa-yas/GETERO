@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34665
-- when: 2026-03-17T20:20:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34666
+- when: 2026-03-18T00:26:25Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants after incident review
-- checksum: 61f9e521c103e598426364171aa3a0d47053bbf227ceefad2685150a0efd78b5
+- message: fix: Fix mobile deep-link auth redirect in API gateway
+- checksum: f277304b59520b97916e8616922e00dbd5273534ed5f50bbd46f4687b97cddc1

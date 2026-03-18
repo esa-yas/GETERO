@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34665 / 37897
+Progress: 34666 / 37897
 
-- `2026-03-16T19:06:06Z` — **Sofia Park**: Optimize large-tenant CRM export streaming behind feature flag
 - `2026-03-16T19:50:20Z` — **Jonah Blake**: perf: Shard audit log partitions by month with better error codes
 - `2026-03-16T20:04:26Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules with better error codes
 - `2026-03-16T20:06:23Z` — **Ava Chen**: Add Flutter widget tests for login brand after incident review
@@ -44,3 +43,4 @@ Progress: 34665 / 37897
 - `2026-03-17T19:26:47Z` — **Diego Alvarez**: Add chaos suite for redis failover path
 - `2026-03-17T19:50:36Z` — **Diego Alvarez**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2026-03-17T20:20:56Z` — **Sofia Park**: Fix export job memory spike on large tenants after incident review
+- `2026-03-18T00:26:25Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect in API gateway
