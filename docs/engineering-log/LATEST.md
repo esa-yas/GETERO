@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34682
-- when: 2026-03-18T13:09:32Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34683
+- when: 2026-03-18T13:58:19Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: chore
-- message: Align semantic version to 4.0.0 after incident review
-- checksum: 02d341031b8deed71a7f3db65c8f4afe682614d6cb60afdd9d1a3158d98fa82b
+- message: Bump infrastructure base images behind feature flag
+- checksum: fd3a027e8e1d7e1242aea0fc61b50abe2a186336dbd2ab2af13b371dbb808b8a
