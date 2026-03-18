@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34676
-- when: 2026-03-18T09:08:09Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34677
+- when: 2026-03-18T09:28:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI with better error codes
-- checksum: 4fc7226b6174bef768d88d783ebc2de898a0a11af638a38a11dcece18a7d0fc6
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: ae93e2208e3cd1c250d42a07fecc44a30adf47e4c7b81ed7be7b988e2467b713
