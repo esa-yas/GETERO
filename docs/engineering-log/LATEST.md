@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34669
-- when: 2026-03-18T06:59:28Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34670
+- when: 2026-03-18T07:11:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: a1ddf0f3e5983264c611b10ff055eb41ebbcffc1ba47e4cc3dff5b2171315f8e
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: a1d4bf0094e15ffd06b651141af9c992fae6ecd5f0c2d0f56e9294564dffd23a
