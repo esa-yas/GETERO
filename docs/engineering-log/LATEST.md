@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34683
-- when: 2026-03-18T13:58:19Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34684
+- when: 2026-03-18T13:59:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images behind feature flag
-- checksum: fd3a027e8e1d7e1242aea0fc61b50abe2a186336dbd2ab2af13b371dbb808b8a
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: 99188b1d24357daaad037b51be0e45620d287ef4a58e598cf6cb8ad41a31dad3
