@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34668
-- when: 2026-03-18T06:11:53Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34669
+- when: 2026-03-18T06:59:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens (#8668)
-- checksum: 763200b2b8d6f82f354a96e33b0a6461790424f0ab4ba93723358a0a720f1016
+- message: feat: Add mobile AI assistant chat UI
+- checksum: a1ddf0f3e5983264c611b10ff055eb41ebbcffc1ba47e4cc3dff5b2171315f8e
