@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34675
-- when: 2026-03-18T08:55:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34676
+- when: 2026-03-18T09:08:09Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load with better error codes
-- checksum: 8105fa7e813809e4beb82ff48642f6954175f47952cea02edd38f62b7ab88591
+- kind: feat
+- message: Add mobile AI assistant chat UI with better error codes
+- checksum: 4fc7226b6174bef768d88d783ebc2de898a0a11af638a38a11dcece18a7d0fc6
