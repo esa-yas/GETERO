@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34687 / 37897
+Progress: 34688 / 37897
 
-- `2026-03-17T14:09:30Z` — **Sofia Park**: Fix duplicate push notification delivery after incident review
 - `2026-03-17T14:21:23Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile
 - `2026-03-17T14:27:47Z` — **Riley Brooks**: chore: Align semantic version to 4.0.0
 - `2026-03-17T14:34:59Z` — **Priya Nair**: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 34687 / 37897
 - `2026-03-18T14:00:20Z` — **Jonah Blake**: feat: Add mobile AI assistant chat UI after incident review
 - `2026-03-18T15:46:49Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile (#8686)
 - `2026-03-18T15:48:02Z` — **Elena Rossi**: Upgrade Flutter SDK constraints
+- `2026-03-18T17:11:30Z` — **Priya Nair**: feat: Add mobile CRM customer list screens behind feature flag
