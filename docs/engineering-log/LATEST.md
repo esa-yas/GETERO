@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34686
-- when: 2026-03-18T15:46:49Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34687
+- when: 2026-03-18T15:48:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile (#8686)
-- checksum: 8dec06b8d8809a3ed545af3812248d8cc38202877a9cecb95828b651bdaef5af
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 94fe52c5c0377fe3bf32d282e78a3cde02eea2744a7e691167bfb1aa1ecfa5ba
