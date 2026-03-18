@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34674
-- when: 2026-03-18T08:22:09Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34675
+- when: 2026-03-18T08:55:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints (#8674)
-- checksum: 96a3e8428498231a73f27dc89d201b2d8cb8dc8be16ea2eebeb4cffdf1757876
+- kind: perf
+- message: Tune connection pools under peak load with better error codes
+- checksum: 8105fa7e813809e4beb82ff48642f6954175f47952cea02edd38f62b7ab88591
