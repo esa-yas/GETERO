@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34685
-- when: 2026-03-18T14:00:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34686
+- when: 2026-03-18T15:46:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI after incident review
-- checksum: 1d6cf7d87455d17bbbf0be8dbafe3faff930ce2b3e8e0c74afe699dac32a63f9
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile (#8686)
+- checksum: 8dec06b8d8809a3ed545af3812248d8cc38202877a9cecb95828b651bdaef5af
