@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34694
-- when: 2026-03-19T06:13:53Z
+- commit_index: 34695
+- when: 2026-03-19T07:44:21Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile after incident review
-- checksum: 35c3ab80589ca624a7e3eecec1b3ac24cb1b44acae4950ac223fdde44b087a9d
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail after incident review
+- checksum: 174633e4492604e7572ed53dbee62dd44778ab59789712a3bbeb7a0c3b87857a
