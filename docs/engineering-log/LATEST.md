@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34710
-- when: 2026-03-19T15:45:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34711
+- when: 2026-03-19T15:54:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints
-- checksum: 0682c4bbe9896e3e50bb53daa35f17ba08cc269467840dfdf31bbee311e7a284
+- kind: feat
+- message: Add mobile CRM customer list screens
+- checksum: 3e23fa3ac219b2f91505b60879296dddf609ec5ce0f6ca2103e1833a92f99448
