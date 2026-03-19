@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34716
-- when: 2026-03-19T19:08:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34717
+- when: 2026-03-19T19:14:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints after incident review
-- checksum: 8403f2877d8916868d4da69ee5d43af65770dc0b774f2af93bf22223888f6384
+- kind: feat
+- message: Add bulk data export jobs with audit trail across packages
+- checksum: 68ef94dbe0b8250df4011f3a295ec6ca1e3ba1a2c96bfc768b56e8ba75e31f7f
