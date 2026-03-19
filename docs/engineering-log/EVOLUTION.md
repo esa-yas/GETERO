@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34720 / 37897
+Progress: 34721 / 37897
 
-- `2026-03-18T12:39:56Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2026-03-18T13:09:32Z` — **Ava Chen**: Align semantic version to 4.0.0 after incident review
 - `2026-03-18T13:58:19Z` — **Amira Hassan**: Bump infrastructure base images behind feature flag
 - `2026-03-18T13:59:15Z` — **Diego Alvarez**: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 34720 / 37897
 - `2026-03-19T19:29:31Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens for multi-tenant path
 - `2026-03-19T20:14:54Z` — **Ava Chen**: feat: Add mobile AI assistant chat UI
 - `2026-03-19T20:24:37Z` — **Grace Osei**: Refresh dependency audit suppressions after incident review
+- `2026-03-19T23:56:31Z` — **Riley Brooks**: Improve CDN cache headers for web assets
