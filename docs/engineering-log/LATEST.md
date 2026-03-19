@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34696
-- when: 2026-03-19T08:48:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34697
+- when: 2026-03-19T09:22:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: 63c2292e5dd3855586d6d5be8c06c5183d73469691f66e3a5bacf270eae82c9d
+- kind: perf
+- message: perf: Tune connection pools under peak load in API gateway
+- checksum: 1ec84969f4117452b0480fc835ebe8ff82f3c94fd32eb9f0e53b8cd7c7989641
