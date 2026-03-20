@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34738
-- when: 2026-03-20T11:44:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34739
+- when: 2026-03-20T11:44:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month
-- checksum: 178a21d337dfcf4c875ed9e335d62d954ea526b7a5dfd8808979ae13c5176749
+- kind: security
+- message: Patch dependency CVE in auth crypto stack with better error codes
+- checksum: 7624cd0ef5103fe0d5a6184707a33f8bac400877dccdf8c7ef347e00b3e64cf1
