@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34730
-- when: 2026-03-20T08:52:21Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34731
+- when: 2026-03-20T09:24:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC across packages
-- checksum: 13eda2fbb3caeef5a97e75f1baef9d8a2735883d90a9353eee5de110422c1262
+- kind: chore
+- message: Bump infrastructure base images for multi-tenant path
+- checksum: 3b786fe51c7a5339c4e0f30ee34b43b9c17b34b104c0c76d82bee4396bc793f4
