@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34745
-- when: 2026-03-20T15:53:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34746
+- when: 2026-03-20T15:58:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect in API gateway
-- checksum: a1945161f3ddcba4a6702083db49aaebc03e2689626a97193f7ce1165a53b11c
+- message: fix: Fix animation jank on analytics charts in API gateway
+- checksum: b75c45f183b0358f86783c09ba72ddebd507ca7f671e98f67663eca9db94e4bc
