@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34737
-- when: 2026-03-20T11:06:28Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34738
+- when: 2026-03-20T11:44:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: 537d037de9dd104daa86203df90bc424f4babcf6f94c0807e9d90df6350d594d
+- kind: perf
+- message: Shard audit log partitions by month
+- checksum: 178a21d337dfcf4c875ed9e335d62d954ea526b7a5dfd8808979ae13c5176749
