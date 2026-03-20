@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34750 / 37897
+Progress: 34751 / 37897
 
-- `2026-03-19T15:54:33Z` — **Theo Martin**: Add mobile CRM customer list screens
 - `2026-03-19T16:43:08Z` — **Amira Hassan**: Add e2e smoke for production compose profile
 - `2026-03-19T17:52:24Z` — **Theo Martin**: feat: Add multi-region failover documentation
 - `2026-03-19T18:19:32Z` — **Kai Nakamura**: Simplify release train documentation structure after incident review
@@ -44,3 +43,4 @@ Progress: 34750 / 37897
 - `2026-03-20T16:54:37Z` — **Hannah Lind**: feat: Add AI automation agent orchestration in API gateway
 - `2026-03-20T17:15:23Z` — **Grace Osei**: docs: Finalize production readiness guide
 - `2026-03-20T17:26:32Z` — **Theo Martin**: feat: Add mobile CRM customer list screens for multi-tenant path
+- `2026-03-20T17:48:32Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
