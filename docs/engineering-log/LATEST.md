@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34722
-- when: 2026-03-20T00:09:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34723
+- when: 2026-03-20T05:17:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: 5a4104180f534e50da9af980115ebc182f22c66414a0dc08333c6b75efeeda53
+- kind: refactor
+- message: Normalize observability label cardinality in API gateway
+- checksum: cf3f3a1eccce41aebef64967a4279f0aad7f65cfcb33cfbcfc08417fa683ed6e
