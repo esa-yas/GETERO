@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34753
-- when: 2026-03-20T18:53:54Z
+- commit_index: 34754
+- when: 2026-03-20T19:39:43Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 380ac89f795eb21f4e3952f6b7ddaaa876cd986a11df08e6b2b0036ec76081be
+- message: feat: Add session device management policies
+- checksum: d5ba330c40e27757744508e42238a36c4b76245d4f4e7dcf276126feb7a17d19
