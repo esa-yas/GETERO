@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34726
-- when: 2026-03-20T07:24:36Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34727
+- when: 2026-03-20T07:25:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores across packages
-- checksum: afbf45ab9238c1fe365accb80ab8361eb6ca3057f6ba08af1f1dd7d28d519ecc
+- kind: perf
+- message: Reduce mobile startup frame cost after incident review
+- checksum: 4e0788e686b5ef2ffae1c34803f97732217aa8e7a3e86e7247c8b9dc20b73c5f
