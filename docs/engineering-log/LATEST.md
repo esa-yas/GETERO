@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34735
-- when: 2026-03-20T10:48:15Z
+- commit_index: 34736
+- when: 2026-03-20T10:49:53Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: c7ff8be071a73213e11158403d218b50545b56204aa37d6ecdb1d4b32bf2db33
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan with better error codes
+- checksum: 829045b846da75574b40e930e7fa21491cb1519240356674d154aa99ef9eedab
