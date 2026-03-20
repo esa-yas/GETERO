@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34731
-- when: 2026-03-20T09:24:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34732
+- when: 2026-03-20T09:49:21Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images for multi-tenant path
-- checksum: 3b786fe51c7a5339c4e0f30ee34b43b9c17b34b104c0c76d82bee4396bc793f4
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 1999d0db814c8ff4b08dc235be587ad6cb0956fa494ad87a44cc8bebe7ba3bdf
