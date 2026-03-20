@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34733
-- when: 2026-03-20T09:52:18Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34734
+- when: 2026-03-20T10:35:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile across packages
-- checksum: 8a908d8b10ad57104677c965794526907073670c0f8d5f7281c2b7f103118527
+- kind: feat
+- message: Add advanced rate limit tiers per plan (#8734)
+- checksum: ee89bbdfdb3ef4be519e789cb409f737c049d3aad946587309a3314abbe62731
