@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34742
-- when: 2026-03-20T12:29:33Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34743
+- when: 2026-03-20T12:43:27Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores in API gateway
-- checksum: 7096752c475b8c898936f1d24c22cfc98e913b3fe9eb9bb4b740baeee7675b54
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release (#8743)
+- checksum: 4714c8487850e4e784d1188186f3b152725f29227d7a65b3703e02cf9ef10e02
