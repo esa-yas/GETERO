@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34744
-- when: 2026-03-20T13:20:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34745
+- when: 2026-03-20T15:53:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus with better error codes
-- checksum: 1d54bf40c13128c02a4ebc51dd20be80694904acdb75a9416abed5086c63f13e
+- kind: fix
+- message: Fix mobile deep-link auth redirect in API gateway
+- checksum: a1945161f3ddcba4a6702083db49aaebc03e2689626a97193f7ce1165a53b11c
