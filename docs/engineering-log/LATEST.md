@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34734
-- when: 2026-03-20T10:35:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34735
+- when: 2026-03-20T10:48:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan (#8734)
-- checksum: ee89bbdfdb3ef4be519e789cb409f737c049d3aad946587309a3314abbe62731
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: c7ff8be071a73213e11158403d218b50545b56204aa37d6ecdb1d4b32bf2db33
