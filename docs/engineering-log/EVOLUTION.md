@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34724 / 37897
+Progress: 34725 / 37897
 
-- `2026-03-18T14:00:20Z` — **Jonah Blake**: feat: Add mobile AI assistant chat UI after incident review
 - `2026-03-18T15:46:49Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile (#8686)
 - `2026-03-18T15:48:02Z` — **Elena Rossi**: Upgrade Flutter SDK constraints
 - `2026-03-18T17:11:30Z` — **Priya Nair**: feat: Add mobile CRM customer list screens behind feature flag
@@ -44,3 +43,4 @@ Progress: 34724 / 37897
 - `2026-03-20T00:09:06Z` — **Diego Alvarez**: test: Add Flutter widget tests for login brand
 - `2026-03-20T05:17:58Z` — **Hannah Lind**: Normalize observability label cardinality in API gateway
 - `2026-03-20T07:07:06Z` — **Priya Nair**: Add chaos suite for redis failover path
+- `2026-03-20T07:24:25Z` — **Sofia Park**: Add chaos testing hooks for notification bus (#8725)

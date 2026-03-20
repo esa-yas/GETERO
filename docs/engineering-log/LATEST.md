@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34724
-- when: 2026-03-20T07:07:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34725
+- when: 2026-03-20T07:24:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 03b3756d5afd27db1aa8876a25367820afdc52417e81411d41cd2bdabc64f08d
+- kind: feat
+- message: Add chaos testing hooks for notification bus (#8725)
+- checksum: 10d20143d072915d7dd4036ad94cdf6a5a6460b75d11ff4875201895c55f9c25
