@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34760
-- when: 2026-03-21T14:52:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34761
+- when: 2026-03-21T16:14:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality after incident review
-- checksum: 49a7c2bf14b12c394390056de97e147586143b6f975b1145b8c0c592f97e3eea
+- kind: test
+- message: Add e2e smoke for production compose profile in API gateway
+- checksum: dd40d360c52052e04f0aca838908961f10910dd18caf2d200d60dd1fce023bc0
