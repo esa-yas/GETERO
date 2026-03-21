@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34757
-- when: 2026-03-21T11:56:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34758
+- when: 2026-03-21T12:32:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile (#8757)
-- checksum: 22d51f51b6b9b2c7eb376e907754bb7f2a21dd074759ee005622d751438fa50d
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 496f15ee653e63071db587d9267abc78aa4386c50bd262b729a13c107142b745
