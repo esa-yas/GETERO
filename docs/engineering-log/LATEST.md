@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34776
-- when: 2026-03-22T20:29:17Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34777
+- when: 2026-03-22T23:14:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path after incident review
-- checksum: 8c8421a629dfd4af23318d8ce5179616a780e421c08bdb7d2d8f9d30e00e5760
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 05d6c831fb20d256a5c1a79c21b6ef71925b6b9eaf76aa30a6c7c874417cb06f
