@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34768
-- when: 2026-03-22T10:53:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34769
+- when: 2026-03-22T12:00:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors after incident review
-- checksum: 5cf3a21dfa40fc1f98b52ad5c5d15f6463f3237a74840b84fdb8df8f4dc0b7fc
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: e1c7578cbb0f12e17ef3af0d393321dcf3c6b53dd2f4c98fe94e6f7861f5621f
