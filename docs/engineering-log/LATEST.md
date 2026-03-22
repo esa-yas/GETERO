@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34772
-- when: 2026-03-22T13:32:00Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34773
+- when: 2026-03-22T15:13:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 0c841efdf801773ab612cff16cdb3a2597354edd2d91caf67a3c5fb7ce69d333
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 across packages
+- checksum: 802463dfdbe13e7c6d45e196f811388c514dafb603cc017cf74400bde5b09fc4
