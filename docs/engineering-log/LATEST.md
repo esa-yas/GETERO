@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34770
-- when: 2026-03-22T12:05:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34771
+- when: 2026-03-22T13:30:59Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: aedd48f5f15dba951040bf112e44df6c3b9188d7936814c3b16796c54e1039f7
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan in API gateway
+- checksum: 3328096836217c016d0b354a7c7b04b92bdbf5add1f954d2262684d6fe8ff823
