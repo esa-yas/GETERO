@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34771
-- when: 2026-03-22T13:30:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34772
+- when: 2026-03-22T13:32:00Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan in API gateway
-- checksum: 3328096836217c016d0b354a7c7b04b92bdbf5add1f954d2262684d6fe8ff823
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 0c841efdf801773ab612cff16cdb3a2597354edd2d91caf67a3c5fb7ce69d333
