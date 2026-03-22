@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34775
-- when: 2026-03-22T19:35:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34776
+- when: 2026-03-22T20:29:17Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus in API gateway
-- checksum: fa22af3b04137f33a22edbccb94e6992a1c640489ae3bb0a7cfc87a4d8df3a0c
+- kind: test
+- message: test: Add chaos suite for redis failover path after incident review
+- checksum: 8c8421a629dfd4af23318d8ce5179616a780e421c08bdb7d2d8f9d30e00e5760
