@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34766 / 37897
+Progress: 34767 / 37897
 
-- `2026-03-20T07:25:18Z` — **Priya Nair**: Reduce mobile startup frame cost after incident review
 - `2026-03-20T08:01:58Z` — **Priya Nair**: Fix Flutter secure storage wipe on logout
 - `2026-03-20T08:11:14Z` — **Noah Okonkwo**: refactor: Deduplicate shared DTO packages for mobile for multi-tenant path
 - `2026-03-20T08:52:21Z` — **Priya Nair**: Expand security regression pack for RBAC across packages
@@ -44,3 +43,4 @@ Progress: 34766 / 37897
 - `2026-03-21T19:02:12Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-03-22T03:40:16Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes
 - `2026-03-22T06:10:31Z` — **Sofia Park**: feat: Add mobile CRM customer list screens
+- `2026-03-22T09:58:25Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens
