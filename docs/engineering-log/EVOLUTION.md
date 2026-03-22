@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34773 / 37897
+Progress: 34774 / 37897
 
-- `2026-03-20T10:35:51Z` — **Diego Alvarez**: Add advanced rate limit tiers per plan (#8734)
 - `2026-03-20T10:48:15Z` — **Ava Chen**: security: Enforce step-up auth for role elevation
 - `2026-03-20T10:49:53Z` — **Ava Chen**: feat: Add advanced rate limit tiers per plan with better error codes
 - `2026-03-20T11:06:28Z` — **Jonah Blake**: feat: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 34773 / 37897
 - `2026-03-22T13:30:59Z` — **Grace Osei**: feat: Add advanced rate limit tiers per plan in API gateway
 - `2026-03-22T13:32:00Z` — **Hannah Lind**: Document mobile release signing process
 - `2026-03-22T15:13:42Z` — **Amira Hassan**: chore: Align semantic version to 4.0.0 across packages
+- `2026-03-22T16:46:07Z` — **Kai Nakamura**: docs: Clarify simulated timeline educational notice behind feature flag
