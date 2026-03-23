@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34794
-- when: 2026-03-23T13:01:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34795
+- when: 2026-03-23T14:56:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images with better error codes
-- checksum: 7137d58ac5726a8f24a3dbb4bab5274c279b0a760b9d42062dbfa519cc8a80d6
+- kind: security
+- message: security: Add virus-scan hook interface for uploads in API gateway
+- checksum: 39ecc1f47814a177cdf2b76fce83fa8bef1e2d9b5e71682ffbb4d10e12fc1ba5
