@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34786
-- when: 2026-03-23T07:07:26Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34787
+- when: 2026-03-23T07:17:45Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: c456748f4f8359531924a5dc573f48542c8eac3a0fd85a40a4a5b6fb70d97b6c
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team with better error codes
+- checksum: 91b27983a16ca3b6eb010c1fa7ff9ae8db8378d62b0ed97e2de4ff7fbffa847b
