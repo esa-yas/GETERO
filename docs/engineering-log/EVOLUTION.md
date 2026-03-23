@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34790 / 37897
+Progress: 34791 / 37897
 
-- `2026-03-20T17:48:32Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
 - `2026-03-20T18:20:12Z` — **Priya Nair**: Fix animation jank on analytics charts
 - `2026-03-20T18:53:54Z` — **Marcus Webb**: Add certificate PDF render pipeline hooks
 - `2026-03-20T19:39:43Z` — **Marcus Webb**: feat: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 34790 / 37897
 - `2026-03-23T07:47:49Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-03-23T08:12:07Z` — **Leo Petrov**: perf: Reduce mobile startup frame cost across packages
 - `2026-03-23T09:05:46Z` — **Leo Petrov**: feat: Add session device management policies behind feature flag
+- `2026-03-23T09:33:01Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout for multi-tenant path
