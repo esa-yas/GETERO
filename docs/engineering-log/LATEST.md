@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34783
-- when: 2026-03-23T05:30:46Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34784
+- when: 2026-03-23T05:49:45Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation behind feature flag
-- checksum: 158a7cc5494688ab2a00776017e810bf4a99d2b05a85c46485522937181c8e88
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 909e3bd013a2f8f21e098fa1690dccfe78891e3f336586b728b48b2feca2f08a
