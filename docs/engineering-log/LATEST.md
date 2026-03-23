@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34780
-- when: 2026-03-23T02:12:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34781
+- when: 2026-03-23T04:15:40Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC with better error codes
-- checksum: e9ddb9df9b719e492399b2332509867db096add936cfe0d1631fb6910db1eb55
+- kind: chore
+- message: chore: Refresh dependency audit suppressions for multi-tenant path
+- checksum: 3da3dc7fe92f484c91c31ce0562f54a1c66273674b27e1c0512b979de2d747ee
