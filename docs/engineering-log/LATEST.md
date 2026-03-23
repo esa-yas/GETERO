@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34778
-- when: 2026-03-23T00:52:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34779
+- when: 2026-03-23T01:59:58Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation
-- checksum: c51f69b5bd988d5d7b3af0e47f99c319ef589ad3e755c73d81ce27fa20ed2703
+- kind: fix
+- message: Fix animation jank on analytics charts behind feature flag
+- checksum: 00881fad6fda0f9ae4f7b3ddd997a17414e27947cffcb80f178842e91b368fb1
