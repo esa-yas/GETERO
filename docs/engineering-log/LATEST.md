@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34788
-- when: 2026-03-23T07:47:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34789
+- when: 2026-03-23T08:12:07Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: 5164a8a420500f3430cc2ce5ee80681bdc9932eb4dd77d76cfb9c906de180987
+- kind: perf
+- message: perf: Reduce mobile startup frame cost across packages
+- checksum: f162fa28688618d7a006cab898a020f4afbf6b81737261b825dc5eb26585139e
