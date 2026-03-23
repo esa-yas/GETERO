@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34803 / 37897
+Progress: 34804 / 37897
 
-- `2026-03-21T19:02:12Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-03-22T03:40:16Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes
 - `2026-03-22T06:10:31Z` — **Sofia Park**: feat: Add mobile CRM customer list screens
 - `2026-03-22T09:58:25Z` — **Noah Okonkwo**: feat: Add mobile CRM customer list screens
@@ -44,3 +43,4 @@ Progress: 34803 / 37897
 - `2026-03-23T19:18:39Z` — **Ava Chen**: feat: Add session device management policies
 - `2026-03-23T19:52:07Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout
 - `2026-03-23T20:17:44Z` — **Hannah Lind**: test: Add Flutter widget tests for login brand with better error codes
+- `2026-03-23T21:11:08Z` — **Grace Osei**: Fix duplicate push notification delivery
