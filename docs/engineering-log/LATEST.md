@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34791
-- when: 2026-03-23T09:33:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34792
+- when: 2026-03-23T11:29:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: ba8e9d1c919c64c648951762c4961baf49e54e1db9db129035f916877db892e5
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: e9e1bddfca9f61af258d63d8fff35a70ac9798ca16caf0d4a16e10aa276a6fe9
