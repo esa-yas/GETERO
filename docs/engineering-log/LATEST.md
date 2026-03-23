@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34798
-- when: 2026-03-23T16:26:22Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34799
+- when: 2026-03-23T18:24:10Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration with better error codes
-- checksum: acda6b1a84c960781d86d63209f22f82dd39223dcbaca04e7c2509ac6b10025b
+- kind: perf
+- message: Improve CDN cache headers for web assets
+- checksum: f72ca59acbf2f4829d46bcce5a924d31f7307fe6bd3a5a53b3a83671af41e908
