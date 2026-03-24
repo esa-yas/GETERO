@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34822
-- when: 2026-03-24T12:06:21Z
+- commit_index: 34823
+- when: 2026-03-24T13:07:22Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests across packages
-- checksum: 7fb9162dacbbe6a95849f80d949dd9f6b1b5838bf67ef1b9401a6b4623f75430
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 0994f244564f66734964bf3c8ab5c0044c3a87ab1aed2ee43b423bdcb5bf61e8
