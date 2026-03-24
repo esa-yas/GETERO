@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34806
-- when: 2026-03-24T06:16:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34807
+- when: 2026-03-24T06:19:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation (#8806)
-- checksum: b4fab92fdc695adbfbfc04585e17d841972011c49796cdadd7b463883d647bf9
+- kind: test
+- message: Add e2e smoke for production compose profile in API gateway
+- checksum: f21dd8a7e1cc2f2cfce51d987979704fa32c48b71b8c0f79a5625da6bb69db59
