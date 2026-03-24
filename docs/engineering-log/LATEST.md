@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34818
-- when: 2026-03-24T10:39:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34819
+- when: 2026-03-24T11:06:45Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: 48f5c99217d8a3133be41397f0a6d0ae507bdd3f74192de74203ec69ce9dfded
+- kind: test
+- message: Add e2e smoke for production compose profile for multi-tenant path
+- checksum: 49a6e6badfaf38cf89ce3f94d404d58be0a68eadd63c9d7cf3675b0f8d8e9cb9
