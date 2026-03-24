@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34831
-- when: 2026-03-24T15:30:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34832
+- when: 2026-03-24T16:04:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 6641384456c3f28651fc74d2a6613afde9b103df4c5e028578200239eac40040
+- message: feat: Add certificate PDF render pipeline hooks in API gateway
+- checksum: d7cf0b133b064a12cd620351e7fa468343bd8751b4ea7fc56732c871adce69de
