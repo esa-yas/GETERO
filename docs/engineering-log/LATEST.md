@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34824
-- when: 2026-03-24T13:17:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34825
+- when: 2026-03-24T14:14:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 338405035a611a257d73daa02dc1b63ecffcb26d26ae39b27bb5aec874c6d51d
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: ad64629fce1e6e6e8ba73cde83af5eecf75b3bb985e1ac8f3309cc9678a6bf12
