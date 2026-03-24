@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34823
-- when: 2026-03-24T13:07:22Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34824
+- when: 2026-03-24T13:17:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 0994f244564f66734964bf3c8ab5c0044c3a87ab1aed2ee43b423bdcb5bf61e8
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 338405035a611a257d73daa02dc1b63ecffcb26d26ae39b27bb5aec874c6d51d
