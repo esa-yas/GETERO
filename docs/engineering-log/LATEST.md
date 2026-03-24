@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34827
-- when: 2026-03-24T14:44:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34828
+- when: 2026-03-24T14:52:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow for multi-tenant path
-- checksum: c917f9f6c3ff7b9cc9066b226c63b26642acde9feb08107f87b2d4f97db417f6
+- kind: chore
+- message: Upgrade Flutter SDK constraints for multi-tenant path
+- checksum: ca709afa5c911a37dd2892922053c04d62dab8cce910ad78384bf73ce05a5f01

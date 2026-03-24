@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34827 / 37897
+Progress: 34828 / 37897
 
-- `2026-03-23T07:47:49Z` — **Hannah Lind**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-03-23T08:12:07Z` — **Leo Petrov**: perf: Reduce mobile startup frame cost across packages
 - `2026-03-23T09:05:46Z` — **Leo Petrov**: feat: Add session device management policies behind feature flag
 - `2026-03-23T09:33:01Z` — **Diego Alvarez**: Fix Flutter secure storage wipe on logout for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34827 / 37897
 - `2026-03-24T14:14:12Z` — **Leo Petrov**: Add contract tests for SCIM endpoints
 - `2026-03-24T14:39:42Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-03-24T14:44:51Z` — **Elena Rossi**: feat: Add Flutter mobile authentication flow for multi-tenant path
+- `2026-03-24T14:52:02Z` — **Sofia Park**: Upgrade Flutter SDK constraints for multi-tenant path
