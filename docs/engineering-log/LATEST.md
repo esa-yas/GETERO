@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34816
-- when: 2026-03-24T09:41:24Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34817
+- when: 2026-03-24T10:01:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 873e30996cc16a56791b1f7b85674b34a9c74c90d9d1b361697eb40959f2d32a
+- kind: docs
+- message: Update changelog for 4.0 mature release (#8817)
+- checksum: 54f1030afc3beeec0e1fc1d445a56d452728989068a205db90ccb0adc29932ca

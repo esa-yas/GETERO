@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34816 / 37897
+Progress: 34817 / 37897
 
-- `2026-03-22T23:14:46Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-03-23T00:52:53Z` — **Kai Nakamura**: Add production readiness checklist automation
 - `2026-03-23T01:59:58Z` — **Jonah Blake**: Fix animation jank on analytics charts behind feature flag
 - `2026-03-23T02:12:52Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC with better error codes
@@ -44,3 +43,4 @@ Progress: 34816 / 37897
 - `2026-03-24T09:15:43Z` — **Theo Martin**: Bump infrastructure base images
 - `2026-03-24T09:36:42Z` — **Kai Nakamura**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-03-24T09:41:24Z` — **Hannah Lind**: Align semantic version to 4.0.0
+- `2026-03-24T10:01:03Z` — **Amira Hassan**: Update changelog for 4.0 mature release (#8817)
