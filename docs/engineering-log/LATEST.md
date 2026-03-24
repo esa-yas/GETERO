@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34829
-- when: 2026-03-24T15:00:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34830
+- when: 2026-03-24T15:29:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality
-- checksum: 719428487b24dbd7bc227d3ed97f1ef6c3a6f25170c73a290ed515ea561865cf
+- kind: chore
+- message: Upgrade Flutter SDK constraints for multi-tenant path
+- checksum: c7d315e1055c47b135aae6d7abc70b09ae03d9c088547f837837a7a15f5966b7
