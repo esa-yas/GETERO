@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34835 / 37897
+Progress: 34836 / 37897
 
-- `2026-03-23T16:19:07Z` — **Hannah Lind**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-03-23T16:20:59Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules
 - `2026-03-23T16:26:22Z` — **Marcus Webb**: feat: Add AI automation agent orchestration with better error codes
 - `2026-03-23T18:24:10Z` — **Riley Brooks**: Improve CDN cache headers for web assets
@@ -44,3 +43,4 @@ Progress: 34835 / 37897
 - `2026-03-24T16:48:11Z` — **Hannah Lind**: Fix duplicate push notification delivery
 - `2026-03-24T17:06:06Z` — **Diego Alvarez**: Bump infrastructure base images (#8834)
 - `2026-03-24T17:19:18Z` — **Leo Petrov**: Reduce mobile startup frame cost
+- `2026-03-24T17:45:45Z` — **Priya Nair**: test: Expand security regression pack for RBAC
