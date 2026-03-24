@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34826
-- when: 2026-03-24T14:39:42Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34827
+- when: 2026-03-24T14:44:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: 71691214d838922cb2262288b97795c95c82d207ca127d567879b916112ee3c9
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: c917f9f6c3ff7b9cc9066b226c63b26642acde9feb08107f87b2d4f97db417f6
