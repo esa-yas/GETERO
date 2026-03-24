@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34832
-- when: 2026-03-24T16:04:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34833
+- when: 2026-03-24T16:48:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks in API gateway
-- checksum: d7cf0b133b064a12cd620351e7fa468343bd8751b4ea7fc56732c871adce69de
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 902a92f887f219826a403cae443f26e3736b4bbbae566d95906f7df8f0a4badc
