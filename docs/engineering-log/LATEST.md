@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34813
-- when: 2026-03-24T08:48:42Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34814
+- when: 2026-03-24T09:15:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: 73d5b40ee319d599ff75aa938bbb553b04d6141b6c2bc0db6655e55df730b784
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: 875b542ed5fbad1f0c428b0a01c48d9fdc22608f93af4cb8f623fd93573b5326
