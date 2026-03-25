@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34846
-- when: 2026-03-25T02:25:37Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34847
+- when: 2026-03-25T04:31:58Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: b23313ba35782a87a811d96a56da545c31cfb14e5f6771e53720413f8f5fec22
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: b2eaa536488b1cab8f1b561fc70de8b6dc95519ba77cf0e39f38eb506a2d138c
