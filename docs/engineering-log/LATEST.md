@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34850
-- when: 2026-03-25T07:58:28Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34851
+- when: 2026-03-25T08:04:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus behind feature flag
-- checksum: 800f4176b20203916f131ce5c661137e7fa9b100bb2ec91ca93d05db45f82b89
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: ad3a960245320e7faabe366b57638ff9cb9fa94208660aef7d9eb042dd8c95b8
