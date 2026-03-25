@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34845
-- when: 2026-03-25T00:06:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 34846
+- when: 2026-03-25T02:25:37Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings behind feature flag
-- checksum: 93e099e6ec4cc3b80ebdff7cd5f93a3c43e722894d7b96b3d16d572a5b18e946
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: b23313ba35782a87a811d96a56da545c31cfb14e5f6771e53720413f8f5fec22
