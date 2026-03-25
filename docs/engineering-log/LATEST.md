@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34848
-- when: 2026-03-25T04:43:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34849
+- when: 2026-03-25T07:33:00Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team
-- checksum: 10b97095ca3ecb40e35f456fa00a3378c0177c25b368cc6e4402ec786910e3b2
+- kind: feat
+- message: Add chaos testing hooks for notification bus with better error codes
+- checksum: a578faebecb662ec00aa9aaca98323590c5bbe9c960a9f451c41551fb128bcef
