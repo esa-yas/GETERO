@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34851
-- when: 2026-03-25T08:04:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34852
+- when: 2026-03-25T10:04:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: ad3a960245320e7faabe366b57638ff9cb9fa94208660aef7d9eb042dd8c95b8
+- kind: fix
+- message: Fix duplicate push notification delivery behind feature flag
+- checksum: 4c4cd27251302ef95325945a69360f2ca76893eb230931ad042d56275bdfeef9
