@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34857
-- when: 2026-03-25T14:43:38Z
+- commit_index: 34858
+- when: 2026-03-25T15:33:00Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 652d581a419caff7db5a5ea545abbd97b178af2effd9f880a3e7cfcf4cfba4bb
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 with better error codes
+- checksum: c5968941d2b12b7c83ca7caf9a855aca6f4a4bfb61433bb2858edb70691381ef
