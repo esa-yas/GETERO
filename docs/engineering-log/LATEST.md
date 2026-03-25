@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34865
-- when: 2026-03-25T20:04:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34866
+- when: 2026-03-25T20:16:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix animation jank on analytics charts in API gateway
-- checksum: d99ae54e5beda3404ee285b8ed390e44e0943cf13d32fb85c78d4d6ef71c1012
+- message: fix: Fix duplicate push notification delivery across packages
+- checksum: 0942182a35cebb5866c49dff85ee00d68cd87815b9886ba1ad0dc0a6eef2b2ac
