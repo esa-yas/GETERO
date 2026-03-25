@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34863 / 37897
+Progress: 34864 / 37897
 
-- `2026-03-24T13:17:43Z` — **Marcus Webb**: security: Patch dependency CVE in auth crypto stack
 - `2026-03-24T14:14:12Z` — **Leo Petrov**: Add contract tests for SCIM endpoints
 - `2026-03-24T14:39:42Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-03-24T14:44:51Z` — **Elena Rossi**: feat: Add Flutter mobile authentication flow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34863 / 37897
 - `2026-03-25T17:58:08Z` — **Jonah Blake**: Add chaos testing hooks for notification bus
 - `2026-03-25T19:23:57Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect after incident review
 - `2026-03-25T19:25:15Z` — **Sofia Park**: feat: Add advanced SSO OIDC enterprise mappings
+- `2026-03-25T19:47:07Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail behind feature flag
