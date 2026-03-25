@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34856
-- when: 2026-03-25T13:21:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34857
+- when: 2026-03-25T14:43:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: 9a28a9c0d82cea122dc97856d05c5b384698030beeb306372b637d9db5ef6e45
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 652d581a419caff7db5a5ea545abbd97b178af2effd9f880a3e7cfcf4cfba4bb
