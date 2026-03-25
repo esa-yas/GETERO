@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34858
-- when: 2026-03-25T15:33:00Z
+- commit_index: 34859
+- when: 2026-03-25T16:56:28Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 with better error codes
-- checksum: c5968941d2b12b7c83ca7caf9a855aca6f4a4bfb61433bb2858edb70691381ef
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 2625b12059c780df2de51b73a26a62f8ab1be46d1fe7193be4e73ed5ea09f879

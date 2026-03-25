@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34858 / 37897
+Progress: 34859 / 37897
 
-- `2026-03-24T11:06:45Z` — **Sofia Park**: Add e2e smoke for production compose profile for multi-tenant path
 - `2026-03-24T11:24:25Z` — **Sofia Park**: fix: Fix duplicate push notification delivery after incident review
 - `2026-03-24T11:47:59Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants after incident review
 - `2026-03-24T12:06:21Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 34858 / 37897
 - `2026-03-25T13:21:39Z` — **Grace Osei**: refactor: Normalize observability label cardinality
 - `2026-03-25T14:43:38Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants
 - `2026-03-25T15:33:00Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 with better error codes
+- `2026-03-25T16:56:28Z` — **Noah Okonkwo**: Add advanced rate limit tiers per plan
