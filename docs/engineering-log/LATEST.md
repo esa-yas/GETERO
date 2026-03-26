@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34889
-- when: 2026-03-26T18:15:00Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34890
+- when: 2026-03-26T18:40:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 2fc5ad35d00052778de64f822344b4d25a96b04bec0c17e420ac1606e1ac36a1
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: fabf9a6a99b1a4435fd9e5fd65208cacac6d412ca9d6b2ef072b030c049b2cbc
