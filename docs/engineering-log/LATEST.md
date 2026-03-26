@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34878
-- when: 2026-03-26T14:16:33Z
+- commit_index: 34879
+- when: 2026-03-26T15:47:04Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes (#8878)
-- checksum: 57b9b04a4656963c1a7deb04d6d5804e949d46f36d73f0d90cc9ff7a14ba91e7
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 2e47eb1677c568e83911de3dadcd8879b80010df7082ca19b0ad92423dfbf114
