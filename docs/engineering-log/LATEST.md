@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34888
-- when: 2026-03-26T18:14:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 34889
+- when: 2026-03-26T18:15:00Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: b6f79ca6eb929a2c8694bdfb72e6243f0103159269af7627ebb933b6ce521431
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 2fc5ad35d00052778de64f822344b4d25a96b04bec0c17e420ac1606e1ac36a1
