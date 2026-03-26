@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34882
-- when: 2026-03-26T16:07:49Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34883
+- when: 2026-03-26T16:13:52Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Document mobile release signing process across packages
-- checksum: a0cd61bde780e5e81160f21c9cd5aa0b03e03f0e7aad46ca6e1d4f7ee0a4f018
+- message: docs: Finalize production readiness guide across packages
+- checksum: a3b11f8079e79718b8320427ad470bf2e843209d8f00b320ba341f81a424178f
