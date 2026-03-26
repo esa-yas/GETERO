@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34869
-- when: 2026-03-26T01:45:45Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 34870
+- when: 2026-03-26T03:08:52Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage
-- checksum: 393174232498a0451785c78e8ebc9b0ef268086e8343343c6d42af9978a940bb
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 49c17b0567f6ed60376b37fab3e3f12a80305f1cabb380bd54c81d25485fef7d
