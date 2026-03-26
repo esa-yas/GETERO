@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34898 / 37897
+Progress: 34899 / 37897
 
-- `2026-03-25T16:56:28Z` — **Noah Okonkwo**: Add advanced rate limit tiers per plan
 - `2026-03-25T17:41:41Z` — **Hannah Lind**: chore: Bump infrastructure base images
 - `2026-03-25T17:58:08Z` — **Jonah Blake**: Add chaos testing hooks for notification bus
 - `2026-03-25T19:23:57Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect after incident review
@@ -44,3 +43,4 @@ Progress: 34898 / 37897
 - `2026-03-26T21:42:06Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect after incident review
 - `2026-03-26T22:23:46Z` — **Theo Martin**: feat: Add session device management policies (#8897)
 - `2026-03-26T22:59:05Z` — **Kai Nakamura**: Enforce step-up auth for role elevation after incident review
+- `2026-03-26T23:37:13Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens in API gateway
