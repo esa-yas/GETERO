@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34883
-- when: 2026-03-26T16:13:52Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34884
+- when: 2026-03-26T16:18:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide across packages
-- checksum: a3b11f8079e79718b8320427ad470bf2e843209d8f00b320ba341f81a424178f
+- kind: test
+- message: Add Flutter widget tests for login brand (#8884)
+- checksum: 5657bdf620de107f662b4780ed8d4e4d65ed73f45c4e3ed9a52a94c95ddc59cd
