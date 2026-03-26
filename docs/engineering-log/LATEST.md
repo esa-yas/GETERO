@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34896
-- when: 2026-03-26T21:42:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34897
+- when: 2026-03-26T22:23:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect after incident review
-- checksum: ab3d580716dc0af09a04278b5c745cc0065d5ca7bff35ff9d3ad4e7297528a9d
+- kind: feat
+- message: feat: Add session device management policies (#8897)
+- checksum: b42266389562574a028a3a435daa45316c7d37f69f5e564693251a01ff402369
