@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34884 / 37897
+Progress: 34885 / 37897
 
-- `2026-03-25T00:06:34Z` — **Jonah Blake**: Add advanced SSO OIDC enterprise mappings behind feature flag
 - `2026-03-25T02:25:37Z` — **Elena Rossi**: docs: Improve operator runbooks for incident response
 - `2026-03-25T04:31:58Z` — **Kai Nakamura**: Simplify release train documentation structure
 - `2026-03-25T04:43:27Z` — **Sofia Park**: chore: Update CODEOWNERS for mobile team
@@ -44,3 +43,4 @@ Progress: 34884 / 37897
 - `2026-03-26T16:07:49Z` — **Hannah Lind**: docs: Document mobile release signing process across packages
 - `2026-03-26T16:13:52Z` — **Elena Rossi**: docs: Finalize production readiness guide across packages
 - `2026-03-26T16:18:32Z` — **Diego Alvarez**: Add Flutter widget tests for login brand (#8884)
+- `2026-03-26T17:06:32Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants (#8885)

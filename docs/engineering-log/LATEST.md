@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34884
-- when: 2026-03-26T16:18:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34885
+- when: 2026-03-26T17:06:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand (#8884)
-- checksum: 5657bdf620de107f662b4780ed8d4e4d65ed73f45c4e3ed9a52a94c95ddc59cd
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants (#8885)
+- checksum: 2eaf5240539063de4ae706f2a0eb502c0748ee73def1c7c935b8526c4f7ff7fd
