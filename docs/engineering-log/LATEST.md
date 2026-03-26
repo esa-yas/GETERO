@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34881
-- when: 2026-03-26T16:00:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 34882
+- when: 2026-03-26T16:07:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints with better error codes
-- checksum: 55a5393a4ed5b381ebf0c57f80ea0b7a475fbff7d61fd5e0a7ab6ec1d8cf1b52
+- kind: docs
+- message: docs: Document mobile release signing process across packages
+- checksum: a0cd61bde780e5e81160f21c9cd5aa0b03e03f0e7aad46ca6e1d4f7ee0a4f018
