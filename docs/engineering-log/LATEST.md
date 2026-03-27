@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34916
-- when: 2026-03-27T12:10:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34917
+- when: 2026-03-27T13:01:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile in API gateway
-- checksum: 899305f4ceef3fdcbb956197e43b7228e16d96d9f45a8b27a1910cdca5791a8b
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: b4e763034180c07549e37767490923a8a7e883e457671ad495c90afb5602df38
