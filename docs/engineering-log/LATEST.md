@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34900
-- when: 2026-03-27T00:38:38Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34901
+- when: 2026-03-27T02:23:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks after incident review
-- checksum: c938bb1f702de9081cda1bced7b0eed4405a8224388de387ebe6b00528aeacef
+- kind: refactor
+- message: Normalize observability label cardinality after incident review
+- checksum: 9df5267ea5badbfa153b160b4b3e2e6760dbe8e6a3b114941e1ecd481573885c
