@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34921 / 37897
+Progress: 34922 / 37897
 
-- `2026-03-26T16:07:49Z` — **Hannah Lind**: docs: Document mobile release signing process across packages
 - `2026-03-26T16:13:52Z` — **Elena Rossi**: docs: Finalize production readiness guide across packages
 - `2026-03-26T16:18:32Z` — **Diego Alvarez**: Add Flutter widget tests for login brand (#8884)
 - `2026-03-26T17:06:32Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants (#8885)
@@ -44,3 +43,4 @@ Progress: 34921 / 37897
 - `2026-03-27T14:21:29Z` — **Theo Martin**: Add mobile offline cache for task boards
 - `2026-03-27T14:38:55Z` — **Jonah Blake**: Fix duplicate push notification delivery with better error codes
 - `2026-03-27T15:32:36Z` — **Leo Petrov**: Fix duplicate push notification delivery after incident review
+- `2026-03-27T16:03:16Z` — **Priya Nair**: feat: Add bulk data export jobs with audit trail (#8922)

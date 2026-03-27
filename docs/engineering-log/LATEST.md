@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34921
-- when: 2026-03-27T15:32:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 34922
+- when: 2026-03-27T16:03:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: b40c5660351f714853c806f30ad7e4413b42d5d42b4c64a35c74efa1f560b13f
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail (#8922)
+- checksum: 20dd5a720428b17c025a56f3cd785ad46a274deb990fac00ac3a3d96eccc0479
