@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34903 / 37897
+Progress: 34904 / 37897
 
-- `2026-03-25T19:47:07Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail behind feature flag
 - `2026-03-25T20:04:41Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts in API gateway
 - `2026-03-25T20:16:43Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery across packages
 - `2026-03-25T20:57:48Z` — **Noah Okonkwo**: Add mobile offline cache for task boards after incident review
@@ -44,3 +43,4 @@ Progress: 34903 / 37897
 - `2026-03-27T02:23:38Z` — **Theo Martin**: Normalize observability label cardinality after incident review
 - `2026-03-27T03:55:18Z` — **Hannah Lind**: feat: Add session device management policies after incident review
 - `2026-03-27T04:12:17Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout in API gateway
+- `2026-03-27T05:48:28Z` — **Hannah Lind**: Fix duplicate push notification delivery

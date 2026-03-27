@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34903
-- when: 2026-03-27T04:12:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34904
+- when: 2026-03-27T05:48:28Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 8fbab4fd89c5ff363767f4ce1961fe3f45b3fa455f4ad27a76ba200d860a86da
+- message: Fix duplicate push notification delivery
+- checksum: fc6c36b63ba3293cfe634da7b48528e864937f3127ca4889bf0ed51ef6f1e338
