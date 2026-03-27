@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34932
-- when: 2026-03-27T21:09:20Z
+- commit_index: 34933
+- when: 2026-03-27T21:45:39Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts for multi-tenant path
-- checksum: 14bfdb12aedd178cd3dd3262e1bc6ec547f32dd457bece15b6866aaa746570ed
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: ac60808690531aaea135155539fe19f81d69c2b5b871216f5f24ff29401b22a1
