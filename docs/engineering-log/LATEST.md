@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34913
-- when: 2026-03-27T10:29:39Z
+- commit_index: 34914
+- when: 2026-03-27T10:51:08Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants with better error codes
-- checksum: cc9de139e263130764b304e0622f6f7d6f96cd697c8408ab0b6457c4e1accd7e
+- kind: test
+- message: Add chaos suite for redis failover path for multi-tenant path
+- checksum: dc0eb5ee85ccf387146a866edaff66b31f9a734a7826a0721ee9e355ac34eef0
