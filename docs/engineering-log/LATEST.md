@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34926
-- when: 2026-03-27T16:39:46Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34927
+- when: 2026-03-27T16:49:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand behind feature flag
-- checksum: d80e93c8b6724ac065ede83d180915cdffbebfa07329b5eace724c236378c09c
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: b32e406fb557c03871b04c51f9e27682075b0e6a66fd2ae399133ba574e8f0db
