@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34902
-- when: 2026-03-27T03:55:18Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34903
+- when: 2026-03-27T04:12:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies after incident review
-- checksum: 4d74349f2ac6a55edfb4b6a7b3d67f775a0ad5b8a8c0fc4402938637b1abcf5c
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 8fbab4fd89c5ff363767f4ce1961fe3f45b3fa455f4ad27a76ba200d860a86da
