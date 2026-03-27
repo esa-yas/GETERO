@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34899
-- when: 2026-03-26T23:37:13Z
+- commit_index: 34900
+- when: 2026-03-27T00:38:38Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens in API gateway
-- checksum: b568bd326753dd3f75369257933fe49b297713fc25fb9c91187d613031ffdcae
+- message: Add certificate PDF render pipeline hooks after incident review
+- checksum: c938bb1f702de9081cda1bced7b0eed4405a8224388de387ebe6b00528aeacef
