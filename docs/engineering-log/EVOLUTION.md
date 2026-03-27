@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34927 / 37897
+Progress: 34928 / 37897
 
-- `2026-03-26T18:14:12Z` — **Ava Chen**: Improve operator runbooks for incident response
 - `2026-03-26T18:15:00Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout
 - `2026-03-26T18:40:32Z` — **Sofia Park**: test: Add Flutter widget tests for login brand
 - `2026-03-26T18:48:19Z` — **Marcus Webb**: Add enterprise SCIM user provisioning stub with better error codes
@@ -44,3 +43,4 @@ Progress: 34927 / 37897
 - `2026-03-27T16:37:42Z` — **Kai Nakamura**: chore: Refresh dependency audit suppressions after incident review
 - `2026-03-27T16:39:46Z` — **Marcus Webb**: Add Flutter widget tests for login brand behind feature flag
 - `2026-03-27T16:49:56Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- `2026-03-27T16:54:56Z` — **Riley Brooks**: Document mobile release signing process
