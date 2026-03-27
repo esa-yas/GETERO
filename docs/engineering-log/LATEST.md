@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34917
-- when: 2026-03-27T13:01:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34918
+- when: 2026-03-27T13:53:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: b4e763034180c07549e37767490923a8a7e883e457671ad495c90afb5602df38
+- kind: feat
+- message: Add chaos testing hooks for notification bus
+- checksum: 2cab220201c5940c99bebb232347b1d9990ef39fc736c012b06061f53d2f8799
