@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34915
-- when: 2026-03-27T10:54:30Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34916
+- when: 2026-03-27T12:10:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add chaos suite for redis failover path after incident review
-- checksum: 6897bc98263ef5a8cf5f6da54873b2b4f1f72c9e67f4139d63a0f73bdb979447
+- message: test: Add e2e smoke for production compose profile in API gateway
+- checksum: 899305f4ceef3fdcbb956197e43b7228e16d96d9f45a8b27a1910cdca5791a8b
