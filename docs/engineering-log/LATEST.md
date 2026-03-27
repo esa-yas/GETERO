@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34918
-- when: 2026-03-27T13:53:27Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 34919
+- when: 2026-03-27T14:21:29Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 2cab220201c5940c99bebb232347b1d9990ef39fc736c012b06061f53d2f8799
+- message: Add mobile offline cache for task boards
+- checksum: 7ec667cd38971f393c5fda6aa7da7702144b0157b0f901d90962a16b0f14067f

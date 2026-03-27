@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34918 / 37897
+Progress: 34919 / 37897
 
-- `2026-03-26T15:47:04Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-03-26T16:00:37Z` — **Marcus Webb**: feat: Add advanced rate limit tiers per plan across packages
 - `2026-03-26T16:00:40Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints with better error codes
 - `2026-03-26T16:07:49Z` — **Hannah Lind**: docs: Document mobile release signing process across packages
@@ -44,3 +43,4 @@ Progress: 34918 / 37897
 - `2026-03-27T12:10:16Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile in API gateway
 - `2026-03-27T13:01:26Z` — **Marcus Webb**: Refresh dependency audit suppressions
 - `2026-03-27T13:53:27Z` — **Kai Nakamura**: Add chaos testing hooks for notification bus
+- `2026-03-27T14:21:29Z` — **Theo Martin**: Add mobile offline cache for task boards
