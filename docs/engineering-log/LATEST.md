@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34939
-- when: 2026-03-28T08:12:34Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34940
+- when: 2026-03-28T10:07:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: f426cad447d127d89a5ee0f34f4d0bcd56b332f338c8bfcc5d2ec9e30e5d8877
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 93a9c6c56a82a2bd7d14e6b425db0400f9e907a0b395a02f4aab4c4501069e83
