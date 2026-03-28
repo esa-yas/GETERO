@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34951
-- when: 2026-03-28T19:03:02Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34952
+- when: 2026-03-28T19:42:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: 7c9a71eb610b584a89c8a53ec7dd282617000fefa7221534ff81f2c03ad42c60
+- kind: feat
+- message: Add production readiness checklist automation behind feature flag
+- checksum: b269ee54d98a9ce9cbc4a7feed3da51434d8584c775e8f1ef40cb87124c2c72e
