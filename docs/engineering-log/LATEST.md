@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34948
-- when: 2026-03-28T18:35:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34949
+- when: 2026-03-28T18:38:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes after incident review
-- checksum: f2ad2919cf53ee818c2c98221fac6bb4afe8b4518fdea460d0e860d79639646c
+- kind: chore
+- message: chore: Refresh dependency audit suppressions for multi-tenant path
+- checksum: 3d1243e22fe3bc134bcc904dee660c3e5d77158103bf3798779401e9b552f8e2
