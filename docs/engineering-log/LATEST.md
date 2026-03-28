@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34946
-- when: 2026-03-28T16:56:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 34947
+- when: 2026-03-28T17:36:37Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: d58c155652e3a2a62dd1f90f2876b94bb7a25e50ec838263c3cf4fd6d9acf141
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: bc698ec42cf4bde87198fe593ac25262d3c7f098f2114446e131fb624ad71df8
