@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34947 / 37897
+Progress: 34948 / 37897
 
-- `2026-03-27T07:52:12Z` — **Riley Brooks**: Enforce step-up auth for role elevation
 - `2026-03-27T08:19:05Z` — **Riley Brooks**: Refresh dependency audit suppressions
 - `2026-03-27T08:40:23Z` — **Priya Nair**: feat: Add AI automation agent orchestration
 - `2026-03-27T09:27:15Z` — **Leo Petrov**: Add mobile CRM customer list screens for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 34947 / 37897
 - `2026-03-28T15:20:30Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout
 - `2026-03-28T16:56:22Z` — **Priya Nair**: feat: Add production readiness checklist automation
 - `2026-03-28T17:36:37Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets
+- `2026-03-28T18:35:18Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes after incident review
