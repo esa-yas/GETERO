@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34940 / 37897
+Progress: 34941 / 37897
 
-- `2026-03-27T02:23:38Z` — **Theo Martin**: Normalize observability label cardinality after incident review
 - `2026-03-27T03:55:18Z` — **Hannah Lind**: feat: Add session device management policies after incident review
 - `2026-03-27T04:12:17Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-03-27T05:48:28Z` — **Hannah Lind**: Fix duplicate push notification delivery
@@ -44,3 +43,4 @@ Progress: 34940 / 37897
 - `2026-03-28T08:11:47Z` — **Hannah Lind**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-03-28T08:12:34Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout
 - `2026-03-28T10:07:23Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants
+- `2026-03-28T12:33:08Z` — **Theo Martin**: Improve CDN cache headers for web assets
