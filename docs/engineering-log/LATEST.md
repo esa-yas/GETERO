@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34954
-- when: 2026-03-29T00:36:57Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34955
+- when: 2026-03-29T02:37:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules with better error codes
-- checksum: cd6e5426a4f2ef4877bf20d92ff074b8a7263bd5cea182121aa613f567603834
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 0ccf9b1ddeb7f20776a53537c5fea51be94d0a392e790be3505fea669096e61f
