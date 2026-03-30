@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34977
-- when: 2026-03-30T14:07:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34978
+- when: 2026-03-30T15:13:45Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team (#8977)
-- checksum: cb9afd63d30cc6bf2cd60e2a1ea0c3bb24dc74be73caebbdabf9dbc9ca17fd10
+- kind: security
+- message: Add virus-scan hook interface for uploads behind feature flag
+- checksum: 86bde4bbbdd6bad55fb370ba907b54228cab5d93b1d9cff3b6f3e54e365c3c42

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34977 / 37897
+Progress: 34978 / 37897
 
-- `2026-03-28T08:11:47Z` — **Hannah Lind**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-03-28T08:12:34Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout
 - `2026-03-28T10:07:23Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants
 - `2026-03-28T12:33:08Z` — **Theo Martin**: Improve CDN cache headers for web assets
@@ -44,3 +43,4 @@ Progress: 34977 / 37897
 - `2026-03-30T13:35:18Z` — **Amira Hassan**: refactor: Refactor mobile networking interceptors
 - `2026-03-30T13:55:19Z` — **Marcus Webb**: Document mobile release signing process
 - `2026-03-30T14:07:49Z` — **Marcus Webb**: chore: Update CODEOWNERS for mobile team (#8977)
+- `2026-03-30T15:13:45Z` — **Theo Martin**: Add virus-scan hook interface for uploads behind feature flag
