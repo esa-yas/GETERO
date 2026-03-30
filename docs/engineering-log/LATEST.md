@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34981
-- when: 2026-03-30T17:12:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34982
+- when: 2026-03-30T18:24:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets (#8981)
-- checksum: 87054343105c9923039f0a7bad9b7ccd17310bc81d9f73a1645b041241c988fe
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: f400dc49c4b54384528e98a114164a1b317513c9372a3a134c7bacc5a5895433
