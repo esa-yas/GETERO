@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34971
-- when: 2026-03-30T12:38:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 34972
+- when: 2026-03-30T13:10:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: 4a476ce639e8403d0e19322b77e14af1bf691af82175dcd2cdbb27ec897a10a7
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets after incident review
+- checksum: b4c6249c983ff925c663e3166f718c193aad4e34976d1e0ad3ebccde30887983
