@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34966 / 37897
+Progress: 34967 / 37897
 
-- `2026-03-27T16:49:56Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-03-27T16:54:56Z` — **Riley Brooks**: Document mobile release signing process
 - `2026-03-27T17:49:20Z` — **Hannah Lind**: feat: Add customer success health scores in API gateway
 - `2026-03-27T18:40:55Z` — **Jonah Blake**: feat: Add mobile CRM customer list screens in API gateway
@@ -44,3 +43,4 @@ Progress: 34966 / 37897
 - `2026-03-30T07:17:16Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice (#8964)
 - `2026-03-30T07:46:01Z` — **Marcus Webb**: docs: Finalize production readiness guide across packages
 - `2026-03-30T09:06:21Z` — **Diego Alvarez**: Add contract tests for SCIM endpoints (#8966)
+- `2026-03-30T09:25:01Z` — **Riley Brooks**: docs: Improve operator runbooks for incident response
