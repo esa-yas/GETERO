@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34984
-- when: 2026-03-30T18:51:49Z
+- commit_index: 34985
+- when: 2026-03-30T19:03:21Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile (#8984)
-- checksum: 9e1e53a3c5545eb21f0fbe61cc78a478e94f67dd4b5fc8c109efece546f9515d
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: 367f2deb48d0dcfdea9a71f1f58d7e7af6f55198d59bab9da7c9b85a506aaa6e
