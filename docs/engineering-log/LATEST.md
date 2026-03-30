@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34968
-- when: 2026-03-30T10:45:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34969
+- when: 2026-03-30T11:29:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process in API gateway
-- checksum: 094bc9bd8d86f2d35542ea09c7aaa69d838fb7bb32143b856cb42987b9512a10
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors
+- checksum: 81b60dcb7d9a4be3ef1d51a0119412ad72f3f4920b8cafd56bc97a96e55694bf
