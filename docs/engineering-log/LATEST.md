@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34985
-- when: 2026-03-30T19:03:21Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 34986
+- when: 2026-03-30T19:11:29Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 367f2deb48d0dcfdea9a71f1f58d7e7af6f55198d59bab9da7c9b85a506aaa6e
+- kind: test
+- message: test: Add chaos suite for redis failover path after incident review
+- checksum: 7330047a72ecbc388ccf2011e2d798b94763bedf879166109f708245cc508ff7
