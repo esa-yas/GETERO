@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34962
-- when: 2026-03-30T02:53:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 34963
+- when: 2026-03-30T07:05:45Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: b6c189fcc26249e6554939201ca0b8a633a30fd7a1560172eb87f3d3ec99f03d
+- kind: feat
+- message: Add multi-region failover documentation
+- checksum: d03e0db21921bad955cad8c9c469619e7f03bdf9c21b581d64cf56b0eccd13ab
