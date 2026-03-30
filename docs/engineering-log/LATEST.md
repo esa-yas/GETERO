@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34965
-- when: 2026-03-30T07:46:01Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 34966
+- when: 2026-03-30T09:06:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide across packages
-- checksum: 692d39112dc8e5144951d694b9bde2527644240e560378b1a729d7854ef1c647
+- kind: test
+- message: Add contract tests for SCIM endpoints (#8966)
+- checksum: cbb802b2896336eec4bbe72254b5c8474ef52b180aeaccba3ebd710b00c01a1b
