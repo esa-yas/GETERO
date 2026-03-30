@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34963 / 37897
+Progress: 34964 / 37897
 
-- `2026-03-27T16:21:55Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions across packages
 - `2026-03-27T16:37:42Z` — **Kai Nakamura**: chore: Refresh dependency audit suppressions after incident review
 - `2026-03-27T16:39:46Z` — **Marcus Webb**: Add Flutter widget tests for login brand behind feature flag
 - `2026-03-27T16:49:56Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes behind feature flag
@@ -44,3 +43,4 @@ Progress: 34963 / 37897
 - `2026-03-30T01:57:54Z` — **Kai Nakamura**: feat: Add mobile AI assistant chat UI after incident review
 - `2026-03-30T02:53:26Z` — **Hannah Lind**: docs: Clarify simulated timeline educational notice
 - `2026-03-30T07:05:45Z` — **Amira Hassan**: Add multi-region failover documentation
+- `2026-03-30T07:17:16Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice (#8964)
