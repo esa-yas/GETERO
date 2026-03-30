@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 34983 / 37897
+Progress: 34984 / 37897
 
-- `2026-03-28T14:40:50Z` — **Ava Chen**: Fix mobile deep-link auth redirect
 - `2026-03-28T15:20:30Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout
 - `2026-03-28T16:56:22Z` — **Priya Nair**: feat: Add production readiness checklist automation
 - `2026-03-28T17:36:37Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets
@@ -44,3 +43,4 @@ Progress: 34983 / 37897
 - `2026-03-30T17:12:58Z` — **Grace Osei**: Improve CDN cache headers for web assets (#8981)
 - `2026-03-30T18:24:37Z` — **Marcus Webb**: Add chaos suite for redis failover path
 - `2026-03-30T18:40:02Z` — **Riley Brooks**: docs: Finalize production readiness guide with better error codes
+- `2026-03-30T18:51:49Z` — **Grace Osei**: test: Add e2e smoke for production compose profile (#8984)

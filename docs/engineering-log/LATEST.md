@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34983
-- when: 2026-03-30T18:40:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 34984
+- when: 2026-03-30T18:51:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide with better error codes
-- checksum: d0f3a71e846418283e4ab1518b07f091ddeac22c1f4fadc90327bf1d33bbd529
+- kind: test
+- message: test: Add e2e smoke for production compose profile (#8984)
+- checksum: 9e1e53a3c5545eb21f0fbe61cc78a478e94f67dd4b5fc8c109efece546f9515d
