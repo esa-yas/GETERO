@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34972
-- when: 2026-03-30T13:10:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 34973
+- when: 2026-03-30T13:11:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets after incident review
-- checksum: b4c6249c983ff925c663e3166f718c193aad4e34976d1e0ad3ebccde30887983
+- kind: chore
+- message: Bump infrastructure base images across packages
+- checksum: 96c7988e2bef0306cde6a6a036723a869fb98d53355cbe3462389771eb2670cb
