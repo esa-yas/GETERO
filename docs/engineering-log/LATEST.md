@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34978
-- when: 2026-03-30T15:13:45Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 34979
+- when: 2026-03-30T16:52:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads behind feature flag
-- checksum: 86bde4bbbdd6bad55fb370ba907b54228cab5d93b1d9cff3b6f3e54e365c3c42
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 2a3bc4a466107dc75d13e126f3cfd206df370e57d368da1a0c8f3f79c4ec77b1
