@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35001
-- when: 2026-03-31T11:43:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35002
+- when: 2026-03-31T12:29:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: 50fc3497e116206c6ba412790ed3cc590ef067bb8e4916cf42b6e4c247026651
+- kind: docs
+- message: Update changelog for 4.0 mature release (#9002)
+- checksum: 68168f371dffa2513fd9eac147e07a5ccb6c21d7afe09e6ea298dff6bf7c68dd
