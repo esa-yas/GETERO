@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 34995
-- when: 2026-03-31T06:17:57Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 34996
+- when: 2026-03-31T06:19:13Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#8995)
-- checksum: 7208b2d0b22893e9b2e745bef6316dbea2a2cf547ceaf6ee73657578149b089f
+- kind: docs
+- message: docs: Finalize production readiness guide across packages
+- checksum: 032476752ddceaa91ee91cfc5059ab24c912f4f5c33962e6f4989c4f2c1e3767
