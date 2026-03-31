@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35020 / 37897
+Progress: 35021 / 37897
 
-- `2026-03-30T17:12:58Z` — **Grace Osei**: Improve CDN cache headers for web assets (#8981)
 - `2026-03-30T18:24:37Z` — **Marcus Webb**: Add chaos suite for redis failover path
 - `2026-03-30T18:40:02Z` — **Riley Brooks**: docs: Finalize production readiness guide with better error codes
 - `2026-03-30T18:51:49Z` — **Grace Osei**: test: Add e2e smoke for production compose profile (#8984)
@@ -44,3 +43,4 @@ Progress: 35020 / 37897
 - `2026-03-31T21:09:33Z` — **Hannah Lind**: Finalize production readiness guide with better error codes
 - `2026-03-31T21:57:13Z` — **Hannah Lind**: Fix duplicate push notification delivery with better error codes
 - `2026-03-31T22:04:43Z` — **Riley Brooks**: chore: Bump infrastructure base images
+- `2026-03-31T22:40:36Z` — **Noah Okonkwo**: Simplify release train documentation structure across packages
