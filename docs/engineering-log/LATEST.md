@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35000
-- when: 2026-03-31T10:31:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35001
+- when: 2026-03-31T11:43:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 0a184c732df3bb860d6edf803414ef7b221c604feb0ce470a7b7145bfbc38012
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: 50fc3497e116206c6ba412790ed3cc590ef067bb8e4916cf42b6e4c247026651
