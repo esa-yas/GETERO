@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35008
-- when: 2026-03-31T14:24:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35009
+- when: 2026-03-31T15:11:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 84784cb1037671c7bd7d698cc1f74210c6d92a0609571a1c505335a75950f362
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 6cabf18868842559abcbf2dd54836616fdf0332e80fec85a0b20ab3a9e265276
