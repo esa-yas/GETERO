@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35006
-- when: 2026-03-31T13:47:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35007
+- when: 2026-03-31T14:08:54Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions in API gateway
-- checksum: e64859666fff995b7e4c2008cccb2161e0b49df420851f6643ed0a9861569e55
+- message: chore: Refresh dependency audit suppressions (#9007)
+- checksum: 1ace01d42f4eeeec5455e38db4101fe22eb2c454cea817570c3ba48cdcb754ce
