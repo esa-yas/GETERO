@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35002
-- when: 2026-03-31T12:29:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35003
+- when: 2026-03-31T12:51:49Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release (#9002)
-- checksum: 68168f371dffa2513fd9eac147e07a5ccb6c21d7afe09e6ea298dff6bf7c68dd
+- kind: test
+- message: Add contract tests for SCIM endpoints across packages
+- checksum: 74b079abcc3adf3e2f286969c02705c0dca7cffdfb49132ed607ddb3ab9d7af0
