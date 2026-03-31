@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35004
-- when: 2026-03-31T12:56:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35005
+- when: 2026-03-31T13:17:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: bb9cefcae01cf1aa145aed872a9af603d1b6406ac6487d7af10b24175c7fbd15
+- message: Add advanced rate limit tiers per plan in API gateway
+- checksum: cd1787ee1916123549f4d9972bc6cbbbb1e74da9fe67982a4cb3aa76d89c1ed8
