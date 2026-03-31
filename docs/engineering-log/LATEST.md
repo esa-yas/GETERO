@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35007
-- when: 2026-03-31T14:08:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35008
+- when: 2026-03-31T14:24:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#9007)
-- checksum: 1ace01d42f4eeeec5455e38db4101fe22eb2c454cea817570c3ba48cdcb754ce
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 84784cb1037671c7bd7d698cc1f74210c6d92a0609571a1c505335a75950f362
