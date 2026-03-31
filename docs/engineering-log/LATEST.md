@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35012
-- when: 2026-03-31T16:15:53Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35013
+- when: 2026-03-31T16:33:02Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: e2e73b5a01d295d6b7ede3342d10983a7db15abef4965919e8fa83627ccb0a06
+- message: fix: Fix duplicate push notification delivery after incident review
+- checksum: 2ef335a2a9b43f43c2a70f8f80a0170352c3c313b3052ad88c498611dfee3c5d
