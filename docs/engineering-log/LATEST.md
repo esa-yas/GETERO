@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35013
-- when: 2026-03-31T16:33:02Z
+- commit_index: 35014
+- when: 2026-03-31T17:24:19Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery after incident review
-- checksum: 2ef335a2a9b43f43c2a70f8f80a0170352c3c313b3052ad88c498611dfee3c5d
+- kind: feat
+- message: Add customer success health scores with better error codes
+- checksum: 8f2508ccc9fabce9d0055d904f548424fb647974d538f7b101fa4143e9928b70
