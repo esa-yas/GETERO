@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35048
-- when: 2026-04-01T14:43:56Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35049
+- when: 2026-04-01T16:27:48Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies in API gateway
-- checksum: 9f38e2ede78561eb90966d32e592d50e0de1474c17e8e5f8e7597e5def137899
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: 7051772b4c945a55f05ab84a77af2e4b4a920c14c116a4ec3d182cb0d30ee914
