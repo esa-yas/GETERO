@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35036 / 37897
+Progress: 35037 / 37897
 
-- `2026-03-31T07:00:32Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile (#8997)
 - `2026-03-31T07:33:04Z` — **Leo Petrov**: Refactor mobile networking interceptors with better error codes
 - `2026-03-31T08:35:46Z` — **Noah Okonkwo**: Normalize observability label cardinality for multi-tenant path
 - `2026-03-31T10:31:50Z` — **Noah Okonkwo**: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 35036 / 37897
 - `2026-04-01T07:32:52Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality (#9034)
 - `2026-04-01T08:02:50Z` — **Jonah Blake**: Add session device management policies across packages
 - `2026-04-01T08:15:18Z` — **Elena Rossi**: Fix mobile deep-link auth redirect (#9036)
+- `2026-04-01T09:07:26Z` — **Riley Brooks**: Add Flutter widget tests for login brand
