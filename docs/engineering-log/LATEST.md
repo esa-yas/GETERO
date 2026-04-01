@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35035
-- when: 2026-04-01T08:02:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35036
+- when: 2026-04-01T08:15:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies across packages
-- checksum: cd2be147f908aedbeda7db1293c41a4398f9a48a5ba0a30602a9f3a5fcdcc752
+- kind: fix
+- message: Fix mobile deep-link auth redirect (#9036)
+- checksum: e6aa24f9ba20842159d59a978b34eb7efe56fd54921e75311b1f0abc921a65da
