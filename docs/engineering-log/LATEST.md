@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35030
-- when: 2026-04-01T04:47:58Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35031
+- when: 2026-04-01T05:27:23Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: 7d3f7c3d5d1f12cefac25b388341efd7795eb951f5720d6b18137610241975da
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect after incident review
+- checksum: 9a9b04a25dbbf6e5cd81d5dc5615003e56e26546be84d59d5629bb8405ffbde6
