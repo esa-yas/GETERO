@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35038 / 37897
+Progress: 35039 / 37897
 
-- `2026-03-31T08:35:46Z` — **Noah Okonkwo**: Normalize observability label cardinality for multi-tenant path
 - `2026-03-31T10:31:50Z` — **Noah Okonkwo**: Simplify release train documentation structure
 - `2026-03-31T11:43:54Z` — **Elena Rossi**: feat: Add advanced SSO OIDC enterprise mappings after incident review
 - `2026-03-31T12:29:24Z` — **Kai Nakamura**: Update changelog for 4.0 mature release (#9002)
@@ -44,3 +43,4 @@ Progress: 35038 / 37897
 - `2026-04-01T08:15:18Z` — **Elena Rossi**: Fix mobile deep-link auth redirect (#9036)
 - `2026-04-01T09:07:26Z` — **Riley Brooks**: Add Flutter widget tests for login brand
 - `2026-04-01T09:10:06Z` — **Jonah Blake**: feat: Add mobile offline cache for task boards across packages
+- `2026-04-01T09:37:26Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes
