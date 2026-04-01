@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35025
-- when: 2026-04-01T02:07:29Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35026
+- when: 2026-04-01T03:47:51Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost after incident review
-- checksum: 25f9c141634dce11ae8bd479de3c2c4c7d915caa489c58606c862fb2fdc8afd6
+- kind: test
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: e3361a277b04985b91e9cb2f33a3b3bed7f07f15fc8c0fc7385d52d79dd0a5d6
