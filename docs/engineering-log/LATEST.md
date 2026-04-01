@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35057
-- when: 2026-04-01T22:51:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35058
+- when: 2026-04-01T23:45:02Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 840d11659dc50f3aacb603bed6428ca55ef2d0a374f268298df43acf225d796f
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 74ed4291398ba69f3f8596ab102d23da42cc9df9707243978c8c1269fd90372e
