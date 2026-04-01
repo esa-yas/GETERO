@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35021
-- when: 2026-03-31T22:40:36Z
+- commit_index: 35022
+- when: 2026-04-01T00:19:59Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure across packages
-- checksum: 20d6d585fbc4938a02b3a7c9da164790c19708b97eb7d706b965d592eba903ce
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: ba151cfeaacfdb2a6560dc1e6b2e5236275b9284bf0a8746bee69883d1c15ce9
