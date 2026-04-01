@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35043 / 37897
+Progress: 35044 / 37897
 
-- `2026-03-31T12:56:44Z` — **Elena Rossi**: feat: Add bulk data export jobs with audit trail
 - `2026-03-31T13:17:23Z` — **Priya Nair**: Add advanced rate limit tiers per plan in API gateway
 - `2026-03-31T13:47:18Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions in API gateway
 - `2026-03-31T14:08:54Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions (#9007)
@@ -44,3 +43,4 @@ Progress: 35043 / 37897
 - `2026-04-01T10:31:11Z` — **Grace Osei**: feat: Add session device management policies
 - `2026-04-01T10:42:08Z` — **Leo Petrov**: Fix mobile deep-link auth redirect in API gateway
 - `2026-04-01T10:47:15Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants
+- `2026-04-01T11:31:01Z` — **Diego Alvarez**: Optimize large-tenant CRM export streaming behind feature flag
