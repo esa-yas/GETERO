@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35041 / 37897
+Progress: 35042 / 37897
 
-- `2026-03-31T12:29:24Z` — **Kai Nakamura**: Update changelog for 4.0 mature release (#9002)
 - `2026-03-31T12:51:49Z` — **Grace Osei**: Add contract tests for SCIM endpoints across packages
 - `2026-03-31T12:56:44Z` — **Elena Rossi**: feat: Add bulk data export jobs with audit trail
 - `2026-03-31T13:17:23Z` — **Priya Nair**: Add advanced rate limit tiers per plan in API gateway
@@ -44,3 +43,4 @@ Progress: 35041 / 37897
 - `2026-04-01T09:37:26Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes
 - `2026-04-01T10:13:13Z` — **Noah Okonkwo**: fix: Fix animation jank on analytics charts after incident review
 - `2026-04-01T10:31:11Z` — **Grace Osei**: feat: Add session device management policies
+- `2026-04-01T10:42:08Z` — **Leo Petrov**: Fix mobile deep-link auth redirect in API gateway
