@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35034
-- when: 2026-04-01T07:32:52Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35035
+- when: 2026-04-01T08:02:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality (#9034)
-- checksum: ec7444e2f1eabd348deef32a8822af6156367123b2b540c88652738106a3084e
+- kind: feat
+- message: Add session device management policies across packages
+- checksum: cd2be147f908aedbeda7db1293c41a4398f9a48a5ba0a30602a9f3a5fcdcc752
