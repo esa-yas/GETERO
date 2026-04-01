@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35032
-- when: 2026-04-01T07:00:56Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35033
+- when: 2026-04-01T07:03:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 8782764d773a80a714346567a7dc32c34a9600e9feecbe9004948009080cdb81
+- kind: feat
+- message: Add mobile AI assistant chat UI
+- checksum: 8f81d833325f3e140e7682921be5d480c6dde85218577489be4dbd5661ff9b19
