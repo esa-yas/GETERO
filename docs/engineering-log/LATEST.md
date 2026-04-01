@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35037
-- when: 2026-04-01T09:07:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35038
+- when: 2026-04-01T09:10:06Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: cfc40e3e576407919a32dcc7f6083af2c0f8974eb079f4103771c813d67dc636
+- kind: feat
+- message: feat: Add mobile offline cache for task boards across packages
+- checksum: 87171d067915af4acab81ac5a03bf8ecafa503e69052751017d10feef6699bd3
