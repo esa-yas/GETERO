@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35033
-- when: 2026-04-01T07:03:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35034
+- when: 2026-04-01T07:32:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: 8f81d833325f3e140e7682921be5d480c6dde85218577489be4dbd5661ff9b19
+- kind: refactor
+- message: refactor: Normalize observability label cardinality (#9034)
+- checksum: ec7444e2f1eabd348deef32a8822af6156367123b2b540c88652738106a3084e
