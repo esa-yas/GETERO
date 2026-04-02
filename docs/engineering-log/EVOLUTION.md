@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35070 / 37897
+Progress: 35071 / 37897
 
-- `2026-04-01T05:27:23Z` — **Noah Okonkwo**: fix: Fix mobile deep-link auth redirect after incident review
 - `2026-04-01T07:00:56Z` — **Noah Okonkwo**: Fix Flutter secure storage wipe on logout
 - `2026-04-01T07:03:02Z` — **Leo Petrov**: Add mobile AI assistant chat UI
 - `2026-04-01T07:32:52Z` — **Noah Okonkwo**: refactor: Normalize observability label cardinality (#9034)
@@ -44,3 +43,4 @@ Progress: 35070 / 37897
 - `2026-04-02T10:23:18Z` — **Elena Rossi**: Add Flutter widget tests for login brand
 - `2026-04-02T10:27:02Z` — **Elena Rossi**: security: Strengthen tenant isolation integration tests for multi-tenant path
 - `2026-04-02T10:57:05Z` — **Riley Brooks**: chore: Update CODEOWNERS for mobile team (#9070)
+- `2026-04-02T10:58:15Z` — **Jonah Blake**: Simplify release train documentation structure
