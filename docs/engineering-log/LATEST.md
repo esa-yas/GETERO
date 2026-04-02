@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35072
-- when: 2026-04-02T11:41:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35073
+- when: 2026-04-02T12:31:38Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules behind feature flag
-- checksum: 30ed40f64ba6b1f0d8a63dc67626c865d30ab666ccee5fb924bab3bc5358dc08
+- kind: fix
+- message: Fix duplicate push notification delivery in API gateway
+- checksum: 445c1b048a172e68fcf1796c8645e44cab06e0798e2a49bc616c2ac7d1537b88
