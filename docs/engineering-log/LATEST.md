@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35071
-- when: 2026-04-02T10:58:15Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35072
+- when: 2026-04-02T11:41:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: refactor
-- message: Simplify release train documentation structure
-- checksum: 5277edcebd694e49c07f4c148d18e1e596b186d61ced2a3b92b8de9cd1f27779
+- message: Consolidate entitlement checks across modules behind feature flag
+- checksum: 30ed40f64ba6b1f0d8a63dc67626c865d30ab666ccee5fb924bab3bc5358dc08
