@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35078
-- when: 2026-04-02T16:25:14Z
+- commit_index: 35079
+- when: 2026-04-02T17:09:03Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery in API gateway
-- checksum: b6ae4692209f283393500141a226f70b0de7cccc27f7bf657accaecb691b7578
+- kind: chore
+- message: Upgrade Flutter SDK constraints in API gateway
+- checksum: bf8b0720b86b9834aedd105aa220e83114fe31cd772a47247857a09b30e88a5f
