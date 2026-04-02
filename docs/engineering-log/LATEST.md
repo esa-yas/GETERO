@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35060
-- when: 2026-04-02T04:56:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35061
+- when: 2026-04-02T05:20:06Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure in API gateway
-- checksum: 122d8182873e9dbff923e79cf2cc60e00274c14301878de955ea3d872dcc6221
+- kind: fix
+- message: Fix animation jank on analytics charts in API gateway
+- checksum: 3dd52c3a2c2ef50997a52a2722808360a84e5e02f8633137bfad236dac422396
