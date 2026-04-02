@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35061
-- when: 2026-04-02T05:20:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35062
+- when: 2026-04-02T06:21:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts in API gateway
-- checksum: 3dd52c3a2c2ef50997a52a2722808360a84e5e02f8633137bfad236dac422396
+- kind: test
+- message: test: Add e2e smoke for production compose profile (#9062)
+- checksum: f680395f67ac794c93039106788573510475dc4408444f5b104c232af121fb47
