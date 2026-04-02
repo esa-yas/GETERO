@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35073
-- when: 2026-04-02T12:31:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35074
+- when: 2026-04-02T13:39:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery in API gateway
-- checksum: 445c1b048a172e68fcf1796c8645e44cab06e0798e2a49bc616c2ac7d1537b88
+- kind: test
+- message: test: Add e2e smoke for production compose profile behind feature flag
+- checksum: b2c71dfa42c4a025beb12790d6b1ae4aead82c3a599d0a8a86c0bdb095f72bb2
