@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35091
-- when: 2026-04-03T09:56:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35092
+- when: 2026-04-03T10:15:44Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings
-- checksum: dbb02a8702098a03458652ac602c624736a13bd126d2c59449862f9e566a3fe7
+- kind: test
+- message: test: Add contract tests for SCIM endpoints
+- checksum: 25465f7ae0e85c5d8ed1a6469b3972981c67b4f15b3df2a5742f05723b47e29f
