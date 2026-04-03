@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35083 / 37897
+Progress: 35084 / 37897
 
-- `2026-04-01T11:31:01Z` — **Diego Alvarez**: Optimize large-tenant CRM export streaming behind feature flag
 - `2026-04-01T11:45:05Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards behind feature flag
 - `2026-04-01T12:25:06Z` — **Noah Okonkwo**: Add session device management policies for multi-tenant path
 - `2026-04-01T14:25:05Z` — **Diego Alvarez**: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 35083 / 37897
 - `2026-04-02T18:52:49Z` — **Kai Nakamura**: feat: Add advanced rate limit tiers per plan after incident review
 - `2026-04-02T20:32:55Z` — **Kai Nakamura**: Fix duplicate push notification delivery across packages
 - `2026-04-03T00:48:27Z` — **Kai Nakamura**: Add Flutter mobile authentication flow
+- `2026-04-03T03:17:18Z` — **Ava Chen**: fix: Fix mobile deep-link auth redirect in API gateway
