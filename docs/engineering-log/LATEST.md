@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35089
-- when: 2026-04-03T08:06:20Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35090
+- when: 2026-04-03T09:55:12Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: security
-- message: Enforce step-up auth for role elevation behind feature flag
-- checksum: 9c7b5175e14c15b6dd6e2d392d797431f429cd6c74b2376b013c39dffeca963a
+- message: Rotate example secrets and document vault usage for multi-tenant path
+- checksum: 8d33dcf56d1319b091bcb4ecd24b0f743e72c7253df3a389c0d6c6ca3a532a22
