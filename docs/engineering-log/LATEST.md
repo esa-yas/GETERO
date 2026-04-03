@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35097
-- when: 2026-04-03T13:54:26Z
+- commit_index: 35098
+- when: 2026-04-03T14:28:32Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month for multi-tenant path
-- checksum: 6d167d3280095d4dcd4797e4dd438f6808f55ce16b5f21749e87ad732386c24a
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 5b74a8d25c70534804bdd2a7eb0ba636ddaa729402151c26bb6f69844b9dda26
