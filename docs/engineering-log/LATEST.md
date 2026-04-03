@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35095
-- when: 2026-04-03T11:39:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35096
+- when: 2026-04-03T12:34:21Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens for multi-tenant path
-- checksum: 09a194cd3be352a68f04f1d1242cb9a620dad316a58b532970f1dc4abcf013ad
+- kind: chore
+- message: Bump infrastructure base images (#9096)
+- checksum: 53902cf3e0d602234f62e7f4294c1fcb752647c6a1d1313d7df4b425eeb3d2e9
