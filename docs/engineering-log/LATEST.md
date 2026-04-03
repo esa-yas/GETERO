@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35101
-- when: 2026-04-03T15:26:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35102
+- when: 2026-04-03T16:55:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load after incident review
-- checksum: d5ca90fa9ee86bb303279cdb5226063603fd98e333d76fa264fefa3519e3fc4d
+- kind: security
+- message: security: Add virus-scan hook interface for uploads in API gateway
+- checksum: 8c904f4078dc14d80460ed2300a0f9a92516257fbe847e3338c72c023b8f42b6
