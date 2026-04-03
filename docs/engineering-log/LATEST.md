@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35114
-- when: 2026-04-03T22:36:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35115
+- when: 2026-04-03T23:26:32Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: 55c2d333bcd0fd5810f6d817c3251bce6946df211d48814284a42dc25f6ba371
+- kind: feat
+- message: Add multi-region failover documentation in API gateway
+- checksum: 1811d6d7912cec7e4a3c8e0afcb74cacfca4fecf8c60a713f18515c945f8d8a3
