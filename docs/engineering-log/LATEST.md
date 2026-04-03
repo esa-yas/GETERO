@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35112
-- when: 2026-04-03T20:55:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35113
+- when: 2026-04-03T20:56:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC (#9112)
-- checksum: 40318e4fb3c18e756bb769bb3a1af7a85ec618ee51b7f0a9374de16831a8d88b
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: 69b9bf8b6100f04605bc542cfe0957e3175f4ec0626b7d8852798ace440cd74e
