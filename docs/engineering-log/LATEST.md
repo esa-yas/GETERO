@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35093
-- when: 2026-04-03T10:47:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35094
+- when: 2026-04-03T11:08:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: d1da293cb105a22e4ddb936138d0249a0247d466703d1e05029d2b321416b495
+- message: feat: Add mobile offline cache for task boards for multi-tenant path
+- checksum: 93ecbbf227d1a5916c2b9be9fff15d68e5248045ef4d45959d6ce215ea57c1cc
