@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35096
-- when: 2026-04-03T12:34:21Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35097
+- when: 2026-04-03T13:54:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images (#9096)
-- checksum: 53902cf3e0d602234f62e7f4294c1fcb752647c6a1d1313d7df4b425eeb3d2e9
+- kind: perf
+- message: perf: Shard audit log partitions by month for multi-tenant path
+- checksum: 6d167d3280095d4dcd4797e4dd438f6808f55ce16b5f21749e87ad732386c24a
