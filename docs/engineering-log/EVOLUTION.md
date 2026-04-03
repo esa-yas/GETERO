@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35098 / 37897
+Progress: 35099 / 37897
 
-- `2026-04-02T01:36:06Z` — **Riley Brooks**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-04-02T04:56:20Z` — **Riley Brooks**: refactor: Simplify release train documentation structure in API gateway
 - `2026-04-02T05:20:06Z` — **Noah Okonkwo**: Fix animation jank on analytics charts in API gateway
 - `2026-04-02T06:21:48Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile (#9062)
@@ -44,3 +43,4 @@ Progress: 35098 / 37897
 - `2026-04-03T12:34:21Z` — **Noah Okonkwo**: Bump infrastructure base images (#9096)
 - `2026-04-03T13:54:26Z` — **Jonah Blake**: perf: Shard audit log partitions by month for multi-tenant path
 - `2026-04-03T14:28:32Z` — **Jonah Blake**: refactor: Normalize observability label cardinality
+- `2026-04-03T14:37:00Z` — **Priya Nair**: docs: Document mobile release signing process in API gateway
