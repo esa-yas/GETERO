@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35103
-- when: 2026-04-03T17:48:38Z
+- commit_index: 35104
+- when: 2026-04-03T17:58:54Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts behind feature flag
-- checksum: 9c28707f6425ba36253dd3843367eb5bcad5d0aaa1e0d0e5fc66c5136885ae19
+- kind: feat
+- message: feat: Add mobile offline cache for task boards after incident review
+- checksum: 17def5c73489380abc6585b7635fdf4d689be6aac3bf90bf1bbdd957755a8677
