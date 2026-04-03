@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35100
-- when: 2026-04-03T15:14:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35101
+- when: 2026-04-03T15:26:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: 0ec3d3e7de830215f51512f3ebcde4894d72de47167b2816a117d69d07b59585
+- kind: perf
+- message: perf: Tune connection pools under peak load after incident review
+- checksum: d5ca90fa9ee86bb303279cdb5226063603fd98e333d76fa264fefa3519e3fc4d
