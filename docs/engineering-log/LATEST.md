@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35088
-- when: 2026-04-03T05:57:25Z
+- commit_index: 35089
+- when: 2026-04-03T08:06:20Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month across packages
-- checksum: 5a2754bfbf02453caebb8167ae27c1d70c9eb4e55e8cedae3ece2e7fcd38d22d
+- kind: security
+- message: Enforce step-up auth for role elevation behind feature flag
+- checksum: 9c7b5175e14c15b6dd6e2d392d797431f429cd6c74b2376b013c39dffeca963a
