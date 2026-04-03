@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35102
-- when: 2026-04-03T16:55:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35103
+- when: 2026-04-03T17:48:38Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads in API gateway
-- checksum: 8c904f4078dc14d80460ed2300a0f9a92516257fbe847e3338c72c023b8f42b6
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: 9c28707f6425ba36253dd3843367eb5bcad5d0aaa1e0d0e5fc66c5136885ae19
