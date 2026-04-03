@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35087
-- when: 2026-04-03T05:27:37Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35088
+- when: 2026-04-03T05:57:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation in API gateway
-- checksum: 2b288b9b0c6d3c7aeaa91939c12cff9714906179eb5cab8caf6b1bf40b53e96b
+- kind: perf
+- message: Shard audit log partitions by month across packages
+- checksum: 5a2754bfbf02453caebb8167ae27c1d70c9eb4e55e8cedae3ece2e7fcd38d22d
