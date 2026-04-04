@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35122
-- when: 2026-04-04T14:34:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35123
+- when: 2026-04-04T16:00:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: b7aca8e7d7bb00b2dd82826d66cf4a6cbd095d6425c48718dc159c1625787778
+- kind: feat
+- message: Add session device management policies
+- checksum: 1c218846a6b42c7ee5759ee658b781069c57fc6ec0d924e62c10cd302a2cb20a
