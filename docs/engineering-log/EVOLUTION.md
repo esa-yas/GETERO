@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35123 / 37897
+Progress: 35124 / 37897
 
-- `2026-04-03T03:17:18Z` — **Ava Chen**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2026-04-03T05:03:16Z` — **Sofia Park**: Deduplicate shared DTO packages for mobile after incident review
 - `2026-04-03T05:13:11Z` — **Sofia Park**: docs: Clarify simulated timeline educational notice behind feature flag
 - `2026-04-03T05:27:37Z` — **Grace Osei**: security: Enforce step-up auth for role elevation in API gateway
@@ -44,3 +43,4 @@ Progress: 35123 / 37897
 - `2026-04-04T12:55:22Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2026-04-04T14:34:52Z` — **Diego Alvarez**: Refactor mobile networking interceptors
 - `2026-04-04T16:00:49Z` — **Riley Brooks**: Add session device management policies
+- `2026-04-04T17:29:18Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout after incident review
