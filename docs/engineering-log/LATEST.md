@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35117
-- when: 2026-04-04T05:17:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35118
+- when: 2026-04-04T07:11:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests after incident review
-- checksum: 9e287126a6a5542f31bca003291b7032b3caa8fd9b21999a585c8c5826be65bb
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: e3c9d58f4e6900182ddab525fe2f7f2f1fa39216d28bf59c5fd1660035f19ac8
