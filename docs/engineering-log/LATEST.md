@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35124
-- when: 2026-04-04T17:29:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35125
+- when: 2026-04-04T18:39:25Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout after incident review
-- checksum: 87fab1a7a7c1d5702ccbcfc49bbb06d6f55841084084f96e83b84c3d11496624
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow after incident review
+- checksum: 404b6f8365989e78caba70c2bd307d1a932d29ec573e65315f4fef7ec5f1f95b
