@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35115
-- when: 2026-04-03T23:26:32Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35116
+- when: 2026-04-04T02:07:11Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation in API gateway
-- checksum: 1811d6d7912cec7e4a3c8e0afcb74cacfca4fecf8c60a713f18515c945f8d8a3
+- kind: security
+- message: security: Enforce step-up auth for role elevation after incident review
+- checksum: adf7642f9ec502acf697a7eea819e38c7535e48e41d64cb06861b25944af2133
