@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35128
-- when: 2026-04-05T06:07:19Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35129
+- when: 2026-04-05T07:11:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions for multi-tenant path
-- checksum: f86b5a151e8938a954256f8d6ca1d055e749bbaee21d2a8c5a3b884d376ca296
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 6581529dc65eaf4f60bf004b69cadec2eb4e864d209eeddc0e65284aeabc941d

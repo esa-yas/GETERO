@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35128 / 37897
+Progress: 35129 / 37897
 
-- `2026-04-03T08:06:20Z` — **Riley Brooks**: Enforce step-up auth for role elevation behind feature flag
 - `2026-04-03T09:55:12Z` — **Jonah Blake**: Rotate example secrets and document vault usage for multi-tenant path
 - `2026-04-03T09:56:40Z` — **Diego Alvarez**: Add advanced SSO OIDC enterprise mappings
 - `2026-04-03T10:15:44Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 35128 / 37897
 - `2026-04-04T20:42:29Z` — **Riley Brooks**: Reduce mobile startup frame cost after incident review
 - `2026-04-05T05:16:55Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2026-04-05T06:07:19Z` — **Sofia Park**: Refresh dependency audit suppressions for multi-tenant path
+- `2026-04-05T07:11:22Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect
