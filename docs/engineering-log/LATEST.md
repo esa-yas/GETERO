@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35129
-- when: 2026-04-05T07:11:22Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35130
+- when: 2026-04-05T07:15:10Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 6581529dc65eaf4f60bf004b69cadec2eb4e864d209eeddc0e65284aeabc941d
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: a64a4d5a58a8c0897944ce1c75ba527ae9abd03646f5062ed148b11f5b184f9d
