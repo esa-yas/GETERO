@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35126
-- when: 2026-04-04T20:42:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35127
+- when: 2026-04-05T05:16:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost after incident review
-- checksum: db455efe62ad8cf4f804a63af3ddc7a41ef2ade29296a6ad3a1ed852cb1a0516
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: dbf8bb7d0e3767fdd146e8b3fe07b57aa5c577ae4173cbec1bd6be04c29b35fb

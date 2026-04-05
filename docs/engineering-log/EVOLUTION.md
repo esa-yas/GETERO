@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35126 / 37897
+Progress: 35127 / 37897
 
-- `2026-04-03T05:27:37Z` — **Grace Osei**: security: Enforce step-up auth for role elevation in API gateway
 - `2026-04-03T05:57:25Z` — **Riley Brooks**: Shard audit log partitions by month across packages
 - `2026-04-03T08:06:20Z` — **Riley Brooks**: Enforce step-up auth for role elevation behind feature flag
 - `2026-04-03T09:55:12Z` — **Jonah Blake**: Rotate example secrets and document vault usage for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35126 / 37897
 - `2026-04-04T17:29:18Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout after incident review
 - `2026-04-04T18:39:25Z` — **Amira Hassan**: feat: Add Flutter mobile authentication flow after incident review
 - `2026-04-04T20:42:29Z` — **Riley Brooks**: Reduce mobile startup frame cost after incident review
+- `2026-04-05T05:16:55Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants behind feature flag
