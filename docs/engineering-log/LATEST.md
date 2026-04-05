@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35138
-- when: 2026-04-05T18:52:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35139
+- when: 2026-04-05T19:49:01Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: b7af59c88387425394b727fdb881755dbb3a33deeb7cdcf3a6f413ac61f72c9d
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: ede8ad4323ad37beb09f82d3dbaa34817668f2791cef2c5b203e0bf105202bd5
