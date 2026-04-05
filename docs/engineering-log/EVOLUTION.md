@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35141 / 37897
+Progress: 35142 / 37897
 
-- `2026-04-03T16:55:05Z` — **Hannah Lind**: security: Add virus-scan hook interface for uploads in API gateway
 - `2026-04-03T17:48:38Z` — **Priya Nair**: fix: Fix animation jank on analytics charts behind feature flag
 - `2026-04-03T17:58:54Z` — **Priya Nair**: feat: Add mobile offline cache for task boards after incident review
 - `2026-04-03T18:00:26Z` — **Diego Alvarez**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 35141 / 37897
 - `2026-04-05T19:49:01Z` — **Riley Brooks**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-04-05T19:49:08Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks behind feature flag
 - `2026-04-05T19:51:57Z` — **Jonah Blake**: perf: Optimize large-tenant CRM export streaming
+- `2026-04-05T23:26:39Z` — **Sofia Park**: Fix mobile deep-link auth redirect (#9142)
