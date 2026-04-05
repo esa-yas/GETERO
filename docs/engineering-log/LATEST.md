@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35140
-- when: 2026-04-05T19:49:08Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35141
+- when: 2026-04-05T19:51:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: 339158f23b6c63785aa2a96897eb0650d2ab16f23e794bfae02eb5e4468b9f4f
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: 394879367b8a807ddf762f9d6623229e31d96f9b63a050e6b799966ac41a60ec
