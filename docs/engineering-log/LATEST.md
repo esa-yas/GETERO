@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35170
-- when: 2026-04-06T20:52:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35171
+- when: 2026-04-06T20:53:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions for multi-tenant path
-- checksum: 3e7b410771afae521f53849dc97742d2d82c0d93e638ed3daf2503154bcdb448
+- kind: feat
+- message: Add certificate PDF render pipeline hooks across packages
+- checksum: 146641d57b490dabfe7af97c0cc572f8beb68e60dbf9fd7c663597e462aeb3a9
