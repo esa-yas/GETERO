@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35143
-- when: 2026-04-06T01:24:43Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35144
+- when: 2026-04-06T01:31:51Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile (#9143)
-- checksum: a3ea874a4dfc0b555fec7f93828de80e20778fe6e09b0a28a56ef6ff7ac4674f
+- kind: fix
+- message: Fix mobile deep-link auth redirect in API gateway
+- checksum: 66ed98299997a41f5440177900bd3f0336dfb55d4d0bd5ac7a73cc218d5616ba
