@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35171
-- when: 2026-04-06T20:53:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35172
+- when: 2026-04-06T22:05:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: Add certificate PDF render pipeline hooks across packages
-- checksum: 146641d57b490dabfe7af97c0cc572f8beb68e60dbf9fd7c663597e462aeb3a9
+- message: feat: Add Flutter mobile authentication flow
+- checksum: bf8b2b02fd6c420b1fe27a21880eb4d17e211646e47976b1c7b574ef7c38a5a1
