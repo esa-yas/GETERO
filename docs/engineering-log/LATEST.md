@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35150
-- when: 2026-04-06T10:48:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35151
+- when: 2026-04-06T11:00:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack in API gateway
-- checksum: 122fad1a411db64e169eea879b236d9a7b4b6a1fe83216a4cddad00128ba20d8
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: e2fc0fd9d5a57a198c2946f20f3718c2da3f989815c762cc6d650fda79b8be3a
