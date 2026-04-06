@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35146 / 37897
+Progress: 35147 / 37897
 
-- `2026-04-03T19:06:57Z` — **Hannah Lind**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-04-03T19:10:40Z` — **Hannah Lind**: feat: Add multi-region failover documentation
 - `2026-04-03T19:16:32Z` — **Theo Martin**: security: Rotate example secrets and document vault usage
 - `2026-04-03T19:51:48Z` — **Kai Nakamura**: perf: Shard audit log partitions by month with better error codes
@@ -44,3 +43,4 @@ Progress: 35146 / 37897
 - `2026-04-06T01:31:51Z` — **Theo Martin**: Fix mobile deep-link auth redirect in API gateway
 - `2026-04-06T02:39:23Z` — **Marcus Webb**: security: Add virus-scan hook interface for uploads
 - `2026-04-06T06:50:01Z` — **Riley Brooks**: Consolidate entitlement checks across modules
+- `2026-04-06T07:26:19Z` — **Elena Rossi**: Fix export job memory spike on large tenants (#9147)
