@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35147
-- when: 2026-04-06T07:26:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35148
+- when: 2026-04-06T07:30:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants (#9147)
-- checksum: 2479704811ca2033ba118d955ee9fb9d8b2dd26c029618ef41b7e7515e725511
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team with better error codes
+- checksum: 85ba00be63e448e88a7863b4c6eeddb7bc514765e2df0181113b03d4635d8df3
