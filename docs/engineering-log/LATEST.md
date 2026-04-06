@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35153
-- when: 2026-04-06T11:44:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35154
+- when: 2026-04-06T12:20:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens behind feature flag
-- checksum: 71f72ffc2a87abac0882225dddb74bb6b05d8976a4a089fb34c423b35ef18eae
+- kind: perf
+- message: perf: Tune connection pools under peak load (#9154)
+- checksum: 2249ff70026f7bfd46b59a0ee95a4fab9c7b3e75f3bd74685ca4d0dfb0562010
