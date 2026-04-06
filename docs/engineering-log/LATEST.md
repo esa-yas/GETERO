@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35155
-- when: 2026-04-06T12:32:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35156
+- when: 2026-04-06T13:00:14Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: e5f49b351d16fd814e904891f2dfa9f6997a9939e3dad3308eead3a95e38335b
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout across packages
+- checksum: a74a759ab7a50c8bc4a047d8868eacb5eb10358a48efb331f59ea97d0c1957e2
