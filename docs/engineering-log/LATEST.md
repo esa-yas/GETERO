@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35163
-- when: 2026-04-06T16:59:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35164
+- when: 2026-04-06T17:16:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 7c6f0ac0e6eb9705965dc28dd29705fa7a6d29b07ad1087506acc58fdac6f310
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 27c7cf399dafb60c513e49161def14199061141832a331bad243fc4b0dbe424c
