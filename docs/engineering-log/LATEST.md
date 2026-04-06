@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35152
-- when: 2026-04-06T11:27:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35153
+- when: 2026-04-06T11:44:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: feat
-- message: Add Flutter mobile authentication flow across packages
-- checksum: 2d5f631bfbb60c083e895bbf1cb56ef6eb9a47fdfc23ab575b2ab29dfb87a149
+- message: Add mobile CRM customer list screens behind feature flag
+- checksum: 71f72ffc2a87abac0882225dddb74bb6b05d8976a4a089fb34c423b35ef18eae
