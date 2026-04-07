@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35202
-- when: 2026-04-07T18:34:07Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35203
+- when: 2026-04-07T18:45:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions (#9202)
-- checksum: ed3dd515feb2b94498d74320cd558c551d261533462a52efa17b38ac5be72eb9
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 4c93a7d194ccf4fced7232f446e76b05550cdaab0daa6ea44be72cef164c96e9
