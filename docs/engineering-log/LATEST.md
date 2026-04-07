@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35180
-- when: 2026-04-07T06:15:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35181
+- when: 2026-04-07T07:29:51Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: b3803db3c6e1c0614033b4c2d56171756e6ce1a1ffb87a3d0537378361dbe22f
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: 47c934d711ac78b664e9db83825371cdb3cd57588797d71e2271072acb927f73
