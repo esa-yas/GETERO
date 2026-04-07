@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35200 / 37897
+Progress: 35201 / 37897
 
-- `2026-04-06T15:58:53Z` — **Kai Nakamura**: Enforce step-up auth for role elevation
 - `2026-04-06T16:46:16Z` — **Kai Nakamura**: Add chaos testing hooks for notification bus with better error codes
 - `2026-04-06T16:59:44Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout
 - `2026-04-06T17:16:02Z` — **Leo Petrov**: test: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 35200 / 37897
 - `2026-04-07T16:08:13Z` — **Hannah Lind**: refactor: Normalize observability label cardinality (#9198)
 - `2026-04-07T16:29:43Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2026-04-07T17:41:24Z` — **Kai Nakamura**: Refactor mobile networking interceptors
+- `2026-04-07T18:03:51Z` — **Riley Brooks**: docs: Clarify simulated timeline educational notice in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35200
-- when: 2026-04-07T17:41:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35201
+- when: 2026-04-07T18:03:51Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 4c52ba0a990dccc89c976c784d739879fd4ca2540c7c5b5fba73a55c3610d6e5
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice in API gateway
+- checksum: 51996a20a0ca82535e90a50e248acd039b6f33355eabcca547e800d2460a3113
