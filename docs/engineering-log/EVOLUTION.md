@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35179 / 37897
+Progress: 35180 / 37897
 
-- `2026-04-05T19:49:08Z` — **Hannah Lind**: Add certificate PDF render pipeline hooks behind feature flag
 - `2026-04-05T19:51:57Z` — **Jonah Blake**: perf: Optimize large-tenant CRM export streaming
 - `2026-04-05T23:26:39Z` — **Sofia Park**: Fix mobile deep-link auth redirect (#9142)
 - `2026-04-06T01:24:43Z` — **Riley Brooks**: Add e2e smoke for production compose profile (#9143)
@@ -44,3 +43,4 @@ Progress: 35179 / 37897
 - `2026-04-07T00:58:52Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets
 - `2026-04-07T01:33:29Z` — **Elena Rossi**: test: Add Flutter widget tests for login brand with better error codes
 - `2026-04-07T02:10:38Z` — **Elena Rossi**: docs: Finalize production readiness guide
+- `2026-04-07T06:15:59Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts
