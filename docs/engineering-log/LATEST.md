@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35195
-- when: 2026-04-07T15:44:48Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35196
+- when: 2026-04-07T15:51:17Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets (#9195)
-- checksum: cd87265b73f3cc28f3cc7d00e023d1fae686184432ea9e3454ae66f06d27443f
+- kind: feat
+- message: Add mobile AI assistant chat UI
+- checksum: abc127fb580718dad571248c6fbdf185550b5da24e2fd4ad19c33ccf6dae3d6f
