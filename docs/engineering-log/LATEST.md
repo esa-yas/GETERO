@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35204
-- when: 2026-04-07T21:55:33Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35205
+- when: 2026-04-07T22:31:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming after incident review
-- checksum: 67ec44d03c73c766ff4473aa368ccef9bd425318ff2021263187528e899b6773
+- kind: feat
+- message: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: d9af6feb15a1ae06700d1fbc2397b7040b543af06d0e66968e0099efac790d65
