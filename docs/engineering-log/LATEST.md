@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35193
-- when: 2026-04-07T14:54:13Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35194
+- when: 2026-04-07T15:31:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: 4d1a3a32cff17b8f56770a1ce5eb0308b1bba74e1417b3b3f5f4eae8f387835c
+- kind: security
+- message: Strengthen tenant isolation integration tests across packages
+- checksum: 47f01a6f6516f535b850f015f8f627380caa329a60e0a674222236b5f1ee87f6
