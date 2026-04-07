@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35197
-- when: 2026-04-07T15:52:09Z
+- commit_index: 35198
+- when: 2026-04-07T16:08:13Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path (#9197)
-- checksum: b920effac6dcead8466b393962fa99f9349284a397d256e84053f1efa9c7d913
+- kind: refactor
+- message: refactor: Normalize observability label cardinality (#9198)
+- checksum: e19f62a236f130cbf0b54b29a448c9bce37c1f37d7827c8be6fe72dbea3bc037
