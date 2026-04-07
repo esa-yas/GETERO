@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35184
-- when: 2026-04-07T08:59:39Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35185
+- when: 2026-04-07T10:33:37Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile across packages
-- checksum: 17ed75bc75179af15619492a993ebbc91be3b613ae0aac248904377853fa1df3
+- message: Normalize observability label cardinality across packages
+- checksum: 2c71aef90cb46f0bb7bd47e43137e8c5dd943c95d45d53ff2af135c656d339e4
