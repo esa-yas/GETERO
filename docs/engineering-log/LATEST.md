@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35199
-- when: 2026-04-07T16:29:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35200
+- when: 2026-04-07T17:41:24Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout across packages
-- checksum: 214923ea7d9d3435d674065f988a673c264547b512f39ab5bae2a47bd6ac4dc3
+- kind: refactor
+- message: Refactor mobile networking interceptors
+- checksum: 4c52ba0a990dccc89c976c784d739879fd4ca2540c7c5b5fba73a55c3610d6e5
