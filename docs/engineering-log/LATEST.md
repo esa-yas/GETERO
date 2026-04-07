@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35183
-- when: 2026-04-07T08:58:00Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35184
+- when: 2026-04-07T08:59:39Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints in API gateway
-- checksum: b79644a704367ce617e3f40ceea1bb4a9f8f4f1980994da5102fa40a5c57dc88
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile across packages
+- checksum: 17ed75bc75179af15619492a993ebbc91be3b613ae0aac248904377853fa1df3
