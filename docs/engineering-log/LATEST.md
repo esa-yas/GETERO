@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35211
-- when: 2026-04-08T07:06:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35212
+- when: 2026-04-08T07:32:58Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 4831a43e56060a52f7fa7a4643ee8f1b4b34eb087ff59340cc409b62f30694a9
+- kind: feat
+- message: Add mobile CRM customer list screens
+- checksum: c46951b2599cde68fb128312ee94e18005d07d1506db220647422e329ab77df5
