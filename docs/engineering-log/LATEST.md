@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35227
-- when: 2026-04-08T14:28:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35228
+- when: 2026-04-08T14:56:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: 0de8040cbe2ec649ef1a3bf266cc2f2aa7cfcfd49330e603171563e7b98725b3
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: fe47960e3d1cad5ee006a20bfb114694c71d5a8102c7d4ba32a890c25ed9b881
