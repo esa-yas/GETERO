@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35219
-- when: 2026-04-08T09:41:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35220
+- when: 2026-04-08T09:41:56Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 49cd7797508cd0e55d647f33aa54fab44a2e6439da3e003ecda3617511ea4939
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: 06aba0a0d14750fb92a20025e087f9cec46fbb68b2d1598a2ca24b98fe37d3d6
