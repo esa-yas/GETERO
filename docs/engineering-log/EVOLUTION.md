@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35230 / 37897
+Progress: 35231 / 37897
 
-- `2026-04-07T14:00:32Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes across packages
 - `2026-04-07T14:12:14Z` — **Leo Petrov**: Add customer success health scores with better error codes
 - `2026-04-07T14:54:13Z` — **Amira Hassan**: Add mobile AI assistant chat UI
 - `2026-04-07T15:31:48Z` — **Hannah Lind**: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 35230 / 37897
 - `2026-04-08T14:56:54Z` — **Grace Osei**: Add advanced SSO OIDC enterprise mappings
 - `2026-04-08T15:15:18Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants
 - `2026-04-08T16:19:08Z` — **Ava Chen**: Refresh dependency audit suppressions
+- `2026-04-08T18:29:36Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice across packages

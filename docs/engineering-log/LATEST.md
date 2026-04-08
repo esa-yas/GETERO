@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35230
-- when: 2026-04-08T16:19:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35231
+- when: 2026-04-08T18:29:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: 28ce1161a0663c12c599ff2cf7d57dc06711c8659eb979a996ddaf02c868a043
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice across packages
+- checksum: e0e9651e89aa4f4e5cecf75e23e7989e0e406780242de3955282e02a8dc800b2
