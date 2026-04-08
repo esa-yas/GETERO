@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35218
-- when: 2026-04-08T09:37:42Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35219
+- when: 2026-04-08T09:41:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 81a131fec253573f7932bfeb99f529f69af42fddd0f0e0d540142eccf2888878
+- message: Fix export job memory spike on large tenants
+- checksum: 49cd7797508cd0e55d647f33aa54fab44a2e6439da3e003ecda3617511ea4939
