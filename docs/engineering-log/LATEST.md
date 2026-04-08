@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35232
-- when: 2026-04-08T18:45:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35233
+- when: 2026-04-08T18:55:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: e78b394961f4c9702a8b9f73c15153c602d8379da5145c318aa1a33da58262a2
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile across packages
+- checksum: 888211fecfb55966a7f8a79e8c588c72c51ca161a24556104011d26f12d992d2
