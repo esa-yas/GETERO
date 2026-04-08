@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35223
-- when: 2026-04-08T12:38:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35224
+- when: 2026-04-08T12:46:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile after incident review
-- checksum: adf019c11ed0bea125b5b6b7a451d5ed31c2117d91d1dea721037e7019ab4241
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 0d7241f206c6e403bd0bd9dfc97b4185ce2f869db1e396e7bd547e56da67cd14
