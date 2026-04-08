@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35212
-- when: 2026-04-08T07:32:58Z
+- commit_index: 35213
+- when: 2026-04-08T08:04:24Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: c46951b2599cde68fb128312ee94e18005d07d1506db220647422e329ab77df5
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: b5ebda832d2a39c25e4dcd51ca1ab8332bc73c920a211e5c240b274e5c55ac7b
