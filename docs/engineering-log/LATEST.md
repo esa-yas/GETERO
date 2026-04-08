@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35220
-- when: 2026-04-08T09:41:56Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35221
+- when: 2026-04-08T11:54:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 06aba0a0d14750fb92a20025e087f9cec46fbb68b2d1598a2ca24b98fe37d3d6
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus with better error codes
+- checksum: a182d59d72ddb821ba6bd547863a60f9cd406829082d4961d90e5ccaad1a8852
