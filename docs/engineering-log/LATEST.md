@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35222
-- when: 2026-04-08T12:22:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35223
+- when: 2026-04-08T12:38:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: f5132ef894231fd63068046d58acd7120d3417f9d30b5e6e9ed5ade06d1f6b08
+- kind: test
+- message: test: Add e2e smoke for production compose profile after incident review
+- checksum: adf019c11ed0bea125b5b6b7a451d5ed31c2117d91d1dea721037e7019ab4241
