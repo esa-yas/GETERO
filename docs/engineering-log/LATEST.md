@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35214
-- when: 2026-04-08T08:23:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35215
+- when: 2026-04-08T08:29:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints after incident review
-- checksum: dc8d081224b4421beff60351cf397bf91889fd23de5a7e5ea950b1da0c5c559a
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail in API gateway
+- checksum: dbd8f6593e940b99d31bef594e8659a071fe5710401b680ef6593d7e4484c123
