@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35235
-- when: 2026-04-08T19:39:21Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35236
+- when: 2026-04-09T00:10:33Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow (#9235)
-- checksum: 2609f7ca6fac2fb12d6867d606fa43d480a63948b1b74bc4515daa3919657ffc
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: 6b0b2ba3691153de309f0a9fc66524ea95e03a12989893063c4d15b57429b1e5
