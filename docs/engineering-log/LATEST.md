@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35239
-- when: 2026-04-09T01:49:19Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35240
+- when: 2026-04-09T01:58:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow behind feature flag
-- checksum: 46d5ff755563c7f6684446fc2b305bfe5f83859381503d7a09ee216471b72dd3
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 3937473059a0dec0878982ca946d846e36a426f0f6eca216ba29627894080e9d
