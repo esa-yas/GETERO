@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35265
-- when: 2026-04-09T14:10:40Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35266
+- when: 2026-04-09T14:43:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants behind feature flag
-- checksum: 4bee308db453200ad86b5ba258583aea8a5c3c0150e2801cee244a25675ff963
+- kind: chore
+- message: chore: Bump infrastructure base images in API gateway
+- checksum: 20e77bfaa29e9713d61b5d2bb834bb7dedd79ffeae5e60d6e1204e6ba87874a1
