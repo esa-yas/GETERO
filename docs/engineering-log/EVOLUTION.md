@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35271 / 37897
+Progress: 35272 / 37897
 
-- `2026-04-08T18:45:15Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand
 - `2026-04-08T18:55:18Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile across packages
 - `2026-04-08T19:18:22Z` — **Noah Okonkwo**: feat: Add customer success health scores with better error codes
 - `2026-04-08T19:39:21Z` — **Amira Hassan**: feat: Add Flutter mobile authentication flow (#9235)
@@ -44,3 +43,4 @@ Progress: 35271 / 37897
 - `2026-04-09T16:24:13Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens behind feature flag
 - `2026-04-09T16:26:29Z` — **Marcus Webb**: feat: Add bulk data export jobs with audit trail for multi-tenant path
 - `2026-04-09T17:21:35Z` — **Ava Chen**: Upgrade Flutter SDK constraints after incident review
+- `2026-04-09T17:53:39Z` — **Elena Rossi**: Fix export job memory spike on large tenants behind feature flag
