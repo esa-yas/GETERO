@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35242 / 37897
+Progress: 35243 / 37897
 
-- `2026-04-07T18:45:24Z` — **Hannah Lind**: Add advanced rate limit tiers per plan
 - `2026-04-07T21:55:33Z` — **Priya Nair**: perf: Optimize large-tenant CRM export streaming after incident review
 - `2026-04-07T22:31:10Z` — **Theo Martin**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-04-07T22:47:33Z` — **Diego Alvarez**: feat: Add mobile offline cache for task boards (#9206)
@@ -44,3 +43,4 @@ Progress: 35242 / 37897
 - `2026-04-09T01:58:36Z` — **Diego Alvarez**: security: Enforce step-up auth for role elevation
 - `2026-04-09T03:21:23Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release across packages
 - `2026-04-09T03:42:33Z` — **Elena Rossi**: Refresh dependency audit suppressions in API gateway
+- `2026-04-09T03:56:23Z` — **Priya Nair**: Add enterprise SCIM user provisioning stub
