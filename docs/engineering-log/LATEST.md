@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35247
-- when: 2026-04-09T07:51:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35248
+- when: 2026-04-09T08:35:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month across packages
-- checksum: 08cda4b9d60fcf8c85495f30cf3c22e4f3b011f563e13c3fda13a2b3fb4796dc
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan for multi-tenant path
+- checksum: 358aefa053ed19e5de378c5ea2eb6107793c79ff26f5d3efe79b0a8dd19051df
