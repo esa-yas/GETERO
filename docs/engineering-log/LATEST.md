@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35246
-- when: 2026-04-09T06:06:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35247
+- when: 2026-04-09T07:51:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 9dd6b5e21b09235ddafac5fce0576f3ac9687505a01748206cd27846b236a571
+- kind: perf
+- message: perf: Shard audit log partitions by month across packages
+- checksum: 08cda4b9d60fcf8c85495f30cf3c22e4f3b011f563e13c3fda13a2b3fb4796dc
