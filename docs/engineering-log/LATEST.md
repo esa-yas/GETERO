@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35240
-- when: 2026-04-09T01:58:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35241
+- when: 2026-04-09T03:21:23Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: 3937473059a0dec0878982ca946d846e36a426f0f6eca216ba29627894080e9d
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release across packages
+- checksum: 331cd8f3bdd9b98bd5a9189e0ec3283b0f1321aad0f60870647fe01796e9b1fd
