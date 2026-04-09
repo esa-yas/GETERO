@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35243
-- when: 2026-04-09T03:56:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35244
+- when: 2026-04-09T05:05:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 2fc36dfff61ec9bad3d68c23df926482eef39f01b54feeaad17106ed098b099f
+- kind: docs
+- message: Improve operator runbooks for incident response across packages
+- checksum: dae31200ba720ae72b6ada5d8e0f86efc9369dc177e27ae50bd85ee611c8b30e
