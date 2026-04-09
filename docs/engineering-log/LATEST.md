@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35264
-- when: 2026-04-09T13:54:52Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35265
+- when: 2026-04-09T14:10:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 243efb7985c648e6fc45c7fb4b17ca992b8addc31dca5ee8bbdb459af3449e58
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: 4bee308db453200ad86b5ba258583aea8a5c3c0150e2801cee244a25675ff963
