@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35237
-- when: 2026-04-09T00:51:51Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35238
+- when: 2026-04-09T01:28:28Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions after incident review
-- checksum: de6213b71b49aea182e1f19f041aa2e1615e17a8d0ef9959ad54e6a5a39e5514
+- kind: security
+- message: security: Rotate example secrets and document vault usage for multi-tenant path
+- checksum: 275b16597df113cd34d6d1aba31334c0c20584c4ff5545df7e33ed8f774c9aaf
