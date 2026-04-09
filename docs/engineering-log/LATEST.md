@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35273
-- when: 2026-04-09T17:56:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35274
+- when: 2026-04-09T18:21:10Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints for multi-tenant path
-- checksum: 87b5b02d332d899e076df5f2e56591e1e49d7198e250898db32c5395ebccc3e4
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: 209d93b04f431ad06bebd56f0338be10dab80893633cac3d70f0865506114851
