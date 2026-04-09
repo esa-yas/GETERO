@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35250 / 37897
+Progress: 35251 / 37897
 
-- `2026-04-08T07:06:31Z` — **Grace Osei**: test: Add e2e smoke for production compose profile
 - `2026-04-08T07:32:58Z` — **Marcus Webb**: Add mobile CRM customer list screens
 - `2026-04-08T08:04:24Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout
 - `2026-04-08T08:23:25Z` — **Amira Hassan**: test: Add contract tests for SCIM endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 35250 / 37897
 - `2026-04-09T08:35:50Z` — **Kai Nakamura**: feat: Add advanced rate limit tiers per plan for multi-tenant path
 - `2026-04-09T09:18:21Z` — **Elena Rossi**: refactor: Refactor mobile networking interceptors
 - `2026-04-09T09:38:32Z` — **Sofia Park**: chore: Upgrade Flutter SDK constraints after incident review
+- `2026-04-09T10:02:44Z` — **Sofia Park**: Add mobile CRM customer list screens (#9251)
