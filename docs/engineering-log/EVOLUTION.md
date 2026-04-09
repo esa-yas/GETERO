@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35252 / 37897
+Progress: 35253 / 37897
 
-- `2026-04-08T08:04:24Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout
 - `2026-04-08T08:23:25Z` — **Amira Hassan**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-04-08T08:29:44Z` — **Noah Okonkwo**: feat: Add bulk data export jobs with audit trail in API gateway
 - `2026-04-08T08:37:04Z` — **Noah Okonkwo**: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 35252 / 37897
 - `2026-04-09T09:38:32Z` — **Sofia Park**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-04-09T10:02:44Z` — **Sofia Park**: Add mobile CRM customer list screens (#9251)
 - `2026-04-09T10:13:39Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints
+- `2026-04-09T10:18:57Z` — **Hannah Lind**: test: Expand security regression pack for RBAC behind feature flag
