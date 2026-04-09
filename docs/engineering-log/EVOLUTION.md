@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35268 / 37897
+Progress: 35269 / 37897
 
-- `2026-04-08T15:15:18Z` — **Marcus Webb**: fix: Fix export job memory spike on large tenants
 - `2026-04-08T16:19:08Z` — **Ava Chen**: Refresh dependency audit suppressions
 - `2026-04-08T18:29:36Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice across packages
 - `2026-04-08T18:45:15Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 35268 / 37897
 - `2026-04-09T14:43:59Z` — **Riley Brooks**: chore: Bump infrastructure base images in API gateway
 - `2026-04-09T14:54:50Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery
 - `2026-04-09T15:26:18Z` — **Riley Brooks**: Add bulk data export jobs with audit trail in API gateway
+- `2026-04-09T16:24:13Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens behind feature flag

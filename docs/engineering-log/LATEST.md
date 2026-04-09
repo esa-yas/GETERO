@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35268
-- when: 2026-04-09T15:26:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35269
+- when: 2026-04-09T16:24:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: Add bulk data export jobs with audit trail in API gateway
-- checksum: 0648e0d6764d74c6dc717ecaa53252dd0a0446600ad3f683c90d3065034ee262
+- message: feat: Add mobile CRM customer list screens behind feature flag
+- checksum: 5a7ec76a2fdace8ee37bda0007f6177a43b6b7bd092b146f09c24c9d5d2dfb6a
