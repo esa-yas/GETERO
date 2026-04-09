@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35257 / 37897
+Progress: 35258 / 37897
 
-- `2026-04-08T09:37:42Z` — **Noah Okonkwo**: Fix Flutter secure storage wipe on logout
 - `2026-04-08T09:41:13Z` — **Elena Rossi**: Fix export job memory spike on large tenants
 - `2026-04-08T09:41:56Z` — **Sofia Park**: docs: Update changelog for 4.0 mature release
 - `2026-04-08T11:54:56Z` — **Ava Chen**: feat: Add chaos testing hooks for notification bus with better error codes
@@ -44,3 +43,4 @@ Progress: 35257 / 37897
 - `2026-04-09T10:35:06Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints
 - `2026-04-09T10:46:07Z` — **Kai Nakamura**: Add production readiness checklist automation after incident review
 - `2026-04-09T10:56:13Z` — **Hannah Lind**: Add contract tests for SCIM endpoints for multi-tenant path
+- `2026-04-09T11:21:53Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes (#9258)
