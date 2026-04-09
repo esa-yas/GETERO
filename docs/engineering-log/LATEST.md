@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35272
-- when: 2026-04-09T17:53:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35273
+- when: 2026-04-09T17:56:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants behind feature flag
-- checksum: 6c9082054216a409ef526a34218b211ce3bb7faa1cc70e45ddd9245e0f1e2ac3
+- kind: test
+- message: test: Add contract tests for SCIM endpoints for multi-tenant path
+- checksum: 87b5b02d332d899e076df5f2e56591e1e49d7198e250898db32c5395ebccc3e4
