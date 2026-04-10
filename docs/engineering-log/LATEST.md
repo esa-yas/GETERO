@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35319
-- when: 2026-04-10T19:58:23Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35320
+- when: 2026-04-10T20:02:37Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets with better error codes
-- checksum: eee69a89e0953396573c52d9bb87213d0b59c2ba9e9d7fa94a8edae6cbefc2de
+- kind: fix
+- message: Fix export job memory spike on large tenants
+- checksum: e35e23961cdb95362391067fc8d8622a76021f655b5a716f789354a5f08a3a43
