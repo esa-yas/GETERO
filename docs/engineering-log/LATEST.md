@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35315
-- when: 2026-04-10T18:24:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35316
+- when: 2026-04-10T18:52:05Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings across packages
-- checksum: 1e64a4445d4ca636a138e741590ddb2e37848dd00a113dbf15a885af272b1546
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints across packages
+- checksum: 148c8b45aa7330d50e06f29dcf35825a482cef7f0ed18912671ee1eaab56b09b
