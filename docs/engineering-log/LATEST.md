@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35287
-- when: 2026-04-10T08:34:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35288
+- when: 2026-04-10T09:13:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks (#9287)
-- checksum: e065d961daba3f1eb76bb4ee48f1497d3f18dda7c6b2ff4a1bb7ead051a48636
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: c01a34e87f2364e9a419f495dbd105d1970c1697039bf52828b5a6eb1538d4d2
