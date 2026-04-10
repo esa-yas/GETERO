@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35285
-- when: 2026-04-10T07:51:18Z
+- commit_index: 35286
+- when: 2026-04-10T08:18:02Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: 5e8b138b99d78ec6efdbf40131cfb86b603a1eaf9b85d8b617c2e3ba6efad08f
+- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: 56d46a5d6f478e12662ce344c09f94a3767807f6a6923fe03d9db07210ca27f4
