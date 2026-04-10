@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35306 / 37897
+Progress: 35307 / 37897
 
-- `2026-04-09T14:54:50Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery
 - `2026-04-09T15:26:18Z` — **Riley Brooks**: Add bulk data export jobs with audit trail in API gateway
 - `2026-04-09T16:24:13Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens behind feature flag
 - `2026-04-09T16:26:29Z` — **Marcus Webb**: feat: Add bulk data export jobs with audit trail for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35306 / 37897
 - `2026-04-10T15:02:04Z` — **Jonah Blake**: docs: Update changelog for 4.0 mature release
 - `2026-04-10T15:13:05Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-04-10T15:14:29Z` — **Kai Nakamura**: perf: Shard audit log partitions by month
+- `2026-04-10T15:20:45Z` — **Jonah Blake**: feat: Add Flutter mobile authentication flow
