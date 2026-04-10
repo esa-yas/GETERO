@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35310
-- when: 2026-04-10T16:31:57Z
+- commit_index: 35311
+- when: 2026-04-10T16:57:17Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 794515cbbc36dff8774206ef077ee22b98ce6d25a21421a851670059e0340848
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#9311)
+- checksum: 3218741474452eedcaef0ac0185b8358b573714c9ecb3fcefa8b30577130e8c9
