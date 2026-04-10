@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35282
-- when: 2026-04-10T07:06:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35283
+- when: 2026-04-10T07:45:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail with better error codes
-- checksum: a8b07da568fbe57c204c92021870b3c5375393a13b509809ff5ec9aa943ce508
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors
+- checksum: a756cc281bd113a6266d1ab758ce5e32351d359671d7d2e55f4a13d24062c40a
