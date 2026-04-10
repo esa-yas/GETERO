@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35311
-- when: 2026-04-10T16:57:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35312
+- when: 2026-04-10T17:50:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout (#9311)
-- checksum: 3218741474452eedcaef0ac0185b8358b573714c9ecb3fcefa8b30577130e8c9
+- message: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 45a407d41b32491352508c68c9a4f05ec64f79dea1a3bead8817fbb1f8dbe629
