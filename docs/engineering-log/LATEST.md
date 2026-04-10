@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35290
-- when: 2026-04-10T09:58:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35291
+- when: 2026-04-10T10:33:39Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants (#9290)
-- checksum: ed50586b1fb9d693b5194edf123299637e59ec6b6554bffa259b3f7c61429df1
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings across packages
+- checksum: c96ba400c917e7e27426751f1f29a2f6c8f68be998e1ab9d431fb4b6fe26a37a
