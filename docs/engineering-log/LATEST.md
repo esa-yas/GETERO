@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35307
-- when: 2026-04-10T15:20:45Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35308
+- when: 2026-04-10T16:03:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: a63fc1805b101f92d04ed63a6ac1dda3a611db352f000a90b8b7447e2aa14859
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 7ef02ec5559121c78a0d3c45e1cfd0d46d72d85025b6f30c227cae725c9ad238
