@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35296 / 37897
+Progress: 35297 / 37897
 
-- `2026-04-09T10:56:13Z` — **Hannah Lind**: Add contract tests for SCIM endpoints for multi-tenant path
 - `2026-04-09T11:21:53Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes (#9258)
 - `2026-04-09T11:34:42Z` — **Leo Petrov**: chore: Refresh dependency audit suppressions
 - `2026-04-09T11:59:13Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect after incident review
@@ -44,3 +43,4 @@ Progress: 35296 / 37897
 - `2026-04-10T12:50:27Z` — **Priya Nair**: test: Add Flutter widget tests for login brand with better error codes
 - `2026-04-10T13:16:19Z` — **Sofia Park**: Normalize observability label cardinality
 - `2026-04-10T13:33:17Z` — **Sofia Park**: perf: Tune connection pools under peak load behind feature flag
+- `2026-04-10T13:48:07Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout (#9297)
