@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35286
-- when: 2026-04-10T08:18:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35287
+- when: 2026-04-10T08:34:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: 56d46a5d6f478e12662ce344c09f94a3767807f6a6923fe03d9db07210ca27f4
+- message: Add certificate PDF render pipeline hooks (#9287)
+- checksum: e065d961daba3f1eb76bb4ee48f1497d3f18dda7c6b2ff4a1bb7ead051a48636
