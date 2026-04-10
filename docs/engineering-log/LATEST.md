@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35309
-- when: 2026-04-10T16:18:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35310
+- when: 2026-04-10T16:31:57Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure after incident review
-- checksum: f868efcd6c2cb70d3d483a11db4373b80b01bcafe4d686ebe02f50cc5bacdbeb
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: 794515cbbc36dff8774206ef077ee22b98ce6d25a21421a851670059e0340848
