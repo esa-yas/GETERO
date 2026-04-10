@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35289 / 37897
+Progress: 35290 / 37897
 
-- `2026-04-09T09:38:32Z` — **Sofia Park**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-04-09T10:02:44Z` — **Sofia Park**: Add mobile CRM customer list screens (#9251)
 - `2026-04-09T10:13:39Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints
 - `2026-04-09T10:18:57Z` — **Hannah Lind**: test: Expand security regression pack for RBAC behind feature flag
@@ -44,3 +43,4 @@ Progress: 35289 / 37897
 - `2026-04-10T08:34:35Z` — **Amira Hassan**: Add certificate PDF render pipeline hooks (#9287)
 - `2026-04-10T09:13:19Z` — **Noah Okonkwo**: Simplify release train documentation structure
 - `2026-04-10T09:30:46Z` — **Diego Alvarez**: Add chaos testing hooks for notification bus
+- `2026-04-10T09:58:07Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants (#9290)
