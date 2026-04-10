@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35302
-- when: 2026-04-10T14:53:02Z
+- commit_index: 35303
+- when: 2026-04-10T15:01:34Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: perf
-- message: perf: Tune connection pools under peak load behind feature flag
-- checksum: 9f94703094bddbd2c668bce9335f048f2c7dfb60a17803122a98e90f8ab1c23a
+- message: perf: Tune connection pools under peak load for multi-tenant path
+- checksum: 45c0f6b54a746e5e7ad660f4efea8a8677dc224def538e078e5c8607ce82f4f8
