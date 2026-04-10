@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35304
-- when: 2026-04-10T15:02:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35305
+- when: 2026-04-10T15:13:05Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: f77ef5929daa7fedebf3a9355503319f45c12169a7529f46d401d0be13d2cb17
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 1f5e25df8e5579172e4dea57058bdf84d1bd9e0cbc550cd3d1ee59ccb26d2b8f
