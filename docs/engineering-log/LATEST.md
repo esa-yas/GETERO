@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35317
-- when: 2026-04-10T19:00:55Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35318
+- when: 2026-04-10T19:06:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores
-- checksum: 63c77e07f504fe0e4b439beeb94858e4a7e195bee2b8675862435f1008298dc8
+- kind: chore
+- message: Upgrade Flutter SDK constraints after incident review
+- checksum: 098e43ab55642aefe99f7242beadbef5d679de6e6ead14239499e815d736ca51
