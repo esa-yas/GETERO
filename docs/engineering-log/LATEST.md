@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35308
-- when: 2026-04-10T16:03:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35309
+- when: 2026-04-10T16:18:42Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 7ef02ec5559121c78a0d3c45e1cfd0d46d72d85025b6f30c227cae725c9ad238
+- kind: refactor
+- message: refactor: Simplify release train documentation structure after incident review
+- checksum: f868efcd6c2cb70d3d483a11db4373b80b01bcafe4d686ebe02f50cc5bacdbeb

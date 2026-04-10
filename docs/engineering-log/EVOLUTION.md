@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35308 / 37897
+Progress: 35309 / 37897
 
-- `2026-04-09T16:24:13Z` — **Marcus Webb**: feat: Add mobile CRM customer list screens behind feature flag
 - `2026-04-09T16:26:29Z` — **Marcus Webb**: feat: Add bulk data export jobs with audit trail for multi-tenant path
 - `2026-04-09T17:21:35Z` — **Ava Chen**: Upgrade Flutter SDK constraints after incident review
 - `2026-04-09T17:53:39Z` — **Elena Rossi**: Fix export job memory spike on large tenants behind feature flag
@@ -44,3 +43,4 @@ Progress: 35308 / 37897
 - `2026-04-10T15:14:29Z` — **Kai Nakamura**: perf: Shard audit log partitions by month
 - `2026-04-10T15:20:45Z` — **Jonah Blake**: feat: Add Flutter mobile authentication flow
 - `2026-04-10T16:03:54Z` — **Priya Nair**: Document mobile release signing process
+- `2026-04-10T16:18:42Z` — **Diego Alvarez**: refactor: Simplify release train documentation structure after incident review
