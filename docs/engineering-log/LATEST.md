@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35323
-- when: 2026-04-10T22:49:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35324
+- when: 2026-04-10T22:57:55Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus (#9323)
-- checksum: e7b09572eadbedf0a6537a103c14d93772b7f718d8373c4292d6b95fad9e1eb2
+- kind: perf
+- message: perf: Shard audit log partitions by month with better error codes
+- checksum: e05cdd20f77b2540403337aab0c13e4b1ee6ca06cef6ec9d8da39f5002a9bcdd
