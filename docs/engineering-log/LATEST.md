@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35325
-- when: 2026-04-11T02:06:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35326
+- when: 2026-04-11T09:12:54Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores across packages
-- checksum: 686871668db6c6e99d511a6d01cdba6020b40333453048dc08958d3d55d48a36
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 981457b8e1eac0a980c43b38cda65f9cfd63144cc07e9629da087e539430f54b
