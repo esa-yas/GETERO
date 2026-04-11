@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35326
-- when: 2026-04-11T09:12:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35327
+- when: 2026-04-11T10:13:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 981457b8e1eac0a980c43b38cda65f9cfd63144cc07e9629da087e539430f54b
+- kind: feat
+- message: Add session device management policies across packages
+- checksum: e350d3c926f340013556062a13abc07e832e3c4620f37efb20412ba1570e1e22
