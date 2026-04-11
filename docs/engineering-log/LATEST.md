@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35330
-- when: 2026-04-11T13:53:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35331
+- when: 2026-04-11T16:01:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path behind feature flag
-- checksum: f2a145a8a2cd3186b161c427f5f734c4559c61c26b7ea0419fdfcef20ec4f48d
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors with better error codes
+- checksum: 0a4316bc651a93fa833bcf9288c939fbae402fc5b9fc917e384ef65b5acd0b9d
