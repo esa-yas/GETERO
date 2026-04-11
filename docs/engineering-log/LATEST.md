@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35329
-- when: 2026-04-11T12:37:23Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35330
+- when: 2026-04-11T13:53:01Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts after incident review
-- checksum: 678bf578df834c57da219d292afc4e36ff0e532818f6f7e02a695b68ff69c391
+- kind: test
+- message: Add chaos suite for redis failover path behind feature flag
+- checksum: f2a145a8a2cd3186b161c427f5f734c4559c61c26b7ea0419fdfcef20ec4f48d
