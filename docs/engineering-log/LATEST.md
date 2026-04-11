@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35332
-- when: 2026-04-11T16:17:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35333
+- when: 2026-04-11T18:18:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: 20bdce88b60cb0189c17f2210957eb7beafca5d353e6f1f61c50f813c31c637f
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub in API gateway
+- checksum: 3fdd08f3c28c5564a459d03b8e65eac80877923ebbd32eb488502645af3bbc02
