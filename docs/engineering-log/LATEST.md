@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35334
-- when: 2026-04-11T20:42:40Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35335
+- when: 2026-04-12T00:06:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 526e27cc22e24c51baeba869120f4db9e7566381daf3ce8b998798a55d4e836a
+- kind: test
+- message: Expand security regression pack for RBAC after incident review
+- checksum: ebbc637b8be5abba9af4f15dd8cd381e78633d1b659652f833b9f187ca1de625
