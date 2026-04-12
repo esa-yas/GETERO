@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35335 / 37897
+Progress: 35336 / 37897
 
-- `2026-04-10T13:33:17Z` — **Sofia Park**: perf: Tune connection pools under peak load behind feature flag
 - `2026-04-10T13:48:07Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout (#9297)
 - `2026-04-10T13:56:48Z` — **Leo Petrov**: feat: Add advanced SSO OIDC enterprise mappings across packages
 - `2026-04-10T14:14:21Z` — **Elena Rossi**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 35335 / 37897
 - `2026-04-11T18:18:28Z` — **Noah Okonkwo**: Add enterprise SCIM user provisioning stub in API gateway
 - `2026-04-11T20:42:40Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub
 - `2026-04-12T00:06:49Z` — **Riley Brooks**: Expand security regression pack for RBAC after incident review
+- `2026-04-12T02:50:47Z` — **Priya Nair**: Add mobile CRM customer list screens
