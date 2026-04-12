@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35336
-- when: 2026-04-12T02:50:47Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35337
+- when: 2026-04-12T09:39:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: d9c383ef2646a5ced3f2fdd73950acc355138b97e9c19d97370c2889fcaf3650
+- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: f03c3540508976f7289fff5c81df702464ce5a53856890f5cf6433b64287b705
