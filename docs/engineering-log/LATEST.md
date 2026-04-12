@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35337
-- when: 2026-04-12T09:39:16Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35338
+- when: 2026-04-12T11:19:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
-- checksum: f03c3540508976f7289fff5c81df702464ce5a53856890f5cf6433b64287b705
+- kind: test
+- message: test: Add contract tests for SCIM endpoints after incident review
+- checksum: 8ea54272cae8cd7456e18233625317c0b14057ed0fe98350fc2de6308578fbbe
