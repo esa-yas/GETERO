@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35344 / 37897
+Progress: 35345 / 37897
 
-- `2026-04-10T15:13:05Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-04-10T15:14:29Z` — **Kai Nakamura**: perf: Shard audit log partitions by month
 - `2026-04-10T15:20:45Z` — **Jonah Blake**: feat: Add Flutter mobile authentication flow
 - `2026-04-10T16:03:54Z` — **Priya Nair**: Document mobile release signing process
@@ -44,3 +43,4 @@ Progress: 35344 / 37897
 - `2026-04-12T16:30:08Z` — **Amira Hassan**: Upgrade Flutter SDK constraints for multi-tenant path
 - `2026-04-12T18:38:47Z` — **Elena Rossi**: feat: Add AI automation agent orchestration
 - `2026-04-12T19:28:03Z` — **Leo Petrov**: docs: Finalize production readiness guide with better error codes
+- `2026-04-12T20:47:19Z` — **Elena Rossi**: fix: Fix export job memory spike on large tenants
