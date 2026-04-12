@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35339
-- when: 2026-04-12T12:22:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35340
+- when: 2026-04-12T13:49:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration (#9339)
-- checksum: 3fbee6d903ee9f555112b83a99e1ee6e62a774ce4c8c18ecfd67fb6381d1777b
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: ede3d4b194bea755f702292678dcf4f3567cb69ad2549a1a7aa2aab9c84c6c09
