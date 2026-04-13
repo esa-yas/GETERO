@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35362
-- when: 2026-04-13T11:16:28Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35363
+- when: 2026-04-13T11:47:55Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 38114cffd75fe91b1f5957a9ae7a595aabfc26dfd5d5bb6a780c48e6472e6638
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: 85a1e241468b42187eb8d87a758f9883a659566d31399dc3a3e6d666c6522288
