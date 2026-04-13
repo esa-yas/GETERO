@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35353
-- when: 2026-04-13T07:36:20Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35354
+- when: 2026-04-13T07:38:58Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: Add enterprise SCIM user provisioning stub across packages
-- checksum: 0c5f2e30dc2cdf1ffc3845827766ed624c62e0e4a2c6e8d98347a7c23b5432cc
+- message: Add certificate PDF render pipeline hooks with better error codes
+- checksum: b50d773c70511a88b4e4580e3d217845d806c18399cc1bc7947e4295b2e8612f
