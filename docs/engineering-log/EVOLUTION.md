@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35359 / 37897
+Progress: 35360 / 37897
 
-- `2026-04-10T20:02:37Z` — **Hannah Lind**: Fix export job memory spike on large tenants
 - `2026-04-10T20:32:32Z` — **Theo Martin**: test: Add chaos suite for redis failover path
 - `2026-04-10T22:16:36Z` — **Theo Martin**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2026-04-10T22:49:23Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus (#9323)
@@ -44,3 +43,4 @@ Progress: 35359 / 37897
 - `2026-04-13T10:02:47Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout (#9357)
 - `2026-04-13T10:25:16Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan
 - `2026-04-13T10:29:03Z` — **Hannah Lind**: perf: Improve CDN cache headers for web assets in API gateway
+- `2026-04-13T10:39:52Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery
