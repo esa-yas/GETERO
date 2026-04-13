@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35376
-- when: 2026-04-13T18:31:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35377
+- when: 2026-04-13T20:11:08Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: 4d3d0aad7d66b153ddfb336f9691d74511480b05ed23fedb3e714be76d256981
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: 833212ba71595588fb67389d1846e3357d63b72b05807175d85fc991c0c0eadf
