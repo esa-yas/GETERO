@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35347
-- when: 2026-04-13T00:53:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35348
+- when: 2026-04-13T02:13:57Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 52e2e8276e2e40d9bc8819e42c0f55cd686b3167804b3e3461b95bac0a0c6b41
+- kind: test
+- message: test: Add Flutter widget tests for login brand (#9348)
+- checksum: 8a12ea3af44a127c09822a1d3bc4b5b350355ae0c5cc7919470df5e4dc00fb02
