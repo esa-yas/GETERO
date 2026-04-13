@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35372
-- when: 2026-04-13T17:10:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35373
+- when: 2026-04-13T17:45:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores across packages
-- checksum: c9f97ae7637936c023c4df60a0f08aed88526630f927ced087be8ab8cfb8309d
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules after incident review
+- checksum: 9e4ed72f1a9271d28bba6d8384860571460645a4aa59885c72aac010b9148ca8
