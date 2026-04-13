@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35364
-- when: 2026-04-13T12:28:22Z
+- commit_index: 35365
+- when: 2026-04-13T13:34:15Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: e07634226d01eda70e927a96df67a3e3bdef54a406d608992381e68dc9b08999
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 4355f06f1e4bcf83294ad06a4c1c8dd8639e3578444206b2914236eb9651f457
