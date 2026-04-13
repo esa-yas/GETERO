@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35351
-- when: 2026-04-13T05:56:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35352
+- when: 2026-04-13T06:39:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 235c3badd170232ce24e5bda0f155bc0486f83b5ef41863a8b2f987a3270994f
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: d3798f3f162bd83cd53613ab220708a22987af5097752c9e59f4069d4b145d62
