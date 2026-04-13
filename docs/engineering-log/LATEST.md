@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35358
-- when: 2026-04-13T10:25:16Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35359
+- when: 2026-04-13T10:29:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 4599c5b378453e0179698e56133571d2ce015cf25f5214617c41e58002093e38
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets in API gateway
+- checksum: 057c526d76ebde85f9aa2882e4afcefacee5be3f7177bcf84a75152ff9ea32b5
