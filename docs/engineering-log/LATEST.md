@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35363
-- when: 2026-04-13T11:47:55Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35364
+- when: 2026-04-13T12:28:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: 85a1e241468b42187eb8d87a758f9883a659566d31399dc3a3e6d666c6522288
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: e07634226d01eda70e927a96df67a3e3bdef54a406d608992381e68dc9b08999
