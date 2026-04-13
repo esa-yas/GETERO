@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35352
-- when: 2026-04-13T06:39:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35353
+- when: 2026-04-13T07:36:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: d3798f3f162bd83cd53613ab220708a22987af5097752c9e59f4069d4b145d62
+- message: Add enterprise SCIM user provisioning stub across packages
+- checksum: 0c5f2e30dc2cdf1ffc3845827766ed624c62e0e4a2c6e8d98347a7c23b5432cc
