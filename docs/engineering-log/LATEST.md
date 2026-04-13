@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35366
-- when: 2026-04-13T15:00:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35367
+- when: 2026-04-13T15:12:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks after incident review
-- checksum: de0b244cab51fc0683205bc353cc6e63740dcff09d5cff74b96d5fe1c8d602e5
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: 82b4b8d974d6ea9e72f18b6f40a71ee7d4c6257bcb71a8858a5a1e7d73d585f6
