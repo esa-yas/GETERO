@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35378
-- when: 2026-04-13T20:38:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35379
+- when: 2026-04-13T23:00:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile AI assistant chat UI with better error codes
-- checksum: 2fe74d33904cbe79d7dbe612e5540530af33a7be4828186aa8a3e24ceaa0b35c
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: 9b59c3d21a602e4ec6db91241f8afd0b2f34556d271084370dd4629587254d1a
