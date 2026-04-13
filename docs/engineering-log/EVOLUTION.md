@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35373 / 37897
+Progress: 35374 / 37897
 
-- `2026-04-11T20:42:40Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub
 - `2026-04-12T00:06:49Z` — **Riley Brooks**: Expand security regression pack for RBAC after incident review
 - `2026-04-12T02:50:47Z` — **Priya Nair**: Add mobile CRM customer list screens
 - `2026-04-12T09:39:16Z` — **Theo Martin**: feat: Add certificate PDF render pipeline hooks for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35373 / 37897
 - `2026-04-13T17:05:37Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-04-13T17:10:16Z` — **Priya Nair**: Add customer success health scores across packages
 - `2026-04-13T17:45:43Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules after incident review
+- `2026-04-13T17:59:24Z` — **Riley Brooks**: chore: Upgrade Flutter SDK constraints

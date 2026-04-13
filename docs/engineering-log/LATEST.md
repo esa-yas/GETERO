@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35373
-- when: 2026-04-13T17:45:43Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35374
+- when: 2026-04-13T17:59:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules after incident review
-- checksum: 9e4ed72f1a9271d28bba6d8384860571460645a4aa59885c72aac010b9148ca8
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: f83240bf5b2b636353d69bf57affc675a6acfe215287d67c384af77a065849c5
