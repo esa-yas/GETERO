@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35355
-- when: 2026-04-13T09:00:09Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35356
+- when: 2026-04-13T09:37:28Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks with better error codes
-- checksum: 500f0c458be23d26c9622dff810c2d6e3a2935ef3dcace82ac480a53659a69a7
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 9faa5ab0963e4a4fa5c38fd7a75b7c97fe6cb908eaf6a4040aab585e7f084547
