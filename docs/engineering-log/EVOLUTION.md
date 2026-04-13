@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35350 / 37897
+Progress: 35351 / 37897
 
-- `2026-04-10T16:57:17Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout (#9311)
 - `2026-04-10T17:50:22Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout after incident review
 - `2026-04-10T18:14:41Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 behind feature flag
 - `2026-04-10T18:19:21Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 35350 / 37897
 - `2026-04-13T02:13:57Z` — **Grace Osei**: test: Add Flutter widget tests for login brand (#9348)
 - `2026-04-13T02:41:48Z` — **Sofia Park**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2026-04-13T05:13:12Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- `2026-04-13T05:56:56Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
