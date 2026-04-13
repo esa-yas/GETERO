@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35368
-- when: 2026-04-13T16:40:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35369
+- when: 2026-04-13T17:00:37Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 5a59bda4ef830c42a64af31537eb4370ea437e4dd6f63e899f0efa2b97173731
+- kind: test
+- message: test: Add chaos suite for redis failover path in API gateway
+- checksum: 9113af1d14a45a40ad8a25b2f7bbc436d28323d490e27c27bc877f80c5916a59
