@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35349
-- when: 2026-04-13T02:41:48Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35350
+- when: 2026-04-13T05:13:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile after incident review
-- checksum: 0a21d66e38adee548c2d95c3d8e1f3fb6cf4372e60b619e35172d5d304e9e73b
+- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: c68cd310a290b34ad88666f15e95a52908ac074311c489ea52a5f1b10b9bebe1
