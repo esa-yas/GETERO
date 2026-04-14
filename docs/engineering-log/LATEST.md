@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35394
-- when: 2026-04-14T08:22:38Z
+- commit_index: 35395
+- when: 2026-04-14T08:33:44Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: dbeae17fd6d5db22f6f6be7e60e1e0ebc6a8cb6ac5df8502e12346b49cdfd2d4
+- kind: feat
+- message: feat: Add mobile CRM customer list screens
+- checksum: c8547a571ecdcee288c4915f11209e616fde1672bfbefa33582a004372e11187

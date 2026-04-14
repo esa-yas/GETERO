@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35394 / 37897
+Progress: 35395 / 37897
 
-- `2026-04-13T09:00:09Z` — **Leo Petrov**: feat: Add certificate PDF render pipeline hooks with better error codes
 - `2026-04-13T09:37:28Z` — **Sofia Park**: security: Enforce step-up auth for role elevation
 - `2026-04-13T10:02:47Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout (#9357)
 - `2026-04-13T10:25:16Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan
@@ -44,3 +43,4 @@ Progress: 35394 / 37897
 - `2026-04-14T07:49:22Z` — **Leo Petrov**: Add customer success health scores
 - `2026-04-14T07:55:22Z` — **Diego Alvarez**: perf: Shard audit log partitions by month behind feature flag
 - `2026-04-14T08:22:38Z` — **Hannah Lind**: Fix mobile deep-link auth redirect
+- `2026-04-14T08:33:44Z` — **Hannah Lind**: feat: Add mobile CRM customer list screens
