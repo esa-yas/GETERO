@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35415
-- when: 2026-04-14T20:43:34Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35416
+- when: 2026-04-14T20:53:07Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: 9f161ea7495d5ba00aad6ab12c46f2e85c9a3e060cf2c87392f3a0f69fc07f84
+- kind: refactor
+- message: Refactor mobile networking interceptors after incident review
+- checksum: 258fe3c8ca21a9d0a4b9c124cb557c63464ba08dfcf3bce9643d9c41a38157f5
