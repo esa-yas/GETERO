@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35413
-- when: 2026-04-14T18:56:15Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35414
+- when: 2026-04-14T20:21:36Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: test
-- message: Add e2e smoke for production compose profile
-- checksum: 5a758271dd0270806385da466d656d8204326982dfc1fe3c6cdcce1e6bcbe26c
+- message: test: Add chaos suite for redis failover path
+- checksum: 9d31d65a4ab4acb9f58e91e997c4b20ab0860532e56c1c1a35b92ece35090459
