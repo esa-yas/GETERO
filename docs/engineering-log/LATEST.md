@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35408
-- when: 2026-04-14T15:03:24Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35409
+- when: 2026-04-14T15:20:14Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints across packages
-- checksum: d3846adbc8b0451212bc982ae711b4aef2153cce81ce16f7d5c85a3458b81db5
+- kind: docs
+- message: docs: Document mobile release signing process in API gateway
+- checksum: df9d7771093f9d128c61b2b0abd4a6177ecee584a8b532a8a3bf86998e9ca262
