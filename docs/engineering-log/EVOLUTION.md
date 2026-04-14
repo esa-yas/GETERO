@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35397 / 37897
+Progress: 35398 / 37897
 
-- `2026-04-13T10:25:16Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan
 - `2026-04-13T10:29:03Z` — **Hannah Lind**: perf: Improve CDN cache headers for web assets in API gateway
 - `2026-04-13T10:39:52Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery
 - `2026-04-13T10:55:41Z` — **Marcus Webb**: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 35397 / 37897
 - `2026-04-14T08:33:44Z` — **Hannah Lind**: feat: Add mobile CRM customer list screens
 - `2026-04-14T09:34:17Z` — **Kai Nakamura**: test: Add chaos suite for redis failover path after incident review
 - `2026-04-14T09:47:47Z` — **Priya Nair**: Enforce step-up auth for role elevation across packages
+- `2026-04-14T09:52:07Z` — **Riley Brooks**: Normalize observability label cardinality behind feature flag
