@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35402
-- when: 2026-04-14T12:47:22Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35403
+- when: 2026-04-14T14:05:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: 6ec810424e355743ba2340a047cf78e8e5797fd8c45635792d7eb26ceb2f26e5
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 31b47e9a6779437da8b568f036a283f2ae5dc75288d8ac28e50bad6fb9279693
