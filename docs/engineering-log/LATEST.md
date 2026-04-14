@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35404
-- when: 2026-04-14T14:08:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35405
+- when: 2026-04-14T14:16:33Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 8e1817f796037cb297e5671df51e794520e4d7875877f40fd74abfccf672a448
+- kind: fix
+- message: fix: Fix duplicate push notification delivery after incident review
+- checksum: dee69cda6bb3fc54662b82327cf208ab592aa5f0e273b0cd5a7acbd4231e5247
