@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35381
-- when: 2026-04-14T00:14:28Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35382
+- when: 2026-04-14T00:55:25Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC (#9381)
-- checksum: 96f7655dfcacaf28623c312dfc30c1a40aa8e436f137a6b7a7759480fcb13ba0
+- kind: perf
+- message: perf: Tune connection pools under peak load behind feature flag
+- checksum: c3b6f0ac729f3e87c9f3a947cee0b71a711b76d76851c470cbb905208f87f199
