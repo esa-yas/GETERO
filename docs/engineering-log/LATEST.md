@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35390
-- when: 2026-04-14T07:34:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35391
+- when: 2026-04-14T07:46:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month (#9390)
-- checksum: 88a10b9c532dff67c4bebcfd460321f9a5b47c3d15b820633f095adda456b4a4
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub with better error codes
+- checksum: 0bd4e5780a2af8f729c509d6be5f91fc4bcbdc8597c78a1145abcac6190edd71
