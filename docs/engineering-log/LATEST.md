@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35382
-- when: 2026-04-14T00:55:25Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35383
+- when: 2026-04-14T01:22:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load behind feature flag
-- checksum: c3b6f0ac729f3e87c9f3a947cee0b71a711b76d76851c470cbb905208f87f199
+- kind: feat
+- message: Add chaos testing hooks for notification bus in API gateway
+- checksum: 53a5d3541efda7be766d7600429cb82daed3a78e0fdf450368a6030908f13968
