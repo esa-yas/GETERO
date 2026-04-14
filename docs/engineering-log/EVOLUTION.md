@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35398 / 37897
+Progress: 35399 / 37897
 
-- `2026-04-13T10:29:03Z` — **Hannah Lind**: perf: Improve CDN cache headers for web assets in API gateway
 - `2026-04-13T10:39:52Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery
 - `2026-04-13T10:55:41Z` — **Marcus Webb**: Fix mobile deep-link auth redirect
 - `2026-04-13T11:16:28Z` — **Sofia Park**: docs: Clarify simulated timeline educational notice
@@ -44,3 +43,4 @@ Progress: 35398 / 37897
 - `2026-04-14T09:34:17Z` — **Kai Nakamura**: test: Add chaos suite for redis failover path after incident review
 - `2026-04-14T09:47:47Z` — **Priya Nair**: Enforce step-up auth for role elevation across packages
 - `2026-04-14T09:52:07Z` — **Riley Brooks**: Normalize observability label cardinality behind feature flag
+- `2026-04-14T11:26:35Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release
