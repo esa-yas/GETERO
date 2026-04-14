@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35388 / 37897
+Progress: 35389 / 37897
 
-- `2026-04-13T02:41:48Z` — **Sofia Park**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2026-04-13T05:13:12Z` — **Riley Brooks**: refactor: Consolidate entitlement checks across modules for multi-tenant path
 - `2026-04-13T05:56:56Z` — **Marcus Webb**: refactor: Simplify release train documentation structure
 - `2026-04-13T06:39:33Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 35388 / 37897
 - `2026-04-14T05:40:38Z` — **Priya Nair**: test: Add contract tests for SCIM endpoints (#9386)
 - `2026-04-14T05:44:34Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-04-14T07:03:34Z` — **Ava Chen**: docs: Finalize production readiness guide
+- `2026-04-14T07:30:10Z` — **Ava Chen**: fix: Fix mobile deep-link auth redirect
