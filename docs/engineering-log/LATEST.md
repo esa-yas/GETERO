@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35414
-- when: 2026-04-14T20:21:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35415
+- when: 2026-04-14T20:43:34Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 9d31d65a4ab4acb9f58e91e997c4b20ab0860532e56c1c1a35b92ece35090459
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: 9f161ea7495d5ba00aad6ab12c46f2e85c9a3e060cf2c87392f3a0f69fc07f84
