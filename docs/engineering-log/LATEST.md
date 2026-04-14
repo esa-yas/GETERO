@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35392
-- when: 2026-04-14T07:49:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35393
+- when: 2026-04-14T07:55:22Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: f62bb7ffa897eb2223cee0e49967c4822b9bc41bedf9c21e1677f1e819c8add7
+- kind: perf
+- message: perf: Shard audit log partitions by month behind feature flag
+- checksum: 1624e85b8f378238879ef08f326e447b8a1ee5b3f20cd55ae1cc120ca86a9d75
