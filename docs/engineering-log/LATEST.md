@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35416
-- when: 2026-04-14T20:53:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35417
+- when: 2026-04-14T23:44:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors after incident review
-- checksum: 258fe3c8ca21a9d0a4b9c124cb557c63464ba08dfcf3bce9643d9c41a38157f5
+- kind: docs
+- message: Document mobile release signing process behind feature flag
+- checksum: fc64a3f78183f67ddcb03f31057b7cff254002c34710fbac85794bfea08f466d
