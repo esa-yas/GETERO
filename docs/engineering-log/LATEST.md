@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35439
-- when: 2026-04-15T15:23:13Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35440
+- when: 2026-04-15T15:43:04Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: c043d6c8088b040ac4ca57191efc61a893638e45f0e2fcb998a3a661ad807889
+- kind: chore
+- message: Align semantic version to 4.0.0 in API gateway
+- checksum: a3a3d62307208bb10bf165f8c8d0835af053e873ff21cc7f84ffbef2d59fd387
