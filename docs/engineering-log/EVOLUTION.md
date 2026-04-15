@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35419 / 37897
+Progress: 35420 / 37897
 
-- `2026-04-13T23:22:31Z` — **Sofia Park**: Simplify release train documentation structure
 - `2026-04-14T00:14:28Z` — **Marcus Webb**: test: Expand security regression pack for RBAC (#9381)
 - `2026-04-14T00:55:25Z` — **Kai Nakamura**: perf: Tune connection pools under peak load behind feature flag
 - `2026-04-14T01:22:31Z` — **Grace Osei**: Add chaos testing hooks for notification bus in API gateway
@@ -44,3 +43,4 @@ Progress: 35419 / 37897
 - `2026-04-14T23:44:33Z` — **Riley Brooks**: Document mobile release signing process behind feature flag
 - `2026-04-15T03:24:44Z` — **Marcus Webb**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2026-04-15T04:17:11Z` — **Sofia Park**: chore: Align semantic version to 4.0.0 with better error codes
+- `2026-04-15T04:54:07Z` — **Leo Petrov**: Tune connection pools under peak load behind feature flag
