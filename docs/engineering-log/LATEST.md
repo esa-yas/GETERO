@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35436
-- when: 2026-04-15T13:17:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35437
+- when: 2026-04-15T14:05:31Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow in API gateway
-- checksum: bf1ecb18bb92ddb32423e41d51876a606825fbd920ebd90ea688ae50e3d31690
+- kind: perf
+- message: Shard audit log partitions by month after incident review
+- checksum: 239c8b989c36ae30a403f950f22312888e01fbb7a61b76ec0b4b4202ed3c2b12
