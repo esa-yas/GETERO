@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35426
-- when: 2026-04-15T08:20:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35427
+- when: 2026-04-15T08:31:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: 190d27d757b84eded8856aa562bda5aad5a1f977dc7351e065b82e03203e8ec8
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 44fec0146439d88ceac1a87e1add03c42beeeb6dff5799e062775e60d5d9ed10
