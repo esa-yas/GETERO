@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35438
-- when: 2026-04-15T14:09:56Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35439
+- when: 2026-04-15T15:23:13Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules behind feature flag
-- checksum: 5973459c35fbd6e82bc5319b9567ced59ab4ec80f96fd30eae68a5a949a9e32e
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: c043d6c8088b040ac4ca57191efc61a893638e45f0e2fcb998a3a661ad807889
