@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35435
-- when: 2026-04-15T12:09:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35436
+- when: 2026-04-15T13:17:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts (#9435)
-- checksum: 7de67e15eacc4dc20d1145234f468346c272feda6260db65abe85b829a870104
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow in API gateway
+- checksum: bf1ecb18bb92ddb32423e41d51876a606825fbd920ebd90ea688ae50e3d31690
