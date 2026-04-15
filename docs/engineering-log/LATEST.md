@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35440
-- when: 2026-04-15T15:43:04Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35441
+- when: 2026-04-15T16:44:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 in API gateway
-- checksum: a3a3d62307208bb10bf165f8c8d0835af053e873ff21cc7f84ffbef2d59fd387
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice across packages
+- checksum: 8acea06d220d4d2d21913a60095ea721478b401b0fc59198d3280ddee1215ffa
