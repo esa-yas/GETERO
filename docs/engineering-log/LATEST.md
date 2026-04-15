@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35425
-- when: 2026-04-15T08:16:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35426
+- when: 2026-04-15T08:20:43Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack across packages
-- checksum: 20e1642bfa167bf2fe49edd472652fa45994421deee9f0926af97fbe144d26cf
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: 190d27d757b84eded8856aa562bda5aad5a1f977dc7351e065b82e03203e8ec8
