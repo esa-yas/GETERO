@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35431
-- when: 2026-04-15T10:45:02Z
+- commit_index: 35432
+- when: 2026-04-15T12:02:53Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation in API gateway
-- checksum: 72294b608100fdbe13f1a6bd8d6fce62322629344770d541a797b1021860b269
+- kind: feat
+- message: Add bulk data export jobs with audit trail in API gateway
+- checksum: 0ffcfcafbde16274b1b0eee038d8d4f24fca7fd1d4a9195b732ab43a85347f1d
