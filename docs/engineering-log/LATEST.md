@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35432
-- when: 2026-04-15T12:02:53Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35433
+- when: 2026-04-15T12:03:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail in API gateway
-- checksum: 0ffcfcafbde16274b1b0eee038d8d4f24fca7fd1d4a9195b732ab43a85347f1d
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: b709cfb28b8eff4f531e45b30c562870a285822cfa01ca83f9424c19df4a29a7
