@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35445
-- when: 2026-04-15T18:11:45Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35446
+- when: 2026-04-15T19:16:46Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images in API gateway
-- checksum: 266ac271e8a76371749827005b6353b374fd3a29f4fa7bc93f68d0132f9af4a0
+- kind: refactor
+- message: Normalize observability label cardinality (#9446)
+- checksum: 305cee8d1ce66157c79fa11639a4203ca33de7c87200a40c4e1b49fe82160f40
