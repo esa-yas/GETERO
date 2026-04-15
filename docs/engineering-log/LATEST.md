@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35422
-- when: 2026-04-15T07:14:07Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35423
+- when: 2026-04-15T07:25:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month behind feature flag
-- checksum: be9f6322811c23febe0979ee15480416c99d19ec760eb03cd5e133230361201a
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants for multi-tenant path
+- checksum: 60a55e41e01a23e1420edf5631b91edb99f5c6830a5ace9bf597231268d6debd
