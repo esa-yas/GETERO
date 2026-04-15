@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35420 / 37897
+Progress: 35421 / 37897
 
-- `2026-04-14T00:14:28Z` — **Marcus Webb**: test: Expand security regression pack for RBAC (#9381)
 - `2026-04-14T00:55:25Z` — **Kai Nakamura**: perf: Tune connection pools under peak load behind feature flag
 - `2026-04-14T01:22:31Z` — **Grace Osei**: Add chaos testing hooks for notification bus in API gateway
 - `2026-04-14T01:39:23Z` — **Kai Nakamura**: Add advanced SSO OIDC enterprise mappings after incident review
@@ -44,3 +43,4 @@ Progress: 35420 / 37897
 - `2026-04-15T03:24:44Z` — **Marcus Webb**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2026-04-15T04:17:11Z` — **Sofia Park**: chore: Align semantic version to 4.0.0 with better error codes
 - `2026-04-15T04:54:07Z` — **Leo Petrov**: Tune connection pools under peak load behind feature flag
+- `2026-04-15T07:13:09Z` — **Kai Nakamura**: Fix SCIM patch merge for nested attributes in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35420
-- when: 2026-04-15T04:54:07Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35421
+- when: 2026-04-15T07:13:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load behind feature flag
-- checksum: c3d7d2f52f8b8946454d6b37e051c0f230705c4ebdae92a56254bda36cfbc869
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: c7d76aa8c69d0c8c70ecb03eceaeccb8ac1aa9839c6a65cc128ab9c8e7797726
