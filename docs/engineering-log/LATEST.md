@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35455
-- when: 2026-04-16T07:25:55Z
+- commit_index: 35456
+- when: 2026-04-16T08:37:44Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack
-- checksum: 4c968410821f8912d8f68be39563583bfdbc77fa3f3d35afe8262ecae52ffcab
+- kind: feat
+- message: Add Flutter mobile authentication flow
+- checksum: 87a1c79ee47e455f8c6f6b754b8e9b15a4e2a29911158411a164a03c3b4ab2e3
