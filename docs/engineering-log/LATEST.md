@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35448
-- when: 2026-04-15T20:53:04Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35449
+- when: 2026-04-16T01:32:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load
-- checksum: 6060ab3faf7eb304fa0622ffc329b706f4b5bd5bcb72a6276baca10e00b11fe7
+- kind: feat
+- message: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: ad0526276f3cd4370e07ac0fb201ef4caf8689c20a74b514955a6420b987e36a
