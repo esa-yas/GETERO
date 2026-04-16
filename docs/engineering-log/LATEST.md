@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35459
-- when: 2026-04-16T11:14:49Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35460
+- when: 2026-04-16T11:26:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores
-- checksum: 1d364671d25682a3943328604231b3db7f713d5115919b4ac50a7e69afb7df9a
+- kind: perf
+- message: perf: Shard audit log partitions by month
+- checksum: 27d774ae60ba5a52940a55c1436445216605a232ead64a2c61bfbccab8f7bc51
