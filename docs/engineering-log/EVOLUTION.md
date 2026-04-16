@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35450 / 37897
+Progress: 35451 / 37897
 
-- `2026-04-14T16:43:50Z` — **Sofia Park**: fix: Fix duplicate push notification delivery in API gateway
 - `2026-04-14T18:18:47Z` — **Noah Okonkwo**: fix: Fix animation jank on analytics charts
 - `2026-04-14T18:56:15Z` — **Marcus Webb**: Add e2e smoke for production compose profile
 - `2026-04-14T20:21:36Z` — **Leo Petrov**: test: Add chaos suite for redis failover path
@@ -44,3 +43,4 @@ Progress: 35450 / 37897
 - `2026-04-15T20:53:04Z` — **Hannah Lind**: Tune connection pools under peak load
 - `2026-04-16T01:32:25Z` — **Sofia Park**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-04-16T04:31:16Z` — **Marcus Webb**: Align semantic version to 4.0.0
+- `2026-04-16T05:04:33Z` — **Riley Brooks**: chore: Update CODEOWNERS for mobile team after incident review
