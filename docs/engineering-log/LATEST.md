@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35457
-- when: 2026-04-16T08:41:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35458
+- when: 2026-04-16T09:04:40Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response across packages
-- checksum: cef953846307e751e2348c6a302a6692f9e3af87109ad4e9af11ec7807ca52b7
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: 5b42ab4a5f181918ed25edb5602598329f40ea280887560e475bbda80739040d
