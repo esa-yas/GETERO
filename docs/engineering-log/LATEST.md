@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35460
-- when: 2026-04-16T11:26:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35461
+- when: 2026-04-16T12:14:40Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: perf
-- message: perf: Shard audit log partitions by month
-- checksum: 27d774ae60ba5a52940a55c1436445216605a232ead64a2c61bfbccab8f7bc51
+- message: Shard audit log partitions by month behind feature flag
+- checksum: 840e3d065766a2dd25a10e9fbb28447104b12aba48f3e7d9dac6840e33ee13e5
