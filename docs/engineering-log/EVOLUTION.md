@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35462 / 37897
+Progress: 35463 / 37897
 
-- `2026-04-15T07:25:02Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants for multi-tenant path
 - `2026-04-15T07:48:55Z` — **Sofia Park**: docs: Improve operator runbooks for incident response in API gateway
 - `2026-04-15T08:16:08Z` — **Marcus Webb**: Patch dependency CVE in auth crypto stack across packages
 - `2026-04-15T08:20:43Z` — **Jonah Blake**: feat: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 35462 / 37897
 - `2026-04-16T11:26:49Z` — **Riley Brooks**: perf: Shard audit log partitions by month
 - `2026-04-16T12:14:40Z` — **Amira Hassan**: Shard audit log partitions by month behind feature flag
 - `2026-04-16T12:31:55Z` — **Sofia Park**: Document mobile release signing process
+- `2026-04-16T12:57:25Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35462
-- when: 2026-04-16T12:31:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35463
+- when: 2026-04-16T12:57:25Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: ba27deb8bab20a03fcad91ae2c6dfcf6d504a24f28eb3a2696293a6795e6a10d
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 37240f0d964a1c10c2c3ee7ab3ed3e24f15289c2b73cbe1b8e55518d00b33405
