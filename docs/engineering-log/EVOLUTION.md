@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35472 / 37897
+Progress: 35473 / 37897
 
-- `2026-04-15T12:03:10Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout
 - `2026-04-15T12:06:05Z` — **Grace Osei**: refactor: Normalize observability label cardinality after incident review
 - `2026-04-15T12:09:33Z` — **Riley Brooks**: fix: Fix animation jank on analytics charts (#9435)
 - `2026-04-15T13:17:57Z` — **Marcus Webb**: feat: Add Flutter mobile authentication flow in API gateway
@@ -44,3 +43,4 @@ Progress: 35472 / 37897
 - `2026-04-16T17:01:24Z` — **Amira Hassan**: fix: Fix duplicate push notification delivery across packages
 - `2026-04-16T17:17:06Z` — **Amira Hassan**: feat: Add multi-region failover documentation in API gateway
 - `2026-04-16T17:39:48Z` — **Theo Martin**: Add e2e smoke for production compose profile for multi-tenant path
+- `2026-04-16T18:14:18Z` — **Jonah Blake**: Fix mobile deep-link auth redirect in API gateway
