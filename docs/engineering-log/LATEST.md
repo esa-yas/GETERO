@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35470
-- when: 2026-04-16T17:01:24Z
+- commit_index: 35471
+- when: 2026-04-16T17:17:06Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: 870ff284c2e5f82e970dd5273ec2f457cf58c27c1b36798e05f5b134bbcb0764
+- kind: feat
+- message: feat: Add multi-region failover documentation in API gateway
+- checksum: 6751302683028243e827632665e2fdfef5ded102e2ea151d551963cc729f990d
