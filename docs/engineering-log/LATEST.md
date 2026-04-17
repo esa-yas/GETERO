@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35491
-- when: 2026-04-17T15:43:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35492
+- when: 2026-04-17T17:39:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile with better error codes
-- checksum: 01feadda2997cbe69299b687ccf7f1efae43dc31b177aaa526ce5e163963b257
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout across packages
+- checksum: 2149e528ada029f287fae68102748dbb5d4e2a7641812c76e6cf4e4f5f756811
