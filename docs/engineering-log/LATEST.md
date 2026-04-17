@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35479
-- when: 2026-04-17T10:38:53Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35480
+- when: 2026-04-17T10:45:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process for multi-tenant path
-- checksum: d9e40dd4c649995291eb34d6938b48cf9ab949e07c7bbbd665c254b9440e74f9
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: c6fb8d2103497d36271ce6dc0c2f05936c771e6b04a45dfdaad2791d998d7aad
