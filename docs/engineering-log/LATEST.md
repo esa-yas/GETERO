@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35483
-- when: 2026-04-17T11:32:44Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35484
+- when: 2026-04-17T12:20:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation with better error codes
-- checksum: 47628f2ac9cfb5713a8c40b7b92cc17e81d1e98d14f17a569fd6cc6c72fe9eda
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: 9853c3892722f76eeb7df6ba7dc0575a476e8c85635cf2d1fe5652631e7ecd44
