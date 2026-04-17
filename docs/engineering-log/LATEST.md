@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35476
-- when: 2026-04-16T23:03:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35477
+- when: 2026-04-17T03:51:02Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 6e3929d06bfd257af65bb66f4b3074f3672e5302b37a1d328ecc646c5c7d6cef
+- kind: perf
+- message: Shard audit log partitions by month
+- checksum: 4e36a1831890c8ea144378893c5abfc88e0187d6be9407bd0d142ad37f3e5b29
