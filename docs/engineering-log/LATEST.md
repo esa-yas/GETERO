@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35489
-- when: 2026-04-17T14:48:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35490
+- when: 2026-04-17T15:16:24Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions with better error codes
-- checksum: b2463c2b1a8cf077dd7bde1c3b37cc020bcd86e0f81cc15f9a0ac87bb50e5e75
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes (#9490)
+- checksum: db4940a504fa88cc074b7f19c623d4f945d710d374bec9a48a7bcb05001bdb16
