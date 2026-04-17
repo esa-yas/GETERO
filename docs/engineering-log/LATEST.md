@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35488
-- when: 2026-04-17T13:29:30Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35489
+- when: 2026-04-17T14:48:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: chore
-- message: Align semantic version to 4.0.0 in API gateway
-- checksum: 29ae00dd550f9e0dfef103cd4d4212c63011e87f8f6c55f95f26ae0ee8403d16
+- message: chore: Refresh dependency audit suppressions with better error codes
+- checksum: b2463c2b1a8cf077dd7bde1c3b37cc020bcd86e0f81cc15f9a0ac87bb50e5e75
