@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35493
-- when: 2026-04-17T17:42:51Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35494
+- when: 2026-04-17T18:53:12Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: chore
-- message: Update CODEOWNERS for mobile team with better error codes
-- checksum: 22e77bbb20680f1559f81e4f127497337a8f4eb39f107de04801c62ca805a5db
+- message: Align semantic version to 4.0.0 for multi-tenant path
+- checksum: fab767122dc8e7fc67293888daf4ff12146753521fc3fd3a959517171afc3d69
