@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35494 / 37897
+Progress: 35495 / 37897
 
-- `2026-04-16T07:25:55Z` — **Jonah Blake**: Patch dependency CVE in auth crypto stack
 - `2026-04-16T08:37:44Z` — **Jonah Blake**: Add Flutter mobile authentication flow
 - `2026-04-16T08:41:06Z` — **Ava Chen**: docs: Improve operator runbooks for incident response across packages
 - `2026-04-16T09:04:40Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
@@ -44,3 +43,4 @@ Progress: 35494 / 37897
 - `2026-04-17T17:39:40Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout across packages
 - `2026-04-17T17:42:51Z` — **Marcus Webb**: Update CODEOWNERS for mobile team with better error codes
 - `2026-04-17T18:53:12Z` — **Hannah Lind**: Align semantic version to 4.0.0 for multi-tenant path
+- `2026-04-17T20:52:59Z` — **Hannah Lind**: Document mobile release signing process
