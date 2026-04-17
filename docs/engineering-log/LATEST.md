@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35484
-- when: 2026-04-17T12:20:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35485
+- when: 2026-04-17T13:00:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: 9853c3892722f76eeb7df6ba7dc0575a476e8c85635cf2d1fe5652631e7ecd44
+- message: feat: Add mobile offline cache for task boards
+- checksum: c86d1f47e7fc72f73004f3b1d074d8bfffd778c3999ba95fa935cabd6a20f30f
