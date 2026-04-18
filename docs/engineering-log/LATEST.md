@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35501
-- when: 2026-04-18T13:03:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35502
+- when: 2026-04-18T17:31:38Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes across packages
-- checksum: 1986a085953c1680d0fddf08167d258cb58d957bf29e22d9a94cf4989530b70a
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow
+- checksum: d7376fb1a426db43d9f64846d69967bfb79a0f8679f8ae0afa8447e36548f8b9
