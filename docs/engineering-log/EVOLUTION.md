@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35500 / 37897
+Progress: 35501 / 37897
 
-- `2026-04-16T12:14:40Z` — **Amira Hassan**: Shard audit log partitions by month behind feature flag
 - `2026-04-16T12:31:55Z` — **Sofia Park**: Document mobile release signing process
 - `2026-04-16T12:57:25Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-04-16T13:00:40Z` — **Theo Martin**: Add chaos testing hooks for notification bus
@@ -44,3 +43,4 @@ Progress: 35500 / 37897
 - `2026-04-18T08:30:58Z` — **Leo Petrov**: feat: Add enterprise SCIM user provisioning stub behind feature flag
 - `2026-04-18T10:30:54Z` — **Elena Rossi**: Fix animation jank on analytics charts
 - `2026-04-18T12:24:23Z` — **Hannah Lind**: security: Patch dependency CVE in auth crypto stack for multi-tenant path
+- `2026-04-18T13:03:08Z` — **Elena Rossi**: Fix SCIM patch merge for nested attributes across packages
