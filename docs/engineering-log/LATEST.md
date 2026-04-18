@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35499
-- when: 2026-04-18T10:30:54Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35500
+- when: 2026-04-18T12:24:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: ace683fbfbc0c92948293090426b49f76a6e60081cde00731c3037be1720ebb0
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack for multi-tenant path
+- checksum: 3421e3fc3bb64ec15e1503b7dabae6941115375d048aa00124b3b8953e48b311
