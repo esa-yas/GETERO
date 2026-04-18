@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35497 / 37897
+Progress: 35498 / 37897
 
-- `2026-04-16T09:04:40Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2026-04-16T11:14:49Z` — **Diego Alvarez**: feat: Add customer success health scores
 - `2026-04-16T11:26:49Z` — **Riley Brooks**: perf: Shard audit log partitions by month
 - `2026-04-16T12:14:40Z` — **Amira Hassan**: Shard audit log partitions by month behind feature flag
@@ -44,3 +43,4 @@ Progress: 35497 / 37897
 - `2026-04-17T20:52:59Z` — **Hannah Lind**: Document mobile release signing process
 - `2026-04-18T04:15:50Z` — **Hannah Lind**: chore: Bump infrastructure base images across packages
 - `2026-04-18T04:56:27Z` — **Elena Rossi**: Add advanced rate limit tiers per plan
+- `2026-04-18T08:30:58Z` — **Leo Petrov**: feat: Add enterprise SCIM user provisioning stub behind feature flag
