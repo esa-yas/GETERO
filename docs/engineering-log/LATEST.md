@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35509
-- when: 2026-04-19T13:21:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35510
+- when: 2026-04-19T13:24:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation in API gateway
-- checksum: 396261117213737df92e1081b2efc55374a1f363750eb93749e1501de020a609
+- kind: chore
+- message: chore: Bump infrastructure base images after incident review
+- checksum: e72ff23d95d60ceb93f88122598c57a10c82e4d068d702b70ea13f2692e0a518
