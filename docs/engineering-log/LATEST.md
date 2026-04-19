@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35506
-- when: 2026-04-19T09:24:01Z
+- commit_index: 35507
+- when: 2026-04-19T11:30:03Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: da07abc54385c19a11df2004aa749989e624685cfc0595d2596a4a1743236bc3
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: fbad2d8ac0d120541f665c67585ca9a2ec7377bcf34f9c2330e7b2b97dd7114e
