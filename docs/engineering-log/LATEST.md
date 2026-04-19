@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35508
-- when: 2026-04-19T12:17:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35509
+- when: 2026-04-19T13:21:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads in API gateway
-- checksum: 9535f3c87aa687b866368d1bd1bbbcb51d306b43bfd76040783b752b9c95c4af
+- kind: feat
+- message: Add multi-region failover documentation in API gateway
+- checksum: 396261117213737df92e1081b2efc55374a1f363750eb93749e1501de020a609
