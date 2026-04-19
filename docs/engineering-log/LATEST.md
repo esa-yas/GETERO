@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35510
-- when: 2026-04-19T13:24:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35511
+- when: 2026-04-19T23:37:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images after incident review
-- checksum: e72ff23d95d60ceb93f88122598c57a10c82e4d068d702b70ea13f2692e0a518
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 3bfcf369afee3b6369b4b8e9c595e67b33d2b407c8309cebccb0161e54b2c160
