@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35505
-- when: 2026-04-19T05:43:26Z
+- commit_index: 35506
+- when: 2026-04-19T09:24:01Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards across packages
-- checksum: 7c2f8888a1b167231d2c16232ce71b90ee85b6074d5f5f4f93f9d3fcc461b481
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: da07abc54385c19a11df2004aa749989e624685cfc0595d2596a4a1743236bc3
