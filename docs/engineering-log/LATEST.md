@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35540
-- when: 2026-04-20T17:11:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35541
+- when: 2026-04-20T18:50:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: eadcb10a32a48997ffea3bed9a55880959f8f83ad765321ef018e7836c55005a
+- kind: test
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: 0c6cc0a486915138120004b30833a0391818342b4500c309031cc5c2efe0d8f7
