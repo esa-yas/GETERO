@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35516
-- when: 2026-04-20T07:35:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35517
+- when: 2026-04-20T07:37:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice after incident review
-- checksum: 9ddf09b35b3dc64b251f7ae21bff8bdb3954faabe7111e67b02b54a58cad47ed
+- kind: test
+- message: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 1d2ce108cc038f3f11606b0bb02ab0dce31228998a5c7e24972f5e3db5bd1818
