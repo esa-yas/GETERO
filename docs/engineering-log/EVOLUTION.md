@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35534 / 37897
+Progress: 35535 / 37897
 
-- `2026-04-17T20:52:59Z` — **Hannah Lind**: Document mobile release signing process
 - `2026-04-18T04:15:50Z` — **Hannah Lind**: chore: Bump infrastructure base images across packages
 - `2026-04-18T04:56:27Z` — **Elena Rossi**: Add advanced rate limit tiers per plan
 - `2026-04-18T08:30:58Z` — **Leo Petrov**: feat: Add enterprise SCIM user provisioning stub behind feature flag
@@ -44,3 +43,4 @@ Progress: 35534 / 37897
 - `2026-04-20T12:54:22Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile in API gateway
 - `2026-04-20T13:09:36Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants
 - `2026-04-20T13:29:57Z` — **Theo Martin**: Refresh dependency audit suppressions across packages
+- `2026-04-20T13:33:13Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants across packages

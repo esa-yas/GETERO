@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35534
-- when: 2026-04-20T13:29:57Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35535
+- when: 2026-04-20T13:33:13Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions across packages
-- checksum: 605ae53a7546e614e56096d87f29a9d452894a7ec6bcea17e38d394859b51913
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: cd9fcddacab3a26885e93ccb8f4181320bc9d33e3098e62cbd6bd39ab64cba89
