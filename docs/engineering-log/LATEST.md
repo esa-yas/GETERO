@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35545
-- when: 2026-04-20T20:14:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35546
+- when: 2026-04-20T21:43:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: b10db39466eca2fbf8840966a3edc27137a20474badc3a8b08491a1e9d89f520
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: be3c5ac6e7c1ebe275f8fa02f961369ad162f5668b6d5d5b005b70fb0f636780

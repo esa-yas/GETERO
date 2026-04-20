@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35545 / 37897
+Progress: 35546 / 37897
 
-- `2026-04-19T09:24:01Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
 - `2026-04-19T11:30:03Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub
 - `2026-04-19T12:17:44Z` — **Kai Nakamura**: security: Add virus-scan hook interface for uploads in API gateway
 - `2026-04-19T13:21:26Z` — **Marcus Webb**: Add multi-region failover documentation in API gateway
@@ -44,3 +43,4 @@ Progress: 35545 / 37897
 - `2026-04-20T19:29:18Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout with better error codes
 - `2026-04-20T19:57:06Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
 - `2026-04-20T20:14:17Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- `2026-04-20T21:43:21Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
