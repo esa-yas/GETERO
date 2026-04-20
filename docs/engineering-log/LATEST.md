@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35544
-- when: 2026-04-20T19:57:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35545
+- when: 2026-04-20T20:14:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 5ee88fbccc5a591bf0849c9ddb176cd272ef836953c0d98ea433675e55befc37
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: b10db39466eca2fbf8840966a3edc27137a20474badc3a8b08491a1e9d89f520
