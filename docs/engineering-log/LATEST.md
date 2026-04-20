@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35541
-- when: 2026-04-20T18:50:55Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35542
+- when: 2026-04-20T19:08:00Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: test
-- message: Add Flutter widget tests for login brand behind feature flag
-- checksum: 0c6cc0a486915138120004b30833a0391818342b4500c309031cc5c2efe0d8f7
+- message: Add chaos suite for redis failover path
+- checksum: 7f86e812ef407fb87ab6c57ad01726a4bf97bff62aa27360333423708af8999b
