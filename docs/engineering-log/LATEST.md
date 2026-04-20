@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35513
-- when: 2026-04-20T06:48:46Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35514
+- when: 2026-04-20T07:18:19Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC in API gateway
-- checksum: 3874a86656c932150683ab874d2fe1f6b5706cca4634962444c400cc2892f82e
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: d5cd992100a2ed15c918fee3add11cf50e4d5bd4ce626385dfb696c14a238a1a
