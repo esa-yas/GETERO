@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35515 / 37897
+Progress: 35516 / 37897
 
-- `2026-04-16T23:03:32Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes
 - `2026-04-17T03:51:02Z` — **Jonah Blake**: Shard audit log partitions by month
 - `2026-04-17T07:19:33Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout after incident review
 - `2026-04-17T10:38:53Z` — **Riley Brooks**: docs: Document mobile release signing process for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35515 / 37897
 - `2026-04-20T06:48:46Z` — **Amira Hassan**: test: Expand security regression pack for RBAC in API gateway
 - `2026-04-20T07:18:19Z` — **Noah Okonkwo**: refactor: Simplify release train documentation structure
 - `2026-04-20T07:23:55Z` — **Priya Nair**: feat: Add production readiness checklist automation in API gateway
+- `2026-04-20T07:35:43Z` — **Priya Nair**: docs: Clarify simulated timeline educational notice after incident review

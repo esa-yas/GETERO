@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35515
-- when: 2026-04-20T07:23:55Z
+- commit_index: 35516
+- when: 2026-04-20T07:35:43Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation in API gateway
-- checksum: a9e2ecf80b6d4b6eea0bcb622e2e31313ded1ca01d25b4a1e48f27a2c3fdbd7e
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice after incident review
+- checksum: 9ddf09b35b3dc64b251f7ae21bff8bdb3954faabe7111e67b02b54a58cad47ed
