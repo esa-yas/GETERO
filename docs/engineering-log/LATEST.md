@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35535
-- when: 2026-04-20T13:33:13Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35536
+- when: 2026-04-20T14:38:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: cd9fcddacab3a26885e93ccb8f4181320bc9d33e3098e62cbd6bd39ab64cba89
+- message: fix: Fix duplicate push notification delivery with better error codes
+- checksum: ae1ebc4992f0d1b4afdebcc1891980b3d71ec4d3fdc8b6fe6a38eae119a8671e
