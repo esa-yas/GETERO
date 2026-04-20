@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35528 / 37897
+Progress: 35529 / 37897
 
-- `2026-04-17T14:48:27Z` — **Leo Petrov**: chore: Refresh dependency audit suppressions with better error codes
 - `2026-04-17T15:16:24Z` — **Amira Hassan**: fix: Fix SCIM patch merge for nested attributes (#9490)
 - `2026-04-17T15:43:37Z` — **Priya Nair**: test: Add e2e smoke for production compose profile with better error codes
 - `2026-04-17T17:39:40Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout across packages
@@ -44,3 +43,4 @@ Progress: 35528 / 37897
 - `2026-04-20T09:39:19Z` — **Sofia Park**: Add mobile offline cache for task boards
 - `2026-04-20T10:13:23Z` — **Riley Brooks**: Add customer success health scores for multi-tenant path
 - `2026-04-20T10:46:27Z` — **Priya Nair**: Fix export job memory spike on large tenants
+- `2026-04-20T11:44:11Z` — **Priya Nair**: Improve CDN cache headers for web assets after incident review
