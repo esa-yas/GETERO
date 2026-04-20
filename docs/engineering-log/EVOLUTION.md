@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35532 / 37897
+Progress: 35533 / 37897
 
-- `2026-04-17T17:42:51Z` — **Marcus Webb**: Update CODEOWNERS for mobile team with better error codes
 - `2026-04-17T18:53:12Z` — **Hannah Lind**: Align semantic version to 4.0.0 for multi-tenant path
 - `2026-04-17T20:52:59Z` — **Hannah Lind**: Document mobile release signing process
 - `2026-04-18T04:15:50Z` — **Hannah Lind**: chore: Bump infrastructure base images across packages
@@ -44,3 +43,4 @@ Progress: 35532 / 37897
 - `2026-04-20T12:22:03Z` — **Kai Nakamura**: Tune connection pools under peak load
 - `2026-04-20T12:23:10Z` — **Kai Nakamura**: Upgrade Flutter SDK constraints for multi-tenant path
 - `2026-04-20T12:54:22Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile in API gateway
+- `2026-04-20T13:09:36Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants
