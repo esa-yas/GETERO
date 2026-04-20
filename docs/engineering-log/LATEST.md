@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35539
-- when: 2026-04-20T16:40:08Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35540
+- when: 2026-04-20T17:11:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: fce7d15ecde6e989922e4b227509b51b0646cc6f82dd07345e8b1ace661d4cd3
+- kind: chore
+- message: chore: Refresh dependency audit suppressions
+- checksum: eadcb10a32a48997ffea3bed9a55880959f8f83ad765321ef018e7836c55005a
