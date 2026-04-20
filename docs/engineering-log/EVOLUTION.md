@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35511 / 37897
+Progress: 35512 / 37897
 
-- `2026-04-16T17:39:48Z` — **Theo Martin**: Add e2e smoke for production compose profile for multi-tenant path
 - `2026-04-16T18:14:18Z` — **Jonah Blake**: Fix mobile deep-link auth redirect in API gateway
 - `2026-04-16T18:56:07Z` — **Leo Petrov**: feat: Add bulk data export jobs with audit trail
 - `2026-04-16T20:31:35Z` — **Priya Nair**: security: Strengthen tenant isolation integration tests across packages
@@ -44,3 +43,4 @@ Progress: 35511 / 37897
 - `2026-04-19T13:21:26Z` — **Marcus Webb**: Add multi-region failover documentation in API gateway
 - `2026-04-19T13:24:01Z` — **Diego Alvarez**: chore: Bump infrastructure base images after incident review
 - `2026-04-19T23:37:25Z` — **Priya Nair**: Fix duplicate push notification delivery
+- `2026-04-20T01:36:19Z` — **Priya Nair**: fix: Fix duplicate push notification delivery
