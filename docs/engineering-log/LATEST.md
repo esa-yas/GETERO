@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35520
-- when: 2026-04-20T07:50:40Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35521
+- when: 2026-04-20T07:55:39Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team behind feature flag
-- checksum: 2611698a1d852356d64eee3ad04b1cbe9ccdaeea93bee044086b7938c5138c74
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: e5d00161f9a01d702267b74940518e8f8a09df166927c7a0b9e83b3f8f4899d4
