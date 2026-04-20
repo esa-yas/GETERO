@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35537
-- when: 2026-04-20T15:01:00Z
+- commit_index: 35538
+- when: 2026-04-20T16:21:59Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow (#9537)
-- checksum: 10cd3959951507b5689f74c5cb0288c05065911740be55d3c06ebbdebccd72f5
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: e80f38d70d644523844c145ce7c0c95f8daca3ad7390e5d9872b803d8ceb3654
