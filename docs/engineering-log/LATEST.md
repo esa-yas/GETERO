@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35543
-- when: 2026-04-20T19:29:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35544
+- when: 2026-04-20T19:57:06Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: 9343e9c0ed31c9cf0b82ae6f3c43c39718968e1c07551b805369263881bba5ea
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: 5ee88fbccc5a591bf0849c9ddb176cd272ef836953c0d98ea433675e55befc37
