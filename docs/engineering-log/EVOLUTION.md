@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35530 / 37897
+Progress: 35531 / 37897
 
-- `2026-04-17T15:43:37Z` — **Priya Nair**: test: Add e2e smoke for production compose profile with better error codes
 - `2026-04-17T17:39:40Z` — **Marcus Webb**: Fix Flutter secure storage wipe on logout across packages
 - `2026-04-17T17:42:51Z` — **Marcus Webb**: Update CODEOWNERS for mobile team with better error codes
 - `2026-04-17T18:53:12Z` — **Hannah Lind**: Align semantic version to 4.0.0 for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35530 / 37897
 - `2026-04-20T10:46:27Z` — **Priya Nair**: Fix export job memory spike on large tenants
 - `2026-04-20T11:44:11Z` — **Priya Nair**: Improve CDN cache headers for web assets after incident review
 - `2026-04-20T12:22:03Z` — **Kai Nakamura**: Tune connection pools under peak load
+- `2026-04-20T12:23:10Z` — **Kai Nakamura**: Upgrade Flutter SDK constraints for multi-tenant path
