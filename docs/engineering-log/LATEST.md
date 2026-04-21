@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35551
-- when: 2026-04-21T06:11:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35552
+- when: 2026-04-21T06:36:03Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: 276f3ac5a7239f92e0311650817b91bf5c579a263aaf39ed9b10b247d82324d9
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 9d625327a0c85f38827ef3cd898626b48389d7a2cc17fe2da0cd94aeb27580d3

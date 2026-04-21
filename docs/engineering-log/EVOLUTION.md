@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35551 / 37897
+Progress: 35552 / 37897
 
-- `2026-04-20T01:36:19Z` — **Priya Nair**: fix: Fix duplicate push notification delivery
 - `2026-04-20T06:48:46Z` — **Amira Hassan**: test: Expand security regression pack for RBAC in API gateway
 - `2026-04-20T07:18:19Z` — **Noah Okonkwo**: refactor: Simplify release train documentation structure
 - `2026-04-20T07:23:55Z` — **Priya Nair**: feat: Add production readiness checklist automation in API gateway
@@ -44,3 +43,4 @@ Progress: 35551 / 37897
 - `2026-04-21T05:43:54Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan
 - `2026-04-21T06:08:50Z` — **Theo Martin**: docs: Document mobile release signing process across packages
 - `2026-04-21T06:11:33Z` — **Amira Hassan**: feat: Add mobile AI assistant chat UI
+- `2026-04-21T06:36:03Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes behind feature flag
