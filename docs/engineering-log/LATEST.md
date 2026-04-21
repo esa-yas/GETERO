@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35554
-- when: 2026-04-21T07:32:32Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35555
+- when: 2026-04-21T07:56:10Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming behind feature flag
-- checksum: a6d937f1cd59ceaeb90261559447c1065c651d35a472a0e0be2e2c41212b05b9
+- kind: test
+- message: test: Add contract tests for SCIM endpoints (#9555)
+- checksum: 183eb9b271a1b2259973f47eee49363abd60d9e703977ae9281ba2e37f9e28d7
