@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35557
-- when: 2026-04-21T08:24:49Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35558
+- when: 2026-04-21T08:36:36Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month with better error codes
-- checksum: 6bfa193ec66f72ff74a15853fab554f286bc3c1df8eacf0caff04b9de632e778
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile (#9558)
+- checksum: ddc7ab5687812c68633f57b6aeda0ac8b956dd606eed01d09c0bda5bc9656499
