@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35566
-- when: 2026-04-21T13:25:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35567
+- when: 2026-04-21T14:50:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 18882d4da85c6270ea97c455aea9a8edf6950c4271acd8d6154be7e13a57526a
+- kind: feat
+- message: feat: Add mobile offline cache for task boards
+- checksum: bdc7e06d88e4868aef99613a22d68407713cc094591132f683b63a2d935c38f6
