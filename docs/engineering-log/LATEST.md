@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35571
-- when: 2026-04-21T16:28:51Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35572
+- when: 2026-04-21T19:25:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings (#9571)
-- checksum: 42bff64124dae7d56065cd0a95631f769cde357b1d4c0cddda7391e81a439567
+- kind: docs
+- message: Finalize production readiness guide
+- checksum: 7bb1b64ea5b6a3c726a964d3791437d1967a58cfb1eaa18d2a7213e1bc50ca9f
