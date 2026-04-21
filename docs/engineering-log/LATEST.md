@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35549
-- when: 2026-04-21T05:43:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35550
+- when: 2026-04-21T06:08:50Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 595fcf24d1548294d74ccf9bd971fc10e281b8f846ced23825af0a3c3afadc1c
+- kind: docs
+- message: docs: Document mobile release signing process across packages
+- checksum: bad1a9504bb8b971b5a3185dca77c1dccaed9ff704365eedcc7645051d9bc13b
