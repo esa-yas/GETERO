@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35564
-- when: 2026-04-21T11:36:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35565
+- when: 2026-04-21T12:12:20Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: f2cd316ef465c2fcb6ec49a8d70ba3f53e28e305a83948592ea692ed35a3bf7f
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: 223934071ab6a13faab2a64531ef7e1152efdeb1ec23ef28ed64c12c0ae0b1c0
