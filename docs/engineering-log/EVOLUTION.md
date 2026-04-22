@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35593 / 37897
+Progress: 35594 / 37897
 
-- `2026-04-21T07:32:32Z` — **Priya Nair**: Optimize large-tenant CRM export streaming behind feature flag
 - `2026-04-21T07:56:10Z` — **Grace Osei**: test: Add contract tests for SCIM endpoints (#9555)
 - `2026-04-21T08:05:47Z` — **Noah Okonkwo**: Add chaos testing hooks for notification bus after incident review
 - `2026-04-21T08:24:49Z` — **Elena Rossi**: perf: Shard audit log partitions by month with better error codes
@@ -44,3 +43,4 @@ Progress: 35593 / 37897
 - `2026-04-22T14:07:00Z` — **Theo Martin**: feat: Add production readiness checklist automation with better error codes
 - `2026-04-22T14:38:28Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail across packages
 - `2026-04-22T15:02:13Z` — **Diego Alvarez**: Document mobile release signing process for multi-tenant path
+- `2026-04-22T15:58:14Z` — **Sofia Park**: feat: Add enterprise SCIM user provisioning stub

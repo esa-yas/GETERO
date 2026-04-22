@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35593
-- when: 2026-04-22T15:02:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35594
+- when: 2026-04-22T15:58:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process for multi-tenant path
-- checksum: a34a973c590ad618f8fda8b7a16bac5be451dd547f99865a77344212ad0bffb6
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 4adb4f3e0118b5b671deefecb76d4cab9c97df7ea09871787b7b1daa71dd67de
