@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35607
-- when: 2026-04-22T20:15:43Z
+- commit_index: 35608
+- when: 2026-04-22T22:09:01Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration with better error codes
-- checksum: 97ed5eef344e45e41e12b6aa86c17e45786cc81cc5fda8efa47d1d50ebc9180d
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile across packages
+- checksum: 9ecf73e53a039c1c53fea5341e9f3833f7878818be6a003c51273ec48e91fefa
