@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35577
-- when: 2026-04-22T05:55:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35578
+- when: 2026-04-22T06:35:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan for multi-tenant path
-- checksum: cf67333487a0b15f999e7d0c36d6d9fba0d66396f27157ed9e4af22ad4e45392
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 1c31e960ec99e490748a1aff80b2208d38cf645cb1631bacadd84a0c98694b58

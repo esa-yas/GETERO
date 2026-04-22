@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35577 / 37897
+Progress: 35578 / 37897
 
-- `2026-04-20T16:21:59Z` — **Priya Nair**: Optimize large-tenant CRM export streaming
 - `2026-04-20T16:40:08Z` — **Priya Nair**: feat: Add mobile offline cache for task boards
 - `2026-04-20T17:11:14Z` — **Sofia Park**: chore: Refresh dependency audit suppressions
 - `2026-04-20T18:50:55Z` — **Ava Chen**: Add Flutter widget tests for login brand behind feature flag
@@ -44,3 +43,4 @@ Progress: 35577 / 37897
 - `2026-04-22T00:20:31Z` — **Marcus Webb**: Fix duplicate push notification delivery for multi-tenant path
 - `2026-04-22T05:17:56Z` — **Elena Rossi**: chore: Update CODEOWNERS for mobile team behind feature flag
 - `2026-04-22T05:55:32Z` — **Elena Rossi**: Add advanced rate limit tiers per plan for multi-tenant path
+- `2026-04-22T06:35:40Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants
