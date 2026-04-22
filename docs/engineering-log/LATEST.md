@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35585
-- when: 2026-04-22T10:11:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35586
+- when: 2026-04-22T11:00:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: 69d14f6ea36147cd69f3d381795b35d2786ad0f88b0e1e36d0b656af3fcf0fdb
+- kind: refactor
+- message: Normalize observability label cardinality after incident review
+- checksum: 74c4c31ad2c4b652863dcdf2f33037ef28734b0b72d6399f1743359006fca1f1
