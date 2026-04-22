@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35587 / 37897
+Progress: 35588 / 37897
 
-- `2026-04-21T02:27:59Z` — **Diego Alvarez**: feat: Add Flutter mobile authentication flow
 - `2026-04-21T05:43:54Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan
 - `2026-04-21T06:08:50Z` — **Theo Martin**: docs: Document mobile release signing process across packages
 - `2026-04-21T06:11:33Z` — **Amira Hassan**: feat: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 35587 / 37897
 - `2026-04-22T10:11:04Z` — **Noah Okonkwo**: feat: Add certificate PDF render pipeline hooks
 - `2026-04-22T11:00:20Z` — **Kai Nakamura**: Normalize observability label cardinality after incident review
 - `2026-04-22T12:31:36Z` — **Kai Nakamura**: docs: Clarify simulated timeline educational notice
+- `2026-04-22T12:50:37Z` — **Leo Petrov**: Fix duplicate push notification delivery

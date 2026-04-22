@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35587
-- when: 2026-04-22T12:31:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35588
+- when: 2026-04-22T12:50:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 2061ea6179d3a1664774de961edb9ba64b3d91c5f26f30ce2f88b470a98990fa
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 1f3608e887e2d2e46452b955789df873eca4eb826ae7d72d6025005f90f53f6a
