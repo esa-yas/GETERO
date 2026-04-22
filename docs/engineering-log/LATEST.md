@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35604
-- when: 2026-04-22T18:36:27Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35605
+- when: 2026-04-22T18:56:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests across packages
-- checksum: c1d809336387a13f54271a7dbda55a859b4f023dc0cb7745c0e53e9133ea2965
+- kind: test
+- message: Expand security regression pack for RBAC for multi-tenant path
+- checksum: b62dad6d5397532fb3fa0929d0142d2e13afbc6d0c80926538a8e8bd3c04c240
