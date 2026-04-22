@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35581 / 37897
+Progress: 35582 / 37897
 
-- `2026-04-20T19:08:00Z` — **Riley Brooks**: Add chaos suite for redis failover path
 - `2026-04-20T19:29:18Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout with better error codes
 - `2026-04-20T19:57:06Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
 - `2026-04-20T20:14:17Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35581 / 37897
 - `2026-04-22T07:34:31Z` — **Priya Nair**: Add mobile offline cache for task boards
 - `2026-04-22T07:50:02Z` — **Noah Okonkwo**: docs: Clarify simulated timeline educational notice across packages
 - `2026-04-22T08:31:10Z` — **Ava Chen**: Upgrade Flutter SDK constraints
+- `2026-04-22T08:48:54Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect (#9582)
