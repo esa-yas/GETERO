@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35595
-- when: 2026-04-22T16:29:16Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35596
+- when: 2026-04-22T16:33:55Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: 97e8cc04851b2a5c8c875e41a73f05cc487178cec2210f19bf297f35724748dd
+- kind: perf
+- message: Shard audit log partitions by month
+- checksum: c32803dc39a8c2713b26153a889f1912a7a58a2b831b1f163986fea760d4a0d8
