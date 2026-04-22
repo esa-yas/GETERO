@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35584
-- when: 2026-04-22T09:28:45Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35585
+- when: 2026-04-22T10:11:04Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack with better error codes
-- checksum: d75dcbe45653f7c2affd6ba66798f9251c2402a6e9547bb04c630a68e08843e6
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 69d14f6ea36147cd69f3d381795b35d2786ad0f88b0e1e36d0b656af3fcf0fdb
