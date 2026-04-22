@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35596
-- when: 2026-04-22T16:33:55Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35597
+- when: 2026-04-22T16:40:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month
-- checksum: c32803dc39a8c2713b26153a889f1912a7a58a2b831b1f163986fea760d4a0d8
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: c4a76ef8e31f00d04e20c1c7f421180b11a3eb557c43f2c9e675a891d423b286

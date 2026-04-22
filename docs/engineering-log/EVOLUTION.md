@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35596 / 37897
+Progress: 35597 / 37897
 
-- `2026-04-21T08:24:49Z` — **Elena Rossi**: perf: Shard audit log partitions by month with better error codes
 - `2026-04-21T08:36:36Z` — **Ava Chen**: refactor: Deduplicate shared DTO packages for mobile (#9558)
 - `2026-04-21T08:39:40Z` — **Theo Martin**: perf: Reduce mobile startup frame cost (#9559)
 - `2026-04-21T08:41:54Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile behind feature flag
@@ -44,3 +43,4 @@ Progress: 35596 / 37897
 - `2026-04-22T15:58:14Z` — **Sofia Park**: feat: Add enterprise SCIM user provisioning stub
 - `2026-04-22T16:29:16Z` — **Grace Osei**: refactor: Normalize observability label cardinality behind feature flag
 - `2026-04-22T16:33:55Z` — **Sofia Park**: Shard audit log partitions by month
+- `2026-04-22T16:40:04Z` — **Hannah Lind**: Fix SCIM patch merge for nested attributes with better error codes
