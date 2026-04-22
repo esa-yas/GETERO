@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35591
-- when: 2026-04-22T14:07:00Z
+- commit_index: 35592
+- when: 2026-04-22T14:38:28Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add production readiness checklist automation with better error codes
-- checksum: 5508b97deb4fbc77e5dcf6a5b32512fdf700c7e072e1a1c997bf45bdcb3f0511
+- message: feat: Add bulk data export jobs with audit trail across packages
+- checksum: 4f3af921d51d778ccf57a04378a39c817d89bfeeed9ef2c22bc191cd7b5208f6

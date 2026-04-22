@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35591 / 37897
+Progress: 35592 / 37897
 
-- `2026-04-21T06:36:03Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-04-21T07:21:01Z` — **Kai Nakamura**: security: Enforce step-up auth for role elevation
 - `2026-04-21T07:32:32Z` — **Priya Nair**: Optimize large-tenant CRM export streaming behind feature flag
 - `2026-04-21T07:56:10Z` — **Grace Osei**: test: Add contract tests for SCIM endpoints (#9555)
@@ -44,3 +43,4 @@ Progress: 35591 / 37897
 - `2026-04-22T12:58:02Z` — **Grace Osei**: Rotate example secrets and document vault usage across packages
 - `2026-04-22T13:58:55Z` — **Hannah Lind**: Consolidate entitlement checks across modules in API gateway
 - `2026-04-22T14:07:00Z` — **Theo Martin**: feat: Add production readiness checklist automation with better error codes
+- `2026-04-22T14:38:28Z` — **Theo Martin**: feat: Add bulk data export jobs with audit trail across packages
