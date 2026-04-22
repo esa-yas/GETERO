@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35583
-- when: 2026-04-22T09:27:22Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35584
+- when: 2026-04-22T09:28:45Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub for multi-tenant path
-- checksum: 2b415d23ad5f87ce30ecd272154c6ec7b48768e9669d48d165781b3ef2f93e34
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack with better error codes
+- checksum: d75dcbe45653f7c2affd6ba66798f9251c2402a6e9547bb04c630a68e08843e6

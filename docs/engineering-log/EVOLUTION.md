@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35583 / 37897
+Progress: 35584 / 37897
 
-- `2026-04-20T19:57:06Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
 - `2026-04-20T20:14:17Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect for multi-tenant path
 - `2026-04-20T21:43:21Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
 - `2026-04-21T01:43:53Z` — **Diego Alvarez**: test: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 35583 / 37897
 - `2026-04-22T08:31:10Z` — **Ava Chen**: Upgrade Flutter SDK constraints
 - `2026-04-22T08:48:54Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect (#9582)
 - `2026-04-22T09:27:22Z` — **Noah Okonkwo**: Add enterprise SCIM user provisioning stub for multi-tenant path
+- `2026-04-22T09:28:45Z` — **Riley Brooks**: security: Patch dependency CVE in auth crypto stack with better error codes
