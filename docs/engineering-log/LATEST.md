@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35594
-- when: 2026-04-22T15:58:14Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35595
+- when: 2026-04-22T16:29:16Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 4adb4f3e0118b5b671deefecb76d4cab9c97df7ea09871787b7b1daa71dd67de
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: 97e8cc04851b2a5c8c875e41a73f05cc487178cec2210f19bf297f35724748dd
