@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35580
-- when: 2026-04-22T07:50:02Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35581
+- when: 2026-04-22T08:31:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice across packages
-- checksum: e3d6834b714cb1757e9e9876053ce7c0a29ac361fb6f126842d0238a33d25537
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: e09c13c222d6743b8c1ae839e21f76776844955bc608ed556a836f3ce14598e2

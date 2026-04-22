@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35580 / 37897
+Progress: 35581 / 37897
 
-- `2026-04-20T18:50:55Z` — **Ava Chen**: Add Flutter widget tests for login brand behind feature flag
 - `2026-04-20T19:08:00Z` — **Riley Brooks**: Add chaos suite for redis failover path
 - `2026-04-20T19:29:18Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout with better error codes
 - `2026-04-20T19:57:06Z` — **Priya Nair**: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 35580 / 37897
 - `2026-04-22T06:35:40Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants
 - `2026-04-22T07:34:31Z` — **Priya Nair**: Add mobile offline cache for task boards
 - `2026-04-22T07:50:02Z` — **Noah Okonkwo**: docs: Clarify simulated timeline educational notice across packages
+- `2026-04-22T08:31:10Z` — **Ava Chen**: Upgrade Flutter SDK constraints
