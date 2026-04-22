@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35599 / 37897
+Progress: 35600 / 37897
 
-- `2026-04-21T08:41:54Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile behind feature flag
 - `2026-04-21T09:56:47Z` — **Riley Brooks**: Upgrade Flutter SDK constraints
 - `2026-04-21T10:10:55Z` — **Riley Brooks**: Align semantic version to 4.0.0 (#9562)
 - `2026-04-21T10:13:00Z` — **Kai Nakamura**: perf: Shard audit log partitions by month in API gateway
@@ -44,3 +43,4 @@ Progress: 35599 / 37897
 - `2026-04-22T16:40:04Z` — **Hannah Lind**: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-04-22T16:43:39Z` — **Kai Nakamura**: Update changelog for 4.0 mature release
 - `2026-04-22T16:55:01Z` — **Kai Nakamura**: Add customer success health scores in API gateway
+- `2026-04-22T17:13:19Z` — **Marcus Webb**: Add mobile offline cache for task boards
