@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35630
-- when: 2026-04-23T17:36:57Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35631
+- when: 2026-04-23T17:42:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 839b5154ee38738d4097fc7cbc99dc78d0e206a00c4de02289b033af651c6898
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 8630d2b448f628ea0c107207a1f9df05e1a90436ddb299fddeb5b184b0b17200
