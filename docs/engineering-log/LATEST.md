@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35609
-- when: 2026-04-22T23:58:08Z
+- commit_index: 35610
+- when: 2026-04-23T00:20:47Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 3fa1a4931d2150be80179b1e23e7d2bee52d886fa981d2d3bee41856e1306262
+- kind: docs
+- message: Finalize production readiness guide with better error codes
+- checksum: 07d8a951d6d93533a9ecb1f848bca4bba530da60ae3269d8b203035d395c9795
