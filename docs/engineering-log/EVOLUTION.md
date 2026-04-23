@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35639 / 37897
+Progress: 35640 / 37897
 
-- `2026-04-22T17:13:19Z` — **Marcus Webb**: Add mobile offline cache for task boards
 - `2026-04-22T17:33:05Z` — **Noah Okonkwo**: refactor: Simplify release train documentation structure across packages
 - `2026-04-22T18:10:44Z` — **Marcus Webb**: Patch dependency CVE in auth crypto stack for multi-tenant path
 - `2026-04-22T18:31:21Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub (#9603)
@@ -44,3 +43,4 @@ Progress: 35639 / 37897
 - `2026-04-23T20:12:56Z` — **Theo Martin**: Align semantic version to 4.0.0 after incident review
 - `2026-04-23T20:23:08Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout
 - `2026-04-23T20:28:30Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile
+- `2026-04-23T20:45:44Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints in API gateway
