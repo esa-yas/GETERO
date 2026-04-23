@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35618 / 37897
+Progress: 35619 / 37897
 
-- `2026-04-22T07:34:31Z` — **Priya Nair**: Add mobile offline cache for task boards
 - `2026-04-22T07:50:02Z` — **Noah Okonkwo**: docs: Clarify simulated timeline educational notice across packages
 - `2026-04-22T08:31:10Z` — **Ava Chen**: Upgrade Flutter SDK constraints
 - `2026-04-22T08:48:54Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect (#9582)
@@ -44,3 +43,4 @@ Progress: 35618 / 37897
 - `2026-04-23T10:21:18Z` — **Sofia Park**: Add mobile CRM customer list screens
 - `2026-04-23T12:23:36Z` — **Marcus Webb**: Add mobile offline cache for task boards with better error codes
 - `2026-04-23T13:04:02Z` — **Marcus Webb**: chore: Bump infrastructure base images for multi-tenant path
+- `2026-04-23T13:05:25Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes in API gateway

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35618
-- when: 2026-04-23T13:04:02Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35619
+- when: 2026-04-23T13:05:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images for multi-tenant path
-- checksum: 063a52dab5ec7e2c2ff8a47606b3e7bdef66bf7acd0d1914becc2bdc83d40ef0
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 0cf1c5ed77406a9e681c50d658a3c316c572824f88cc501eadbf767e902ba981
