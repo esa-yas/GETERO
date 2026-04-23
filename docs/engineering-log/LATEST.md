@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35626
-- when: 2026-04-23T15:17:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35627
+- when: 2026-04-23T15:25:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors after incident review
-- checksum: 08b1459a140fe5285f547c80e051d9abb51fa7abf99590ead9a0c9866c0f8ebd
+- kind: security
+- message: Enforce step-up auth for role elevation with better error codes
+- checksum: 842b7a7afeefbfd51c27e3d4302ebc9f26880fa2033e3927fb841c74ee36f46f
