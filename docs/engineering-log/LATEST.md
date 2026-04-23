@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35637
-- when: 2026-04-23T20:12:56Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35638
+- when: 2026-04-23T20:23:08Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 after incident review
-- checksum: c55ac54aef71f1a03e24c9caecf29f9a23e4849fd1ee3727c9b2379a62fac2b2
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 343155777730488c6f551b75ec8cc73e911ea8cb5bd86b0083c15567e5b3e966
