@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35610
-- when: 2026-04-23T00:20:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35611
+- when: 2026-04-23T03:32:59Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide with better error codes
-- checksum: 07d8a951d6d93533a9ecb1f848bca4bba530da60ae3269d8b203035d395c9795
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules in API gateway
+- checksum: 4e8b1b251e6afdf6c49a0f3a364169090c3f7bda05c4397dbfd27b22995a8a01
