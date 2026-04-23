@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35640
-- when: 2026-04-23T20:45:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35641
+- when: 2026-04-23T21:45:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints in API gateway
-- checksum: 346e405ab5dea8c9ebccd9b87a548cca3bf80bbfcc711ef7bbf621c6292132d2
+- kind: feat
+- message: feat: Add multi-region failover documentation across packages
+- checksum: fd9345a85fc6398c968d1f49885290be731d483864ba94cb01bbac7da7b8ebe8
