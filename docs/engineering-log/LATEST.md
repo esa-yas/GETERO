@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35619
-- when: 2026-04-23T13:05:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35620
+- when: 2026-04-23T13:49:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: 0cf1c5ed77406a9e681c50d658a3c316c572824f88cc501eadbf767e902ba981
+- kind: test
+- message: test: Add Flutter widget tests for login brand across packages
+- checksum: aee29e8a2a9530776009dd892ddc156fb14cdc77c0d0c38efb8a673805705369
