@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35642 / 37897
+Progress: 35643 / 37897
 
-- `2026-04-22T18:31:21Z` — **Grace Osei**: feat: Add enterprise SCIM user provisioning stub (#9603)
 - `2026-04-22T18:36:27Z` — **Grace Osei**: Strengthen tenant isolation integration tests across packages
 - `2026-04-22T18:56:02Z` — **Priya Nair**: Expand security regression pack for RBAC for multi-tenant path
 - `2026-04-22T19:40:53Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35642 / 37897
 - `2026-04-23T20:45:44Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2026-04-23T21:45:32Z` — **Diego Alvarez**: feat: Add multi-region failover documentation across packages
 - `2026-04-23T23:14:01Z` — **Hannah Lind**: Add AI automation agent orchestration in API gateway
+- `2026-04-23T23:50:28Z` — **Priya Nair**: Fix export job memory spike on large tenants with better error codes
