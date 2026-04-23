@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35611
-- when: 2026-04-23T03:32:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35612
+- when: 2026-04-23T07:21:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules in API gateway
-- checksum: 4e8b1b251e6afdf6c49a0f3a364169090c3f7bda05c4397dbfd27b22995a8a01
+- kind: test
+- message: test: Add chaos suite for redis failover path behind feature flag
+- checksum: 10308eaf1af93b0e125b5312985983ae4ec6a3b86cd9c9e44ff30d5d3021f389
