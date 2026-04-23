@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35634
-- when: 2026-04-23T18:10:05Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35635
+- when: 2026-04-23T18:50:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants in API gateway
-- checksum: 23ea828b644c5234662de1e921e28b388cbca82a9455e8345e111f1998c72320
+- kind: refactor
+- message: Refactor mobile networking interceptors behind feature flag
+- checksum: 5578f68860af444fcc52f4dfa9929d6a7ea27a6856fcd9cc2c0d021891701c1c
