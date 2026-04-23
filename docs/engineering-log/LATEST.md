@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35636
-- when: 2026-04-23T19:23:29Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35637
+- when: 2026-04-23T20:12:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 40a0f2bfcad48e7d8a16c6cc9ccfd66c9550153d778f9cc84da0e109ad23b2e7
+- kind: chore
+- message: Align semantic version to 4.0.0 after incident review
+- checksum: c55ac54aef71f1a03e24c9caecf29f9a23e4849fd1ee3727c9b2379a62fac2b2

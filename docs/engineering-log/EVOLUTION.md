@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35636 / 37897
+Progress: 35637 / 37897
 
-- `2026-04-22T16:40:04Z` — **Hannah Lind**: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-04-22T16:43:39Z` — **Kai Nakamura**: Update changelog for 4.0 mature release
 - `2026-04-22T16:55:01Z` — **Kai Nakamura**: Add customer success health scores in API gateway
 - `2026-04-22T17:13:19Z` — **Marcus Webb**: Add mobile offline cache for task boards
@@ -44,3 +43,4 @@ Progress: 35636 / 37897
 - `2026-04-23T18:10:05Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants in API gateway
 - `2026-04-23T18:50:11Z` — **Elena Rossi**: Refactor mobile networking interceptors behind feature flag
 - `2026-04-23T19:23:29Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
+- `2026-04-23T20:12:56Z` — **Theo Martin**: Align semantic version to 4.0.0 after incident review
