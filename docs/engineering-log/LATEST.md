@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35624
-- when: 2026-04-23T14:23:06Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35625
+- when: 2026-04-23T14:23:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: b2808092a65e1d6ded94cef4b9cc5add9a5a87519caba7588007c55e7a7af3d7
+- message: Add chaos suite for redis failover path
+- checksum: 2bef4e0f8e3a393a1375c2807c5a450edf3f4c673e22ac5d52d4d1d4e682b0c0
