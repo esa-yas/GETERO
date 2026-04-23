@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35627
-- when: 2026-04-23T15:25:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35628
+- when: 2026-04-23T15:39:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation with better error codes
-- checksum: 842b7a7afeefbfd51c27e3d4302ebc9f26880fa2033e3927fb841c74ee36f46f
+- kind: test
+- message: test: Add chaos suite for redis failover path in API gateway
+- checksum: 336d513380287ca126be3dfd7ce87d5b8ea0efa2e886699d7d6b6c1d14a86642
