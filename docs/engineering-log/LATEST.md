@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35638
-- when: 2026-04-23T20:23:08Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35639
+- when: 2026-04-23T20:28:30Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 343155777730488c6f551b75ec8cc73e911ea8cb5bd86b0083c15567e5b3e966
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: 27156c5a2a8df0a1feb38591588c0419a75784f455523033de02d0b74193133a
