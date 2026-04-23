@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35616
-- when: 2026-04-23T10:21:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35617
+- when: 2026-04-23T12:23:36Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 6fe44d590e4018b2721725b4531d1fa652a76f2f9c61f5fb2f002bc24937c2a3
+- message: Add mobile offline cache for task boards with better error codes
+- checksum: 19354f74c568e48909d53fce443ffb5ef8280a0df51f24fe44239710f6b2689c
