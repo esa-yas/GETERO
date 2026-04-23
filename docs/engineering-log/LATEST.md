@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35628
-- when: 2026-04-23T15:39:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35629
+- when: 2026-04-23T16:40:40Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path in API gateway
-- checksum: 336d513380287ca126be3dfd7ce87d5b8ea0efa2e886699d7d6b6c1d14a86642
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: f300a0b6b40410505961dd56440553a42ed6e51e4360185a39898399b03732b5
