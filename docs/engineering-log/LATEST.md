@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35659
-- when: 2026-04-24T12:04:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35660
+- when: 2026-04-24T12:05:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests with better error codes
-- checksum: dcddd6968d3f337684257093f793bd73d65ba4916f6f967422b7b129fcfb5815
+- kind: docs
+- message: docs: Finalize production readiness guide (#9660)
+- checksum: ca697d7f94c6ea7420b697674b08ed394af257ad4b44aa68f5eb3172426f95b3
