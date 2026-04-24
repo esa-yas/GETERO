@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35674
-- when: 2026-04-24T19:13:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35675
+- when: 2026-04-24T19:53:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 for multi-tenant path
-- checksum: 35dfca0bda1b86495fdc3afe04b9d50de227264a5b1d1986b6e4f5d86d763558
+- kind: test
+- message: Add chaos suite for redis failover path with better error codes
+- checksum: 15dc09da14a08b5437762691957f6c4673f88fd2f3abd36d53573ba5a9abbd5f
