@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35658
-- when: 2026-04-24T11:47:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35659
+- when: 2026-04-24T12:04:12Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: 9714feb165c4cc510014343b66b7b38e525e14ca0e8371b851ef6f57c4bfd57e
+- kind: security
+- message: Strengthen tenant isolation integration tests with better error codes
+- checksum: dcddd6968d3f337684257093f793bd73d65ba4916f6f967422b7b129fcfb5815
