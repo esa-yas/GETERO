@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35678
-- when: 2026-04-24T20:35:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35679
+- when: 2026-04-24T21:53:02Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: 62174f0cf1b58a3d332959150100e880e02aaca5be5c518d049b324dbe8949a3
+- kind: feat
+- message: Add bulk data export jobs with audit trail behind feature flag
+- checksum: 3de377c1d21357405d9c6a8436f3bff14f5ccbdee6f562220b133e8c55d07198
