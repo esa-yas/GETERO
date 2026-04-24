@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35673
-- when: 2026-04-24T19:07:33Z
+- commit_index: 35674
+- when: 2026-04-24T19:13:07Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 581c8f5c489f2e7f1a9ac8e0f40fc820424838ca125786c2e323d77e0b8a65dc
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 for multi-tenant path
+- checksum: 35dfca0bda1b86495fdc3afe04b9d50de227264a5b1d1986b6e4f5d86d763558
