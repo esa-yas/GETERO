@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35675
-- when: 2026-04-24T19:53:01Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35676
+- when: 2026-04-24T20:26:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path with better error codes
-- checksum: 15dc09da14a08b5437762691957f6c4673f88fd2f3abd36d53573ba5a9abbd5f
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan in API gateway
+- checksum: 0ce30d0cf589b644b2e1254a26283b4c8767e6c53ab3fefa7c81c4762b98acfc
