@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35663 / 37897
+Progress: 35664 / 37897
 
-- `2026-04-23T14:23:06Z` — **Riley Brooks**: Add contract tests for SCIM endpoints
 - `2026-04-23T14:23:36Z` — **Sofia Park**: Add chaos suite for redis failover path
 - `2026-04-23T15:17:24Z` — **Grace Osei**: Refactor mobile networking interceptors after incident review
 - `2026-04-23T15:25:52Z` — **Priya Nair**: Enforce step-up auth for role elevation with better error codes
@@ -44,3 +43,4 @@ Progress: 35663 / 37897
 - `2026-04-24T12:39:43Z` — **Hannah Lind**: Fix export job memory spike on large tenants
 - `2026-04-24T14:29:46Z` — **Jonah Blake**: docs: Clarify simulated timeline educational notice
 - `2026-04-24T14:38:27Z` — **Sofia Park**: Add Flutter mobile authentication flow in API gateway
+- `2026-04-24T14:50:00Z` — **Leo Petrov**: Fix Flutter secure storage wipe on logout across packages
