@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35654
-- when: 2026-04-24T11:05:58Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35655
+- when: 2026-04-24T11:14:09Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 02dd8b0cd8ec4c483e1a3bafa4b08234503cdf304b367719c3e3fede6566a1e4
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: bba4443aa4fd45462a3efe734bc120aa26ef5724049af9a944abdf62921dc50e
