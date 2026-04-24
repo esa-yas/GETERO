@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35677
-- when: 2026-04-24T20:28:35Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35678
+- when: 2026-04-24T20:35:02Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: 9d5aa2a2c0ab193278ceb2474d5f8e4a1844f18ecbfe6ec320d8b18ff4e8cad5
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: 62174f0cf1b58a3d332959150100e880e02aaca5be5c518d049b324dbe8949a3
