@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35671
-- when: 2026-04-24T17:55:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35672
+- when: 2026-04-24T18:03:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 03f6a90b6fcc764f9353fc2cc8837122c4bbeaa6f3ac6573a786c503ccc19be3
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: ff699be1f37a7ebb4ddbb5470b40a6a7d734c6d9de0c9a4aa0b49ad4f3818f68
