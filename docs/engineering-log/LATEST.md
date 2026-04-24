@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35676
-- when: 2026-04-24T20:26:16Z
+- commit_index: 35677
+- when: 2026-04-24T20:28:35Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan in API gateway
-- checksum: 0ce30d0cf589b644b2e1254a26283b4c8767e6c53ab3fefa7c81c4762b98acfc
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 9d5aa2a2c0ab193278ceb2474d5f8e4a1844f18ecbfe6ec320d8b18ff4e8cad5
