@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35680
-- when: 2026-04-24T23:05:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35681
+- when: 2026-04-25T00:23:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 5c1c3ea2753192449e820acbd4ba1273d1c11ba3160d77649dde8fb33ade99c6
+- kind: test
+- message: test: Add contract tests for SCIM endpoints after incident review
+- checksum: 10b4c782ead160a85936fc25b2efe5d7fccb9c4fbdaf4dd78236b1511454389a
