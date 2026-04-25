@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35683
-- when: 2026-04-25T11:57:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35684
+- when: 2026-04-25T12:16:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
-- checksum: 63af177d541257f3f0b3b67a1950ba2f2fd8a76690616d4443bf19979b1e689a
+- message: fix: Fix animation jank on analytics charts
+- checksum: c338e2ddf39165afc97889a11cee33ab12ef7c7dd13eb83349f85e635068ebc7

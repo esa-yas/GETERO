@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35683 / 37897
+Progress: 35684 / 37897
 
-- `2026-04-24T00:26:10Z` — **Theo Martin**: docs: Update changelog for 4.0 mature release (#9644)
 - `2026-04-24T01:20:15Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants with better error codes
 - `2026-04-24T01:39:45Z` — **Hannah Lind**: Deduplicate shared DTO packages for mobile
 - `2026-04-24T02:47:07Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts in API gateway
@@ -44,3 +43,4 @@ Progress: 35683 / 37897
 - `2026-04-25T00:23:12Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-04-25T06:05:04Z` — **Diego Alvarez**: Fix duplicate push notification delivery with better error codes
 - `2026-04-25T11:57:52Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- `2026-04-25T12:16:11Z` — **Hannah Lind**: fix: Fix animation jank on analytics charts
