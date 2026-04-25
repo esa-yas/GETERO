@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35684
-- when: 2026-04-25T12:16:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35685
+- when: 2026-04-25T12:47:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: c338e2ddf39165afc97889a11cee33ab12ef7c7dd13eb83349f85e635068ebc7
+- kind: test
+- message: test: Add contract tests for SCIM endpoints behind feature flag
+- checksum: c6304a78dedfd5fbda82cc9fffd2bf57be8dae2f41636d4c3946a8ab64be3057
