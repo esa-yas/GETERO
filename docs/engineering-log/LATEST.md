@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35682
-- when: 2026-04-25T06:05:04Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35683
+- when: 2026-04-25T11:57:52Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery with better error codes
-- checksum: cf0619c9e282a0f4bdddacf2619771f1bd44aca40e389d15910c9574344e6db4
+- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 63af177d541257f3f0b3b67a1950ba2f2fd8a76690616d4443bf19979b1e689a
