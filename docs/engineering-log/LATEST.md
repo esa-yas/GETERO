@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35690
-- when: 2026-04-25T21:20:23Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35691
+- when: 2026-04-25T22:47:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: c0dafebc2c4166ecde4fec9e9e7986e1091160e4a70c6647e048ac8e286cc87f
+- kind: perf
+- message: perf: Shard audit log partitions by month after incident review
+- checksum: 01cf651b9791f38e4650a0997c047419c61f8abc79a9bb8e20f6789926523590
