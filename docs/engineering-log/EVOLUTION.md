@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35688 / 37897
+Progress: 35689 / 37897
 
-- `2026-04-24T08:32:11Z` — **Sofia Park**: fix: Fix duplicate push notification delivery
 - `2026-04-24T08:52:05Z` — **Grace Osei**: test: Add e2e smoke for production compose profile in API gateway
 - `2026-04-24T10:04:58Z` — **Grace Osei**: Optimize large-tenant CRM export streaming across packages
 - `2026-04-24T10:09:56Z` — **Noah Okonkwo**: test: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 35688 / 37897
 - `2026-04-25T14:14:12Z` — **Hannah Lind**: refactor: Refactor mobile networking interceptors (#9686)
 - `2026-04-25T16:32:00Z` — **Leo Petrov**: perf: Improve CDN cache headers for web assets after incident review
 - `2026-04-25T19:34:09Z` — **Leo Petrov**: Add chaos testing hooks for notification bus after incident review
+- `2026-04-25T20:18:17Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage for multi-tenant path
