@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35696
-- when: 2026-04-26T09:14:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35697
+- when: 2026-04-26T10:45:24Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: d0661afb38568ef20cf759482f72713d83527deb88deba73c3fe6f4790ed9577
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow with better error codes
+- checksum: 205433eddbf50f9f4cc69671b4c1ad32831133ec8c44be5d915d0734e0517ba0
