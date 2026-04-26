@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35697
-- when: 2026-04-26T10:45:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35698
+- when: 2026-04-26T13:06:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow with better error codes
-- checksum: 205433eddbf50f9f4cc69671b4c1ad32831133ec8c44be5d915d0734e0517ba0
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: e69fb9a82abbaebf31c6b7f79f82f7c4e796d2322960f84879eb9034c4bc876b
