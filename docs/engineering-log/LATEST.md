@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35700
-- when: 2026-04-26T14:22:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35701
+- when: 2026-04-26T15:49:44Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: 18faba576b569d94a9692281d67f7fd6ff83dd3ca10bef6ac0191ab3ae2b2ab2
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus with better error codes
+- checksum: ed25b14ec84e1db0c77a59cc52cafa99b3f871843ee4f55b67d70ba7844c32f5
