@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35693 / 37897
+Progress: 35694 / 37897
 
-- `2026-04-24T11:05:58Z` — **Sofia Park**: docs: Document mobile release signing process
 - `2026-04-24T11:14:09Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout
 - `2026-04-24T11:24:12Z` — **Kai Nakamura**: refactor: Deduplicate shared DTO packages for mobile (#9656)
 - `2026-04-24T11:31:54Z` — **Ava Chen**: docs: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 35693 / 37897
 - `2026-04-25T22:47:27Z` — **Amira Hassan**: perf: Shard audit log partitions by month after incident review
 - `2026-04-26T02:44:05Z` — **Elena Rossi**: Add mobile offline cache for task boards (#9692)
 - `2026-04-26T04:31:12Z` — **Kai Nakamura**: docs: Update changelog for 4.0 mature release (#9693)
+- `2026-04-26T07:29:40Z` — **Priya Nair**: Add mobile CRM customer list screens
