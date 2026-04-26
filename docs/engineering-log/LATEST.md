@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35691
-- when: 2026-04-25T22:47:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35692
+- when: 2026-04-26T02:44:05Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month after incident review
-- checksum: 01cf651b9791f38e4650a0997c047419c61f8abc79a9bb8e20f6789926523590
+- kind: feat
+- message: Add mobile offline cache for task boards (#9692)
+- checksum: 79c330ccf3e3cd905f25345789202934ffaa19c339c76e17fdd56847ab40e6f3
