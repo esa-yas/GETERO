@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35728
-- when: 2026-04-27T17:16:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35729
+- when: 2026-04-27T17:44:28Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints behind feature flag
-- checksum: c49d3d330b7abb3fe5536fab63841e996ad44ba90197da5d91e24d731ac575f0
+- kind: chore
+- message: Upgrade Flutter SDK constraints across packages
+- checksum: 5b88360456735955fb468a166c30c59824bab326d0c101113cab93491bdded45

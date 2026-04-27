@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35728 / 37897
+Progress: 35729 / 37897
 
-- `2026-04-25T20:18:17Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2026-04-25T21:20:23Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery
 - `2026-04-25T22:47:27Z` — **Amira Hassan**: perf: Shard audit log partitions by month after incident review
 - `2026-04-26T02:44:05Z` — **Elena Rossi**: Add mobile offline cache for task boards (#9692)
@@ -44,3 +43,4 @@ Progress: 35728 / 37897
 - `2026-04-27T16:20:23Z` — **Sofia Park**: Improve operator runbooks for incident response
 - `2026-04-27T16:46:20Z` — **Priya Nair**: Add e2e smoke for production compose profile for multi-tenant path
 - `2026-04-27T17:16:17Z` — **Grace Osei**: Add contract tests for SCIM endpoints behind feature flag
+- `2026-04-27T17:44:28Z` — **Amira Hassan**: Upgrade Flutter SDK constraints across packages
