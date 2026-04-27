@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35725
-- when: 2026-04-27T16:02:38Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35726
+- when: 2026-04-27T16:20:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints in API gateway
-- checksum: fcdc46bd84a30c2fd87a9c2ed6dede48d1c9a4b37b89c01dd5f9af76516ec39f
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: 95c5a44ef3f1d957083150d9ca3df98d60cf0c7659a0d0bcb9e0e4c8d581b7c2
