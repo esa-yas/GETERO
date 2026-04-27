@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35714
-- when: 2026-04-27T08:54:24Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35715
+- when: 2026-04-27T09:54:03Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus in API gateway
-- checksum: 5a2e8857cc1b20b0fe47cf0a21880501c0487fa22815262fe761d34055ba0290
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: f79f88dad0c08bbb9c3b733ef58d03ccd10d92d034eeb52bbf65976f5b67a22a
