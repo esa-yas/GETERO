@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35716 / 37897
+Progress: 35717 / 37897
 
-- `2026-04-24T20:28:35Z` — **Amira Hassan**: Expand security regression pack for RBAC
 - `2026-04-24T20:35:02Z` — **Hannah Lind**: Refresh dependency audit suppressions
 - `2026-04-24T21:53:02Z` — **Priya Nair**: Add bulk data export jobs with audit trail behind feature flag
 - `2026-04-24T23:05:31Z` — **Amira Hassan**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 35716 / 37897
 - `2026-04-27T08:54:24Z` — **Grace Osei**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2026-04-27T09:54:03Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints
 - `2026-04-27T11:21:34Z` — **Priya Nair**: Add Flutter mobile authentication flow behind feature flag
+- `2026-04-27T12:21:02Z` — **Amira Hassan**: docs: Document mobile release signing process across packages
