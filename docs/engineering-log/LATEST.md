@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35733
-- when: 2026-04-27T19:03:01Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35734
+- when: 2026-04-27T19:56:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: 6e07dfb43312d430be9bdcc098fe13a299adc299c5661485285e3ce4a547b08d
+- message: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: 3d91d234e1766b50f63152dba9b131fadaf036345991ebadfdc2dc76993b61ef
