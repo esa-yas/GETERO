@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35706
-- when: 2026-04-27T02:51:01Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35707
+- when: 2026-04-27T04:42:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure for multi-tenant path
-- checksum: 1acc4cf7a2efe5741acb27875e83e406ce49ab74c727dff960dfffa2210d3cfb
+- kind: docs
+- message: Document mobile release signing process after incident review
+- checksum: 8cba5fe4bc3cf1f8eb8e5334a37e842a2d6596fc2691a28749d828a82f70655e
