@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35723
-- when: 2026-04-27T15:23:08Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35724
+- when: 2026-04-27T16:01:12Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile after incident review
-- checksum: d2509ea70831eb2d98f38367389fa27b627a355fa0b41195740093a8b5a2c87b
+- kind: docs
+- message: docs: Improve operator runbooks for incident response with better error codes
+- checksum: a03b4ab7fc661cef199061f4da237f0241803a470e87e4f4b9b471ef630a0f56
