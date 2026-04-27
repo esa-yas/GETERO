@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35707
-- when: 2026-04-27T04:42:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35708
+- when: 2026-04-27T05:56:34Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process after incident review
-- checksum: 8cba5fe4bc3cf1f8eb8e5334a37e842a2d6596fc2691a28749d828a82f70655e
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: 361dbf3dc55e7e53398a03d188ec980f9b53704dd9d9a465768db7638b2184e6
