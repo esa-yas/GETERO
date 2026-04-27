@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35710
-- when: 2026-04-27T07:17:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35711
+- when: 2026-04-27T07:24:34Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice in API gateway
-- checksum: 75d1dfa529f3296ce88bb8150651596c2ab874e8e8e0e0f0557b8281785805be
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: 017a1fbc59bb5a200d447ab49a17b7d119d77e0d214843a6455fdccde48972ca
