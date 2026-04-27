@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35730
-- when: 2026-04-27T17:46:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35731
+- when: 2026-04-27T18:15:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: chore
-- message: Update CODEOWNERS for mobile team
-- checksum: d4c4200cacc118afd5114d0877333485e98a5f4688348f9fb3c3f710693412a4
+- message: Upgrade Flutter SDK constraints
+- checksum: a62ae007ba8ab1049899c2bb4fbec6863e3827600c72d263ff57edbf2e1f79e6
