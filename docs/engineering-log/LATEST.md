@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35721
-- when: 2026-04-27T15:11:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35722
+- when: 2026-04-27T15:17:09Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team across packages
-- checksum: 2f704e0f248fd616c123aeca5cb3069a79a3b2c2cab91c9caf723193df9a5210
+- kind: feat
+- message: Add session device management policies in API gateway
+- checksum: cd2a2e0f0d4c895d7577fc66feafe2c2284da99ec51b0da6011cb21e9f3b4eb4
