@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35711
-- when: 2026-04-27T07:24:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35712
+- when: 2026-04-27T08:24:34Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: 017a1fbc59bb5a200d447ab49a17b7d119d77e0d214843a6455fdccde48972ca
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: d85155327e7b9cfab638263e7f747ca9f1b296752eea085a42ecd265f77993ec

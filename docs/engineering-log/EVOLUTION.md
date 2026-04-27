@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35711 / 37897
+Progress: 35712 / 37897
 
-- `2026-04-24T18:03:41Z` — **Amira Hassan**: refactor: Consolidate entitlement checks across modules for multi-tenant path
 - `2026-04-24T19:07:33Z` — **Elena Rossi**: Document mobile release signing process
 - `2026-04-24T19:13:07Z` — **Elena Rossi**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2026-04-24T19:53:01Z` — **Kai Nakamura**: Add chaos suite for redis failover path with better error codes
@@ -44,3 +43,4 @@ Progress: 35711 / 37897
 - `2026-04-27T07:10:38Z` — **Priya Nair**: feat: Add production readiness checklist automation across packages
 - `2026-04-27T07:17:54Z` — **Marcus Webb**: docs: Clarify simulated timeline educational notice in API gateway
 - `2026-04-27T07:24:34Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage
+- `2026-04-27T08:24:34Z` — **Kai Nakamura**: Fix SCIM patch merge for nested attributes behind feature flag
