@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35709
-- when: 2026-04-27T07:10:38Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35710
+- when: 2026-04-27T07:17:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation across packages
-- checksum: defd33f3f7d2108cf10e8ff79484965ec9593d81ec51a01cad4176f4de8937b8
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice in API gateway
+- checksum: 75d1dfa529f3296ce88bb8150651596c2ab874e8e8e0e0f0557b8281785805be
