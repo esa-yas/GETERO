@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35717
-- when: 2026-04-27T12:21:02Z
+- commit_index: 35718
+- when: 2026-04-27T12:54:44Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process across packages
-- checksum: 0f5083d621e2c6a49db36e93cf60334f4ecb1e306eb28b0949cac2d450940429
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: ebb353b1d4a79213ed19fec6e4c6291707c83ac769573c375a021b9d5e84747d

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35717 / 37897
+Progress: 35718 / 37897
 
-- `2026-04-24T20:35:02Z` — **Hannah Lind**: Refresh dependency audit suppressions
 - `2026-04-24T21:53:02Z` — **Priya Nair**: Add bulk data export jobs with audit trail behind feature flag
 - `2026-04-24T23:05:31Z` — **Amira Hassan**: Fix SCIM patch merge for nested attributes
 - `2026-04-25T00:23:12Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 35717 / 37897
 - `2026-04-27T09:54:03Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints
 - `2026-04-27T11:21:34Z` — **Priya Nair**: Add Flutter mobile authentication flow behind feature flag
 - `2026-04-27T12:21:02Z` — **Amira Hassan**: docs: Document mobile release signing process across packages
+- `2026-04-27T12:54:44Z` — **Amira Hassan**: Fix duplicate push notification delivery
