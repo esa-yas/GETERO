@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35722
-- when: 2026-04-27T15:17:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35723
+- when: 2026-04-27T15:23:08Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies in API gateway
-- checksum: cd2a2e0f0d4c895d7577fc66feafe2c2284da99ec51b0da6011cb21e9f3b4eb4
+- kind: test
+- message: Add e2e smoke for production compose profile after incident review
+- checksum: d2509ea70831eb2d98f38367389fa27b627a355fa0b41195740093a8b5a2c87b
