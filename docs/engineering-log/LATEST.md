@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35703
-- when: 2026-04-26T18:51:11Z
+- commit_index: 35704
+- when: 2026-04-27T02:02:15Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost in API gateway
-- checksum: f015aea2904621054544d62789716da34e34b894e05fbf182c1a4a829f5cbdc7
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants (#9704)
+- checksum: dbe586ee7845fe68a82f4fa6f19049bfc37d2bf375ef393aa94fd0f3001085ea
