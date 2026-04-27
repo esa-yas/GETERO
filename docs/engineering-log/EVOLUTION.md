@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35718 / 37897
+Progress: 35719 / 37897
 
-- `2026-04-24T21:53:02Z` — **Priya Nair**: Add bulk data export jobs with audit trail behind feature flag
 - `2026-04-24T23:05:31Z` — **Amira Hassan**: Fix SCIM patch merge for nested attributes
 - `2026-04-25T00:23:12Z` — **Riley Brooks**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-04-25T06:05:04Z` — **Diego Alvarez**: Fix duplicate push notification delivery with better error codes
@@ -44,3 +43,4 @@ Progress: 35718 / 37897
 - `2026-04-27T11:21:34Z` — **Priya Nair**: Add Flutter mobile authentication flow behind feature flag
 - `2026-04-27T12:21:02Z` — **Amira Hassan**: docs: Document mobile release signing process across packages
 - `2026-04-27T12:54:44Z` — **Amira Hassan**: Fix duplicate push notification delivery
+- `2026-04-27T14:57:27Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team
