@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35705
-- when: 2026-04-27T02:42:36Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35706
+- when: 2026-04-27T02:51:01Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 507e5c7910c15b9533690d34d9451cb493e7b66003392c9559fe6415b6b3d48b
+- kind: refactor
+- message: refactor: Simplify release train documentation structure for multi-tenant path
+- checksum: 1acc4cf7a2efe5741acb27875e83e406ce49ab74c727dff960dfffa2210d3cfb

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35705 / 37897
+Progress: 35706 / 37897
 
-- `2026-04-24T16:16:15Z` — **Theo Martin**: Add advanced rate limit tiers per plan for multi-tenant path
 - `2026-04-24T16:49:45Z` — **Marcus Webb**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-04-24T17:22:05Z` — **Diego Alvarez**: refactor: Consolidate entitlement checks across modules
 - `2026-04-24T17:45:30Z` — **Ava Chen**: feat: Add certificate PDF render pipeline hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 35705 / 37897
 - `2026-04-26T18:51:11Z` — **Noah Okonkwo**: perf: Reduce mobile startup frame cost in API gateway
 - `2026-04-27T02:02:15Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants (#9704)
 - `2026-04-27T02:42:36Z` — **Jonah Blake**: security: Patch dependency CVE in auth crypto stack
+- `2026-04-27T02:51:01Z` — **Elena Rossi**: refactor: Simplify release train documentation structure for multi-tenant path
