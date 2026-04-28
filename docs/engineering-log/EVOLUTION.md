@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35743 / 37897
+Progress: 35744 / 37897
 
-- `2026-04-27T02:02:15Z` — **Noah Okonkwo**: fix: Fix export job memory spike on large tenants (#9704)
 - `2026-04-27T02:42:36Z` — **Jonah Blake**: security: Patch dependency CVE in auth crypto stack
 - `2026-04-27T02:51:01Z` — **Elena Rossi**: refactor: Simplify release train documentation structure for multi-tenant path
 - `2026-04-27T04:42:23Z` — **Diego Alvarez**: Document mobile release signing process after incident review
@@ -44,3 +43,4 @@ Progress: 35743 / 37897
 - `2026-04-28T08:30:42Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints with better error codes
 - `2026-04-28T08:34:11Z` — **Grace Osei**: feat: Add session device management policies with better error codes
 - `2026-04-28T08:53:15Z` — **Riley Brooks**: Add Flutter mobile authentication flow for multi-tenant path
+- `2026-04-28T10:37:53Z` — **Grace Osei**: perf: Optimize large-tenant CRM export streaming for multi-tenant path
