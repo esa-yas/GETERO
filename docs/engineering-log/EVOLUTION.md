@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35750 / 37897
+Progress: 35751 / 37897
 
-- `2026-04-27T07:24:34Z` — **Leo Petrov**: security: Rotate example secrets and document vault usage
 - `2026-04-27T08:24:34Z` — **Kai Nakamura**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-04-27T08:44:23Z` — **Marcus Webb**: fix: Fix animation jank on analytics charts with better error codes
 - `2026-04-27T08:54:24Z` — **Grace Osei**: feat: Add chaos testing hooks for notification bus in API gateway
@@ -44,3 +43,4 @@ Progress: 35750 / 37897
 - `2026-04-28T13:20:21Z` — **Kai Nakamura**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-04-28T14:52:26Z` — **Kai Nakamura**: security: Strengthen tenant isolation integration tests
 - `2026-04-28T15:13:02Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
+- `2026-04-28T15:15:08Z` — **Diego Alvarez**: Add advanced rate limit tiers per plan
