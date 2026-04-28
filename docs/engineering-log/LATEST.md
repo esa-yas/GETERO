@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35748
-- when: 2026-04-28T13:20:21Z
+- commit_index: 35749
+- when: 2026-04-28T14:52:26Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow for multi-tenant path
-- checksum: 27f8230da07ada1b4885bcb3a27d8a72de73f287669adea074167b21350b9644
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: d69f8a7f8783aa984ef89f8faf807868827640c4be2d12c6b6bde562cf595211
