@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35751
-- when: 2026-04-28T15:15:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35752
+- when: 2026-04-28T15:28:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: a937d35dde08072f7a69c573528f5fe6d96c314fba071e2daa7aca815158688d
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 71b78cee08d8098f6b785c189c52c28d81cc1a1100e620cae19686161dbf3552
