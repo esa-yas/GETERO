@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35739
-- when: 2026-04-28T05:45:56Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35740
+- when: 2026-04-28T08:04:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: 3f01a9cc6e2a5246c64d5c2454b65f09007e77ff2edc6f7ffc9768998570f867
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile (#9740)
+- checksum: 6536310ead1193a20de637e4c05c137524ee9644303b3636df2151b00d561e2a
