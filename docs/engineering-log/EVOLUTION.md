@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35755 / 37897
+Progress: 35756 / 37897
 
-- `2026-04-27T11:21:34Z` — **Priya Nair**: Add Flutter mobile authentication flow behind feature flag
 - `2026-04-27T12:21:02Z` — **Amira Hassan**: docs: Document mobile release signing process across packages
 - `2026-04-27T12:54:44Z` — **Amira Hassan**: Fix duplicate push notification delivery
 - `2026-04-27T14:57:27Z` — **Noah Okonkwo**: Update CODEOWNERS for mobile team
@@ -44,3 +43,4 @@ Progress: 35755 / 37897
 - `2026-04-28T16:22:40Z` — **Theo Martin**: feat: Add advanced rate limit tiers per plan (#9753)
 - `2026-04-28T18:29:12Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release behind feature flag
 - `2026-04-28T18:30:44Z` — **Grace Osei**: Fix mobile deep-link auth redirect in API gateway
+- `2026-04-28T18:45:28Z` — **Amira Hassan**: Simplify release train documentation structure in API gateway
