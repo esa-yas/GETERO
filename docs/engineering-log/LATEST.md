@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35754
-- when: 2026-04-28T18:29:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35755
+- when: 2026-04-28T18:30:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release behind feature flag
-- checksum: 06b28093fec6bf1dec919141e220dbb6164e0c471e3990425b2bb2870f8f9cd7
+- kind: fix
+- message: Fix mobile deep-link auth redirect in API gateway
+- checksum: 1d9fda5b3cfeb6552a55a295478e2b56433884d40eaeaa53b363c85f49bbebf7
