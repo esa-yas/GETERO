@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35753 / 37897
+Progress: 35754 / 37897
 
-- `2026-04-27T08:54:24Z` — **Grace Osei**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2026-04-27T09:54:03Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints
 - `2026-04-27T11:21:34Z` — **Priya Nair**: Add Flutter mobile authentication flow behind feature flag
 - `2026-04-27T12:21:02Z` — **Amira Hassan**: docs: Document mobile release signing process across packages
@@ -44,3 +43,4 @@ Progress: 35753 / 37897
 - `2026-04-28T15:15:08Z` — **Diego Alvarez**: Add advanced rate limit tiers per plan
 - `2026-04-28T15:28:58Z` — **Theo Martin**: chore: Bump infrastructure base images
 - `2026-04-28T16:22:40Z` — **Theo Martin**: feat: Add advanced rate limit tiers per plan (#9753)
+- `2026-04-28T18:29:12Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release behind feature flag
