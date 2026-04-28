@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35741
-- when: 2026-04-28T08:30:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35742
+- when: 2026-04-28T08:34:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints with better error codes
-- checksum: 22981da7be276ca41524adc6f6bb68604afa439e7927dab28b6cda0399dba972
+- kind: feat
+- message: feat: Add session device management policies with better error codes
+- checksum: 0bc77edbf90d2219c6e2638c2ffc5f05b56b2491ec59fab833637424a0920615
