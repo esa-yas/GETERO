@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35740
-- when: 2026-04-28T08:04:54Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 35741
+- when: 2026-04-28T08:30:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile (#9740)
-- checksum: 6536310ead1193a20de637e4c05c137524ee9644303b3636df2151b00d561e2a
+- kind: test
+- message: test: Add contract tests for SCIM endpoints with better error codes
+- checksum: 22981da7be276ca41524adc6f6bb68604afa439e7927dab28b6cda0399dba972
