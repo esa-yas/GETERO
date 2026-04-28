@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35734
-- when: 2026-04-27T19:56:17Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35735
+- when: 2026-04-28T01:19:15Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: 3d91d234e1766b50f63152dba9b131fadaf036345991ebadfdc2dc76993b61ef
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 after incident review
+- checksum: 23a07af2bb3ec07ee9d7496e8eb904601dd6e043c096a49b18490dbb375d5791
