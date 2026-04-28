@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35744
-- when: 2026-04-28T10:37:53Z
+- commit_index: 35745
+- when: 2026-04-28T10:38:33Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming for multi-tenant path
-- checksum: 9582003afffb2e419dc491ef678863ae2b16e309672bdf3d72689095feb50b30
+- kind: feat
+- message: Add bulk data export jobs with audit trail (#9745)
+- checksum: fb27270f377774f28f44de7e00eb5e1486cf589603b7887e7fb6313932c68580
