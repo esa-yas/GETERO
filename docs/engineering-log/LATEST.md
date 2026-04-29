@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35782
-- when: 2026-04-29T17:54:05Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35783
+- when: 2026-04-29T19:44:27Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 2da23993e0444c91f47adcb070a6e7f91c09c4f6162e07eaac0348cbe9d520f8
+- kind: feat
+- message: feat: Add mobile CRM customer list screens in API gateway
+- checksum: 5a7983fbadd28ccd5f4792807cc2e3684b6f99552ef21af97fc6c3bc5ca1a816
