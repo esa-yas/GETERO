@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35758
-- when: 2026-04-28T20:39:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35759
+- when: 2026-04-29T01:12:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month behind feature flag
-- checksum: 3c1d54b9345f87e38218369d205f57dd4ea37fd2d6d9528197025c4b89296e56
+- kind: security
+- message: Rotate example secrets and document vault usage (#9759)
+- checksum: bd3ba6eae891dc42c2ed9c4b770ea9d0799a4f73795c6b04aff5146e76a978c2
