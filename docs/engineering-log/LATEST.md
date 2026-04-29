@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35772
-- when: 2026-04-29T11:55:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35773
+- when: 2026-04-29T12:32:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 across packages
-- checksum: e699fb97a90dadb38f0de577f5da00ec0ad930dd207e4246d0c3c852a14bd12c
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: ca30908a61226c6e7f7491303e882691c1c45c1bb54df90a66c4aef362d1db3e
