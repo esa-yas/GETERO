@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35780 / 37897
+Progress: 35781 / 37897
 
-- `2026-04-28T08:30:42Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints with better error codes
 - `2026-04-28T08:34:11Z` — **Grace Osei**: feat: Add session device management policies with better error codes
 - `2026-04-28T08:53:15Z` — **Riley Brooks**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-04-28T10:37:53Z` — **Grace Osei**: perf: Optimize large-tenant CRM export streaming for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35780 / 37897
 - `2026-04-29T15:36:32Z` — **Ava Chen**: chore: Upgrade Flutter SDK constraints across packages
 - `2026-04-29T16:11:01Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub after incident review
 - `2026-04-29T16:18:19Z` — **Amira Hassan**: feat: Add bulk data export jobs with audit trail with better error codes
+- `2026-04-29T17:05:27Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes (#9781)
