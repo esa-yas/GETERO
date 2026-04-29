@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35764
-- when: 2026-04-29T09:11:52Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35765
+- when: 2026-04-29T09:20:13Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation after incident review
-- checksum: feb24ffc3121887a177a804cf3907c6116f2f2a50dbc4660b6ebd9326ecb798d
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: ab500a5a0b2efd71482c06e85fa160d1569e7cdb3116c54b417098bef6e50392
