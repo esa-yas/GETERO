@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35759
-- when: 2026-04-29T01:12:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35760
+- when: 2026-04-29T06:05:49Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage (#9759)
-- checksum: bd3ba6eae891dc42c2ed9c4b770ea9d0799a4f73795c6b04aff5146e76a978c2
+- kind: feat
+- message: feat: Add customer success health scores
+- checksum: 40cd048914f5fbe3b002666c0be85ef6dd36b311190d04518cbf1baa71c2ed7b
