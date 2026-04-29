@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35770
-- when: 2026-04-29T11:12:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35771
+- when: 2026-04-29T11:47:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub for multi-tenant path
-- checksum: e25dc1e1472612c9819cf2e7fcd00a89f3ea3701e57ca0047c9fed5102b0f02c
+- kind: fix
+- message: Fix duplicate push notification delivery across packages
+- checksum: e25b72ce45f12748fd17f4cf5e6417f7eb65dbee616ff80312cbe11edaeb8a87

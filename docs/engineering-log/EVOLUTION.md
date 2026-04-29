@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35770 / 37897
+Progress: 35771 / 37897
 
-- `2026-04-27T18:15:46Z` — **Theo Martin**: Upgrade Flutter SDK constraints
 - `2026-04-27T18:30:13Z` — **Jonah Blake**: Add multi-region failover documentation (#9732)
 - `2026-04-27T19:03:01Z` — **Riley Brooks**: feat: Add advanced rate limit tiers per plan after incident review
 - `2026-04-27T19:56:17Z` — **Grace Osei**: Add advanced SSO OIDC enterprise mappings after incident review
@@ -44,3 +43,4 @@ Progress: 35770 / 37897
 - `2026-04-29T10:37:30Z` — **Hannah Lind**: fix: Fix duplicate push notification delivery behind feature flag
 - `2026-04-29T11:06:20Z` — **Ava Chen**: perf: Reduce mobile startup frame cost
 - `2026-04-29T11:12:31Z` — **Elena Rossi**: Add enterprise SCIM user provisioning stub for multi-tenant path
+- `2026-04-29T11:47:56Z` — **Diego Alvarez**: Fix duplicate push notification delivery across packages
