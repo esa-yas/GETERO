@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35768
-- when: 2026-04-29T10:37:30Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35769
+- when: 2026-04-29T11:06:20Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery behind feature flag
-- checksum: 859991dd024984550ba93761e448b2f2f55cf16324e14ef5ea862fd9d5233781
+- kind: perf
+- message: perf: Reduce mobile startup frame cost
+- checksum: 5e228361016a65a615dd37419a5715509f378088ba6b769079d1e258583798bd
