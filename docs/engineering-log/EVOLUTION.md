@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35760 / 37897
+Progress: 35761 / 37897
 
-- `2026-04-27T15:11:14Z` — **Amira Hassan**: Update CODEOWNERS for mobile team across packages
 - `2026-04-27T15:17:09Z` — **Kai Nakamura**: Add session device management policies in API gateway
 - `2026-04-27T15:23:08Z` — **Amira Hassan**: Add e2e smoke for production compose profile after incident review
 - `2026-04-27T16:01:12Z` — **Kai Nakamura**: docs: Improve operator runbooks for incident response with better error codes
@@ -44,3 +43,4 @@ Progress: 35760 / 37897
 - `2026-04-28T20:39:34Z` — **Diego Alvarez**: perf: Shard audit log partitions by month behind feature flag
 - `2026-04-29T01:12:54Z` — **Jonah Blake**: Rotate example secrets and document vault usage (#9759)
 - `2026-04-29T06:05:49Z` — **Diego Alvarez**: feat: Add customer success health scores
+- `2026-04-29T07:03:14Z` — **Theo Martin**: Fix mobile deep-link auth redirect
