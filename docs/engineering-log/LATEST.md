@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35762
-- when: 2026-04-29T07:51:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35763
+- when: 2026-04-29T08:05:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: b27b4e551a5f6c16bbbd3ed68ad2e797c1de3156f287ebac8f68aa1b5cb54ce1
+- kind: security
+- message: Patch dependency CVE in auth crypto stack
+- checksum: 897c4537d2581b42de87a422971150f94d889aa0b8cb526256ee97dd611aa845
