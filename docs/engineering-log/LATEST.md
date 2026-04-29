@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35769
-- when: 2026-04-29T11:06:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35770
+- when: 2026-04-29T11:12:31Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost
-- checksum: 5e228361016a65a615dd37419a5715509f378088ba6b769079d1e258583798bd
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub for multi-tenant path
+- checksum: e25dc1e1472612c9819cf2e7fcd00a89f3ea3701e57ca0047c9fed5102b0f02c
