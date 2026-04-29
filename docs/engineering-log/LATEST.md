@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35767
-- when: 2026-04-29T10:24:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35768
+- when: 2026-04-29T10:37:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect in API gateway
-- checksum: bb9e366814734ab0fdcc8df14163d9df499ae5c6d41f3e206a56fcb0e4afd274
+- message: fix: Fix duplicate push notification delivery behind feature flag
+- checksum: 859991dd024984550ba93761e448b2f2f55cf16324e14ef5ea862fd9d5233781
