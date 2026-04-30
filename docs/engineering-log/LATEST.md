@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35809
-- when: 2026-04-30T20:47:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35810
+- when: 2026-04-30T23:45:46Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#9809)
-- checksum: 562a69fd6fea1bacf84e7a7c3081ab302f56d1b139dc36d598cd3be1c4408b47
+- kind: test
+- message: Add chaos suite for redis failover path in API gateway
+- checksum: ad195f0cacad0a0bd96510007cca86952962e05fb18bc6f95f4c87ef353ad5fe
