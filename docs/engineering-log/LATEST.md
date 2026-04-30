@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35800
-- when: 2026-04-30T14:26:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35801
+- when: 2026-04-30T14:43:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 8e5ed65e448391dde7018640752d5ae4eb84e9818a22f2dfbada7fb30120784c
+- message: feat: Add session device management policies across packages
+- checksum: b55e7303d57c71a6f6ed4d8d32e044c73169e05c4d4006433d12eab8cd58276a
