@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35808
-- when: 2026-04-30T20:35:17Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35809
+- when: 2026-04-30T20:47:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response after incident review
-- checksum: 86e6aa2bd8b6467d275e94b894c942b2a9f2086c64bebe60b9eef32e31e914c1
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#9809)
+- checksum: 562a69fd6fea1bacf84e7a7c3081ab302f56d1b139dc36d598cd3be1c4408b47
