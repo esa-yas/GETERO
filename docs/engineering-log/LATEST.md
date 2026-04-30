@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35792
-- when: 2026-04-30T07:35:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35793
+- when: 2026-04-30T07:55:32Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan with better error codes
-- checksum: 3de6630189950116aa3029f76457c6f2141de69734d301c29444d4b83f3d71c8
+- kind: refactor
+- message: Consolidate entitlement checks across modules with better error codes
+- checksum: 9032af04a588823dc6cc3de54c5413d4e7c5e15ebddb05991e8c34636e85b86b
