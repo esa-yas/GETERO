@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35786 / 37897
+Progress: 35787 / 37897
 
-- `2026-04-28T12:19:34Z` — **Grace Osei**: Improve CDN cache headers for web assets
 - `2026-04-28T13:20:21Z` — **Kai Nakamura**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-04-28T14:52:26Z` — **Kai Nakamura**: security: Strengthen tenant isolation integration tests
 - `2026-04-28T15:13:02Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 35786 / 37897
 - `2026-04-29T20:14:52Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2026-04-29T20:21:47Z` — **Riley Brooks**: perf: Reduce mobile startup frame cost
 - `2026-04-30T02:20:44Z` — **Elena Rossi**: Refresh dependency audit suppressions
+- `2026-04-30T04:03:40Z` — **Grace Osei**: docs: Clarify simulated timeline educational notice
