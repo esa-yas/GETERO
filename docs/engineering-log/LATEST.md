@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35807
-- when: 2026-04-30T19:21:18Z
+- commit_index: 35808
+- when: 2026-04-30T20:35:17Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month after incident review
-- checksum: b12c51bd7fa3865ed116014efcb602231e10ddfab380f1de88e447add0ff737a
+- kind: docs
+- message: docs: Improve operator runbooks for incident response after incident review
+- checksum: 86e6aa2bd8b6467d275e94b894c942b2a9f2086c64bebe60b9eef32e31e914c1
