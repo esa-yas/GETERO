@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35795 / 37897
+Progress: 35796 / 37897
 
-- `2026-04-28T18:45:28Z` — **Amira Hassan**: Simplify release train documentation structure in API gateway
 - `2026-04-28T19:23:05Z` — **Sofia Park**: Add production readiness checklist automation
 - `2026-04-28T20:39:34Z` — **Diego Alvarez**: perf: Shard audit log partitions by month behind feature flag
 - `2026-04-29T01:12:54Z` — **Jonah Blake**: Rotate example secrets and document vault usage (#9759)
@@ -44,3 +43,4 @@ Progress: 35795 / 37897
 - `2026-04-30T07:55:32Z` — **Noah Okonkwo**: Consolidate entitlement checks across modules with better error codes
 - `2026-04-30T07:57:33Z` — **Amira Hassan**: feat: Add session device management policies
 - `2026-04-30T09:37:08Z` — **Hannah Lind**: Add contract tests for SCIM endpoints
+- `2026-04-30T10:17:03Z` — **Marcus Webb**: test: Expand security regression pack for RBAC
