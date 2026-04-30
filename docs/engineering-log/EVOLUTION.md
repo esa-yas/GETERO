@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35791 / 37897
+Progress: 35792 / 37897
 
-- `2026-04-28T15:28:58Z` — **Theo Martin**: chore: Bump infrastructure base images
 - `2026-04-28T16:22:40Z` — **Theo Martin**: feat: Add advanced rate limit tiers per plan (#9753)
 - `2026-04-28T18:29:12Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release behind feature flag
 - `2026-04-28T18:30:44Z` — **Grace Osei**: Fix mobile deep-link auth redirect in API gateway
@@ -44,3 +43,4 @@ Progress: 35791 / 37897
 - `2026-04-30T06:32:13Z` — **Jonah Blake**: Add production readiness checklist automation behind feature flag
 - `2026-04-30T07:11:52Z` — **Jonah Blake**: refactor: Simplify release train documentation structure
 - `2026-04-30T07:21:46Z` — **Jonah Blake**: Fix mobile deep-link auth redirect across packages
+- `2026-04-30T07:35:40Z` — **Theo Martin**: Add advanced rate limit tiers per plan with better error codes

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35791
-- when: 2026-04-30T07:21:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35792
+- when: 2026-04-30T07:35:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect across packages
-- checksum: c96d41aaaa20a6fbc1b0e1ab4a020d193c5b79da4879649f587aec34ab599578
+- kind: feat
+- message: Add advanced rate limit tiers per plan with better error codes
+- checksum: 3de6630189950116aa3029f76457c6f2141de69734d301c29444d4b83f3d71c8
