@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35831
-- when: 2026-05-01T13:56:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35832
+- when: 2026-05-01T13:56:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: 5e7acfb0c1456cfff2df2b4b3fc541b68e77ceee9f97a6273017a7e558e42a67
+- kind: feat
+- message: Add mobile CRM customer list screens with better error codes
+- checksum: 046c07d39281757af6046aac880b9dcebe3c0f1c0e7b669304111a4b34761706

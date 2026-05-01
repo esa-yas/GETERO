@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35831 / 37897
+Progress: 35832 / 37897
 
-- `2026-04-30T07:35:40Z` — **Theo Martin**: Add advanced rate limit tiers per plan with better error codes
 - `2026-04-30T07:55:32Z` — **Noah Okonkwo**: Consolidate entitlement checks across modules with better error codes
 - `2026-04-30T07:57:33Z` — **Amira Hassan**: feat: Add session device management policies
 - `2026-04-30T09:37:08Z` — **Hannah Lind**: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 35831 / 37897
 - `2026-05-01T13:30:54Z` — **Noah Okonkwo**: Add contract tests for SCIM endpoints behind feature flag
 - `2026-05-01T13:48:28Z` — **Ava Chen**: Add Flutter widget tests for login brand across packages
 - `2026-05-01T13:56:00Z` — **Kai Nakamura**: Improve operator runbooks for incident response
+- `2026-05-01T13:56:36Z` — **Sofia Park**: Add mobile CRM customer list screens with better error codes
