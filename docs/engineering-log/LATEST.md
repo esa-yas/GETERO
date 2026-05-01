@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35846
-- when: 2026-05-01T19:25:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35847
+- when: 2026-05-01T19:31:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: 3c9770c34dd04719baf3970e4a7b47efacca08c8c4fb043ea635acfd76803381
+- kind: test
+- message: Add chaos suite for redis failover path for multi-tenant path
+- checksum: c28277eef95ce31959c4516c4510a780e60b2560f8bee86b15f7cee7e0a7e8a6
