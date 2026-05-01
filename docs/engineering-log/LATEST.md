@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35827
-- when: 2026-05-01T12:39:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35828
+- when: 2026-05-01T13:12:47Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure with better error codes
-- checksum: 615c2b144818354af7b5a84d8d82566693e8090d459e5d2444ae64c7e2dfc5fb
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: 6d1ff9a9083c57511bac73c53494c068864c69392096753746f36e99f4d88b73
