@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35843
-- when: 2026-05-01T18:58:26Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 35844
+- when: 2026-05-01T19:00:11Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies after incident review
-- checksum: fc219cad8047888cf523281795cadfdb05286d0f9db47bc56bccd0a2188375b8
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: 548c9d664da21b3c3ce2d24c6666760aae6524ed7a566d9c6da4dc108a583791
