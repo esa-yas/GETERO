@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35838
-- when: 2026-05-01T15:41:20Z
+- commit_index: 35839
+- when: 2026-05-01T17:13:11Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix animation jank on analytics charts (#9838)
-- checksum: be483b001183aa754893b34190f6ea24daa61bc9ce2e47d658b304ec72980230
+- message: Fix mobile deep-link auth redirect
+- checksum: f2d226ddffd8f8274646c4e47db657fde3ae5a91d2a5ed9a62cc5d3ba26baef1
