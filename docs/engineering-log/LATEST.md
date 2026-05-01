@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35841
-- when: 2026-05-01T18:35:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35842
+- when: 2026-05-01T18:38:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure for multi-tenant path
-- checksum: e932d6ae470b695a3ba4522aa29643aad0c56935ab50d000bea7860f9a980841
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 715bccba4cd26c68d23fd253f14b73b83b18bb2d6ed85117df405cdfbc3d5fda
