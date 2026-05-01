@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35826
-- when: 2026-05-01T12:37:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35827
+- when: 2026-05-01T12:39:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team (#9826)
-- checksum: 8d864545c4d4e0ddcb1fabc9fa68470a20507929fc4a391c2ced20f08d1b5174
+- kind: refactor
+- message: refactor: Simplify release train documentation structure with better error codes
+- checksum: 615c2b144818354af7b5a84d8d82566693e8090d459e5d2444ae64c7e2dfc5fb
