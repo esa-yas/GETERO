@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35836
-- when: 2026-05-01T15:22:43Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35837
+- when: 2026-05-01T15:38:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery (#9836)
-- checksum: eeca84a198ab6077334440285b97b3bc6adfe5777e74478b1cd2dc5c12d885ab
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: ee1540176581c320af98e15859e68e3c07b2e7b609e3581ef1eb9bb1c8a0f7af
