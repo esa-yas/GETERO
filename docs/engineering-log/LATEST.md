@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35819
-- when: 2026-05-01T10:46:28Z
+- commit_index: 35820
+- when: 2026-05-01T11:42:16Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: 16c93d2e5ca054af2dca2985534fe11ccff9e77513c8756b724e0e6cd8ac6811
+- kind: perf
+- message: Tune connection pools under peak load (#9820)
+- checksum: 9f9d4d00a1d65d1a977b9132ca56545a3e6e6638e19c0d6b0d791188f0aa419b
