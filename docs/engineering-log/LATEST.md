@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35821
-- when: 2026-05-01T11:45:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 35822
+- when: 2026-05-01T12:15:59Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: 4307bf28353ac6c3eb1df8d2603cf612a723daa00e94e0472caaac4f392b009d
+- kind: refactor
+- message: refactor: Normalize observability label cardinality (#9822)
+- checksum: 26ebb8f037ec767c6517752084b0ad4a3812a353521a243f46f33b80da79ffce
