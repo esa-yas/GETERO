@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35835 / 37897
+Progress: 35836 / 37897
 
-- `2026-04-30T10:17:03Z` — **Marcus Webb**: test: Expand security regression pack for RBAC
 - `2026-04-30T11:17:18Z` — **Hannah Lind**: Add bulk data export jobs with audit trail with better error codes
 - `2026-04-30T13:09:40Z` — **Leo Petrov**: Patch dependency CVE in auth crypto stack with better error codes
 - `2026-04-30T14:04:26Z` — **Leo Petrov**: Add customer success health scores behind feature flag
@@ -44,3 +43,4 @@ Progress: 35835 / 37897
 - `2026-05-01T14:28:07Z` — **Kai Nakamura**: Simplify release train documentation structure after incident review
 - `2026-05-01T14:29:44Z` — **Diego Alvarez**: Fix duplicate push notification delivery after incident review
 - `2026-05-01T15:19:54Z` — **Sofia Park**: feat: Add chaos testing hooks for notification bus
+- `2026-05-01T15:22:43Z` — **Noah Okonkwo**: Fix duplicate push notification delivery (#9836)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35835
-- when: 2026-05-01T15:19:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35836
+- when: 2026-05-01T15:22:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 25de212e1c48e3ea4edc288d2f015c16d7d0a5c4be8f0e9a06d08b7fbc47907c
+- kind: fix
+- message: Fix duplicate push notification delivery (#9836)
+- checksum: eeca84a198ab6077334440285b97b3bc6adfe5777e74478b1cd2dc5c12d885ab
