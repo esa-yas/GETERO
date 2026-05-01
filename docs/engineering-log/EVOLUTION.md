@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35844 / 37897
+Progress: 35845 / 37897
 
-- `2026-04-30T16:51:34Z` — **Priya Nair**: feat: Add advanced rate limit tiers per plan
 - `2026-04-30T18:04:51Z` — **Priya Nair**: fix: Fix animation jank on analytics charts
 - `2026-04-30T19:21:18Z` — **Elena Rossi**: perf: Shard audit log partitions by month after incident review
 - `2026-04-30T20:35:17Z` — **Elena Rossi**: docs: Improve operator runbooks for incident response after incident review
@@ -44,3 +43,4 @@ Progress: 35844 / 37897
 - `2026-05-01T18:38:59Z` — **Elena Rossi**: Fix duplicate push notification delivery
 - `2026-05-01T18:58:26Z` — **Amira Hassan**: feat: Add session device management policies after incident review
 - `2026-05-01T19:00:11Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- `2026-05-01T19:03:50Z` — **Theo Martin**: test: Add e2e smoke for production compose profile for multi-tenant path
