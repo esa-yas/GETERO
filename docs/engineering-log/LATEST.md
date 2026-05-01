@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35817
-- when: 2026-05-01T07:53:21Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35818
+- when: 2026-05-01T08:25:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: a8e19af3afb78de8779d22ebba24e1b3059f6d16091ff278e0f99ec6f0e1d642
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 after incident review
+- checksum: 9b624d73947ef5dc9bfc2063f74c23d746673ad74f79996de6ac68825f73e2c1
