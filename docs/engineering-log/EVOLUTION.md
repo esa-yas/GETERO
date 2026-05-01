@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35812 / 37897
+Progress: 35813 / 37897
 
-- `2026-04-29T12:32:41Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release
 - `2026-04-29T14:04:37Z` — **Jonah Blake**: Finalize production readiness guide after incident review
 - `2026-04-29T14:07:33Z` — **Theo Martin**: perf: Tune connection pools under peak load behind feature flag
 - `2026-04-29T14:11:19Z` — **Theo Martin**: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 35812 / 37897
 - `2026-04-30T23:45:46Z` — **Sofia Park**: Add chaos suite for redis failover path in API gateway
 - `2026-04-30T23:59:10Z` — **Sofia Park**: Expand security regression pack for RBAC
 - `2026-05-01T04:56:44Z` — **Grace Osei**: Normalize observability label cardinality across packages
+- `2026-05-01T05:36:30Z` — **Sofia Park**: Update CODEOWNERS for mobile team behind feature flag
