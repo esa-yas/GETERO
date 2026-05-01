@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35814
-- when: 2026-05-01T06:13:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35815
+- when: 2026-05-01T07:22:41Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: bdfdfa92a82140b4195ecc05350b1e98461f64b768afdd55c07f9c99ce02e577
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: e1061ad0497434644504b4cc4f22591d3e382a7952ac6c0a51cc32b35c4cf070
