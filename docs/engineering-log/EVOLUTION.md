@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35820 / 37897
+Progress: 35821 / 37897
 
-- `2026-04-29T17:05:27Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes (#9781)
 - `2026-04-29T17:54:05Z` — **Grace Osei**: perf: Tune connection pools under peak load
 - `2026-04-29T19:44:27Z` — **Hannah Lind**: feat: Add mobile CRM customer list screens in API gateway
 - `2026-04-29T20:14:52Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout behind feature flag
@@ -44,3 +43,4 @@ Progress: 35820 / 37897
 - `2026-05-01T08:25:32Z` — **Diego Alvarez**: chore: Align semantic version to 4.0.0 after incident review
 - `2026-05-01T10:46:28Z` — **Riley Brooks**: Add customer success health scores
 - `2026-05-01T11:42:16Z` — **Riley Brooks**: Tune connection pools under peak load (#9820)
+- `2026-05-01T11:45:28Z` — **Ava Chen**: Upgrade Flutter SDK constraints

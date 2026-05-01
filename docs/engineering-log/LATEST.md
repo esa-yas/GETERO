@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35820
-- when: 2026-05-01T11:42:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35821
+- when: 2026-05-01T11:45:28Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load (#9820)
-- checksum: 9f9d4d00a1d65d1a977b9132ca56545a3e6e6638e19c0d6b0d791188f0aa419b
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 4307bf28353ac6c3eb1df8d2603cf612a723daa00e94e0472caaac4f392b009d
