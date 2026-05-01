@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35824
-- when: 2026-05-01T12:22:53Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35825
+- when: 2026-05-01T12:23:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide in API gateway
-- checksum: 90d8d8563303aa77b7db8262b5d7b9671e38485ce7b8a504d70dba5a0bbd12d4
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: eb8dae0646d60c4a33e428ff51dadc195a22ea3edddf56d2650770a5bcffa6da
