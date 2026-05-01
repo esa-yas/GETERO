@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35815
-- when: 2026-05-01T07:22:41Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35816
+- when: 2026-05-01T07:33:12Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: e1061ad0497434644504b4cc4f22591d3e382a7952ac6c0a51cc32b35c4cf070
+- kind: docs
+- message: docs: Improve operator runbooks for incident response (#9816)
+- checksum: 335f0e2d0549c3ed98b4c79cc9144606e88a657071c0bee19549bbcc750201d9
