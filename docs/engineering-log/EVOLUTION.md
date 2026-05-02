@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35848 / 37897
+Progress: 35849 / 37897
 
-- `2026-04-30T20:47:30Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions (#9809)
 - `2026-04-30T23:45:46Z` — **Sofia Park**: Add chaos suite for redis failover path in API gateway
 - `2026-04-30T23:59:10Z` — **Sofia Park**: Expand security regression pack for RBAC
 - `2026-05-01T04:56:44Z` — **Grace Osei**: Normalize observability label cardinality across packages
@@ -44,3 +43,4 @@ Progress: 35848 / 37897
 - `2026-05-01T19:25:55Z` — **Kai Nakamura**: Add enterprise SCIM user provisioning stub
 - `2026-05-01T19:31:17Z` — **Leo Petrov**: Add chaos suite for redis failover path for multi-tenant path
 - `2026-05-01T22:19:19Z` — **Diego Alvarez**: Add mobile offline cache for task boards behind feature flag
+- `2026-05-02T04:05:23Z` — **Diego Alvarez**: Update changelog for 4.0 mature release for multi-tenant path
