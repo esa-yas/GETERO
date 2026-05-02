@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35849
-- when: 2026-05-02T04:05:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35850
+- when: 2026-05-02T08:41:34Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: docs
-- message: Update changelog for 4.0 mature release for multi-tenant path
-- checksum: e5195c83137ce90f95601d48b426a1c709d549e882771cd29b6af1e072fa2ce8
+- message: Clarify simulated timeline educational notice after incident review
+- checksum: 3a6cf44b6238b20d38d5292d2670c3ba5404fc92bc8fe09eba9754bd8da9d662
