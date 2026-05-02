@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35856
-- when: 2026-05-02T15:42:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35857
+- when: 2026-05-02T18:40:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 3111318cd699bbb5b4f243d7ba36ea1d1cd17c5192e998f037927ff9464b410f
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 5146ec098e3a56b5ef0aeccec59d85ccef941bd65858a4eb36fd23b8eefa931f
