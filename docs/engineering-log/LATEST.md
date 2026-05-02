@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35851
-- when: 2026-05-02T11:13:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35852
+- when: 2026-05-02T11:57:41Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts (#9851)
-- checksum: f89da5fe9ae7c718b3be223d153ce1c7f56dd7987e7dc4765779ff29e05189d6
+- kind: chore
+- message: Upgrade Flutter SDK constraints across packages
+- checksum: 7be0ac7f5385612e2869f86a2e57ecf4d25dc2a4b76a7009618fb26681ba691f
