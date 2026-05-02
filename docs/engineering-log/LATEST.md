@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35850
-- when: 2026-05-02T08:41:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35851
+- when: 2026-05-02T11:13:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice after incident review
-- checksum: 3a6cf44b6238b20d38d5292d2670c3ba5404fc92bc8fe09eba9754bd8da9d662
+- kind: fix
+- message: Fix animation jank on analytics charts (#9851)
+- checksum: f89da5fe9ae7c718b3be223d153ce1c7f56dd7987e7dc4765779ff29e05189d6

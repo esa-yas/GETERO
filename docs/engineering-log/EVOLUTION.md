@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35850 / 37897
+Progress: 35851 / 37897
 
-- `2026-04-30T23:59:10Z` — **Sofia Park**: Expand security regression pack for RBAC
 - `2026-05-01T04:56:44Z` — **Grace Osei**: Normalize observability label cardinality across packages
 - `2026-05-01T05:36:30Z` — **Sofia Park**: Update CODEOWNERS for mobile team behind feature flag
 - `2026-05-01T06:13:03Z` — **Sofia Park**: Add advanced SSO OIDC enterprise mappings after incident review
@@ -44,3 +43,4 @@ Progress: 35850 / 37897
 - `2026-05-01T22:19:19Z` — **Diego Alvarez**: Add mobile offline cache for task boards behind feature flag
 - `2026-05-02T04:05:23Z` — **Diego Alvarez**: Update changelog for 4.0 mature release for multi-tenant path
 - `2026-05-02T08:41:34Z` — **Grace Osei**: Clarify simulated timeline educational notice after incident review
+- `2026-05-02T11:13:40Z` — **Theo Martin**: Fix animation jank on analytics charts (#9851)
