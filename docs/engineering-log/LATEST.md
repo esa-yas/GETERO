@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35861
-- when: 2026-05-03T05:07:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35862
+- when: 2026-05-03T06:38:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: c3ee9e5088c49c8208bc0f83a951f73f7c95c84f549261780fce07a27f658e6d
+- kind: docs
+- message: docs: Improve operator runbooks for incident response (#9862)
+- checksum: a628db32ad67707f2051274032926dafbbcaf7889dff255065d14149ab832e91
