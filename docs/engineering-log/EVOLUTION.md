@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35859 / 37897
+Progress: 35860 / 37897
 
-- `2026-05-01T11:42:16Z` — **Riley Brooks**: Tune connection pools under peak load (#9820)
 - `2026-05-01T11:45:28Z` — **Ava Chen**: Upgrade Flutter SDK constraints
 - `2026-05-01T12:15:59Z` — **Elena Rossi**: refactor: Normalize observability label cardinality (#9822)
 - `2026-05-01T12:19:45Z` — **Elena Rossi**: Add Flutter widget tests for login brand
@@ -44,3 +43,4 @@ Progress: 35859 / 37897
 - `2026-05-02T18:40:14Z` — **Priya Nair**: fix: Fix Flutter secure storage wipe on logout
 - `2026-05-03T00:24:35Z` — **Jonah Blake**: Add enterprise SCIM user provisioning stub across packages
 - `2026-05-03T04:44:23Z` — **Riley Brooks**: Refresh dependency audit suppressions across packages
+- `2026-05-03T05:03:06Z` — **Leo Petrov**: chore: Update CODEOWNERS for mobile team behind feature flag
