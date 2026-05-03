@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35862
-- when: 2026-05-03T06:38:25Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35863
+- when: 2026-05-03T09:32:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response (#9862)
-- checksum: a628db32ad67707f2051274032926dafbbcaf7889dff255065d14149ab832e91
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 984526ec83fb3b57f6290cb184f664ead629a41a003c3df9d9a5cee9c204837b
