@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35858
-- when: 2026-05-03T00:24:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35859
+- when: 2026-05-03T04:44:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub across packages
-- checksum: 6ae1cb99a83447791ca2393d67430ca1216edb58c560c2a15cb89f0ddde927a7
+- kind: chore
+- message: Refresh dependency audit suppressions across packages
+- checksum: 4a7410cab1b5d34d936ef19440ed59360da8af28e2f38a1893f1d619c134cc32
