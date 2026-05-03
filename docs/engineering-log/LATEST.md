@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35863
-- when: 2026-05-03T09:32:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35864
+- when: 2026-05-03T09:42:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: 984526ec83fb3b57f6290cb184f664ead629a41a003c3df9d9a5cee9c204837b
+- kind: perf
+- message: perf: Reduce mobile startup frame cost for multi-tenant path
+- checksum: 8d0b1ed7f0d7bec61406629dfd4152616ff1360d2479612941b634ca4d3e0bcc
