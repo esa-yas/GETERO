@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35866
-- when: 2026-05-03T13:44:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35867
+- when: 2026-05-03T14:25:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: 8af23e50729304fb98b0f79000bcdaa0ce7f8ba39bf9e87cba3d517c541c8f64
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: bbfe8daaab05cc21856c57b2a9e00fc5eddb00a612983e3c66cafbfcedbb5ca4
