@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35870
-- when: 2026-05-03T16:59:02Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35871
+- when: 2026-05-03T18:57:52Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 56f3d2ca45a87bccb642aee03d4e390dd40bcf96e0efbff4bfdc5d698bf2b2c2
+- message: Fix duplicate push notification delivery in API gateway
+- checksum: 34bc842555a7a20afc518c671f8dceedc1a8242c6253b4b4c3b50cdee8d54fcb
