@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35869
-- when: 2026-05-03T16:26:58Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35870
+- when: 2026-05-03T16:59:02Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail for multi-tenant path
-- checksum: b767c56de74451082a05c9425e28cb07b1e4772b7e3780130e43f40c05ec814b
+- kind: fix
+- message: Fix export job memory spike on large tenants
+- checksum: 56f3d2ca45a87bccb642aee03d4e390dd40bcf96e0efbff4bfdc5d698bf2b2c2
