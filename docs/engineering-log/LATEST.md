@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35889
-- when: 2026-05-04T09:24:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35890
+- when: 2026-05-04T11:52:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants in API gateway
-- checksum: 4b4255e2265b302ded80ed31a626617d114f94aabf7b6a4c1ac95ca120f29dbc
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: 8200b2d02445b5560330263d1c91bce27585ba6bc59d7156e0b9af72fb1b7839
