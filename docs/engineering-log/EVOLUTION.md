@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35911 / 37897
+Progress: 35912 / 37897
 
-- `2026-05-03T19:24:17Z` — **Noah Okonkwo**: Shard audit log partitions by month across packages
 - `2026-05-03T20:39:25Z` — **Grace Osei**: refactor: Consolidate entitlement checks across modules after incident review
 - `2026-05-03T20:58:14Z` — **Marcus Webb**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2026-05-04T00:10:17Z` — **Diego Alvarez**: Align semantic version to 4.0.0 with better error codes
@@ -44,3 +43,4 @@ Progress: 35911 / 37897
 - `2026-05-04T19:29:02Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants
 - `2026-05-04T20:31:15Z` — **Leo Petrov**: Fix export job memory spike on large tenants in API gateway
 - `2026-05-04T21:09:08Z` — **Sofia Park**: fix: Fix mobile deep-link auth redirect (#9911)
+- `2026-05-04T22:39:40Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
