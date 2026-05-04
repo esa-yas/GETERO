@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35899
-- when: 2026-05-04T15:41:34Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35900
+- when: 2026-05-04T16:02:39Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process for multi-tenant path
-- checksum: 71c97dae7c09195a422931f8a2a5a5f26880246dc9f69fd43f66cc849a4309aa
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#9900)
+- checksum: 0596d932f2e4aef9516a67840a78c8c2149679d90749d586a9d16bdeaae26feb
