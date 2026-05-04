@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35892
-- when: 2026-05-04T13:05:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35893
+- when: 2026-05-04T13:24:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile after incident review
-- checksum: 29623d1463b6656ec5d277493673dbf9a5e73e15f950461dc9bfd9d20c684fa6
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout after incident review
+- checksum: d97089b681ac01276081cc0e5da2de1c4937af6f21b1f93263e374836dc5a3c5
