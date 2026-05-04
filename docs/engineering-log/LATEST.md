@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35882
-- when: 2026-05-04T04:17:43Z
+- commit_index: 35883
+- when: 2026-05-04T06:15:29Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice in API gateway
-- checksum: 5096a8e093a1d2d8c9bc2b76ea2ac73c4987f142fc7a287a7d5fe922f73ffe79
+- kind: test
+- message: Expand security regression pack for RBAC in API gateway
+- checksum: 7651b39b87a63f12d9bf1c6fd9789fd2b7051c23da9be4a134da27339b60dee9
