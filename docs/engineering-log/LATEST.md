@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35891
-- when: 2026-05-04T11:59:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35892
+- when: 2026-05-04T13:05:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation in API gateway
-- checksum: d40f4f1173c736be83bde476acec57bcb6391c226a9d28b93c2783280082fd61
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 29623d1463b6656ec5d277493673dbf9a5e73e15f950461dc9bfd9d20c684fa6
