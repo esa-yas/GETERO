@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35881
-- when: 2026-05-04T04:14:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35882
+- when: 2026-05-04T04:17:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants behind feature flag
-- checksum: 3ca0285699390410db2e1f2725494e60042bf48676a8b0403d37648b65032532
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice in API gateway
+- checksum: 5096a8e093a1d2d8c9bc2b76ea2ac73c4987f142fc7a287a7d5fe922f73ffe79
