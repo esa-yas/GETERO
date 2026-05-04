@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35883
-- when: 2026-05-04T06:15:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35884
+- when: 2026-05-04T07:13:49Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC in API gateway
-- checksum: 7651b39b87a63f12d9bf1c6fd9789fd2b7051c23da9be4a134da27339b60dee9
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: d89cc3993cb65b300345bb6fd289df21957943fea98c283207a879894db7f124

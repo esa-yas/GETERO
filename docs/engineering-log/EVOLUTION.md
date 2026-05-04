@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35883 / 37897
+Progress: 35884 / 37897
 
-- `2026-05-01T19:00:11Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect for multi-tenant path
 - `2026-05-01T19:03:50Z` — **Theo Martin**: test: Add e2e smoke for production compose profile for multi-tenant path
 - `2026-05-01T19:25:55Z` — **Kai Nakamura**: Add enterprise SCIM user provisioning stub
 - `2026-05-01T19:31:17Z` — **Leo Petrov**: Add chaos suite for redis failover path for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35883 / 37897
 - `2026-05-04T04:14:59Z` — **Leo Petrov**: Fix export job memory spike on large tenants behind feature flag
 - `2026-05-04T04:17:43Z` — **Marcus Webb**: docs: Clarify simulated timeline educational notice in API gateway
 - `2026-05-04T06:15:29Z` — **Marcus Webb**: Expand security regression pack for RBAC in API gateway
+- `2026-05-04T07:13:49Z` — **Elena Rossi**: Update changelog for 4.0 mature release
