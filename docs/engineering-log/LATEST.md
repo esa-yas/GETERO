@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35900
-- when: 2026-05-04T16:02:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35901
+- when: 2026-05-04T16:06:41Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout (#9900)
-- checksum: 0596d932f2e4aef9516a67840a78c8c2149679d90749d586a9d16bdeaae26feb
+- kind: perf
+- message: Optimize large-tenant CRM export streaming after incident review
+- checksum: 0de27717656dcc52dd62b014fbfe6f3f41ba418985fe9b1e0bf1ae78502ae4c7
