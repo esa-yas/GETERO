@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35880
-- when: 2026-05-04T04:06:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35881
+- when: 2026-05-04T04:14:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide behind feature flag
-- checksum: c010f6e41c9a4cd3486eb676498d3e7f0b800344d8645561ed3409dee5708635
+- kind: fix
+- message: Fix export job memory spike on large tenants behind feature flag
+- checksum: 3ca0285699390410db2e1f2725494e60042bf48676a8b0403d37648b65032532
