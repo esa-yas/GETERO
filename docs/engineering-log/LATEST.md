@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35895
-- when: 2026-05-04T14:15:58Z
+- commit_index: 35896
+- when: 2026-05-04T14:22:09Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage with better error codes
-- checksum: 4ff2d61189d360422d27348f69d4c2d806af2d997b604bca0132bc25ef650962
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 44d527b34e26e4fab7670da5dab5bbc0812d3ba80c5dddb06a7c683c63b4c3f4
