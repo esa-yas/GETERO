@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35890
-- when: 2026-05-04T11:52:59Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35891
+- when: 2026-05-04T11:59:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: 8200b2d02445b5560330263d1c91bce27585ba6bc59d7156e0b9af72fb1b7839
+- message: security: Enforce step-up auth for role elevation in API gateway
+- checksum: d40f4f1173c736be83bde476acec57bcb6391c226a9d28b93c2783280082fd61
