@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35898
-- when: 2026-05-04T15:37:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35899
+- when: 2026-05-04T15:41:34Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: 1039e3e2d1e1048525cef05950e9d8dbd645e938a48c876c121f59159326679a
+- message: Document mobile release signing process for multi-tenant path
+- checksum: 71c97dae7c09195a422931f8a2a5a5f26880246dc9f69fd43f66cc849a4309aa
