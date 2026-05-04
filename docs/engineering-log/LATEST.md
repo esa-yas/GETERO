@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35906
-- when: 2026-05-04T18:07:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35907
+- when: 2026-05-04T18:19:47Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost
-- checksum: faaef8363ec63a6ef5c9766a8436932e55fd52d87fb652bf50217bc15aa76720
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: 6c85acb1b860b05b52bf167906eb6835b7a891f02499815bf7c2063065f51472
