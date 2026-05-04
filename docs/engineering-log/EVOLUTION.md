@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35885 / 37897
+Progress: 35886 / 37897
 
-- `2026-05-01T19:25:55Z` — **Kai Nakamura**: Add enterprise SCIM user provisioning stub
 - `2026-05-01T19:31:17Z` — **Leo Petrov**: Add chaos suite for redis failover path for multi-tenant path
 - `2026-05-01T22:19:19Z` — **Diego Alvarez**: Add mobile offline cache for task boards behind feature flag
 - `2026-05-02T04:05:23Z` — **Diego Alvarez**: Update changelog for 4.0 mature release for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 35885 / 37897
 - `2026-05-04T06:15:29Z` — **Marcus Webb**: Expand security regression pack for RBAC in API gateway
 - `2026-05-04T07:13:49Z` — **Elena Rossi**: Update changelog for 4.0 mature release
 - `2026-05-04T07:38:04Z` — **Kai Nakamura**: feat: Add session device management policies
+- `2026-05-04T08:06:26Z` — **Leo Petrov**: feat: Add chaos testing hooks for notification bus
