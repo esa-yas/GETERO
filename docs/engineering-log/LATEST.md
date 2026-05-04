@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35909
-- when: 2026-05-04T19:29:02Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35910
+- when: 2026-05-04T20:31:15Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 5dafcc0869e2c391cdcb3061519f2a8ffb5dc444518c4a152e53ef22482836c9
+- message: Fix export job memory spike on large tenants in API gateway
+- checksum: fb6aba50c3f72e4f1e7401b04c195d09c095d653b6f678dc5f332546d301ed7b
