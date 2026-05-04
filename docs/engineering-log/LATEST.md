@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35905
-- when: 2026-05-04T17:49:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 35906
+- when: 2026-05-04T18:07:27Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: b6dd8a594fee7411e73c5dc031400f79949308d8a6aefe8fc3896d0a03e652bf
+- kind: perf
+- message: perf: Reduce mobile startup frame cost
+- checksum: faaef8363ec63a6ef5c9766a8436932e55fd52d87fb652bf50217bc15aa76720
