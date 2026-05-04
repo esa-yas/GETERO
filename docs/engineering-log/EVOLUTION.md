@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35897 / 37897
+Progress: 35898 / 37897
 
-- `2026-05-03T00:24:35Z` — **Jonah Blake**: Add enterprise SCIM user provisioning stub across packages
 - `2026-05-03T04:44:23Z` — **Riley Brooks**: Refresh dependency audit suppressions across packages
 - `2026-05-03T05:03:06Z` — **Leo Petrov**: chore: Update CODEOWNERS for mobile team behind feature flag
 - `2026-05-03T05:07:31Z` — **Elena Rossi**: feat: Add multi-region failover documentation
@@ -44,3 +43,4 @@ Progress: 35897 / 37897
 - `2026-05-04T14:15:58Z` — **Amira Hassan**: security: Rotate example secrets and document vault usage with better error codes
 - `2026-05-04T14:22:09Z` — **Amira Hassan**: fix: Fix animation jank on analytics charts
 - `2026-05-04T14:33:35Z` — **Leo Petrov**: Clarify simulated timeline educational notice behind feature flag
+- `2026-05-04T15:37:07Z` — **Jonah Blake**: Update changelog for 4.0 mature release
