@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35927 / 37897
+Progress: 35928 / 37897
 
-- `2026-05-04T09:17:47Z` — **Leo Petrov**: Add advanced SSO OIDC enterprise mappings
 - `2026-05-04T09:24:55Z` — **Kai Nakamura**: Fix export job memory spike on large tenants in API gateway
 - `2026-05-04T11:52:59Z` — **Jonah Blake**: security: Enforce step-up auth for role elevation
 - `2026-05-04T11:59:21Z` — **Diego Alvarez**: security: Enforce step-up auth for role elevation in API gateway
@@ -44,3 +43,4 @@ Progress: 35927 / 37897
 - `2026-05-05T14:37:08Z` — **Diego Alvarez**: Fix animation jank on analytics charts
 - `2026-05-05T15:23:17Z` — **Diego Alvarez**: feat: Add multi-region failover documentation
 - `2026-05-05T15:44:29Z` — **Sofia Park**: perf: Improve CDN cache headers for web assets across packages
+- `2026-05-05T16:39:23Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes in API gateway
