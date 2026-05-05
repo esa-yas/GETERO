@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35937 / 37897
+Progress: 35938 / 37897
 
-- `2026-05-04T15:37:07Z` — **Jonah Blake**: Update changelog for 4.0 mature release
 - `2026-05-04T15:41:34Z` — **Diego Alvarez**: Document mobile release signing process for multi-tenant path
 - `2026-05-04T16:02:39Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout (#9900)
 - `2026-05-04T16:06:41Z` — **Priya Nair**: Optimize large-tenant CRM export streaming after incident review
@@ -44,3 +43,4 @@ Progress: 35937 / 37897
 - `2026-05-05T19:55:46Z` — **Theo Martin**: feat: Add session device management policies after incident review
 - `2026-05-05T20:10:16Z` — **Ava Chen**: feat: Add multi-region failover documentation
 - `2026-05-05T20:15:54Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards behind feature flag
+- `2026-05-05T20:17:34Z` — **Theo Martin**: feat: Add Flutter mobile authentication flow across packages
