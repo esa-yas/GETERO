@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35930
-- when: 2026-05-05T17:47:39Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35931
+- when: 2026-05-05T18:29:20Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards with better error codes
-- checksum: a7b61c5636d6519fdd27c9d0b9f655df0cc9704e93305003ce8c152393e30ad9
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: ba6d1ae5163d40c76e0325c85c817a1825413d1edbf7299e16687c57b24b8cdf
