@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35919
-- when: 2026-05-05T10:55:48Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35920
+- when: 2026-05-05T13:04:33Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints with better error codes
-- checksum: c3eccb2fc6ec4c8e44dfafe207989e87628a4db0c6a44bf8c0153bc7b4c0f926
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 0fb740d354ac551dc15850481884bba5a13aace4410be60bca5c44664b18307f

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35919 / 37897
+Progress: 35920 / 37897
 
-- `2026-05-04T04:06:08Z` — **Jonah Blake**: Finalize production readiness guide behind feature flag
 - `2026-05-04T04:14:59Z` — **Leo Petrov**: Fix export job memory spike on large tenants behind feature flag
 - `2026-05-04T04:17:43Z` — **Marcus Webb**: docs: Clarify simulated timeline educational notice in API gateway
 - `2026-05-04T06:15:29Z` — **Marcus Webb**: Expand security regression pack for RBAC in API gateway
@@ -44,3 +43,4 @@ Progress: 35919 / 37897
 - `2026-05-05T10:00:53Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads for multi-tenant path
 - `2026-05-05T10:17:03Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes
 - `2026-05-05T10:55:48Z` — **Diego Alvarez**: Upgrade Flutter SDK constraints with better error codes
+- `2026-05-05T13:04:33Z` — **Priya Nair**: Expand security regression pack for RBAC
