@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35940
-- when: 2026-05-05T20:41:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35941
+- when: 2026-05-05T21:19:34Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout (#9940)
-- checksum: 01aa178ed2ece4621523c41b2909ca86327a617755cdaae30be0e783b42c9ad6
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan behind feature flag
+- checksum: b6826e996b061509b692b343854042d8db8353719a12ab7cfe22e4866d15d210

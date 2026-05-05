@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35940 / 37897
+Progress: 35941 / 37897
 
-- `2026-05-04T16:06:41Z` — **Priya Nair**: Optimize large-tenant CRM export streaming after incident review
 - `2026-05-04T17:20:50Z` — **Grace Osei**: test: Add chaos suite for redis failover path across packages
 - `2026-05-04T17:20:51Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2026-05-04T17:41:14Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile
@@ -44,3 +43,4 @@ Progress: 35940 / 37897
 - `2026-05-05T20:17:34Z` — **Theo Martin**: feat: Add Flutter mobile authentication flow across packages
 - `2026-05-05T20:25:16Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
 - `2026-05-05T20:41:21Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout (#9940)
+- `2026-05-05T21:19:34Z` — **Noah Okonkwo**: feat: Add advanced rate limit tiers per plan behind feature flag
