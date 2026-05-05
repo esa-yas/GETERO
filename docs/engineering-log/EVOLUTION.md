@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35933 / 37897
+Progress: 35934 / 37897
 
-- `2026-05-04T13:44:41Z` — **Amira Hassan**: Fix animation jank on analytics charts
 - `2026-05-04T14:15:58Z` — **Amira Hassan**: security: Rotate example secrets and document vault usage with better error codes
 - `2026-05-04T14:22:09Z` — **Amira Hassan**: fix: Fix animation jank on analytics charts
 - `2026-05-04T14:33:35Z` — **Leo Petrov**: Clarify simulated timeline educational notice behind feature flag
@@ -44,3 +43,4 @@ Progress: 35933 / 37897
 - `2026-05-05T18:29:20Z` — **Amira Hassan**: fix: Fix animation jank on analytics charts after incident review
 - `2026-05-05T18:40:45Z` — **Leo Petrov**: Fix duplicate push notification delivery across packages
 - `2026-05-05T19:02:05Z` — **Jonah Blake**: Add certificate PDF render pipeline hooks
+- `2026-05-05T19:15:46Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes with better error codes
