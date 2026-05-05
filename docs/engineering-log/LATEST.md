@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35916
-- when: 2026-05-05T07:55:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 35917
+- when: 2026-05-05T10:00:53Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 12e7a5422ad4eea6f6549ce85d5d05f7a7fc0c966c254348ad4e3e6e71a2d25a
+- kind: security
+- message: security: Add virus-scan hook interface for uploads for multi-tenant path
+- checksum: 19eac526fdc7e25399d76aac8cb237457e4d37a11440fc3b4c167e68549e535f
