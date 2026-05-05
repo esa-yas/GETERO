@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35912
-- when: 2026-05-04T22:39:40Z
+- commit_index: 35913
+- when: 2026-05-05T06:50:09Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: ab3d15b8d0dfcd0ab6d88b957684266b6ec589cde9fe09592dc268c67f6e00b7
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors across packages
+- checksum: 7d2adf9410e28a8e97b3d5a4d601aedeebddb2f5e2578f6b2a598a93e0c45afb
