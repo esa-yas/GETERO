@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35946
-- when: 2026-05-06T04:27:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35947
+- when: 2026-05-06T05:35:44Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 626f662d96e98c1f12995599db22b2d54dc9d0323a46413034cbd9a9a3d7b9fb
+- message: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: 6c3104900b760d7200fa9dd431b875a3e5271b803218f091d6381543d4ec3534
