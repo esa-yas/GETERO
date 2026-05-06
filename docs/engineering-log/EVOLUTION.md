@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35970 / 37897
+Progress: 35971 / 37897
 
-- `2026-05-05T18:29:20Z` — **Amira Hassan**: fix: Fix animation jank on analytics charts after incident review
 - `2026-05-05T18:40:45Z` — **Leo Petrov**: Fix duplicate push notification delivery across packages
 - `2026-05-05T19:02:05Z` — **Jonah Blake**: Add certificate PDF render pipeline hooks
 - `2026-05-05T19:15:46Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 35970 / 37897
 - `2026-05-06T17:57:54Z` — **Sofia Park**: Add production readiness checklist automation
 - `2026-05-06T18:08:40Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery
 - `2026-05-06T18:34:57Z` — **Kai Nakamura**: fix: Fix Flutter secure storage wipe on logout
+- `2026-05-06T18:49:00Z` — **Theo Martin**: Add certificate PDF render pipeline hooks across packages
