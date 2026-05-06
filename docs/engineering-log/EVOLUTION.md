@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35945 / 37897
+Progress: 35946 / 37897
 
-- `2026-05-04T18:07:27Z` — **Noah Okonkwo**: perf: Reduce mobile startup frame cost
 - `2026-05-04T18:19:47Z` — **Kai Nakamura**: docs: Improve operator runbooks for incident response
 - `2026-05-04T18:31:23Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-05-04T19:29:02Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 35945 / 37897
 - `2026-05-06T01:39:22Z` — **Jonah Blake**: Add chaos testing hooks for notification bus (#9943)
 - `2026-05-06T03:24:52Z` — **Theo Martin**: Normalize observability label cardinality after incident review
 - `2026-05-06T04:09:11Z` — **Riley Brooks**: Fix duplicate push notification delivery
+- `2026-05-06T04:27:27Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes
