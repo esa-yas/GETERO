@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35944
-- when: 2026-05-06T03:24:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35945
+- when: 2026-05-06T04:09:11Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality after incident review
-- checksum: 080e4af20bac74034ffb1477ccc359c7302817539608769b0d062b98ee703269
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 5012cab2e01cfbb4ee9726729b5c61c1255b90ac8271e489863a668cc8a9f26a
