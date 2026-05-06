@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35959
-- when: 2026-05-06T11:22:34Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35960
+- when: 2026-05-06T11:45:24Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load
-- checksum: df989eef932286757ff79c65edbbe15aff15cb4a4a1d7514eac99ed72b74acce
+- kind: feat
+- message: Add bulk data export jobs with audit trail for multi-tenant path
+- checksum: 8e4de724a6b438ce3fef35e6c89a58e63d90237b1848b99eb84b489be1796cbe
