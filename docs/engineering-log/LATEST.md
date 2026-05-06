@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35964
-- when: 2026-05-06T14:13:04Z
+- commit_index: 35965
+- when: 2026-05-06T15:36:28Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests across packages
-- checksum: 9ebfbd1303f544ce2690d6759ce1f5efb7ddc2b07494071464dbfb6cd4737e2d
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: dfde3718ab5c214b5f3fc2ca5aef7be11278dcb11aaf53521ae143ba687696e2
