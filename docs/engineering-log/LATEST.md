@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35955
-- when: 2026-05-06T09:34:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35956
+- when: 2026-05-06T09:59:48Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan for multi-tenant path
-- checksum: e638a52af4be2cce602469ddf51a2791d8b22524f6c13707c225a817534df1e9
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 6c4dc8d3afa9f867e3e18897a84e604d029babe16012cf662719f4879cf3e54b

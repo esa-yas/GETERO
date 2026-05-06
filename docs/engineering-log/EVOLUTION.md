@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35955 / 37897
+Progress: 35956 / 37897
 
-- `2026-05-05T07:55:23Z` — **Hannah Lind**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2026-05-05T10:00:53Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads for multi-tenant path
 - `2026-05-05T10:17:03Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes
 - `2026-05-05T10:55:48Z` — **Diego Alvarez**: Upgrade Flutter SDK constraints with better error codes
@@ -44,3 +43,4 @@ Progress: 35955 / 37897
 - `2026-05-06T08:05:50Z` — **Theo Martin**: Shard audit log partitions by month across packages
 - `2026-05-06T09:26:43Z` — **Elena Rossi**: feat: Add advanced rate limit tiers per plan
 - `2026-05-06T09:34:01Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan for multi-tenant path
+- `2026-05-06T09:59:48Z` — **Leo Petrov**: Upgrade Flutter SDK constraints
