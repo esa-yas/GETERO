@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35971
-- when: 2026-05-06T18:49:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35972
+- when: 2026-05-06T19:11:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: feat
-- message: Add certificate PDF render pipeline hooks across packages
-- checksum: 7e6d637741e5cbbe52629c5ab17f53f914df6e3a66812b3d0bd4d19a5a62a9bf
+- message: feat: Add production readiness checklist automation for multi-tenant path
+- checksum: f7aa506b5ae7e92390d9e6fe5ca04e9dcec37eff90e8cf7bf07e9589293a4176
