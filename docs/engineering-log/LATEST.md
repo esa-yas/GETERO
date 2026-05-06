@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35947
-- when: 2026-05-06T05:35:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35948
+- when: 2026-05-06T06:06:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: 6c3104900b760d7200fa9dd431b875a3e5271b803218f091d6381543d4ec3534
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: c48aaa7e1a007dc7da08fc0d5aa5792bab7d1df7d1ab217b1f4a2f4c3debb4f0

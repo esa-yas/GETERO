@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35947 / 37897
+Progress: 35948 / 37897
 
-- `2026-05-04T18:31:23Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-05-04T19:29:02Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants
 - `2026-05-04T20:31:15Z` — **Leo Petrov**: Fix export job memory spike on large tenants in API gateway
 - `2026-05-04T21:09:08Z` — **Sofia Park**: fix: Fix mobile deep-link auth redirect (#9911)
@@ -44,3 +43,4 @@ Progress: 35947 / 37897
 - `2026-05-06T04:09:11Z` — **Riley Brooks**: Fix duplicate push notification delivery
 - `2026-05-06T04:27:27Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes
 - `2026-05-06T05:35:44Z` — **Elena Rossi**: Fix Flutter secure storage wipe on logout with better error codes
+- `2026-05-06T06:06:27Z` — **Leo Petrov**: test: Expand security regression pack for RBAC
