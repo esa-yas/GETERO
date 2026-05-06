@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35942 / 37897
+Progress: 35943 / 37897
 
-- `2026-05-04T17:20:51Z` — **Grace Osei**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2026-05-04T17:41:14Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-05-04T17:49:12Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-05-04T18:07:27Z` — **Noah Okonkwo**: perf: Reduce mobile startup frame cost
@@ -44,3 +43,4 @@ Progress: 35942 / 37897
 - `2026-05-05T20:41:21Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout (#9940)
 - `2026-05-05T21:19:34Z` — **Noah Okonkwo**: feat: Add advanced rate limit tiers per plan behind feature flag
 - `2026-05-06T00:21:51Z` — **Kai Nakamura**: feat: Add mobile AI assistant chat UI
+- `2026-05-06T01:39:22Z` — **Jonah Blake**: Add chaos testing hooks for notification bus (#9943)
