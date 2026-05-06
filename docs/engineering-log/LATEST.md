@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35954
-- when: 2026-05-06T09:26:43Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 35955
+- when: 2026-05-06T09:34:01Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced rate limit tiers per plan
-- checksum: 5bc0c00dc8af28c40143581e4e594c3a481f5a51b9864a773ee6a18300624271
+- message: feat: Add advanced rate limit tiers per plan for multi-tenant path
+- checksum: e638a52af4be2cce602469ddf51a2791d8b22524f6c13707c225a817534df1e9
