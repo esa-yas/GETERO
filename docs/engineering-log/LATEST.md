@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35953
-- when: 2026-05-06T08:05:50Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 35954
+- when: 2026-05-06T09:26:43Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month across packages
-- checksum: 0e9f77afe2c262824ff98217a2e029525a208b565b14cba21356f7c7757d190f
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan
+- checksum: 5bc0c00dc8af28c40143581e4e594c3a481f5a51b9864a773ee6a18300624271
