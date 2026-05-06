@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35965
-- when: 2026-05-06T15:36:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 35966
+- when: 2026-05-06T16:49:11Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: dfde3718ab5c214b5f3fc2ca5aef7be11278dcb11aaf53521ae143ba687696e2
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: 3e28d3bad0c2f5818a3ec5fa43fa56ca2d6ecfda0dfbe1377ce5a4a07ba0bc29
