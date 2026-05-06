@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35973
-- when: 2026-05-06T20:02:34Z
+- commit_index: 35974
+- when: 2026-05-06T20:44:54Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Align semantic version to 4.0.0 in API gateway
-- checksum: 43f0280a5a12f9ec17d67adaa7b9474a88b42d0953124f58f1b5a40a0b0c5054
+- message: Align semantic version to 4.0.0
+- checksum: 81d21f90cf18c48496372aa8b7b1e5cd47b2d076cc5317a25ce745f48c4df3e2

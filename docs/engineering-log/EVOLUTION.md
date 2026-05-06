@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35973 / 37897
+Progress: 35974 / 37897
 
-- `2026-05-05T19:15:46Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-05-05T19:55:46Z` — **Theo Martin**: feat: Add session device management policies after incident review
 - `2026-05-05T20:10:16Z` — **Ava Chen**: feat: Add multi-region failover documentation
 - `2026-05-05T20:15:54Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards behind feature flag
@@ -44,3 +43,4 @@ Progress: 35973 / 37897
 - `2026-05-06T18:49:00Z` — **Theo Martin**: Add certificate PDF render pipeline hooks across packages
 - `2026-05-06T19:11:19Z` — **Diego Alvarez**: feat: Add production readiness checklist automation for multi-tenant path
 - `2026-05-06T20:02:34Z` — **Leo Petrov**: chore: Align semantic version to 4.0.0 in API gateway
+- `2026-05-06T20:44:54Z` — **Leo Petrov**: Align semantic version to 4.0.0
