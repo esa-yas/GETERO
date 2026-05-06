@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35950
-- when: 2026-05-06T07:22:10Z
+- commit_index: 35951
+- when: 2026-05-06T07:32:09Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 40712ebdac9364e92d654a6a120d3e1b71bf7f8b3e67ca3ce0fed221c3978822
+- kind: feat
+- message: feat: Add mobile offline cache for task boards across packages
+- checksum: 2cf993c5e62ce21356e0834ceadc747343cdb57548d3d3c5c48ef6af004fc99a
