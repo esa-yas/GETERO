@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35979
-- when: 2026-05-07T06:14:12Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35980
+- when: 2026-05-07T07:06:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants (#9979)
-- checksum: 894b38265f8e0c01da159d59a32d31f87fc137fc8b06083fbe3c353e6027b602
+- kind: perf
+- message: Improve CDN cache headers for web assets across packages
+- checksum: ba24efe86ee4a46ba69ff3d6a11cc65cbf91778d24a45c6624b5e332c26e3c3a
