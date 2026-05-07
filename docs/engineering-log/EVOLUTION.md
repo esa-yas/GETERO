@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35984 / 37897
+Progress: 35985 / 37897
 
-- `2026-05-06T04:09:11Z` — **Riley Brooks**: Fix duplicate push notification delivery
 - `2026-05-06T04:27:27Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes
 - `2026-05-06T05:35:44Z` — **Elena Rossi**: Fix Flutter secure storage wipe on logout with better error codes
 - `2026-05-06T06:06:27Z` — **Leo Petrov**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 35984 / 37897
 - `2026-05-07T07:31:17Z` — **Jonah Blake**: perf: Tune connection pools under peak load
 - `2026-05-07T07:52:50Z` — **Kai Nakamura**: Add e2e smoke for production compose profile after incident review
 - `2026-05-07T08:13:03Z` — **Diego Alvarez**: docs: Update changelog for 4.0 mature release
+- `2026-05-07T08:17:20Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks
