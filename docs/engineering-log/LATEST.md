@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35975
-- when: 2026-05-07T00:29:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35976
+- when: 2026-05-07T03:55:29Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: ff42c4a139a82820745189752d6605456767bf5d8790433acc3dc1ef00caf360
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
+- checksum: 2082efb653baddc98a45ab609cddd15401627ae4f270abc66e38a80d50260c2b
