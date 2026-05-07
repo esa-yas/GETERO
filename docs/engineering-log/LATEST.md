@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35977
-- when: 2026-05-07T04:19:46Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 35978
+- when: 2026-05-07T05:20:26Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints after incident review
-- checksum: f391db75a59f3d141d96137233692d6224205cdb1b2c9e9e7505dbfb0d21daa0
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile
+- checksum: ab6d52202e5cbc5d8f678f3d6f8d86e80369171f01ad24c727668084e841fa87
