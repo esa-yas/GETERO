@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35982 / 37897
+Progress: 35983 / 37897
 
-- `2026-05-06T01:39:22Z` — **Jonah Blake**: Add chaos testing hooks for notification bus (#9943)
 - `2026-05-06T03:24:52Z` — **Theo Martin**: Normalize observability label cardinality after incident review
 - `2026-05-06T04:09:11Z` — **Riley Brooks**: Fix duplicate push notification delivery
 - `2026-05-06T04:27:27Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 35982 / 37897
 - `2026-05-07T07:06:39Z` — **Sofia Park**: Improve CDN cache headers for web assets across packages
 - `2026-05-07T07:24:33Z` — **Amira Hassan**: chore: Upgrade Flutter SDK constraints with better error codes
 - `2026-05-07T07:31:17Z` — **Jonah Blake**: perf: Tune connection pools under peak load
+- `2026-05-07T07:52:50Z` — **Kai Nakamura**: Add e2e smoke for production compose profile after incident review

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35982
-- when: 2026-05-07T07:31:17Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 35983
+- when: 2026-05-07T07:52:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: a5c1aa0c7c44062616b98c4a7decf692107fb2d8fc7acbc72dc7af53a24d19f8
+- kind: test
+- message: Add e2e smoke for production compose profile after incident review
+- checksum: 92d798b6d86358a23b7ba2c88985963f4277d27f35d19c6795c797e06404f76c
