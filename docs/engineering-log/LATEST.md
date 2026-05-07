@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35978
-- when: 2026-05-07T05:20:26Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35979
+- when: 2026-05-07T06:14:12Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: ab6d52202e5cbc5d8f678f3d6f8d86e80369171f01ad24c727668084e841fa87
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants (#9979)
+- checksum: 894b38265f8e0c01da159d59a32d31f87fc137fc8b06083fbe3c353e6027b602

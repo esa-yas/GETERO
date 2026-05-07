@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35978 / 37897
+Progress: 35979 / 37897
 
-- `2026-05-05T20:25:16Z` — **Sofia Park**: test: Add e2e smoke for production compose profile
 - `2026-05-05T20:41:21Z` — **Sofia Park**: Fix Flutter secure storage wipe on logout (#9940)
 - `2026-05-05T21:19:34Z` — **Noah Okonkwo**: feat: Add advanced rate limit tiers per plan behind feature flag
 - `2026-05-06T00:21:51Z` — **Kai Nakamura**: feat: Add mobile AI assistant chat UI
@@ -44,3 +43,4 @@ Progress: 35978 / 37897
 - `2026-05-07T03:55:29Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
 - `2026-05-07T04:19:46Z` — **Diego Alvarez**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-05-07T05:20:26Z` — **Kai Nakamura**: refactor: Deduplicate shared DTO packages for mobile
+- `2026-05-07T06:14:12Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants (#9979)
