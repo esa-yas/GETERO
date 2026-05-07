@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 35992 / 37897
+Progress: 35993 / 37897
 
-- `2026-05-06T08:05:50Z` — **Theo Martin**: Shard audit log partitions by month across packages
 - `2026-05-06T09:26:43Z` — **Elena Rossi**: feat: Add advanced rate limit tiers per plan
 - `2026-05-06T09:34:01Z` — **Sofia Park**: feat: Add advanced rate limit tiers per plan for multi-tenant path
 - `2026-05-06T09:59:48Z` — **Leo Petrov**: Upgrade Flutter SDK constraints
@@ -44,3 +43,4 @@ Progress: 35992 / 37897
 - `2026-05-07T11:35:27Z` — **Riley Brooks**: Enforce step-up auth for role elevation behind feature flag
 - `2026-05-07T13:04:44Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions
 - `2026-05-07T13:22:42Z` — **Elena Rossi**: Refresh dependency audit suppressions
+- `2026-05-07T13:58:47Z` — **Riley Brooks**: Add Flutter mobile authentication flow with better error codes
