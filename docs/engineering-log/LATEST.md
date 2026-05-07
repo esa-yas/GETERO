@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35974
-- when: 2026-05-06T20:44:54Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 35975
+- when: 2026-05-07T00:29:08Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: 81d21f90cf18c48496372aa8b7b1e5cd47b2d076cc5317a25ce745f48c4df3e2
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: ff42c4a139a82820745189752d6605456767bf5d8790433acc3dc1ef00caf360
