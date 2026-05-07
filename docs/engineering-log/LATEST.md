@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35990
-- when: 2026-05-07T11:35:27Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35991
+- when: 2026-05-07T13:04:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation behind feature flag
-- checksum: f149935e3c013c475ae2164d90c0f3ac1be344f22715f4739c72d544af81c8af
+- kind: chore
+- message: chore: Refresh dependency audit suppressions
+- checksum: 25e2cb3bd2cf1dfe733fb5141e14f8fccf3e75295fec5492373be5efcea9b229
