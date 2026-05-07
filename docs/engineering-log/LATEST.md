@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35993
-- when: 2026-05-07T13:58:47Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 35994
+- when: 2026-05-07T17:18:15Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow with better error codes
-- checksum: a5b85c98044f73a95637f24dd28f416bb8f58daf0d422e4f76c1012e827aabe7
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 1c7c36b075589f677ba757fd29da41a278809b686d5618cb94b1f2d0f903dd77
