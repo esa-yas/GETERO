@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35985
-- when: 2026-05-07T08:17:20Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 35986
+- when: 2026-05-07T10:06:27Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 3dd5ec2faa577622d7b5d75d73d36f30195219b5de80ffc6cf3f72a75c430975
+- kind: docs
+- message: Finalize production readiness guide across packages
+- checksum: d7e9cf417a45d7a56d8251d5fa2f49ea923b3d88fe698ff0e86b35a9f3e564f7
