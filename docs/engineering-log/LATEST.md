@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35987
-- when: 2026-05-07T10:29:04Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 35988
+- when: 2026-05-07T11:06:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus across packages
-- checksum: e12cca286134cf774416302772f5453ad290609a99840f7d9a6f5eba4a25dded
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: 13001cf60088aa57580959ce6162c70e3a00e6a27c8abfd11ff56396aa60610c
