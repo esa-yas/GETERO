@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35986
-- when: 2026-05-07T10:06:27Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35987
+- when: 2026-05-07T10:29:04Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide across packages
-- checksum: d7e9cf417a45d7a56d8251d5fa2f49ea923b3d88fe698ff0e86b35a9f3e564f7
+- kind: feat
+- message: Add chaos testing hooks for notification bus across packages
+- checksum: e12cca286134cf774416302772f5453ad290609a99840f7d9a6f5eba4a25dded
