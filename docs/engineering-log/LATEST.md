@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35980
-- when: 2026-05-07T07:06:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 35981
+- when: 2026-05-07T07:24:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets across packages
-- checksum: ba24efe86ee4a46ba69ff3d6a11cc65cbf91778d24a45c6624b5e332c26e3c3a
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints with better error codes
+- checksum: 54c09d12cce0e995952972d7a844b0b35b647b9be2bc6efc40ee13449b2559d9
