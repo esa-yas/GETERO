@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36005
-- when: 2026-05-08T07:36:49Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36006
+- when: 2026-05-08T07:41:10Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 242a89fbb5d5595e8d444d5d19f4d4a72e790e648d576221fc153a054e35a7ba
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: cfe3db08b929bd49d2e0edb93907c6a0024739a065251ee2c2653612d810e059
