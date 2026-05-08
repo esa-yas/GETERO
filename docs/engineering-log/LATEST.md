@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36001
-- when: 2026-05-08T04:14:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36002
+- when: 2026-05-08T07:02:06Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 2121f2ddcb348b8149a4e79df30273938ef127e3e219846e5d30bfec98c46578
+- kind: refactor
+- message: Consolidate entitlement checks across modules behind feature flag
+- checksum: 4777f259a45518b3ad01ca398a79a315ee1d4da3d87964cdbcd94ba5ee5d6ae6
