@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36024
-- when: 2026-05-08T21:19:41Z
+- commit_index: 36025
+- when: 2026-05-08T21:28:42Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration (#1024)
-- checksum: 0c23eae38471003300136c8c7daca158077428892c35a20efbe318bf7d0d5759
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: dc3eaa884b4050531d57a416c8dfe004e71edc8197dbf65ec96f9ce54857d084
