@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 35999
-- when: 2026-05-08T00:21:35Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36000
+- when: 2026-05-08T03:39:15Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: 373a2fbc66e66c9e3ac7e325d143ca9fc39fb35d71583aacba120dba1fea6775
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: b70cbe3bfa8dbec1026eb05c8bce3fa3d5aa4dc25f7b377793b7cc7983f172a7
