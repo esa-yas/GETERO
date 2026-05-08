@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36012 / 37897
+Progress: 36013 / 37897
 
-- `2026-05-06T20:02:34Z` — **Leo Petrov**: chore: Align semantic version to 4.0.0 in API gateway
 - `2026-05-06T20:44:54Z` — **Leo Petrov**: Align semantic version to 4.0.0
 - `2026-05-07T00:29:08Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets for multi-tenant path
 - `2026-05-07T03:55:29Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile behind feature flag
@@ -44,3 +43,4 @@ Progress: 36012 / 37897
 - `2026-05-08T11:08:42Z` — **Hannah Lind**: test: Expand security regression pack for RBAC after incident review
 - `2026-05-08T11:43:48Z` — **Theo Martin**: Add e2e smoke for production compose profile behind feature flag
 - `2026-05-08T11:47:03Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub in API gateway
+- `2026-05-08T12:21:06Z` — **Noah Okonkwo**: Add advanced SSO OIDC enterprise mappings with better error codes
