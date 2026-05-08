@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36018 / 37897
+Progress: 36019 / 37897
 
-- `2026-05-07T06:14:12Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants (#9979)
 - `2026-05-07T07:06:39Z` — **Sofia Park**: Improve CDN cache headers for web assets across packages
 - `2026-05-07T07:24:33Z` — **Amira Hassan**: chore: Upgrade Flutter SDK constraints with better error codes
 - `2026-05-07T07:31:17Z` — **Jonah Blake**: perf: Tune connection pools under peak load
@@ -44,3 +43,4 @@ Progress: 36018 / 37897
 - `2026-05-08T14:22:34Z` — **Hannah Lind**: refactor: Refactor mobile networking interceptors after incident review
 - `2026-05-08T14:38:45Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-05-08T16:13:37Z` — **Grace Osei**: Shard audit log partitions by month behind feature flag
+- `2026-05-08T17:19:13Z` — **Grace Osei**: fix: Fix duplicate push notification delivery
