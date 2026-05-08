@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36028 / 37897
+Progress: 36029 / 37897
 
-- `2026-05-07T11:06:57Z` — **Riley Brooks**: feat: Add session device management policies with better error codes
 - `2026-05-07T11:35:27Z` — **Riley Brooks**: Enforce step-up auth for role elevation behind feature flag
 - `2026-05-07T13:04:44Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions
 - `2026-05-07T13:22:42Z` — **Elena Rossi**: Refresh dependency audit suppressions
@@ -44,3 +43,4 @@ Progress: 36028 / 37897
 - `2026-05-08T22:52:57Z` — **Theo Martin**: feat: Add AI automation agent orchestration for multi-tenant path
 - `2026-05-08T23:02:05Z` — **Grace Osei**: feat: Add advanced SSO OIDC enterprise mappings in API gateway
 - `2026-05-08T23:05:31Z` — **Priya Nair**: Add contract tests for SCIM endpoints after incident review
+- `2026-05-08T23:16:26Z` — **Marcus Webb**: Update changelog for 4.0 mature release (#1029)

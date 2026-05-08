@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36028
-- when: 2026-05-08T23:05:31Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36029
+- when: 2026-05-08T23:16:26Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints after incident review
-- checksum: cf23d5751394ff5412f4780575817cb1124daf309c34a326a896466c4ad477b1
+- kind: docs
+- message: Update changelog for 4.0 mature release (#1029)
+- checksum: 9039c58d41b09ede10d11dc2c18d69248670f2f339e8699eba8dbba90e0e8bb4
