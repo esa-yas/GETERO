@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36020
-- when: 2026-05-08T18:07:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36021
+- when: 2026-05-08T19:25:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 7f52aa85a4c1cd38f7fea3082aad4390701071e6316d098b6be14218b7df8001
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#1021)
+- checksum: d67d036c3159127172e6e1a80429637d0d7d2a1ff6e85ddeb234970a9be42fff
