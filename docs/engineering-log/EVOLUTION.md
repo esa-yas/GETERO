@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36002 / 37897
+Progress: 36003 / 37897
 
-- `2026-05-06T14:12:53Z` — **Theo Martin**: test: Add e2e smoke for production compose profile with better error codes
 - `2026-05-06T14:13:04Z` — **Noah Okonkwo**: security: Strengthen tenant isolation integration tests across packages
 - `2026-05-06T15:36:28Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub
 - `2026-05-06T16:49:11Z` — **Jonah Blake**: Add contract tests for SCIM endpoints
@@ -44,3 +43,4 @@ Progress: 36002 / 37897
 - `2026-05-08T03:39:15Z` — **Sofia Park**: docs: Finalize production readiness guide
 - `2026-05-08T04:14:21Z` — **Sofia Park**: chore: Bump infrastructure base images
 - `2026-05-08T07:02:06Z` — **Leo Petrov**: Consolidate entitlement checks across modules behind feature flag
+- `2026-05-08T07:02:13Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout

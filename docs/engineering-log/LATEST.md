@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36002
-- when: 2026-05-08T07:02:06Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36003
+- when: 2026-05-08T07:02:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules behind feature flag
-- checksum: 4777f259a45518b3ad01ca398a79a315ee1d4da3d87964cdbcd94ba5ee5d6ae6
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 9a90b221e9cace79bd073e9770589bb14335b5d4d32ed1ef939fc65e968ad954
