@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36016 / 37897
+Progress: 36017 / 37897
 
-- `2026-05-07T04:19:46Z` — **Diego Alvarez**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-05-07T05:20:26Z` — **Kai Nakamura**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-05-07T06:14:12Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants (#9979)
 - `2026-05-07T07:06:39Z` — **Sofia Park**: Improve CDN cache headers for web assets across packages
@@ -44,3 +43,4 @@ Progress: 36016 / 37897
 - `2026-05-08T13:27:10Z` — **Hannah Lind**: Fix mobile deep-link auth redirect
 - `2026-05-08T13:51:38Z` — **Elena Rossi**: feat: Add customer success health scores behind feature flag
 - `2026-05-08T14:22:34Z` — **Hannah Lind**: refactor: Refactor mobile networking interceptors after incident review
+- `2026-05-08T14:38:45Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes in API gateway
