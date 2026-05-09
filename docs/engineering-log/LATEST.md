@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36036
-- when: 2026-05-09T17:52:17Z
+- commit_index: 36037
+- when: 2026-05-09T19:09:05Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide in API gateway
-- checksum: 7c986ac020cda3cef95acf0ca867183872f426ae35fd1ce96e6c768419bbff83
+- kind: security
+- message: Patch dependency CVE in auth crypto stack behind feature flag
+- checksum: ab8e37e71a7323ca5929c59ba318732e35c77f70e973e7f433acf449d6350438
