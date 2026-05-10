@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36038
-- when: 2026-05-10T04:00:50Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36039
+- when: 2026-05-10T08:31:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 39a8d943b26dcaf280e890f77d02c88777f1b61e6444eedd20360cc35aa7b897
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: b2e729f4eec8da05ff6c95f029876b6f40da7fac5051ce385984113244e9d553
