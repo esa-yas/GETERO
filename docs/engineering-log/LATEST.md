@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36043
-- when: 2026-05-10T14:24:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36044
+- when: 2026-05-10T14:25:58Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 023774e5e7bb90f85909553441ee8cf038e3b244afd55e25ac084bfc017db1fe
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: ecb635fa172b203a9c60ec4a9e8a45701598d7cafee75fa7a98ad4a3933b1ded
