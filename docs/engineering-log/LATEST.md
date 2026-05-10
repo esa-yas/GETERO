@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36045
-- when: 2026-05-10T14:44:11Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36046
+- when: 2026-05-10T16:09:25Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide
-- checksum: 15e1ebb39757f08d5a2b7ea537de65137cc98d8cbd94d68c2448890d057be6cb
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 3feeca783603ce985344799c3b5b766e4f0cda20ff8ce40ba83e9e71a738d591
