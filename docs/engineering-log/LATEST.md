@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36039
-- when: 2026-05-10T08:31:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36040
+- when: 2026-05-10T10:06:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: b2e729f4eec8da05ff6c95f029876b6f40da7fac5051ce385984113244e9d553
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: c21305630a223a698c73e16edb270ce6b8f9436675d94273b1635d3352fedf3d
