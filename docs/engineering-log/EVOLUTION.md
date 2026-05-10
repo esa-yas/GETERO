@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36040 / 37897
+Progress: 36041 / 37897
 
-- `2026-05-08T04:14:21Z` — **Sofia Park**: chore: Bump infrastructure base images
 - `2026-05-08T07:02:06Z` — **Leo Petrov**: Consolidate entitlement checks across modules behind feature flag
 - `2026-05-08T07:02:13Z` — **Grace Osei**: fix: Fix Flutter secure storage wipe on logout
 - `2026-05-08T07:13:58Z` — **Leo Petrov**: Add customer success health scores (#1004)
@@ -44,3 +43,4 @@ Progress: 36040 / 37897
 - `2026-05-10T04:00:50Z` — **Elena Rossi**: Document mobile release signing process
 - `2026-05-10T08:31:04Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants across packages
 - `2026-05-10T10:06:31Z` — **Leo Petrov**: Add multi-region failover documentation for multi-tenant path
+- `2026-05-10T12:47:20Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes
