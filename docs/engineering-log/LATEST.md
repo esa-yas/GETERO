@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36037
-- when: 2026-05-09T19:09:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36038
+- when: 2026-05-10T04:00:50Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack behind feature flag
-- checksum: ab8e37e71a7323ca5929c59ba318732e35c77f70e973e7f433acf449d6350438
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 39a8d943b26dcaf280e890f77d02c88777f1b61e6444eedd20360cc35aa7b897
