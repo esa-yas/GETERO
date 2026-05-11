@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36068
-- when: 2026-05-11T15:52:08Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36069
+- when: 2026-05-11T15:57:20Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints behind feature flag
-- checksum: 2bfa97cb232e2d8e7d4c6c6094fe8a105554e76cfce56d9225b5678129ada76c
+- kind: fix
+- message: Fix animation jank on analytics charts across packages
+- checksum: b020dd1fa219ffc825bbf93979fb70b55a194b8cdb88053ddcc43e21e11d4772

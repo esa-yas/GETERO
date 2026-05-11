@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36068 / 37897
+Progress: 36069 / 37897
 
-- `2026-05-08T23:16:26Z` — **Marcus Webb**: Update changelog for 4.0 mature release (#1029)
 - `2026-05-08T23:41:44Z` — **Marcus Webb**: perf: Tune connection pools under peak load for multi-tenant path
 - `2026-05-09T01:27:22Z` — **Leo Petrov**: feat: Add AI automation agent orchestration with better error codes
 - `2026-05-09T14:08:36Z` — **Leo Petrov**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 36068 / 37897
 - `2026-05-11T14:01:15Z` — **Kai Nakamura**: docs: Clarify simulated timeline educational notice in API gateway
 - `2026-05-11T15:15:24Z` — **Marcus Webb**: Add mobile AI assistant chat UI after incident review
 - `2026-05-11T15:52:08Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints behind feature flag
+- `2026-05-11T15:57:20Z` — **Kai Nakamura**: Fix animation jank on analytics charts across packages
