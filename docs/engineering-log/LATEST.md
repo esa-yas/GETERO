@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36052
-- when: 2026-05-11T08:21:11Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36053
+- when: 2026-05-11T08:33:43Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation
-- checksum: 7c6a656996a4bf9f3d6bf9a3b1166c5c7a7e7200fa6cc1c3e65250e7391f8cdc
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 18b9f7846935c1bb3876f0f8e221c82a3873c298a6760c81c7f70ee22bd34ee9
