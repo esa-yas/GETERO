@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36072
-- when: 2026-05-11T18:08:59Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36073
+- when: 2026-05-11T18:49:12Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 6d02419bfea38c89400ddb2c53f0f6c7d0fa813c2c8a453f2a6ddf356005b8a0
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout after incident review
+- checksum: 912fa819568c696ff5452688679324eeeea320db1d23a5693bdfc7495da258af
