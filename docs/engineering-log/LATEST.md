@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36051
-- when: 2026-05-11T08:09:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36052
+- when: 2026-05-11T08:21:11Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 557d6b6a76647f9d5c1660050959881aa5b3e4a86dfc00674e3c8d754ad5115d
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: 7c6a656996a4bf9f3d6bf9a3b1166c5c7a7e7200fa6cc1c3e65250e7391f8cdc
