@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36049
-- when: 2026-05-11T07:25:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36050
+- when: 2026-05-11T08:02:37Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality for multi-tenant path
-- checksum: 340457daf8e2d5d0a41e121021cb5d0a37e4a072dafcbe023e002a891b8e9dbc
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout across packages
+- checksum: c8768b3f6d41e41072cd3078e4a02693bd1c26f841f043b75ccf3ad1353e3d7a

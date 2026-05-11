@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36049 / 37897
+Progress: 36050 / 37897
 
-- `2026-05-08T11:08:42Z` — **Hannah Lind**: test: Expand security regression pack for RBAC after incident review
 - `2026-05-08T11:43:48Z` — **Theo Martin**: Add e2e smoke for production compose profile behind feature flag
 - `2026-05-08T11:47:03Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub in API gateway
 - `2026-05-08T12:21:06Z` — **Noah Okonkwo**: Add advanced SSO OIDC enterprise mappings with better error codes
@@ -44,3 +43,4 @@ Progress: 36049 / 37897
 - `2026-05-11T05:13:53Z` — **Elena Rossi**: Add multi-region failover documentation
 - `2026-05-11T06:51:56Z` — **Amira Hassan**: fix: Fix Flutter secure storage wipe on logout
 - `2026-05-11T07:25:24Z` — **Diego Alvarez**: refactor: Normalize observability label cardinality for multi-tenant path
+- `2026-05-11T08:02:37Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout across packages
