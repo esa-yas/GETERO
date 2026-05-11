@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36048
-- when: 2026-05-11T06:51:56Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36049
+- when: 2026-05-11T07:25:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: a7957c39c558c3546f03e373a10ac2af0932f73ce590ff6d6874b68ab8a47c5b
+- kind: refactor
+- message: refactor: Normalize observability label cardinality for multi-tenant path
+- checksum: 340457daf8e2d5d0a41e121021cb5d0a37e4a072dafcbe023e002a891b8e9dbc
