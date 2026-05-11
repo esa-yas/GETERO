@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36060
-- when: 2026-05-11T11:27:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36061
+- when: 2026-05-11T11:30:22Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub (#1060)
-- checksum: 5a1870237997978ce5da10225b491a684def29c11509b77ea77b56e475f10f0b
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 35df3ba1407ba3f36f7d8e817125dcc0ac1a16f1077ef9db131d1a69d04dbdc5
