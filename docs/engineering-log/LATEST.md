@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36046
-- when: 2026-05-10T16:09:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36047
+- when: 2026-05-11T05:13:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 3feeca783603ce985344799c3b5b766e4f0cda20ff8ce40ba83e9e71a738d591
+- kind: feat
+- message: Add multi-region failover documentation
+- checksum: 18942bbe63c1edfa1a764761e889a8f20a0cbd9678ea1e46bb127826305ea6fb
