@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36062
-- when: 2026-05-11T11:35:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36063
+- when: 2026-05-11T12:24:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints after incident review
-- checksum: 8d4c2bc35dbe2d7d93898b7e51db29ae141ea98720c5b2114d157533605def76
+- kind: feat
+- message: Add customer success health scores behind feature flag
+- checksum: 3b2226b896ac4410a20dc56aa7ab9c3d60a3f0c598c7a0d9d1431fdc4f8a91f1
