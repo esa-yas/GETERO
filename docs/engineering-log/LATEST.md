@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36077
-- when: 2026-05-11T20:34:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36078
+- when: 2026-05-11T20:40:15Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards with better error codes
-- checksum: b159aac749f126ce8b280a5bd32491ca30f9ab5315f170b9eeb00e75c0848646
+- kind: chore
+- message: chore: Refresh dependency audit suppressions after incident review
+- checksum: 99007aa4aefa29a539ef8585f511354968f71092d367d89931719f7e27b7ee64
