@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36056 / 37897
+Progress: 36057 / 37897
 
-- `2026-05-08T14:38:45Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-05-08T16:13:37Z` — **Grace Osei**: Shard audit log partitions by month behind feature flag
 - `2026-05-08T17:19:13Z` — **Grace Osei**: fix: Fix duplicate push notification delivery
 - `2026-05-08T18:07:31Z` — **Grace Osei**: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 36056 / 37897
 - `2026-05-11T08:47:04Z` — **Ava Chen**: feat: Add mobile offline cache for task boards behind feature flag
 - `2026-05-11T09:05:17Z` — **Ava Chen**: test: Add chaos suite for redis failover path for multi-tenant path
 - `2026-05-11T09:18:16Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes with better error codes
+- `2026-05-11T09:32:43Z` — **Kai Nakamura**: Update CODEOWNERS for mobile team after incident review
