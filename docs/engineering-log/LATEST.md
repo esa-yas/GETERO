@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36093
-- when: 2026-05-12T13:02:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36094
+- when: 2026-05-12T13:18:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile for multi-tenant path
-- checksum: 11fb215b04e819a060a8dc74e1ed84d35abb69ba8164f5bcb95f381ad8e20f84
+- kind: test
+- message: Add e2e smoke for production compose profile in API gateway
+- checksum: 2d3d5fa598d33c4fac621bbf6328d416af48ee15a2ff902c44476cb5fceb4b3c
