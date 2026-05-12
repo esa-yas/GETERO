@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36080
-- when: 2026-05-11T22:39:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36081
+- when: 2026-05-12T03:10:53Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 795b6ed797369675067be52af8812fbf8f566227f0b0ae1e921e3507071bffb5
+- kind: test
+- message: test: Expand security regression pack for RBAC behind feature flag
+- checksum: a07cebacda900e202ac43f640d29dc3c9cd6f06bef5ad37e7bc58f0564b1fdaf
