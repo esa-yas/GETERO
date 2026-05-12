@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36100
-- when: 2026-05-12T16:19:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36101
+- when: 2026-05-12T17:34:24Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts in API gateway
-- checksum: 32f48a970fbd518f264f59d294868b872d4d02816ac3f5e4a105b5984fc2e1c2
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: 6a2575b3377ec6edf85b28536175ca2ac75dd7bc3cc69ffcaab8f7566eca5736
