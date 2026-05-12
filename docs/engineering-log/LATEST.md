@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36095
-- when: 2026-05-12T14:38:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36096
+- when: 2026-05-12T14:46:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide (#1095)
-- checksum: fe0f996d91ceba3a663362bdd320bfaaa1efd211f1d7971460b05d1ffc36a058
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: b7e0a20f719cefd0fd064b43aa3e757b86bd606206bb90008bbba95ae216a10e
