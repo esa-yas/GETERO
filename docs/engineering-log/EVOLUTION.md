@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36104 / 37897
+Progress: 36105 / 37897
 
-- `2026-05-11T13:58:30Z` — **Kai Nakamura**: Add advanced rate limit tiers per plan
 - `2026-05-11T14:01:15Z` — **Kai Nakamura**: docs: Clarify simulated timeline educational notice in API gateway
 - `2026-05-11T15:15:24Z` — **Marcus Webb**: Add mobile AI assistant chat UI after incident review
 - `2026-05-11T15:52:08Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints behind feature flag
@@ -44,3 +43,4 @@ Progress: 36104 / 37897
 - `2026-05-12T17:38:13Z` — **Elena Rossi**: chore: Upgrade Flutter SDK constraints across packages
 - `2026-05-12T17:58:22Z` — **Sofia Park**: Fix export job memory spike on large tenants in API gateway
 - `2026-05-12T18:00:54Z` — **Grace Osei**: feat: Add mobile offline cache for task boards in API gateway
+- `2026-05-12T18:06:15Z` — **Grace Osei**: Update changelog for 4.0 mature release with better error codes
