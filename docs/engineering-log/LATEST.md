@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36101
-- when: 2026-05-12T17:34:24Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36102
+- when: 2026-05-12T17:38:13Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: 6a2575b3377ec6edf85b28536175ca2ac75dd7bc3cc69ffcaab8f7566eca5736
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints across packages
+- checksum: 374620497d4095e62a2d5689c87976dede561e27cd625dcac1a4d0ba8750ee09
