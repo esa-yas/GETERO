@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36110
-- when: 2026-05-12T20:55:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36111
+- when: 2026-05-12T22:10:48Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks with better error codes
-- checksum: 6f72c8d151a04b1a35a2f79cc4bace3ff2b3c1dc82480949e4629d2435863cfe
+- kind: chore
+- message: Refresh dependency audit suppressions behind feature flag
+- checksum: e902ba7e56f29f1c8612cd0c4e8453737c7cb9ccbb3f97c80b2bcf887d4acca2
