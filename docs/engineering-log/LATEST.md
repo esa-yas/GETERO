@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36097
-- when: 2026-05-12T15:32:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36098
+- when: 2026-05-12T16:06:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration behind feature flag
-- checksum: 9640cf767e0ace431243db3d41d6b5feccf74bd3ba15736c3a103295e03c386f
+- kind: refactor
+- message: Normalize observability label cardinality
+- checksum: f296b2fd36fcb635d985216ff844b5cbb34cc3df861eaa3906fb138cecc333f6
