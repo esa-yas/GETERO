@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36089
-- when: 2026-05-12T11:13:12Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36090
+- when: 2026-05-12T11:14:30Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 12f94cb16e84502661c6db69a911696841f01083953d07587f7837439bf766ea
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 2fcea2867eb80f752a57bd6315e2588d20adce93f29c50a0624e5dcbbfefe101
