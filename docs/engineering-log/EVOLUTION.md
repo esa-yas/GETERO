@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36088 / 37897
+Progress: 36089 / 37897
 
-- `2026-05-11T07:25:24Z` — **Diego Alvarez**: refactor: Normalize observability label cardinality for multi-tenant path
 - `2026-05-11T08:02:37Z` — **Leo Petrov**: fix: Fix Flutter secure storage wipe on logout across packages
 - `2026-05-11T08:09:23Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect
 - `2026-05-11T08:21:11Z` — **Ava Chen**: Enforce step-up auth for role elevation
@@ -44,3 +43,4 @@ Progress: 36088 / 37897
 - `2026-05-12T07:40:27Z` — **Riley Brooks**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2026-05-12T08:51:58Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-05-12T09:40:17Z` — **Hannah Lind**: feat: Add certificate PDF render pipeline hooks
+- `2026-05-12T11:13:12Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile
