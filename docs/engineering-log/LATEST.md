@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36112
-- when: 2026-05-12T22:26:28Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36113
+- when: 2026-05-12T23:32:52Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation after incident review
-- checksum: 6a34f426b78d19f2c164f756b073bc440f18e6aa96675890e0c45934d7f015a2
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules with better error codes
+- checksum: 301fcc4944978602ff413d0d6d18ad021c448d10be2e40b8c007b53acbfd97e8
