@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36103
-- when: 2026-05-12T17:58:22Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36104
+- when: 2026-05-12T18:00:54Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants in API gateway
-- checksum: a80baf25337cd07d69460289f28233f3c9e30944e4cc7a3f5672cf70ff89af98
+- kind: feat
+- message: feat: Add mobile offline cache for task boards in API gateway
+- checksum: 8c66d449e6bfd616a153ec86856ac459a90773f5ee28d10998779c65a0524380
