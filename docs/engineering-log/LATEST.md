@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36126
-- when: 2026-05-13T10:47:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36127
+- when: 2026-05-13T10:47:18Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow in API gateway
-- checksum: f8516c02a6db1872a86a01c31d97701bf84208885049da52416673177a4c8c34
+- kind: test
+- message: test: Add e2e smoke for production compose profile in API gateway
+- checksum: 8b4d8cd54aaa13d614a7843c338b0156d9248cd4b4dc2790a5b19bb441f6ffdf

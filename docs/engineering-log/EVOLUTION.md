@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36126 / 37897
+Progress: 36127 / 37897
 
-- `2026-05-12T08:51:58Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-05-12T09:40:17Z` — **Hannah Lind**: feat: Add certificate PDF render pipeline hooks
 - `2026-05-12T11:13:12Z` — **Riley Brooks**: test: Add e2e smoke for production compose profile
 - `2026-05-12T11:14:30Z` — **Hannah Lind**: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 36126 / 37897
 - `2026-05-13T09:20:08Z` — **Diego Alvarez**: docs: Improve operator runbooks for incident response behind feature flag
 - `2026-05-13T09:23:36Z` — **Kai Nakamura**: docs: Document mobile release signing process across packages
 - `2026-05-13T10:47:02Z` — **Riley Brooks**: Add Flutter mobile authentication flow in API gateway
+- `2026-05-13T10:47:18Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile in API gateway
