@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36129
-- when: 2026-05-13T11:21:08Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36130
+- when: 2026-05-13T11:26:14Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 1a61262a0daa4c9a95958bc3665c9304e84e1fd0674dd95ef1bd2120d9a0dbf7
+- kind: chore
+- message: Upgrade Flutter SDK constraints (#1130)
+- checksum: 72c3d4f328a65e79cdc6885e05e2e3b26ffd006380c88b7bd51b3b03c6cf44e7

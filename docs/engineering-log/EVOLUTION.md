@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36129 / 37897
+Progress: 36130 / 37897
 
-- `2026-05-12T11:14:30Z` — **Hannah Lind**: Simplify release train documentation structure
 - `2026-05-12T11:23:20Z` — **Hannah Lind**: fix: Fix animation jank on analytics charts
 - `2026-05-12T12:01:30Z` — **Hannah Lind**: Fix duplicate push notification delivery after incident review
 - `2026-05-12T13:02:06Z` — **Elena Rossi**: Deduplicate shared DTO packages for mobile for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36129 / 37897
 - `2026-05-13T10:47:18Z` — **Elena Rossi**: test: Add e2e smoke for production compose profile in API gateway
 - `2026-05-13T10:54:14Z` — **Priya Nair**: Add Flutter widget tests for login brand behind feature flag
 - `2026-05-13T11:21:08Z` — **Grace Osei**: Add certificate PDF render pipeline hooks
+- `2026-05-13T11:26:14Z` — **Sofia Park**: Upgrade Flutter SDK constraints (#1130)
