@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36124 / 37897
+Progress: 36125 / 37897
 
-- `2026-05-12T07:04:54Z` — **Theo Martin**: feat: Add production readiness checklist automation across packages
 - `2026-05-12T07:40:27Z` — **Riley Brooks**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2026-05-12T08:51:58Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-05-12T09:40:17Z` — **Hannah Lind**: feat: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 36124 / 37897
 - `2026-05-13T08:33:46Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2026-05-13T09:03:31Z` — **Kai Nakamura**: fix: Fix mobile deep-link auth redirect
 - `2026-05-13T09:20:08Z` — **Diego Alvarez**: docs: Improve operator runbooks for incident response behind feature flag
+- `2026-05-13T09:23:36Z` — **Kai Nakamura**: docs: Document mobile release signing process across packages
