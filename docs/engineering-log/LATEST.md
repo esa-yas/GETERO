@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36139
-- when: 2026-05-13T16:54:23Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36140
+- when: 2026-05-13T17:12:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 0cbf785b55c76eab73dd0abdcb594f661089a98d68349fbbfdad4efe411e53ad
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: a014f3b67e93a340123ad8b77910a974458e13f4a4c2bd8ca4c934e00a5e262b

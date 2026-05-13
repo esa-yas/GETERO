@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36139 / 37897
+Progress: 36140 / 37897
 
-- `2026-05-12T16:19:40Z` — **Riley Brooks**: Fix animation jank on analytics charts in API gateway
 - `2026-05-12T17:34:24Z` — **Theo Martin**: refactor: Normalize observability label cardinality with better error codes
 - `2026-05-12T17:38:13Z` — **Elena Rossi**: chore: Upgrade Flutter SDK constraints across packages
 - `2026-05-12T17:58:22Z` — **Sofia Park**: Fix export job memory spike on large tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 36139 / 37897
 - `2026-05-13T15:36:42Z` — **Elena Rossi**: feat: Add bulk data export jobs with audit trail
 - `2026-05-13T16:48:00Z` — **Elena Rossi**: Refactor mobile networking interceptors for multi-tenant path
 - `2026-05-13T16:54:23Z` — **Sofia Park**: refactor: Simplify release train documentation structure
+- `2026-05-13T17:12:18Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
