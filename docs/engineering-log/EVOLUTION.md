@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36117 / 37897
+Progress: 36118 / 37897
 
-- `2026-05-11T20:40:15Z` — **Marcus Webb**: chore: Refresh dependency audit suppressions after incident review
 - `2026-05-11T21:14:12Z` — **Riley Brooks**: Add multi-region failover documentation after incident review
 - `2026-05-11T22:39:27Z` — **Priya Nair**: feat: Add Flutter mobile authentication flow
 - `2026-05-12T03:10:53Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC behind feature flag
@@ -44,3 +43,4 @@ Progress: 36117 / 37897
 - `2026-05-13T02:20:27Z` — **Jonah Blake**: Fix duplicate push notification delivery
 - `2026-05-13T03:01:08Z` — **Jonah Blake**: refactor: Simplify release train documentation structure
 - `2026-05-13T05:11:05Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads
+- `2026-05-13T06:12:58Z` — **Theo Martin**: chore: Update CODEOWNERS for mobile team with better error codes

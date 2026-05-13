@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36117
-- when: 2026-05-13T05:11:05Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36118
+- when: 2026-05-13T06:12:58Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: 94b5c9304e0898aabfea08889aa2342b64c8912e31f73e8a69239af5b290971e
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team with better error codes
+- checksum: 4c9cd7fef0b66a6a424ee205beb1691c36109a1f165be1bfb3d5facf62465e5e
