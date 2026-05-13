@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36116
-- when: 2026-05-13T03:01:08Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36117
+- when: 2026-05-13T05:11:05Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 5ac6b7b9218129682b13da09fe7d520d61388fa1731504b26c182be052147840
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: 94b5c9304e0898aabfea08889aa2342b64c8912e31f73e8a69239af5b290971e
