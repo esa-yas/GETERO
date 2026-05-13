@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36121 / 37897
+Progress: 36122 / 37897
 
-- `2026-05-12T03:31:49Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints
 - `2026-05-12T05:33:00Z` — **Jonah Blake**: Add chaos suite for redis failover path after incident review
 - `2026-05-12T06:50:25Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-05-12T07:04:54Z` — **Theo Martin**: feat: Add production readiness checklist automation across packages
@@ -44,3 +43,4 @@ Progress: 36121 / 37897
 - `2026-05-13T07:38:31Z` — **Grace Osei**: Rotate example secrets and document vault usage with better error codes
 - `2026-05-13T07:50:07Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout
 - `2026-05-13T07:50:47Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout (#1121)
+- `2026-05-13T08:33:46Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes

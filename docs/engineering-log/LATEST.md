@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36121
-- when: 2026-05-13T07:50:47Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36122
+- when: 2026-05-13T08:33:46Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout (#1121)
-- checksum: 2d8c46a0993683422e19cdda476f2e6a730cafc1c6bf69181d113625f6e4bc93
+- message: fix: Fix mobile deep-link auth redirect with better error codes
+- checksum: 00e7be4d10a80720131bc58dd02c8aaf49805d1c8e0e8fb93392f144985fd5ac
