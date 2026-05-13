@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36132
-- when: 2026-05-13T12:41:26Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36133
+- when: 2026-05-13T12:44:35Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team (#1132)
-- checksum: 4a23a1fc474ed779ecc53826d17d0ac290c4b0eede2cb4581dd5358e5307b010
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: 1b5ba3735402eb2563611fce8302b3054401c80954925b37aff68e784c36a1bc
