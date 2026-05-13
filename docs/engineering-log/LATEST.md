@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36145
-- when: 2026-05-13T20:49:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36146
+- when: 2026-05-13T20:54:08Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced SSO OIDC enterprise mappings across packages
-- checksum: 78c885869617c023d7865516359c2ba8cb4e54411298605577054bfeb884b48d
+- message: Add mobile AI assistant chat UI for multi-tenant path
+- checksum: 7066f4041f239c8b511834602c3e6df0a187eee096c9086de2831f195d242507
