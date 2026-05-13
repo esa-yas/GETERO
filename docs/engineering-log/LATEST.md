@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36131
-- when: 2026-05-13T12:00:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36132
+- when: 2026-05-13T12:41:26Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration
-- checksum: 4264bffc6df9c16646b480820db59dcc6756dbd595a8bf97d498c6ebb5383e94
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team (#1132)
+- checksum: 4a23a1fc474ed779ecc53826d17d0ac290c4b0eede2cb4581dd5358e5307b010
