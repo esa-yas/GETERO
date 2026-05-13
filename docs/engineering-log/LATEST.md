@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36127
-- when: 2026-05-13T10:47:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36128
+- when: 2026-05-13T10:54:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add e2e smoke for production compose profile in API gateway
-- checksum: 8b4d8cd54aaa13d614a7843c338b0156d9248cd4b4dc2790a5b19bb441f6ffdf
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: 9024ce8e0742260ec1c55284557ca990d3336be6373f9f273f890447dad40d9d
