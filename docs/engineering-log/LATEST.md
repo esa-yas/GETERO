@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36138
-- when: 2026-05-13T16:48:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36139
+- when: 2026-05-13T16:54:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: refactor
-- message: Refactor mobile networking interceptors for multi-tenant path
-- checksum: 005c821d2297d1d37a70c1fcd10e4561220f16b71a09dad9ed2efcf880f9a2b2
+- message: refactor: Simplify release train documentation structure
+- checksum: 0cbf785b55c76eab73dd0abdcb594f661089a98d68349fbbfdad4efe411e53ad
