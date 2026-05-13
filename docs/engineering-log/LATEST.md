@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36118
-- when: 2026-05-13T06:12:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36119
+- when: 2026-05-13T07:38:31Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team with better error codes
-- checksum: 4c9cd7fef0b66a6a424ee205beb1691c36109a1f165be1bfb3d5facf62465e5e
+- kind: security
+- message: Rotate example secrets and document vault usage with better error codes
+- checksum: d80063afb19af4d50d381853bcafe3c841d8d5651820d181033357e4f5b900da
