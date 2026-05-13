@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36120 / 37897
+Progress: 36121 / 37897
 
-- `2026-05-12T03:10:53Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-05-12T03:31:49Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints
 - `2026-05-12T05:33:00Z` — **Jonah Blake**: Add chaos suite for redis failover path after incident review
 - `2026-05-12T06:50:25Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints after incident review
@@ -44,3 +43,4 @@ Progress: 36120 / 37897
 - `2026-05-13T06:12:58Z` — **Theo Martin**: chore: Update CODEOWNERS for mobile team with better error codes
 - `2026-05-13T07:38:31Z` — **Grace Osei**: Rotate example secrets and document vault usage with better error codes
 - `2026-05-13T07:50:07Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout
+- `2026-05-13T07:50:47Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout (#1121)
