@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36125
-- when: 2026-05-13T09:23:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36126
+- when: 2026-05-13T10:47:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process across packages
-- checksum: a6faba54acc2333c1354570688305a44fbf1051e3731051f7ca7570193141cc8
+- kind: feat
+- message: Add Flutter mobile authentication flow in API gateway
+- checksum: f8516c02a6db1872a86a01c31d97701bf84208885049da52416673177a4c8c34
