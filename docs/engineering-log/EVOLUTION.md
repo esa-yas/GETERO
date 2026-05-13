@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36123 / 37897
+Progress: 36124 / 37897
 
-- `2026-05-12T06:50:25Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-05-12T07:04:54Z` — **Theo Martin**: feat: Add production readiness checklist automation across packages
 - `2026-05-12T07:40:27Z` — **Riley Brooks**: security: Rotate example secrets and document vault usage for multi-tenant path
 - `2026-05-12T08:51:58Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
@@ -44,3 +43,4 @@ Progress: 36123 / 37897
 - `2026-05-13T07:50:47Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout (#1121)
 - `2026-05-13T08:33:46Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2026-05-13T09:03:31Z` — **Kai Nakamura**: fix: Fix mobile deep-link auth redirect
+- `2026-05-13T09:20:08Z` — **Diego Alvarez**: docs: Improve operator runbooks for incident response behind feature flag
