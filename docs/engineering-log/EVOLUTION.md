@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36142 / 37897
+Progress: 36143 / 37897
 
-- `2026-05-12T17:58:22Z` — **Sofia Park**: Fix export job memory spike on large tenants in API gateway
 - `2026-05-12T18:00:54Z` — **Grace Osei**: feat: Add mobile offline cache for task boards in API gateway
 - `2026-05-12T18:06:15Z` — **Grace Osei**: Update changelog for 4.0 mature release with better error codes
 - `2026-05-12T18:28:20Z` — **Grace Osei**: test: Expand security regression pack for RBAC (#1106)
@@ -44,3 +43,4 @@ Progress: 36142 / 37897
 - `2026-05-13T17:12:18Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-05-13T19:07:04Z` — **Marcus Webb**: feat: Add mobile offline cache for task boards (#1141)
 - `2026-05-13T19:26:35Z` — **Ava Chen**: Add e2e smoke for production compose profile after incident review
+- `2026-05-13T20:18:47Z` — **Kai Nakamura**: refactor: Simplify release train documentation structure behind feature flag
