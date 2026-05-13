@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36119 / 37897
+Progress: 36120 / 37897
 
-- `2026-05-11T22:39:27Z` — **Priya Nair**: feat: Add Flutter mobile authentication flow
 - `2026-05-12T03:10:53Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-05-12T03:31:49Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints
 - `2026-05-12T05:33:00Z` — **Jonah Blake**: Add chaos suite for redis failover path after incident review
@@ -44,3 +43,4 @@ Progress: 36119 / 37897
 - `2026-05-13T05:11:05Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads
 - `2026-05-13T06:12:58Z` — **Theo Martin**: chore: Update CODEOWNERS for mobile team with better error codes
 - `2026-05-13T07:38:31Z` — **Grace Osei**: Rotate example secrets and document vault usage with better error codes
+- `2026-05-13T07:50:07Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout

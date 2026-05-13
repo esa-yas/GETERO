@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36119
-- when: 2026-05-13T07:38:31Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36120
+- when: 2026-05-13T07:50:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage with better error codes
-- checksum: d80063afb19af4d50d381853bcafe3c841d8d5651820d181033357e4f5b900da
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 7440c47fcdf98bc952b39faa3ef41a535c3e6b650020493f891c9e3e60d0e1e6
