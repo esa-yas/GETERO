@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36159 / 37897
+Progress: 36160 / 37897
 
-- `2026-05-13T07:50:07Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout
 - `2026-05-13T07:50:47Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout (#1121)
 - `2026-05-13T08:33:46Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect with better error codes
 - `2026-05-13T09:03:31Z` — **Kai Nakamura**: fix: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 36159 / 37897
 - `2026-05-14T11:13:27Z` — **Priya Nair**: Normalize observability label cardinality after incident review
 - `2026-05-14T11:37:54Z` — **Jonah Blake**: Add session device management policies
 - `2026-05-14T12:25:46Z` — **Noah Okonkwo**: Align semantic version to 4.0.0
+- `2026-05-14T12:55:43Z` — **Priya Nair**: feat: Add bulk data export jobs with audit trail for multi-tenant path

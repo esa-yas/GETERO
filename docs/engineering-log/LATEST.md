@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36159
-- when: 2026-05-14T12:25:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36160
+- when: 2026-05-14T12:55:43Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: bbde7924c1e379b00d156844581dc12e9971752448062ed7582825c9d0e39c13
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail for multi-tenant path
+- checksum: 734cf2d9227d5efc5b7c1d9c270abfa394676e139d84d7ae50edf5b4ccd7d6be
