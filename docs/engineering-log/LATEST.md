@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36173
-- when: 2026-05-14T20:02:21Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36174
+- when: 2026-05-14T21:59:06Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile for multi-tenant path
-- checksum: 53faddf56bee678bcc105c735cbd31620b009fa435b8a839179774a660403f43
+- kind: feat
+- message: Add customer success health scores behind feature flag
+- checksum: 696d9e2e6233a2d334bdfb7d03db0e6297dc91868c0ef31cde2df7a0c61f3dbd
