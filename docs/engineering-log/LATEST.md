@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36152
-- when: 2026-05-14T07:39:47Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36153
+- when: 2026-05-14T08:16:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load with better error codes
-- checksum: fd2de7256b2d3ca21c565f48247607d3210bc232604a26c33ac88878ba4a264c
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 87832d9878bc10a099228d56b115b529facffe0e164fb502f8ad600a4985c8ce
