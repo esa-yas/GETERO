@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36172
-- when: 2026-05-14T19:51:15Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36173
+- when: 2026-05-14T20:02:21Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: ff4f4cb931c44490718bf1ab01cdc5346642a136f89f8e7b010b05ea17746030
+- kind: test
+- message: Add e2e smoke for production compose profile for multi-tenant path
+- checksum: 53faddf56bee678bcc105c735cbd31620b009fa435b8a839179774a660403f43
