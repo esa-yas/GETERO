@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36156
-- when: 2026-05-14T10:03:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36157
+- when: 2026-05-14T11:13:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation for multi-tenant path
-- checksum: 623c7cea33ccc07c1389157507168a54770b322e3e7b38b9a5256165e072a841
+- kind: refactor
+- message: Normalize observability label cardinality after incident review
+- checksum: 3d312fa9c8ec75fab3d7c5c1ea133c0b9b9fecf427af68a7a4c1131389a6c757
