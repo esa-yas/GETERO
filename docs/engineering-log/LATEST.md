@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36155
-- when: 2026-05-14T09:51:24Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36156
+- when: 2026-05-14T10:03:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: 0013bdc722adcce71a9da12efa51c0e7caeed3256dae2e74d0b07ed78a52475c
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: 623c7cea33ccc07c1389157507168a54770b322e3e7b38b9a5256165e072a841
