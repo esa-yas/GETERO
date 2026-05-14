@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36167
-- when: 2026-05-14T17:18:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36168
+- when: 2026-05-14T17:25:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost (#1167)
-- checksum: 39c29ec719de1472b88d7350271361f458e4e8953585772ac73cb7b873fc0149
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 with better error codes
+- checksum: cf2d3428e5cf36a065645d439ed960b247a0a9c452b594abba578f892982755f
