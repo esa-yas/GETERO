@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36171 / 37897
+Progress: 36172 / 37897
 
-- `2026-05-13T12:41:26Z` — **Diego Alvarez**: chore: Update CODEOWNERS for mobile team (#1132)
 - `2026-05-13T12:44:35Z` — **Amira Hassan**: feat: Add chaos testing hooks for notification bus
 - `2026-05-13T14:29:12Z` — **Leo Petrov**: feat: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2026-05-13T15:04:33Z` — **Amira Hassan**: Rotate example secrets and document vault usage
@@ -44,3 +43,4 @@ Progress: 36171 / 37897
 - `2026-05-14T17:31:41Z` — **Jonah Blake**: refactor: Normalize observability label cardinality with better error codes
 - `2026-05-14T17:35:58Z` — **Elena Rossi**: docs: Update changelog for 4.0 mature release
 - `2026-05-14T19:37:21Z` — **Leo Petrov**: perf: Improve CDN cache headers for web assets
+- `2026-05-14T19:51:15Z` — **Leo Petrov**: Optimize large-tenant CRM export streaming
