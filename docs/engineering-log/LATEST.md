@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36165
-- when: 2026-05-14T16:46:54Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36166
+- when: 2026-05-14T16:49:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: 5bdade34c6e0e5c84662525dfbef16255d8c443dbc72059e2010d9773d3ca729
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: c316c0b74b2a8e7f1a6c30bc315b6566b5427d3512ec7b989fa087a4998ad8a2
