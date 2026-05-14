@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36174
-- when: 2026-05-14T21:59:06Z
+- commit_index: 36175
+- when: 2026-05-14T23:05:46Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores behind feature flag
-- checksum: 696d9e2e6233a2d334bdfb7d03db0e6297dc91868c0ef31cde2df7a0c61f3dbd
+- kind: test
+- message: test: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: 283bc45ea15158c654ac4e432de15ae28a0d11825722da93522437f56a7bb905
