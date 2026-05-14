@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36149
-- when: 2026-05-14T06:16:40Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36150
+- when: 2026-05-14T07:23:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: e90234791bb08425c831211d0496feb2e4e38c480ab530c7b3cb94c99cd3dd25
+- kind: feat
+- message: Add multi-region failover documentation after incident review
+- checksum: 1302424b9c1c40e66b226d49d510c2864a8e046dddabb1c64046983798027363
