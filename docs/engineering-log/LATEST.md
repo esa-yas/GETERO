@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36153
-- when: 2026-05-14T08:16:00Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36154
+- when: 2026-05-14T09:41:43Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 87832d9878bc10a099228d56b115b529facffe0e164fb502f8ad600a4985c8ce
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 14a69b3d58a541e02f5e1ca0dc2c6d63acdf8070ce89d0dedbdf737657f413bf
