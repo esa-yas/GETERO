@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36169
-- when: 2026-05-14T17:31:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36170
+- when: 2026-05-14T17:35:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: 87b0ffaaff7d9d423246d15db9482ae61084be7328ba12406a4ff5a2d843be36
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: 279d5e581ae7f649b8835d76e33e3035b2c6217a5b7e79cc45b786438bf518f2
