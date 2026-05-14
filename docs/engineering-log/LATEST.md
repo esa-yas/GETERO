@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36157
-- when: 2026-05-14T11:13:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36158
+- when: 2026-05-14T11:37:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality after incident review
-- checksum: 3d312fa9c8ec75fab3d7c5c1ea133c0b9b9fecf427af68a7a4c1131389a6c757
+- kind: feat
+- message: Add session device management policies
+- checksum: c4711c40b655d53164324e80bfb7e35c5312e4fec04f2fe41d3df67614bb1a80
