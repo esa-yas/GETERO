@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36170
-- when: 2026-05-14T17:35:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36171
+- when: 2026-05-14T19:37:21Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 279d5e581ae7f649b8835d76e33e3035b2c6217a5b7e79cc45b786438bf518f2
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: 76f89323a28f41b1896186f005d260d8085cd51c475f5cde0414b602e6e9a96b
