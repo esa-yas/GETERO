@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36150
-- when: 2026-05-14T07:23:02Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36151
+- when: 2026-05-14T07:26:22Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation after incident review
-- checksum: 1302424b9c1c40e66b226d49d510c2864a8e046dddabb1c64046983798027363
+- kind: docs
+- message: Document mobile release signing process across packages
+- checksum: 5b6c6b6c5421717b4977c29651bfa41274df7bdd8d122888c921900d4f94ded3
