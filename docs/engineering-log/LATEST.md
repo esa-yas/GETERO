@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36154
-- when: 2026-05-14T09:41:43Z
+- commit_index: 36155
+- when: 2026-05-14T09:51:24Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 14a69b3d58a541e02f5e1ca0dc2c6d63acdf8070ce89d0dedbdf737657f413bf
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: 0013bdc722adcce71a9da12efa51c0e7caeed3256dae2e74d0b07ed78a52475c
