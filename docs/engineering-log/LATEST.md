@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36187
-- when: 2026-05-15T12:16:21Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36188
+- when: 2026-05-15T12:38:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Shard audit log partitions by month
-- checksum: 2b7f10d402278a248920867922bc70ca934ceb7ac5663b9ca86d6adfc3ee1234
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: 98c769070b5af4a9ac089826ddc36f872dacb5cb8b9af88e2e3b3c51189f95b2
