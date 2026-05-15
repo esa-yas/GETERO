@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36197
-- when: 2026-05-15T15:49:36Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36198
+- when: 2026-05-15T16:05:40Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 4418566507f5578b16df9f86641247446a76181032c0efe980bf0641190dee07
+- kind: test
+- message: Expand security regression pack for RBAC after incident review
+- checksum: e37f0a8d54ff1189a36ae2b9addedf565595ed07c83d73de4a35f0ea6a5ec686
