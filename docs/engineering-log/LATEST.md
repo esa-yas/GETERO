@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36192
-- when: 2026-05-15T13:59:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36193
+- when: 2026-05-15T14:26:42Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice in API gateway
-- checksum: 5a924e8f0c474cfba8d5bde738fdc4bef1984ea271e5521c012991f84c412d72
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: 6291a4d03c8c3a3f3f64be2341fc395624afd25552d6904aa641eee699e0b8b2
