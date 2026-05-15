@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36206
-- when: 2026-05-15T19:17:52Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36207
+- when: 2026-05-15T19:19:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add multi-region failover documentation for multi-tenant path
-- checksum: 4937801805836759d59bb0f66ec74ea0dc3f78211ab76c357c0bc634d09d4cd1
+- message: feat: Add mobile CRM customer list screens after incident review
+- checksum: 9d4222b0f01ccd329b0326195ae31b8c3d27af8c841ae9778c6820745fabf183
