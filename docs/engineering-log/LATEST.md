@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36188
-- when: 2026-05-15T12:38:12Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36189
+- when: 2026-05-15T12:45:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC after incident review
-- checksum: 98c769070b5af4a9ac089826ddc36f872dacb5cb8b9af88e2e3b3c51189f95b2
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub with better error codes
+- checksum: 3f7aa9c52d80384eede15c275d4b108849d3c006b34ea378f29b5a44c028c1fd
