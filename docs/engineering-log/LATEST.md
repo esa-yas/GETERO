@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36203
-- when: 2026-05-15T18:50:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36204
+- when: 2026-05-15T18:55:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: 2b59cbf416d650439fdb0ddeb31a8028499e86cbef08dab1b82d14e5e8d4c8dd
+- kind: chore
+- message: chore: Bump infrastructure base images in API gateway
+- checksum: 3a62b9a570616aecbc35492f42df67e1b0cc4edc2d29c2bb513b340bc7dcd4c0
