@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36176
-- when: 2026-05-14T23:29:22Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36177
+- when: 2026-05-15T02:00:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation across packages
-- checksum: af39a8f607d8c7395c3e28b6792b1530ff6c7591893e003862de5a184e52f4a7
+- kind: refactor
+- message: refactor: Normalize observability label cardinality in API gateway
+- checksum: a9e65b9ff4199f39671028cf5b04610d9c65b13ef9b533b91173d0189492fd39
