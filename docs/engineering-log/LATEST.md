@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36193
-- when: 2026-05-15T14:26:42Z
+- commit_index: 36194
+- when: 2026-05-15T14:31:41Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: 6291a4d03c8c3a3f3f64be2341fc395624afd25552d6904aa641eee699e0b8b2
+- kind: test
+- message: test: Add contract tests for SCIM endpoints in API gateway
+- checksum: 62479673cc949ebb068e2b101b7413881abd7d641114abca08572c25c8a777b5
