@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36194
-- when: 2026-05-15T14:31:41Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36195
+- when: 2026-05-15T15:38:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints in API gateway
-- checksum: 62479673cc949ebb068e2b101b7413881abd7d641114abca08572c25c8a777b5
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets for multi-tenant path
+- checksum: 3c09ccbc7c7c0de1b2085215d75f76b39b86924286427eb282b33eeadd4ee962
