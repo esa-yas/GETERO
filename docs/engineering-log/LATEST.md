@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36181
-- when: 2026-05-15T05:44:10Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36182
+- when: 2026-05-15T07:48:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
-- checksum: d38654fc10dc7a5e3dea0c0bbf4d5ce48dcefe18cb06a929a70beaefc0bb0419
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: d67001686979e71a99aaab23349ba742904919e6ea1d7b7b8af8b78fc6595bd4

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36181 / 37897
+Progress: 36182 / 37897
 
-- `2026-05-13T19:26:35Z` — **Ava Chen**: Add e2e smoke for production compose profile after incident review
 - `2026-05-13T20:18:47Z` — **Kai Nakamura**: refactor: Simplify release train documentation structure behind feature flag
 - `2026-05-13T20:29:45Z` — **Ava Chen**: Fix duplicate push notification delivery for multi-tenant path
 - `2026-05-13T20:49:24Z` — **Riley Brooks**: Add advanced SSO OIDC enterprise mappings across packages
@@ -44,3 +43,4 @@ Progress: 36181 / 37897
 - `2026-05-15T03:23:17Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect
 - `2026-05-15T03:41:09Z` — **Priya Nair**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2026-05-15T05:44:10Z` — **Hannah Lind**: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- `2026-05-15T07:48:36Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes after incident review
