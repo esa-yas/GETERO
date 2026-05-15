@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36195
-- when: 2026-05-15T15:38:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36196
+- when: 2026-05-15T15:44:55Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets for multi-tenant path
-- checksum: 3c09ccbc7c7c0de1b2085215d75f76b39b86924286427eb282b33eeadd4ee962
+- kind: feat
+- message: Add session device management policies behind feature flag
+- checksum: 95b3b76f0af9a847a7c47c3db4d694e745eac58b549e0a80507b45ba6f917f87
