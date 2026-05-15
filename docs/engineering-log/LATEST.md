@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36210
-- when: 2026-05-15T20:12:49Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36211
+- when: 2026-05-15T20:39:02Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 21bfad724af4aa97af06cec9c0c99ccf90dee9c3257b22edb3375bc34b4bdacd
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 5a660a7877d82bfc0edb1b4a5d6fd8dd3b33c242e8e80e6c274e8cb98f5463a0
