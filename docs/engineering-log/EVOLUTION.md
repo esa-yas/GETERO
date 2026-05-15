@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36199 / 37897
+Progress: 36200 / 37897
 
-- `2026-05-14T12:55:43Z` — **Priya Nair**: feat: Add bulk data export jobs with audit trail for multi-tenant path
 - `2026-05-14T13:49:40Z` — **Jonah Blake**: refactor: Refactor mobile networking interceptors
 - `2026-05-14T14:02:56Z` — **Sofia Park**: Add chaos suite for redis failover path
 - `2026-05-14T14:07:09Z` — **Priya Nair**: test: Add e2e smoke for production compose profile behind feature flag
@@ -44,3 +43,4 @@ Progress: 36199 / 37897
 - `2026-05-15T15:49:36Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release
 - `2026-05-15T16:05:40Z` — **Elena Rossi**: Expand security regression pack for RBAC after incident review
 - `2026-05-15T16:16:56Z` — **Grace Osei**: refactor: Refactor mobile networking interceptors for multi-tenant path
+- `2026-05-15T16:20:22Z` — **Theo Martin**: security: Rotate example secrets and document vault usage behind feature flag
