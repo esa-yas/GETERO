@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36179
-- when: 2026-05-15T03:23:17Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36180
+- when: 2026-05-15T03:41:09Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: b23e807c4e21709285e22cfe92114a1304fe71516a66a987e1feab53ac203f02
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 50d68d181bc34d4fb56632332e2c2c6978bf4040fd18d7e0a8d3ca84d9b51a35
