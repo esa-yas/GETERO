@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36190
-- when: 2026-05-15T13:51:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36191
+- when: 2026-05-15T13:56:42Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 805b5e6bb788c2299f901f7c92aa40582624df31a593e37cd09c6e82d7ba6810
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 3f84d6193fe9f4416680d0bf0718d5a0bf1d81685d7ae1d994073970cb0102e8
