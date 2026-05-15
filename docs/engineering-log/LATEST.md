@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36182
-- when: 2026-05-15T07:48:36Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36183
+- when: 2026-05-15T08:53:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: d67001686979e71a99aaab23349ba742904919e6ea1d7b7b8af8b78fc6595bd4
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: 2bbbffd5099f86f6463d4967bd2028fd24d37795569902b9c17c80501a4f5a44
