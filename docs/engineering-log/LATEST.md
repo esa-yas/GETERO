@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36201
-- when: 2026-05-15T17:06:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36202
+- when: 2026-05-15T17:13:18Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub across packages
-- checksum: 898fe8df1f39ff43fb7f16b983fa2fe4e628a3f02ff0c055be4198b8ab2d5044
+- kind: test
+- message: test: Add e2e smoke for production compose profile across packages
+- checksum: 098dd8bf88a3294aa09d60aba54c316c0faecf770fdc315db437d018283f109f
