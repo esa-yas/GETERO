@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36209 / 37897
+Progress: 36210 / 37897
 
-- `2026-05-14T17:35:58Z` — **Elena Rossi**: docs: Update changelog for 4.0 mature release
 - `2026-05-14T19:37:21Z` — **Leo Petrov**: perf: Improve CDN cache headers for web assets
 - `2026-05-14T19:51:15Z` — **Leo Petrov**: Optimize large-tenant CRM export streaming
 - `2026-05-14T20:02:21Z` — **Riley Brooks**: Add e2e smoke for production compose profile for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36209 / 37897
 - `2026-05-15T19:19:12Z` — **Sofia Park**: feat: Add mobile CRM customer list screens after incident review
 - `2026-05-15T19:55:53Z` — **Priya Nair**: Simplify release train documentation structure (#1208)
 - `2026-05-15T19:56:45Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts in API gateway
+- `2026-05-15T20:12:49Z` — **Sofia Park**: security: Patch dependency CVE in auth crypto stack
