@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36178
-- when: 2026-05-15T02:31:17Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36179
+- when: 2026-05-15T03:23:17Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation
-- checksum: 728cd6fb256eb00872eb549453d460e362c8e91de1d1082638e8554bc84ecc69
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: b23e807c4e21709285e22cfe92114a1304fe71516a66a987e1feab53ac203f02
