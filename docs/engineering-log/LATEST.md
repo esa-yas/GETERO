@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36228
-- when: 2026-05-16T19:37:37Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36229
+- when: 2026-05-16T22:34:14Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: dc4318e88ba967a298c8469ebb922bbafe7090b8a9d39b8a96aefd79afed8988
+- kind: feat
+- message: Add session device management policies in API gateway
+- checksum: 041ef751e8a2a2c0310c3b6982dfcd8eca4a559a901d3c71f31642d74fb2833f

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36228 / 37897
+Progress: 36229 / 37897
 
-- `2026-05-15T12:45:52Z` — **Jonah Blake**: Add enterprise SCIM user provisioning stub with better error codes
 - `2026-05-15T13:51:19Z` — **Jonah Blake**: Add contract tests for SCIM endpoints
 - `2026-05-15T13:56:42Z` — **Marcus Webb**: refactor: Consolidate entitlement checks across modules
 - `2026-05-15T13:59:12Z` — **Jonah Blake**: Clarify simulated timeline educational notice in API gateway
@@ -44,3 +43,4 @@ Progress: 36228 / 37897
 - `2026-05-16T18:25:23Z` — **Ava Chen**: Add mobile offline cache for task boards behind feature flag
 - `2026-05-16T18:53:48Z` — **Jonah Blake**: docs: Update changelog for 4.0 mature release
 - `2026-05-16T19:37:37Z` — **Hannah Lind**: chore: Bump infrastructure base images
+- `2026-05-16T22:34:14Z` — **Leo Petrov**: Add session device management policies in API gateway
