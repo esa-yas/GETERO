@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36213
-- when: 2026-05-16T03:35:56Z
+- commit_index: 36214
+- when: 2026-05-16T04:09:18Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand across packages
-- checksum: 1ffb2a3da88b0564ffcf3509b66257ff93f27c2436efdea7afa9ffbf9bf4e20c
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules behind feature flag
+- checksum: a4120fe736a19b11efb8e8066e2afdcacb44a56c1782f5323fdf10b34dcbe2e8
