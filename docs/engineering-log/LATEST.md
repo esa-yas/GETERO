@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36222
-- when: 2026-05-16T14:15:23Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36223
+- when: 2026-05-16T15:43:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC across packages
-- checksum: fe8c618ddf6e107bfc17d661f352ec1ec8d4192fa6ab807f8dafa6b796c87955
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: a33f5cce33b390c98da004ed067b3de065917ccd6cf27d50cec2a1b19d74631e
