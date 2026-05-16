@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36225
-- when: 2026-05-16T18:19:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36226
+- when: 2026-05-16T18:25:23Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: 6f017b1b5edd20a9bd6b5d6d6a2b43614b0afdda330b8eecce802ad784afa2c5
+- kind: feat
+- message: Add mobile offline cache for task boards behind feature flag
+- checksum: 9a24a4d3fbb7cafde3cc4d049029f195ccfdcb8a89f47d7bed173047a182fd93
