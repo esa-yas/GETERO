@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36221 / 37897
+Progress: 36222 / 37897
 
-- `2026-05-15T07:48:36Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2026-05-15T08:53:49Z` — **Riley Brooks**: refactor: Normalize observability label cardinality with better error codes
 - `2026-05-15T10:40:58Z` — **Marcus Webb**: perf: Optimize large-tenant CRM export streaming
 - `2026-05-15T10:49:32Z` — **Amira Hassan**: perf: Reduce mobile startup frame cost behind feature flag
@@ -44,3 +43,4 @@ Progress: 36221 / 37897
 - `2026-05-16T13:36:34Z` — **Diego Alvarez**: Normalize observability label cardinality
 - `2026-05-16T13:51:13Z` — **Jonah Blake**: feat: Add advanced SSO OIDC enterprise mappings in API gateway
 - `2026-05-16T14:08:47Z` — **Marcus Webb**: Consolidate entitlement checks across modules after incident review
+- `2026-05-16T14:15:23Z` — **Marcus Webb**: Expand security regression pack for RBAC across packages
