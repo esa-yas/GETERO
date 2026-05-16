@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36224
-- when: 2026-05-16T15:48:17Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36225
+- when: 2026-05-16T18:19:19Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
-- checksum: affb131903901e5c22a566a21f30e9f581f46e45314ca327f1bb0307e81b50de
+- kind: docs
+- message: Clarify simulated timeline educational notice
+- checksum: 6f017b1b5edd20a9bd6b5d6d6a2b43614b0afdda330b8eecce802ad784afa2c5
