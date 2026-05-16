@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36220
-- when: 2026-05-16T13:51:13Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36221
+- when: 2026-05-16T14:08:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
-- checksum: 60bee3567e0766ca9acec04f302a80df0852e3b010dd7e0b95a0c968de954dfb
+- kind: refactor
+- message: Consolidate entitlement checks across modules after incident review
+- checksum: fd3a42fbde8fbb4dddb49af152ddf9e10f6e93ac69e645ce0e07aff8869f6fe2
