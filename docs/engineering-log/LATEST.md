@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36223
-- when: 2026-05-16T15:43:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36224
+- when: 2026-05-16T15:48:17Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: Add multi-region failover documentation for multi-tenant path
-- checksum: a33f5cce33b390c98da004ed067b3de065917ccd6cf27d50cec2a1b19d74631e
+- message: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
+- checksum: affb131903901e5c22a566a21f30e9f581f46e45314ca327f1bb0307e81b50de
