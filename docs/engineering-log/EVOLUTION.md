@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36232 / 37897
+Progress: 36233 / 37897
 
-- `2026-05-15T14:26:42Z` — **Hannah Lind**: fix: Fix animation jank on analytics charts after incident review
 - `2026-05-15T14:31:41Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints in API gateway
 - `2026-05-15T15:38:35Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets for multi-tenant path
 - `2026-05-15T15:44:55Z` — **Leo Petrov**: Add session device management policies behind feature flag
@@ -44,3 +43,4 @@ Progress: 36232 / 37897
 - `2026-05-17T08:18:35Z` — **Theo Martin**: chore: Upgrade Flutter SDK constraints with better error codes
 - `2026-05-17T09:51:00Z` — **Amira Hassan**: Add advanced SSO OIDC enterprise mappings
 - `2026-05-17T10:26:42Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect behind feature flag
+- `2026-05-17T10:37:55Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout

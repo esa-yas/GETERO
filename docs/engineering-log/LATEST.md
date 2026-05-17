@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36232
-- when: 2026-05-17T10:26:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36233
+- when: 2026-05-17T10:37:55Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect behind feature flag
-- checksum: fafc6148468bb1bc80d521ccbf7bd7008403350fc4bb866ebcfe9c4c14e82a6a
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 8139938e88c5824bad2744803c784cc9953bfe3f3f96eba17ffee31a5dc4e9ac
