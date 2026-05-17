@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36234
-- when: 2026-05-17T17:04:44Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36235
+- when: 2026-05-17T20:47:35Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality
-- checksum: 40c520b03fd890a4e87d132d1f900a0755afcd63d21cdc5e0d88bccb7782590b
+- kind: fix
+- message: Fix mobile deep-link auth redirect with better error codes
+- checksum: 7fbc7f3cda4079e268f0dfb6fa318e1b7a725e6a87d7d87c81ccd8e33b746e89

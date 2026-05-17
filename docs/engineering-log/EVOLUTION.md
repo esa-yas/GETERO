@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36234 / 37897
+Progress: 36235 / 37897
 
-- `2026-05-15T15:38:35Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets for multi-tenant path
 - `2026-05-15T15:44:55Z` — **Leo Petrov**: Add session device management policies behind feature flag
 - `2026-05-15T15:49:36Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release
 - `2026-05-15T16:05:40Z` — **Elena Rossi**: Expand security regression pack for RBAC after incident review
@@ -44,3 +43,4 @@ Progress: 36234 / 37897
 - `2026-05-17T10:26:42Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-05-17T10:37:55Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout
 - `2026-05-17T17:04:44Z` — **Leo Petrov**: Normalize observability label cardinality
+- `2026-05-17T20:47:35Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect with better error codes
