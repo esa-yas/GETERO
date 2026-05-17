@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36236
-- when: 2026-05-17T21:24:06Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36237
+- when: 2026-05-17T22:02:24Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 5b326aec36c5f32a2907f9560d9621de0ac8c8adf6d23b759f5bb6d6b84eac67
+- kind: test
+- message: Add Flutter widget tests for login brand after incident review
+- checksum: 1543c71b1ee253fcc26aa374ad9e0df7eee40c1b1868ce70fb78ebd6d5bd1b7e

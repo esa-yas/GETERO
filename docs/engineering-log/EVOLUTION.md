@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36236 / 37897
+Progress: 36237 / 37897
 
-- `2026-05-15T15:49:36Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release
 - `2026-05-15T16:05:40Z` — **Elena Rossi**: Expand security regression pack for RBAC after incident review
 - `2026-05-15T16:16:56Z` — **Grace Osei**: refactor: Refactor mobile networking interceptors for multi-tenant path
 - `2026-05-15T16:20:22Z` — **Theo Martin**: security: Rotate example secrets and document vault usage behind feature flag
@@ -44,3 +43,4 @@ Progress: 36236 / 37897
 - `2026-05-17T17:04:44Z` — **Leo Petrov**: Normalize observability label cardinality
 - `2026-05-17T20:47:35Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect with better error codes
 - `2026-05-17T21:24:06Z` — **Noah Okonkwo**: fix: Fix animation jank on analytics charts
+- `2026-05-17T22:02:24Z` — **Diego Alvarez**: Add Flutter widget tests for login brand after incident review
