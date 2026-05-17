@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36229
-- when: 2026-05-16T22:34:14Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36230
+- when: 2026-05-17T08:18:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies in API gateway
-- checksum: 041ef751e8a2a2c0310c3b6982dfcd8eca4a559a901d3c71f31642d74fb2833f
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints with better error codes
+- checksum: bae3973f4c1bac1e786114493f33374dd86138cf85c4c165977611d5226b7356
