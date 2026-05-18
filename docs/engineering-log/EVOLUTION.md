@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36241 / 37897
+Progress: 36242 / 37897
 
-- `2026-05-15T17:13:18Z` — **Kai Nakamura**: test: Add e2e smoke for production compose profile across packages
 - `2026-05-15T18:50:38Z` — **Marcus Webb**: refactor: Normalize observability label cardinality
 - `2026-05-15T18:55:06Z` — **Sofia Park**: chore: Bump infrastructure base images in API gateway
 - `2026-05-15T19:02:15Z` — **Sofia Park**: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 36241 / 37897
 - `2026-05-18T02:09:56Z` — **Leo Petrov**: Reduce mobile startup frame cost
 - `2026-05-18T03:23:31Z` — **Ava Chen**: test: Expand security regression pack for RBAC after incident review
 - `2026-05-18T05:48:23Z` — **Diego Alvarez**: Update changelog for 4.0 mature release
+- `2026-05-18T08:42:03Z` — **Riley Brooks**: Add Flutter widget tests for login brand behind feature flag
