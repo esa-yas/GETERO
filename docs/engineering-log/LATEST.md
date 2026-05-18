@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36253
-- when: 2026-05-18T11:05:33Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36254
+- when: 2026-05-18T11:47:01Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration
-- checksum: c570b6aa3dcf68492634ea4edf9ec1e40f52b8ee8b597046e789412754064886
+- kind: fix
+- message: fix: Fix duplicate push notification delivery (#1254)
+- checksum: ab103944c090490bc87bccb6caa1175ee2932d793bfd8379b998683d5061835a
