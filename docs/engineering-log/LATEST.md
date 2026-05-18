@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36256
-- when: 2026-05-18T12:17:52Z
+- commit_index: 36257
+- when: 2026-05-18T12:58:10Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect across packages
-- checksum: 8ef5d7d6294e32671da9ca0e51ae24b0c6fc8bcd92bb8b4d986de7342bbf0d71
+- kind: perf
+- message: perf: Reduce mobile startup frame cost (#1257)
+- checksum: d04f28c1acaa858900906030ef19bc22aaaf481bafa5c844ff597b1426166e1b
