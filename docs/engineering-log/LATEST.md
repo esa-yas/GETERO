@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36249
-- when: 2026-05-18T10:16:22Z
+- commit_index: 36250
+- when: 2026-05-18T10:32:50Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 after incident review
-- checksum: cbb6215403768135a457f0c37b13f011e6007271d870c78cfc7791b7cc4adafd
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile across packages
+- checksum: 18813493cba4448d210bc52da44c3f613533f9aded3d1408b81ef551a10de0d5
