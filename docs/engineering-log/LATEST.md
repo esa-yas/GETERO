@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36265
-- when: 2026-05-18T19:46:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36266
+- when: 2026-05-18T20:26:37Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints in API gateway
-- checksum: 900ac9361d8f3a29ee929e07387056e7eb1dcf481044cfe673dfd01ddbb7c716
+- kind: feat
+- message: feat: Add multi-region failover documentation with better error codes
+- checksum: 34c52ace2bdb3a0113c2f2fbcb8ba475b6d85c85848e53d7e6094545b54f04d1
