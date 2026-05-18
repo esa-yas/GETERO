@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36260 / 37897
+Progress: 36261 / 37897
 
-- `2026-05-16T14:08:47Z` — **Marcus Webb**: Consolidate entitlement checks across modules after incident review
 - `2026-05-16T14:15:23Z` — **Marcus Webb**: Expand security regression pack for RBAC across packages
 - `2026-05-16T15:43:16Z` — **Hannah Lind**: Add multi-region failover documentation for multi-tenant path
 - `2026-05-16T15:48:17Z` — **Kai Nakamura**: feat: Add advanced SSO OIDC enterprise mappings behind feature flag
@@ -44,3 +43,4 @@ Progress: 36260 / 37897
 - `2026-05-18T13:09:06Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout
 - `2026-05-18T13:45:05Z` — **Kai Nakamura**: Add mobile CRM customer list screens
 - `2026-05-18T15:13:49Z` — **Riley Brooks**: Update CODEOWNERS for mobile team
+- `2026-05-18T17:01:08Z` — **Sofia Park**: feat: Add chaos testing hooks for notification bus behind feature flag
