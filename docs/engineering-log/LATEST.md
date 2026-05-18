@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36262
-- when: 2026-05-18T17:22:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36263
+- when: 2026-05-18T18:21:24Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
-- checksum: 0d1e4ddad4200fd75d6998ea5560163c44ac9808d7510679fdfc5f501f7e9f94
+- kind: chore
+- message: Align semantic version to 4.0.0 across packages
+- checksum: de7f67de4c98a2ff9a50897d2c6dcd2072a14593d5eddfffafc5a969449ddfd4
