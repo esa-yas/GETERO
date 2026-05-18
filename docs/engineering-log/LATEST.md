@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36268
-- when: 2026-05-18T21:28:19Z
+- commit_index: 36269
+- when: 2026-05-18T22:38:48Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: e1f0f5b2d408f133f90183458e3af6e795c9fe86dec25bcabb36df574a6a612c
+- kind: test
+- message: test: Add contract tests for SCIM endpoints for multi-tenant path
+- checksum: 4421d4e55317bcd8ed682461d21af9faef3177860800a3f1d19a82ead0ae0e3f
