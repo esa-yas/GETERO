@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36254
-- when: 2026-05-18T11:47:01Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36255
+- when: 2026-05-18T12:12:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery (#1254)
-- checksum: ab103944c090490bc87bccb6caa1175ee2932d793bfd8379b998683d5061835a
+- kind: security
+- message: security: Add virus-scan hook interface for uploads with better error codes
+- checksum: 9ab450b2f6c10f9d4b090d0a725f6a853902f7266c7ace3be225916192d15400
