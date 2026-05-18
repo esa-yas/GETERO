@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36266 / 37897
+Progress: 36267 / 37897
 
-- `2026-05-16T18:53:48Z` — **Jonah Blake**: docs: Update changelog for 4.0 mature release
 - `2026-05-16T19:37:37Z` — **Hannah Lind**: chore: Bump infrastructure base images
 - `2026-05-16T22:34:14Z` — **Leo Petrov**: Add session device management policies in API gateway
 - `2026-05-17T08:18:35Z` — **Theo Martin**: chore: Upgrade Flutter SDK constraints with better error codes
@@ -44,3 +43,4 @@ Progress: 36266 / 37897
 - `2026-05-18T19:02:54Z` — **Riley Brooks**: feat: Add mobile offline cache for task boards (#1264)
 - `2026-05-18T19:46:44Z` — **Priya Nair**: Add contract tests for SCIM endpoints in API gateway
 - `2026-05-18T20:26:37Z` — **Ava Chen**: feat: Add multi-region failover documentation with better error codes
+- `2026-05-18T20:27:09Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes across packages
