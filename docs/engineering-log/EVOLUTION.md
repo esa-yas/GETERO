@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36264 / 37897
+Progress: 36265 / 37897
 
-- `2026-05-16T18:19:19Z` — **Diego Alvarez**: Clarify simulated timeline educational notice
 - `2026-05-16T18:25:23Z` — **Ava Chen**: Add mobile offline cache for task boards behind feature flag
 - `2026-05-16T18:53:48Z` — **Jonah Blake**: docs: Update changelog for 4.0 mature release
 - `2026-05-16T19:37:37Z` — **Hannah Lind**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 36264 / 37897
 - `2026-05-18T17:22:30Z` — **Amira Hassan**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2026-05-18T18:21:24Z` — **Priya Nair**: Align semantic version to 4.0.0 across packages
 - `2026-05-18T19:02:54Z` — **Riley Brooks**: feat: Add mobile offline cache for task boards (#1264)
+- `2026-05-18T19:46:44Z` — **Priya Nair**: Add contract tests for SCIM endpoints in API gateway

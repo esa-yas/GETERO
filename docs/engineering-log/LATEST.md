@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36264
-- when: 2026-05-18T19:02:54Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36265
+- when: 2026-05-18T19:46:44Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards (#1264)
-- checksum: 3a6874e1ed15248c9b8d4534f4a6832c306c94a6393aa48daf2eb86d1d0ba128
+- kind: test
+- message: Add contract tests for SCIM endpoints in API gateway
+- checksum: 900ac9361d8f3a29ee929e07387056e7eb1dcf481044cfe673dfd01ddbb7c716
