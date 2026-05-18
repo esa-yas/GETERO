@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36267
-- when: 2026-05-18T20:27:09Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36268
+- when: 2026-05-18T21:28:19Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: 349744fe1b81c3febf7fcb4748b5992eac50301790d443927dd307c86f0c52ab
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: e1f0f5b2d408f133f90183458e3af6e795c9fe86dec25bcabb36df574a6a612c
