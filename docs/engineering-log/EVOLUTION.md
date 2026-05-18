@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36257 / 37897
+Progress: 36258 / 37897
 
-- `2026-05-16T13:30:28Z` — **Jonah Blake**: security: Strengthen tenant isolation integration tests for multi-tenant path
 - `2026-05-16T13:36:34Z` — **Diego Alvarez**: Normalize observability label cardinality
 - `2026-05-16T13:51:13Z` — **Jonah Blake**: feat: Add advanced SSO OIDC enterprise mappings in API gateway
 - `2026-05-16T14:08:47Z` — **Marcus Webb**: Consolidate entitlement checks across modules after incident review
@@ -44,3 +43,4 @@ Progress: 36257 / 37897
 - `2026-05-18T12:12:52Z` — **Hannah Lind**: security: Add virus-scan hook interface for uploads with better error codes
 - `2026-05-18T12:17:52Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect across packages
 - `2026-05-18T12:58:10Z` — **Hannah Lind**: perf: Reduce mobile startup frame cost (#1257)
+- `2026-05-18T13:09:06Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout
