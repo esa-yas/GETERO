@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36244
-- when: 2026-05-18T08:50:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36245
+- when: 2026-05-18T08:52:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load behind feature flag
-- checksum: 80af1dbee8d3a64ccc07d2e2e9cc4010a5f62739b160fb2f315b9c1c894fb820
+- kind: feat
+- message: Add production readiness checklist automation
+- checksum: f217389ffcc8c2b8e428ddde63e2b27a378b8b8d34b99097d5d673ff0d08a3d6
