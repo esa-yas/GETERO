@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36243
-- when: 2026-05-18T08:44:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36244
+- when: 2026-05-18T08:50:50Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions in API gateway
-- checksum: 7ec904bcb6ccfb747b178e693cbde0cffcab72a4323352883dfd7f7be1b90467
+- kind: perf
+- message: perf: Tune connection pools under peak load behind feature flag
+- checksum: 80af1dbee8d3a64ccc07d2e2e9cc4010a5f62739b160fb2f315b9c1c894fb820
