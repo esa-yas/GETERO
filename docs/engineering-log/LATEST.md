@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36250
-- when: 2026-05-18T10:32:50Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36251
+- when: 2026-05-18T10:41:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile across packages
-- checksum: 18813493cba4448d210bc52da44c3f613533f9aded3d1408b81ef551a10de0d5
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 169d62b730118bdbda3767228eb88bcfbb91908b6582efc2ffe092cfde3879dd
