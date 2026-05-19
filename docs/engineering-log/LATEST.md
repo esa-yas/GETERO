@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36300
-- when: 2026-05-19T21:13:01Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36301
+- when: 2026-05-19T21:28:35Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings (#1300)
-- checksum: 145db68084a95486c1e158679392673e2ef28c3278e445bd9ccd0f40d03bd803
+- kind: refactor
+- message: refactor: Simplify release train documentation structure in API gateway
+- checksum: 2d1b200326238dcfbfd21164339c0fcc20bf75262ab860356f9449297d37270e
