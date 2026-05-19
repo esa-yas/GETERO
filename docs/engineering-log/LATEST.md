@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36297
-- when: 2026-05-19T18:48:36Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36298
+- when: 2026-05-19T19:23:45Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: a87dc43b238daa732249a05289927d1e2b4c95250ea4bcb756457803ef3e2a4c
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 8d8a8f425b270aced4feba4a94b85a568cd70f5da868691aa5990b15d25857e2
