@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36291
-- when: 2026-05-19T17:25:05Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36292
+- when: 2026-05-19T17:35:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings for multi-tenant path
-- checksum: 04d4da0370e6d15745cf577c3339ef6d9bdcc166569e33702f60c51c33ea5ed1
+- kind: chore
+- message: Refresh dependency audit suppressions after incident review
+- checksum: 5e197d8fbb744ff7b389780f97aff3f4ab9f3ca5c879fa8a8c14e722bf4bd3ef
