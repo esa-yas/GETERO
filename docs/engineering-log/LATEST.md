@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36282
-- when: 2026-05-19T11:07:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36283
+- when: 2026-05-19T11:31:05Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: 5e663fd489f47efec8dd1e21ba306c76b64d1d3d6b44635f8dfbf251b597d9ce
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: 502719b238bfca25c2c797c41e4a78b014f9f2f1e670177c71c956482d201473
