@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36294 / 37897
+Progress: 36295 / 37897
 
-- `2026-05-18T12:12:52Z` — **Hannah Lind**: security: Add virus-scan hook interface for uploads with better error codes
 - `2026-05-18T12:17:52Z` — **Hannah Lind**: fix: Fix mobile deep-link auth redirect across packages
 - `2026-05-18T12:58:10Z` — **Hannah Lind**: perf: Reduce mobile startup frame cost (#1257)
 - `2026-05-18T13:09:06Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 36294 / 37897
 - `2026-05-19T17:35:44Z` — **Kai Nakamura**: Refresh dependency audit suppressions after incident review
 - `2026-05-19T17:47:32Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes
 - `2026-05-19T18:11:14Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes in API gateway
+- `2026-05-19T18:28:46Z` — **Jonah Blake**: Simplify release train documentation structure after incident review
