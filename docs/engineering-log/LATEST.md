@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36276
-- when: 2026-05-19T07:30:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36277
+- when: 2026-05-19T08:20:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 9da8c9fdbe6a0f57ffc3b9c59de283b6da690daecd1e0db1aabebc0df3f2a6bd
+- message: Fix export job memory spike on large tenants (#1277)
+- checksum: 4c2c76130ae72dfa12e4a43fe059b65acd7c3266ab310c5dd38f2047622210a2
