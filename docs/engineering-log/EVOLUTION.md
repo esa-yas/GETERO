@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36296 / 37897
+Progress: 36297 / 37897
 
-- `2026-05-18T12:58:10Z` — **Hannah Lind**: perf: Reduce mobile startup frame cost (#1257)
 - `2026-05-18T13:09:06Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout
 - `2026-05-18T13:45:05Z` — **Kai Nakamura**: Add mobile CRM customer list screens
 - `2026-05-18T15:13:49Z` — **Riley Brooks**: Update CODEOWNERS for mobile team
@@ -44,3 +43,4 @@ Progress: 36296 / 37897
 - `2026-05-19T18:11:14Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-05-19T18:28:46Z` — **Jonah Blake**: Simplify release train documentation structure after incident review
 - `2026-05-19T18:34:43Z` — **Leo Petrov**: refactor: Simplify release train documentation structure
+- `2026-05-19T18:48:36Z` — **Elena Rossi**: docs: Document mobile release signing process
