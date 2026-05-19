@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36287
-- when: 2026-05-19T15:38:31Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36288
+- when: 2026-05-19T15:42:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect in API gateway
-- checksum: 482f0ef7a9f67afb4192242a9dec28ee59296357b88f6deee4110f3bb978bd58
+- message: Fix animation jank on analytics charts
+- checksum: de90ae57249cf09abe6c786f08d9c0283c7d084d9c0c5b38736714aff9f2bb81
