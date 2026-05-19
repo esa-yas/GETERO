@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36295
-- when: 2026-05-19T18:28:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36296
+- when: 2026-05-19T18:34:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: refactor
-- message: Simplify release train documentation structure after incident review
-- checksum: 863b4822ad48eb8981d83d96da84c94d929927f28c77a2f59fb9c4674c229d0f
+- message: refactor: Simplify release train documentation structure
+- checksum: f5e2e1939f805c76b5a05d24f2211d890fc5778380e59a99ca365a352276f139
