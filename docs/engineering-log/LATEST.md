@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36278
-- when: 2026-05-19T08:24:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36279
+- when: 2026-05-19T08:42:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 45154270ce0b43f6eafaf543ac6cef8c68403049d28cc78a4839995f166758f4
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: 972154bc3a0fd75873f64d93886dcdf8b0aa8d094d888d90ba2513a614bc3ee9
