@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36301 / 37897
+Progress: 36302 / 37897
 
-- `2026-05-18T17:22:30Z` — **Amira Hassan**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2026-05-18T18:21:24Z` — **Priya Nair**: Align semantic version to 4.0.0 across packages
 - `2026-05-18T19:02:54Z` — **Riley Brooks**: feat: Add mobile offline cache for task boards (#1264)
 - `2026-05-18T19:46:44Z` — **Priya Nair**: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 36301 / 37897
 - `2026-05-19T20:49:53Z` — **Diego Alvarez**: feat: Add chaos testing hooks for notification bus with better error codes
 - `2026-05-19T21:13:01Z` — **Jonah Blake**: feat: Add advanced SSO OIDC enterprise mappings (#1300)
 - `2026-05-19T21:28:35Z` — **Grace Osei**: refactor: Simplify release train documentation structure in API gateway
+- `2026-05-19T22:26:22Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect (#1302)
