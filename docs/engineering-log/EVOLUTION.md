@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36288 / 37897
+Progress: 36289 / 37897
 
-- `2026-05-18T10:16:22Z` — **Grace Osei**: chore: Align semantic version to 4.0.0 after incident review
 - `2026-05-18T10:32:50Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2026-05-18T10:41:55Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect
 - `2026-05-18T10:43:22Z` — **Amira Hassan**: feat: Add customer success health scores (#1252)
@@ -44,3 +43,4 @@ Progress: 36288 / 37897
 - `2026-05-19T14:12:12Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks behind feature flag
 - `2026-05-19T15:38:31Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect in API gateway
 - `2026-05-19T15:42:31Z` — **Hannah Lind**: Fix animation jank on analytics charts
+- `2026-05-19T16:46:00Z` — **Leo Petrov**: Upgrade Flutter SDK constraints in API gateway
