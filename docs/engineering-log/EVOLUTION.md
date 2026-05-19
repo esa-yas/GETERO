@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36286 / 37897
+Progress: 36287 / 37897
 
-- `2026-05-18T09:40:24Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants in API gateway
 - `2026-05-18T09:47:20Z` — **Marcus Webb**: Add contract tests for SCIM endpoints
 - `2026-05-18T10:16:22Z` — **Grace Osei**: chore: Align semantic version to 4.0.0 after incident review
 - `2026-05-18T10:32:50Z` — **Grace Osei**: refactor: Deduplicate shared DTO packages for mobile across packages
@@ -44,3 +43,4 @@ Progress: 36286 / 37897
 - `2026-05-19T11:40:48Z` — **Theo Martin**: Improve CDN cache headers for web assets after incident review
 - `2026-05-19T12:00:00Z` — **Leo Petrov**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-05-19T14:12:12Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks behind feature flag
+- `2026-05-19T15:38:31Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect in API gateway

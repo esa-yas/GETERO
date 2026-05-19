@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36286
-- when: 2026-05-19T14:12:12Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36287
+- when: 2026-05-19T15:38:31Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: 7c60b43f06d196b05f7c66ff7800c24d272b3bd00d551501d9e8c181497141ff
+- kind: fix
+- message: Fix mobile deep-link auth redirect in API gateway
+- checksum: 482f0ef7a9f67afb4192242a9dec28ee59296357b88f6deee4110f3bb978bd58
