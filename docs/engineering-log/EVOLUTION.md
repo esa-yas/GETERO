@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36274 / 37897
+Progress: 36275 / 37897
 
-- `2026-05-17T20:47:35Z` — **Kai Nakamura**: Fix mobile deep-link auth redirect with better error codes
 - `2026-05-17T21:24:06Z` — **Noah Okonkwo**: fix: Fix animation jank on analytics charts
 - `2026-05-17T22:02:24Z` — **Diego Alvarez**: Add Flutter widget tests for login brand after incident review
 - `2026-05-18T02:04:27Z` — **Theo Martin**: perf: Tune connection pools under peak load across packages
@@ -44,3 +43,4 @@ Progress: 36274 / 37897
 - `2026-05-19T03:24:39Z` — **Kai Nakamura**: Simplify release train documentation structure
 - `2026-05-19T03:56:27Z` — **Elena Rossi**: chore: Bump infrastructure base images across packages
 - `2026-05-19T05:38:31Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus behind feature flag
+- `2026-05-19T06:29:10Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout
