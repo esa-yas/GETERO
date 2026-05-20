@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36326
-- when: 2026-05-20T14:38:48Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36327
+- when: 2026-05-20T15:23:57Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process behind feature flag
-- checksum: ddf82a4030cea8aa7964526b808715c42fa4efd24559299da05b2c64fb13773e
+- kind: test
+- message: Add contract tests for SCIM endpoints in API gateway
+- checksum: 277aec60f9c018aaedbeadec8005ce686bae995953f163cde99718c57fd86881
