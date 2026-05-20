@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36318
-- when: 2026-05-20T11:21:30Z
+- commit_index: 36319
+- when: 2026-05-20T12:24:16Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 5a469fc923046c76c8c9355b197126cb58be88490a41bdc856460285a0d51f55
+- message: Fix SCIM patch merge for nested attributes behind feature flag
+- checksum: 2ac6fec98e2b239dc49c7cdba5e0c56be53c08fd531ee1bba06377aefec0d1ef
