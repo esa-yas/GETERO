@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36320
-- when: 2026-05-20T12:44:16Z
+- commit_index: 36321
+- when: 2026-05-20T13:06:51Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads (#1320)
-- checksum: 74f98d1865644fdd910a908316d8a5d62f93f554079ba9e9909d49f684318a21
+- kind: chore
+- message: Bump infrastructure base images for multi-tenant path
+- checksum: dd592fa9febe0c654d1913b57c9691a8d791717eb979d2feb746bd1c44443aae
