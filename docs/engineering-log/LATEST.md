@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36308
-- when: 2026-05-20T08:38:28Z
+- commit_index: 36309
+- when: 2026-05-20T08:43:18Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 3204e113e34f1f7b62c5340920d880ffbf938120356b92ff51d848e9417a7b37
+- message: fix: Fix duplicate push notification delivery for multi-tenant path
+- checksum: b929b176f7c540102deea1368835897d4f7fd70a5f62cd122efe98c298615096
