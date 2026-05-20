@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36338
-- when: 2026-05-20T19:32:25Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36339
+- when: 2026-05-20T19:39:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules across packages
-- checksum: bd4ba7770b7ac9b5e3e990a0683bc1f258b5f427d3a81a2de1af149d2ccf2815
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI (#1339)
+- checksum: b0afdcd5ff3f2b6e742b1d7cfca65c127f1dcd33e0a5ac71120c42c479c06dbf
