@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36325
-- when: 2026-05-20T14:36:33Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36326
+- when: 2026-05-20T14:38:48Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: 4bdc558302b262ae47487938fc4c4a7330a2ed68bdd62684773b6532fd90adb8
+- kind: docs
+- message: Document mobile release signing process behind feature flag
+- checksum: ddf82a4030cea8aa7964526b808715c42fa4efd24559299da05b2c64fb13773e
