@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36304
-- when: 2026-05-20T07:22:26Z
+- commit_index: 36305
+- when: 2026-05-20T07:27:08Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide after incident review
-- checksum: 686269582bb185151d7c8eaa52f0af9eec5cec6ad8ddbf02ba4e20d9c19038e5
+- kind: refactor
+- message: Normalize observability label cardinality after incident review
+- checksum: 1334aeeec3a33b4e34bcd7666c3a8d2ce2a5bac81bd2e9b0116a01014bbd81cd
