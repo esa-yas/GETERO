@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36329 / 37897
+Progress: 36330 / 37897
 
-- `2026-05-19T17:20:41Z` — **Sofia Park**: Add session device management policies behind feature flag
 - `2026-05-19T17:25:05Z` — **Jonah Blake**: Add advanced SSO OIDC enterprise mappings for multi-tenant path
 - `2026-05-19T17:35:44Z` — **Kai Nakamura**: Refresh dependency audit suppressions after incident review
 - `2026-05-19T17:47:32Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 36329 / 37897
 - `2026-05-20T15:23:57Z` — **Ava Chen**: Add contract tests for SCIM endpoints in API gateway
 - `2026-05-20T15:38:34Z` — **Diego Alvarez**: Upgrade Flutter SDK constraints with better error codes
 - `2026-05-20T17:03:07Z` — **Elena Rossi**: feat: Add production readiness checklist automation
+- `2026-05-20T17:12:18Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes (#1330)
