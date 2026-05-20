@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36322 / 37897
+Progress: 36323 / 37897
 
-- `2026-05-19T11:31:05Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-05-19T11:40:48Z` — **Theo Martin**: Improve CDN cache headers for web assets after incident review
 - `2026-05-19T12:00:00Z` — **Leo Petrov**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-05-19T14:12:12Z` — **Kai Nakamura**: Add certificate PDF render pipeline hooks behind feature flag
@@ -44,3 +43,4 @@ Progress: 36322 / 37897
 - `2026-05-20T12:44:16Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads (#1320)
 - `2026-05-20T13:06:51Z` — **Diego Alvarez**: Bump infrastructure base images for multi-tenant path
 - `2026-05-20T13:11:27Z` — **Priya Nair**: chore: Bump infrastructure base images with better error codes
+- `2026-05-20T14:18:14Z` — **Jonah Blake**: Consolidate entitlement checks across modules in API gateway
