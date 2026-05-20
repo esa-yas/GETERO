@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36307
-- when: 2026-05-20T08:23:23Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36308
+- when: 2026-05-20T08:38:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation with better error codes
-- checksum: 1732fafb934a27bc6a4dbb6c61468665858416d8f999c360d801bcfc0f87862f
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 3204e113e34f1f7b62c5340920d880ffbf938120356b92ff51d848e9417a7b37
