@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36337
-- when: 2026-05-20T19:24:34Z
+- commit_index: 36338
+- when: 2026-05-20T19:32:25Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load for multi-tenant path
-- checksum: 85d373ad76ec3b6ea4b981033910391df9af0adb8279bc691ca68cdbc6c270c4
+- kind: refactor
+- message: Consolidate entitlement checks across modules across packages
+- checksum: bd4ba7770b7ac9b5e3e990a0683bc1f258b5f427d3a81a2de1af149d2ccf2815
