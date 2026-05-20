@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36330
-- when: 2026-05-20T17:12:18Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36331
+- when: 2026-05-20T17:56:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes (#1330)
-- checksum: 9e20c9024116d95e9f9b8dd7a61f8764bd4186719e28bc8485cd4baa0282a9ed
+- message: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 3155f056d887e2d2d1fc8a518cd0986a9d5e2dfbebcf88498ae482490e05c30d
