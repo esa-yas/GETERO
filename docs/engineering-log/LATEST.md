@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36317
-- when: 2026-05-20T09:55:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36318
+- when: 2026-05-20T11:21:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery behind feature flag
-- checksum: c2119d958fd2cac2ab2cf45b08b3b548c83678ab0b8ece386ba227b4805a191d
+- message: Fix mobile deep-link auth redirect
+- checksum: 5a469fc923046c76c8c9355b197126cb58be88490a41bdc856460285a0d51f55
