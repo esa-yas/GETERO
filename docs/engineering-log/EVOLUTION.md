@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36316 / 37897
+Progress: 36317 / 37897
 
-- `2026-05-19T08:20:37Z` — **Diego Alvarez**: Fix export job memory spike on large tenants (#1277)
 - `2026-05-19T08:24:15Z` — **Elena Rossi**: Fix animation jank on analytics charts
 - `2026-05-19T08:42:10Z` — **Ava Chen**: Add enterprise SCIM user provisioning stub
 - `2026-05-19T08:46:47Z` — **Grace Osei**: Tune connection pools under peak load
@@ -44,3 +43,4 @@ Progress: 36316 / 37897
 - `2026-05-20T09:26:53Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan (#1314)
 - `2026-05-20T09:31:40Z` — **Marcus Webb**: chore: Bump infrastructure base images
 - `2026-05-20T09:53:47Z` — **Ava Chen**: Fix animation jank on analytics charts
+- `2026-05-20T09:55:01Z` — **Grace Osei**: Fix duplicate push notification delivery behind feature flag
