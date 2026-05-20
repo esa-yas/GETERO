@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36332
-- when: 2026-05-20T18:00:51Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36333
+- when: 2026-05-20T18:17:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team (#1332)
-- checksum: 7df579b724c43e6b937640155befec2c9b689eda5623a3ddbf1f407e3c4aaf2f
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: fdbd5066cea6795284028d4f6980369daf93971cc54a5412169c8872b892292d
