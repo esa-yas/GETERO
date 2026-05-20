@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36335
-- when: 2026-05-20T18:51:46Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36336
+- when: 2026-05-20T18:59:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts with better error codes
-- checksum: 3d695233b6bc5250155fc5f73dee2e100a710e4ff4577d54b70796296fdb2ed7
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints (#1336)
+- checksum: cf513151d9761ed0e9bc863294de575c8c3835ef3e734e64e2d2ee94fdae00ea
