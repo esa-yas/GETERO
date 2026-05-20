@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36314
-- when: 2026-05-20T09:26:53Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36315
+- when: 2026-05-20T09:31:40Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan (#1314)
-- checksum: dd74fc76975aa14a3fd71b841cb0543feffdd3377428c09ca2d0184d8ea3146e
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: c30339175993948d1f68aa1e5c2ce2d1ca378364e3433930a987d4980c3a9c39
