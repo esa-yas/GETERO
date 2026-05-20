@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36336
-- when: 2026-05-20T18:59:55Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36337
+- when: 2026-05-20T19:24:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints (#1336)
-- checksum: cf513151d9761ed0e9bc863294de575c8c3835ef3e734e64e2d2ee94fdae00ea
+- kind: perf
+- message: perf: Tune connection pools under peak load for multi-tenant path
+- checksum: 85d373ad76ec3b6ea4b981033910391df9af0adb8279bc691ca68cdbc6c270c4
