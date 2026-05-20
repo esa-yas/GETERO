@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36313 / 37897
+Progress: 36314 / 37897
 
-- `2026-05-19T05:38:31Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus behind feature flag
 - `2026-05-19T06:29:10Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout
 - `2026-05-19T07:30:28Z` — **Grace Osei**: Fix SCIM patch merge for nested attributes
 - `2026-05-19T08:20:37Z` — **Diego Alvarez**: Fix export job memory spike on large tenants (#1277)
@@ -44,3 +43,4 @@ Progress: 36313 / 37897
 - `2026-05-20T09:04:23Z` — **Ava Chen**: Add bulk data export jobs with audit trail behind feature flag
 - `2026-05-20T09:07:33Z` — **Kai Nakamura**: Clarify simulated timeline educational notice (#1312)
 - `2026-05-20T09:12:57Z` — **Hannah Lind**: Add virus-scan hook interface for uploads behind feature flag
+- `2026-05-20T09:26:53Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan (#1314)
