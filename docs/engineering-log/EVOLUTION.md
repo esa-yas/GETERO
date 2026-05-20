@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36311 / 37897
+Progress: 36312 / 37897
 
-- `2026-05-19T03:24:39Z` — **Kai Nakamura**: Simplify release train documentation structure
 - `2026-05-19T03:56:27Z` — **Elena Rossi**: chore: Bump infrastructure base images across packages
 - `2026-05-19T05:38:31Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus behind feature flag
 - `2026-05-19T06:29:10Z` — **Hannah Lind**: fix: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 36311 / 37897
 - `2026-05-20T08:43:18Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2026-05-20T08:51:41Z` — **Grace Osei**: fix: Fix mobile deep-link auth redirect across packages
 - `2026-05-20T09:04:23Z` — **Ava Chen**: Add bulk data export jobs with audit trail behind feature flag
+- `2026-05-20T09:07:33Z` — **Kai Nakamura**: Clarify simulated timeline educational notice (#1312)
