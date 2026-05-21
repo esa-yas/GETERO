@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36349
-- when: 2026-05-21T10:42:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36350
+- when: 2026-05-21T11:10:41Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality across packages
-- checksum: d14560920bc911e5603e1ddb201116e34b1700c40bdece21b0b4aad984937311
+- kind: docs
+- message: Improve operator runbooks for incident response after incident review
+- checksum: 3972bf6a3ff5065b8cab232cf7743d3c72147621bfc68464a0f9800cd3dd6467
