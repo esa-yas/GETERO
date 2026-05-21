@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36367
-- when: 2026-05-21T21:38:53Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36368
+- when: 2026-05-21T22:51:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response behind feature flag
-- checksum: b7cfe2fb4dd17ff197b73aa6dbfb5d7bf0e596b76c07db412c66f51f13e1e332
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 0f246a27dd49aa61384e13e76e6bd07c5db5286fc144421049843cba41f85362
