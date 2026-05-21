@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36364
-- when: 2026-05-21T19:57:23Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36365
+- when: 2026-05-21T19:58:13Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage behind feature flag
-- checksum: 03c800e98661aa78b7d9381fe8ec3e52917a4c05722ae35f1e3d2fe53a10c8d1
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 for multi-tenant path
+- checksum: d1f8506adfffc35b1f869f6d636f10f1f84f4291bf7d0abf2ec115e634d0d3a7
