@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36354
-- when: 2026-05-21T12:08:01Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36355
+- when: 2026-05-21T12:34:57Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts with better error codes
-- checksum: d04dd5e1b9b8b1c75f01c89cdbea2c9652aa1ed9eb8fd3053cc689de9c36af21
+- kind: feat
+- message: feat: Add mobile offline cache for task boards with better error codes
+- checksum: 1428b6805df5e10184d31ca3c9d155aed0b7d5543f3b292f762b8c96d0e67908
