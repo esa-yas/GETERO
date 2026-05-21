@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36345 / 37897
+Progress: 36346 / 37897
 
-- `2026-05-20T07:31:17Z` — **Diego Alvarez**: feat: Add mobile AI assistant chat UI (#1306)
 - `2026-05-20T08:23:23Z` — **Priya Nair**: feat: Add production readiness checklist automation with better error codes
 - `2026-05-20T08:38:28Z` — **Noah Okonkwo**: Fix duplicate push notification delivery
 - `2026-05-20T08:43:18Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36345 / 37897
 - `2026-05-21T08:00:14Z` — **Amira Hassan**: Add AI automation agent orchestration
 - `2026-05-21T08:27:14Z` — **Amira Hassan**: Improve operator runbooks for incident response in API gateway
 - `2026-05-21T08:49:14Z` — **Amira Hassan**: Add mobile CRM customer list screens
+- `2026-05-21T09:12:33Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect in API gateway
