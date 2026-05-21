@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36351
-- when: 2026-05-21T11:16:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36352
+- when: 2026-05-21T11:35:19Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow across packages
-- checksum: d9e5c8a333e4b340c87e450ad8e159f21a7a46c3bf208a6cc94cb7da52aff9a3
+- kind: test
+- message: test: Add Flutter widget tests for login brand (#1352)
+- checksum: 3e7c0a879858f8330d544bddef6c9626893a6e050f6809a1bb8c2196546c7b00
