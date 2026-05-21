@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36357 / 37897
+Progress: 36358 / 37897
 
-- `2026-05-20T11:21:30Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect
 - `2026-05-20T12:24:16Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-05-20T12:44:16Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads (#1320)
 - `2026-05-20T13:06:51Z` — **Diego Alvarez**: Bump infrastructure base images for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36357 / 37897
 - `2026-05-21T12:34:57Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-05-21T12:52:11Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub across packages
 - `2026-05-21T13:17:25Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
+- `2026-05-21T14:05:51Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand
