@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36355 / 37897
+Progress: 36356 / 37897
 
-- `2026-05-20T09:53:47Z` — **Ava Chen**: Fix animation jank on analytics charts
 - `2026-05-20T09:55:01Z` — **Grace Osei**: Fix duplicate push notification delivery behind feature flag
 - `2026-05-20T11:21:30Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect
 - `2026-05-20T12:24:16Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes behind feature flag
@@ -44,3 +43,4 @@ Progress: 36355 / 37897
 - `2026-05-21T11:48:04Z` — **Diego Alvarez**: Align semantic version to 4.0.0 with better error codes
 - `2026-05-21T12:08:01Z` — **Diego Alvarez**: Fix animation jank on analytics charts with better error codes
 - `2026-05-21T12:34:57Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
+- `2026-05-21T12:52:11Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub across packages
