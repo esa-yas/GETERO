@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36347 / 37897
+Progress: 36348 / 37897
 
-- `2026-05-20T08:38:28Z` — **Noah Okonkwo**: Fix duplicate push notification delivery
 - `2026-05-20T08:43:18Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2026-05-20T08:51:41Z` — **Grace Osei**: fix: Fix mobile deep-link auth redirect across packages
 - `2026-05-20T09:04:23Z` — **Ava Chen**: Add bulk data export jobs with audit trail behind feature flag
@@ -44,3 +43,4 @@ Progress: 36347 / 37897
 - `2026-05-21T08:49:14Z` — **Amira Hassan**: Add mobile CRM customer list screens
 - `2026-05-21T09:12:33Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2026-05-21T09:15:31Z` — **Diego Alvarez**: feat: Add mobile CRM customer list screens across packages
+- `2026-05-21T09:59:03Z` — **Sofia Park**: Update changelog for 4.0 mature release behind feature flag

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36347
-- when: 2026-05-21T09:15:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36348
+- when: 2026-05-21T09:59:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens across packages
-- checksum: ffa15773e403645d8939dca887a8f5790883a3984dcc05ceca88dc739a1c8032
+- kind: docs
+- message: Update changelog for 4.0 mature release behind feature flag
+- checksum: a71774bb2bb9a7c19e71de8ee94261cbadb37f21efd39fc96ce764901f2fb3fb
