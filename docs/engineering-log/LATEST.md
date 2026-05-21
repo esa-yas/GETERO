@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36358
-- when: 2026-05-21T14:05:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36359
+- when: 2026-05-21T15:07:44Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 8e4458dd18314f3f205b372d56fe371f14ab74da3159a87a5afad236d219cc00
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: ca50999b0d27f2c77785dd8138639de19afb4ebfaf4ffc968295eeaaf0cca554

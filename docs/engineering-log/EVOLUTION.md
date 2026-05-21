@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36358 / 37897
+Progress: 36359 / 37897
 
-- `2026-05-20T12:24:16Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes behind feature flag
 - `2026-05-20T12:44:16Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads (#1320)
 - `2026-05-20T13:06:51Z` — **Diego Alvarez**: Bump infrastructure base images for multi-tenant path
 - `2026-05-20T13:11:27Z` — **Priya Nair**: chore: Bump infrastructure base images with better error codes
@@ -44,3 +43,4 @@ Progress: 36358 / 37897
 - `2026-05-21T12:52:11Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub across packages
 - `2026-05-21T13:17:25Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
 - `2026-05-21T14:05:51Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand
+- `2026-05-21T15:07:44Z` — **Sofia Park**: refactor: Simplify release train documentation structure
