@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36359
-- when: 2026-05-21T15:07:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36360
+- when: 2026-05-21T16:30:12Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: ca50999b0d27f2c77785dd8138639de19afb4ebfaf4ffc968295eeaaf0cca554
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: e365b4e278d15ac086da550815b2a9591fe219702d6d3f451c81fb0499034605
