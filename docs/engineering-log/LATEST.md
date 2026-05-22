@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36383
-- when: 2026-05-22T11:04:22Z
+- commit_index: 36384
+- when: 2026-05-22T11:07:06Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 7a76a1df2759fd323b50bcd2dc745cdd342e46624e2b139d3cb40d1575b9e78b
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#1384)
+- checksum: ef8260ba7f2e6efe11969942f511130d91ba3f7d84b2e0fa5fb30b1cd130dd5f
