@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36374
-- when: 2026-05-22T05:49:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36375
+- when: 2026-05-22T08:55:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow
-- checksum: 3f5da43082b08352e4b573bf50acea6af0405dd52b73356007db4a21c285d56c
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout (#1375)
+- checksum: 4dd7043c69e0cffcf4cc8929aa3f7767f8832c35d5b0da721cdc80402ae9445d
