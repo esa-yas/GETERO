@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36382
-- when: 2026-05-22T11:03:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36383
+- when: 2026-05-22T11:04:22Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 3e5787986950a7346bb8ed0b620474d5dc7dfb824855db74ceafbc69c962ff94
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 7a76a1df2759fd323b50bcd2dc745cdd342e46624e2b139d3cb40d1575b9e78b
