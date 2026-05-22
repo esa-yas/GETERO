@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36369 / 37897
+Progress: 36370 / 37897
 
-- `2026-05-20T17:12:18Z` — **Elena Rossi**: fix: Fix SCIM patch merge for nested attributes (#1330)
 - `2026-05-20T17:56:45Z` — **Ava Chen**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-05-20T18:00:51Z` — **Theo Martin**: chore: Update CODEOWNERS for mobile team (#1332)
 - `2026-05-20T18:17:50Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 36369 / 37897
 - `2026-05-21T21:38:53Z` — **Marcus Webb**: Improve operator runbooks for incident response behind feature flag
 - `2026-05-21T22:51:44Z` — **Kai Nakamura**: Add e2e smoke for production compose profile
 - `2026-05-21T23:43:15Z` — **Priya Nair**: chore: Upgrade Flutter SDK constraints
+- `2026-05-22T00:19:11Z` — **Priya Nair**: Simplify release train documentation structure in API gateway
