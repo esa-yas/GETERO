@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36392 / 37897
+Progress: 36393 / 37897
 
-- `2026-05-21T11:48:04Z` — **Diego Alvarez**: Align semantic version to 4.0.0 with better error codes
 - `2026-05-21T12:08:01Z` — **Diego Alvarez**: Fix animation jank on analytics charts with better error codes
 - `2026-05-21T12:34:57Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-05-21T12:52:11Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub across packages
@@ -44,3 +43,4 @@ Progress: 36392 / 37897
 - `2026-05-22T14:19:59Z` — **Grace Osei**: refactor: Refactor mobile networking interceptors
 - `2026-05-22T14:25:41Z` — **Kai Nakamura**: Add e2e smoke for production compose profile
 - `2026-05-22T15:14:40Z` — **Diego Alvarez**: refactor: Deduplicate shared DTO packages for mobile after incident review
+- `2026-05-22T15:21:50Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery behind feature flag
