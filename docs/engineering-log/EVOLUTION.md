@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36370 / 37897
+Progress: 36371 / 37897
 
-- `2026-05-20T17:56:45Z` — **Ava Chen**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-05-20T18:00:51Z` — **Theo Martin**: chore: Update CODEOWNERS for mobile team (#1332)
 - `2026-05-20T18:17:50Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules
 - `2026-05-20T18:45:57Z` — **Kai Nakamura**: Fix Flutter secure storage wipe on logout across packages
@@ -44,3 +43,4 @@ Progress: 36370 / 37897
 - `2026-05-21T22:51:44Z` — **Kai Nakamura**: Add e2e smoke for production compose profile
 - `2026-05-21T23:43:15Z` — **Priya Nair**: chore: Upgrade Flutter SDK constraints
 - `2026-05-22T00:19:11Z` — **Priya Nair**: Simplify release train documentation structure in API gateway
+- `2026-05-22T01:13:42Z` — **Elena Rossi**: Fix duplicate push notification delivery across packages
