@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36378
-- when: 2026-05-22T09:48:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36379
+- when: 2026-05-22T09:55:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints with better error codes
-- checksum: 28c8fb89043e312d75a91977daef80ad33a1f61344bf2b241691b0b98619bead
+- kind: fix
+- message: Fix export job memory spike on large tenants behind feature flag
+- checksum: f3b0ebf5200792cd886edf807b6929ab024855aff7c076ffccf49289bab74abd
