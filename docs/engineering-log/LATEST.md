@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36384
-- when: 2026-05-22T11:07:06Z
+- commit_index: 36385
+- when: 2026-05-22T11:07:57Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#1384)
-- checksum: ef8260ba7f2e6efe11969942f511130d91ba3f7d84b2e0fa5fb30b1cd130dd5f
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: d33df2dd982fcf92c76626ad822587a11dfbb545b49537c9aec562b7ee2e3609
