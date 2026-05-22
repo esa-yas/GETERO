@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36377
-- when: 2026-05-22T09:13:15Z
+- commit_index: 36378
+- when: 2026-05-22T09:48:43Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 72fc1ac92f0a9b304a18bc5f8927475b2f502a5f1cf4df2422126d37e9224d0e
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints with better error codes
+- checksum: 28c8fb89043e312d75a91977daef80ad33a1f61344bf2b241691b0b98619bead
