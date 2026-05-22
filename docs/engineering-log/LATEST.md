@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36375
-- when: 2026-05-22T08:55:41Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36376
+- when: 2026-05-22T09:02:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout (#1375)
-- checksum: 4dd7043c69e0cffcf4cc8929aa3f7767f8832c35d5b0da721cdc80402ae9445d
+- kind: feat
+- message: feat: Add mobile offline cache for task boards with better error codes
+- checksum: 9e58a9bcae42b6eac0584291f53bebeae5f2d8de9c1ba3d49aff1d186034d37f
