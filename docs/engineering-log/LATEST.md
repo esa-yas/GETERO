@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36401
-- when: 2026-05-22T21:52:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36402
+- when: 2026-05-22T23:10:00Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team after incident review
-- checksum: ea6c49f1978da4b966dc91c3bcbed67e07104d69e622b6eb51df67a0a54076b8
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: b4bfd7e02f9a5b89af30736597e04aa3ea10b68b10f2c3e22135056432a49730
