@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36373
-- when: 2026-05-22T04:30:13Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36374
+- when: 2026-05-22T05:49:08Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: a30a0db22a63883204cc0283fab4d537f0d93293551f4ca9513a253dd0842bff
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow
+- checksum: 3f5da43082b08352e4b573bf50acea6af0405dd52b73356007db4a21c285d56c
