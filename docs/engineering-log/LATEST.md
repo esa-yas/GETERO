@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36399
-- when: 2026-05-22T19:44:24Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36400
+- when: 2026-05-22T20:52:57Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan after incident review
-- checksum: 9462ffd914d17973c2d189bb868f111fd633d729231fd477cdf77f4ebe25bdae
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules with better error codes
+- checksum: 83a521020b6474f86f75402c9033a11b9d19dd407861be56c2fd9a8ffe6f7373
