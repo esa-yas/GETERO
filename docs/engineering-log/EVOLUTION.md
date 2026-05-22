@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36385 / 37897
+Progress: 36386 / 37897
 
-- `2026-05-21T09:12:33Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect in API gateway
 - `2026-05-21T09:15:31Z` — **Diego Alvarez**: feat: Add mobile CRM customer list screens across packages
 - `2026-05-21T09:59:03Z` — **Sofia Park**: Update changelog for 4.0 mature release behind feature flag
 - `2026-05-21T10:42:23Z` — **Kai Nakamura**: Normalize observability label cardinality across packages
@@ -44,3 +43,4 @@ Progress: 36385 / 37897
 - `2026-05-22T11:04:22Z` — **Priya Nair**: security: Patch dependency CVE in auth crypto stack
 - `2026-05-22T11:07:06Z` — **Priya Nair**: chore: Refresh dependency audit suppressions (#1384)
 - `2026-05-22T11:07:57Z` — **Priya Nair**: fix: Fix animation jank on analytics charts
+- `2026-05-22T11:51:23Z` — **Ava Chen**: test: Expand security regression pack for RBAC
