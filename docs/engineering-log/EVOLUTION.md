@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36396 / 37897
+Progress: 36397 / 37897
 
-- `2026-05-21T13:17:25Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
 - `2026-05-21T14:05:51Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand
 - `2026-05-21T15:07:44Z` — **Sofia Park**: refactor: Simplify release train documentation structure
 - `2026-05-21T16:30:12Z` — **Priya Nair**: Improve operator runbooks for incident response
@@ -44,3 +43,4 @@ Progress: 36396 / 37897
 - `2026-05-22T16:00:15Z` — **Hannah Lind**: feat: Add mobile offline cache for task boards
 - `2026-05-22T16:06:30Z` — **Hannah Lind**: Consolidate entitlement checks across modules for multi-tenant path
 - `2026-05-22T16:24:04Z` — **Sofia Park**: Simplify release train documentation structure with better error codes
+- `2026-05-22T16:42:17Z` — **Noah Okonkwo**: perf: Optimize large-tenant CRM export streaming after incident review

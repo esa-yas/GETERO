@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36396
-- when: 2026-05-22T16:24:04Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36397
+- when: 2026-05-22T16:42:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure with better error codes
-- checksum: 0b833dd2a0ac9f33be5a085e0ef40b603ffebce3eb4c68819c4d75050d8895e0
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming after incident review
+- checksum: 7ac71cfb6a65b28650594c32876468d44cf69bf9fb9f59ee18c76faa7581b89f
