@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36416 / 37897
+Progress: 36417 / 37897
 
-- `2026-05-22T09:13:15Z` — **Amira Hassan**: docs: Finalize production readiness guide
 - `2026-05-22T09:48:43Z` — **Amira Hassan**: chore: Upgrade Flutter SDK constraints with better error codes
 - `2026-05-22T09:55:18Z` — **Sofia Park**: Fix export job memory spike on large tenants behind feature flag
 - `2026-05-22T10:00:22Z` — **Kai Nakamura**: chore: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 36416 / 37897
 - `2026-05-23T14:57:00Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming after incident review
 - `2026-05-23T14:58:52Z` — **Amira Hassan**: docs: Clarify simulated timeline educational notice (#1415)
 - `2026-05-23T15:38:26Z` — **Leo Petrov**: Upgrade Flutter SDK constraints with better error codes
+- `2026-05-23T17:49:50Z` — **Leo Petrov**: Improve CDN cache headers for web assets with better error codes
