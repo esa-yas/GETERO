@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36404 / 37897
+Progress: 36405 / 37897
 
-- `2026-05-21T19:58:13Z` — **Jonah Blake**: chore: Align semantic version to 4.0.0 for multi-tenant path
 - `2026-05-21T20:33:43Z` — **Leo Petrov**: perf: Reduce mobile startup frame cost in API gateway
 - `2026-05-21T21:38:53Z` — **Marcus Webb**: Improve operator runbooks for incident response behind feature flag
 - `2026-05-21T22:51:44Z` — **Kai Nakamura**: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 36404 / 37897
 - `2026-05-22T23:10:00Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes in API gateway
 - `2026-05-23T06:13:12Z` — **Theo Martin**: refactor: Consolidate entitlement checks across modules for multi-tenant path
 - `2026-05-23T08:34:53Z` — **Amira Hassan**: Bump infrastructure base images in API gateway
+- `2026-05-23T09:40:46Z` — **Leo Petrov**: feat: Add mobile CRM customer list screens
