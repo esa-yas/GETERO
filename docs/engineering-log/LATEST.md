@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36411
-- when: 2026-05-23T12:29:20Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36412
+- when: 2026-05-23T13:29:08Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: test
-- message: Add Flutter widget tests for login brand (#1411)
-- checksum: 7eeab0d93a6d7739eef14614c99db99e4f43f7cef4e6d4c4e7b897e6c57f86b1
+- message: Expand security regression pack for RBAC for multi-tenant path
+- checksum: 22200ef32f0a4c855bd5f53f706b47f54f95335256522205585990c87838c337
