@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36407
-- when: 2026-05-23T11:04:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36408
+- when: 2026-05-23T11:19:01Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail (#1407)
-- checksum: 975fb04aa5fcb11ceb5820f2258fe4860ef4f0bad39fc98c29c5780b810bf1c3
+- kind: perf
+- message: perf: Tune connection pools under peak load (#1408)
+- checksum: 24f468d0be6b2ae75dae67f65f2efdb2414c63b07ff2cb3f1531618fe495bcb3
