@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36414 / 37897
+Progress: 36415 / 37897
 
-- `2026-05-22T08:55:41Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout (#1375)
 - `2026-05-22T09:02:25Z` — **Ava Chen**: feat: Add mobile offline cache for task boards with better error codes
 - `2026-05-22T09:13:15Z` — **Amira Hassan**: docs: Finalize production readiness guide
 - `2026-05-22T09:48:43Z` — **Amira Hassan**: chore: Upgrade Flutter SDK constraints with better error codes
@@ -44,3 +43,4 @@ Progress: 36414 / 37897
 - `2026-05-23T13:29:08Z` — **Hannah Lind**: Expand security regression pack for RBAC for multi-tenant path
 - `2026-05-23T13:41:28Z` — **Ava Chen**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-05-23T14:57:00Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming after incident review
+- `2026-05-23T14:58:52Z` — **Amira Hassan**: docs: Clarify simulated timeline educational notice (#1415)

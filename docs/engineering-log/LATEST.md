@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36414
-- when: 2026-05-23T14:57:00Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36415
+- when: 2026-05-23T14:58:52Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming after incident review
-- checksum: 6940cfdca00887177991e77ba25c25f7f16aea76d070293e2de2e9c6d4467ca9
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice (#1415)
+- checksum: f05f69710b1706becf514d023ffb34ea698e66adf344ac4b90ba837423129dd9
