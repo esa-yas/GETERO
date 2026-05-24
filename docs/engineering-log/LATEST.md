@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36423
-- when: 2026-05-24T10:15:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36424
+- when: 2026-05-24T11:12:42Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: 00e29e69cabcf81b7c4ae9ce1404353f42fd0dc5bb0a2378d25a98baf103808b
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: 72169c38ad62d1e78ab3955ba0c7d11341aabd8072e2a144ca5e6f4ce0011756
