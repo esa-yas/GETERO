@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36422
-- when: 2026-05-24T10:04:22Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36423
+- when: 2026-05-24T10:15:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies (#1422)
-- checksum: fb7bb6649480ceb0301614e686015f6853479d81776f12d4b1c3bcac172fa72f
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: 00e29e69cabcf81b7c4ae9ce1404353f42fd0dc5bb0a2378d25a98baf103808b
