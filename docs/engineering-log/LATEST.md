@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36421
-- when: 2026-05-24T08:04:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36422
+- when: 2026-05-24T10:04:22Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 (#1421)
-- checksum: d434431ff2a947546f45b37c0bc1bb7ec0e19ad6b8710cbf35d3547337ebdc7a
+- kind: feat
+- message: feat: Add session device management policies (#1422)
+- checksum: fb7bb6649480ceb0301614e686015f6853479d81776f12d4b1c3bcac172fa72f
