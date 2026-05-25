@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36439
-- when: 2026-05-25T07:01:08Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36440
+- when: 2026-05-25T07:41:04Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: 6cd5e50434c0621879d7f88c0365753e4367af9a53c9b0749530d24e3d49b69b
+- kind: docs
+- message: Improve operator runbooks for incident response for multi-tenant path
+- checksum: ecc17dacd95945e8382188078d49de99f92bbc3c235e4235375ce514388e0e45
