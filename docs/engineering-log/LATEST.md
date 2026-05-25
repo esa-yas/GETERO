@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36436
-- when: 2026-05-25T00:56:02Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36437
+- when: 2026-05-25T01:35:12Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 92db06226d0dd72703825edc67041e3f23b8ff3915992027677bbb5e8a91f441
+- kind: refactor
+- message: Simplify release train documentation structure across packages
+- checksum: 85a173137e737141a3f8a7f5c059fc048ed725d6b813cf065dc0916306526827

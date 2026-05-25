@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36436 / 37897
+Progress: 36437 / 37897
 
-- `2026-05-22T16:42:17Z` — **Noah Okonkwo**: perf: Optimize large-tenant CRM export streaming after incident review
 - `2026-05-22T17:15:54Z` — **Jonah Blake**: security: Rotate example secrets and document vault usage
 - `2026-05-22T19:44:24Z` — **Diego Alvarez**: feat: Add advanced rate limit tiers per plan after incident review
 - `2026-05-22T20:52:57Z` — **Noah Okonkwo**: refactor: Consolidate entitlement checks across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 36436 / 37897
 - `2026-05-24T21:47:16Z` — **Riley Brooks**: Refresh dependency audit suppressions across packages
 - `2026-05-25T00:36:55Z` — **Ava Chen**: fix: Fix export job memory spike on large tenants
 - `2026-05-25T00:56:02Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes after incident review
+- `2026-05-25T01:35:12Z` — **Sofia Park**: Simplify release train documentation structure across packages
