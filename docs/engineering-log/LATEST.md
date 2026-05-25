@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36452
-- when: 2026-05-25T16:06:12Z
+- commit_index: 36453
+- when: 2026-05-25T16:09:47Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 9acb0c7c32b8ddd7eb89590cd354d1aee7286197ab806fe446067c895601409a
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints (#1453)
+- checksum: 08ba97468707ae840a4f6b23d674a02d9c8b2fe2130e2913deeb66f0b4b29508
