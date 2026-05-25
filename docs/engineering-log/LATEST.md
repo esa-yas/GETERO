@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36434
-- when: 2026-05-24T21:47:16Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36435
+- when: 2026-05-25T00:36:55Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions across packages
-- checksum: 6b096a679e599c071be2146eb89b25f4bcd0c37eb3d9f4b05d9bd66b2002edbb
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: ebf8416eff65eaf5f332c739472ce8ed238b809f5724f4b3e887eee5518a5187
