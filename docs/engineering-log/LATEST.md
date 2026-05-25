@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36445
-- when: 2026-05-25T12:08:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36446
+- when: 2026-05-25T12:10:09Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 83798c01d6eecbc81c8b9222ef377bbf2c80e3d900f297ee1fab3f28a72a780d
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 6624b1497fd1ede0d3dd8b42de39c5b56284c6f41ca47069a2c61ad6aa365e23

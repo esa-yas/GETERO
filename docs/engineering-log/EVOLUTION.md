@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36445 / 37897
+Progress: 36446 / 37897
 
-- `2026-05-23T10:30:56Z` — **Theo Martin**: Update CODEOWNERS for mobile team after incident review
 - `2026-05-23T11:04:06Z` — **Theo Martin**: Add bulk data export jobs with audit trail (#1407)
 - `2026-05-23T11:19:01Z` — **Amira Hassan**: perf: Tune connection pools under peak load (#1408)
 - `2026-05-23T11:20:18Z` — **Leo Petrov**: Add advanced rate limit tiers per plan
@@ -44,3 +43,4 @@ Progress: 36445 / 37897
 - `2026-05-25T11:21:31Z` — **Sofia Park**: feat: Add AI automation agent orchestration in API gateway
 - `2026-05-25T12:01:51Z` — **Sofia Park**: perf: Shard audit log partitions by month
 - `2026-05-25T12:08:09Z` — **Jonah Blake**: Fix animation jank on analytics charts
+- `2026-05-25T12:10:09Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes
