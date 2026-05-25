@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36437
-- when: 2026-05-25T01:35:12Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36438
+- when: 2026-05-25T05:52:14Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure across packages
-- checksum: 85a173137e737141a3f8a7f5c059fc048ed725d6b813cf065dc0916306526827
+- kind: security
+- message: Add virus-scan hook interface for uploads
+- checksum: ddf1f2f91b87fa0c4c41f68f2c855d1939ac5d33c2e958bbdd02c8153aa9d0b3
