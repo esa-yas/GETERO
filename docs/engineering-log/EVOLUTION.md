@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36453 / 37897
+Progress: 36454 / 37897
 
-- `2026-05-23T14:57:00Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming after incident review
 - `2026-05-23T14:58:52Z` — **Amira Hassan**: docs: Clarify simulated timeline educational notice (#1415)
 - `2026-05-23T15:38:26Z` — **Leo Petrov**: Upgrade Flutter SDK constraints with better error codes
 - `2026-05-23T17:49:50Z` — **Leo Petrov**: Improve CDN cache headers for web assets with better error codes
@@ -44,3 +43,4 @@ Progress: 36453 / 37897
 - `2026-05-25T15:49:20Z` — **Marcus Webb**: test: Add chaos suite for redis failover path for multi-tenant path
 - `2026-05-25T16:06:12Z` — **Sofia Park**: Add Flutter widget tests for login brand
 - `2026-05-25T16:09:47Z` — **Sofia Park**: chore: Upgrade Flutter SDK constraints (#1453)
+- `2026-05-25T16:26:53Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect after incident review
