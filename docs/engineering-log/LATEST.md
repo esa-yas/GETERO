@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36447
-- when: 2026-05-25T12:44:22Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36448
+- when: 2026-05-25T14:27:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus in API gateway
-- checksum: 62661fe3df4907ee9924870246de1ff4414135b283a565aacab0230f15b775b5
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 7aef96abdfdcf0efa9385049a6887844f3bc3198a3574481bf99f08b1acbf0de
