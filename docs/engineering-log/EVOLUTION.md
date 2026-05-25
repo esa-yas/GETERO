@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36448 / 37897
+Progress: 36449 / 37897
 
-- `2026-05-23T11:20:18Z` — **Leo Petrov**: Add advanced rate limit tiers per plan
 - `2026-05-23T11:39:28Z` — **Amira Hassan**: feat: Add production readiness checklist automation for multi-tenant path
 - `2026-05-23T12:29:20Z` — **Ava Chen**: Add Flutter widget tests for login brand (#1411)
 - `2026-05-23T13:29:08Z` — **Hannah Lind**: Expand security regression pack for RBAC for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36448 / 37897
 - `2026-05-25T12:10:09Z` — **Sofia Park**: fix: Fix SCIM patch merge for nested attributes
 - `2026-05-25T12:44:22Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2026-05-25T14:27:54Z` — **Sofia Park**: chore: Bump infrastructure base images
+- `2026-05-25T15:15:01Z` — **Grace Osei**: refactor: Simplify release train documentation structure in API gateway
