@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36476
-- when: 2026-05-26T17:23:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36477
+- when: 2026-05-26T17:23:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality
-- checksum: 70c842a906752e9a8349dbd67f55cf1a60655169caedd30c849c7cad88adaf54
+- kind: chore
+- message: chore: Refresh dependency audit suppressions in API gateway
+- checksum: 4f046dadd7b2afae4174f5a33acae541e58a43b9670e5774d4bf08968fb5a473
