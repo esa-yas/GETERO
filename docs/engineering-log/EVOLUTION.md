@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36486 / 37897
+Progress: 36487 / 37897
 
-- `2026-05-25T12:44:22Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus in API gateway
 - `2026-05-25T14:27:54Z` — **Sofia Park**: chore: Bump infrastructure base images
 - `2026-05-25T15:15:01Z` — **Grace Osei**: refactor: Simplify release train documentation structure in API gateway
 - `2026-05-25T15:36:22Z` — **Marcus Webb**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 36486 / 37897
 - `2026-05-26T19:35:14Z` — **Jonah Blake**: Add chaos suite for redis failover path across packages
 - `2026-05-26T19:46:38Z` — **Marcus Webb**: feat: Add Flutter mobile authentication flow in API gateway
 - `2026-05-26T20:07:32Z` — **Leo Petrov**: test: Add e2e smoke for production compose profile after incident review
+- `2026-05-26T20:49:26Z` — **Kai Nakamura**: Add chaos testing hooks for notification bus
