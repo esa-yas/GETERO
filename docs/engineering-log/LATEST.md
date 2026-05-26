@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36474
-- when: 2026-05-26T16:22:23Z
+- commit_index: 36475
+- when: 2026-05-26T17:11:56Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: 8c4c7b44306b41da3a77fca054470354c5e7ddd51551412fdaaf671805a53842
+- kind: feat
+- message: Add advanced rate limit tiers per plan in API gateway
+- checksum: 6de88dfc384a2b18b91d92892591edaa0e34433abcefbe265c330bb38522e64a
