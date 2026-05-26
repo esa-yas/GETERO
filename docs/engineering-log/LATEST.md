@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36462
-- when: 2026-05-26T07:19:32Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36463
+- when: 2026-05-26T07:56:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI across packages
-- checksum: cc492c63a88fb29abb1048f84a930bc453fd6a9a508f9bcbd153b1f3dd9e1477
+- kind: perf
+- message: Improve CDN cache headers for web assets after incident review
+- checksum: 991637c5283321da5d28e04dcbd1c77931f4824eb071bbe4c13f4bd6fb9a5f8b
