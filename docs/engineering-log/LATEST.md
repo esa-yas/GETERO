@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36473
-- when: 2026-05-26T14:41:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36474
+- when: 2026-05-26T16:22:23Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix SCIM patch merge for nested attributes
-- checksum: 6c523b3fce8eadda8660c624c49bb92d5229e1609ae4c0b0c163524ff00257c4
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 8c4c7b44306b41da3a77fca054470354c5e7ddd51551412fdaaf671805a53842
