@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36479
-- when: 2026-05-26T17:51:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36480
+- when: 2026-05-26T17:54:50Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: feat
-- message: Add production readiness checklist automation after incident review
-- checksum: 1b34cd86fa28f8c3d0459ae8e435219505e36c731c83f4d5ac0da9e6eb4f9594
+- message: Add multi-region failover documentation after incident review
+- checksum: 86808c1b437aba88a9321329b57751827dc5106ce43e8381d787a1b476cc348e
