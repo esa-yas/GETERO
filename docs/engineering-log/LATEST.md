@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36459
-- when: 2026-05-25T20:51:34Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36460
+- when: 2026-05-26T01:58:56Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 3bd03608159c385e2587013ccff11f37925282e83f2555da3ee1e7b78d6d5a12
+- kind: fix
+- message: Fix export job memory spike on large tenants in API gateway
+- checksum: 0c9d5191dcb27401b3426f4761252d60f5cda0eab43ff84215b74ffe1febca35
