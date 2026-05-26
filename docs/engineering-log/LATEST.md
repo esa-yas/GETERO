@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36472
-- when: 2026-05-26T12:50:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36473
+- when: 2026-05-26T14:41:46Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 3e0228467b5c9814f1cf88d4fbe40a8a17a3db415ac07857e466d000ddb55420
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes
+- checksum: 6c523b3fce8eadda8660c624c49bb92d5229e1609ae4c0b0c163524ff00257c4

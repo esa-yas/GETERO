@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36472 / 37897
+Progress: 36473 / 37897
 
-- `2026-05-24T19:15:52Z` — **Sofia Park**: feat: Add advanced SSO OIDC enterprise mappings with better error codes
 - `2026-05-24T21:47:16Z` — **Riley Brooks**: Refresh dependency audit suppressions across packages
 - `2026-05-25T00:36:55Z` — **Ava Chen**: fix: Fix export job memory spike on large tenants
 - `2026-05-25T00:56:02Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes after incident review
@@ -44,3 +43,4 @@ Progress: 36472 / 37897
 - `2026-05-26T11:11:46Z` — **Kai Nakamura**: Add chaos testing hooks for notification bus
 - `2026-05-26T11:18:08Z` — **Amira Hassan**: feat: Add session device management policies in API gateway
 - `2026-05-26T12:50:37Z` — **Sofia Park**: chore: Align semantic version to 4.0.0
+- `2026-05-26T14:41:46Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
