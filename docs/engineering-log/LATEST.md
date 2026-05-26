@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36466
-- when: 2026-05-26T09:47:06Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36467
+- when: 2026-05-26T09:57:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus
-- checksum: c38072eca0096d52fdf44446096e472a2e27bc90e36771cacc088117a5ddee17
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: dee7b74394d6ded2316f6b9d15d46e4bf4392beb2c3dadf85bdd0b70b65a5a4c
