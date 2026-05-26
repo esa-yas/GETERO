@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36480
-- when: 2026-05-26T17:54:50Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36481
+- when: 2026-05-26T18:17:29Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation after incident review
-- checksum: 86808c1b437aba88a9321329b57751827dc5106ce43e8381d787a1b476cc348e
+- kind: docs
+- message: docs: Document mobile release signing process after incident review
+- checksum: 4a574816effc22a6ab5909bb3f714d258424e88c3ef13845ec447d4a06e61555
