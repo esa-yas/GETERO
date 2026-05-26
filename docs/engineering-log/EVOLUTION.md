@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36467 / 37897
+Progress: 36468 / 37897
 
-- `2026-05-24T12:10:05Z` — **Riley Brooks**: feat: Add chaos testing hooks for notification bus
 - `2026-05-24T14:56:47Z` — **Amira Hassan**: Improve operator runbooks for incident response across packages
 - `2026-05-24T15:13:21Z` — **Amira Hassan**: feat: Add AI automation agent orchestration
 - `2026-05-24T17:43:47Z` — **Elena Rossi**: refactor: Consolidate entitlement checks across modules with better error codes
@@ -44,3 +43,4 @@ Progress: 36467 / 37897
 - `2026-05-26T09:44:24Z` — **Marcus Webb**: Add contract tests for SCIM endpoints
 - `2026-05-26T09:47:06Z` — **Elena Rossi**: Add chaos testing hooks for notification bus
 - `2026-05-26T09:57:25Z` — **Leo Petrov**: Optimize large-tenant CRM export streaming
+- `2026-05-26T09:59:06Z` — **Priya Nair**: Fix mobile deep-link auth redirect
