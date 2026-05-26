@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36475
-- when: 2026-05-26T17:11:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36476
+- when: 2026-05-26T17:23:03Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan in API gateway
-- checksum: 6de88dfc384a2b18b91d92892591edaa0e34433abcefbe265c330bb38522e64a
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 70c842a906752e9a8349dbd67f55cf1a60655169caedd30c849c7cad88adaf54
