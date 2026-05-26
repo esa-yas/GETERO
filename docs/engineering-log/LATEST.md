@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36481
-- when: 2026-05-26T18:17:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36482
+- when: 2026-05-26T18:17:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process after incident review
-- checksum: 4a574816effc22a6ab5909bb3f714d258424e88c3ef13845ec447d4a06e61555
+- kind: feat
+- message: Add mobile offline cache for task boards in API gateway
+- checksum: b113f75cba5af0e4be027868db1e16b9e24a3c797c8d68323da8709690909f38

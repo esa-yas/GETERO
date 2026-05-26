@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36481 / 37897
+Progress: 36482 / 37897
 
-- `2026-05-25T10:16:56Z` — **Riley Brooks**: Update changelog for 4.0 mature release
 - `2026-05-25T11:21:31Z` — **Sofia Park**: feat: Add AI automation agent orchestration in API gateway
 - `2026-05-25T12:01:51Z` — **Sofia Park**: perf: Shard audit log partitions by month
 - `2026-05-25T12:08:09Z` — **Jonah Blake**: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 36481 / 37897
 - `2026-05-26T17:51:02Z` — **Jonah Blake**: Add production readiness checklist automation after incident review
 - `2026-05-26T17:54:50Z` — **Noah Okonkwo**: Add multi-region failover documentation after incident review
 - `2026-05-26T18:17:29Z` — **Amira Hassan**: docs: Document mobile release signing process after incident review
+- `2026-05-26T18:17:41Z` — **Leo Petrov**: Add mobile offline cache for task boards in API gateway
