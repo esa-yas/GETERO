@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36464
-- when: 2026-05-26T08:05:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36465
+- when: 2026-05-26T09:44:24Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI (#1464)
-- checksum: b6ab566c732aac7e15e1ffaae10aa4b7cdf1c8cec2b589f41e85657df969ede3
+- kind: test
+- message: Add contract tests for SCIM endpoints
+- checksum: c9fed84c61fadbb9f35eba2f1fbd95cbf65c26b9633e833b5ef6383bc9df85e1
