@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36491
-- when: 2026-05-27T06:03:39Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36492
+- when: 2026-05-27T07:08:39Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month
-- checksum: 2a34262e78e181f13517b7453dee9569996432c869324b30d8bd8847de258a5f
+- kind: feat
+- message: Add multi-region failover documentation
+- checksum: 51892b628888b66d2d07891bcb1cb7cf6855696c4a922ae9385c3940e8ee74a2
