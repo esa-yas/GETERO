@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36511
-- when: 2026-05-27T17:39:56Z
+- commit_index: 36512
+- when: 2026-05-27T17:59:08Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile across packages
-- checksum: 920cf10826d7d045f319ad57a3de4a695cce87423b818278815a01a9df7e7247
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: 9a42e8520c6a49ebad5020c8735db0d79e6381618397eb39ef7c9ed776407c36

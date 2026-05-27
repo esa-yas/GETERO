@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36511 / 37897
+Progress: 36512 / 37897
 
-- `2026-05-26T12:50:37Z` — **Sofia Park**: chore: Align semantic version to 4.0.0
 - `2026-05-26T14:41:46Z` — **Theo Martin**: Fix SCIM patch merge for nested attributes
 - `2026-05-26T16:22:23Z` — **Grace Osei**: test: Add Flutter widget tests for login brand
 - `2026-05-26T17:11:56Z` — **Grace Osei**: Add advanced rate limit tiers per plan in API gateway
@@ -44,3 +43,4 @@ Progress: 36511 / 37897
 - `2026-05-27T17:18:51Z` — **Leo Petrov**: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-05-27T17:27:42Z` — **Grace Osei**: fix: Fix export job memory spike on large tenants
 - `2026-05-27T17:39:56Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile across packages
+- `2026-05-27T17:59:08Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout with better error codes
