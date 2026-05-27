@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36497
-- when: 2026-05-27T08:44:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36498
+- when: 2026-05-27T08:55:15Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure for multi-tenant path
-- checksum: 53eca45a04ad8b14373b756c20a0aed4aeb52fcd5bb9c66e485fb2e5a4297b9e
+- kind: docs
+- message: docs: Finalize production readiness guide for multi-tenant path
+- checksum: 48db55e5d807716f6edd0e03ae305423af2e1f1d65636468c700db549a935925
