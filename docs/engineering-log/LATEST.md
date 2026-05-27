@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36510
-- when: 2026-05-27T17:27:42Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36511
+- when: 2026-05-27T17:39:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: 6370b171cc7b46959a221191b10ac126f9bd786c39e9372fb7a05c12473ba3e4
+- kind: test
+- message: test: Add e2e smoke for production compose profile across packages
+- checksum: 920cf10826d7d045f319ad57a3de4a695cce87423b818278815a01a9df7e7247
