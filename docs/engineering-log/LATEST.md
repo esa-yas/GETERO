@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36518
-- when: 2026-05-27T21:01:03Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36519
+- when: 2026-05-27T21:33:42Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation after incident review
-- checksum: dec8e59c7763322ba2340d2ea8f940e91188331fcdf8fc1154224845708626dd
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 7762bf853a1d1b76c3f6d842e1eb393321753ddb03e3784ac421c76cd3fe1ee5
