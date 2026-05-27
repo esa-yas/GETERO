@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36494
-- when: 2026-05-27T08:01:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36495
+- when: 2026-05-27T08:03:31Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 319a37cab0dca2dd4d4e305428a87938e6538f1610bee08702beac6337f8b0ed
+- kind: chore
+- message: Update CODEOWNERS for mobile team across packages
+- checksum: 815308d39d6ba8ef7cd602ceb072501821b0d7f13a7fc78f8ba10840e03e7861
