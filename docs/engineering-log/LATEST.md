@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36517
-- when: 2026-05-27T20:38:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36518
+- when: 2026-05-27T21:01:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images for multi-tenant path
-- checksum: 01ef937d722e4e10402f48b652d50e130dd4cf609e50f02e56318872d4071837
+- kind: feat
+- message: Add multi-region failover documentation after incident review
+- checksum: dec8e59c7763322ba2340d2ea8f940e91188331fcdf8fc1154224845708626dd
