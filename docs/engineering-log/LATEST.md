@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36496
-- when: 2026-05-27T08:28:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36497
+- when: 2026-05-27T08:44:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks across packages
-- checksum: 1d499d77a571a1af4a8850b077c698c9369b4cc4e13b04a8e881f42bc560e604
+- kind: refactor
+- message: Simplify release train documentation structure for multi-tenant path
+- checksum: 53eca45a04ad8b14373b756c20a0aed4aeb52fcd5bb9c66e485fb2e5a4297b9e
