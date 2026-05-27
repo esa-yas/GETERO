@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36493
-- when: 2026-05-27T07:28:09Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36494
+- when: 2026-05-27T08:01:35Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions after incident review
-- checksum: 34225b2fcdf434188126085ce69d7747bf641af075569f8812465745b5c46b20
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 319a37cab0dca2dd4d4e305428a87938e6538f1610bee08702beac6337f8b0ed

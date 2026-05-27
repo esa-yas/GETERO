@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36493 / 37897
+Progress: 36494 / 37897
 
-- `2026-05-25T16:26:53Z` — **Priya Nair**: fix: Fix mobile deep-link auth redirect after incident review
 - `2026-05-25T17:32:48Z` — **Noah Okonkwo**: Add contract tests for SCIM endpoints
 - `2026-05-25T19:18:37Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions
 - `2026-05-25T19:48:02Z` — **Noah Okonkwo**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 36493 / 37897
 - `2026-05-27T06:03:39Z` — **Grace Osei**: Shard audit log partitions by month
 - `2026-05-27T07:08:39Z` — **Marcus Webb**: Add multi-region failover documentation
 - `2026-05-27T07:28:09Z` — **Ava Chen**: Refresh dependency audit suppressions after incident review
+- `2026-05-27T08:01:35Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect
