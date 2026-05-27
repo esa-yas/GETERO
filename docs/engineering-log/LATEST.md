@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36508
-- when: 2026-05-27T16:32:22Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36509
+- when: 2026-05-27T17:18:51Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: aae12c930a17054f7f608a3b8ab77a557db1db02c338ebfe86bcbb7d11ba1df6
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: f192dbfcaab2585eb7d052b6596628f165dce073d9084178c1e2d9b70c382436
