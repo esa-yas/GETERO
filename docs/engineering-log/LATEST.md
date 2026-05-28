@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36529
-- when: 2026-05-28T10:30:15Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36530
+- when: 2026-05-28T11:12:36Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants in API gateway
-- checksum: 03992a2301ef41a424038c777801213dc26eea290f098dfc34714f4e8ae716a2
+- kind: perf
+- message: perf: Shard audit log partitions by month
+- checksum: 7f33c2106eab5b206f05c3d40a98235cedce4a1e652867dadd5de0dced1626a3
