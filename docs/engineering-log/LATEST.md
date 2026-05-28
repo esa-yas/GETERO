@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36538
-- when: 2026-05-28T16:29:15Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36539
+- when: 2026-05-28T17:36:56Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: refactor
-- message: Refactor mobile networking interceptors behind feature flag
-- checksum: 95d0543bc025efa5b4cf58a5b8c3ddd7867072572cc3bcee7aa6124886ff3ba1
+- message: Normalize observability label cardinality
+- checksum: 8e11ff67e09a1b5df2941118062d35c594720d23ed0a33a5fed331d344549ffb
