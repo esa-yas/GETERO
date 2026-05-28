@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36537
-- when: 2026-05-28T15:10:11Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36538
+- when: 2026-05-28T16:29:15Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice across packages
-- checksum: ef36619c1129b59fe7ba5a8671a730c1b956695e528b4b31104c71e4e245bad1
+- kind: refactor
+- message: Refactor mobile networking interceptors behind feature flag
+- checksum: 95d0543bc025efa5b4cf58a5b8c3ddd7867072572cc3bcee7aa6124886ff3ba1
