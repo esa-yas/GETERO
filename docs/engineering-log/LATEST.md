@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36535
-- when: 2026-05-28T14:37:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36536
+- when: 2026-05-28T14:40:38Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI for multi-tenant path
-- checksum: e836c019e8dd977fd90904431ebb1d06ec4d5f82602fdd410fe247a55e0c19ac
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 6020f04c84605e235f4a34401280227b0b69ff257163ac5b1a1faa3421ec69bb
