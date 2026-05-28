@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36536 / 37897
+Progress: 36537 / 37897
 
-- `2026-05-27T08:44:49Z` — **Jonah Blake**: Simplify release train documentation structure for multi-tenant path
 - `2026-05-27T08:55:15Z` — **Kai Nakamura**: docs: Finalize production readiness guide for multi-tenant path
 - `2026-05-27T10:01:12Z` — **Amira Hassan**: test: Expand security regression pack for RBAC
 - `2026-05-27T10:05:32Z` — **Marcus Webb**: Fix export job memory spike on large tenants with better error codes
@@ -44,3 +43,4 @@ Progress: 36536 / 37897
 - `2026-05-28T14:10:20Z` — **Ava Chen**: Add Flutter mobile authentication flow
 - `2026-05-28T14:37:06Z` — **Theo Martin**: Add mobile AI assistant chat UI for multi-tenant path
 - `2026-05-28T14:40:38Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants
+- `2026-05-28T15:10:11Z` — **Hannah Lind**: Clarify simulated timeline educational notice across packages
