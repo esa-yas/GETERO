@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36533 / 37897
+Progress: 36534 / 37897
 
-- `2026-05-27T08:01:35Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect
 - `2026-05-27T08:03:31Z` — **Sofia Park**: Update CODEOWNERS for mobile team across packages
 - `2026-05-27T08:28:30Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks across packages
 - `2026-05-27T08:44:49Z` — **Jonah Blake**: Simplify release train documentation structure for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36533 / 37897
 - `2026-05-28T12:10:32Z` — **Kai Nakamura**: security: Add virus-scan hook interface for uploads behind feature flag
 - `2026-05-28T12:30:22Z` — **Ava Chen**: docs: Document mobile release signing process across packages
 - `2026-05-28T14:00:43Z` — **Diego Alvarez**: docs: Clarify simulated timeline educational notice after incident review
+- `2026-05-28T14:10:20Z` — **Ava Chen**: Add Flutter mobile authentication flow
