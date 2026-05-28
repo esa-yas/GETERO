@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36525 / 37897
+Progress: 36526 / 37897
 
-- `2026-05-26T20:07:32Z` — **Leo Petrov**: test: Add e2e smoke for production compose profile after incident review
 - `2026-05-26T20:49:26Z` — **Kai Nakamura**: Add chaos testing hooks for notification bus
 - `2026-05-26T23:36:56Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes
 - `2026-05-27T00:10:46Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path (#1489)
@@ -44,3 +43,4 @@ Progress: 36525 / 37897
 - `2026-05-28T05:57:28Z` — **Amira Hassan**: Add bulk data export jobs with audit trail after incident review
 - `2026-05-28T06:05:59Z` — **Elena Rossi**: feat: Add mobile AI assistant chat UI behind feature flag
 - `2026-05-28T07:00:56Z` — **Grace Osei**: refactor: Simplify release train documentation structure
+- `2026-05-28T08:34:03Z` — **Riley Brooks**: Add mobile CRM customer list screens
