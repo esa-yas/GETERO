@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36527
-- when: 2026-05-28T10:16:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36528
+- when: 2026-05-28T10:24:54Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: eb02433bcc3dd0642c2f7da3f73878e0bbe8dfaaad6744545b37d81a1c99ed18
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 69104290496b1dd606f795c18c8c187d95ec65d45466bdeea2d37fffdf8eca95

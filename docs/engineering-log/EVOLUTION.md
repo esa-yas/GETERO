@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36527 / 37897
+Progress: 36528 / 37897
 
-- `2026-05-26T23:36:56Z` — **Diego Alvarez**: Fix SCIM patch merge for nested attributes
 - `2026-05-27T00:10:46Z` — **Diego Alvarez**: test: Add chaos suite for redis failover path (#1489)
 - `2026-05-27T04:06:31Z` — **Theo Martin**: chore: Upgrade Flutter SDK constraints across packages
 - `2026-05-27T06:03:39Z` — **Grace Osei**: Shard audit log partitions by month
@@ -44,3 +43,4 @@ Progress: 36527 / 37897
 - `2026-05-28T07:00:56Z` — **Grace Osei**: refactor: Simplify release train documentation structure
 - `2026-05-28T08:34:03Z` — **Riley Brooks**: Add mobile CRM customer list screens
 - `2026-05-28T10:16:19Z` — **Elena Rossi**: Add session device management policies
+- `2026-05-28T10:24:54Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
