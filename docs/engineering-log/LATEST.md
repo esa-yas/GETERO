@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36547
-- when: 2026-05-29T03:21:37Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36548
+- when: 2026-05-29T04:09:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: 656da27f17bfd9de6bfe364bd279b635f24d1a87a56c41e9bbb98bddde5f3ab4
+- kind: feat
+- message: feat: Add session device management policies behind feature flag
+- checksum: 0d167626905cc08253451a4c8ae01ed26a5c3d64bf8b4d29569a2bbf7d663bba
