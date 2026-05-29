@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36575 / 37897
+Progress: 36576 / 37897
 
-- `2026-05-28T14:40:38Z` — **Amira Hassan**: fix: Fix export job memory spike on large tenants
 - `2026-05-28T15:10:11Z` — **Hannah Lind**: Clarify simulated timeline educational notice across packages
 - `2026-05-28T16:29:15Z` — **Ava Chen**: Refactor mobile networking interceptors behind feature flag
 - `2026-05-28T17:36:56Z` — **Diego Alvarez**: Normalize observability label cardinality
@@ -44,3 +43,4 @@ Progress: 36575 / 37897
 - `2026-05-29T19:20:02Z` — **Hannah Lind**: Normalize observability label cardinality across packages
 - `2026-05-29T19:41:53Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-05-29T20:30:40Z` — **Sofia Park**: Fix export job memory spike on large tenants
+- `2026-05-29T20:40:13Z` — **Kai Nakamura**: Finalize production readiness guide behind feature flag
