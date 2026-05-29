@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36553 / 37897
+Progress: 36554 / 37897
 
-- `2026-05-27T19:36:09Z` — **Grace Osei**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-05-27T20:00:55Z` — **Grace Osei**: refactor: Consolidate entitlement checks across modules
 - `2026-05-27T20:06:20Z` — **Theo Martin**: Add Flutter widget tests for login brand with better error codes
 - `2026-05-27T20:38:02Z` — **Hannah Lind**: Bump infrastructure base images for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36553 / 37897
 - `2026-05-29T08:58:43Z` — **Ava Chen**: Add session device management policies with better error codes
 - `2026-05-29T09:35:41Z` — **Leo Petrov**: feat: Add multi-region failover documentation behind feature flag
 - `2026-05-29T10:05:31Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- `2026-05-29T10:18:56Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants across packages
