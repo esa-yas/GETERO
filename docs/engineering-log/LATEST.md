@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36568
-- when: 2026-05-29T17:14:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36569
+- when: 2026-05-29T17:29:44Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add session device management policies
-- checksum: fd36d9350c26992f653ab38dfb63fa077c87f4d4e42f790aa99d8d2a910a18c8
+- message: Add certificate PDF render pipeline hooks (#1569)
+- checksum: 3b21431186bb9e71ba4272efe4a8e511a41a232375e9319ac06f754704271f5e
