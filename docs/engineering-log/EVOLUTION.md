@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36558 / 37897
+Progress: 36559 / 37897
 
-- `2026-05-27T21:33:42Z` — **Amira Hassan**: Deduplicate shared DTO packages for mobile
 - `2026-05-27T21:52:09Z` — **Ava Chen**: Refactor mobile networking interceptors with better error codes
 - `2026-05-27T23:47:14Z` — **Amira Hassan**: feat: Add chaos testing hooks for notification bus
 - `2026-05-28T00:39:03Z` — **Ava Chen**: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 36558 / 37897
 - `2026-05-29T11:14:17Z` — **Riley Brooks**: Enforce step-up auth for role elevation
 - `2026-05-29T11:19:42Z` — **Leo Petrov**: fix: Fix animation jank on analytics charts with better error codes
 - `2026-05-29T11:23:20Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice
+- `2026-05-29T11:48:09Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
