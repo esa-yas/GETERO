@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36546
-- when: 2026-05-28T20:34:07Z
+- commit_index: 36547
+- when: 2026-05-29T03:21:37Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration with better error codes
-- checksum: 8554bc7c76f27b586bcc047674f3a5920ec9c24ca2681a297cac138f37eb5181
+- kind: docs
+- message: Clarify simulated timeline educational notice
+- checksum: 656da27f17bfd9de6bfe364bd279b635f24d1a87a56c41e9bbb98bddde5f3ab4
