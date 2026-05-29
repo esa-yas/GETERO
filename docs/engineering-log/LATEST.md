@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36574
-- when: 2026-05-29T19:41:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36575
+- when: 2026-05-29T20:30:40Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix mobile deep-link auth redirect behind feature flag
-- checksum: 1df9a1d345904bbf3d491b238cecb115745de63a9617d6bd46a7f94786602cc9
+- message: Fix export job memory spike on large tenants
+- checksum: ab3da1f3b773ec227db4efb7fd595e757211d9b36b1324e12edf664cddebee05
