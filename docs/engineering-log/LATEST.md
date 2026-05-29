@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36555
-- when: 2026-05-29T10:49:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36556
+- when: 2026-05-29T11:14:17Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC across packages
-- checksum: 02554b2cf8bc683472bf5057a1742565628c90b0b1c488425249e616dd381bdb
+- kind: security
+- message: Enforce step-up auth for role elevation
+- checksum: 1cc15c5cfaeca49711f70001d7cb2551de2265962f271bbecc16c3fb57552b19
