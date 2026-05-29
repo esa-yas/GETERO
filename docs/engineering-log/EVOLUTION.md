@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36565 / 37897
+Progress: 36566 / 37897
 
-- `2026-05-28T08:34:03Z` — **Riley Brooks**: Add mobile CRM customer list screens
 - `2026-05-28T10:16:19Z` — **Elena Rossi**: Add session device management policies
 - `2026-05-28T10:24:54Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants
 - `2026-05-28T10:30:15Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants in API gateway
@@ -44,3 +43,4 @@ Progress: 36565 / 37897
 - `2026-05-29T13:12:52Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect after incident review
 - `2026-05-29T14:41:11Z` — **Leo Petrov**: refactor: Simplify release train documentation structure
 - `2026-05-29T14:57:21Z` — **Leo Petrov**: feat: Add AI automation agent orchestration
+- `2026-05-29T15:54:09Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery
