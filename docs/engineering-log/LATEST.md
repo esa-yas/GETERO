@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36563
-- when: 2026-05-29T13:12:52Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36564
+- when: 2026-05-29T14:41:11Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect after incident review
-- checksum: 4752d46090498d2f3c6b0c6611815eb61bbd2f8bb5dd1bfe809c85f68ebe3127
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 3551a378e4ed35f58c408fff2a3d8e52ac8a8749301ffaf591c0661cbd2f211f
