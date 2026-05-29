@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36573
-- when: 2026-05-29T19:20:02Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36574
+- when: 2026-05-29T19:41:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality across packages
-- checksum: 5244cb53e14cc05b142a78769adde9ffb5ed06cba64bfeae6612943fa96d763b
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect behind feature flag
+- checksum: 1df9a1d345904bbf3d491b238cecb115745de63a9617d6bd46a7f94786602cc9
