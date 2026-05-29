@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36569 / 37897
+Progress: 36570 / 37897
 
-- `2026-05-28T11:12:36Z` — **Kai Nakamura**: perf: Shard audit log partitions by month
 - `2026-05-28T12:10:32Z` — **Kai Nakamura**: security: Add virus-scan hook interface for uploads behind feature flag
 - `2026-05-28T12:30:22Z` — **Ava Chen**: docs: Document mobile release signing process across packages
 - `2026-05-28T14:00:43Z` — **Diego Alvarez**: docs: Clarify simulated timeline educational notice after incident review
@@ -44,3 +43,4 @@ Progress: 36569 / 37897
 - `2026-05-29T16:21:17Z` — **Noah Okonkwo**: Strengthen tenant isolation integration tests in API gateway
 - `2026-05-29T17:14:19Z` — **Theo Martin**: feat: Add session device management policies
 - `2026-05-29T17:29:44Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks (#1569)
+- `2026-05-29T18:26:44Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints across packages
