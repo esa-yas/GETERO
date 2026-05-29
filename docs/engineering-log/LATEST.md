@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36552
-- when: 2026-05-29T09:35:41Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36553
+- when: 2026-05-29T10:05:31Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation behind feature flag
-- checksum: 4c77342c73d1dbb31e420a0024027e09fe009100ef3b4063902e435fc8e72c6a
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: ba0e8d11d70f8a6bd2de6bb1ac4adaeeb425e2dffdbc04e20ebc33e626481210

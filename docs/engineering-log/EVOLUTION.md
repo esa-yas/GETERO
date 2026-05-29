@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36552 / 37897
+Progress: 36553 / 37897
 
-- `2026-05-27T19:10:28Z` — **Hannah Lind**: feat: Add enterprise SCIM user provisioning stub
 - `2026-05-27T19:36:09Z` — **Grace Osei**: test: Expand security regression pack for RBAC behind feature flag
 - `2026-05-27T20:00:55Z` — **Grace Osei**: refactor: Consolidate entitlement checks across modules
 - `2026-05-27T20:06:20Z` — **Theo Martin**: Add Flutter widget tests for login brand with better error codes
@@ -44,3 +43,4 @@ Progress: 36552 / 37897
 - `2026-05-29T08:56:46Z` — **Grace Osei**: test: Add chaos suite for redis failover path for multi-tenant path
 - `2026-05-29T08:58:43Z` — **Ava Chen**: Add session device management policies with better error codes
 - `2026-05-29T09:35:41Z` — **Leo Petrov**: feat: Add multi-region failover documentation behind feature flag
+- `2026-05-29T10:05:31Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
