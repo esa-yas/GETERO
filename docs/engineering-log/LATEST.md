@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36580
-- when: 2026-05-30T08:04:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36581
+- when: 2026-05-30T08:12:38Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month in API gateway
-- checksum: 952f2676f07f0db6738c1fe50ac671c450c23dbcce5ef86c7ffa27e38568a2c3
+- kind: test
+- message: test: Add e2e smoke for production compose profile across packages
+- checksum: f808c093d470a0499186948ffe89adcf100dd1ba1a31cfb60b4e207d9b6ff1a0
