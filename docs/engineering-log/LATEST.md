@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36582
-- when: 2026-05-30T08:42:52Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36583
+- when: 2026-05-30T10:22:40Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets (#1582)
-- checksum: 56d2988d7de169c6f418aa6e3f240f43ccd177c89e312edfc48716d4eee24564
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: caa8ff9fb426ed2a9164126e60cef0b372f5967602ebddc7cbbecec2d1866e3b
