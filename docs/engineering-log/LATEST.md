@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36583
-- when: 2026-05-30T10:22:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36584
+- when: 2026-05-30T10:52:28Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: caa8ff9fb426ed2a9164126e60cef0b372f5967602ebddc7cbbecec2d1866e3b
+- kind: perf
+- message: Optimize large-tenant CRM export streaming across packages
+- checksum: 9b2666bbfa749a644dfae4857102e1f0341bb9299045612716955666be799bb3
