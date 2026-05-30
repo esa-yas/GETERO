@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36587
-- when: 2026-05-30T16:28:25Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36588
+- when: 2026-05-30T17:38:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response after incident review
-- checksum: 618db71aa0daa81d7e68119a94aceba8721a1a3983d7def044176ba10fe99ff4
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 655f46dcb2a0f03da3870990a246f7807fed7fb1e194b45a9f6eb6f15a4b3a21
