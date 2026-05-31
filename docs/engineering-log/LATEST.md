@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36593
-- when: 2026-05-31T18:30:19Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36594
+- when: 2026-05-31T21:37:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery behind feature flag
-- checksum: 7136e2ce274524bd0d623f7b94c0c8f1bfdcec3fb6c9efb26ae16def38ae5a40
+- kind: feat
+- message: Add mobile offline cache for task boards across packages
+- checksum: 65eb6b35d5f8254a4c1decd1229ccf97a1c4afccade1416c5aa7dd74674ae4eb
