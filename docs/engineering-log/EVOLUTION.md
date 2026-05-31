@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36591 / 37897
+Progress: 36592 / 37897
 
-- `2026-05-29T09:35:41Z` — **Leo Petrov**: feat: Add multi-region failover documentation behind feature flag
 - `2026-05-29T10:05:31Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-05-29T10:18:56Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants across packages
 - `2026-05-29T10:49:25Z` — **Priya Nair**: test: Expand security regression pack for RBAC across packages
@@ -44,3 +43,4 @@ Progress: 36591 / 37897
 - `2026-05-31T06:17:42Z` — **Ava Chen**: feat: Add enterprise SCIM user provisioning stub
 - `2026-05-31T09:17:09Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2026-05-31T10:16:18Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings (#1591)
+- `2026-05-31T11:23:55Z` — **Jonah Blake**: perf: Tune connection pools under peak load across packages
