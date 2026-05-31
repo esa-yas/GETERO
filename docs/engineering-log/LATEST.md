@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36590
-- when: 2026-05-31T09:17:09Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36591
+- when: 2026-05-31T10:16:18Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints in API gateway
-- checksum: 8b3ce360bbfac7e3e699039639ae7eb516b1db79dcb3cc1226cfd95ebf4cd419
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings (#1591)
+- checksum: 28c9b5e996ba2d88499fe34f9f59934448076f2630aa0716dba7ff9806fb0a5d

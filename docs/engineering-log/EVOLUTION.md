@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36590 / 37897
+Progress: 36591 / 37897
 
-- `2026-05-29T08:58:43Z` — **Ava Chen**: Add session device management policies with better error codes
 - `2026-05-29T09:35:41Z` — **Leo Petrov**: feat: Add multi-region failover documentation behind feature flag
 - `2026-05-29T10:05:31Z` — **Kai Nakamura**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-05-29T10:18:56Z` — **Kai Nakamura**: fix: Fix export job memory spike on large tenants across packages
@@ -44,3 +43,4 @@ Progress: 36590 / 37897
 - `2026-05-30T17:38:53Z` — **Amira Hassan**: refactor: Normalize observability label cardinality
 - `2026-05-31T06:17:42Z` — **Ava Chen**: feat: Add enterprise SCIM user provisioning stub
 - `2026-05-31T09:17:09Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints in API gateway
+- `2026-05-31T10:16:18Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings (#1591)
