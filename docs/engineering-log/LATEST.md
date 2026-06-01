@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36612
-- when: 2026-06-01T17:50:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36613
+- when: 2026-06-01T18:03:25Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality (#1612)
-- checksum: b3810209ce10b79d09504d9d82bd6e22186efa281008232ffb46f8b379d5e671
+- kind: feat
+- message: Add session device management policies
+- checksum: 06209a49e37bcf1ab8cba72d64ca14ccad8134d2d099435750220d6ecc44ab27
