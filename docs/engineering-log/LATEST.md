@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36608
-- when: 2026-06-01T16:17:40Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36609
+- when: 2026-06-01T16:53:24Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: e088ed0e8bdbde456f2a3bd5be2fd60a7b5cc507248d1b18c3dfa917607b2360
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub in API gateway
+- checksum: e566c87e50b6558dcfe3057eb042ef16df44e8c2ecb4da828f9a42e54d0b9caf

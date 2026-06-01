@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36608 / 37897
+Progress: 36609 / 37897
 
-- `2026-05-29T17:29:44Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks (#1569)
 - `2026-05-29T18:26:44Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints across packages
 - `2026-05-29T18:49:32Z` — **Jonah Blake**: Add mobile CRM customer list screens
 - `2026-05-29T19:13:55Z` — **Hannah Lind**: Add session device management policies
@@ -44,3 +43,4 @@ Progress: 36608 / 37897
 - `2026-06-01T12:58:46Z` — **Hannah Lind**: Add e2e smoke for production compose profile
 - `2026-06-01T14:28:28Z` — **Hannah Lind**: Upgrade Flutter SDK constraints
 - `2026-06-01T16:17:40Z` — **Kai Nakamura**: refactor: Consolidate entitlement checks across modules
+- `2026-06-01T16:53:24Z` — **Elena Rossi**: feat: Add enterprise SCIM user provisioning stub in API gateway
