@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36611 / 37897
+Progress: 36612 / 37897
 
-- `2026-05-29T19:13:55Z` — **Hannah Lind**: Add session device management policies
 - `2026-05-29T19:20:02Z` — **Hannah Lind**: Normalize observability label cardinality across packages
 - `2026-05-29T19:41:53Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-05-29T20:30:40Z` — **Sofia Park**: Fix export job memory spike on large tenants
@@ -44,3 +43,4 @@ Progress: 36611 / 37897
 - `2026-06-01T16:53:24Z` — **Elena Rossi**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2026-06-01T17:37:00Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2026-06-01T17:45:46Z` — **Marcus Webb**: fix: Fix Flutter secure storage wipe on logout
+- `2026-06-01T17:50:49Z` — **Marcus Webb**: refactor: Normalize observability label cardinality (#1612)
