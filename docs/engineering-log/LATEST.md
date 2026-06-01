@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36616
-- when: 2026-06-01T19:28:28Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36617
+- when: 2026-06-01T19:55:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 090dd197fa6c5239de1598c0cec0971e52f927d562acb3c06ad56526c064ffbd
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints across packages
+- checksum: 38a41505761667b5d4027778050b951dfc67c64ea8bf5ad41af5e4ed5a6b7716
