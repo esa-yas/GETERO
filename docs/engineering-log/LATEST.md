@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36619
-- when: 2026-06-01T20:19:56Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36620
+- when: 2026-06-01T20:30:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 245c4f993b3963fe61b537a08fcf8cbef368c72b5e56e09fbc53f0b6e841dc17
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: fe8940410f8935b3e4e0a86cd9eaf29deae769bec131cb73f41e19378093a0f8
