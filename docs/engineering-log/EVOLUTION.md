@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36599 / 37897
+Progress: 36600 / 37897
 
-- `2026-05-29T12:00:58Z` — **Sofia Park**: Add session device management policies (#1560)
 - `2026-05-29T12:45:11Z` — **Leo Petrov**: Add mobile offline cache for task boards after incident review
 - `2026-05-29T12:49:59Z` — **Riley Brooks**: feat: Add AI automation agent orchestration
 - `2026-05-29T13:12:52Z` — **Diego Alvarez**: Fix mobile deep-link auth redirect after incident review
@@ -44,3 +43,4 @@ Progress: 36599 / 37897
 - `2026-06-01T08:06:32Z` — **Jonah Blake**: feat: Add mobile AI assistant chat UI after incident review
 - `2026-06-01T08:10:34Z` — **Elena Rossi**: docs: Document mobile release signing process with better error codes
 - `2026-06-01T08:30:38Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints across packages
+- `2026-06-01T08:32:05Z` — **Theo Martin**: refactor: Simplify release train documentation structure
