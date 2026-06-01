@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36596
-- when: 2026-06-01T04:03:58Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36597
+- when: 2026-06-01T08:06:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice after incident review
-- checksum: 2d1cf1a01ffd45b2f110301781a4db9cdd38d416d0ed975247a073c1fbd098eb
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI after incident review
+- checksum: bc5ee0d4519f6312e5a056f98d055133b688eac9382dfe0e1693da6491660785
