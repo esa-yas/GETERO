@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36601
-- when: 2026-06-01T09:57:56Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36602
+- when: 2026-06-01T11:21:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints across packages
-- checksum: 1449bead3b8ffb61e3f7f26288931b7c19624b13f5d0b1d268db6f1abba7bfac
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus
+- checksum: e9aac93f2886898567a502f6a4f385185ea047453dcbee0df7ff513b00be25bf
