@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36620
-- when: 2026-06-01T20:30:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36621
+- when: 2026-06-01T22:45:42Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: fe8940410f8935b3e4e0a86cd9eaf29deae769bec131cb73f41e19378093a0f8
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: 7004bc0736d4a494976096a366305ba115aae55a23abd424dd65d23804036a49
