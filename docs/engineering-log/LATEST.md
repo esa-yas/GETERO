@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36615
-- when: 2026-06-01T19:16:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36616
+- when: 2026-06-01T19:28:28Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation
-- checksum: e38bbaa567dbebe5930198204c3176972c850d32cfaea94521690affe26dc43b
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes after incident review
+- checksum: 090dd197fa6c5239de1598c0cec0971e52f927d562acb3c06ad56526c064ffbd

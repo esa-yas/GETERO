@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36615 / 37897
+Progress: 36616 / 37897
 
-- `2026-05-29T20:40:13Z` — **Kai Nakamura**: Finalize production readiness guide behind feature flag
 - `2026-05-29T23:30:44Z` — **Marcus Webb**: feat: Add production readiness checklist automation for multi-tenant path
 - `2026-05-30T01:36:54Z` — **Grace Osei**: Rotate example secrets and document vault usage
 - `2026-05-30T02:27:11Z` — **Diego Alvarez**: feat: Add AI automation agent orchestration
@@ -44,3 +43,4 @@ Progress: 36615 / 37897
 - `2026-06-01T18:03:25Z` — **Ava Chen**: Add session device management policies
 - `2026-06-01T18:04:16Z` — **Amira Hassan**: Align semantic version to 4.0.0
 - `2026-06-01T19:16:35Z` — **Jonah Blake**: security: Enforce step-up auth for role elevation
+- `2026-06-01T19:28:28Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes after incident review
