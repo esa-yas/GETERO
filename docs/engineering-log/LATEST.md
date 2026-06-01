@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36614
-- when: 2026-06-01T18:04:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36615
+- when: 2026-06-01T19:16:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: d92d958b97e2d07a98c3c9c32bf7d5a34ee0e8c7fbc44dfff09b78abc23c46c0
+- kind: security
+- message: security: Enforce step-up auth for role elevation
+- checksum: e38bbaa567dbebe5930198204c3176972c850d32cfaea94521690affe26dc43b
