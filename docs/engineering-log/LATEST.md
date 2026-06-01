@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36603
-- when: 2026-06-01T11:56:07Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36604
+- when: 2026-06-01T12:27:49Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards for multi-tenant path
-- checksum: 5dc8968467c48992e093482aa62bcad96b169ef72d35fca827dbdb04f4cd823c
+- kind: chore
+- message: Bump infrastructure base images after incident review
+- checksum: 9c69ac6a57ddeb8dfcfcff4a784c10b805077f25201512c34a805d3883f785ad
