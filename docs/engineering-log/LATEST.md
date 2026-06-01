@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36597
-- when: 2026-06-01T08:06:32Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36598
+- when: 2026-06-01T08:10:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI after incident review
-- checksum: bc5ee0d4519f6312e5a056f98d055133b688eac9382dfe0e1693da6491660785
+- kind: docs
+- message: docs: Document mobile release signing process with better error codes
+- checksum: 3cab2631698397ee795dab7d13fc6682cf61cea31afc7fa6eb09306a84051540
