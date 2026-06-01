@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36613
-- when: 2026-06-01T18:03:25Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36614
+- when: 2026-06-01T18:04:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: 06209a49e37bcf1ab8cba72d64ca14ccad8134d2d099435750220d6ecc44ab27
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: d92d958b97e2d07a98c3c9c32bf7d5a34ee0e8c7fbc44dfff09b78abc23c46c0
