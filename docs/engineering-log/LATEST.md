@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36609
-- when: 2026-06-01T16:53:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36610
+- when: 2026-06-01T17:37:00Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: e566c87e50b6558dcfe3057eb042ef16df44e8c2ecb4da828f9a42e54d0b9caf
+- message: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: 1552693a2ee13f622f6404384edcbad6ee0fcb5262c8f5a30c41613e9d75244e
