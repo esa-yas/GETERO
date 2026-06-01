@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36607
-- when: 2026-06-01T14:28:28Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36608
+- when: 2026-06-01T16:17:40Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: 7da3a7543714e3c53aaf7ae1eb3b08aa5ba5e490e38a102f4b95733feb42f38e
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: e088ed0e8bdbde456f2a3bd5be2fd60a7b5cc507248d1b18c3dfa917607b2360
