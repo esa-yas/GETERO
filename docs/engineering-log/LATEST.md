@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36605
-- when: 2026-06-01T12:29:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36606
+- when: 2026-06-01T12:58:46Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards behind feature flag
-- checksum: be5cf109b9b0f591db0821711eec71892600f69e82ff87dc1c14de5d2e9fd592
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: 20c23b086e52b81c8d39da25093b85c7d12e3fcabb8828b883f3384344e827ca

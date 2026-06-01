@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36605 / 37897
+Progress: 36606 / 37897
 
-- `2026-05-29T15:54:09Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery
 - `2026-05-29T16:21:17Z` — **Noah Okonkwo**: Strengthen tenant isolation integration tests in API gateway
 - `2026-05-29T17:14:19Z` — **Theo Martin**: feat: Add session device management policies
 - `2026-05-29T17:29:44Z` — **Noah Okonkwo**: Add certificate PDF render pipeline hooks (#1569)
@@ -44,3 +43,4 @@ Progress: 36605 / 37897
 - `2026-06-01T11:56:07Z` — **Sofia Park**: feat: Add mobile offline cache for task boards for multi-tenant path
 - `2026-06-01T12:27:49Z` — **Noah Okonkwo**: Bump infrastructure base images after incident review
 - `2026-06-01T12:29:15Z` — **Noah Okonkwo**: Add mobile offline cache for task boards behind feature flag
+- `2026-06-01T12:58:46Z` — **Hannah Lind**: Add e2e smoke for production compose profile
