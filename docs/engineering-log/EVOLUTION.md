@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36594 / 37897
+Progress: 36595 / 37897
 
-- `2026-05-29T10:49:25Z` — **Priya Nair**: test: Expand security regression pack for RBAC across packages
 - `2026-05-29T11:14:17Z` — **Riley Brooks**: Enforce step-up auth for role elevation
 - `2026-05-29T11:19:42Z` — **Leo Petrov**: fix: Fix animation jank on analytics charts with better error codes
 - `2026-05-29T11:23:20Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice
@@ -44,3 +43,4 @@ Progress: 36594 / 37897
 - `2026-05-31T11:23:55Z` — **Jonah Blake**: perf: Tune connection pools under peak load across packages
 - `2026-05-31T18:30:19Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery behind feature flag
 - `2026-05-31T21:37:06Z` — **Sofia Park**: Add mobile offline cache for task boards across packages
+- `2026-06-01T02:45:25Z` — **Riley Brooks**: Consolidate entitlement checks across modules

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36594
-- when: 2026-05-31T21:37:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36595
+- when: 2026-06-01T02:45:25Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards across packages
-- checksum: 65eb6b35d5f8254a4c1decd1229ccf97a1c4afccade1416c5aa7dd74674ae4eb
+- kind: refactor
+- message: Consolidate entitlement checks across modules
+- checksum: e9d81b9191c49ed8aec37d5349a31b73f1289df315f154d72e526c0c945a7a78
