@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36598
-- when: 2026-06-01T08:10:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36599
+- when: 2026-06-01T08:30:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process with better error codes
-- checksum: 3cab2631698397ee795dab7d13fc6682cf61cea31afc7fa6eb09306a84051540
+- kind: test
+- message: test: Add contract tests for SCIM endpoints across packages
+- checksum: be4fb05899ab4cd0bbbe377f438e8bf6065b30b0e43e0d89b7930a03246557a9
