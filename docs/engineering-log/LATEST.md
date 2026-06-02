@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36650
-- when: 2026-06-02T18:18:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36651
+- when: 2026-06-02T18:46:26Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming in API gateway
-- checksum: 8ece3daa80ac117d88621edcc5363ac6178c52155add0e7dda0fa112331652d3
+- kind: chore
+- message: chore: Refresh dependency audit suppressions with better error codes
+- checksum: 3e8e740a04359b7d92f69b61d909a843a9939363da13c765acdca823a3c72d51
