@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36624
-- when: 2026-06-02T01:21:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36625
+- when: 2026-06-02T03:52:41Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost with better error codes
-- checksum: caa87c004e05f24c96a8b7a4c68b59fd0fc42ec1f54f317734508bedb8654be0
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: 6e56019dc589237cd17d544a965f9e0eda0010659e3b4519743df48aa4ae4988
