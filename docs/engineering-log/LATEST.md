@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36623
-- when: 2026-06-02T00:56:03Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36624
+- when: 2026-06-02T01:21:09Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide behind feature flag
-- checksum: cc06e4d019a0ca67bad69c82cb2fa9ca2816941e01104b1a15b80e123f0021f9
+- kind: perf
+- message: Reduce mobile startup frame cost with better error codes
+- checksum: caa87c004e05f24c96a8b7a4c68b59fd0fc42ec1f54f317734508bedb8654be0
