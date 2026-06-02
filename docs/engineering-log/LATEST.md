@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36655
-- when: 2026-06-02T20:24:30Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36656
+- when: 2026-06-02T23:16:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: ec46d6697ac5e6d8cf517f96845056dc5a94732d59ce09a6435610893951f81b
+- message: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 6bbb7529bf88d8e4f4c5b80efe0f33e67568f02423e1c1c30490d0dd5a8fa0f6
