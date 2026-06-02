@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36652
-- when: 2026-06-02T19:05:44Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36653
+- when: 2026-06-02T20:09:47Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores behind feature flag
-- checksum: 1d187dfc5d590f69e67bfc735f2072747df2e50a943a28849017904262e58a9b
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: e7285a87d2283a8bdb4a84f124d4dd938b9ceec6917fb12a4033652d3512c159
