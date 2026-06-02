@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36646
-- when: 2026-06-02T17:36:38Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36647
+- when: 2026-06-02T17:54:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 6b64355582816f7e0ff659787667ef1b2ec026dd57876a6f5b5e5cf0c5a9e50a
+- kind: feat
+- message: feat: Add customer success health scores with better error codes
+- checksum: 653e32c52443893720567d9755e27293257b09ad1a999ea9a4f4cebe98804a40
