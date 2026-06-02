@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36628
-- when: 2026-06-02T08:05:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36629
+- when: 2026-06-02T08:47:27Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 205a8d45681ba4a873894c1b5576fd040b5b852695176acee3793aed6b8a03fc
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints for multi-tenant path
+- checksum: 5675a82681adfbb864e2e9d3fae7c777d3c3b325ca43dabd821945bf5840de3a
