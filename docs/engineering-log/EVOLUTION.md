@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36639 / 37897
+Progress: 36640 / 37897
 
-- `2026-06-01T08:32:05Z` — **Theo Martin**: refactor: Simplify release train documentation structure
 - `2026-06-01T09:57:56Z` — **Elena Rossi**: Add contract tests for SCIM endpoints across packages
 - `2026-06-01T11:21:07Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus
 - `2026-06-01T11:56:07Z` — **Sofia Park**: feat: Add mobile offline cache for task boards for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36639 / 37897
 - `2026-06-02T12:28:48Z` — **Jonah Blake**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2026-06-02T12:52:07Z` — **Kai Nakamura**: Bump infrastructure base images with better error codes
 - `2026-06-02T13:20:24Z` — **Theo Martin**: Add Flutter mobile authentication flow for multi-tenant path
+- `2026-06-02T14:04:09Z` — **Diego Alvarez**: Fix export job memory spike on large tenants behind feature flag
