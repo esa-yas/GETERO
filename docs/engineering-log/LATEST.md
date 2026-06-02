@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36649
-- when: 2026-06-02T18:10:25Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36650
+- when: 2026-06-02T18:18:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation
-- checksum: 60ba28211cab53ca5aade24cefc76aa805884361925dd12d77165ee1e7ea7945
+- kind: perf
+- message: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 8ece3daa80ac117d88621edcc5363ac6178c52155add0e7dda0fa112331652d3
