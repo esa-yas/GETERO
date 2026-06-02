@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36625 / 37897
+Progress: 36626 / 37897
 
-- `2026-05-30T12:51:09Z` — **Sofia Park**: fix: Fix animation jank on analytics charts
 - `2026-05-30T16:28:25Z` — **Hannah Lind**: Improve operator runbooks for incident response after incident review
 - `2026-05-30T17:38:53Z` — **Amira Hassan**: refactor: Normalize observability label cardinality
 - `2026-05-31T06:17:42Z` — **Ava Chen**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 36625 / 37897
 - `2026-06-02T00:56:03Z` — **Amira Hassan**: docs: Finalize production readiness guide behind feature flag
 - `2026-06-02T01:21:09Z` — **Jonah Blake**: Reduce mobile startup frame cost with better error codes
 - `2026-06-02T03:52:41Z` — **Riley Brooks**: Expand security regression pack for RBAC
+- `2026-06-02T04:13:35Z` — **Leo Petrov**: Upgrade Flutter SDK constraints

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36625
-- when: 2026-06-02T03:52:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36626
+- when: 2026-06-02T04:13:35Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: 6e56019dc589237cd17d544a965f9e0eda0010659e3b4519743df48aa4ae4988
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 9e73c96ac7d87f54f3c0f4f9f594c5537db5b430ddcf06ebe89f7bc5ebe4b18b
