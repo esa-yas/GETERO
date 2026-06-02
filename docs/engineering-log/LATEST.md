@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36634
-- when: 2026-06-02T11:08:39Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36635
+- when: 2026-06-02T11:09:11Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice (#1634)
-- checksum: 58ea48edc33afdacd8c2079f7df473bd0713b7b84c731d95c530406df3f5203a
+- kind: feat
+- message: Add mobile CRM customer list screens after incident review
+- checksum: bfdd4bf997821fbeac29285e6f2cadd66a29968ed57d4e0210f0a1f91c2b77e5
