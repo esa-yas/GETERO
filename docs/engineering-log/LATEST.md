@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36629
-- when: 2026-06-02T08:47:27Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36630
+- when: 2026-06-02T08:56:56Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints for multi-tenant path
-- checksum: 5675a82681adfbb864e2e9d3fae7c777d3c3b325ca43dabd821945bf5840de3a
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: d63d9e7e8ba34a85564478e9d93acd8ea43195efbda7f06a0ca254308bc2286c
