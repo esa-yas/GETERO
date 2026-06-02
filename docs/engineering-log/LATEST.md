@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36627
-- when: 2026-06-02T07:53:06Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36628
+- when: 2026-06-02T08:05:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Normalize observability label cardinality after incident review
-- checksum: a402ddf8fbb516220377d1ba4a0c6cd05da9517b1b8a621630cb21bdccc99640
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 205a8d45681ba4a873894c1b5576fd040b5b852695176acee3793aed6b8a03fc
