@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36653
-- when: 2026-06-02T20:09:47Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36654
+- when: 2026-06-02T20:21:06Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: e7285a87d2283a8bdb4a84f124d4dd938b9ceec6917fb12a4033652d3512c159
+- kind: security
+- message: security: Rotate example secrets and document vault usage behind feature flag
+- checksum: 901086b89490117e1c6ca91c943ae0a77b9267f76b69b934d20e74b43bc3877d
