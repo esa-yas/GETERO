@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36640
-- when: 2026-06-02T14:04:09Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36641
+- when: 2026-06-02T15:08:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants behind feature flag
-- checksum: 52d748bdb244c7e8dee44882712587400a02fd306e0912d87675d32079a5583a
+- kind: chore
+- message: Align semantic version to 4.0.0 across packages
+- checksum: 48a33e7118f56fcd1f7b332cb4d1fba791817130b5da4bb172e18a4dd8f2e585
