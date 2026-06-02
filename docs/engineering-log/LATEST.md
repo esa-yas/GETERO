@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36642
-- when: 2026-06-02T15:41:28Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36643
+- when: 2026-06-02T16:13:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: bc1f37228b2510dfce801a028981ff673d5e3be224b8beb16aa4374a494ceefe
+- message: feat: Add chaos testing hooks for notification bus (#1643)
+- checksum: a684d5e2971e56077b31eec1ad9aa78e49e14a8754915714184bdfdc900c979b
