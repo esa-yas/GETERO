@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36654
-- when: 2026-06-02T20:21:06Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36655
+- when: 2026-06-02T20:24:30Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage behind feature flag
-- checksum: 901086b89490117e1c6ca91c943ae0a77b9267f76b69b934d20e74b43bc3877d
+- kind: test
+- message: Expand security regression pack for RBAC with better error codes
+- checksum: ec46d6697ac5e6d8cf517f96845056dc5a94732d59ce09a6435610893951f81b
