@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36631 / 37897
+Progress: 36632 / 37897
 
-- `2026-05-31T11:23:55Z` — **Jonah Blake**: perf: Tune connection pools under peak load across packages
 - `2026-05-31T18:30:19Z` — **Noah Okonkwo**: fix: Fix duplicate push notification delivery behind feature flag
 - `2026-05-31T21:37:06Z` — **Sofia Park**: Add mobile offline cache for task boards across packages
 - `2026-06-01T02:45:25Z` — **Riley Brooks**: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 36631 / 37897
 - `2026-06-02T08:47:27Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints for multi-tenant path
 - `2026-06-02T08:56:56Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants after incident review
 - `2026-06-02T09:04:01Z` — **Grace Osei**: Add production readiness checklist automation (#1631)
+- `2026-06-02T09:19:32Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect
