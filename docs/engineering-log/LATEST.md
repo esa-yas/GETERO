@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36641
-- when: 2026-06-02T15:08:38Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36642
+- when: 2026-06-02T15:41:28Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 across packages
-- checksum: 48a33e7118f56fcd1f7b332cb4d1fba791817130b5da4bb172e18a4dd8f2e585
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: bc1f37228b2510dfce801a028981ff673d5e3be224b8beb16aa4374a494ceefe

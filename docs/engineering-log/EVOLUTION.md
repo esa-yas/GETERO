@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36641 / 37897
+Progress: 36642 / 37897
 
-- `2026-06-01T11:21:07Z` — **Priya Nair**: feat: Add chaos testing hooks for notification bus
 - `2026-06-01T11:56:07Z` — **Sofia Park**: feat: Add mobile offline cache for task boards for multi-tenant path
 - `2026-06-01T12:27:49Z` — **Noah Okonkwo**: Bump infrastructure base images after incident review
 - `2026-06-01T12:29:15Z` — **Noah Okonkwo**: Add mobile offline cache for task boards behind feature flag
@@ -44,3 +43,4 @@ Progress: 36641 / 37897
 - `2026-06-02T13:20:24Z` — **Theo Martin**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-06-02T14:04:09Z` — **Diego Alvarez**: Fix export job memory spike on large tenants behind feature flag
 - `2026-06-02T15:08:38Z` — **Elena Rossi**: Align semantic version to 4.0.0 across packages
+- `2026-06-02T15:41:28Z` — **Noah Okonkwo**: Add advanced rate limit tiers per plan
