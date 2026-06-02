@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36633
-- when: 2026-06-02T10:45:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36634
+- when: 2026-06-02T11:08:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: 516ea78fac11769741a4f49f9ae50481256279dfe08b8df5c49b101fe53d123b
+- kind: docs
+- message: Clarify simulated timeline educational notice (#1634)
+- checksum: 58ea48edc33afdacd8c2079f7df473bd0713b7b84c731d95c530406df3f5203a
