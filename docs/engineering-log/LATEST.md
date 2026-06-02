@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36635
-- when: 2026-06-02T11:09:11Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36636
+- when: 2026-06-02T12:20:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens after incident review
-- checksum: bfdd4bf997821fbeac29285e6f2cadd66a29968ed57d4e0210f0a1f91c2b77e5
+- kind: security
+- message: security: Strengthen tenant isolation integration tests after incident review
+- checksum: d85a4931c9e51573fd7ba877c6b35272d455f05b42da5187a46fa4c417c3753a
