@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36664 / 37897
+Progress: 36665 / 37897
 
-- `2026-06-02T03:52:41Z` — **Riley Brooks**: Expand security regression pack for RBAC
 - `2026-06-02T04:13:35Z` — **Leo Petrov**: Upgrade Flutter SDK constraints
 - `2026-06-02T07:53:06Z` — **Jonah Blake**: refactor: Normalize observability label cardinality after incident review
 - `2026-06-02T08:05:37Z` — **Priya Nair**: refactor: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 36664 / 37897
 - `2026-06-03T05:42:21Z` — **Ava Chen**: security: Patch dependency CVE in auth crypto stack
 - `2026-06-03T06:07:54Z` — **Noah Okonkwo**: Align semantic version to 4.0.0
 - `2026-06-03T06:10:49Z` — **Marcus Webb**: docs: Clarify simulated timeline educational notice in API gateway
+- `2026-06-03T06:20:20Z` — **Marcus Webb**: chore: Update CODEOWNERS for mobile team in API gateway
