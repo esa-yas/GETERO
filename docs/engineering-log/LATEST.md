@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36658
-- when: 2026-06-02T23:48:28Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36659
+- when: 2026-06-03T03:24:13Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: 136afc691ca572294901ee41b4855ddd32893d345f9a9569b002c77c5769ef2d
+- kind: fix
+- message: Fix mobile deep-link auth redirect after incident review
+- checksum: 3e01fb94f18236ece97117a4e7f003e9dc2f115a7c97d0464de13bdb191396b1
