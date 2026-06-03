@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36693
-- when: 2026-06-03T19:16:52Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36694
+- when: 2026-06-03T19:17:17Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery for multi-tenant path
-- checksum: 343f51d012de5236e1405ec658aa33baec2a0031b253b97d5df077e7cbfa27cf
+- kind: perf
+- message: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 9bf9111c03f8c61d28dc8a9f944d8e10fea3da816e68c1238cf4091dca06bfb0
