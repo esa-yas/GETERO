@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36663
-- when: 2026-06-03T06:07:54Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36664
+- when: 2026-06-03T06:10:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0
-- checksum: d85245bfeaf997dc41fbd331d317932f4d2601b4c4888423937796bfb0504357
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice in API gateway
+- checksum: f8a1b7ffc9a512a3c098f418d2484044fc81a4809decd3f43660302206ae2b9b
