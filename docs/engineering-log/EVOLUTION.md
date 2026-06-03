@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36659 / 37897
+Progress: 36660 / 37897
 
-- `2026-06-01T20:30:52Z` — **Jonah Blake**: feat: Add enterprise SCIM user provisioning stub
 - `2026-06-01T22:45:42Z` — **Priya Nair**: chore: Update CODEOWNERS for mobile team
 - `2026-06-02T00:54:19Z` — **Riley Brooks**: Add customer success health scores (#1622)
 - `2026-06-02T00:56:03Z` — **Amira Hassan**: docs: Finalize production readiness guide behind feature flag
@@ -44,3 +43,4 @@ Progress: 36659 / 37897
 - `2026-06-02T23:47:46Z` — **Kai Nakamura**: Normalize observability label cardinality
 - `2026-06-02T23:48:28Z` — **Kai Nakamura**: security: Rotate example secrets and document vault usage
 - `2026-06-03T03:24:13Z` — **Sofia Park**: Fix mobile deep-link auth redirect after incident review
+- `2026-06-03T03:28:29Z` — **Sofia Park**: Finalize production readiness guide (#1660)
