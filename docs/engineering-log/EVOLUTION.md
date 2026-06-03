@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36675 / 37897
+Progress: 36676 / 37897
 
-- `2026-06-02T12:20:09Z` — **Leo Petrov**: security: Strengthen tenant isolation integration tests after incident review
 - `2026-06-02T12:28:48Z` — **Jonah Blake**: test: Expand security regression pack for RBAC for multi-tenant path
 - `2026-06-02T12:52:07Z` — **Kai Nakamura**: Bump infrastructure base images with better error codes
 - `2026-06-02T13:20:24Z` — **Theo Martin**: Add Flutter mobile authentication flow for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36675 / 37897
 - `2026-06-03T09:59:59Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts in API gateway
 - `2026-06-03T10:02:23Z` — **Riley Brooks**: Update changelog for 4.0 mature release after incident review
 - `2026-06-03T10:07:11Z` — **Riley Brooks**: Bump infrastructure base images
+- `2026-06-03T11:32:12Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints in API gateway
