@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36666
-- when: 2026-06-03T06:31:41Z
+- commit_index: 36667
+- when: 2026-06-03T08:54:56Z
 - author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: ebdd5ced3284b7b1a9c2dbc9835796fccbd00cb5747efa1c15b02b7375ed62eb
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice
+- checksum: 046329722e894ee31e973ef9185ad50c5403a1528e8e8a36265484449c0cf0bc
