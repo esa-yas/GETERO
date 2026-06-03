@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36694 / 37897
+Progress: 36695 / 37897
 
-- `2026-06-02T20:24:30Z` — **Riley Brooks**: Expand security regression pack for RBAC with better error codes
 - `2026-06-02T23:16:50Z` — **Ava Chen**: Add chaos suite for redis failover path for multi-tenant path
 - `2026-06-02T23:47:46Z` — **Kai Nakamura**: Normalize observability label cardinality
 - `2026-06-02T23:48:28Z` — **Kai Nakamura**: security: Rotate example secrets and document vault usage
@@ -44,3 +43,4 @@ Progress: 36694 / 37897
 - `2026-06-03T19:15:01Z` — **Leo Petrov**: feat: Add Flutter mobile authentication flow after incident review
 - `2026-06-03T19:16:52Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery for multi-tenant path
 - `2026-06-03T19:17:17Z` — **Elena Rossi**: Optimize large-tenant CRM export streaming in API gateway
+- `2026-06-03T19:34:29Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect across packages
