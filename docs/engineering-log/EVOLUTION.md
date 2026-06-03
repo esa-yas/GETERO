@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36673 / 37897
+Progress: 36674 / 37897
 
-- `2026-06-02T11:08:39Z` — **Noah Okonkwo**: Clarify simulated timeline educational notice (#1634)
 - `2026-06-02T11:09:11Z` — **Elena Rossi**: Add mobile CRM customer list screens after incident review
 - `2026-06-02T12:20:09Z` — **Leo Petrov**: security: Strengthen tenant isolation integration tests after incident review
 - `2026-06-02T12:28:48Z` — **Jonah Blake**: test: Expand security regression pack for RBAC for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36673 / 37897
 - `2026-06-03T09:48:15Z` — **Sofia Park**: Patch dependency CVE in auth crypto stack after incident review
 - `2026-06-03T09:55:31Z` — **Hannah Lind**: Add session device management policies
 - `2026-06-03T09:59:59Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts in API gateway
+- `2026-06-03T10:02:23Z` — **Riley Brooks**: Update changelog for 4.0 mature release after incident review
