@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36661
-- when: 2026-06-03T03:36:06Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36662
+- when: 2026-06-03T05:42:21Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings across packages
-- checksum: 3bb906f1f848d115a412e29854b40c2c03a8d403ebb615962b9e7a6a2a00d637
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: 1a5856a00dfee042469b33c46450b46b8b9249e61d322e38993b7eb7d990056d
