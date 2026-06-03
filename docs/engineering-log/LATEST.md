@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36699
-- when: 2026-06-03T22:20:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36700
+- when: 2026-06-03T23:12:22Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: 52d50580f881a1b67e1db99abb86ef370ad71138f81fff4c2172be7fda98628e
+- kind: security
+- message: Patch dependency CVE in auth crypto stack behind feature flag
+- checksum: 2847a85cfafb040d34670dd9655e82aab500b76e5ed1400246d719ae3fff5879
