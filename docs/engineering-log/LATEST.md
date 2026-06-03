@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36667
-- when: 2026-06-03T08:54:56Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36668
+- when: 2026-06-03T09:05:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice
-- checksum: 046329722e894ee31e973ef9185ad50c5403a1528e8e8a36265484449c0cf0bc
+- kind: perf
+- message: Shard audit log partitions by month after incident review
+- checksum: e4225cb719847cf2dca6ecdc868e1692d761ad6cfd509aa00656ec67f9707e7a
