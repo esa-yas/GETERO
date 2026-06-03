@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36690
-- when: 2026-06-03T19:04:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36691
+- when: 2026-06-03T19:14:51Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan in API gateway
-- checksum: 80f369e6b26366eb8dfc74b2eacdd279a7f932644c1d29a999b86b07c25dcda6
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: e7647f967c4ac50d4a04ed73ac275128548c7a4075e888879b400ef65b181d8b
