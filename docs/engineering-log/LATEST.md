@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36665
-- when: 2026-06-03T06:20:20Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36666
+- when: 2026-06-03T06:31:41Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team in API gateway
-- checksum: 515fdaa134587c9d189a3cda45bd87115d25426df30ea58d6ab4d2b181c67dd3
+- kind: test
+- message: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: ebdd5ced3284b7b1a9c2dbc9835796fccbd00cb5747efa1c15b02b7375ed62eb
