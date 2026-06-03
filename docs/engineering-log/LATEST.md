@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36684
-- when: 2026-06-03T15:44:27Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36685
+- when: 2026-06-03T17:17:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 4be521a4d6ba817b8f0b936b824093217a77f43feb82ff37c02e9dfb1ce378d8
+- kind: feat
+- message: feat: Add mobile AI assistant chat UI
+- checksum: b8022ddb065684a5469596cca29ff98e86f5b43e86bae184998f7c254fca3387
