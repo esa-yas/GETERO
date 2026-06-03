@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36660
-- when: 2026-06-03T03:28:29Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36661
+- when: 2026-06-03T03:36:06Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide (#1660)
-- checksum: a8ced3b64d86b723e99d35c169dda2cc8821bb31a2dc343c53991c3569525ad8
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings across packages
+- checksum: 3bb906f1f848d115a412e29854b40c2c03a8d403ebb615962b9e7a6a2a00d637
