@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36679
-- when: 2026-06-03T12:37:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36680
+- when: 2026-06-03T12:53:11Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 8977c3ef39a1e0bed4c234d5b59f3673d79ef4034c0b70a8505a947d7880a6d3
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: c809e55fc52a78d867c86948c476e117f45953235d8f455d5f2fba1049e4b5d5
