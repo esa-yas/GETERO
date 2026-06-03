@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36678 / 37897
+Progress: 36679 / 37897
 
-- `2026-06-02T13:20:24Z` — **Theo Martin**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-06-02T14:04:09Z` — **Diego Alvarez**: Fix export job memory spike on large tenants behind feature flag
 - `2026-06-02T15:08:38Z` — **Elena Rossi**: Align semantic version to 4.0.0 across packages
 - `2026-06-02T15:41:28Z` — **Noah Okonkwo**: Add advanced rate limit tiers per plan
@@ -44,3 +43,4 @@ Progress: 36678 / 37897
 - `2026-06-03T11:32:12Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints in API gateway
 - `2026-06-03T11:43:37Z` — **Noah Okonkwo**: Add mobile AI assistant chat UI
 - `2026-06-03T12:25:36Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
+- `2026-06-03T12:37:44Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC

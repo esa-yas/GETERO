@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36678
-- when: 2026-06-03T12:25:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36679
+- when: 2026-06-03T12:37:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 2ec3e788b2b647dd57f8eb526f061d029a0bea70ffce0936a729a3f3036e59f9
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 8977c3ef39a1e0bed4c234d5b59f3673d79ef4034c0b70a8505a947d7880a6d3
