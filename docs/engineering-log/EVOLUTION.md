@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36692 / 37897
+Progress: 36693 / 37897
 
-- `2026-06-02T20:09:47Z` — **Marcus Webb**: Align semantic version to 4.0.0
 - `2026-06-02T20:21:06Z` — **Ava Chen**: security: Rotate example secrets and document vault usage behind feature flag
 - `2026-06-02T20:24:30Z` — **Riley Brooks**: Expand security regression pack for RBAC with better error codes
 - `2026-06-02T23:16:50Z` — **Ava Chen**: Add chaos suite for redis failover path for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36692 / 37897
 - `2026-06-03T19:04:01Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan in API gateway
 - `2026-06-03T19:14:51Z` — **Jonah Blake**: Deduplicate shared DTO packages for mobile
 - `2026-06-03T19:15:01Z` — **Leo Petrov**: feat: Add Flutter mobile authentication flow after incident review
+- `2026-06-03T19:16:52Z` — **Leo Petrov**: fix: Fix duplicate push notification delivery for multi-tenant path
