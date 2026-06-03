@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36668 / 37897
+Progress: 36669 / 37897
 
-- `2026-06-02T08:47:27Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints for multi-tenant path
 - `2026-06-02T08:56:56Z` — **Theo Martin**: fix: Fix export job memory spike on large tenants after incident review
 - `2026-06-02T09:04:01Z` — **Grace Osei**: Add production readiness checklist automation (#1631)
 - `2026-06-02T09:19:32Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect
@@ -44,3 +43,4 @@ Progress: 36668 / 37897
 - `2026-06-03T06:31:41Z` — **Leo Petrov**: Add Flutter widget tests for login brand for multi-tenant path
 - `2026-06-03T08:54:56Z` — **Leo Petrov**: docs: Clarify simulated timeline educational notice
 - `2026-06-03T09:05:47Z` — **Jonah Blake**: Shard audit log partitions by month after incident review
+- `2026-06-03T09:18:03Z` — **Theo Martin**: Patch dependency CVE in auth crypto stack across packages
