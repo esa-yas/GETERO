@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36662
-- when: 2026-06-03T05:42:21Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36663
+- when: 2026-06-03T06:07:54Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: 1a5856a00dfee042469b33c46450b46b8b9249e61d322e38993b7eb7d990056d
+- kind: chore
+- message: Align semantic version to 4.0.0
+- checksum: d85245bfeaf997dc41fbd331d317932f4d2601b4c4888423937796bfb0504357
