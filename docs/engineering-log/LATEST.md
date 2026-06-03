@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36669
-- when: 2026-06-03T09:18:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36670
+- when: 2026-06-03T09:45:26Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack across packages
-- checksum: 705fb87a32658ac06ddca0a6a1ba61ba361e1f27b62eb5132ed20e53e3174fd4
+- kind: perf
+- message: Improve CDN cache headers for web assets (#1670)
+- checksum: a15a8b52af4317d3bd263859603719110e76be4887dc947ccb0cfdab114b8ed6
