@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36674
-- when: 2026-06-03T10:02:23Z
+- commit_index: 36675
+- when: 2026-06-03T10:07:11Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release after incident review
-- checksum: 9d1a994855e2a66fb18a22080a3d8868c467b0f00a6589a21ef150071f896c6b
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: 7c77f5451346aebfd1a7736d057bded0c00a9f06a3c83701245a419e30f79194
