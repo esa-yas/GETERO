@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36707
-- when: 2026-06-04T10:22:45Z
+- commit_index: 36708
+- when: 2026-06-04T11:16:51Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: 1707181b6fd2f039f51f8f9d564158a043a56762b67d4dad93ea89801fbc9ee5
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 2f4cfb5ca20fccce20548878543ba453b5c75e93718a90b85bbbd0f506ddea5a
