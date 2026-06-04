@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36719
-- when: 2026-06-04T16:24:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36720
+- when: 2026-06-04T17:15:16Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: docs
-- message: docs: Clarify simulated timeline educational notice across packages
-- checksum: d9bd47bc68c240326381f54a1323498885d1f4e48e242ae894aec1cca9c6874f
+- message: docs: Document mobile release signing process
+- checksum: 3e912684cdef01cd9749f83f1874cf4ece12a1b9eb7752d003832b8625e12d78
