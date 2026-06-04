@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36715 / 37897
+Progress: 36716 / 37897
 
-- `2026-06-03T11:32:12Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints in API gateway
 - `2026-06-03T11:43:37Z` — **Noah Okonkwo**: Add mobile AI assistant chat UI
 - `2026-06-03T12:25:36Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
 - `2026-06-03T12:37:44Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 36715 / 37897
 - `2026-06-04T13:46:04Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-06-04T13:51:16Z` — **Priya Nair**: docs: Improve operator runbooks for incident response
 - `2026-06-04T15:18:29Z` — **Jonah Blake**: Add mobile CRM customer list screens
+- `2026-06-04T15:45:14Z` — **Sofia Park**: Simplify release train documentation structure in API gateway
