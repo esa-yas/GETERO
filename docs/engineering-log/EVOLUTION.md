@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36724 / 37897
+Progress: 36725 / 37897
 
-- `2026-06-03T17:17:50Z` — **Diego Alvarez**: feat: Add mobile AI assistant chat UI
 - `2026-06-03T17:19:19Z` — **Priya Nair**: Add contract tests for SCIM endpoints after incident review
 - `2026-06-03T17:30:14Z` — **Amira Hassan**: Simplify release train documentation structure
 - `2026-06-03T17:55:00Z` — **Amira Hassan**: security: Strengthen tenant isolation integration tests after incident review
@@ -44,3 +43,4 @@ Progress: 36724 / 37897
 - `2026-06-04T17:52:49Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules
 - `2026-06-04T18:44:32Z` — **Noah Okonkwo**: Expand security regression pack for RBAC after incident review
 - `2026-06-04T19:32:31Z` — **Leo Petrov**: test: Add Flutter widget tests for login brand with better error codes
+- `2026-06-04T20:27:26Z` — **Riley Brooks**: Add mobile CRM customer list screens
