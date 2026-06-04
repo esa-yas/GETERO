@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36706
-- when: 2026-06-04T10:15:19Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36707
+- when: 2026-06-04T10:22:45Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect (#1706)
-- checksum: 4a5e7a6413a9c74c255c9835b8b220f983847456e398be0427a152817fe9fe86
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 1707181b6fd2f039f51f8f9d564158a043a56762b67d4dad93ea89801fbc9ee5
