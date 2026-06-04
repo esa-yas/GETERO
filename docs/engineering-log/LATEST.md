@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36702
-- when: 2026-06-04T01:45:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36703
+- when: 2026-06-04T04:57:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan after incident review
-- checksum: 8412c6c223f308e3af1e5693b4295b0c13f739000667efc4dc4dd060dcb08eee
+- kind: docs
+- message: docs: Finalize production readiness guide with better error codes
+- checksum: 490c139ab7c4a8ebd424589c00f31b9dd76175be6ee4b2f0fefb5670e8c4dfb3
