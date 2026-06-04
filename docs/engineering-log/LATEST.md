@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36708
-- when: 2026-06-04T11:16:51Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36709
+- when: 2026-06-04T12:00:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 2f4cfb5ca20fccce20548878543ba453b5c75e93718a90b85bbbd0f506ddea5a
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#1709)
+- checksum: bc1b8f9ec134ebebb97ff1e61fd6dcf2c2c6c3e6b3b41d022b76e617b91a80e4
