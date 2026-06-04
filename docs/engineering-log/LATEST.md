@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36723
-- when: 2026-06-04T18:44:32Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36724
+- when: 2026-06-04T19:32:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: test
-- message: Expand security regression pack for RBAC after incident review
-- checksum: 68c0c1233066246a2d108f2af2ffe034ba933f9de3877d5f3f1b089fd8813858
+- message: test: Add Flutter widget tests for login brand with better error codes
+- checksum: 8a1897379ec03f7342d2681bf198c1f6df9c36e7616939e84ad6c914cfa6df5a
