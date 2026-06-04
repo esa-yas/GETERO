@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36712 / 37897
+Progress: 36713 / 37897
 
-- `2026-06-03T09:59:59Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts in API gateway
 - `2026-06-03T10:02:23Z` — **Riley Brooks**: Update changelog for 4.0 mature release after incident review
 - `2026-06-03T10:07:11Z` — **Riley Brooks**: Bump infrastructure base images
 - `2026-06-03T11:32:12Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 36712 / 37897
 - `2026-06-04T12:03:20Z` — **Jonah Blake**: Fix animation jank on analytics charts
 - `2026-06-04T12:17:11Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2026-06-04T12:54:50Z` — **Elena Rossi**: feat: Add mobile CRM customer list screens in API gateway
+- `2026-06-04T13:46:04Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes with better error codes
