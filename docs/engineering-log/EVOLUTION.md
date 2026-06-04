@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36710 / 37897
+Progress: 36711 / 37897
 
-- `2026-06-03T09:48:15Z` — **Sofia Park**: Patch dependency CVE in auth crypto stack after incident review
 - `2026-06-03T09:55:31Z` — **Hannah Lind**: Add session device management policies
 - `2026-06-03T09:59:59Z` — **Diego Alvarez**: fix: Fix animation jank on analytics charts in API gateway
 - `2026-06-03T10:02:23Z` — **Riley Brooks**: Update changelog for 4.0 mature release after incident review
@@ -44,3 +43,4 @@ Progress: 36710 / 37897
 - `2026-06-04T11:16:51Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules
 - `2026-06-04T12:00:59Z` — **Jonah Blake**: chore: Refresh dependency audit suppressions (#1709)
 - `2026-06-04T12:03:20Z` — **Jonah Blake**: Fix animation jank on analytics charts
+- `2026-06-04T12:17:11Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes after incident review
