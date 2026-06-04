@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36720
-- when: 2026-06-04T17:15:16Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36721
+- when: 2026-06-04T17:15:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 3e912684cdef01cd9749f83f1874cf4ece12a1b9eb7752d003832b8625e12d78
+- kind: fix
+- message: Fix duplicate push notification delivery with better error codes
+- checksum: f5b7f0ae348756782f0bd2b9e543577752c47c0e42df69e8d89ee1ecc6e8c1bf
