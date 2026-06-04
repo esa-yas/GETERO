@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36709
-- when: 2026-06-04T12:00:59Z
+- commit_index: 36710
+- when: 2026-06-04T12:03:20Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions (#1709)
-- checksum: bc1b8f9ec134ebebb97ff1e61fd6dcf2c2c6c3e6b3b41d022b76e617b91a80e4
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 307b830e89abee00fa8bbf997ddb327684be53f51a28e8c660e1016d29805f67
