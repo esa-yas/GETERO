@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36725
-- when: 2026-06-04T20:27:26Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36726
+- when: 2026-06-04T20:56:19Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: e22fe67e62488f1508557215b67a36144aeb38bad5831594ddd5f58774828f5e
+- message: Add bulk data export jobs with audit trail
+- checksum: c62fff6fe8c253f842134eb56bbbe7dfc19511cfcfa515e47282a8d7eb92a183
