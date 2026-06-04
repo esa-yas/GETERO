@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36703
-- when: 2026-06-04T04:57:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36704
+- when: 2026-06-04T05:05:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide with better error codes
-- checksum: 490c139ab7c4a8ebd424589c00f31b9dd76175be6ee4b2f0fefb5670e8c4dfb3
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 7954de1c94843ca5da020710fafce77d73d9760ed6164a47c2c4961f36f7377c
