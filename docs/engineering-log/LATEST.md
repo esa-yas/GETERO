@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36742
-- when: 2026-06-05T10:11:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36743
+- when: 2026-06-05T10:21:35Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process across packages
-- checksum: 5420b8b8aa761fbe61f09322e25cfc778b7a76d0b49b59a26fb4fe3e03a02099
+- kind: refactor
+- message: refactor: Normalize observability label cardinality
+- checksum: 218db165f4cee68e38e536689b84adae69e86c24c1f5367d888c1855d59a5b18
