@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36757 / 37897
+Progress: 36758 / 37897
 
-- `2026-06-04T16:13:50Z` — **Jonah Blake**: docs: Document mobile release signing process
 - `2026-06-04T16:24:03Z` — **Jonah Blake**: docs: Clarify simulated timeline educational notice across packages
 - `2026-06-04T17:15:16Z` — **Elena Rossi**: docs: Document mobile release signing process
 - `2026-06-04T17:15:42Z` — **Kai Nakamura**: Fix duplicate push notification delivery with better error codes
@@ -44,3 +43,4 @@ Progress: 36757 / 37897
 - `2026-06-05T15:48:59Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes
 - `2026-06-05T16:15:54Z` — **Marcus Webb**: Add mobile AI assistant chat UI with better error codes
 - `2026-06-05T16:27:45Z` — **Riley Brooks**: chore: Refresh dependency audit suppressions behind feature flag
+- `2026-06-05T18:01:35Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming across packages
