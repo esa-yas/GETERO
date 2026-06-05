@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36753
-- when: 2026-06-05T14:59:14Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36754
+- when: 2026-06-05T15:19:28Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load in API gateway
-- checksum: 860436b9a6c9d9795a645e45f9ece5c291d0b50bede3301fec2d92999d1b2160
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 54695cc9de3575e726e6c8309acfaa26aa4cd9e03ca43b9cbc1c4d3966484c36
