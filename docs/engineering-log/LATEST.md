@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36748
-- when: 2026-06-05T12:28:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36749
+- when: 2026-06-05T12:51:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts with better error codes
-- checksum: 7cdce4180bf623ab4c9cd4e8d99f63ebadfaf136cd617f05eccf1887d9b49c2e
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail in API gateway
+- checksum: 40b75a634e6047335f96012735fccae96f95d413818c38eb3037f0576ffb8c66
