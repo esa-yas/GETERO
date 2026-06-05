@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36741 / 37897
+Progress: 36742 / 37897
 
-- `2026-06-04T01:45:47Z` — **Jonah Blake**: Add advanced rate limit tiers per plan after incident review
 - `2026-06-04T04:57:05Z` — **Hannah Lind**: docs: Finalize production readiness guide with better error codes
 - `2026-06-04T05:05:48Z` — **Noah Okonkwo**: test: Expand security regression pack for RBAC
 - `2026-06-04T09:31:20Z` — **Jonah Blake**: Add multi-region failover documentation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36741 / 37897
 - `2026-06-05T08:46:31Z` — **Theo Martin**: docs: Clarify simulated timeline educational notice (#1739)
 - `2026-06-05T09:43:35Z` — **Priya Nair**: fix: Fix duplicate push notification delivery after incident review
 - `2026-06-05T10:02:03Z` — **Priya Nair**: Add mobile CRM customer list screens
+- `2026-06-05T10:11:20Z` — **Theo Martin**: Document mobile release signing process across packages

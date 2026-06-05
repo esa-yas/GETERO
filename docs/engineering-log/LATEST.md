@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36741
-- when: 2026-06-05T10:02:03Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36742
+- when: 2026-06-05T10:11:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 127b89c454fee3a11169afef8f90c6b82a4eceaf7f34175784cdc4e9b8837a20
+- kind: docs
+- message: Document mobile release signing process across packages
+- checksum: 5420b8b8aa761fbe61f09322e25cfc778b7a76d0b49b59a26fb4fe3e03a02099
