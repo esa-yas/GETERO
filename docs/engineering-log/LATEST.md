@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36738
-- when: 2026-06-05T08:27:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36739
+- when: 2026-06-05T08:46:31Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team in API gateway
-- checksum: adb0b37783a8bfeb20322fde8048d72ee13a26a610404675cc5ce06b7b9f7a25
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice (#1739)
+- checksum: f51ce85ac5bd917923f7b321d72691079eebfbf81341e4a525e919d6b8cbe998
