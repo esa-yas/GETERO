@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36749 / 37897
+Progress: 36750 / 37897
 
-- `2026-06-04T12:03:20Z` — **Jonah Blake**: Fix animation jank on analytics charts
 - `2026-06-04T12:17:11Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes after incident review
 - `2026-06-04T12:54:50Z` — **Elena Rossi**: feat: Add mobile CRM customer list screens in API gateway
 - `2026-06-04T13:46:04Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes with better error codes
@@ -44,3 +43,4 @@ Progress: 36749 / 37897
 - `2026-06-05T12:24:43Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout behind feature flag
 - `2026-06-05T12:28:06Z` — **Sofia Park**: Fix animation jank on analytics charts with better error codes
 - `2026-06-05T12:51:44Z` — **Kai Nakamura**: feat: Add bulk data export jobs with audit trail in API gateway
+- `2026-06-05T13:22:11Z` — **Sofia Park**: Fix duplicate push notification delivery across packages
