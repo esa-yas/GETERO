@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36759
-- when: 2026-06-05T18:18:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36760
+- when: 2026-06-05T18:54:25Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 2cbf1c2cf52f4c17b63efd5483f78382949c911a65a549ba91542c084d43b125
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack (#1760)
+- checksum: 49e6b425842f9f63c3d8fa12508b07928e4071f2a192f1990c2a1c7ea02fa1b1
