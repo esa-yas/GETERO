@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36727 / 37897
+Progress: 36728 / 37897
 
-- `2026-06-03T17:55:00Z` — **Amira Hassan**: security: Strengthen tenant isolation integration tests after incident review
 - `2026-06-03T18:25:14Z` — **Kai Nakamura**: Add bulk data export jobs with audit trail
 - `2026-06-03T19:04:01Z` — **Hannah Lind**: feat: Add advanced rate limit tiers per plan in API gateway
 - `2026-06-03T19:14:51Z` — **Jonah Blake**: Deduplicate shared DTO packages for mobile
@@ -44,3 +43,4 @@ Progress: 36727 / 37897
 - `2026-06-04T20:27:26Z` — **Riley Brooks**: Add mobile CRM customer list screens
 - `2026-06-04T20:56:19Z` — **Priya Nair**: Add bulk data export jobs with audit trail
 - `2026-06-04T22:45:00Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand
+- `2026-06-05T00:00:52Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks
