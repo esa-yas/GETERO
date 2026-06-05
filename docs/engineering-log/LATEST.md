@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36731
-- when: 2026-06-05T02:26:44Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36732
+- when: 2026-06-05T04:38:34Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add production readiness checklist automation with better error codes
-- checksum: a106503393ed43a0c11a064907529807e0e853aa889b71a1560daab646651fe6
+- message: feat: Add advanced SSO OIDC enterprise mappings
+- checksum: 9b84f24c18dc436b31cbc55485ceb30432a90be1f38a042c2d8f9b710187026f
