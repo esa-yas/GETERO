@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36746 / 37897
+Progress: 36747 / 37897
 
-- `2026-06-04T10:22:45Z` — **Ava Chen**: Add advanced rate limit tiers per plan
 - `2026-06-04T11:16:51Z` — **Ava Chen**: refactor: Consolidate entitlement checks across modules
 - `2026-06-04T12:00:59Z` — **Jonah Blake**: chore: Refresh dependency audit suppressions (#1709)
 - `2026-06-04T12:03:20Z` — **Jonah Blake**: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 36746 / 37897
 - `2026-06-05T10:26:45Z` — **Marcus Webb**: Finalize production readiness guide with better error codes
 - `2026-06-05T11:44:12Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions (#1745)
 - `2026-06-05T11:48:49Z` — **Sofia Park**: chore: Update CODEOWNERS for mobile team
+- `2026-06-05T12:24:43Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout behind feature flag
