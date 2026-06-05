@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36754 / 37897
+Progress: 36755 / 37897
 
-- `2026-06-04T15:18:29Z` — **Jonah Blake**: Add mobile CRM customer list screens
 - `2026-06-04T15:45:14Z` — **Sofia Park**: Simplify release train documentation structure in API gateway
 - `2026-06-04T16:08:57Z` — **Sofia Park**: refactor: Normalize observability label cardinality behind feature flag
 - `2026-06-04T16:13:50Z` — **Jonah Blake**: docs: Document mobile release signing process
@@ -44,3 +43,4 @@ Progress: 36754 / 37897
 - `2026-06-05T14:28:22Z` — **Marcus Webb**: security: Rotate example secrets and document vault usage
 - `2026-06-05T14:59:14Z` — **Riley Brooks**: Tune connection pools under peak load in API gateway
 - `2026-06-05T15:19:28Z` — **Priya Nair**: docs: Document mobile release signing process
+- `2026-06-05T15:48:59Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes
