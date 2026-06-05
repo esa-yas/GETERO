@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36747
-- when: 2026-06-05T12:24:43Z
+- commit_index: 36748
+- when: 2026-06-05T12:28:06Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout behind feature flag
-- checksum: 4763e1bcdccd44a8e944a26b114541f5c8bd209ee8e71be36f80ec71dfe28ae8
+- message: Fix animation jank on analytics charts with better error codes
+- checksum: 7cdce4180bf623ab4c9cd4e8d99f63ebadfaf136cd617f05eccf1887d9b49c2e
