@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36729
-- when: 2026-06-05T01:08:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36730
+- when: 2026-06-05T02:19:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration in API gateway
-- checksum: 9272416b80adad5ef23ee4e9c3650433a809b34b17057f637678cd678a0c165e
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 2091500a9367b48b1b74645199bf579795df610d697dbd2222fdcbd6244bf0fd
