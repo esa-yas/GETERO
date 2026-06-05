@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36737
-- when: 2026-06-05T08:00:01Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36738
+- when: 2026-06-05T08:27:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints (#1737)
-- checksum: 74d4ac343640103b6e06e36c8401cbc74f78d821e8f14e260c644c8a19b03b9c
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team in API gateway
+- checksum: adb0b37783a8bfeb20322fde8048d72ee13a26a610404675cc5ce06b7b9f7a25
