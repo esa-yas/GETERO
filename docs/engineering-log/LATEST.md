@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36758
-- when: 2026-06-05T18:01:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36759
+- when: 2026-06-05T18:18:26Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming across packages
-- checksum: b320f36953af5203c01219cc48bf68f0deb838b2b2851b7f9e5e7f22692e83d1
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 2cbf1c2cf52f4c17b63efd5483f78382949c911a65a549ba91542c084d43b125
