@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36744
-- when: 2026-06-05T10:26:45Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36745
+- when: 2026-06-05T11:44:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide with better error codes
-- checksum: 28f57335bdfc07e160b34ec686376ca3cc0ac3869d9fbdf88fd474903d0cce4f
+- kind: chore
+- message: chore: Refresh dependency audit suppressions (#1745)
+- checksum: 8bf18afcdfc23951e93dc87dce4dd4582dd414b87c693fc9df7c7903b0cd29f9
