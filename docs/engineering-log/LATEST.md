@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36755
-- when: 2026-06-05T15:48:59Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36756
+- when: 2026-06-05T16:15:54Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 37324db1f35a4856fd51e0d56b4f8b9a9d9f044feb32dca6daaab3180fdd49a9
+- kind: feat
+- message: Add mobile AI assistant chat UI with better error codes
+- checksum: 6a8cd81b2d8a38719bf2ff30ca41b6bb9cc2848736a8c2a1426be490e36c2156
