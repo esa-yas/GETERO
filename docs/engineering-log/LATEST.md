@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36735
-- when: 2026-06-05T07:19:29Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36736
+- when: 2026-06-05T07:49:49Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts across packages
-- checksum: 9546984f8c4fb546637d24a8cc2556e4c872c0c2e0a11a2001e054727c077583
+- kind: feat
+- message: Add mobile offline cache for task boards
+- checksum: 61bca68c6e0df4cb41cc65fc83c07ffa8285c2d75722db2901c479864786ed2f
