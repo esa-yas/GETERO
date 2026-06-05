@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36745
-- when: 2026-06-05T11:44:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36746
+- when: 2026-06-05T11:48:49Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Refresh dependency audit suppressions (#1745)
-- checksum: 8bf18afcdfc23951e93dc87dce4dd4582dd414b87c693fc9df7c7903b0cd29f9
+- message: chore: Update CODEOWNERS for mobile team
+- checksum: bd14d35f12db94bcbf7b5f07408abedc3798c61652c9122469713d2ac97bf895
