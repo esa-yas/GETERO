@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36752 / 37897
+Progress: 36753 / 37897
 
-- `2026-06-04T13:46:04Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-06-04T13:51:16Z` — **Priya Nair**: docs: Improve operator runbooks for incident response
 - `2026-06-04T15:18:29Z` — **Jonah Blake**: Add mobile CRM customer list screens
 - `2026-06-04T15:45:14Z` — **Sofia Park**: Simplify release train documentation structure in API gateway
@@ -44,3 +43,4 @@ Progress: 36752 / 37897
 - `2026-06-05T13:22:11Z` — **Sofia Park**: Fix duplicate push notification delivery across packages
 - `2026-06-05T14:02:08Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub for multi-tenant path
 - `2026-06-05T14:28:22Z` — **Marcus Webb**: security: Rotate example secrets and document vault usage
+- `2026-06-05T14:59:14Z` — **Riley Brooks**: Tune connection pools under peak load in API gateway
