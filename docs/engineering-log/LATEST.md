@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36761
-- when: 2026-06-05T23:56:51Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36762
+- when: 2026-06-06T05:33:25Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: e67d091d29659974b0e87f0a24c6ca862f03018ddd45102194759bf51d638228
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus behind feature flag
+- checksum: 414c99aba4a7a0d142bb563f2d14579caff4d3045f0cd371266c1456d743ed42
