@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36776
-- when: 2026-06-06T19:39:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36777
+- when: 2026-06-06T21:27:45Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 5e273241357a8c854ca468ab756582cc47723e322aa8569ac2fbef7f3daf6324
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors (#1777)
+- checksum: e06ed40f6b9bb7cf282d990a3657bcec04f52c292bd3ab2f4283009ca00ad2b1
