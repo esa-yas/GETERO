@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36771
-- when: 2026-06-06T14:28:18Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36772
+- when: 2026-06-06T15:55:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants
-- checksum: 54e101f926bc2c1b89e1abda4a42c0350d4c3e652096fc5b071c69d91985de9a
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 9a0c2ad2d34bd57265f34a7a56469f2c4509224421af455d8c7336e9f0cda861
