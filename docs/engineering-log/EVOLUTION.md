@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36764 / 37897
+Progress: 36765 / 37897
 
-- `2026-06-04T20:27:26Z` — **Riley Brooks**: Add mobile CRM customer list screens
 - `2026-06-04T20:56:19Z` — **Priya Nair**: Add bulk data export jobs with audit trail
 - `2026-06-04T22:45:00Z` — **Noah Okonkwo**: Add Flutter widget tests for login brand
 - `2026-06-05T00:00:52Z` — **Sofia Park**: feat: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 36764 / 37897
 - `2026-06-06T05:33:25Z` — **Diego Alvarez**: feat: Add chaos testing hooks for notification bus behind feature flag
 - `2026-06-06T05:59:51Z` — **Jonah Blake**: test: Expand security regression pack for RBAC with better error codes
 - `2026-06-06T07:43:29Z` — **Hannah Lind**: Add mobile CRM customer list screens with better error codes
+- `2026-06-06T08:33:23Z` — **Diego Alvarez**: Rotate example secrets and document vault usage (#1765)

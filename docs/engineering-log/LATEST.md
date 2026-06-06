@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36764
-- when: 2026-06-06T07:43:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36765
+- when: 2026-06-06T08:33:23Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens with better error codes
-- checksum: bcb27cce850e79a740d537dac7bf9c785031e59aabe495b4eb569e63a756a61f
+- kind: security
+- message: Rotate example secrets and document vault usage (#1765)
+- checksum: 3da296a4637ee82a88a4e970a5a40fcac309a94258a7515f26e1581529434ba9
