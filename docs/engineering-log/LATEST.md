@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36772
-- when: 2026-06-06T15:55:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36773
+- when: 2026-06-06T17:21:08Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 9a0c2ad2d34bd57265f34a7a56469f2c4509224421af455d8c7336e9f0cda861
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: 693cc919b9e89f5dfe98bc9562ccda6fd21c8edda16be9cf000cc35480ff872f
