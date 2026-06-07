@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36783
-- when: 2026-06-07T13:55:36Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36784
+- when: 2026-06-07T15:01:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery for multi-tenant path
-- checksum: 0f68f8524e23de38cfb693089fb2e9da843afc5e246c6ff3fd3e33dbee36e9c4
+- kind: test
+- message: test: Add Flutter widget tests for login brand (#1784)
+- checksum: 294837fe6b50453ad78a37c5ebd8c15d5a626d297afdd533e5e741a1ba775b7e
