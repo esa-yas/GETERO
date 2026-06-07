@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36782
-- when: 2026-06-07T12:50:23Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36783
+- when: 2026-06-07T13:55:36Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: 0bc7a4e317a097300ef5c4705baf8e0edd82255a0ab3f6babdb8d867517807d8
+- kind: fix
+- message: Fix duplicate push notification delivery for multi-tenant path
+- checksum: 0f68f8524e23de38cfb693089fb2e9da843afc5e246c6ff3fd3e33dbee36e9c4
