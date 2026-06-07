@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36778
-- when: 2026-06-06T22:17:16Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36779
+- when: 2026-06-07T02:01:18Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: refactor
-- message: Refactor mobile networking interceptors
-- checksum: 3c45250cc758da7d60d23a5ceaeca63457ef4ffe925c067840f6419ac21b1966
+- message: Normalize observability label cardinality (#1779)
+- checksum: 5d9632adce4f3d9049dac7adb3f446abef162fbb0e82491aa4990f2799b253f9
