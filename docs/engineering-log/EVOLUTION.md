@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36800 / 37897
+Progress: 36801 / 37897
 
-- `2026-06-05T23:56:51Z` — **Leo Petrov**: refactor: Simplify release train documentation structure
 - `2026-06-06T05:33:25Z` — **Diego Alvarez**: feat: Add chaos testing hooks for notification bus behind feature flag
 - `2026-06-06T05:59:51Z` — **Jonah Blake**: test: Expand security regression pack for RBAC with better error codes
 - `2026-06-06T07:43:29Z` — **Hannah Lind**: Add mobile CRM customer list screens with better error codes
@@ -44,3 +43,4 @@ Progress: 36800 / 37897
 - `2026-06-08T10:54:12Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts after incident review
 - `2026-06-08T11:51:49Z` — **Amira Hassan**: refactor: Consolidate entitlement checks across modules after incident review
 - `2026-06-08T13:05:26Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes (#1800)
+- `2026-06-08T13:31:42Z` — **Amira Hassan**: perf: Tune connection pools under peak load (#1801)
