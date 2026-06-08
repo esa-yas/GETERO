@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36790
-- when: 2026-06-08T00:10:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36791
+- when: 2026-06-08T02:56:30Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout across packages
-- checksum: 04d578d54a800ff27c18473fa25beb8d5da54a9f20821beaf2666c52782b9562
+- kind: test
+- message: test: Add contract tests for SCIM endpoints across packages
+- checksum: 89a245ac59ade9fab198c47a787e2c543773b4af46e73f9d8f1bdb7b450e4149
