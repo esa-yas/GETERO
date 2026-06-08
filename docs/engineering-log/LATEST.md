@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36791
-- when: 2026-06-08T02:56:30Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36792
+- when: 2026-06-08T04:04:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: test
 - message: test: Add contract tests for SCIM endpoints across packages
-- checksum: 89a245ac59ade9fab198c47a787e2c543773b4af46e73f9d8f1bdb7b450e4149
+- checksum: 010264468423a5d99e2f308fb5a84475899d9c43b611c380cc5bf74234143e23
