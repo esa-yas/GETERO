@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36795
-- when: 2026-06-08T10:35:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36796
+- when: 2026-06-08T10:39:41Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 7af06bb26e751160f697da727a093a59d189ea397b981dad7bb1aca6ac62222b
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: 212b5ec19ad88f831450cfdd8901c2cd1a900ac7c832e8281d23f20a6cd242b9
