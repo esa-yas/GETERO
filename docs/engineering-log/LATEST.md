@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36794
-- when: 2026-06-08T10:01:34Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36795
+- when: 2026-06-08T10:35:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation for multi-tenant path
-- checksum: f1f2e4145d7f86281891f380fef2caa2e8432b1264e57d52d7ac3d2c781d564b
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: 7af06bb26e751160f697da727a093a59d189ea397b981dad7bb1aca6ac62222b
