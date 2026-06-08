@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36792 / 37897
+Progress: 36793 / 37897
 
-- `2026-06-05T14:59:14Z` — **Riley Brooks**: Tune connection pools under peak load in API gateway
 - `2026-06-05T15:19:28Z` — **Priya Nair**: docs: Document mobile release signing process
 - `2026-06-05T15:48:59Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes
 - `2026-06-05T16:15:54Z` — **Marcus Webb**: Add mobile AI assistant chat UI with better error codes
@@ -44,3 +43,4 @@ Progress: 36792 / 37897
 - `2026-06-08T00:10:07Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout across packages
 - `2026-06-08T02:56:30Z` — **Amira Hassan**: test: Add contract tests for SCIM endpoints across packages
 - `2026-06-08T04:04:16Z` — **Marcus Webb**: test: Add contract tests for SCIM endpoints across packages
+- `2026-06-08T07:54:47Z` — **Priya Nair**: fix: Fix animation jank on analytics charts in API gateway
