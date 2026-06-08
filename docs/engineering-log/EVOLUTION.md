@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36808 / 37897
+Progress: 36809 / 37897
 
-- `2026-06-06T12:33:17Z` — **Marcus Webb**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-06-06T13:16:25Z` — **Grace Osei**: docs: Document mobile release signing process after incident review
 - `2026-06-06T14:28:18Z` — **Kai Nakamura**: Fix export job memory spike on large tenants
 - `2026-06-06T15:55:41Z` — **Grace Osei**: refactor: Simplify release train documentation structure
@@ -44,3 +43,4 @@ Progress: 36808 / 37897
 - `2026-06-08T15:43:09Z` — **Kai Nakamura**: security: Add virus-scan hook interface for uploads behind feature flag
 - `2026-06-08T16:14:28Z` — **Grace Osei**: Fix Flutter secure storage wipe on logout
 - `2026-06-08T17:42:31Z` — **Diego Alvarez**: chore: Bump infrastructure base images after incident review
+- `2026-06-08T17:48:28Z` — **Noah Okonkwo**: security: Patch dependency CVE in auth crypto stack behind feature flag
