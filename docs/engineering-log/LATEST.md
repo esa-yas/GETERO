@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36806
-- when: 2026-06-08T15:43:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36807
+- when: 2026-06-08T16:14:28Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads behind feature flag
-- checksum: 4f16c4c30e2f3a5c76804e1e13b1a9f74a9b6e25858326c592de7b98dc35ec3c
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 02adbf29960572e98aeb4a91bfdc0dfb2a7233172dd6a992fc81a33656b84a23
