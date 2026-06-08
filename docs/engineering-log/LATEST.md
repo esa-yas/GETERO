@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36789
-- when: 2026-06-07T20:57:35Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36790
+- when: 2026-06-08T00:10:07Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide across packages
-- checksum: 26a6571b5c69eb36e5eadf9b6952c5d79534c745eac305b36147f45f049c2888
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout across packages
+- checksum: 04d578d54a800ff27c18473fa25beb8d5da54a9f20821beaf2666c52782b9562
