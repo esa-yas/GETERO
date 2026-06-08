@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36801
-- when: 2026-06-08T13:31:42Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36802
+- when: 2026-06-08T13:51:07Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: perf
-- message: perf: Tune connection pools under peak load (#1801)
-- checksum: c155d87f3283a380f3061781390160c3cf1837d403adb83526488a1b1b1d8b77
+- message: perf: Improve CDN cache headers for web assets (#1802)
+- checksum: c099342e346de494f0a4830ab05b12fc4a493ca8a0f2973610663ba4501dca84
