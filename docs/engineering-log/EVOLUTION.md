@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36824 / 37897
+Progress: 36825 / 37897
 
-- `2026-06-07T17:42:00Z` — **Theo Martin**: chore: Refresh dependency audit suppressions behind feature flag
 - `2026-06-07T17:59:41Z` — **Grace Osei**: Tune connection pools under peak load
 - `2026-06-07T18:10:15Z` — **Hannah Lind**: security: Enforce step-up auth for role elevation
 - `2026-06-07T19:51:18Z` — **Hannah Lind**: Add virus-scan hook interface for uploads (#1788)
@@ -44,3 +43,4 @@ Progress: 36824 / 37897
 - `2026-06-09T09:41:15Z` — **Diego Alvarez**: Document mobile release signing process
 - `2026-06-09T10:12:31Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants after incident review
 - `2026-06-09T10:39:39Z` — **Leo Petrov**: Add chaos testing hooks for notification bus for multi-tenant path
+- `2026-06-09T10:45:14Z` — **Jonah Blake**: fix: Fix export job memory spike on large tenants in API gateway

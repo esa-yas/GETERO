@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36824
-- when: 2026-06-09T10:39:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36825
+- when: 2026-06-09T10:45:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus for multi-tenant path
-- checksum: 866514bfb5a5bd65d76e8652ee1297772880d25d6c44842c0561ec3dcb22f2e4
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants in API gateway
+- checksum: a8817cee85bda1e878186a70ff68982c6f4ce819203c3445d7266694c7ecbd41
