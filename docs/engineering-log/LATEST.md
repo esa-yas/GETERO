@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36838
-- when: 2026-06-09T18:33:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36839
+- when: 2026-06-09T19:08:30Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 0cec4b1050fb5565166eaac3cc6b57fc7c71e06787cbb8ea5eaab68057f056e0
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes with better error codes
+- checksum: 9a01dc8b76abc25331a3d0551798d096990c830fb70cfcc9959cd45273799321
