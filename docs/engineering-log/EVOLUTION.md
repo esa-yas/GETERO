@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36822 / 37897
+Progress: 36823 / 37897
 
-- `2026-06-07T13:55:36Z` — **Amira Hassan**: Fix duplicate push notification delivery for multi-tenant path
 - `2026-06-07T15:01:56Z` — **Elena Rossi**: test: Add Flutter widget tests for login brand (#1784)
 - `2026-06-07T17:42:00Z` — **Theo Martin**: chore: Refresh dependency audit suppressions behind feature flag
 - `2026-06-07T17:59:41Z` — **Grace Osei**: Tune connection pools under peak load
@@ -44,3 +43,4 @@ Progress: 36822 / 37897
 - `2026-06-09T08:28:11Z` — **Hannah Lind**: Update CODEOWNERS for mobile team
 - `2026-06-09T09:33:28Z` — **Grace Osei**: Fix mobile deep-link auth redirect with better error codes
 - `2026-06-09T09:41:15Z` — **Diego Alvarez**: Document mobile release signing process
+- `2026-06-09T10:12:31Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants after incident review

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36822
-- when: 2026-06-09T09:41:15Z
+- commit_index: 36823
+- when: 2026-06-09T10:12:31Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: 9a80eb3616f7adcc64a6b34c5d44ce7a98ae9dd83fa0cc73722f2c73d451f10e
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants after incident review
+- checksum: 067ace4d21db1ee1cb5521400fe8a7da3552c289ad459e344890bf418f02746f
