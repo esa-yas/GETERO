@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36825
-- when: 2026-06-09T10:45:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36826
+- when: 2026-06-09T11:32:28Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants in API gateway
-- checksum: a8817cee85bda1e878186a70ff68982c6f4ce819203c3445d7266694c7ecbd41
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 36391571f70bae9dc3a22214e09ae6f4cc97d13cb57b102a73f97c62fe464ff5
