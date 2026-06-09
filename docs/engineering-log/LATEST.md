@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36840
-- when: 2026-06-09T19:13:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36841
+- when: 2026-06-09T20:26:52Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI across packages
-- checksum: b1b534d18afdffa9594da416891ea893c88fbb4427e0234a15440ff3d55c873f
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: ec44794094e6c04cb6bcfdc73db7d0f6759e8bc253fa034588be8c528e06b3a9
