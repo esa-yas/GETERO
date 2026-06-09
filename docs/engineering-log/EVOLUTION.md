@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36837 / 37897
+Progress: 36838 / 37897
 
-- `2026-06-08T10:54:12Z` — **Kai Nakamura**: fix: Fix animation jank on analytics charts after incident review
 - `2026-06-08T11:51:49Z` — **Amira Hassan**: refactor: Consolidate entitlement checks across modules after incident review
 - `2026-06-08T13:05:26Z` — **Theo Martin**: fix: Fix SCIM patch merge for nested attributes (#1800)
 - `2026-06-08T13:31:42Z` — **Amira Hassan**: perf: Tune connection pools under peak load (#1801)
@@ -44,3 +43,4 @@ Progress: 36837 / 37897
 - `2026-06-09T17:48:29Z` — **Jonah Blake**: test: Expand security regression pack for RBAC in API gateway
 - `2026-06-09T17:57:02Z` — **Amira Hassan**: feat: Add certificate PDF render pipeline hooks
 - `2026-06-09T18:22:24Z` — **Kai Nakamura**: chore: Align semantic version to 4.0.0
+- `2026-06-09T18:33:12Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release

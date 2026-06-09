@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36837
-- when: 2026-06-09T18:22:24Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36838
+- when: 2026-06-09T18:33:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: d18df72f6f2bce563c4fe9409f8beb06cbd64af623a36310ea39f0dab1a1cc5c
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release
+- checksum: 0cec4b1050fb5565166eaac3cc6b57fc7c71e06787cbb8ea5eaab68057f056e0
