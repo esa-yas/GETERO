@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36821
-- when: 2026-06-09T09:33:28Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36822
+- when: 2026-06-09T09:41:15Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect with better error codes
-- checksum: 611d7f6c5499c3250aea526961599a4571e3b9d9b2601cd264a95065d79fb87c
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 9a80eb3616f7adcc64a6b34c5d44ce7a98ae9dd83fa0cc73722f2c73d451f10e
