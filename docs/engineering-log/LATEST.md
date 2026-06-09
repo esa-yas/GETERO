@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36818
-- when: 2026-06-09T04:39:38Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36819
+- when: 2026-06-09T06:25:06Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: e26c29b7c2c8c199b0b687f3a3f51aceb78aa240f761577546b66393f51935e3
+- message: Fix export job memory spike on large tenants behind feature flag
+- checksum: 609ae65d96f1f2d72cb62039354d6220f74cdd6f6a8ffac5c0ea58bc2c1b10a5
