@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36841
-- when: 2026-06-09T20:26:52Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36842
+- when: 2026-06-09T20:39:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: ec44794094e6c04cb6bcfdc73db7d0f6759e8bc253fa034588be8c528e06b3a9
+- kind: feat
+- message: Add mobile offline cache for task boards after incident review
+- checksum: 91ee0c8f4112db6bdc4465c01a0ca9f14795b54ef7ceda5844e4b86332d1b5b7
