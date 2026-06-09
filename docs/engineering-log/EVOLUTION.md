@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36842 / 37897
+Progress: 36843 / 37897
 
-- `2026-06-08T14:14:14Z` — **Ava Chen**: security: Rotate example secrets and document vault usage
 - `2026-06-08T14:46:35Z` — **Riley Brooks**: fix: Fix SCIM patch merge for nested attributes
 - `2026-06-08T15:14:49Z` — **Elena Rossi**: Add mobile AI assistant chat UI in API gateway
 - `2026-06-08T15:43:09Z` — **Kai Nakamura**: security: Add virus-scan hook interface for uploads behind feature flag
@@ -44,3 +43,4 @@ Progress: 36842 / 37897
 - `2026-06-09T19:13:45Z` — **Hannah Lind**: Add mobile AI assistant chat UI across packages
 - `2026-06-09T20:26:52Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect for multi-tenant path
 - `2026-06-09T20:39:19Z` — **Ava Chen**: Add mobile offline cache for task boards after incident review
+- `2026-06-09T21:39:02Z` — **Sofia Park**: Simplify release train documentation structure behind feature flag
