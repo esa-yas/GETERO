@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36819
-- when: 2026-06-09T06:25:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36820
+- when: 2026-06-09T08:28:11Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants behind feature flag
-- checksum: 609ae65d96f1f2d72cb62039354d6220f74cdd6f6a8ffac5c0ea58bc2c1b10a5
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: c52b7ca018b9d5e1056c31cf04e83a72821adf0b7668332e3d0a2dbf1755c1c3
