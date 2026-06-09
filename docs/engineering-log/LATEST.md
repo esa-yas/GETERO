@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36826
-- when: 2026-06-09T11:32:28Z
+- commit_index: 36827
+- when: 2026-06-09T12:07:39Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Expand security regression pack for RBAC
-- checksum: 36391571f70bae9dc3a22214e09ae6f4cc97d13cb57b102a73f97c62fe464ff5
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: fc4a7d635d5d8e032b4eded8c7fb020e6caae52a3a1699f059a6a89f5ba958bf
