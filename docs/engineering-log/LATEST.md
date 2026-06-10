@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36845
-- when: 2026-06-09T23:11:44Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36846
+- when: 2026-06-10T00:45:32Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost (#1845)
-- checksum: fe2af64f32c0898c76d4b28956f62f31a851dae55eee520900b425cedfa5127e
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors
+- checksum: 80ed9cd95a0e1fca14eab08eb64a8e7e6fdae3027c29abe75e632fc2a59f004a
