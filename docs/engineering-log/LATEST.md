@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36847
-- when: 2026-06-10T01:20:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36848
+- when: 2026-06-10T01:57:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow for multi-tenant path
-- checksum: 15d3137022e08ec578825aa8cab043b44de492ab470d8245f825120ec67c78d1
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
+- checksum: 581ed3e7e3a7ab2505957689fe2ffee252449e82d66ca992afeed1663adc1c03
