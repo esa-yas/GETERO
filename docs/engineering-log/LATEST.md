@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36857
-- when: 2026-06-10T13:45:25Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36858
+- when: 2026-06-10T14:16:40Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI in API gateway
-- checksum: a5e70c6261cf7c40743509240eec876f158ab33b648bdf1debcc4c7e9de42c2a
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 2bb51a629974e8433bcafad304c91618422ce93e3496be88f572541cc8d7da0a
