@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36855
-- when: 2026-06-10T12:36:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36856
+- when: 2026-06-10T12:43:03Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure across packages
-- checksum: 445c8e239b7c432c8072e9b2b7a4ebb94b43691597fefd7dea6964d7ff1a2057
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: 029d701773806ec4ee0a7cec7dc77a7a9eccae799a681e9c2c1502cb45030179
