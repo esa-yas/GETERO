@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36859
-- when: 2026-06-10T14:47:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36860
+- when: 2026-06-10T15:04:05Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: bc26ba41c1e64269ac384e24f0040abdfb411085b30b28f1ba25d0216a4c4ecf
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 behind feature flag
+- checksum: 4216436981617691986ff999fdae9d904ba7b4ba7bfa10ea15a561c922cdecd0
