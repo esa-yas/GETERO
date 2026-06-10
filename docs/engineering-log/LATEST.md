@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36846
-- when: 2026-06-10T00:45:32Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36847
+- when: 2026-06-10T01:20:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: 80ed9cd95a0e1fca14eab08eb64a8e7e6fdae3027c29abe75e632fc2a59f004a
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow for multi-tenant path
+- checksum: 15d3137022e08ec578825aa8cab043b44de492ab470d8245f825120ec67c78d1
