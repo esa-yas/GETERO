@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36872
-- when: 2026-06-10T20:57:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36873
+- when: 2026-06-10T21:57:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints after incident review
-- checksum: 7fb6f2423b9ee35ef34acdf97379a119d87ace3a34e7ed7e38a94e38f8db3d9b
+- kind: feat
+- message: Add certificate PDF render pipeline hooks in API gateway
+- checksum: dbf220f264d8de83e227e9cb70be1c666dc909b512838fc3cea16e9f92b78e7a
