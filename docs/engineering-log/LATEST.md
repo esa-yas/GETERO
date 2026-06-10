@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36851
-- when: 2026-06-10T09:03:16Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36852
+- when: 2026-06-10T10:11:56Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 3fbfbf7f0b0228693e568aa62b2a61da3bb3da5b809f7eab39abdee4b650e049
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 7997c205af74312b51bfa0a47bdddd7a348204cbc15dc164fbfcd5f0803fc351

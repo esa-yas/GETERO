@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36851 / 37897
+Progress: 36852 / 37897
 
-- `2026-06-08T19:11:36Z` — **Sofia Park**: chore: Align semantic version to 4.0.0 (#1812)
 - `2026-06-08T19:25:17Z` — **Grace Osei**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2026-06-08T20:11:00Z` — **Grace Osei**: chore: Bump infrastructure base images with better error codes
 - `2026-06-08T22:17:48Z` — **Elena Rossi**: perf: Tune connection pools under peak load with better error codes
@@ -44,3 +43,4 @@ Progress: 36851 / 37897
 - `2026-06-10T07:20:19Z` — **Ava Chen**: Strengthen tenant isolation integration tests after incident review
 - `2026-06-10T08:39:01Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile (#1850)
 - `2026-06-10T09:03:16Z` — **Amira Hassan**: docs: Document mobile release signing process
+- `2026-06-10T10:11:56Z` — **Elena Rossi**: Fix mobile deep-link auth redirect
