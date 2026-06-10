@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36848
-- when: 2026-06-10T01:57:27Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36849
+- when: 2026-06-10T07:20:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
-- checksum: 581ed3e7e3a7ab2505957689fe2ffee252449e82d66ca992afeed1663adc1c03
+- kind: security
+- message: Strengthen tenant isolation integration tests after incident review
+- checksum: 39d9de6974321c0ec47104b75fcd1c456c2eeb22f058be4277ffccd50d3f5158
