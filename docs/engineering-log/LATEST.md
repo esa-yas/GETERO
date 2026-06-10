@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36858
-- when: 2026-06-10T14:16:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36859
+- when: 2026-06-10T14:47:39Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 2bb51a629974e8433bcafad304c91618422ce93e3496be88f572541cc8d7da0a
+- kind: security
+- message: security: Rotate example secrets and document vault usage
+- checksum: bc26ba41c1e64269ac384e24f0040abdfb411085b30b28f1ba25d0216a4c4ecf
