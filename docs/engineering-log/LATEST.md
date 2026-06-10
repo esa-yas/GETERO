@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36850
-- when: 2026-06-10T08:39:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36851
+- when: 2026-06-10T09:03:16Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile (#1850)
-- checksum: a940ae64c4a33a18e5cf841d0b87c031d5120556b2635cc03d2b7c5a1e4128ca
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 3fbfbf7f0b0228693e568aa62b2a61da3bb3da5b809f7eab39abdee4b650e049
