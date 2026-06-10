@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36869
-- when: 2026-06-10T19:25:26Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36870
+- when: 2026-06-10T20:17:50Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus for multi-tenant path
-- checksum: 21a0ef7ad67d6c9c0562abdf705fbdd8ef13fde5d2f4c2276cd8300bc95877a0
+- kind: security
+- message: Add virus-scan hook interface for uploads
+- checksum: 9c8fb8c003c7514b5416108d7c9f7ebb024e609b92af3cc2c1d40b4008c9e7f3
