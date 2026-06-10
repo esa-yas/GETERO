@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36860
-- when: 2026-06-10T15:04:05Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36861
+- when: 2026-06-10T15:20:10Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Align semantic version to 4.0.0 behind feature flag
-- checksum: 4216436981617691986ff999fdae9d904ba7b4ba7bfa10ea15a561c922cdecd0
+- message: chore: Bump infrastructure base images
+- checksum: ac2fe5860fe290a7a001d7554c3b227f1f17f363118c68bf90bdb254172ac9ec
