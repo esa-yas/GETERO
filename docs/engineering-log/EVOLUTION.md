@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36866 / 37897
+Progress: 36867 / 37897
 
-- `2026-06-09T12:07:39Z` — **Diego Alvarez**: Add advanced rate limit tiers per plan
 - `2026-06-09T13:23:28Z` — **Grace Osei**: Add Flutter mobile authentication flow across packages
 - `2026-06-09T13:27:27Z` — **Amira Hassan**: Fix mobile deep-link auth redirect with better error codes
 - `2026-06-09T13:47:53Z` — **Ava Chen**: Fix Flutter secure storage wipe on logout
@@ -44,3 +43,4 @@ Progress: 36866 / 37897
 - `2026-06-10T16:09:37Z` — **Riley Brooks**: fix: Fix animation jank on analytics charts
 - `2026-06-10T16:34:25Z` — **Elena Rossi**: Add Flutter widget tests for login brand
 - `2026-06-10T17:35:21Z` — **Priya Nair**: Add advanced SSO OIDC enterprise mappings in API gateway
+- `2026-06-10T18:15:53Z` — **Sofia Park**: test: Add contract tests for SCIM endpoints behind feature flag
