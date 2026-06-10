@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36861
-- when: 2026-06-10T15:20:10Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36862
+- when: 2026-06-10T15:32:46Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: ac2fe5860fe290a7a001d7554c3b227f1f17f363118c68bf90bdb254172ac9ec
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: a7d275859caecbcbd023f411ebbdf71605aade44bec2fe4d987c457b3da2c6bd
