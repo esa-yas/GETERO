@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36853
-- when: 2026-06-10T10:18:32Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36854
+- when: 2026-06-10T12:25:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack in API gateway
-- checksum: 66cdd4f64929a82f318e54d88351fb519307e0ca7641ab47fa5689f50f6b0ee9
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings in API gateway
+- checksum: 302c16aec16e75339e7fb9d131ae4d6bcfc9f07e1e2f002f457d9a34ff0992fb
