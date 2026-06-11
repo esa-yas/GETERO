@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36895
-- when: 2026-06-11T17:01:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 36896
+- when: 2026-06-11T17:16:23Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release for multi-tenant path
-- checksum: 731df42a754915ef33593fdd458031c7a1d518ff4128c33f804807ec9889e004
+- kind: feat
+- message: Add bulk data export jobs with audit trail with better error codes
+- checksum: 9fb5bf2604c4f55b3646ecbf7b609df7bea6e0cbe297a6f2424226eaffb02f17
