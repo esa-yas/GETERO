@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36877
-- when: 2026-06-11T02:03:09Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36878
+- when: 2026-06-11T03:35:33Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants for multi-tenant path
-- checksum: 21463ee32db8484ef35d74629aa30eb9151d4bfb8e79c86d4b6c51234647033f
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: d41d228919e6a02d10b7d2ae93186b2374a2f9847f503edd9129e480ee6acbb5

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36877 / 37897
+Progress: 36878 / 37897
 
-- `2026-06-09T18:33:12Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release
 - `2026-06-09T19:08:30Z` — **Grace Osei**: fix: Fix SCIM patch merge for nested attributes with better error codes
 - `2026-06-09T19:13:45Z` — **Hannah Lind**: Add mobile AI assistant chat UI across packages
 - `2026-06-09T20:26:52Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36877 / 37897
 - `2026-06-11T00:36:57Z` — **Marcus Webb**: Fix duplicate push notification delivery in API gateway
 - `2026-06-11T00:43:35Z` — **Leo Petrov**: refactor: Deduplicate shared DTO packages for mobile with better error codes
 - `2026-06-11T02:03:09Z` — **Kai Nakamura**: Fix export job memory spike on large tenants for multi-tenant path
+- `2026-06-11T03:35:33Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks
