@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36878
-- when: 2026-06-11T03:35:33Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36879
+- when: 2026-06-11T05:39:34Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks
-- checksum: d41d228919e6a02d10b7d2ae93186b2374a2f9847f503edd9129e480ee6acbb5
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 8c4ef1c8d9d5a853836ecb0a71fbee8f32b74f66b55e7723c662432135d2cc73
