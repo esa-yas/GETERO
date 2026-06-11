@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36881
-- when: 2026-06-11T07:06:40Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36882
+- when: 2026-06-11T07:54:46Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile CRM customer list screens across packages
-- checksum: 899d866c865763034e56fc023d4ebb9162496618dc6e7845c03630641a20f435
+- message: Add multi-region failover documentation in API gateway
+- checksum: 7b4b70bc84e8ec69ca08d38529f5168156679a16c1ca099b29ca074c7f0fad55
