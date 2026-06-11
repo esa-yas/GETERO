@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36894 / 37897
+Progress: 36895 / 37897
 
-- `2026-06-10T12:36:38Z` — **Hannah Lind**: refactor: Simplify release train documentation structure across packages
 - `2026-06-10T12:43:03Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts
 - `2026-06-10T13:45:25Z` — **Elena Rossi**: Add mobile AI assistant chat UI in API gateway
 - `2026-06-10T14:16:40Z` — **Priya Nair**: fix: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 36894 / 37897
 - `2026-06-11T12:51:57Z` — **Riley Brooks**: Add enterprise SCIM user provisioning stub after incident review
 - `2026-06-11T14:27:38Z` — **Elena Rossi**: fix: Fix export job memory spike on large tenants across packages
 - `2026-06-11T16:46:29Z` — **Jonah Blake**: Improve operator runbooks for incident response
+- `2026-06-11T17:01:02Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release for multi-tenant path
