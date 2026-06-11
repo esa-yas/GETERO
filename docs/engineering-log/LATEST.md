@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36893
-- when: 2026-06-11T14:27:38Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36894
+- when: 2026-06-11T16:46:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: de6fc95b7e12d7099f3223b5392f67c08f915e206c6ec3d0765caa27ac6093ef
+- kind: docs
+- message: Improve operator runbooks for incident response
+- checksum: 246d859ac73faabbe897ae88246fd891bd165f7e02a2df69126d454aab33c37e
