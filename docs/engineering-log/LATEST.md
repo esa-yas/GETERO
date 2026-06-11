@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36889
-- when: 2026-06-11T10:59:27Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36890
+- when: 2026-06-11T12:21:25Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost with better error codes
-- checksum: 94a34d3dc527df4e61dd150d486012d6d5e2c0810ee3cdea6b4cd07c704af617
+- kind: chore
+- message: chore: Refresh dependency audit suppressions across packages
+- checksum: a9eef38ef34b8179423641540694dbb49b57ffad1bc8658c75da287b5e01e403
