@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36874
-- when: 2026-06-11T00:01:35Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36875
+- when: 2026-06-11T00:36:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 8af0961a5bea34b9cbaa5777b597f29079551549b936ce9464a9e9d34c9206ba
+- kind: fix
+- message: Fix duplicate push notification delivery in API gateway
+- checksum: 3b667fab136a630380b258b22beb56b6504b68b5289bcf5e4b819962008cbe13

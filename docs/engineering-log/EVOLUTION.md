@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36874 / 37897
+Progress: 36875 / 37897
 
-- `2026-06-09T17:48:29Z` — **Jonah Blake**: test: Expand security regression pack for RBAC in API gateway
 - `2026-06-09T17:57:02Z` — **Amira Hassan**: feat: Add certificate PDF render pipeline hooks
 - `2026-06-09T18:22:24Z` — **Kai Nakamura**: chore: Align semantic version to 4.0.0
 - `2026-06-09T18:33:12Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 36874 / 37897
 - `2026-06-10T20:57:48Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-06-10T21:57:50Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks in API gateway
 - `2026-06-11T00:01:35Z` — **Diego Alvarez**: refactor: Consolidate entitlement checks across modules
+- `2026-06-11T00:36:57Z` — **Marcus Webb**: Fix duplicate push notification delivery in API gateway
