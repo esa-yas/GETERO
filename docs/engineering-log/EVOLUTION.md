@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36886 / 37897
+Progress: 36887 / 37897
 
-- `2026-06-10T01:20:48Z` — **Riley Brooks**: feat: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-06-10T01:57:27Z` — **Priya Nair**: refactor: Consolidate entitlement checks across modules for multi-tenant path
 - `2026-06-10T07:20:19Z` — **Ava Chen**: Strengthen tenant isolation integration tests after incident review
 - `2026-06-10T08:39:01Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile (#1850)
@@ -44,3 +43,4 @@ Progress: 36886 / 37897
 - `2026-06-11T09:01:05Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions in API gateway
 - `2026-06-11T09:02:44Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand after incident review
 - `2026-06-11T09:27:02Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub behind feature flag
+- `2026-06-11T10:12:40Z` — **Theo Martin**: Fix duplicate push notification delivery
