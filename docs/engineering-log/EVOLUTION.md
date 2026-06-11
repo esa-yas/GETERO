@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36897 / 37897
+Progress: 36898 / 37897
 
-- `2026-06-10T14:16:40Z` — **Priya Nair**: fix: Fix animation jank on analytics charts
 - `2026-06-10T14:47:39Z` — **Sofia Park**: security: Rotate example secrets and document vault usage
 - `2026-06-10T15:04:05Z` — **Hannah Lind**: chore: Align semantic version to 4.0.0 behind feature flag
 - `2026-06-10T15:20:10Z` — **Ava Chen**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 36897 / 37897
 - `2026-06-11T17:01:02Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release for multi-tenant path
 - `2026-06-11T17:16:23Z` — **Theo Martin**: Add bulk data export jobs with audit trail with better error codes
 - `2026-06-11T17:33:55Z` — **Noah Okonkwo**: Strengthen tenant isolation integration tests for multi-tenant path
+- `2026-06-11T19:59:33Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants across packages

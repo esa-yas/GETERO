@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36897
-- when: 2026-06-11T17:33:55Z
+- commit_index: 36898
+- when: 2026-06-11T19:59:33Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests for multi-tenant path
-- checksum: a85c72616ccf4b50c552dce17a75a3e22b73070308d959daeadc762bfcce75b9
+- kind: fix
+- message: Fix export job memory spike on large tenants across packages
+- checksum: 1a91d09bb649b4f429a5d35cc7821e5c72c81cead79f8abfb7c352c7c0d66e1d
