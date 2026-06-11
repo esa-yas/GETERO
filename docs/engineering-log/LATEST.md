@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36873
-- when: 2026-06-10T21:57:50Z
+- commit_index: 36874
+- when: 2026-06-11T00:01:35Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks in API gateway
-- checksum: dbf220f264d8de83e227e9cb70be1c666dc909b512838fc3cea16e9f92b78e7a
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules
+- checksum: 8af0961a5bea34b9cbaa5777b597f29079551549b936ce9464a9e9d34c9206ba
