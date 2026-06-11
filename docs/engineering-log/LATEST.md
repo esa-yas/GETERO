@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36892
-- when: 2026-06-11T12:51:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36893
+- when: 2026-06-11T14:27:38Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub after incident review
-- checksum: 24a14a3392f543f84815191b67b40dd4d3a158d4621957a2ecc6f2d202645ed0
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: de6fc95b7e12d7099f3223b5392f67c08f915e206c6ec3d0765caa27ac6093ef
