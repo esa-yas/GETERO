@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36904
-- when: 2026-06-12T01:37:41Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36905
+- when: 2026-06-12T01:43:35Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide behind feature flag
-- checksum: fa01108447f48b679cf656619668d89fb8a46e52507cb4e19077e1a83391a4be
+- kind: feat
+- message: Add mobile offline cache for task boards (#1905)
+- checksum: 51f178542bda42268a22c674eae2d5501ce28458da5f4f327e5bc67b86d86189
