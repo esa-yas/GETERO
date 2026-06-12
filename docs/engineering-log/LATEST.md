@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36928
-- when: 2026-06-12T21:31:51Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36929
+- when: 2026-06-12T23:30:38Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub
-- checksum: 8a1b1b7eb755824221ab7eb1278f54c53c15e4344fe3fd108856f9c236985448
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout with better error codes
+- checksum: 48402cd9ca34609f838bba34575d34f56bc91fbdef6a7254e465cf47a7b7b74b

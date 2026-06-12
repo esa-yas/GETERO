@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36928 / 37897
+Progress: 36929 / 37897
 
-- `2026-06-11T10:59:27Z` — **Theo Martin**: perf: Reduce mobile startup frame cost with better error codes
 - `2026-06-11T12:21:25Z` — **Elena Rossi**: chore: Refresh dependency audit suppressions across packages
 - `2026-06-11T12:50:45Z` — **Hannah Lind**: Add AI automation agent orchestration
 - `2026-06-11T12:51:57Z` — **Riley Brooks**: Add enterprise SCIM user provisioning stub after incident review
@@ -44,3 +43,4 @@ Progress: 36928 / 37897
 - `2026-06-12T20:00:48Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub with better error codes
 - `2026-06-12T20:32:24Z` — **Noah Okonkwo**: docs: Update changelog for 4.0 mature release after incident review
 - `2026-06-12T21:31:51Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub
+- `2026-06-12T23:30:38Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout with better error codes
