@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36923
-- when: 2026-06-12T18:29:03Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36924
+- when: 2026-06-12T19:14:20Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub (#1923)
-- checksum: a682e18bd48803a42a8fb4bec724c307a3294c5c8537716652ea456223a42f9c
+- kind: chore
+- message: chore: Refresh dependency audit suppressions in API gateway
+- checksum: b68fd036f4e4330796baada34a566570561bb93c143ad8a1b3abea49caa08287
