@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36911
-- when: 2026-06-12T10:34:35Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 36912
+- when: 2026-06-12T11:04:00Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add certificate PDF render pipeline hooks after incident review
-- checksum: 81452920f7a1bf4b6ef7307008196be400de1547c8953bd90f4e5b47a1848c4b
+- message: Add mobile offline cache for task boards in API gateway
+- checksum: a018f361c46e8b15c84639d54bc073f6ad8f6da2b4c1ca6178b375fc6bf1ea57
