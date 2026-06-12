@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36925
-- when: 2026-06-12T19:33:00Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36926
+- when: 2026-06-12T20:00:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: aa676db6cca91b726f5b51fdab987dc8bbdfa6c4c5fab888563f761a8b3efb4e
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub with better error codes
+- checksum: b929552582b52175049ac6795955e6d01d6655569691970297b7d445d773f107
