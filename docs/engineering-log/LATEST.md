@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36916
-- when: 2026-06-12T11:47:12Z
+- commit_index: 36917
+- when: 2026-06-12T13:13:02Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: bb1ea42c30dacbb1730bea970fec911567371846cb15e8d190b219691e6a8d6d
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: afd0bc57eabcf6560b9717151cb3ebc8acf27261da48eecd3da8ce7cf1175c92
