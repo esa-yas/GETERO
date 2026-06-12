@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36913
-- when: 2026-06-12T11:04:26Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36914
+- when: 2026-06-12T11:14:57Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation with better error codes
-- checksum: 1b969b67c8d814d392f7286abf7b1d063a7cf2521ef3a4e43ff18c5451bd719b
+- kind: refactor
+- message: refactor: Normalize observability label cardinality with better error codes
+- checksum: 4e206a76ee8d45ae791df860f48b6f1f38a3b1e178dabdc1997446131655f706
