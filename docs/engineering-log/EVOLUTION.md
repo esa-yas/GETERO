@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36906 / 37897
+Progress: 36907 / 37897
 
-- `2026-06-10T18:15:53Z` — **Sofia Park**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2026-06-10T19:21:57Z` — **Priya Nair**: feat: Add enterprise SCIM user provisioning stub in API gateway
 - `2026-06-10T19:25:26Z` — **Ava Chen**: Add chaos testing hooks for notification bus for multi-tenant path
 - `2026-06-10T20:17:50Z` — **Hannah Lind**: Add virus-scan hook interface for uploads
@@ -44,3 +43,4 @@ Progress: 36906 / 37897
 - `2026-06-12T01:37:41Z` — **Theo Martin**: docs: Finalize production readiness guide behind feature flag
 - `2026-06-12T01:43:35Z` — **Ava Chen**: Add mobile offline cache for task boards (#1905)
 - `2026-06-12T03:48:15Z` — **Amira Hassan**: security: Rotate example secrets and document vault usage
+- `2026-06-12T05:03:52Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release in API gateway
