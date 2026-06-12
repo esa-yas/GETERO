@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36924 / 37897
+Progress: 36925 / 37897
 
-- `2026-06-11T09:02:44Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand after incident review
 - `2026-06-11T09:27:02Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub behind feature flag
 - `2026-06-11T10:12:40Z` — **Theo Martin**: Fix duplicate push notification delivery
 - `2026-06-11T10:55:14Z` — **Grace Osei**: fix: Fix animation jank on analytics charts
@@ -44,3 +43,4 @@ Progress: 36924 / 37897
 - `2026-06-12T17:00:16Z` — **Priya Nair**: refactor: Simplify release train documentation structure in API gateway
 - `2026-06-12T18:29:03Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub (#1923)
 - `2026-06-12T19:14:20Z` — **Riley Brooks**: chore: Refresh dependency audit suppressions in API gateway
+- `2026-06-12T19:33:00Z` — **Riley Brooks**: Clarify simulated timeline educational notice

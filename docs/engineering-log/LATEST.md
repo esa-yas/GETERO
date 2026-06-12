@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36924
-- when: 2026-06-12T19:14:20Z
+- commit_index: 36925
+- when: 2026-06-12T19:33:00Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions in API gateway
-- checksum: b68fd036f4e4330796baada34a566570561bb93c143ad8a1b3abea49caa08287
+- kind: docs
+- message: Clarify simulated timeline educational notice
+- checksum: aa676db6cca91b726f5b51fdab987dc8bbdfa6c4c5fab888563f761a8b3efb4e
