@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36920
-- when: 2026-06-12T15:05:06Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36921
+- when: 2026-06-12T16:47:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints after incident review
-- checksum: 7f2c73fb4b36cd1d46d3c6c5509fafb0fbbe98b078528a18f4bd9f16261c605e
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints after incident review
+- checksum: 68790d4b528e57bc266c612d56c22611129c652da797db1ec265b07eab1d0248
