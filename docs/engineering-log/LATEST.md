@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36922
-- when: 2026-06-12T17:00:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36923
+- when: 2026-06-12T18:29:03Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure in API gateway
-- checksum: 659fe11ba824f543136be140581fc2316d63b598ca0314604670a93e4bb36432
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub (#1923)
+- checksum: a682e18bd48803a42a8fb4bec724c307a3294c5c8537716652ea456223a42f9c

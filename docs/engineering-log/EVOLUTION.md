@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36922 / 37897
+Progress: 36923 / 37897
 
-- `2026-06-11T08:45:21Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-06-11T09:01:05Z` — **Noah Okonkwo**: chore: Refresh dependency audit suppressions in API gateway
 - `2026-06-11T09:02:44Z` — **Marcus Webb**: test: Add Flutter widget tests for login brand after incident review
 - `2026-06-11T09:27:02Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub behind feature flag
@@ -44,3 +43,4 @@ Progress: 36922 / 37897
 - `2026-06-12T15:05:06Z` — **Theo Martin**: test: Add contract tests for SCIM endpoints after incident review
 - `2026-06-12T16:47:17Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-06-12T17:00:16Z` — **Priya Nair**: refactor: Simplify release train documentation structure in API gateway
+- `2026-06-12T18:29:03Z` — **Theo Martin**: feat: Add enterprise SCIM user provisioning stub (#1923)
