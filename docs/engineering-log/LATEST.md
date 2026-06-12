@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36903
-- when: 2026-06-11T23:26:37Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36904
+- when: 2026-06-12T01:37:41Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: a4a1fccd970be9a9578f8f85f42b6b544af6d52074adc124b1de524cbb86d8e7
+- kind: docs
+- message: docs: Finalize production readiness guide behind feature flag
+- checksum: fa01108447f48b679cf656619668d89fb8a46e52507cb4e19077e1a83391a4be
