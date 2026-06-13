@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36930
-- when: 2026-06-13T07:14:35Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36931
+- when: 2026-06-13T10:26:42Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery across packages
-- checksum: 4cc2467177fc56339a410254dcb9af32f1a62321c1a5563f2cbb9d850909e175
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: afbde058fe33a71874dec0b7118dbd8e520bc774d0c117d5a3531830effa8109
