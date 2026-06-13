@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36935
-- when: 2026-06-13T14:21:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36936
+- when: 2026-06-13T18:12:04Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation with better error codes
-- checksum: 9e845a48a52b56067a61d6556d4967bdf8f5241e17e6fba8c409b085e9a30075
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: 61a1e757fad7a6a502abde4223f379a6f45451a7e0be660c77391227a0c9b881
