@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36929
-- when: 2026-06-12T23:30:38Z
+- commit_index: 36930
+- when: 2026-06-13T07:14:35Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout with better error codes
-- checksum: 48402cd9ca34609f838bba34575d34f56bc91fbdef6a7254e465cf47a7b7b74b
+- message: fix: Fix duplicate push notification delivery across packages
+- checksum: 4cc2467177fc56339a410254dcb9af32f1a62321c1a5563f2cbb9d850909e175
