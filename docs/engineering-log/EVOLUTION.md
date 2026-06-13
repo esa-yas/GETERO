@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36933 / 37897
+Progress: 36934 / 37897
 
-- `2026-06-11T16:46:29Z` — **Jonah Blake**: Improve operator runbooks for incident response
 - `2026-06-11T17:01:02Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release for multi-tenant path
 - `2026-06-11T17:16:23Z` — **Theo Martin**: Add bulk data export jobs with audit trail with better error codes
 - `2026-06-11T17:33:55Z` — **Noah Okonkwo**: Strengthen tenant isolation integration tests for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 36933 / 37897
 - `2026-06-13T10:26:42Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
 - `2026-06-13T12:08:59Z` — **Leo Petrov**: chore: Refresh dependency audit suppressions
 - `2026-06-13T12:20:30Z` — **Leo Petrov**: feat: Add multi-region failover documentation
+- `2026-06-13T12:36:20Z` — **Priya Nair**: fix: Fix duplicate push notification delivery in API gateway

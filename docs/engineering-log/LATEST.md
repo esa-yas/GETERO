@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36933
-- when: 2026-06-13T12:20:30Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36934
+- when: 2026-06-13T12:36:20Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: 140a110836af3cabe75216dac8c64e7692ecc3063676d5ab9bdd8dc9b257c02f
+- kind: fix
+- message: fix: Fix duplicate push notification delivery in API gateway
+- checksum: 2f2fb7c654260519068bfbd10717d85f7401021228683736aa496a62d10c7394
