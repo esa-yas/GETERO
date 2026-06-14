@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36945 / 37897
+Progress: 36946 / 37897
 
-- `2026-06-12T03:48:15Z` — **Amira Hassan**: security: Rotate example secrets and document vault usage
 - `2026-06-12T05:03:52Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release in API gateway
 - `2026-06-12T08:01:23Z` — **Leo Petrov**: Add Flutter mobile authentication flow across packages
 - `2026-06-12T08:30:48Z` — **Leo Petrov**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 36945 / 37897
 - `2026-06-14T11:10:13Z` — **Amira Hassan**: Fix export job memory spike on large tenants with better error codes
 - `2026-06-14T12:05:49Z` — **Marcus Webb**: Normalize observability label cardinality
 - `2026-06-14T12:27:29Z` — **Priya Nair**: chore: Bump infrastructure base images in API gateway
+- `2026-06-14T13:23:07Z` — **Theo Martin**: feat: Add Flutter mobile authentication flow for multi-tenant path
