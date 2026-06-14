@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36951
-- when: 2026-06-14T20:03:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36952
+- when: 2026-06-14T22:17:06Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI behind feature flag
-- checksum: c45ee4668ad8614eb45c2f380d8299f55240fb1d49426c5e160c93ef67688dec
+- kind: security
+- message: security: Strengthen tenant isolation integration tests
+- checksum: bff0e19332859780dba45f6f7ca760764cab3ccf50068ff2204554521eac6a6d
