@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36939
-- when: 2026-06-14T07:18:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 36940
+- when: 2026-06-14T08:14:27Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add production readiness checklist automation
-- checksum: 8f8a1f77cfedb500fce444dad2c9f2e10bd31b7a78793246629c94853ac79c43
+- kind: chore
+- message: Update CODEOWNERS for mobile team
+- checksum: a2c3411f322e03037198b6ae7dc26734c6754055da32164c75bceb0d8262a636
