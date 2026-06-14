@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36937
-- when: 2026-06-13T20:02:33Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36938
+- when: 2026-06-14T03:18:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: a27ec1fde552ec27ea7599ab098616571edadebef739ecfaf0996f9e08338c6a
+- kind: test
+- message: test: Add Flutter widget tests for login brand
+- checksum: 0a68f50a7502cf0c3bfd71edb099d5f76acb97e23d8e5b7b08583dc77fd7672f
