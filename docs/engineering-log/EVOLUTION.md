@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36943 / 37897
+Progress: 36944 / 37897
 
-- `2026-06-12T01:37:41Z` — **Theo Martin**: docs: Finalize production readiness guide behind feature flag
 - `2026-06-12T01:43:35Z` — **Ava Chen**: Add mobile offline cache for task boards (#1905)
 - `2026-06-12T03:48:15Z` — **Amira Hassan**: security: Rotate example secrets and document vault usage
 - `2026-06-12T05:03:52Z` — **Leo Petrov**: docs: Update changelog for 4.0 mature release in API gateway
@@ -44,3 +43,4 @@ Progress: 36943 / 37897
 - `2026-06-14T08:18:45Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-06-14T08:50:58Z` — **Amira Hassan**: refactor: Consolidate entitlement checks across modules
 - `2026-06-14T11:10:13Z` — **Amira Hassan**: Fix export job memory spike on large tenants with better error codes
+- `2026-06-14T12:05:49Z` — **Marcus Webb**: Normalize observability label cardinality
