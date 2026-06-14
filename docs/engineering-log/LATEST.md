@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36942
-- when: 2026-06-14T08:50:58Z
+- commit_index: 36943
+- when: 2026-06-14T11:10:13Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: d545c63979afedcc7c867d418a49b2c23021f94a545b78b980a171a8ed1d89cc
+- kind: fix
+- message: Fix export job memory spike on large tenants with better error codes
+- checksum: 4d881de12dc67e867c2880da800eb441726096b7330b575e5b0b9a7cf8371fa9
