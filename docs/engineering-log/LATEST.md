@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36968
-- when: 2026-06-15T15:23:29Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 36969
+- when: 2026-06-15T15:26:21Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan after incident review
-- checksum: dc9e5771bd8f374d6ad63318323455d9c07fce89454e43309323d5dd5957d900
+- kind: fix
+- message: fix: Fix duplicate push notification delivery
+- checksum: 00f258d99b25b452551407907740a0c803f0acb1b215262469a60dc1b3ff294d
