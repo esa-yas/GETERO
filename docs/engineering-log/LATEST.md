@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36956
-- when: 2026-06-15T05:00:10Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36957
+- when: 2026-06-15T05:56:37Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets behind feature flag
-- checksum: f2fd6380f6ab0b6f1c947fd37741de87ec09f04d0b32991ae90098d576660519
+- kind: security
+- message: Strengthen tenant isolation integration tests after incident review
+- checksum: 4ed184ff163074bfaf809bf16b21f3ec057cfdf41d53a134069c368de480e9ad
