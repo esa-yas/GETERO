@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36969
-- when: 2026-06-15T15:26:21Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 36970
+- when: 2026-06-15T16:07:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery
-- checksum: 00f258d99b25b452551407907740a0c803f0acb1b215262469a60dc1b3ff294d
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: a365b3c18551b48e7bc7ce65f8e93af70688b085f97145a519fdb77f5b32c314
