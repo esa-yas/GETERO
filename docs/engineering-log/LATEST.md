@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36966
-- when: 2026-06-15T14:26:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36967
+- when: 2026-06-15T14:49:13Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants with better error codes
-- checksum: 51ab400e730a227d8c4d3f89b98886e01c8bcfde72def786425a086889cda1cd
+- kind: feat
+- message: Add customer success health scores
+- checksum: 6f371c0bc048df75ee4fd1a43d05af30081eee42bf086084604e1cec94672c09

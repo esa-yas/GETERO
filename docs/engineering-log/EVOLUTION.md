@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36966 / 37897
+Progress: 36967 / 37897
 
-- `2026-06-12T20:32:24Z` — **Noah Okonkwo**: docs: Update changelog for 4.0 mature release after incident review
 - `2026-06-12T21:31:51Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub
 - `2026-06-12T23:30:38Z` — **Theo Martin**: fix: Fix Flutter secure storage wipe on logout with better error codes
 - `2026-06-13T07:14:35Z` — **Theo Martin**: fix: Fix duplicate push notification delivery across packages
@@ -44,3 +43,4 @@ Progress: 36966 / 37897
 - `2026-06-15T13:12:43Z` — **Priya Nair**: Fix Flutter secure storage wipe on logout
 - `2026-06-15T14:00:33Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-06-15T14:26:29Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants with better error codes
+- `2026-06-15T14:49:13Z` — **Amira Hassan**: Add customer success health scores
