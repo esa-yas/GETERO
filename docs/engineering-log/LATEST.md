@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36967
-- when: 2026-06-15T14:49:13Z
+- commit_index: 36968
+- when: 2026-06-15T15:23:29Z
 - author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add customer success health scores
-- checksum: 6f371c0bc048df75ee4fd1a43d05af30081eee42bf086084604e1cec94672c09
+- message: Add advanced rate limit tiers per plan after incident review
+- checksum: dc9e5771bd8f374d6ad63318323455d9c07fce89454e43309323d5dd5957d900
