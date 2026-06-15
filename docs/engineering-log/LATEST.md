@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36965
-- when: 2026-06-15T14:00:33Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36966
+- when: 2026-06-15T14:26:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes for multi-tenant path
-- checksum: 00b5c28c5bbca9cad023c2b13f0180fc0f9b264407f87ed9337d70a966248f18
+- message: fix: Fix export job memory spike on large tenants with better error codes
+- checksum: 51ab400e730a227d8c4d3f89b98886e01c8bcfde72def786425a086889cda1cd
