@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36964 / 37897
+Progress: 36965 / 37897
 
-- `2026-06-12T19:33:00Z` — **Riley Brooks**: Clarify simulated timeline educational notice
 - `2026-06-12T20:00:48Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub with better error codes
 - `2026-06-12T20:32:24Z` — **Noah Okonkwo**: docs: Update changelog for 4.0 mature release after incident review
 - `2026-06-12T21:31:51Z` — **Noah Okonkwo**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 36964 / 37897
 - `2026-06-15T12:13:00Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes
 - `2026-06-15T12:33:04Z` — **Leo Petrov**: chore: Refresh dependency audit suppressions after incident review
 - `2026-06-15T13:12:43Z` — **Priya Nair**: Fix Flutter secure storage wipe on logout
+- `2026-06-15T14:00:33Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path

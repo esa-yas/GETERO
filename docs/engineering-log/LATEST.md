@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36964
-- when: 2026-06-15T13:12:43Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36965
+- when: 2026-06-15T14:00:33Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: f7076218f154b3722fd7d8b290f4a3616a82087e2088937ce7b6b0cb7378b24a
+- message: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 00b5c28c5bbca9cad023c2b13f0180fc0f9b264407f87ed9337d70a966248f18
