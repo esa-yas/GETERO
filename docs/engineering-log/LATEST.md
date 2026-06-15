@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36973
-- when: 2026-06-15T18:23:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 36974
+- when: 2026-06-15T18:49:04Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add multi-region failover documentation across packages
-- checksum: f904ab50884d5305f690bc32c629ad6a573e465ffe67eeed387ffda70537121f
+- message: Add certificate PDF render pipeline hooks
+- checksum: 41643b1a60526570272d666d3c32077d52ba38a1525a535bdad8e65a169c2053
