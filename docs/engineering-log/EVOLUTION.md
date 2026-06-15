@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36970 / 37897
+Progress: 36971 / 37897
 
-- `2026-06-13T10:26:42Z` — **Ava Chen**: fix: Fix Flutter secure storage wipe on logout
 - `2026-06-13T12:08:59Z` — **Leo Petrov**: chore: Refresh dependency audit suppressions
 - `2026-06-13T12:20:30Z` — **Leo Petrov**: feat: Add multi-region failover documentation
 - `2026-06-13T12:36:20Z` — **Priya Nair**: fix: Fix duplicate push notification delivery in API gateway
@@ -44,3 +43,4 @@ Progress: 36970 / 37897
 - `2026-06-15T15:23:29Z` — **Amira Hassan**: Add advanced rate limit tiers per plan after incident review
 - `2026-06-15T15:26:21Z` — **Sofia Park**: fix: Fix duplicate push notification delivery
 - `2026-06-15T16:07:49Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes
+- `2026-06-15T16:52:19Z` — **Noah Okonkwo**: fix: Fix SCIM patch merge for nested attributes behind feature flag
