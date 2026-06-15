@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36960
-- when: 2026-06-15T11:49:54Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 36961
+- when: 2026-06-15T12:09:35Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add production readiness checklist automation in API gateway
-- checksum: e1725778f9fe5cac6cd10b666b61cb9d3650dea4481a2e4deb99061094158185
+- kind: test
+- message: test: Add chaos suite for redis failover path with better error codes
+- checksum: 2081c5ce2df45531c1cb1288a298b0ad599203f1835a347425cc5b1958efebe0
