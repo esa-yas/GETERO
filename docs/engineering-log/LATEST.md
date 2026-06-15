@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36975
-- when: 2026-06-15T19:27:19Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 36976
+- when: 2026-06-15T20:35:50Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: d255aad85f3363fd8bade46b905fa92d32aa8f3b598c3589b7e96e69ea79c730
+- kind: security
+- message: Patch dependency CVE in auth crypto stack across packages
+- checksum: 4312283f8fcbf0cd2d6d830e02f7ab05a2eaca96b88c36a12afd159380035527
