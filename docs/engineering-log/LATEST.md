@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36985
-- when: 2026-06-16T08:51:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36986
+- when: 2026-06-16T09:03:14Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality for multi-tenant path
-- checksum: f510578534db68b0e97f84440b7fbf9bb8b43f850637c1e82a87e921aacb635d
+- kind: perf
+- message: Shard audit log partitions by month with better error codes
+- checksum: a5fe312ee265926a2794a17fefda893e886684e2d23febda8e8fc5e190eb0be7
