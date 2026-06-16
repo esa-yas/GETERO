@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36992
-- when: 2026-06-16T12:31:31Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 36993
+- when: 2026-06-16T13:19:08Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: 0d6d7bbe742d0af1527db54557b14d13ee8d42733417c287d534552856e4f3b9
+- message: Add certificate PDF render pipeline hooks across packages
+- checksum: fe8f958812f96fd38f6fe85e7fe5aace7a8c736fe946ce3a5075d9f33b90a634
