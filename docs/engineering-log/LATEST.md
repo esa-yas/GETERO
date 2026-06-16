@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36981
-- when: 2026-06-16T04:58:27Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 36982
+- when: 2026-06-16T08:22:53Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: ef44f8fa24b5e945a2737bfd5e20705b00a66ed2af8f06a85e24f3ffd48cfbc5
+- message: fix: Fix duplicate push notification delivery
+- checksum: 6f82f8500c1e21d33f38a952025776f4d5a2fdb5e2074bdea9db9404d669978c
