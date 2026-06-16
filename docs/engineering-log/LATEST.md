@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36995
-- when: 2026-06-16T14:13:02Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 36996
+- when: 2026-06-16T14:43:27Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: refactor
-- message: Normalize observability label cardinality for multi-tenant path
-- checksum: b5e52a711ee1c58e14ee0b63d8cde79b87b12e252ec8c3393c429ef8390fd0f8
+- message: refactor: Normalize observability label cardinality in API gateway
+- checksum: 604e2cb04fa22c2b06139c924b30cdd478427266623a6f7c5b481636e472a8f4
