@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36986
-- when: 2026-06-16T09:03:14Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 36987
+- when: 2026-06-16T09:38:02Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: perf
-- message: Shard audit log partitions by month with better error codes
-- checksum: a5fe312ee265926a2794a17fefda893e886684e2d23febda8e8fc5e190eb0be7
+- message: Reduce mobile startup frame cost for multi-tenant path
+- checksum: 53377aa2d61e0770007ee0ecad614be46ff3d4b58819e6c772c5eabccc4615b6
