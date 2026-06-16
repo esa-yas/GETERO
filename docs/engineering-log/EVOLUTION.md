@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36988 / 37897
+Progress: 36989 / 37897
 
-- `2026-06-14T15:32:35Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect
 - `2026-06-14T18:13:34Z` — **Amira Hassan**: test: Add contract tests for SCIM endpoints
 - `2026-06-14T20:03:40Z` — **Diego Alvarez**: Add mobile AI assistant chat UI behind feature flag
 - `2026-06-14T22:17:06Z` — **Theo Martin**: security: Strengthen tenant isolation integration tests
@@ -44,3 +43,4 @@ Progress: 36988 / 37897
 - `2026-06-16T09:03:14Z` — **Jonah Blake**: Shard audit log partitions by month with better error codes
 - `2026-06-16T09:38:02Z` — **Diego Alvarez**: Reduce mobile startup frame cost for multi-tenant path
 - `2026-06-16T09:58:04Z` — **Amira Hassan**: Enforce step-up auth for role elevation (#1988)
+- `2026-06-16T11:51:11Z` — **Kai Nakamura**: refactor: Simplify release train documentation structure for multi-tenant path
