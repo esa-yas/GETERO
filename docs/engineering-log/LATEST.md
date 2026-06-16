@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36990
-- when: 2026-06-16T12:00:04Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 36991
+- when: 2026-06-16T12:02:19Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: Add chaos testing hooks for notification bus after incident review
-- checksum: 7a0a080104f868ae7794e01ae1f1911612940810493be4151873ebda664c87eb
+- message: Add multi-region failover documentation
+- checksum: 30416c8f4859ab40a295449d3ade7b027cadbe3510a65914bcf4f39ca5c877f9
