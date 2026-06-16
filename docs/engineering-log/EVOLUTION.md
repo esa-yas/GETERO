@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 36980 / 37897
+Progress: 36981 / 37897
 
-- `2026-06-14T08:18:45Z` — **Elena Rossi**: fix: Fix Flutter secure storage wipe on logout in API gateway
 - `2026-06-14T08:50:58Z` — **Amira Hassan**: refactor: Consolidate entitlement checks across modules
 - `2026-06-14T11:10:13Z` — **Amira Hassan**: Fix export job memory spike on large tenants with better error codes
 - `2026-06-14T12:05:49Z` — **Marcus Webb**: Normalize observability label cardinality
@@ -44,3 +43,4 @@ Progress: 36980 / 37897
 - `2026-06-15T22:31:05Z` — **Ava Chen**: Fix export job memory spike on large tenants
 - `2026-06-16T00:41:52Z` — **Priya Nair**: Fix duplicate push notification delivery in API gateway
 - `2026-06-16T03:32:41Z` — **Priya Nair**: Add virus-scan hook interface for uploads
+- `2026-06-16T04:58:27Z` — **Leo Petrov**: Fix duplicate push notification delivery

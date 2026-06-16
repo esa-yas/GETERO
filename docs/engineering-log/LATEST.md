@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36980
-- when: 2026-06-16T03:32:41Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 36981
+- when: 2026-06-16T04:58:27Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: fd9d203ed7dc75238d480ec29683758f828bfc69e5947ea3ebf57bd7e56bf3f6
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: ef44f8fa24b5e945a2737bfd5e20705b00a66ed2af8f06a85e24f3ffd48cfbc5
