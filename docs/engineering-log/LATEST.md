@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 36994
-- when: 2026-06-16T13:40:30Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 36995
+- when: 2026-06-16T14:13:02Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration
-- checksum: 25eaa174ed794d5efb521668f1549617c6c43f6b96b702173ae0eeba35668bcf
+- kind: refactor
+- message: Normalize observability label cardinality for multi-tenant path
+- checksum: b5e52a711ee1c58e14ee0b63d8cde79b87b12e252ec8c3393c429ef8390fd0f8
