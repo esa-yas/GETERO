@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37003
-- when: 2026-06-17T04:05:57Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37004
+- when: 2026-06-17T06:35:23Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: ff52c44633c8a1d429907de167e51cf3e8461d19e75fa0fbbe405a978862fe54
+- kind: feat
+- message: feat: Add mobile offline cache for task boards (#2004)
+- checksum: d5d10304421c6afe372ffba6406e8951c166d009a3cfbe053fae27b2df1538a6

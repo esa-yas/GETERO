@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37003 / 37897
+Progress: 37004 / 37897
 
-- `2026-06-15T13:12:43Z` — **Priya Nair**: Fix Flutter secure storage wipe on logout
 - `2026-06-15T14:00:33Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes for multi-tenant path
 - `2026-06-15T14:26:29Z` — **Riley Brooks**: fix: Fix export job memory spike on large tenants with better error codes
 - `2026-06-15T14:49:13Z` — **Amira Hassan**: Add customer success health scores
@@ -44,3 +43,4 @@ Progress: 37003 / 37897
 - `2026-06-16T20:10:30Z` — **Sofia Park**: chore: Upgrade Flutter SDK constraints with better error codes
 - `2026-06-17T00:44:39Z` — **Noah Okonkwo**: chore: Bump infrastructure base images in API gateway
 - `2026-06-17T04:05:57Z` — **Noah Okonkwo**: Refresh dependency audit suppressions
+- `2026-06-17T06:35:23Z` — **Priya Nair**: feat: Add mobile offline cache for task boards (#2004)
