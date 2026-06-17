@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37019
-- when: 2026-06-17T13:48:33Z
+- commit_index: 37020
+- when: 2026-06-17T14:22:16Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile in API gateway
-- checksum: 85b3bb7f14c92509cc784b4f85f471d1189851289c6a7508cfaf0cb71453f827
+- kind: feat
+- message: feat: Add multi-region failover documentation after incident review
+- checksum: 5641181c5149efc9fb9e62907a9aa3931a19a42e6642ed9b4551d17d668f4eaa
