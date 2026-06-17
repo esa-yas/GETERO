@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37022
-- when: 2026-06-17T16:22:03Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37023
+- when: 2026-06-17T16:38:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand after incident review
-- checksum: 0176f111836bd5a08465c620d95d1bebc6ced8c8a1b22051d0247259b74c4a98
+- kind: feat
+- message: feat: Add mobile offline cache for task boards
+- checksum: 0369407d166401f65c260df4c05f8d9070f51e3b78325b0b2897a25345950128
