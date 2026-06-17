@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37017
-- when: 2026-06-17T12:34:44Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37018
+- when: 2026-06-17T13:14:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts behind feature flag
-- checksum: cd5f7a9405e152b5bd5b18e14f20310a7ca365a33e4f37e96a133c4db219389a
+- kind: feat
+- message: feat: Add mobile CRM customer list screens behind feature flag
+- checksum: 880dcb811b2d82610dec9d117083debb8054d488cbb18212b74f47a8eaf00830
