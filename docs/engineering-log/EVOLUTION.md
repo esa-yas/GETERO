@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37031 / 37897
+Progress: 37032 / 37897
 
-- `2026-06-16T12:31:31Z` — **Hannah Lind**: feat: Add mobile AI assistant chat UI
 - `2026-06-16T13:19:08Z` — **Marcus Webb**: Add certificate PDF render pipeline hooks across packages
 - `2026-06-16T13:40:30Z` — **Marcus Webb**: Add AI automation agent orchestration
 - `2026-06-16T14:13:02Z` — **Riley Brooks**: Normalize observability label cardinality for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 37031 / 37897
 - `2026-06-17T18:54:54Z` — **Theo Martin**: Fix animation jank on analytics charts
 - `2026-06-17T18:55:45Z` — **Leo Petrov**: Consolidate entitlement checks across modules (#2030)
 - `2026-06-17T19:07:11Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect
+- `2026-06-17T19:25:12Z` — **Leo Petrov**: fix: Fix SCIM patch merge for nested attributes
