@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37001
-- when: 2026-06-16T20:10:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37002
+- when: 2026-06-17T00:44:39Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Upgrade Flutter SDK constraints with better error codes
-- checksum: 1a77cfad77763abdfe7ff5b7ef09d5423dde967297b3b4762303361d52609ee5
+- message: chore: Bump infrastructure base images in API gateway
+- checksum: 770dfeac69159a69d0b0b76501084ac63cf34a5d552f7f13e1e042008cef60e1
