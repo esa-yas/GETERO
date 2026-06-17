@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37023
-- when: 2026-06-17T16:38:54Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37024
+- when: 2026-06-17T17:21:58Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: 0369407d166401f65c260df4c05f8d9070f51e3b78325b0b2897a25345950128
+- kind: fix
+- message: fix: Fix animation jank on analytics charts for multi-tenant path
+- checksum: b11799a28ecda79bd78f87371eedc0c4a8a127c8a376cb5155e9090474919965
