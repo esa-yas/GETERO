@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37011
-- when: 2026-06-17T09:50:48Z
+- commit_index: 37012
+- when: 2026-06-17T09:59:49Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: b6edfba7de46d4cd294939bfa58a49d69d7159c06820155aa4e09a8bed236e2f
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: 072f1cfaa28bb40af40c8b7846e14d2605fc54ff1eb79dc60476146e80bb956d
