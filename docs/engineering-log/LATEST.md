@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37027
-- when: 2026-06-17T17:57:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37028
+- when: 2026-06-17T18:31:32Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: a5a120220c59b0950d25a1d78b4408b4ce6a931d0f1b8658d1638bdc4733cd32
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules with better error codes
+- checksum: a03daf686f98ca6a930cb6c1eb35da0ab625eeb1f3057eef17225b7759946eb1
