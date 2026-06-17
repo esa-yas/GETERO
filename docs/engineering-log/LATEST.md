@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37030
-- when: 2026-06-17T18:55:45Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37031
+- when: 2026-06-17T19:07:11Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules (#2030)
-- checksum: 05bce222960121c4752ad1f309fd970851fb55a84524d5ba16cca7bd0268d525
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 5efca308ae61ddc27b49eeca0e696477a5e95174ab005174841ac38204d69e51
