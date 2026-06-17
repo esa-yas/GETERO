@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37036
-- when: 2026-06-17T21:56:35Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37037
+- when: 2026-06-17T23:10:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 0f098f48005740024f73477fe213a908fba6d0ef91a1499fdaba2bcda09a715e
+- kind: docs
+- message: Finalize production readiness guide after incident review
+- checksum: 78fa90dc6aeaba1ad97f1f3e10bcce6130f18e0d8faba89170bebc9640985c4f
