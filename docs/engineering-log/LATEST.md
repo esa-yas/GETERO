@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37028
-- when: 2026-06-17T18:31:32Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37029
+- when: 2026-06-17T18:54:54Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules with better error codes
-- checksum: a03daf686f98ca6a930cb6c1eb35da0ab625eeb1f3057eef17225b7759946eb1
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 2a1232851ed07d2cdc27b9ec26b4c49e535420f60b6255a0b034732c7688d32c
