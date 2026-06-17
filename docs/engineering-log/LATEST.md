@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37002
-- when: 2026-06-17T00:44:39Z
+- commit_index: 37003
+- when: 2026-06-17T04:05:57Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Bump infrastructure base images in API gateway
-- checksum: 770dfeac69159a69d0b0b76501084ac63cf34a5d552f7f13e1e042008cef60e1
+- message: Refresh dependency audit suppressions
+- checksum: ff52c44633c8a1d429907de167e51cf3e8461d19e75fa0fbbe405a978862fe54
