@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37045
-- when: 2026-06-18T07:47:53Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37046
+- when: 2026-06-18T12:35:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
-- checksum: 950fb61e1b25bd4de3667b5aa2e170226bc4ff8652a329390b40e7de6ac9aa8a
+- kind: chore
+- message: chore: Refresh dependency audit suppressions
+- checksum: b4beb18e5f4ab4facc9fa06a22df5a7cae292fc7ada04b0154cd27e1d33212e8
