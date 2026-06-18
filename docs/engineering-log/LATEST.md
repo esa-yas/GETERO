@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37060
-- when: 2026-06-18T20:04:07Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37061
+- when: 2026-06-18T20:48:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout
-- checksum: 5f4f2ac2399d3e1b4f5d5f698ca8146f05ad1baea169bb338ec900869c1e81a9
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 2a1d1066f65e3ced315d5dc57e367865282ae5c869f7c8303e3375e52f87bba0
