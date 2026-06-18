@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37049
-- when: 2026-06-18T14:17:01Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37050
+- when: 2026-06-18T14:17:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads behind feature flag
-- checksum: 537ff11268851b4fb4fe1a62d6d126d2671f0f2fa4c6decb30dd909157cd19a6
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes (#2050)
+- checksum: a2245a707ea305e340b45d1bd97b0b5d1d0e6b7e16d393e170a42697407f7b79
