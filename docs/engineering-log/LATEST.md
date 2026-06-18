@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37039
-- when: 2026-06-17T23:54:15Z
+- commit_index: 37040
+- when: 2026-06-18T04:12:03Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add session device management policies
-- checksum: 84dfa03f9ba125c24e09fff611ef9c0cfaf4115b04f834690087105fcbc46269
+- message: Add multi-region failover documentation with better error codes
+- checksum: 33211eb1632ce12ac9466754b77c0877dd7a50079a4af040c0c2484418d880ab
