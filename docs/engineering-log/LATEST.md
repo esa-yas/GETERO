@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37042
-- when: 2026-06-18T05:55:11Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37043
+- when: 2026-06-18T07:08:50Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules
-- checksum: 0ed81968ce566cde1171e936b1501451373cf907794d3cbe29e4a52c0d8fcb12
+- kind: perf
+- message: Reduce mobile startup frame cost
+- checksum: af89a02169c72fb8d918b6c55a05d12fc66a8a54db9dfc68966425ca7ab4f32c
