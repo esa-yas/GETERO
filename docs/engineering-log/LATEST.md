@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37052
-- when: 2026-06-18T16:30:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37053
+- when: 2026-06-18T16:58:20Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail after incident review
-- checksum: 99f0d0651751beb2af888d358f3130ad1ac9e3b8c6db93875b91ea43839824d8
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants for multi-tenant path
+- checksum: 00e3f7567af0c3f4c098f2a4a4869a460e88c38700d09956a29358861eecf98c

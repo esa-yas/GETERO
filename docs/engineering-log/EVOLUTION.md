@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37052 / 37897
+Progress: 37053 / 37897
 
-- `2026-06-17T10:01:51Z` — **Ava Chen**: feat: Add advanced rate limit tiers per plan
 - `2026-06-17T11:32:36Z` — **Leo Petrov**: feat: Add production readiness checklist automation across packages
 - `2026-06-17T11:34:28Z` — **Theo Martin**: Add Flutter mobile authentication flow with better error codes
 - `2026-06-17T11:53:31Z` — **Priya Nair**: docs: Clarify simulated timeline educational notice behind feature flag
@@ -44,3 +43,4 @@ Progress: 37052 / 37897
 - `2026-06-18T14:17:38Z` — **Marcus Webb**: Fix SCIM patch merge for nested attributes (#2050)
 - `2026-06-18T15:31:35Z` — **Priya Nair**: feat: Add bulk data export jobs with audit trail (#2051)
 - `2026-06-18T16:30:07Z` — **Ava Chen**: feat: Add bulk data export jobs with audit trail after incident review
+- `2026-06-18T16:58:20Z` — **Leo Petrov**: fix: Fix export job memory spike on large tenants for multi-tenant path
