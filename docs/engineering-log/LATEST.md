@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37071
-- when: 2026-06-19T10:48:45Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37072
+- when: 2026-06-19T11:50:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile AI assistant chat UI
-- checksum: 140d078d91e24fb443e2d5ca7815395b77ed791caa131858333f384f12274f83
+- message: feat: Add session device management policies across packages
+- checksum: a65bdefc3189e13d475c933e736ba05e1e5fc0fd1ab58aff17a33772cebf5473
