@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37065
-- when: 2026-06-19T00:15:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37066
+- when: 2026-06-19T01:30:14Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile across packages
-- checksum: 1e1d3085f8c5d26cddef17933024a53a388253721e6a7e427dfa0e8ece06b1ab
+- kind: refactor
+- message: Normalize observability label cardinality across packages
+- checksum: d2c04c471b20fbbd617247c5514dd55ec1710dbf28f2d49aae823ee74e4ace39
