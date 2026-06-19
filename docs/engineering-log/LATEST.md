@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37089
-- when: 2026-06-19T20:51:42Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37090
+- when: 2026-06-19T21:21:53Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced rate limit tiers per plan in API gateway
-- checksum: 35d98976591064b958da52e609013a4725a200a76d0b90e69e342142814c8f11
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming in API gateway
+- checksum: 7a7f53cc84819560b76492751836e20a9b703eda27f606c8e0739fef0d2fbec1
