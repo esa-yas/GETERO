@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37081
-- when: 2026-06-19T17:39:14Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37082
+- when: 2026-06-19T18:11:49Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: d501f137f1db9de16991b8e10cdd5360604c59f21be8dcc03b71d2a992033b09
+- kind: feat
+- message: Add certificate PDF render pipeline hooks with better error codes
+- checksum: 9ef05eb3156083c31d410bfb9055f40df5eb31766bc9b29029b71b5c74c52056
