@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37078
-- when: 2026-06-19T15:48:39Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37079
+- when: 2026-06-19T17:02:56Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery in API gateway
-- checksum: 80db25dd339a7b434466daed72f0432607d84f36df04c221670ae6b26d131996
+- message: Fix mobile deep-link auth redirect
+- checksum: 6be9f6a2cdec28a8470a15e001714fd3ec4f96e8abd487cd2648fa4b50784892
