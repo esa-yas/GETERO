@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37069
-- when: 2026-06-19T07:42:47Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37070
+- when: 2026-06-19T10:46:26Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens for multi-tenant path
-- checksum: 29e64acbb9135b646a63248403cb1f894e44e1838d2da71be443f661eb9fc9aa
+- kind: fix
+- message: Fix mobile deep-link auth redirect after incident review
+- checksum: debedb8a80b17c2393b334cba6b4ea3c8718a3053283464028c91e46d68ed6a6
