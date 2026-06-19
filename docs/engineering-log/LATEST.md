@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37086
-- when: 2026-06-19T19:32:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37087
+- when: 2026-06-19T20:25:23Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: c2db49319d933e89402ea5132dd254cb19dfbd5d2e89c11b5835990a8096d16b
+- kind: fix
+- message: fix: Fix animation jank on analytics charts in API gateway
+- checksum: bb9080481ef95ae6eeca37467dd43e72f42dbb5429b1652d86ac1282be23c419
