@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37073 / 37897
+Progress: 37074 / 37897
 
-- `2026-06-17T20:35:57Z` — **Sofia Park**: Add AI automation agent orchestration behind feature flag
 - `2026-06-17T20:43:38Z` — **Marcus Webb**: Add Flutter widget tests for login brand across packages
 - `2026-06-17T21:56:35Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
 - `2026-06-17T23:10:14Z` — **Riley Brooks**: Finalize production readiness guide after incident review
@@ -44,3 +43,4 @@ Progress: 37073 / 37897
 - `2026-06-19T10:48:45Z` — **Hannah Lind**: Add mobile AI assistant chat UI
 - `2026-06-19T11:50:26Z` — **Theo Martin**: feat: Add session device management policies across packages
 - `2026-06-19T12:29:55Z` — **Leo Petrov**: perf: Optimize large-tenant CRM export streaming after incident review
+- `2026-06-19T13:01:56Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37073
-- when: 2026-06-19T12:29:55Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37074
+- when: 2026-06-19T13:01:56Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming after incident review
-- checksum: 377b23c14c5f22e5895143e2329825af20cf1dd179a4bc3838a083164ce76d17
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: bb7a0e16c193d7391d5fc6dc8d62f8c3120700ae13366415af6839bea64055f2
