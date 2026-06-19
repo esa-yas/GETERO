@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37068
-- when: 2026-06-19T03:12:57Z
+- commit_index: 37069
+- when: 2026-06-19T07:42:47Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: Add production readiness checklist automation across packages
-- checksum: e9f25de86498e5eec0bebf4892d12489e28735e8704ccdf9e203f21df9c03eb5
+- message: Add mobile CRM customer list screens for multi-tenant path
+- checksum: 29e64acbb9135b646a63248403cb1f894e44e1838d2da71be443f661eb9fc9aa
