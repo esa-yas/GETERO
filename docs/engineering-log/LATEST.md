@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37093
-- when: 2026-06-20T15:47:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37094
+- when: 2026-06-20T16:02:52Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process in API gateway
-- checksum: d2b5ed4377894ca103863850333cc999caf04796aa93ea7004b9b324bc726583
+- kind: test
+- message: Expand security regression pack for RBAC across packages
+- checksum: 1096747befde1cfff546f580c9992dfdd388fb1b2cebb7b9a38078bdbf71a753
