@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37090
-- when: 2026-06-19T21:21:53Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37091
+- when: 2026-06-20T02:13:35Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming in API gateway
-- checksum: 7a7f53cc84819560b76492751836e20a9b703eda27f606c8e0739fef0d2fbec1
+- kind: feat
+- message: feat: Add customer success health scores (#2091)
+- checksum: adae11c3892d1aa86aa3c5c3f266783e05474115b5a1a0ddeb050c486cfa5d86
