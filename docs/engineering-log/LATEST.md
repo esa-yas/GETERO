@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37101
-- when: 2026-06-21T15:43:36Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37102
+- when: 2026-06-21T16:00:32Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add customer success health scores after incident review
-- checksum: 7499e0778ba1bdfc4f97821ae251963d9c5b1425c02ad1c1ee1ecdc76447920e
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: e045b69a73984a98a96ff0606a98993a925df100f513524b0390bf09818e1cee
