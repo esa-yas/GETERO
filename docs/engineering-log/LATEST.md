@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37104
-- when: 2026-06-21T17:47:07Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37105
+- when: 2026-06-21T18:23:09Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release behind feature flag
-- checksum: f9bcba3c12f858d495c7de7d32e490bbac4c0300eec72e51dc707280a5f501ed
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 40ca8ccb5a9c1a850480a32d3fc51422c6b2a0df187a8d4c1de56c208ba1ffa9
