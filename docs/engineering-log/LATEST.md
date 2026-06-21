@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37095
-- when: 2026-06-20T17:24:28Z
+- commit_index: 37096
+- when: 2026-06-21T04:49:21Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: 1496a302d0c8e54093633f1b2e1a9148d3da901a58528c0843387e948c9c3436
+- kind: feat
+- message: Add chaos testing hooks for notification bus across packages
+- checksum: ede3c597c43703a972ff0f67793159bf845a5091a1137718d670d917eb96dd2f
