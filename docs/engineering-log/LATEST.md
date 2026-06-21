@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37100
-- when: 2026-06-21T15:25:28Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37101
+- when: 2026-06-21T15:43:36Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout across packages
-- checksum: 25e09bfa1cc6590ee3fe69a3425d0a26b31e86829bafc1b4693d2f05bbdfe3a3
+- kind: feat
+- message: feat: Add customer success health scores after incident review
+- checksum: 7499e0778ba1bdfc4f97821ae251963d9c5b1425c02ad1c1ee1ecdc76447920e
