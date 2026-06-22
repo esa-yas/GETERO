@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37109
-- when: 2026-06-22T07:06:09Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37110
+- when: 2026-06-22T07:11:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 8435e851b3fe49e358833dbf9bc38aadb478a48f97fdc83cbc9ab764366f42c9
+- message: Add chaos suite for redis failover path in API gateway
+- checksum: da7b323bf88dd905578c1b476fe6f5d3e23469f342e36f3ea31df1d72c6be6f3
