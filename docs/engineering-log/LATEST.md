@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37112
-- when: 2026-06-22T08:07:03Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37113
+- when: 2026-06-22T09:09:52Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints for multi-tenant path
-- checksum: 55be2a2daf318e3751d671fda055c001584332c70fb615c27a0e2625d226a29f
+- kind: docs
+- message: Clarify simulated timeline educational notice after incident review
+- checksum: 74730c228e2afefabd0626b5bf7f19a543db44729c61d784d2f03e9ee0902333
