@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37111
-- when: 2026-06-22T07:32:48Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37112
+- when: 2026-06-22T08:07:03Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub behind feature flag
-- checksum: d19002b91e16398fe09d688ba22d9324bd8cc0943d470aa879970895b43ce410
+- kind: test
+- message: Add contract tests for SCIM endpoints for multi-tenant path
+- checksum: 55be2a2daf318e3751d671fda055c001584332c70fb615c27a0e2625d226a29f
