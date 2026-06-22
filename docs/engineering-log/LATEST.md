@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37126
-- when: 2026-06-22T18:02:05Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37127
+- when: 2026-06-22T18:06:19Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add chaos testing hooks for notification bus across packages
-- checksum: 89b14e7aeb7adc4b87db25f27fcbbd069b6b959317dbf14927f0e352818156b6
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile across packages
+- checksum: ee8c75ddb5d807dd61dd27811599629e3b82db822f357275fbed60dec17a9ad9
