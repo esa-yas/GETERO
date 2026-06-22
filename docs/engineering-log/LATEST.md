@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37117
-- when: 2026-06-22T12:02:55Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37118
+- when: 2026-06-22T12:38:25Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests
-- checksum: e4b427a7d6e285923de329e894887eaa128d94bde5eed142ab417aeb7de6e232
+- kind: test
+- message: test: Add chaos suite for redis failover path with better error codes
+- checksum: 0689821aa4665fa5bd17f949d8dbff20093ae92f101b1269e36ddc263f3b9c4d
