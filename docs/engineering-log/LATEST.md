@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37108
-- when: 2026-06-22T05:17:02Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37109
+- when: 2026-06-22T07:06:09Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests in API gateway
-- checksum: c6e7cc549bd4cad22500c90bc3619023b2cc7f85b2f22fbf78f7e6adee560708
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: 8435e851b3fe49e358833dbf9bc38aadb478a48f97fdc83cbc9ab764366f42c9
