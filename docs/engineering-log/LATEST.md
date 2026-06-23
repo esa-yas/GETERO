@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37138
-- when: 2026-06-23T06:14:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37139
+- when: 2026-06-23T07:39:01Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice
-- checksum: 9cda67159b389b1156047574fdc8cacddb06a23015e5ca562e93a87fb1939121
+- kind: feat
+- message: feat: Add mobile offline cache for task boards with better error codes
+- checksum: 939d98926d8968d7a3062ab8cdbb96c5a5e45d1331619550889d8f1b7c38bbac
