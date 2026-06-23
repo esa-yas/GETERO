@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37151
-- when: 2026-06-23T12:29:40Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37152
+- when: 2026-06-23T12:54:47Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 27551a75433c21f1a2bec6bf3cf4111b5f5e4ff0cbcc3891893ed351082173a4
+- kind: feat
+- message: feat: Add chaos testing hooks for notification bus in API gateway
+- checksum: a52193e76ac72f2d830356e69ae7bf3135406f3fc835ddc9abe2c9ad38b796d5
