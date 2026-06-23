@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37140
-- when: 2026-06-23T08:18:07Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37141
+- when: 2026-06-23T08:56:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants in API gateway
-- checksum: bf12e26d4d8d50ebe20299a863fb645ce8bf0e02fcea416b857ee908ba482aee
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 38c74b0d3f6ba1aab49510fa04520e3c8fe74615aa5b873a4ec51614e5419c69
