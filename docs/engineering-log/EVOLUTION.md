@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37150 / 37897
+Progress: 37151 / 37897
 
-- `2026-06-22T07:32:48Z` — **Grace Osei**: Add enterprise SCIM user provisioning stub behind feature flag
 - `2026-06-22T08:07:03Z` — **Hannah Lind**: Add contract tests for SCIM endpoints for multi-tenant path
 - `2026-06-22T09:09:52Z` — **Diego Alvarez**: Clarify simulated timeline educational notice after incident review
 - `2026-06-22T09:41:02Z` — **Diego Alvarez**: feat: Add production readiness checklist automation after incident review
@@ -44,3 +43,4 @@ Progress: 37150 / 37897
 - `2026-06-23T12:01:51Z` — **Kai Nakamura**: test: Add e2e smoke for production compose profile
 - `2026-06-23T12:27:54Z` — **Amira Hassan**: fix: Fix animation jank on analytics charts behind feature flag
 - `2026-06-23T12:29:15Z` — **Sofia Park**: Add contract tests for SCIM endpoints across packages
+- `2026-06-23T12:29:40Z` — **Theo Martin**: Fix duplicate push notification delivery
