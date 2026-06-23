@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37163
-- when: 2026-06-23T16:24:04Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37164
+- when: 2026-06-23T16:48:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 3ab5dc15e913d0ad6a7eb662e73afc07663404ee5463b60595c89b96ae506b50
+- kind: fix
+- message: Fix export job memory spike on large tenants
+- checksum: dd446e174d6c9f8967710972f2428ac364088d8cbea111dcf84673120f5e8c0b
