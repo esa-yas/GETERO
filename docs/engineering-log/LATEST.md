@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37145
-- when: 2026-06-23T10:55:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37146
+- when: 2026-06-23T11:36:13Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: test
-- message: Add e2e smoke for production compose profile behind feature flag
-- checksum: 45f0ef47552683da0bacd3d0517ae833cb45227a72c5decc51988850c73a244c
+- kind: docs
+- message: docs: Update changelog for 4.0 mature release across packages
+- checksum: d04cc4c593438fed9e43aca380d0a66c8c2558730be7fc4b09cef5e5bb516322
