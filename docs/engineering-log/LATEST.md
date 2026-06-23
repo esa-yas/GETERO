@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37169
-- when: 2026-06-23T21:34:49Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37170
+- when: 2026-06-23T21:48:52Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation for multi-tenant path
-- checksum: d32825457d916f37603dbea8c5372117611fa833f4190affd0d09a3cc61992e6
+- kind: test
+- message: Add chaos suite for redis failover path for multi-tenant path
+- checksum: 6007f2d89a59ba6ecaa94699f194a0dd717f5e9124d5e342f711b9a1d057d18e
