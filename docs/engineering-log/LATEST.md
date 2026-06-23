@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37166
-- when: 2026-06-23T19:12:07Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37167
+- when: 2026-06-23T20:03:07Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies across packages
-- checksum: d29ccd1320a79434e21e64a35f215c9d9f888a32651647ec5e2d87f35353bc86
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 5a80aed6a5e5794008e5e2e5a41fac06f58c81f770d914ef6e4b9f05ac3287d9
