@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37139
-- when: 2026-06-23T07:39:01Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37140
+- when: 2026-06-23T08:18:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards with better error codes
-- checksum: 939d98926d8968d7a3062ab8cdbb96c5a5e45d1331619550889d8f1b7c38bbac
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants in API gateway
+- checksum: bf12e26d4d8d50ebe20299a863fb645ce8bf0e02fcea416b857ee908ba482aee
