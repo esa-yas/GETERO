@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37146 / 37897
+Progress: 37147 / 37897
 
-- `2026-06-22T02:01:30Z` — **Jonah Blake**: Add advanced SSO OIDC enterprise mappings
 - `2026-06-22T05:17:02Z` — **Jonah Blake**: Strengthen tenant isolation integration tests in API gateway
 - `2026-06-22T07:06:09Z` — **Hannah Lind**: test: Add e2e smoke for production compose profile
 - `2026-06-22T07:11:14Z` — **Diego Alvarez**: Add chaos suite for redis failover path in API gateway
@@ -44,3 +43,4 @@ Progress: 37146 / 37897
 - `2026-06-23T10:53:02Z` — **Elena Rossi**: Expand security regression pack for RBAC
 - `2026-06-23T10:55:00Z` — **Amira Hassan**: Add e2e smoke for production compose profile behind feature flag
 - `2026-06-23T11:36:13Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release across packages
+- `2026-06-23T11:44:56Z` — **Theo Martin**: Fix duplicate push notification delivery
