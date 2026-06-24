@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37188
-- when: 2026-06-24T15:46:48Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37189
+- when: 2026-06-24T16:00:37Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 32c38a99a871be6d3e1cab6b5a4dd05fefbe23d1be2b75bdeaf215436bab4952
+- kind: security
+- message: security: Add virus-scan hook interface for uploads
+- checksum: 2625818cd04dc2e788e33e7b74cedca9a703f1a62dd9d6b8056f6752e5a44824
