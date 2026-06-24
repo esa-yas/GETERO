@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37202
-- when: 2026-06-24T19:12:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37203
+- when: 2026-06-24T20:13:43Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation for multi-tenant path
-- checksum: dd91457c6eb668b63ba1e8c8670df933c07acbff07b2919df480edef16cc6192
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: 65fb047f64e8f36bc4389844c707cb642ce85f1c12940073c0de97b8b959fa36
