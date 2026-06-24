@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37196
-- when: 2026-06-24T17:10:36Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37197
+- when: 2026-06-24T17:57:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI
-- checksum: 94b27566364796592a800c91222450e272c176a62a2a790839599e34015c507d
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 4c37ddbfab02820b3256ee4355da04327b76c45c1717ad20f1dd0d3202d9db89
