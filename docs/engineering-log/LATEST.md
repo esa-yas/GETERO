@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37178
-- when: 2026-06-24T09:17:08Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37179
+- when: 2026-06-24T09:21:18Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path behind feature flag
-- checksum: 73bf9fd529b75f9d35bc2b15b5998382bc46423b0c6193975ee0f8cd25fbae81
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 7bf5ef11f3011d31149adc28966605f324d2fc67c52ff98def6fa953b3cb6a1c
