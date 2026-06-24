@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37187
-- when: 2026-06-24T15:32:33Z
+- commit_index: 37188
+- when: 2026-06-24T15:46:48Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Reduce mobile startup frame cost
-- checksum: aa51484b7df898942a7d4284707e16badc9a13c8ed13033853018d607fb6dbed
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 32c38a99a871be6d3e1cab6b5a4dd05fefbe23d1be2b75bdeaf215436bab4952
