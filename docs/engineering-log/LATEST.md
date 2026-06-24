@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37174
-- when: 2026-06-24T08:31:56Z
+- commit_index: 37175
+- when: 2026-06-24T08:37:14Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure across packages
-- checksum: ea015008699f23fbc343ffe99e5a1de494641ffd98b003ff2794026d13df4592
+- kind: feat
+- message: Add bulk data export jobs with audit trail
+- checksum: 6f060b89bee2690ded7df5bf56b7ea3c310ad5150c833447ae3be38c4b092fb1
