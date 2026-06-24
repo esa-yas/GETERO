@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37192
-- when: 2026-06-24T16:55:19Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37193
+- when: 2026-06-24T17:03:34Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Enforce step-up auth for role elevation behind feature flag
-- checksum: ca24dbb867c5f8e84256a5633a2377aea6d401f23dd588f6f7dab84d2e1f60fc
+- kind: fix
+- message: fix: Fix duplicate push notification delivery (#2193)
+- checksum: abfe968557bb17b385aab6544e358cca32055f58cfc9509191b16dbaaf5e0dac
