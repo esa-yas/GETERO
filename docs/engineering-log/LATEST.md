@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37193
-- when: 2026-06-24T17:03:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37194
+- when: 2026-06-24T17:07:05Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery (#2193)
-- checksum: abfe968557bb17b385aab6544e358cca32055f58cfc9509191b16dbaaf5e0dac
+- kind: feat
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: df39896bff8a747794ee393ac4f1e49d8e4fb842e142c391e98e496c1e27f198
