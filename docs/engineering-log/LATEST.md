@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37183
-- when: 2026-06-24T12:52:45Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37184
+- when: 2026-06-24T13:15:17Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: caf19804b3fa828868da8888742ba589511c670494351717d0998e3142598fe8
+- kind: chore
+- message: chore: Refresh dependency audit suppressions
+- checksum: 2bc42a50c2bd941254310adc296e9a8457ba6073f20adfef5d96e3a7e19e2e06
