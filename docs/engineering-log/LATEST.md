@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37198
-- when: 2026-06-24T18:06:59Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37199
+- when: 2026-06-24T18:25:43Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: 464b4a0bfa0bacb7ce615e77c8a4a1a0dd4792399de67e6c8cbc5e49e212861b
+- kind: fix
+- message: Fix export job memory spike on large tenants behind feature flag
+- checksum: 46ea638c55b93e97709a882aabb5e00f52c2e1d5564a6c9c11d048bcbd4360b8
