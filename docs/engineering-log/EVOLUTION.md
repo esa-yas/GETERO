@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37197 / 37897
+Progress: 37198 / 37897
 
-- `2026-06-23T14:45:03Z` — **Leo Petrov**: refactor: Refactor mobile networking interceptors behind feature flag
 - `2026-06-23T14:45:31Z` — **Marcus Webb**: Align semantic version to 4.0.0 (#2159)
 - `2026-06-23T15:05:01Z` — **Marcus Webb**: Refresh dependency audit suppressions behind feature flag
 - `2026-06-23T15:06:39Z` — **Theo Martin**: feat: Add session device management policies across packages
@@ -44,3 +43,4 @@ Progress: 37197 / 37897
 - `2026-06-24T17:07:42Z` — **Ava Chen**: security: Add virus-scan hook interface for uploads with better error codes
 - `2026-06-24T17:10:36Z` — **Ava Chen**: feat: Add mobile AI assistant chat UI
 - `2026-06-24T17:57:51Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
+- `2026-06-24T18:06:59Z` — **Kai Nakamura**: docs: Update changelog for 4.0 mature release
