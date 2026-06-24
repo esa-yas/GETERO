@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37189
-- when: 2026-06-24T16:00:37Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37190
+- when: 2026-06-24T16:30:49Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: 2625818cd04dc2e788e33e7b74cedca9a703f1a62dd9d6b8056f6752e5a44824
+- kind: feat
+- message: feat: Add session device management policies with better error codes
+- checksum: 590301db83913e9c75ddcea9bb44fcb88d8ebb98d1bb2a101b7088665d8e2b57
