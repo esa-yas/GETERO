@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37206
-- when: 2026-06-24T23:02:20Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37207
+- when: 2026-06-25T00:39:59Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores across packages
-- checksum: 7bd19adb54e06197be91f4d7564a3bcfe1b2443b1b71f62efba62d1d919efd9d
+- kind: perf
+- message: Shard audit log partitions by month
+- checksum: c45c262f8f00c1c1c796f0fd0c8dfb6eace8457a907c1e61c73a39594e67eb40
