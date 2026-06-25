@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37207
-- when: 2026-06-25T00:39:59Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37208
+- when: 2026-06-25T01:28:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month
-- checksum: c45c262f8f00c1c1c796f0fd0c8dfb6eace8457a907c1e61c73a39594e67eb40
+- kind: chore
+- message: chore: Refresh dependency audit suppressions
+- checksum: ea8703db3db2a695e03eae5778c323cc0b20e29774dfa56740c084064b12c80a
