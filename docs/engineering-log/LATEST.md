@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37225
-- when: 2026-06-25T17:09:12Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37226
+- when: 2026-06-25T17:37:12Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: test
-- message: Expand security regression pack for RBAC for multi-tenant path
-- checksum: 3b6593210245aa9c276ceaae3c4980c4192b26a16021764c370b814387740743
+- message: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: fcfac5b9a665d14ba36b1373604a8cad8960b1b80a654dd01c96974f705ca4a5
