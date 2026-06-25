@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37233 / 37897
+Progress: 37234 / 37897
 
-- `2026-06-24T17:07:05Z` — **Diego Alvarez**: feat: Add enterprise SCIM user provisioning stub
 - `2026-06-24T17:07:42Z` — **Ava Chen**: security: Add virus-scan hook interface for uploads with better error codes
 - `2026-06-24T17:10:36Z` — **Ava Chen**: feat: Add mobile AI assistant chat UI
 - `2026-06-24T17:57:51Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 37233 / 37897
 - `2026-06-25T19:46:59Z` — **Priya Nair**: Add certificate PDF render pipeline hooks in API gateway
 - `2026-06-25T19:57:11Z` — **Hannah Lind**: feat: Add certificate PDF render pipeline hooks
 - `2026-06-25T20:20:39Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming behind feature flag
+- `2026-06-25T20:42:54Z` — **Diego Alvarez**: Update changelog for 4.0 mature release for multi-tenant path

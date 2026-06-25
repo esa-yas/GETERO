@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37233
-- when: 2026-06-25T20:20:39Z
+- commit_index: 37234
+- when: 2026-06-25T20:42:54Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming behind feature flag
-- checksum: dcb1b3c7d8bd557111e4b28eed21902810df597274b395448f16e42680c026b9
+- kind: docs
+- message: Update changelog for 4.0 mature release for multi-tenant path
+- checksum: a59d485111e2590b46947915f73d846588954ac3c58c3461283b4c078e6c08a2
