@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37230
-- when: 2026-06-25T19:45:18Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37231
+- when: 2026-06-25T19:46:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: 1dd7a523222bfe42fe1236b206923d53746d1ac88b6f3a5afc01084a804c7a8e
+- message: Add certificate PDF render pipeline hooks in API gateway
+- checksum: da57c22cca580ff2333f780910b73d6631a87cb1c4253865584ece883f9950a2
