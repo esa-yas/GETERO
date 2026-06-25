@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37226
-- when: 2026-06-25T17:37:12Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37227
+- when: 2026-06-25T17:44:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand for multi-tenant path
-- checksum: fcfac5b9a665d14ba36b1373604a8cad8960b1b80a654dd01c96974f705ca4a5
+- kind: feat
+- message: feat: Add session device management policies in API gateway
+- checksum: 241648d5be33e7885cf8fa0195e870e309a45254d563848391d8eab0e4c651f4
