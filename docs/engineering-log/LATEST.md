@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37223
-- when: 2026-06-25T14:57:19Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37224
+- when: 2026-06-25T15:33:55Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand
-- checksum: d020922b3ba0526e96ba3a3ba385701e34db51bb8d488316a4230eae40b1bf61
+- kind: security
+- message: Add virus-scan hook interface for uploads in API gateway
+- checksum: c07aa213d0261c2022ce8b44ba837e4a0ac5a9e5aa42e30ed1afd7245c97a408
