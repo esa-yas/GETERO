@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37221
-- when: 2026-06-25T14:55:00Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37222
+- when: 2026-06-25T14:55:17Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail across packages
-- checksum: 03568219e43356c5ba89685346d3ab81b7113a11e5d016c632459c7b15fa6e72
+- kind: test
+- message: test: Add chaos suite for redis failover path behind feature flag
+- checksum: 708896c74f91f3a7993f894b083179230933f39169cc826c994614a9ea032e73
