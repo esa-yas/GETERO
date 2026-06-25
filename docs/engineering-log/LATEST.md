@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37229
-- when: 2026-06-25T19:42:09Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37230
+- when: 2026-06-25T19:45:18Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants after incident review
-- checksum: 73aee4f9d14a572e5af07871e2fb3ac21de673ff0327534679864ac2a4c07cc3
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 1dd7a523222bfe42fe1236b206923d53746d1ac88b6f3a5afc01084a804c7a8e

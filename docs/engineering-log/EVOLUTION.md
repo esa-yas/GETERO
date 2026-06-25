@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37229 / 37897
+Progress: 37230 / 37897
 
-- `2026-06-24T16:30:49Z` — **Riley Brooks**: feat: Add session device management policies with better error codes
 - `2026-06-24T16:36:04Z` — **Amira Hassan**: Improve CDN cache headers for web assets
 - `2026-06-24T16:55:19Z` — **Ava Chen**: Enforce step-up auth for role elevation behind feature flag
 - `2026-06-24T17:03:34Z` — **Hannah Lind**: fix: Fix duplicate push notification delivery (#2193)
@@ -44,3 +43,4 @@ Progress: 37229 / 37897
 - `2026-06-25T17:44:56Z` — **Leo Petrov**: feat: Add session device management policies in API gateway
 - `2026-06-25T19:09:59Z` — **Diego Alvarez**: feat: Add enterprise SCIM user provisioning stub behind feature flag
 - `2026-06-25T19:42:09Z` — **Jonah Blake**: Fix export job memory spike on large tenants after incident review
+- `2026-06-25T19:45:18Z` — **Leo Petrov**: Add advanced rate limit tiers per plan
