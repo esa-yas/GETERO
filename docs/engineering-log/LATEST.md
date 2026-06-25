@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37212
-- when: 2026-06-25T07:09:40Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37213
+- when: 2026-06-25T07:36:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: 73ed055ed5f6e25fa93de281e2aa4addfb99061134a5a00812f9528341fc7da2
+- kind: chore
+- message: Bump infrastructure base images
+- checksum: fb5433529dc1466a9dd51b51dee3f8c029e3cf35a5dba23498e47f6579d32e81
