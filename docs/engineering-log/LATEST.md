@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37215
-- when: 2026-06-25T09:45:03Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37216
+- when: 2026-06-25T10:02:48Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images across packages
-- checksum: 3a34c54d37c033c9d499f0fe1c3b3c07a2ac6f4130295877ebfa3f4e2830b5d2
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 9c2d59a0a19186501bb4db9f94d3abb088ba974f47f05338a549deacdeab33d7
