@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37208
-- when: 2026-06-25T01:28:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37209
+- when: 2026-06-25T02:02:38Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: ea8703db3db2a695e03eae5778c323cc0b20e29774dfa56740c084064b12c80a
+- kind: perf
+- message: Optimize large-tenant CRM export streaming for multi-tenant path
+- checksum: fe1d57ef1e5dd41deee467b68be83d3da0a231693be9bdef90ae0090316ced58
