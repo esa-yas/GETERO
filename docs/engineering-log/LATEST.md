@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37210
-- when: 2026-06-25T03:29:03Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37211
+- when: 2026-06-25T04:12:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: fb110ea74cc8617dc6c92959c732c56d7e914f66e71387c1fb00f4e70a0cd4cc
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings (#2211)
+- checksum: 90417aa7741d4882282b926351cc8f506e3bf02a932f5f5883f6389bb90c13dc
