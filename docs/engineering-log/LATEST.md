@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37242
-- when: 2026-06-26T10:19:21Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37243
+- when: 2026-06-26T10:23:12Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI in API gateway
-- checksum: 459f6753842a1b2e7aed551ea528c9e1b8cf11169b7907136ccd001fcaa7e4d7
+- kind: fix
+- message: Fix mobile deep-link auth redirect behind feature flag
+- checksum: f4bfc176a6860ac2b8da73ef32d8372bdfd101b7a8dfd269052b1c97b6775451

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37242 / 37897
+Progress: 37243 / 37897
 
-- `2026-06-24T20:13:43Z` — **Ava Chen**: Update changelog for 4.0 mature release
 - `2026-06-24T20:38:53Z` — **Theo Martin**: Strengthen tenant isolation integration tests
 - `2026-06-24T22:58:10Z` — **Grace Osei**: Expand security regression pack for RBAC
 - `2026-06-24T23:02:20Z` — **Grace Osei**: feat: Add customer success health scores across packages
@@ -44,3 +43,4 @@ Progress: 37242 / 37897
 - `2026-06-26T09:11:48Z` — **Riley Brooks**: Align semantic version to 4.0.0 with better error codes
 - `2026-06-26T10:12:19Z` — **Grace Osei**: Fix export job memory spike on large tenants (#2241)
 - `2026-06-26T10:19:21Z` — **Leo Petrov**: Add mobile AI assistant chat UI in API gateway
+- `2026-06-26T10:23:12Z` — **Elena Rossi**: Fix mobile deep-link auth redirect behind feature flag
