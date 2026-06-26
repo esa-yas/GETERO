@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37251
-- when: 2026-06-26T15:46:48Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37252
+- when: 2026-06-26T16:45:16Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: d999add6131e3e2e5ff87c1e7607f8e085ec759c8989d562e46a66bcf2ea349b
+- kind: feat
+- message: Add customer success health scores
+- checksum: 52d545e1fc0017c150fba528f91398d3fc17b3345814c18f41f8b1100260cc56
