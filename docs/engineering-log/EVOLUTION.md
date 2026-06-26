@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37246 / 37897
+Progress: 37247 / 37897
 
-- `2026-06-25T00:39:59Z` — **Theo Martin**: Shard audit log partitions by month
 - `2026-06-25T01:28:32Z` — **Amira Hassan**: chore: Refresh dependency audit suppressions
 - `2026-06-25T02:02:38Z` — **Leo Petrov**: Optimize large-tenant CRM export streaming for multi-tenant path
 - `2026-06-25T03:29:03Z` — **Jonah Blake**: Add virus-scan hook interface for uploads
@@ -44,3 +43,4 @@ Progress: 37246 / 37897
 - `2026-06-26T11:07:50Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-06-26T11:59:58Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets
 - `2026-06-26T12:37:01Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC across packages
+- `2026-06-26T13:11:08Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect with better error codes
