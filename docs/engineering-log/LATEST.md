@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37244
-- when: 2026-06-26T11:07:50Z
+- commit_index: 37245
+- when: 2026-06-26T11:59:58Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect behind feature flag
-- checksum: 4282b84b1c7b563d07bd12a9898ea88760d6ddd0977759ec43dc88914c542851
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets
+- checksum: 71ecfbc900123da8cda77243721818d47583f69d35c993b4f80a57b6aa825eef
