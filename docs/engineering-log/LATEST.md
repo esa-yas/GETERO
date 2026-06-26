@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37236
-- when: 2026-06-26T01:05:27Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37237
+- when: 2026-06-26T01:35:07Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Clarify simulated timeline educational notice (#2236)
-- checksum: 4c088bfe16235676e9308e692eab38e615d9752263938e0bef4be9b9ae4ef5b7
+- kind: refactor
+- message: Refactor mobile networking interceptors after incident review
+- checksum: 9689dd9f2864a83a47ac9a2bdc5c0986ad7368c08654e6af8048c03a2c442fbd
