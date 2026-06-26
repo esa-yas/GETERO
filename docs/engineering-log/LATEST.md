@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37239
-- when: 2026-06-26T07:34:15Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37240
+- when: 2026-06-26T09:11:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies across packages
-- checksum: a127df3123f413b1cf7f80622d7ab7a740ed4086715025824dcd5fd508cfeda2
+- kind: chore
+- message: Align semantic version to 4.0.0 with better error codes
+- checksum: bdafe2404a09fb7bd023b4055aa470b9a93f81529c0c1da6049bce6563d12e4a
