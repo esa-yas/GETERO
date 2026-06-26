@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37237 / 37897
+Progress: 37238 / 37897
 
-- `2026-06-24T18:06:59Z` — **Kai Nakamura**: docs: Update changelog for 4.0 mature release
 - `2026-06-24T18:25:43Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants behind feature flag
 - `2026-06-24T18:34:44Z` — **Sofia Park**: feat: Add mobile offline cache for task boards in API gateway
 - `2026-06-24T18:46:44Z` — **Leo Petrov**: feat: Add multi-region failover documentation for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 37237 / 37897
 - `2026-06-25T20:53:29Z` — **Kai Nakamura**: Rotate example secrets and document vault usage across packages
 - `2026-06-26T01:05:27Z` — **Amira Hassan**: Clarify simulated timeline educational notice (#2236)
 - `2026-06-26T01:35:07Z` — **Noah Okonkwo**: Refactor mobile networking interceptors after incident review
+- `2026-06-26T03:04:57Z` — **Elena Rossi**: fix: Fix mobile deep-link auth redirect
