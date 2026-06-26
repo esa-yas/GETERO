@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37259
-- when: 2026-06-26T20:10:34Z
+- commit_index: 37260
+- when: 2026-06-26T20:21:35Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: f59f877a2c1f114b345f163943521e0e6e9f3beb813ec141bcb5a2309905a5d0
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail
+- checksum: faf228844bd11d6b4b089555e497326de8c40d3b57e6b3dde2a82e34ee53d326
