@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37245
-- when: 2026-06-26T11:59:58Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37246
+- when: 2026-06-26T12:37:01Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 71ecfbc900123da8cda77243721818d47583f69d35c993b4f80a57b6aa825eef
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: 741a05b9e5847557112312b1e393f24fd86da57538d43826de22d3064b004634
