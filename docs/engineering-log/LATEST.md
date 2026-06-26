@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37249
-- when: 2026-06-26T14:56:59Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37250
+- when: 2026-06-26T15:44:55Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile across packages
-- checksum: c33149892adc2f22c1db7ea6227e146d3ce573fb468a3d050bcea82632de0c7f
+- kind: feat
+- message: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: fb47db54ab3958730aeacd9410958f2ffc827d7770241031f589f46c4fa237ef
