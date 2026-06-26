@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37260
-- when: 2026-06-26T20:21:35Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37261
+- when: 2026-06-26T21:41:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail
-- checksum: faf228844bd11d6b4b089555e497326de8c40d3b57e6b3dde2a82e34ee53d326
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: ee76fa2dc33505513caf66789112e28a66816c6dd0dc050be98509e57097da0d
