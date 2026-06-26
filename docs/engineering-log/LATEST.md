@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37235
-- when: 2026-06-25T20:53:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37236
+- when: 2026-06-26T01:05:27Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage across packages
-- checksum: 9f7f7f7ba209f46ee5526e4d946c87664fde39d72bfc218759a676b18d4a40e1
+- kind: docs
+- message: Clarify simulated timeline educational notice (#2236)
+- checksum: 4c088bfe16235676e9308e692eab38e615d9752263938e0bef4be9b9ae4ef5b7

@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37235 / 37897
+Progress: 37236 / 37897
 
-- `2026-06-24T17:10:36Z` — **Ava Chen**: feat: Add mobile AI assistant chat UI
 - `2026-06-24T17:57:51Z` — **Diego Alvarez**: fix: Fix SCIM patch merge for nested attributes
 - `2026-06-24T18:06:59Z` — **Kai Nakamura**: docs: Update changelog for 4.0 mature release
 - `2026-06-24T18:25:43Z` — **Noah Okonkwo**: Fix export job memory spike on large tenants behind feature flag
@@ -44,3 +43,4 @@ Progress: 37235 / 37897
 - `2026-06-25T20:20:39Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming behind feature flag
 - `2026-06-25T20:42:54Z` — **Diego Alvarez**: Update changelog for 4.0 mature release for multi-tenant path
 - `2026-06-25T20:53:29Z` — **Kai Nakamura**: Rotate example secrets and document vault usage across packages
+- `2026-06-26T01:05:27Z` — **Amira Hassan**: Clarify simulated timeline educational notice (#2236)
