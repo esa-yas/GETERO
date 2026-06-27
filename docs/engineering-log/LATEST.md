@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37267
-- when: 2026-06-27T11:27:44Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37268
+- when: 2026-06-27T12:09:22Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality in API gateway
-- checksum: 75a7602da75127ae0a47f67724a613bd38aefbb2de1477b5825af1f2a1ac41ad
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: ca46719b237c4165fdfb90d720b77e3680582c853118e5726eb57434407390c9
