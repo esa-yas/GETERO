@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37266
-- when: 2026-06-27T07:58:08Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37267
+- when: 2026-06-27T11:27:44Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add AI automation agent orchestration
-- checksum: cdc3dbaa9b376ada88c3d30926584f136d5a6933601981c936465cdb941e9de6
+- kind: refactor
+- message: refactor: Normalize observability label cardinality in API gateway
+- checksum: 75a7602da75127ae0a47f67724a613bd38aefbb2de1477b5825af1f2a1ac41ad
