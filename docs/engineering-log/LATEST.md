@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37264
-- when: 2026-06-27T00:33:08Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37265
+- when: 2026-06-27T03:15:23Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 49f4347e195c11086a32c4c33ef87009714e8b51d6ac00c9272f5bb71f42eeca
+- kind: feat
+- message: Add mobile CRM customer list screens across packages
+- checksum: 6207e26a9f109fa872ce94cf17ca7b0ef0a2656586032da6db4ebd65401b50db
