@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37272
-- when: 2026-06-28T06:10:11Z
+- commit_index: 37273
+- when: 2026-06-28T07:11:35Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 9f422daf0be4a5ba585fd31599c13ce8329b2b9f793aff8e73537de4c1654397
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan after incident review
+- checksum: 7d87a43517aa5bc98a881f05c3bfc8514fc8d56aed58fa10d8ff50f997dbad01
