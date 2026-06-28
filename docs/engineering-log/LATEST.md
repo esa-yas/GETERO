@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37281
-- when: 2026-06-28T20:17:38Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37282
+- when: 2026-06-28T22:41:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: c5a3021f59a68352735072de7c0c01cf44acc700bcd53b62411ab9f96ee1ac06
+- kind: docs
+- message: docs: Clarify simulated timeline educational notice after incident review
+- checksum: aaad89c87f85ef6a2872f139338a71deb526e02179b71c2ae93c83753a1805e8
