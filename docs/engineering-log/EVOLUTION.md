@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37280 / 37897
+Progress: 37281 / 37897
 
-- `2026-06-26T10:12:19Z` — **Grace Osei**: Fix export job memory spike on large tenants (#2241)
 - `2026-06-26T10:19:21Z` — **Leo Petrov**: Add mobile AI assistant chat UI in API gateway
 - `2026-06-26T10:23:12Z` — **Elena Rossi**: Fix mobile deep-link auth redirect behind feature flag
 - `2026-06-26T11:07:50Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
@@ -44,3 +43,4 @@ Progress: 37280 / 37897
 - `2026-06-28T16:04:04Z` — **Jonah Blake**: refactor: Deduplicate shared DTO packages for mobile
 - `2026-06-28T18:09:03Z` — **Amira Hassan**: Add advanced rate limit tiers per plan
 - `2026-06-28T18:11:40Z` — **Noah Okonkwo**: feat: Add customer success health scores across packages
+- `2026-06-28T20:17:38Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming
