@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37278
-- when: 2026-06-28T16:04:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37279
+- when: 2026-06-28T18:09:03Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile
-- checksum: c981e71a089abcf35da782883d84ccd300d6b4ba2fe0a7c611275145b6c3282d
+- kind: feat
+- message: Add advanced rate limit tiers per plan
+- checksum: 2b69c3f9585e90ee47ea15ae4494de3527c73bc750d3cc04c2dbe06102f013de
