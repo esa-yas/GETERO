@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37287 / 37897
+Progress: 37288 / 37897
 
-- `2026-06-26T14:47:02Z` — **Hannah Lind**: Add e2e smoke for production compose profile
 - `2026-06-26T14:56:59Z` — **Sofia Park**: refactor: Deduplicate shared DTO packages for mobile across packages
 - `2026-06-26T15:44:55Z` — **Diego Alvarez**: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2026-06-26T15:46:48Z` — **Noah Okonkwo**: docs: Finalize production readiness guide
@@ -44,3 +43,4 @@ Progress: 37287 / 37897
 - `2026-06-29T04:06:47Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming
 - `2026-06-29T04:59:57Z` — **Priya Nair**: docs: Improve operator runbooks for incident response
 - `2026-06-29T06:13:54Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts behind feature flag
+- `2026-06-29T07:55:36Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints across packages
