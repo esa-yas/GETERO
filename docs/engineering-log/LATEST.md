@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37290
-- when: 2026-06-29T08:37:13Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37291
+- when: 2026-06-29T09:00:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: test
-- message: Add contract tests for SCIM endpoints
-- checksum: 56c4dc20a1f85e2ea011accc2c179b3c57afa0a275ee1f2938d4cb88afc79d14
+- kind: chore
+- message: chore: Bump infrastructure base images for multi-tenant path
+- checksum: 6d4b7c66fb35d2ff0238cf68894b33c42e5865d86b80cefbc85f84b4bb37f604
