@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37305
-- when: 2026-06-29T15:43:06Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37306
+- when: 2026-06-29T17:18:23Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: test
-- message: Add e2e smoke for production compose profile for multi-tenant path
-- checksum: 442e58155c19c115d452f58cec2d42e444f1d2a5995e5f6fe325b314c30874f4
+- message: Expand security regression pack for RBAC
+- checksum: 632c1b545c69214855af6ac85395fbc9ff9a2fb8e819e824f3aac26e406e6262
