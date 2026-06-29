@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37293
-- when: 2026-06-29T09:58:19Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37294
+- when: 2026-06-29T10:35:43Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process (#2293)
-- checksum: e1ab06782c0a412e32fa5854ea75b97176eacae34367b2c3f5a37628a14f813c
+- kind: refactor
+- message: Simplify release train documentation structure across packages
+- checksum: 8df6d873ede0390b42788cafe998028e4aa8acdec082a43e4b70e6e1d6c9a5a1
