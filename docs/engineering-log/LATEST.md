@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37295
-- when: 2026-06-29T10:39:49Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37296
+- when: 2026-06-29T11:07:41Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images behind feature flag
-- checksum: 8459fa59c4eb7bc474cc2fe7671d0ba93aa586f6503c30df02791e7eb7780890
+- kind: feat
+- message: feat: Add session device management policies behind feature flag
+- checksum: fe231d0a89ac97df628d80c84402bb155505e76f50c04f4a58e4efce5b292543
