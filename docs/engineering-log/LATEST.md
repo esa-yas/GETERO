@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37302
-- when: 2026-06-29T14:49:01Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37303
+- when: 2026-06-29T14:50:14Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: 2f3d6c8ccb7506abe0770a585d8647a97be9324ecb32e4561d8348f7bec1f85c
+- kind: security
+- message: security: Add virus-scan hook interface for uploads for multi-tenant path
+- checksum: 3f31f1561aad399b5baf6c7eb295283b73c88c505eccc66e7b795f1ce42f3407
