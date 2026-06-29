@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37296
-- when: 2026-06-29T11:07:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37297
+- when: 2026-06-29T12:06:42Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies behind feature flag
-- checksum: fe231d0a89ac97df628d80c84402bb155505e76f50c04f4a58e4efce5b292543
+- kind: security
+- message: Enforce step-up auth for role elevation after incident review
+- checksum: dd8775fee837dd4962dd0dacdab047edc2ee809676c1664b5b5a4e40c115555e
