@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37286
-- when: 2026-06-29T04:59:57Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37287
+- when: 2026-06-29T06:13:54Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response
-- checksum: a2632a9fd23ddb3687fa9f8cbfadac28c9c4b3e92d6aadd340e34eb3b23d8a04
+- kind: fix
+- message: fix: Fix animation jank on analytics charts behind feature flag
+- checksum: ae5f6bc2245e7f49e8214a94fc2554eb3735b7babda78f59046117a0f8593e2e
