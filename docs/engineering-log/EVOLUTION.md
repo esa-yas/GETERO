@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37298 / 37897
+Progress: 37299 / 37897
 
-- `2026-06-26T20:10:34Z` — **Grace Osei**: fix: Fix mobile deep-link auth redirect
 - `2026-06-26T20:21:35Z` — **Grace Osei**: feat: Add bulk data export jobs with audit trail
 - `2026-06-26T21:41:52Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants
 - `2026-06-26T21:58:23Z` — **Marcus Webb**: test: Expand security regression pack for RBAC behind feature flag
@@ -44,3 +43,4 @@ Progress: 37298 / 37897
 - `2026-06-29T11:07:41Z` — **Grace Osei**: feat: Add session device management policies behind feature flag
 - `2026-06-29T12:06:42Z` — **Kai Nakamura**: Enforce step-up auth for role elevation after incident review
 - `2026-06-29T12:25:49Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC after incident review
+- `2026-06-29T12:26:42Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release
