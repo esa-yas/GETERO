@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37284
-- when: 2026-06-29T03:59:35Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37285
+- when: 2026-06-29T04:06:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules for multi-tenant path
-- checksum: ed590f77c1bd43b9f010511024da38a9cdc122b5cc60bc0eefb66a76cb281cf8
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: 44be9413f3d5490b93b4be25769823aab13e588086e53bb8ccec0b9340c081ae
