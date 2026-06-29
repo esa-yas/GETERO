@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37285
-- when: 2026-06-29T04:06:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37286
+- when: 2026-06-29T04:59:57Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Optimize large-tenant CRM export streaming
-- checksum: 44be9413f3d5490b93b4be25769823aab13e588086e53bb8ccec0b9340c081ae
+- kind: docs
+- message: docs: Improve operator runbooks for incident response
+- checksum: a2632a9fd23ddb3687fa9f8cbfadac28c9c4b3e92d6aadd340e34eb3b23d8a04
