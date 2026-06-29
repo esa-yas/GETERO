@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37283 / 37897
+Progress: 37284 / 37897
 
-- `2026-06-26T11:07:50Z` — **Theo Martin**: fix: Fix mobile deep-link auth redirect behind feature flag
 - `2026-06-26T11:59:58Z` — **Theo Martin**: perf: Improve CDN cache headers for web assets
 - `2026-06-26T12:37:01Z` — **Kai Nakamura**: test: Expand security regression pack for RBAC across packages
 - `2026-06-26T13:11:08Z` — **Noah Okonkwo**: Fix mobile deep-link auth redirect with better error codes
@@ -44,3 +43,4 @@ Progress: 37283 / 37897
 - `2026-06-28T20:17:38Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming
 - `2026-06-28T22:41:55Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice after incident review
 - `2026-06-29T01:57:47Z` — **Sofia Park**: Document mobile release signing process behind feature flag
+- `2026-06-29T03:59:35Z` — **Kai Nakamura**: refactor: Consolidate entitlement checks across modules for multi-tenant path
