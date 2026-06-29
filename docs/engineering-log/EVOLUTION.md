@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37294 / 37897
+Progress: 37295 / 37897
 
-- `2026-06-26T18:35:40Z` — **Ava Chen**: feat: Add mobile CRM customer list screens (#2255)
 - `2026-06-26T18:55:55Z` — **Ava Chen**: Update CODEOWNERS for mobile team across packages
 - `2026-06-26T18:58:59Z` — **Ava Chen**: feat: Add production readiness checklist automation
 - `2026-06-26T19:35:24Z` — **Priya Nair**: fix: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 37294 / 37897
 - `2026-06-29T09:54:21Z` — **Priya Nair**: perf: Reduce mobile startup frame cost with better error codes
 - `2026-06-29T09:58:19Z` — **Elena Rossi**: Document mobile release signing process (#2293)
 - `2026-06-29T10:35:43Z` — **Marcus Webb**: Simplify release train documentation structure across packages
+- `2026-06-29T10:39:49Z` — **Jonah Blake**: Bump infrastructure base images behind feature flag

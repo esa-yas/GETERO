@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37294
-- when: 2026-06-29T10:35:43Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37295
+- when: 2026-06-29T10:39:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure across packages
-- checksum: 8df6d873ede0390b42788cafe998028e4aa8acdec082a43e4b70e6e1d6c9a5a1
+- kind: chore
+- message: Bump infrastructure base images behind feature flag
+- checksum: 8459fa59c4eb7bc474cc2fe7671d0ba93aa586f6503c30df02791e7eb7780890
