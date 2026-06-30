@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37316
-- when: 2026-06-30T07:25:06Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37317
+- when: 2026-06-30T07:47:25Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus
-- checksum: 48d03fd5e19cad17e7ba3b0e8a2dc109dd62f7533a43ff553f6c126f69ae0fa3
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants
+- checksum: 0fbc177e49158fdd0c42daa5895fee0fbdd65a6cd4ca95a7deed02af2baa7b78
