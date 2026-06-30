@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37324 / 37897
+Progress: 37325 / 37897
 
-- `2026-06-29T04:06:47Z` — **Diego Alvarez**: perf: Optimize large-tenant CRM export streaming
 - `2026-06-29T04:59:57Z` — **Priya Nair**: docs: Improve operator runbooks for incident response
 - `2026-06-29T06:13:54Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts behind feature flag
 - `2026-06-29T07:55:36Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints across packages
@@ -44,3 +43,4 @@ Progress: 37324 / 37897
 - `2026-06-30T09:40:49Z` — **Theo Martin**: Add Flutter widget tests for login brand behind feature flag
 - `2026-06-30T09:44:49Z` — **Priya Nair**: Normalize observability label cardinality (#2323)
 - `2026-06-30T09:58:07Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes across packages
+- `2026-06-30T09:59:42Z` — **Diego Alvarez**: chore: Align semantic version to 4.0.0
