@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37337
-- when: 2026-06-30T18:03:35Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37338
+- when: 2026-06-30T18:07:52Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens
-- checksum: 9864390206fb4a3b88f3962c1e9f906b675699616064c900658b261e30c5ae75
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 8b40d32299cc2ef391e2acb0768ca0a65eac11efd39224c03494afc87fb3c2ee

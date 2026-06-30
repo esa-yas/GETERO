@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37337 / 37897
+Progress: 37338 / 37897
 
-- `2026-06-29T12:25:49Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC after incident review
 - `2026-06-29T12:26:42Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release
 - `2026-06-29T12:43:20Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes
 - `2026-06-29T13:48:40Z` — **Sofia Park**: Normalize observability label cardinality
@@ -44,3 +43,4 @@ Progress: 37337 / 37897
 - `2026-06-30T17:30:14Z` — **Kai Nakamura**: Add mobile AI assistant chat UI for multi-tenant path
 - `2026-06-30T17:41:04Z` — **Riley Brooks**: Optimize large-tenant CRM export streaming for multi-tenant path
 - `2026-06-30T18:03:35Z` — **Ava Chen**: Add mobile CRM customer list screens
+- `2026-06-30T18:07:52Z` — **Riley Brooks**: Fix duplicate push notification delivery
