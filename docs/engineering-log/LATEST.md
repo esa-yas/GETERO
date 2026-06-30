@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37323
-- when: 2026-06-30T09:44:49Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37324
+- when: 2026-06-30T09:58:07Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: refactor
-- message: Normalize observability label cardinality (#2323)
-- checksum: 9d50c326d63bd9b8784e448e77cac7404d41a1120e1a45528516bdb90044f5f2
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: 7f06a7473516d85631b21b3cb04080a8a5bd76198fb13e25036913c39bef9b9a
