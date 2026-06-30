@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37313 / 37897
+Progress: 37314 / 37897
 
-- `2026-06-28T10:24:47Z` — **Theo Martin**: Bump infrastructure base images after incident review
 - `2026-06-28T10:50:13Z` — **Noah Okonkwo**: Add advanced SSO OIDC enterprise mappings (#2275)
 - `2026-06-28T11:20:33Z` — **Leo Petrov**: fix: Fix animation jank on analytics charts behind feature flag
 - `2026-06-28T15:29:44Z` — **Jonah Blake**: test: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 37313 / 37897
 - `2026-06-29T20:55:19Z` — **Sofia Park**: docs: Improve operator runbooks for incident response
 - `2026-06-29T22:43:25Z` — **Priya Nair**: Optimize large-tenant CRM export streaming
 - `2026-06-30T04:15:47Z` — **Sofia Park**: security: Patch dependency CVE in auth crypto stack
+- `2026-06-30T04:46:18Z` — **Sofia Park**: Update changelog for 4.0 mature release after incident review
