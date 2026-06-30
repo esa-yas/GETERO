@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37325 / 37897
+Progress: 37326 / 37897
 
-- `2026-06-29T04:59:57Z` — **Priya Nair**: docs: Improve operator runbooks for incident response
 - `2026-06-29T06:13:54Z` — **Elena Rossi**: fix: Fix animation jank on analytics charts behind feature flag
 - `2026-06-29T07:55:36Z` — **Leo Petrov**: chore: Upgrade Flutter SDK constraints across packages
 - `2026-06-29T07:59:54Z` — **Jonah Blake**: fix: Fix mobile deep-link auth redirect in API gateway
@@ -44,3 +43,4 @@ Progress: 37325 / 37897
 - `2026-06-30T09:44:49Z` — **Priya Nair**: Normalize observability label cardinality (#2323)
 - `2026-06-30T09:58:07Z` — **Jonah Blake**: Fix SCIM patch merge for nested attributes across packages
 - `2026-06-30T09:59:42Z` — **Diego Alvarez**: chore: Align semantic version to 4.0.0
+- `2026-06-30T11:23:13Z` — **Riley Brooks**: fix: Fix mobile deep-link auth redirect

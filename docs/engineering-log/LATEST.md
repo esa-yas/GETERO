@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37325
-- when: 2026-06-30T09:59:42Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37326
+- when: 2026-06-30T11:23:13Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: 9691925497e847ad42a51d3eee33b11294315df114f5863d79fecc2b2ce89fb5
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: a2b38c8e487d576b14653a2556eb1a866f50dca57d47268167c8cf0bbd323751
