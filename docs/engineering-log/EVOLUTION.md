@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37336 / 37897
+Progress: 37337 / 37897
 
-- `2026-06-29T12:06:42Z` — **Kai Nakamura**: Enforce step-up auth for role elevation after incident review
 - `2026-06-29T12:25:49Z` — **Diego Alvarez**: test: Expand security regression pack for RBAC after incident review
 - `2026-06-29T12:26:42Z` — **Amira Hassan**: docs: Update changelog for 4.0 mature release
 - `2026-06-29T12:43:20Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes
@@ -44,3 +43,4 @@ Progress: 37336 / 37897
 - `2026-06-30T15:02:49Z` — **Marcus Webb**: refactor: Consolidate entitlement checks across modules behind feature flag
 - `2026-06-30T17:30:14Z` — **Kai Nakamura**: Add mobile AI assistant chat UI for multi-tenant path
 - `2026-06-30T17:41:04Z` — **Riley Brooks**: Optimize large-tenant CRM export streaming for multi-tenant path
+- `2026-06-30T18:03:35Z` — **Ava Chen**: Add mobile CRM customer list screens
