@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37346 / 37897
+Progress: 37347 / 37897
 
-- `2026-06-29T18:00:58Z` — **Leo Petrov**: docs: Finalize production readiness guide in API gateway
 - `2026-06-29T18:30:40Z` — **Riley Brooks**: feat: Add customer success health scores
 - `2026-06-29T19:07:46Z` — **Jonah Blake**: Fix Flutter secure storage wipe on logout
 - `2026-06-29T20:04:58Z` — **Jonah Blake**: Add chaos testing hooks for notification bus behind feature flag
@@ -44,3 +43,4 @@ Progress: 37346 / 37897
 - `2026-06-30T19:28:03Z` — **Elena Rossi**: Bump infrastructure base images (#2344)
 - `2026-06-30T19:40:30Z` — **Sofia Park**: Add session device management policies
 - `2026-06-30T19:44:47Z` — **Hannah Lind**: test: Expand security regression pack for RBAC for multi-tenant path
+- `2026-06-30T19:55:42Z` — **Leo Petrov**: Upgrade Flutter SDK constraints
