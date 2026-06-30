@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37314
-- when: 2026-06-30T04:46:18Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37315
+- when: 2026-06-30T05:32:33Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release after incident review
-- checksum: 403ae199f654e6002aa60518ceda0083e3dcdd41e32c0caa2cd8d5c3fe30471f
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan for multi-tenant path
+- checksum: 89ba779fbb8ce6a4c4c5f5c0249d6863327eb91f184a49d7b3ae28d701edf445
