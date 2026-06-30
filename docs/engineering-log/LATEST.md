@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37335
-- when: 2026-06-30T17:30:14Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37336
+- when: 2026-06-30T17:41:04Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile AI assistant chat UI for multi-tenant path
-- checksum: 620b1b6c8bf816c09fc599cb395101db253f824f93184bad42cf864517e5b706
+- kind: perf
+- message: Optimize large-tenant CRM export streaming for multi-tenant path
+- checksum: 291512d265c1ebe037aed139a85955e0dca8ff1b7a1b59b7603bf5094c9c693b
