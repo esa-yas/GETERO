@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37330
-- when: 2026-06-30T12:50:14Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37331
+- when: 2026-06-30T13:20:43Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix animation jank on analytics charts after incident review
-- checksum: 0694559c933c72c302daa80325923bf48478fbe50a1673f9c8da25462afe6dd7
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 0fe2edf5c3041d034099295a5b26446a5a44e87b127a931e8a52e0c75bd98144
