@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37327
-- when: 2026-06-30T11:35:41Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37328
+- when: 2026-06-30T12:15:58Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions for multi-tenant path
-- checksum: 7a79403ef820eba4f8ba6d2b7d06aca7a2e2c87b9cbe466f63f1c9cd639241c4
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: 55422639731ac7b5d67cdf76894a3cfcc7cacac2f08a5e7d61860e37cdfde604
