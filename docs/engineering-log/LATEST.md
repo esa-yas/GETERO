@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37333
-- when: 2026-06-30T13:32:43Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37334
+- when: 2026-06-30T15:02:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores with better error codes
-- checksum: bd7b33567393f2a892f90cecc85d745c853bb1ec1beb276bc170d33eddcda09f
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules behind feature flag
+- checksum: 700f7441da96c0a0f8887b6edb4527a4cb77a2a0870771fe3ae33a449f27a434
