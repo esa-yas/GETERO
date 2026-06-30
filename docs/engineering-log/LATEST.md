@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37342
-- when: 2026-06-30T18:44:52Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37343
+- when: 2026-06-30T18:59:04Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 37809dcf9c2488e1d4086fd360835da935d6d7d0161bc9aadef58f8706586594
+- message: fix: Fix animation jank on analytics charts
+- checksum: 015013817ae9dc19e0917d06edda351d6559f55b0a0ac712f1f58d032c72bab3
