@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37345
-- when: 2026-06-30T19:40:30Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37346
+- when: 2026-06-30T19:44:47Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies
-- checksum: f9917871d6f944f2960e24295e31c7f638ee04117e052fac3362c40504ae5e7b
+- kind: test
+- message: test: Expand security regression pack for RBAC for multi-tenant path
+- checksum: 7c83d537f673b89d882ad39b7ff560f144e83d546149e3d505a6707123fa2c31
