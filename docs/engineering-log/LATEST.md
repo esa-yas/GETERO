@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37312
-- when: 2026-06-29T22:43:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37313
+- when: 2026-06-30T04:15:47Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: Optimize large-tenant CRM export streaming
-- checksum: c41beedaacb390633752dee094d0c8914e9a25d87b1386d7f1939ce5113d4a0f
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: c5a1220f302f551a12803ac9a86b074216a5db579253e82c1037df037a084927
