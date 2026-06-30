@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37322
-- when: 2026-06-30T09:40:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37323
+- when: 2026-06-30T09:44:49Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand behind feature flag
-- checksum: fb737267c7feb0fada52114213aee438763e8a7667aaf4eec6e654ace10bef91
+- kind: refactor
+- message: Normalize observability label cardinality (#2323)
+- checksum: 9d50c326d63bd9b8784e448e77cac7404d41a1120e1a45528516bdb90044f5f2
