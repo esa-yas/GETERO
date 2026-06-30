@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37339 / 37897
+Progress: 37340 / 37897
 
-- `2026-06-29T12:43:20Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes
 - `2026-06-29T13:48:40Z` — **Sofia Park**: Normalize observability label cardinality
 - `2026-06-29T14:49:01Z` — **Hannah Lind**: Improve operator runbooks for incident response
 - `2026-06-29T14:50:14Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 37339 / 37897
 - `2026-06-30T18:03:35Z` — **Ava Chen**: Add mobile CRM customer list screens
 - `2026-06-30T18:07:52Z` — **Riley Brooks**: Fix duplicate push notification delivery
 - `2026-06-30T18:16:38Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants in API gateway
+- `2026-06-30T18:22:54Z` — **Ava Chen**: Update CODEOWNERS for mobile team with better error codes
