@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37343
-- when: 2026-06-30T18:59:04Z
+- commit_index: 37344
+- when: 2026-06-30T19:28:03Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts
-- checksum: 015013817ae9dc19e0917d06edda351d6559f55b0a0ac712f1f58d032c72bab3
+- kind: chore
+- message: Bump infrastructure base images (#2344)
+- checksum: 2b9fef3919a7942167727179c0748a0c03bc7c6bba7183e3ac83a4e66c9e1dec
