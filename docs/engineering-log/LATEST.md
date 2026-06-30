@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37329
-- when: 2026-06-30T12:38:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37330
+- when: 2026-06-30T12:50:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 after incident review
-- checksum: ab1d579d054339db2d8f381776f17337e87d2c391bb5f885a3a9da9445902df6
+- kind: fix
+- message: fix: Fix animation jank on analytics charts after incident review
+- checksum: 0694559c933c72c302daa80325923bf48478fbe50a1673f9c8da25462afe6dd7
