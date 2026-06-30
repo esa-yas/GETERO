@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37321
-- when: 2026-06-30T09:08:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37322
+- when: 2026-06-30T09:40:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
 - kind: test
-- message: Expand security regression pack for RBAC with better error codes
-- checksum: 0c4717ac84c9a5246bd97e1fe6b07ebdbe4de8c635fbe4b6c0ead0b9029c5016
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: fb737267c7feb0fada52114213aee438763e8a7667aaf4eec6e654ace10bef91
