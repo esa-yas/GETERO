@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37356
-- when: 2026-07-01T03:54:42Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37357
+- when: 2026-07-01T07:20:47Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release
-- checksum: bb21128a05ad268eee25fe834a67be819aa1df75d6ec555373194a0140cfa5ac
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: a66d24914c13cb1c95e69eacb10464e15414c4aa4b552db9efc020c4117229f3
