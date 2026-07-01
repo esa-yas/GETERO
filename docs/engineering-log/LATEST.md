@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37379
-- when: 2026-07-01T17:13:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37380
+- when: 2026-07-01T17:42:21Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response with better error codes
-- checksum: 2e40ff56d2fe96948bae2ec21955d72ef92db1af0ed65a8cffac2c4dcf37b61a
+- kind: feat
+- message: feat: Add multi-region failover documentation across packages
+- checksum: 43c2e6389a27ed32ce77a29ad9e8718a83429fcf61e582cdabf88f1ecfac6788
