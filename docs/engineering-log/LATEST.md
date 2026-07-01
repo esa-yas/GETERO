@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37357
-- when: 2026-07-01T07:20:47Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37358
+- when: 2026-07-01T09:26:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: test
-- message: Add chaos suite for redis failover path
-- checksum: a66d24914c13cb1c95e69eacb10464e15414c4aa4b552db9efc020c4117229f3
+- message: test: Add e2e smoke for production compose profile (#2358)
+- checksum: 60efa65a4df4bb80b9558a67f2745dfa9791c8dbc7a6785d47a9ac5188f82147
