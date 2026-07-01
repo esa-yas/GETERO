@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37384
-- when: 2026-07-01T20:37:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37385
+- when: 2026-07-01T21:42:43Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: 679643c941a045fc5784fc9a6acee8b65e53da5248409f7b1b529ff843423bb7
+- kind: chore
+- message: Refresh dependency audit suppressions for multi-tenant path
+- checksum: 8bd0a6cc0fc179eb2ee7c8bf4f1e511e867df8463aae82dc9af5364d77d4e43d
