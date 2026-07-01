@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37362
-- when: 2026-07-01T09:50:00Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37363
+- when: 2026-07-01T10:06:23Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 524c799e48027af293382a52e125e6c753783f071acdcf87427ee7dad131353f
+- kind: feat
+- message: feat: Add multi-region failover documentation (#2363)
+- checksum: d5291e8b3d8c8a77f72cb76dc4d0ef764bdef3cd6752e9d4b76e0d8980696f86
