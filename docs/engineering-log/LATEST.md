@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37368
-- when: 2026-07-01T12:52:14Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37369
+- when: 2026-07-01T12:57:21Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions behind feature flag
-- checksum: 3b679af83e3238c7e57374850a2270341393a2879e1ee4370bfb2d1548204381
+- kind: security
+- message: Rotate example secrets and document vault usage in API gateway
+- checksum: 5c089cc32db72ef01bd050f93f06c213f163454865dd59114e55c22846df2afd
