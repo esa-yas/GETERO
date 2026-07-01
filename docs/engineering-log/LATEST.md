@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37361
-- when: 2026-07-01T09:47:30Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37362
+- when: 2026-07-01T09:50:00Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: Add customer success health scores
-- checksum: 69db5295c67186f48e062d0b6bacb383dd61b32a89024e07e8c8cdaa1c05294a
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 524c799e48027af293382a52e125e6c753783f071acdcf87427ee7dad131353f
