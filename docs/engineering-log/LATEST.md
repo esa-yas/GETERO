@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37382
-- when: 2026-07-01T18:42:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37383
+- when: 2026-07-01T20:16:26Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure across packages
-- checksum: 623cd557e5fb66cfc212ea92a899285bc18b0a2527f4f6f4625c76454f891edc
+- kind: perf
+- message: Improve CDN cache headers for web assets after incident review
+- checksum: bf3e87d11df70ee7c5971687191e74efee73fed5fab35b581c03d44f9b7ac20b
