@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37354
-- when: 2026-06-30T23:14:43Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37355
+- when: 2026-07-01T01:14:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads
-- checksum: ee12c754f4619e115482fe589b660d776b4e3738b0a63a596ecd44df8ced431b
+- kind: feat
+- message: Add certificate PDF render pipeline hooks after incident review
+- checksum: 9589cd46a59348b498afa05a630bd472f0adecf995ec5a9e8dd458e3727cbc29
