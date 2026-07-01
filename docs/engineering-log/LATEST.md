@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37367
-- when: 2026-07-01T11:49:20Z
+- commit_index: 37368
+- when: 2026-07-01T12:52:14Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 01ceca634ee6bc86b904e25e009bfd28e4325d1451c026594c9cbd4788eb4e20
+- kind: chore
+- message: Refresh dependency audit suppressions behind feature flag
+- checksum: 3b679af83e3238c7e57374850a2270341393a2879e1ee4370bfb2d1548204381
