@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37378
-- when: 2026-07-01T16:42:41Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37379
+- when: 2026-07-01T17:13:39Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors in API gateway
-- checksum: 57a87fe80fd997179a56f4ae66bb24687f40116f74971c157df3c86ee4552b3d
+- kind: docs
+- message: docs: Improve operator runbooks for incident response with better error codes
+- checksum: 2e40ff56d2fe96948bae2ec21955d72ef92db1af0ed65a8cffac2c4dcf37b61a
