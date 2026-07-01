@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37371
-- when: 2026-07-01T13:53:58Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37372
+- when: 2026-07-01T14:27:49Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints (#2371)
-- checksum: 524269331241bc551bcc2d12122f1c51977209113c7c01dc1ab5a37999ff03b1
+- kind: feat
+- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
+- checksum: 48efdfa3baa8ab86d233afa7c6a09ea9cec1f62053fce11ee165245a0db4e0a8
