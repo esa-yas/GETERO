@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37372
-- when: 2026-07-01T14:27:49Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37373
+- when: 2026-07-01T14:35:56Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: 48efdfa3baa8ab86d233afa7c6a09ea9cec1f62053fce11ee165245a0db4e0a8
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: ff74e1dfe10cce77f377d169db92fe91656fcba21bf93f8a432acb921c5bc3d8
