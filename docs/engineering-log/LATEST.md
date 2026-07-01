@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37383
-- when: 2026-07-01T20:16:26Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37384
+- when: 2026-07-01T20:37:20Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets after incident review
-- checksum: bf3e87d11df70ee7c5971687191e74efee73fed5fab35b581c03d44f9b7ac20b
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 679643c941a045fc5784fc9a6acee8b65e53da5248409f7b1b529ff843423bb7
