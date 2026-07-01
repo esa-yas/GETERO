@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37373
-- when: 2026-07-01T14:35:56Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37374
+- when: 2026-07-01T15:21:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: ff74e1dfe10cce77f377d169db92fe91656fcba21bf93f8a432acb921c5bc3d8
+- message: test: Add Flutter widget tests for login brand for multi-tenant path
+- checksum: 4557635b8649672d5b6e2e37cb7c44091bf5b930b440fc1f498a82e8d66b2cb4
