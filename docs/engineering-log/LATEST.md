@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37409
-- when: 2026-07-02T19:35:03Z
+- commit_index: 37410
+- when: 2026-07-02T19:42:12Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix export job memory spike on large tenants with better error codes
-- checksum: d826b8a369d3c2cd48da3062e5911278eb76c972329ee0ada938e358abb0ad9e
+- kind: test
+- message: test: Add contract tests for SCIM endpoints behind feature flag
+- checksum: 2b12bbb1bd2d12ad91228049a45870f0c7c8af675b3607ee1ae29fd52af58b85
