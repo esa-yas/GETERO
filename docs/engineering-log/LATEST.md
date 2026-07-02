@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37405
-- when: 2026-07-02T16:47:27Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37406
+- when: 2026-07-02T16:51:33Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: security
-- message: Add virus-scan hook interface for uploads
-- checksum: f8ce9887b17423d7ae0e85b381164666f5001c5091ce7ee5fa5f26f08e7e3f74
+- kind: feat
+- message: Add certificate PDF render pipeline hooks
+- checksum: a84ca4bbef94a81b5187b32b5c646d84efea28b3248b0427d0941a60357e26e2
