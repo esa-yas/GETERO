@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37390
-- when: 2026-07-02T06:50:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37391
+- when: 2026-07-02T07:41:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile behind feature flag
-- checksum: 2473e820654790b8796424c8044ad7fd5d8fa6c99cb45540359107112ae0172f
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team across packages
+- checksum: 04a7c2c1155360660decf19feee725a9e3d28a6aa229f690671e0f87ab65223b
