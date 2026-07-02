@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37394
-- when: 2026-07-02T10:06:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37395
+- when: 2026-07-02T10:29:19Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure
-- checksum: af8d7b7b82e55f4c721bd846661673f28344ce2c27dbdf161e628035133c51e1
+- kind: feat
+- message: feat: Add mobile CRM customer list screens behind feature flag
+- checksum: e3b8679c9b516d0c1a779b1446b4c0fe910713576b871cc96345415dcc1110ed
