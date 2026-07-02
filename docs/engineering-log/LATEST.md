@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37407
-- when: 2026-07-02T17:48:34Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37408
+- when: 2026-07-02T18:56:34Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests
-- checksum: 5ba4c40e1a50777ff7041917ae9505bb0322ce34ec07e2e59e9c587c7c4997f4
+- kind: perf
+- message: perf: Shard audit log partitions by month
+- checksum: 3502d712d19351703237158e56db08acaad2cfd067297fc0c88bffd84e3201e6
