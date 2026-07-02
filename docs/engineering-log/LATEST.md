@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37399
-- when: 2026-07-02T13:03:43Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37400
+- when: 2026-07-02T13:38:17Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: 0ef8fea2491e74ef5dba9a8c576539e8fd8056de5de9c9c469ac8685d2fef5ba
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect in API gateway
+- checksum: 8527594b04cb934a7072e69e7b674fa24e7aa2aa4c499146a484783a5dfa3fc9
