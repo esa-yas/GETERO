@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37397
-- when: 2026-07-02T10:55:57Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37398
+- when: 2026-07-02T12:37:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced SSO OIDC enterprise mappings
-- checksum: 42def88b7b1099a2d6c539bdf1bbfae236a8520f8de32861b938683deb6e545e
+- message: Add enterprise SCIM user provisioning stub for multi-tenant path
+- checksum: 0d382956c8eac2104b9ace7241100260b1860be49b8477d22eaa0e0b0a3d05f4
