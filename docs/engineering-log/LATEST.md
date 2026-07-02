@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37401
-- when: 2026-07-02T14:08:05Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37402
+- when: 2026-07-02T14:38:21Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add production readiness checklist automation
-- checksum: 71aa3ab1c43888be4b91b6be81bbc12af4684a3751afea2c79ebc0793a826243
+- message: feat: Add certificate PDF render pipeline hooks for multi-tenant path
+- checksum: d782ccfc0166918ad11d8097e54056540013596e431110e49b6d958e7a4ac4f1
