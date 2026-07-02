@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37408 / 37897
+Progress: 37409 / 37897
 
-- `2026-07-01T12:57:21Z` — **Grace Osei**: Rotate example secrets and document vault usage in API gateway
 - `2026-07-01T13:31:41Z` — **Grace Osei**: Fix mobile deep-link auth redirect
 - `2026-07-01T13:53:58Z` — **Leo Petrov**: Upgrade Flutter SDK constraints (#2371)
 - `2026-07-01T14:27:49Z` — **Theo Martin**: feat: Add advanced SSO OIDC enterprise mappings after incident review
@@ -44,3 +43,4 @@ Progress: 37408 / 37897
 - `2026-07-02T16:51:33Z` — **Marcus Webb**: Add certificate PDF render pipeline hooks
 - `2026-07-02T17:48:34Z` — **Grace Osei**: Strengthen tenant isolation integration tests
 - `2026-07-02T18:56:34Z` — **Elena Rossi**: perf: Shard audit log partitions by month
+- `2026-07-02T19:35:03Z` — **Sofia Park**: Fix export job memory spike on large tenants with better error codes
