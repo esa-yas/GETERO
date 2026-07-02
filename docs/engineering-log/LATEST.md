@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37391
-- when: 2026-07-02T07:41:55Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37392
+- when: 2026-07-02T07:55:48Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team across packages
-- checksum: 04a7c2c1155360660decf19feee725a9e3d28a6aa229f690671e0f87ab65223b
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 1af56eecbbc152fbc715c1b83273325f9b7052752f62468c93f642e0ef37007d
