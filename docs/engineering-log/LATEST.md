@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37393
-- when: 2026-07-02T08:04:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37394
+- when: 2026-07-02T10:06:32Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: Finalize production readiness guide after incident review
-- checksum: 15788cb39780a7060f0f551cc745f19140cb6f960318f571c9a6ccdeae634372
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: af8d7b7b82e55f4c721bd846661673f28344ce2c27dbdf161e628035133c51e1
