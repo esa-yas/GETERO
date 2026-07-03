@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37423 / 37897
+Progress: 37424 / 37897
 
-- `2026-07-01T20:37:20Z` — **Jonah Blake**: feat: Add certificate PDF render pipeline hooks
 - `2026-07-01T21:42:43Z` — **Leo Petrov**: Refresh dependency audit suppressions for multi-tenant path
 - `2026-07-01T22:04:20Z` — **Ava Chen**: Fix mobile deep-link auth redirect with better error codes
 - `2026-07-02T01:39:44Z` — **Amira Hassan**: feat: Add advanced rate limit tiers per plan
@@ -44,3 +43,4 @@ Progress: 37423 / 37897
 - `2026-07-03T07:08:57Z` — **Ava Chen**: feat: Add certificate PDF render pipeline hooks
 - `2026-07-03T07:20:20Z` — **Grace Osei**: docs: Update changelog for 4.0 mature release for multi-tenant path
 - `2026-07-03T08:17:34Z` — **Grace Osei**: Improve CDN cache headers for web assets behind feature flag
+- `2026-07-03T09:26:54Z` — **Grace Osei**: Align semantic version to 4.0.0 across packages
