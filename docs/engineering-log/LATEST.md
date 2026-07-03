@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37427
-- when: 2026-07-03T09:38:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37428
+- when: 2026-07-03T11:27:00Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: 7d431fbd20e24ce426954bb05cf96b99afbe30227aa0df9d42b8e1e9ef9365e2
+- kind: perf
+- message: perf: Optimize large-tenant CRM export streaming
+- checksum: 416cd07d31e00717d923b876cbd2df90fc4a7afd0013cd9ed43e120b3f1ed883
