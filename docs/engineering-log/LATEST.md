@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37418
-- when: 2026-07-03T03:25:31Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37419
+- when: 2026-07-03T03:30:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix SCIM patch merge for nested attributes across packages
-- checksum: c3ce204ba18ad2addfc6778a79d8a482695adac3eb6d761570f112761ebcd6de
+- message: fix: Fix export job memory spike on large tenants
+- checksum: fd5da7bd0efea9c07b307c5aa923affd1c8e23e74ba8234ddca78a811ddb0e63
