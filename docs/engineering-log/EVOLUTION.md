@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37434 / 37897
+Progress: 37435 / 37897
 
-- `2026-07-02T10:29:19Z` — **Leo Petrov**: feat: Add mobile CRM customer list screens behind feature flag
 - `2026-07-02T10:33:07Z` — **Ava Chen**: chore: Update CODEOWNERS for mobile team
 - `2026-07-02T10:55:57Z` — **Ava Chen**: Add advanced SSO OIDC enterprise mappings
 - `2026-07-02T12:37:17Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 37434 / 37897
 - `2026-07-03T14:38:12Z` — **Theo Martin**: Reduce mobile startup frame cost behind feature flag
 - `2026-07-03T14:56:42Z` — **Priya Nair**: Bump infrastructure base images for multi-tenant path
 - `2026-07-03T16:57:34Z` — **Diego Alvarez**: Add advanced SSO OIDC enterprise mappings
+- `2026-07-03T17:10:25Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 in API gateway
