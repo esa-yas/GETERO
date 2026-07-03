@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37417
-- when: 2026-07-03T02:48:57Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37418
+- when: 2026-07-03T03:25:31Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings after incident review
-- checksum: 2fa69b99e9cdd53fcd2abb22610da108b8f242b2c00a575cb7eb6bf701f0deba
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes across packages
+- checksum: c3ce204ba18ad2addfc6778a79d8a482695adac3eb6d761570f112761ebcd6de
