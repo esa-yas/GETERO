@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37422
-- when: 2026-07-03T07:20:20Z
+- commit_index: 37423
+- when: 2026-07-03T08:17:34Z
 - author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release for multi-tenant path
-- checksum: 136b728e2a04375b8f62594ac035a9ed37965f5ed346c0e90f084593014549ab
+- kind: perf
+- message: Improve CDN cache headers for web assets behind feature flag
+- checksum: c0d7a8f57daad81514950c2efb01f064483972fd47dccbc69f98845e2285a038
