@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37437
-- when: 2026-07-03T17:36:56Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37438
+- when: 2026-07-03T19:09:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost with better error codes
-- checksum: 7afb334ded6243a778b0459c660a994c550e7133570cb6c6503caa9ef575dd00
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: 42bcd0c638fe73f6eaae1e9bba111580357e7e6fb608260c0f8043623a233539
