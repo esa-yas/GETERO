@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37435
-- when: 2026-07-03T17:10:25Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37436
+- when: 2026-07-03T17:11:10Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 in API gateway
-- checksum: 9df386642b36f18087ce425a74a2af05fc9bb9e25bbb72037da1e0c7365a43ab
+- kind: test
+- message: test: Add chaos suite for redis failover path behind feature flag
+- checksum: bfe08e34a1175b64b56533a894b69399eebf6e2634feee8741873edae5bdc443
