@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37429
-- when: 2026-07-03T12:37:19Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37430
+- when: 2026-07-03T13:05:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 6beaaa3c99d9369ed07327f8306d3fe48c4efd619308de77951741a3a137fbdd
+- kind: feat
+- message: feat: Add customer success health scores
+- checksum: d2b8f1d81c9385b8188cd77f850c9832c6482718800f979f1f2b7e2355ef1947
