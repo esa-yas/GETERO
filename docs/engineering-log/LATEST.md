@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37413
-- when: 2026-07-02T23:32:54Z
+- commit_index: 37414
+- when: 2026-07-03T00:18:49Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: Refactor mobile networking interceptors for multi-tenant path
-- checksum: 46f960842df0972c9a2c227c9d4b3453cc9a61c7d493e31e316ad4cee6d9c819
+- kind: docs
+- message: docs: Finalize production readiness guide in API gateway
+- checksum: 7fe2cba9f242664fe2059e47e3590a803375428d07fb3ae63bb1e653fc8c5fdd
