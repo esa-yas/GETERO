@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37415
-- when: 2026-07-03T02:18:46Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37416
+- when: 2026-07-03T02:19:29Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 0a5803544c0c38c6e515283a998247c054f7cab49421d2104c65edef492ed4e7
+- kind: refactor
+- message: Refactor mobile networking interceptors in API gateway
+- checksum: bab5cc95e1b49cf8d10a400e0fb3940b1d63d96e5597df433c947ecabd2086d2
