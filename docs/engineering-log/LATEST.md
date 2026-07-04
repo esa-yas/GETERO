@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37445
-- when: 2026-07-04T10:03:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37446
+- when: 2026-07-04T11:06:26Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: 6aaa58d8d5b2194ca68c58aa45b54d602764a63f2221a8d4ac8ad329bf5f0abd
+- kind: docs
+- message: Update changelog for 4.0 mature release
+- checksum: c538271fe769860168b35bee5581983e40d6f446274384bfe087e64198cf9f5f
