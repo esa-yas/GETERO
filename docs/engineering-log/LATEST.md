@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37441
-- when: 2026-07-04T07:24:49Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37442
+- when: 2026-07-04T07:44:13Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process across packages
-- checksum: 05f77462dbff9c9f1a1aa6ea19a259fc2478548fa444d59b4fe3a264927f254c
+- kind: feat
+- message: Add session device management policies behind feature flag
+- checksum: a7f653c5e3d5f459590cb47c3d5edd1b94a360a77a38b7a5617e33dcb23c38f3
