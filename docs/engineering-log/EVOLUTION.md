@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37440 / 37897
+Progress: 37441 / 37897
 
-- `2026-07-02T14:08:05Z` — **Riley Brooks**: Add production readiness checklist automation
 - `2026-07-02T14:38:21Z` — **Amira Hassan**: feat: Add certificate PDF render pipeline hooks for multi-tenant path
 - `2026-07-02T14:48:12Z` — **Priya Nair**: fix: Fix duplicate push notification delivery with better error codes
 - `2026-07-02T15:11:19Z` — **Priya Nair**: Fix SCIM patch merge for nested attributes across packages
@@ -44,3 +43,4 @@ Progress: 37440 / 37897
 - `2026-07-03T19:09:36Z` — **Jonah Blake**: chore: Upgrade Flutter SDK constraints
 - `2026-07-03T23:26:27Z` — **Marcus Webb**: test: Add e2e smoke for production compose profile after incident review
 - `2026-07-04T01:22:07Z` — **Theo Martin**: chore: Upgrade Flutter SDK constraints in API gateway
+- `2026-07-04T07:24:49Z` — **Marcus Webb**: docs: Document mobile release signing process across packages

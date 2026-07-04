@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37440
-- when: 2026-07-04T01:22:07Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37441
+- when: 2026-07-04T07:24:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints in API gateway
-- checksum: a2d8662c88ca2b0d671b3101f75718b21e0a6682ad21cc0edabcbc0422b1d13d
+- kind: docs
+- message: docs: Document mobile release signing process across packages
+- checksum: 05f77462dbff9c9f1a1aa6ea19a259fc2478548fa444d59b4fe3a264927f254c
