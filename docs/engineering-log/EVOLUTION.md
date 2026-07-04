@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37448 / 37897
+Progress: 37449 / 37897
 
-- `2026-07-02T19:35:03Z` — **Sofia Park**: Fix export job memory spike on large tenants with better error codes
 - `2026-07-02T19:42:12Z` — **Sofia Park**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2026-07-02T21:25:57Z` — **Priya Nair**: Add AI automation agent orchestration after incident review
 - `2026-07-02T22:02:50Z` — **Sofia Park**: Add AI automation agent orchestration in API gateway
@@ -44,3 +43,4 @@ Progress: 37448 / 37897
 - `2026-07-04T11:06:26Z` — **Jonah Blake**: Update changelog for 4.0 mature release
 - `2026-07-04T12:55:44Z` — **Riley Brooks**: feat: Add customer success health scores after incident review
 - `2026-07-04T13:37:57Z` — **Jonah Blake**: perf: Improve CDN cache headers for web assets
+- `2026-07-04T16:00:38Z` — **Hannah Lind**: Simplify release train documentation structure
