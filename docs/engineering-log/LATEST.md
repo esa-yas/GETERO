@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37444
-- when: 2026-07-04T09:18:25Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37445
+- when: 2026-07-04T10:03:47Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail (#2444)
-- checksum: 604d36a5c19880e7980196c432bbfe0690c38ff094f4bc343bbbf5a0bed1de8c
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: 6aaa58d8d5b2194ca68c58aa45b54d602764a63f2221a8d4ac8ad329bf5f0abd

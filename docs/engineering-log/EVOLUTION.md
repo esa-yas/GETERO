@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37444 / 37897
+Progress: 37445 / 37897
 
-- `2026-07-02T16:47:27Z` — **Hannah Lind**: Add virus-scan hook interface for uploads
 - `2026-07-02T16:51:33Z` — **Marcus Webb**: Add certificate PDF render pipeline hooks
 - `2026-07-02T17:48:34Z` — **Grace Osei**: Strengthen tenant isolation integration tests
 - `2026-07-02T18:56:34Z` — **Elena Rossi**: perf: Shard audit log partitions by month
@@ -44,3 +43,4 @@ Progress: 37444 / 37897
 - `2026-07-04T07:44:13Z` — **Diego Alvarez**: Add session device management policies behind feature flag
 - `2026-07-04T08:22:29Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2026-07-04T09:18:25Z` — **Theo Martin**: Add bulk data export jobs with audit trail (#2444)
+- `2026-07-04T10:03:47Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect
