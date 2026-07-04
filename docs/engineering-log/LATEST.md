@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37451
-- when: 2026-07-04T19:11:17Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37452
+- when: 2026-07-04T19:30:04Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix export job memory spike on large tenants after incident review
-- checksum: 03625d35df1cc3d48a593d7d37133240572bb8c07670c19c4a467a3fdea7fc15
+- message: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: a5de5cfacda723e220946c93f45cc01fe59bf052ec5a8855b1ec56c3dad92b29
