@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37455
-- when: 2026-07-05T10:24:18Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37456
+- when: 2026-07-05T11:05:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 (#2455)
-- checksum: ebe4353557140862bd31ebf4598d2cdaff0f51a81f775fe676de8ab08cdf168f
+- kind: refactor
+- message: refactor: Deduplicate shared DTO packages for mobile after incident review
+- checksum: 347174d8f1ba4542d4c4883a41e26f5c39afb77bd13506a88b47acbce0e2b68f
