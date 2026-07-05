@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37454
-- when: 2026-07-05T08:37:46Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37455
+- when: 2026-07-05T10:24:18Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: 013b6cc523d92b93eb07316053cc5265bd07a800a5772dfae694a29f767bd1f1
+- kind: chore
+- message: chore: Align semantic version to 4.0.0 (#2455)
+- checksum: ebe4353557140862bd31ebf4598d2cdaff0f51a81f775fe676de8ab08cdf168f
