@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37453
-- when: 2026-07-05T07:16:51Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37454
+- when: 2026-07-05T08:37:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes after incident review
-- checksum: 249c8346c46b891e3993e06885ab97943ea3961f6c8b92a41a458dfca25630a2
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks
+- checksum: 013b6cc523d92b93eb07316053cc5265bd07a800a5772dfae694a29f767bd1f1
