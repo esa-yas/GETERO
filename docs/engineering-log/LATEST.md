@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37460
-- when: 2026-07-05T16:03:15Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37461
+- when: 2026-07-05T16:22:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets in API gateway
-- checksum: 91061f5d9881ca28e1b9e534231502e4e7b75f395db2221ef6041fb7c35fb26b
+- kind: security
+- message: security: Rotate example secrets and document vault usage after incident review
+- checksum: 5379dced590058085b6c12f09fb766cbe8d0a6864dab5514d6e5495fac72237e
