@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37457 / 37897
+Progress: 37458 / 37897
 
-- `2026-07-03T03:25:31Z` — **Leo Petrov**: Fix SCIM patch merge for nested attributes across packages
 - `2026-07-03T03:30:11Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants
 - `2026-07-03T05:06:35Z` — **Amira Hassan**: docs: Finalize production readiness guide
 - `2026-07-03T07:08:57Z` — **Ava Chen**: feat: Add certificate PDF render pipeline hooks
@@ -44,3 +43,4 @@ Progress: 37457 / 37897
 - `2026-07-05T10:24:18Z` — **Theo Martin**: chore: Align semantic version to 4.0.0 (#2455)
 - `2026-07-05T11:05:03Z` — **Sofia Park**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2026-07-05T11:36:53Z` — **Jonah Blake**: Add advanced rate limit tiers per plan after incident review
+- `2026-07-05T13:52:21Z` — **Theo Martin**: chore: Align semantic version to 4.0.0 (#2458)
