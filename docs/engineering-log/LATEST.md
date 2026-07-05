@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37458
-- when: 2026-07-05T13:52:21Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37459
+- when: 2026-07-05T15:57:57Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 (#2458)
-- checksum: 1555b806c28ba3661e5b43d8b08cdee28ea675a7028073ee105f5e33fe8142fd
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets after incident review
+- checksum: fb136db48d1d33364668a43bd0cde49faac23b61c9199dc7271ba1a88439efbc
