@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37477
-- when: 2026-07-06T13:42:11Z
+- commit_index: 37478
+- when: 2026-07-06T14:30:03Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes across packages
-- checksum: a31465d373ad9a841221bf41e2b28ccefc3c6efec7371768a6b53bd6eadbd6aa
+- kind: perf
+- message: Tune connection pools under peak load across packages
+- checksum: 8c7b565d5003243735668e24b5281fc0e52704ee0850fe0018a442e0c5d614d1
