@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37484 / 37897
+Progress: 37485 / 37897
 
-- `2026-07-04T10:03:47Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect
 - `2026-07-04T11:06:26Z` — **Jonah Blake**: Update changelog for 4.0 mature release
 - `2026-07-04T12:55:44Z` — **Riley Brooks**: feat: Add customer success health scores after incident review
 - `2026-07-04T13:37:57Z` — **Jonah Blake**: perf: Improve CDN cache headers for web assets
@@ -44,3 +43,4 @@ Progress: 37484 / 37897
 - `2026-07-06T18:47:04Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout
 - `2026-07-06T18:56:58Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings
 - `2026-07-06T19:19:18Z` — **Riley Brooks**: feat: Add Flutter mobile authentication flow across packages
+- `2026-07-06T20:11:38Z` — **Hannah Lind**: fix: Fix SCIM patch merge for nested attributes in API gateway

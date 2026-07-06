@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37484
-- when: 2026-07-06T19:19:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37485
+- when: 2026-07-06T20:11:38Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow across packages
-- checksum: 1c30ce895ab7910aa1012b33cb3066b0b62878ca8473e2eb18ca27245b16b995
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes in API gateway
+- checksum: 03d9bf21977a95531b51dfbff42ef4de581b1691ac35585faed27cc0cfc6550c
