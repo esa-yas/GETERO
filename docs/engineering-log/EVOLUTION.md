@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37480 / 37897
+Progress: 37481 / 37897
 
-- `2026-07-04T07:24:49Z` — **Marcus Webb**: docs: Document mobile release signing process across packages
 - `2026-07-04T07:44:13Z` — **Diego Alvarez**: Add session device management policies behind feature flag
 - `2026-07-04T08:22:29Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2026-07-04T09:18:25Z` — **Theo Martin**: Add bulk data export jobs with audit trail (#2444)
@@ -44,3 +43,4 @@ Progress: 37480 / 37897
 - `2026-07-06T14:30:03Z` — **Jonah Blake**: Tune connection pools under peak load across packages
 - `2026-07-06T15:29:41Z` — **Amira Hassan**: docs: Finalize production readiness guide with better error codes
 - `2026-07-06T16:38:58Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints behind feature flag
+- `2026-07-06T18:00:19Z` — **Sofia Park**: perf: Improve CDN cache headers for web assets after incident review
