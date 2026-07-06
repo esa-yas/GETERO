@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37467
-- when: 2026-07-06T07:40:52Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37468
+- when: 2026-07-06T07:56:53Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect (#2467)
-- checksum: 9b4b5a00ce189d6e942d9bc2cc265146ed30d38319360b72c10a0efeba1b1f45
+- kind: chore
+- message: Update CODEOWNERS for mobile team behind feature flag
+- checksum: ace9183bd6ccc0fb014bc608ecb332891ef14dd88b37a44bd221d54d799079c8
