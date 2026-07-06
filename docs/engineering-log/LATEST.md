@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37471
-- when: 2026-07-06T09:55:13Z
+- commit_index: 37472
+- when: 2026-07-06T10:19:10Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: chore
-- message: chore: Align semantic version to 4.0.0 after incident review
-- checksum: 7940d834ad3526af978348b2fafa83fd80c881d5f9105551b3e15955eec945f0
+- message: chore: Update CODEOWNERS for mobile team behind feature flag
+- checksum: 848647be3c251693b3cbfb6092da25446914d56fbbf91fb85da4f4ac528cd002

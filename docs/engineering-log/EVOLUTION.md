@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37471 / 37897
+Progress: 37472 / 37897
 
-- `2026-07-03T14:38:12Z` — **Theo Martin**: Reduce mobile startup frame cost behind feature flag
 - `2026-07-03T14:56:42Z` — **Priya Nair**: Bump infrastructure base images for multi-tenant path
 - `2026-07-03T16:57:34Z` — **Diego Alvarez**: Add advanced SSO OIDC enterprise mappings
 - `2026-07-03T17:10:25Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 in API gateway
@@ -44,3 +43,4 @@ Progress: 37471 / 37897
 - `2026-07-06T08:15:23Z` — **Hannah Lind**: test: Add contract tests for SCIM endpoints for multi-tenant path
 - `2026-07-06T08:16:20Z` — **Jonah Blake**: Upgrade Flutter SDK constraints
 - `2026-07-06T09:55:13Z` — **Marcus Webb**: chore: Align semantic version to 4.0.0 after incident review
+- `2026-07-06T10:19:10Z` — **Marcus Webb**: chore: Update CODEOWNERS for mobile team behind feature flag
