@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37478 / 37897
+Progress: 37479 / 37897
 
-- `2026-07-03T23:26:27Z` — **Marcus Webb**: test: Add e2e smoke for production compose profile after incident review
 - `2026-07-04T01:22:07Z` — **Theo Martin**: chore: Upgrade Flutter SDK constraints in API gateway
 - `2026-07-04T07:24:49Z` — **Marcus Webb**: docs: Document mobile release signing process across packages
 - `2026-07-04T07:44:13Z` — **Diego Alvarez**: Add session device management policies behind feature flag
@@ -44,3 +43,4 @@ Progress: 37478 / 37897
 - `2026-07-06T13:28:54Z` — **Kai Nakamura**: Add mobile CRM customer list screens
 - `2026-07-06T13:42:11Z` — **Jonah Blake**: fix: Fix SCIM patch merge for nested attributes across packages
 - `2026-07-06T14:30:03Z` — **Jonah Blake**: Tune connection pools under peak load across packages
+- `2026-07-06T15:29:41Z` — **Amira Hassan**: docs: Finalize production readiness guide with better error codes
