@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37474
-- when: 2026-07-06T12:05:25Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37475
+- when: 2026-07-06T12:47:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets
-- checksum: 5dc386394ec7cde8f18c0114e70a1461c0096bdac713022e206e90bf91b590e8
+- kind: feat
+- message: Add bulk data export jobs with audit trail
+- checksum: 25e676a0aac0613ac53515f24beb68d80a486f1c3afa090872024f024ed50237

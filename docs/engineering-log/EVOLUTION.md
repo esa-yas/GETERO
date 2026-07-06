@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37474 / 37897
+Progress: 37475 / 37897
 
-- `2026-07-03T17:10:25Z` — **Noah Okonkwo**: chore: Align semantic version to 4.0.0 in API gateway
 - `2026-07-03T17:11:10Z` — **Hannah Lind**: test: Add chaos suite for redis failover path behind feature flag
 - `2026-07-03T17:36:56Z` — **Grace Osei**: Reduce mobile startup frame cost with better error codes
 - `2026-07-03T19:09:36Z` — **Jonah Blake**: chore: Upgrade Flutter SDK constraints
@@ -44,3 +43,4 @@ Progress: 37474 / 37897
 - `2026-07-06T10:19:10Z` — **Marcus Webb**: chore: Update CODEOWNERS for mobile team behind feature flag
 - `2026-07-06T10:20:11Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout
 - `2026-07-06T12:05:25Z` — **Priya Nair**: Improve CDN cache headers for web assets
+- `2026-07-06T12:47:59Z` — **Riley Brooks**: Add bulk data export jobs with audit trail
