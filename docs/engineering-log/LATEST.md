@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37470
-- when: 2026-07-06T08:16:20Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37471
+- when: 2026-07-06T09:55:13Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: 93fffb0c3909c0c8b589d411f3a1b7fcd2926333176c27d8a797c91f6d52446d
+- message: chore: Align semantic version to 4.0.0 after incident review
+- checksum: 7940d834ad3526af978348b2fafa83fd80c881d5f9105551b3e15955eec945f0
