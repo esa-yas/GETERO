@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37465
-- when: 2026-07-06T07:27:14Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37466
+- when: 2026-07-06T07:35:44Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation across packages
-- checksum: c993020cf094cc7548099edae81022f3e6b162dd07e685aeefdd64532699b37f
+- kind: chore
+- message: Update CODEOWNERS for mobile team after incident review
+- checksum: 230fbbf53a638dbb780b2d4ddf48b9c599d807aba17b7672c6e18788cc3efca6
