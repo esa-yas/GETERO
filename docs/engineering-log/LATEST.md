@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37481
-- when: 2026-07-06T18:00:19Z
+- commit_index: 37482
+- when: 2026-07-06T18:47:04Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets after incident review
-- checksum: 2b35d98688f69a2529d15fcfb603f9019b1b787add16f4e4944c22d180bb3b9f
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 83803c87ba9147fecb4f39a7608617e739c4f9a264a99cad5163df1acb954dda
