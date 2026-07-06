@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37483
-- when: 2026-07-06T18:56:58Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37484
+- when: 2026-07-06T19:19:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: 3f526d7a8d60fee0bcf5c19edc7d66cf0af02ba60874a4e355277d7ae3ba614f
+- message: feat: Add Flutter mobile authentication flow across packages
+- checksum: 1c30ce895ab7910aa1012b33cb3066b0b62878ca8473e2eb18ca27245b16b995
