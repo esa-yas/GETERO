@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37475
-- when: 2026-07-06T12:47:59Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37476
+- when: 2026-07-06T13:28:54Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: feat
-- message: Add bulk data export jobs with audit trail
-- checksum: 25e676a0aac0613ac53515f24beb68d80a486f1c3afa090872024f024ed50237
+- message: Add mobile CRM customer list screens
+- checksum: fb4e44b899416fac961d8932e35439586b75f2d1869ec89818574466d1267ec4
