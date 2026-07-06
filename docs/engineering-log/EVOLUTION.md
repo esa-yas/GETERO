@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37482 / 37897
+Progress: 37483 / 37897
 
-- `2026-07-04T08:22:29Z` — **Theo Martin**: Fix Flutter secure storage wipe on logout behind feature flag
 - `2026-07-04T09:18:25Z` — **Theo Martin**: Add bulk data export jobs with audit trail (#2444)
 - `2026-07-04T10:03:47Z` — **Diego Alvarez**: fix: Fix mobile deep-link auth redirect
 - `2026-07-04T11:06:26Z` — **Jonah Blake**: Update changelog for 4.0 mature release
@@ -44,3 +43,4 @@ Progress: 37482 / 37897
 - `2026-07-06T16:38:58Z` — **Marcus Webb**: chore: Upgrade Flutter SDK constraints behind feature flag
 - `2026-07-06T18:00:19Z` — **Sofia Park**: perf: Improve CDN cache headers for web assets after incident review
 - `2026-07-06T18:47:04Z` — **Sofia Park**: fix: Fix Flutter secure storage wipe on logout
+- `2026-07-06T18:56:58Z` — **Priya Nair**: feat: Add advanced SSO OIDC enterprise mappings
