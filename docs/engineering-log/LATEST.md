@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37466
-- when: 2026-07-06T07:35:44Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37467
+- when: 2026-07-06T07:40:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team after incident review
-- checksum: 230fbbf53a638dbb780b2d4ddf48b9c599d807aba17b7672c6e18788cc3efca6
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect (#2467)
+- checksum: 9b4b5a00ce189d6e942d9bc2cc265146ed30d38319360b72c10a0efeba1b1f45
