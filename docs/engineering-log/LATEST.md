@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37485
-- when: 2026-07-06T20:11:38Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37486
+- when: 2026-07-06T20:44:10Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes in API gateway
-- checksum: 03d9bf21977a95531b51dfbff42ef4de581b1691ac35585faed27cc0cfc6550c
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: b7408469d55b0db62838663ac53b2c4fd05d5146585b44cf7b2f7a6045fac960
