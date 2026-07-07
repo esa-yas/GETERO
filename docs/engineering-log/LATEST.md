@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37502
-- when: 2026-07-07T12:20:16Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37503
+- when: 2026-07-07T12:34:04Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan across packages
-- checksum: f000892f6eb81faeea9e7fdb39b14bea7e76e288fe74c6ea3bb8c30f0f78d5e0
+- kind: security
+- message: Rotate example secrets and document vault usage across packages
+- checksum: 1346c875b4858b075a4d6bd82eec67199fba754de160cc4eb1758f8be8c99fdb
