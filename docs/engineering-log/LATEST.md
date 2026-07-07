@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37505
-- when: 2026-07-07T13:02:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37506
+- when: 2026-07-07T14:04:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies after incident review
-- checksum: 9ee15fd7a1fedc52cf9d700fa39b234bd43a08e3b4a0043b95b8c0c1111f5fb2
+- kind: security
+- message: Add virus-scan hook interface for uploads (#2506)
+- checksum: 1a545b86241eac501fd7796500939ed499cba3371aa8348db3fc4c01d9b06948
