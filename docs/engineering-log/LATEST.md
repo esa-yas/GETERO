@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37513
-- when: 2026-07-07T18:35:13Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37514
+- when: 2026-07-07T18:36:34Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add AI automation agent orchestration in API gateway
-- checksum: 3128f3859279a57679d371ad140990222041672bdce0d6d3f4e6b394cd626b0e
+- kind: refactor
+- message: Simplify release train documentation structure in API gateway
+- checksum: f6e5c99848d7e96d04c33ffabd59a569b9d0ebdc0f56e75b41b2a9691215abae
