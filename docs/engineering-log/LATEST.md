@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37511
-- when: 2026-07-07T16:50:20Z
+- commit_index: 37512
+- when: 2026-07-07T17:00:59Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix animation jank on analytics charts
-- checksum: 88cbdef69a8f5b6080a5503b7c05beb4a89942a9be240b8c9e260a60a2d8b30d
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 78de2f94ea8cc29f0d8b05a7b861429101330b9fc6b13d61131b73e164dd5975
