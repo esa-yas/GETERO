@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37496 / 37897
+Progress: 37497 / 37897
 
-- `2026-07-05T11:36:53Z` — **Jonah Blake**: Add advanced rate limit tiers per plan after incident review
 - `2026-07-05T13:52:21Z` — **Theo Martin**: chore: Align semantic version to 4.0.0 (#2458)
 - `2026-07-05T15:57:57Z` — **Leo Petrov**: perf: Improve CDN cache headers for web assets after incident review
 - `2026-07-05T16:03:15Z` — **Elena Rossi**: perf: Improve CDN cache headers for web assets in API gateway
@@ -44,3 +43,4 @@ Progress: 37496 / 37897
 - `2026-07-07T07:13:46Z` — **Noah Okonkwo**: fix: Fix Flutter secure storage wipe on logout
 - `2026-07-07T07:22:57Z` — **Jonah Blake**: Add multi-region failover documentation for multi-tenant path
 - `2026-07-07T07:33:16Z` — **Noah Okonkwo**: docs: Improve operator runbooks for incident response behind feature flag
+- `2026-07-07T08:01:56Z` — **Noah Okonkwo**: docs: Clarify simulated timeline educational notice
