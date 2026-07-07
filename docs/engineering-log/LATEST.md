@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37489
-- when: 2026-07-06T23:21:36Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37490
+- when: 2026-07-07T01:13:10Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors
-- checksum: c420307855e0224cf6e6b479b3f3c3357a85db83c3dc4c12db3cddbd265a5747
+- kind: security
+- message: security: Strengthen tenant isolation integration tests after incident review
+- checksum: 8f019a537c42ccb73a1aa4539e47ad9cde29039079004305a321e7e5472dd133
