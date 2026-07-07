@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37498
-- when: 2026-07-07T08:38:38Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37499
+- when: 2026-07-07T10:34:36Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub in API gateway
-- checksum: b5925b82910369a1e761810ebc27c6fa62b5393081b72ec78b36e8883a943d14
+- kind: chore
+- message: chore: Refresh dependency audit suppressions behind feature flag
+- checksum: 4e5570ba7b17f1ec6737544646341fafd880fa4963cfbef52269a71b724191e5
