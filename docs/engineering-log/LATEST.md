@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37494
-- when: 2026-07-07T07:13:46Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37495
+- when: 2026-07-07T07:22:57Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 77b09ebc67bf811d8cab7c9ef84b522814d1252df879e99aad8683e03dda8f90
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: 93470032d783e9a2a8734c4d9cbc89a3f2d7727841f270ed75347e4078db29fe
