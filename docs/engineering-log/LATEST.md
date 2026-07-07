@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37503
-- when: 2026-07-07T12:34:04Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37504
+- when: 2026-07-07T12:59:16Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage across packages
-- checksum: 1346c875b4858b075a4d6bd82eec67199fba754de160cc4eb1758f8be8c99fdb
+- kind: test
+- message: test: Expand security regression pack for RBAC
+- checksum: 0c954756cb09f0b7f6aff6065b935ef21c5932b51c22651c7066588cb3609f56
