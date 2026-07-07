@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37507
-- when: 2026-07-07T14:30:34Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37508
+- when: 2026-07-07T14:58:18Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 64247ea9165828554946501c712888c6000e2692982c5bb83ab89f127d74951b
+- kind: security
+- message: security: Add virus-scan hook interface for uploads across packages
+- checksum: 5464ccabdaf7fdbf9adce1569f0bf16a6af078242421d8d248df978c7b348329
