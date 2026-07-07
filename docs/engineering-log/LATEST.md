@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37508
-- when: 2026-07-07T14:58:18Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37509
+- when: 2026-07-07T15:06:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads across packages
-- checksum: 5464ccabdaf7fdbf9adce1569f0bf16a6af078242421d8d248df978c7b348329
+- kind: refactor
+- message: Simplify release train documentation structure
+- checksum: 95ef5bfed548b493c5bedc27d817ff2f2d20123091938c1133fdfc21a20fb49a
