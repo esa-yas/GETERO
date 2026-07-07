@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37501
-- when: 2026-07-07T11:37:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37502
+- when: 2026-07-07T12:20:16Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile offline cache for task boards in API gateway
-- checksum: 9657038624d3f23aee6d08821d0027f65fee3741aeca7fa503ade05684634ac3
+- message: Add advanced rate limit tiers per plan across packages
+- checksum: f000892f6eb81faeea9e7fdb39b14bea7e76e288fe74c6ea3bb8c30f0f78d5e0
