@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37510
-- when: 2026-07-07T15:58:50Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37511
+- when: 2026-07-07T16:50:20Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: refactor
-- message: Consolidate entitlement checks across modules (#2510)
-- checksum: 60f18e3e45d8a76e258a42b5daf7634c2883429698536274112a12a67cf035a8
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: 88cbdef69a8f5b6080a5503b7c05beb4a89942a9be240b8c9e260a60a2d8b30d
