@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37558
-- when: 2026-07-08T19:10:27Z
+- commit_index: 37559
+- when: 2026-07-08T20:59:57Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add certificate PDF render pipeline hooks behind feature flag
-- checksum: 14de26ec29561f917a84ea8f9162eac62d791e6f465a62787d3dfd20f56a368c
+- kind: chore
+- message: chore: Bump infrastructure base images after incident review
+- checksum: 2af8973ded36da7a993581b0458cac2c9307d85b18ae8eb8bece77a1b106b402
