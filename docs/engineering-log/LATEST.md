@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37530
-- when: 2026-07-08T08:59:31Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37531
+- when: 2026-07-08T09:06:59Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Patch dependency CVE in auth crypto stack
-- checksum: 8e4f5afee7092cc711f5550673aa56ce69d6eb812c19105797a90a9f0ef296a7
+- kind: feat
+- message: feat: Add session device management policies behind feature flag
+- checksum: f5cff364b58cb298e3e071798a9b7eebbce0621dcf4612a177ab1dd9adbab7f4
