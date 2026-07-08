@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37550
-- when: 2026-07-08T16:22:14Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37551
+- when: 2026-07-08T16:32:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests (#2550)
-- checksum: 97547913a956acba44f23d2f1a30c9ca3406f1edb65c5f831751482a6733232b
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: 6f4114f2599dcfb3656ed22549cf148dd463845f634b65c1104d36344d8bf7c6
