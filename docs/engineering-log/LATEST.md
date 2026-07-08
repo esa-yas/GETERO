@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37517
-- when: 2026-07-07T23:49:25Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37518
+- when: 2026-07-08T04:35:23Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile CRM customer list screens in API gateway
-- checksum: c8790e943972511868af716b2552aa9bf590195d468e934d9ecef5b84f41d854
+- kind: test
+- message: Add chaos suite for redis failover path in API gateway
+- checksum: 7f7ea190e78ea149ff71148b6616981bc395bd6b914b87c89978aa276f3e2b4e
