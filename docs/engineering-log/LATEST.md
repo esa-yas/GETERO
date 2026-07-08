@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37547
-- when: 2026-07-08T14:18:53Z
+- commit_index: 37548
+- when: 2026-07-08T15:10:05Z
 - author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: ed87bbb0b580a78cd5dadb8d0a3c9fa338ecdcd44fb28be7750bc0e4bfe178e6
+- kind: feat
+- message: feat: Add customer success health scores
+- checksum: 06d3c64c57128d0c5d6b570aa1125828ff4cecab24fa1239be55ca76f17e0586
