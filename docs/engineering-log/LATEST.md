@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37553
-- when: 2026-07-08T17:12:27Z
+- commit_index: 37554
+- when: 2026-07-08T17:39:40Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team (#2553)
-- checksum: 6db49644476c8c79232b3682c9efa9d49e9847d69b24e0e596b2157681b4687b
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: 71e4587bc553346cb8a03a9422ba772882c9ad680bc93adeef26e7875df37985
