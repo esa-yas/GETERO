@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37542
-- when: 2026-07-08T12:17:10Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37543
+- when: 2026-07-08T12:24:17Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 0f3564cb03e9d51dd08d426a7d0771abc8113a02b3f7489d6b07d66ef22cd967
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: 4179130886e455ae28135f875c0c2635e962972570b2c1713a5a24e51c2e0bd8
