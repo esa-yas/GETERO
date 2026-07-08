@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37520
-- when: 2026-07-08T04:44:39Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37521
+- when: 2026-07-08T04:48:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: perf
-- message: perf: Reduce mobile startup frame cost after incident review
-- checksum: 734e7f6b8b701636d68b0909e728af81f30beeaa2cfa3c1261f83b329c90fb37
+- message: Improve CDN cache headers for web assets in API gateway
+- checksum: 48874388547a0277d3a4afde31f66d9fcb5d2c3bbaa674de66801a59b174694e
