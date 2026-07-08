@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37526
-- when: 2026-07-08T06:26:29Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37527
+- when: 2026-07-08T07:15:53Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0
-- checksum: b903935cf97ef7de73f8257b5892a7abbe068a5b51b784c7fa1af530b12a513d
+- kind: feat
+- message: Add advanced rate limit tiers per plan with better error codes
+- checksum: d0ed414f6ad3d1b8a50611ddb9e65cd9622b1cb75c07b722d6a10c038824e4f3
