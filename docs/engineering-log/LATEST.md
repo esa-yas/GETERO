@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37551
-- when: 2026-07-08T16:32:59Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37552
+- when: 2026-07-08T16:55:03Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery
-- checksum: 6f4114f2599dcfb3656ed22549cf148dd463845f634b65c1104d36344d8bf7c6
+- kind: test
+- message: test: Expand security regression pack for RBAC in API gateway
+- checksum: d5cf72eed69079c5e9556f8f0af346b7691fb542d51988c383a08691afedf0d1
