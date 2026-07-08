@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37535
-- when: 2026-07-08T10:35:15Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37536
+- when: 2026-07-08T10:35:47Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: security: Enforce step-up auth for role elevation in API gateway
-- checksum: cc20bbd1126cc71d4806c5a0c00ca2a6a117c72a158ada8cbabb1b4863b5622b
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 84b464b93a1675f392e51181dcd485939474542d0d2a4201328cb91a3c98173c
