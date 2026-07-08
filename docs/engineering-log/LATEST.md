@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37536
-- when: 2026-07-08T10:35:47Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37537
+- when: 2026-07-08T10:47:23Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 84b464b93a1675f392e51181dcd485939474542d0d2a4201328cb91a3c98173c
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout
+- checksum: 949907e7395c8847743eace38262e9cddd507003a8a44644c659665a816caee7
