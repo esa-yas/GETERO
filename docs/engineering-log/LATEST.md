@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37556
-- when: 2026-07-08T18:06:50Z
+- commit_index: 37557
+- when: 2026-07-08T19:09:31Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage across packages
-- checksum: f18287916ffe1981387ac1f82fe0b807646a1043981e8d5139ce3e540409b10f
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 7c465a129ee90e2340c447cb00d436f548e396f523b610b35cad82d59bc1b1ec
