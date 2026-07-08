@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37532
-- when: 2026-07-08T09:38:05Z
-- author: Sofia Park <sofia.park@getero.dev>
+- commit_index: 37533
+- when: 2026-07-08T09:41:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add chaos testing hooks for notification bus after incident review
-- checksum: d258f3da10acc69ee32c2d245eab293380c32a3f644bd23372d979d21ecc2027
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack with better error codes
+- checksum: b076c83c2c835d5861061d44fc93ddd4e5b87332d6c344d73cf826599e201284
