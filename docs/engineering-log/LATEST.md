@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37557
-- when: 2026-07-08T19:09:31Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37558
+- when: 2026-07-08T19:10:27Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 7c465a129ee90e2340c447cb00d436f548e396f523b610b35cad82d59bc1b1ec
+- kind: feat
+- message: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: 14de26ec29561f917a84ea8f9162eac62d791e6f465a62787d3dfd20f56a368c
