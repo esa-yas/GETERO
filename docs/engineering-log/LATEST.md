@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37555
-- when: 2026-07-08T17:48:59Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37556
+- when: 2026-07-08T18:06:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan after incident review
-- checksum: f15586ccb622f6092f713825f50408703411a0b9f4ee224eccabceda002d1eb8
+- kind: security
+- message: security: Rotate example secrets and document vault usage across packages
+- checksum: f18287916ffe1981387ac1f82fe0b807646a1043981e8d5139ce3e540409b10f
