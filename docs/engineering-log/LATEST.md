@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37518
-- when: 2026-07-08T04:35:23Z
+- commit_index: 37519
+- when: 2026-07-08T04:41:54Z
 - author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path in API gateway
-- checksum: 7f7ea190e78ea149ff71148b6616981bc395bd6b914b87c89978aa276f3e2b4e
+- kind: feat
+- message: Add multi-region failover documentation behind feature flag
+- checksum: 90c3c9a425370998ebc23660e88d4c1495c4e2732da63b13fbddc333450c9a0a
