@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37585
-- when: 2026-07-09T16:35:48Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37586
+- when: 2026-07-09T17:01:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand across packages
-- checksum: 04e6b4f670e568ef8314b6f47b267d7008d056c20464545c28ef84805c39099d
+- kind: fix
+- message: Fix mobile deep-link auth redirect
+- checksum: 34d15dec40b3e4b26aa18e6b369f1da7a7f48f759b7499ad93c0269a871f6528
