@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37591
-- when: 2026-07-09T17:19:31Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37592
+- when: 2026-07-09T17:30:08Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add mobile CRM customer list screens
-- checksum: 5b69a25d1840e73ebaa5a713a70788f37d74bbb8a9bc1f5fc27fb72a6a579428
+- message: feat: Add mobile AI assistant chat UI with better error codes
+- checksum: 253765f6f40c7fe199854c4dc81186bea600d2138bfa1566b3a3208ff3c28fc8
