@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37593 / 37897
+Progress: 37594 / 37897
 
-- `2026-07-08T17:39:40Z` — **Hannah Lind**: Optimize large-tenant CRM export streaming
 - `2026-07-08T17:48:59Z` — **Hannah Lind**: Add advanced rate limit tiers per plan after incident review
 - `2026-07-08T18:06:50Z` — **Diego Alvarez**: security: Rotate example secrets and document vault usage across packages
 - `2026-07-08T19:09:31Z` — **Diego Alvarez**: chore: Bump infrastructure base images
@@ -44,3 +43,4 @@ Progress: 37593 / 37897
 - `2026-07-09T17:19:31Z` — **Riley Brooks**: feat: Add mobile CRM customer list screens
 - `2026-07-09T17:30:08Z` — **Priya Nair**: feat: Add mobile AI assistant chat UI with better error codes
 - `2026-07-09T18:19:56Z` — **Priya Nair**: fix: Fix animation jank on analytics charts
+- `2026-07-09T18:36:42Z` — **Noah Okonkwo**: Fix duplicate push notification delivery across packages
