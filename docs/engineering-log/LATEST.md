@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37584
-- when: 2026-07-09T15:57:58Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37585
+- when: 2026-07-09T16:35:48Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: f9f4f7a426ea35663ad7ad412b6274c6396e96bdc46c8809893b70bdc678ac63
+- kind: test
+- message: Add Flutter widget tests for login brand across packages
+- checksum: 04e6b4f670e568ef8314b6f47b267d7008d056c20464545c28ef84805c39099d
