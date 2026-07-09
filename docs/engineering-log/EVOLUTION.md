@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37563 / 37897
+Progress: 37564 / 37897
 
-- `2026-07-08T06:03:15Z` — **Ava Chen**: Document mobile release signing process for multi-tenant path
 - `2026-07-08T06:17:32Z` — **Leo Petrov**: Update changelog for 4.0 mature release
 - `2026-07-08T06:26:29Z` — **Kai Nakamura**: chore: Align semantic version to 4.0.0
 - `2026-07-08T07:15:53Z` — **Elena Rossi**: Add advanced rate limit tiers per plan with better error codes
@@ -44,3 +43,4 @@ Progress: 37563 / 37897
 - `2026-07-09T00:27:57Z` — **Riley Brooks**: Shard audit log partitions by month with better error codes
 - `2026-07-09T02:08:48Z` — **Ava Chen**: Expand security regression pack for RBAC
 - `2026-07-09T03:19:44Z` — **Hannah Lind**: Add enterprise SCIM user provisioning stub
+- `2026-07-09T04:42:18Z` — **Riley Brooks**: fix: Fix Flutter secure storage wipe on logout for multi-tenant path

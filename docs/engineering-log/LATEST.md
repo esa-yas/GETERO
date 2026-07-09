@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37563
-- when: 2026-07-09T03:19:44Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37564
+- when: 2026-07-09T04:42:18Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add enterprise SCIM user provisioning stub
-- checksum: ab6750e6021e3fe93473908648d134e8ac99a674c3193b9f48acf428a5610f46
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: c527ac1b60a130e88da70fe61529636355cf3bec07d1d56d6caf429dcabb1a5b
