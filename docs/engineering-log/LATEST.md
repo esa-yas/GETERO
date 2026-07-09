@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37582
-- when: 2026-07-09T15:30:48Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37583
+- when: 2026-07-09T15:41:56Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: perf
-- message: Improve CDN cache headers for web assets across packages
-- checksum: 4603545f4c16198c2cddfec064aae315fec8575c07af8adb2f8870839c60030f
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors (#2583)
+- checksum: aa3a2074bfe896cb1bbd05a08fc360a5e51452c8ab898212a0f5bdf1785f7fea
