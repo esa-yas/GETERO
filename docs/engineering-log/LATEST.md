@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37564
-- when: 2026-07-09T04:42:18Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37565
+- when: 2026-07-09T07:04:02Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: c527ac1b60a130e88da70fe61529636355cf3bec07d1d56d6caf429dcabb1a5b
+- kind: refactor
+- message: Simplify release train documentation structure for multi-tenant path
+- checksum: 47e3af21c5dabe91da21be400a64009a259d5253cf2e1b71c1f117a6dd57a3eb
