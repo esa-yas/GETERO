@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37580
-- when: 2026-07-09T14:52:23Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37581
+- when: 2026-07-09T15:00:56Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile CRM customer list screens after incident review
-- checksum: 6826bb6e334543a4f31395e09df721d7b3923b9812868b2947fc2fafd7c9e08e
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: f1fbe0d936fa098d133a7a2d86e8a8dc0acb1208c357b5ca53d1bbf5988f2e78
