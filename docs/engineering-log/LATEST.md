@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37576
-- when: 2026-07-09T14:10:39Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37577
+- when: 2026-07-09T14:16:55Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
-- checksum: 8542b6939e3a9b4aff87e3ab308a9bfcd331e33a637486ff594ac4cf3c7685b9
+- message: Normalize observability label cardinality with better error codes
+- checksum: 2758fd04a4ad07721ae4a5a30c33f86068f982162bccd56d6ed978d2cff6a762
