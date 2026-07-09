@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37592
-- when: 2026-07-09T17:30:08Z
+- commit_index: 37593
+- when: 2026-07-09T18:19:56Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile AI assistant chat UI with better error codes
-- checksum: 253765f6f40c7fe199854c4dc81186bea600d2138bfa1566b3a3208ff3c28fc8
+- kind: fix
+- message: fix: Fix animation jank on analytics charts
+- checksum: d7912befb7d574286e2fccd598891991b49f6aa2a617da435240fc103927fb44
