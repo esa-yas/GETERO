@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37565
-- when: 2026-07-09T07:04:02Z
+- commit_index: 37566
+- when: 2026-07-09T09:30:57Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure for multi-tenant path
-- checksum: 47e3af21c5dabe91da21be400a64009a259d5253cf2e1b71c1f117a6dd57a3eb
+- kind: chore
+- message: Align semantic version to 4.0.0 for multi-tenant path
+- checksum: e79d59ffe4f54db9fbd915056eefb060529931969b468fa056e1dc42d63d21db
