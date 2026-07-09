@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37562
-- when: 2026-07-09T02:08:48Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37563
+- when: 2026-07-09T03:19:44Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Expand security regression pack for RBAC
-- checksum: babfece572d83fba68fb155549bfbec02cf2b392083f2955dca47a8c2735a05b
+- kind: feat
+- message: Add enterprise SCIM user provisioning stub
+- checksum: ab6750e6021e3fe93473908648d134e8ac99a674c3193b9f48acf428a5610f46
