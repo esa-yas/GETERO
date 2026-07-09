@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37595
-- when: 2026-07-09T20:28:02Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37596
+- when: 2026-07-09T23:52:12Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: security
-- message: Rotate example secrets and document vault usage (#2595)
-- checksum: 7c1022d371bcf562bf946ed29fcb52d85d6a27df66297ae0a0942031582a866a
+- kind: test
+- message: test: Add contract tests for SCIM endpoints behind feature flag
+- checksum: 1d545d683201310f0eba45e98bbee9b29ccba50ec3dff5cb6bdbe7ae93ac25a9
