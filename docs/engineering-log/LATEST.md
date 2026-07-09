@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37586
-- when: 2026-07-09T17:01:38Z
+- commit_index: 37587
+- when: 2026-07-09T17:03:45Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 34d15dec40b3e4b26aa18e6b369f1da7a7f48f759b7499ad93c0269a871f6528
+- kind: perf
+- message: Reduce mobile startup frame cost in API gateway
+- checksum: a1109823f0469813212e6cd1f2fb0fceef5085e51e4506bd107ecefd4155d485
