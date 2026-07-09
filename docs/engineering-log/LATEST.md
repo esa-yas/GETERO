@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37588
-- when: 2026-07-09T17:04:54Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37589
+- when: 2026-07-09T17:05:52Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add enterprise SCIM user provisioning stub after incident review
-- checksum: 529267a386abdc73cecf4d40c80beaa5fdd9f321a3c45e9ba228d09d2ff1d109
+- kind: refactor
+- message: refactor: Simplify release train documentation structure
+- checksum: 4df078c3d472bf7976d3873846102b752ff1068b3569a3a306e5509adde2a5a9
