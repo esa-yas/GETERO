@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37561
-- when: 2026-07-09T00:27:57Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37562
+- when: 2026-07-09T02:08:48Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: Shard audit log partitions by month with better error codes
-- checksum: 80630075c01bfb3a92436af17675f4dba7636311b425e6ae4e679635e5776820
+- kind: test
+- message: Expand security regression pack for RBAC
+- checksum: babfece572d83fba68fb155549bfbec02cf2b392083f2955dca47a8c2735a05b
