@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37581
-- when: 2026-07-09T15:00:56Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37582
+- when: 2026-07-09T15:30:48Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: f1fbe0d936fa098d133a7a2d86e8a8dc0acb1208c357b5ca53d1bbf5988f2e78
+- kind: perf
+- message: Improve CDN cache headers for web assets across packages
+- checksum: 4603545f4c16198c2cddfec064aae315fec8575c07af8adb2f8870839c60030f
