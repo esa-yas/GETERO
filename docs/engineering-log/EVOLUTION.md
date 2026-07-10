@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37623 / 37897
+Progress: 37624 / 37897
 
-- `2026-07-09T15:57:58Z` — **Elena Rossi**: Add advanced rate limit tiers per plan
 - `2026-07-09T16:35:48Z` — **Riley Brooks**: Add Flutter widget tests for login brand across packages
 - `2026-07-09T17:01:38Z` — **Marcus Webb**: Fix mobile deep-link auth redirect
 - `2026-07-09T17:03:45Z` — **Marcus Webb**: Reduce mobile startup frame cost in API gateway
@@ -44,3 +43,4 @@ Progress: 37623 / 37897
 - `2026-07-10T17:44:03Z` — **Diego Alvarez**: fix: Fix export job memory spike on large tenants across packages
 - `2026-07-10T17:53:15Z` — **Noah Okonkwo**: Update changelog for 4.0 mature release across packages
 - `2026-07-10T18:07:20Z` — **Theo Martin**: Add advanced SSO OIDC enterprise mappings across packages
+- `2026-07-10T18:33:06Z` — **Sofia Park**: perf: Improve CDN cache headers for web assets (#2624)

@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37623
-- when: 2026-07-10T18:07:20Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37624
+- when: 2026-07-10T18:33:06Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings across packages
-- checksum: b6bc4f40c9508575986037c6d76a69014b526087676f9011738a6cabdc5546ec
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets (#2624)
+- checksum: 49295c502776e420224e520cf9a6eb0294794514c09fb00d61b41a298b0bf938
