@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37597 / 37897
+Progress: 37598 / 37897
 
-- `2026-07-08T19:10:27Z` — **Riley Brooks**: Add certificate PDF render pipeline hooks behind feature flag
 - `2026-07-08T20:59:57Z` — **Riley Brooks**: chore: Bump infrastructure base images after incident review
 - `2026-07-08T23:09:08Z` — **Leo Petrov**: Bump infrastructure base images behind feature flag
 - `2026-07-09T00:27:57Z` — **Riley Brooks**: Shard audit log partitions by month with better error codes
@@ -44,3 +43,4 @@ Progress: 37597 / 37897
 - `2026-07-09T20:28:02Z` — **Grace Osei**: Rotate example secrets and document vault usage (#2595)
 - `2026-07-09T23:52:12Z` — **Leo Petrov**: test: Add contract tests for SCIM endpoints behind feature flag
 - `2026-07-10T01:39:30Z` — **Ava Chen**: feat: Add mobile offline cache for task boards
+- `2026-07-10T03:43:44Z` — **Kai Nakamura**: chore: Upgrade Flutter SDK constraints behind feature flag

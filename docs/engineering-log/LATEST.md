@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37597
-- when: 2026-07-10T01:39:30Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37598
+- when: 2026-07-10T03:43:44Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: 63cb900ebc152eb6da320135e76e1c2511affcd59c2d99f92a0620ddac62692f
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints behind feature flag
+- checksum: 2c1bfe333b7fa2716ea02c428f65636510c8d9396f0e56913a13bf1354194023
