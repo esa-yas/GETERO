@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37622
-- when: 2026-07-10T17:53:15Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37623
+- when: 2026-07-10T18:07:20Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: Update changelog for 4.0 mature release across packages
-- checksum: d351046b59cf3a0d4af74e062251a29be3a1c23e452daf70264c79462b02253a
+- kind: feat
+- message: Add advanced SSO OIDC enterprise mappings across packages
+- checksum: b6bc4f40c9508575986037c6d76a69014b526087676f9011738a6cabdc5546ec
