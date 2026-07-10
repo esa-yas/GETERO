@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37598
-- when: 2026-07-10T03:43:44Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37599
+- when: 2026-07-10T06:23:53Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints behind feature flag
-- checksum: 2c1bfe333b7fa2716ea02c428f65636510c8d9396f0e56913a13bf1354194023
+- kind: feat
+- message: feat: Add customer success health scores (#2599)
+- checksum: feddc25dcd0b125848b1159e24ee11828b079476495028bc798f0c8f78ff4e85
