@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37621
-- when: 2026-07-10T17:44:03Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37622
+- when: 2026-07-10T17:53:15Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: c9040130a569f95eba923f078328c4f0b80ddb6be380c557a9994b1def2317c4
+- kind: docs
+- message: Update changelog for 4.0 mature release across packages
+- checksum: d351046b59cf3a0d4af74e062251a29be3a1c23e452daf70264c79462b02253a
