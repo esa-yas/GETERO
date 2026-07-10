@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37618
-- when: 2026-07-10T16:31:42Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37619
+- when: 2026-07-10T16:33:16Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: Add mobile offline cache for task boards
-- checksum: 71c34f3879ef08c50c8165a19c7430cecef93692f9c8ec2e7086cc66990bc517
+- message: feat: Add enterprise SCIM user provisioning stub
+- checksum: 4e9e5ea0bae394f40a58c5e1fec57c4c5e50882f6e6824c875bca4feab3ddb7e
