@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37617
-- when: 2026-07-10T16:03:31Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37618
+- when: 2026-07-10T16:31:42Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Align semantic version to 4.0.0 across packages
-- checksum: 54b7df2c9d4fefdd63f27d6840ae4ea5329a354e383016ef381d51e66475583d
+- kind: feat
+- message: Add mobile offline cache for task boards
+- checksum: 71c34f3879ef08c50c8165a19c7430cecef93692f9c8ec2e7086cc66990bc517
