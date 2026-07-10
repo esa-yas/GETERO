@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37620
-- when: 2026-07-10T17:41:33Z
+- commit_index: 37621
+- when: 2026-07-10T17:44:03Z
 - author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Refactor mobile networking interceptors behind feature flag
-- checksum: 1937e11799f2f0c2689b9925e60771f541b09932093607c33ace728404cdbb8f
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants across packages
+- checksum: c9040130a569f95eba923f078328c4f0b80ddb6be380c557a9994b1def2317c4
