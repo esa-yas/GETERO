@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37596
-- when: 2026-07-09T23:52:12Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37597
+- when: 2026-07-10T01:39:30Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add contract tests for SCIM endpoints behind feature flag
-- checksum: 1d545d683201310f0eba45e98bbee9b29ccba50ec3dff5cb6bdbe7ae93ac25a9
+- kind: feat
+- message: feat: Add mobile offline cache for task boards
+- checksum: 63cb900ebc152eb6da320135e76e1c2511affcd59c2d99f92a0620ddac62692f
