@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37626
-- when: 2026-07-10T18:40:29Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37627
+- when: 2026-07-10T19:32:09Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Consolidate entitlement checks across modules
-- checksum: 82ae32dd1de2ea664b1914b5769d1086b88bee1d80b731384dd766139bd9ec72
+- kind: feat
+- message: feat: Add certificate PDF render pipeline hooks behind feature flag
+- checksum: d3814736743cc10bf59041fefea9f8ad60a955915ffb667144091914702f0383
