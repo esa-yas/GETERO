@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37608
-- when: 2026-07-10T12:28:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37609
+- when: 2026-07-10T12:47:58Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: feat
-- message: Add Flutter mobile authentication flow for multi-tenant path
-- checksum: b3965af6716dfd4d0d7e82263e529688b215f5aad2b72f0f788b61a01a390a62
+- kind: test
+- message: Add e2e smoke for production compose profile
+- checksum: d04180b851a6451f4c962bd01a0965ecc22aee931313f84ad4ad3868622e1a95
