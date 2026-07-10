@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37606
-- when: 2026-07-10T11:49:35Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37607
+- when: 2026-07-10T12:12:32Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix mobile deep-link auth redirect
-- checksum: 8e9c2b99f5df1be41c9509b82b00ce20ef2e89842b300a8d4487904938a119f8
+- kind: feat
+- message: feat: Add mobile offline cache for task boards after incident review
+- checksum: 5950294c130386428dccb18027ee0f48cf8ee69e40c0487e38d8df383e3e292c
