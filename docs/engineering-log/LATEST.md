@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37633
-- when: 2026-07-11T08:23:39Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37634
+- when: 2026-07-11T09:21:52Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add advanced SSO OIDC enterprise mappings
-- checksum: c225c38f7873333a42796ece4b622d4ae1ab93257784c47140326bbd6273f0fe
+- kind: docs
+- message: docs: Improve operator runbooks for incident response behind feature flag
+- checksum: e846cde22a266478341f860f35102ba62ffebf02d3ded9f96dc0edc608cbf18e
