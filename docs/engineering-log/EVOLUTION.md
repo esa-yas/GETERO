@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37639 / 37897
+Progress: 37640 / 37897
 
-- `2026-07-10T07:05:07Z` — **Riley Brooks**: Add advanced rate limit tiers per plan after incident review
 - `2026-07-10T07:27:24Z` — **Hannah Lind**: feat: Add production readiness checklist automation after incident review
 - `2026-07-10T08:30:45Z` — **Hannah Lind**: Fix export job memory spike on large tenants (#2602)
 - `2026-07-10T08:59:49Z` — **Elena Rossi**: test: Add contract tests for SCIM endpoints in API gateway
@@ -44,3 +43,4 @@ Progress: 37639 / 37897
 - `2026-07-11T13:52:36Z` — **Theo Martin**: test: Add chaos suite for redis failover path
 - `2026-07-11T14:35:14Z` — **Riley Brooks**: Expand security regression pack for RBAC
 - `2026-07-11T17:30:38Z` — **Amira Hassan**: Fix Flutter secure storage wipe on logout in API gateway
+- `2026-07-11T18:27:09Z` — **Marcus Webb**: feat: Add certificate PDF render pipeline hooks
