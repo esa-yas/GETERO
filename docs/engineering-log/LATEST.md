@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37636
-- when: 2026-07-11T11:19:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37637
+- when: 2026-07-11T13:52:36Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: chore
-- message: Update CODEOWNERS for mobile team after incident review
-- checksum: 82970fde30475416d790348e7fd7cca069ea02b5c315d5e1b27bff41bb7feee2
+- kind: test
+- message: test: Add chaos suite for redis failover path
+- checksum: 53e0cc9ee048e23159a52d80a10b3e89383656ddc884bf1cb8b87a2d87a1b2f7
