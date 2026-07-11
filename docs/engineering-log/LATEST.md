@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37630
-- when: 2026-07-11T00:20:13Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37631
+- when: 2026-07-11T02:20:44Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add bulk data export jobs with audit trail behind feature flag
-- checksum: 5e28b0731599dd70102dab6caa82f975fa9b1556e0405f7cd020ed052b56a867
+- kind: security
+- message: security: Enforce step-up auth for role elevation behind feature flag
+- checksum: fc37e0a00456f2a5e41474caa9f885a0c7cb4cd7a872be8503f590777652aa3f
