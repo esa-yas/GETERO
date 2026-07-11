@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37637
-- when: 2026-07-11T13:52:36Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37638
+- when: 2026-07-11T14:35:14Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: test
-- message: test: Add chaos suite for redis failover path
-- checksum: 53e0cc9ee048e23159a52d80a10b3e89383656ddc884bf1cb8b87a2d87a1b2f7
+- message: Expand security regression pack for RBAC
+- checksum: 91438d8d6cebd49eca6417dba11795115e0e3c808899a19e3fa553039f81453a
