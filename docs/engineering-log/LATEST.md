@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37648
-- when: 2026-07-12T18:51:00Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37649
+- when: 2026-07-12T19:57:03Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load
-- checksum: edd1f2b87440b71d062b9e2e550b44bc125735ca11d28d6034c7055a0090c493
+- kind: chore
+- message: chore: Update CODEOWNERS for mobile team after incident review
+- checksum: 3e4f6fa2e35d4bcc56143e2fc95e12d3014b79dd864137a2462ec2ff16789830
