@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37646
-- when: 2026-07-12T16:38:49Z
+- commit_index: 37647
+- when: 2026-07-12T17:22:30Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: Upgrade Flutter SDK constraints
-- checksum: eff71b14421e1ae0539105a9300f6b553d4e694ab1fa830ed05d12e083e1a964
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
+- checksum: ef192d3653759b0ba51f9c6e1b97021e1fb6922aff640354be70a6fc9e2aee0c

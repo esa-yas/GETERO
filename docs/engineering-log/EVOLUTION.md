@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37646 / 37897
+Progress: 37647 / 37897
 
-- `2026-07-10T12:12:32Z` — **Grace Osei**: feat: Add mobile offline cache for task boards after incident review
 - `2026-07-10T12:28:29Z` — **Marcus Webb**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-07-10T12:47:58Z` — **Riley Brooks**: Add e2e smoke for production compose profile
 - `2026-07-10T12:57:49Z` — **Noah Okonkwo**: Align semantic version to 4.0.0
@@ -44,3 +43,4 @@ Progress: 37646 / 37897
 - `2026-07-12T13:58:29Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-07-12T15:24:50Z` — **Jonah Blake**: Add mobile offline cache for task boards after incident review
 - `2026-07-12T16:38:49Z` — **Marcus Webb**: Upgrade Flutter SDK constraints
+- `2026-07-12T17:22:30Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
