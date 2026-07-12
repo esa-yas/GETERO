@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37644
-- when: 2026-07-12T13:58:29Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37645
+- when: 2026-07-12T15:24:50Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout for multi-tenant path
-- checksum: ddb9e4d60e50c05b3925c6d5d29b72d984877be36b1e57eb4fc3abb9d11450a9
+- kind: feat
+- message: Add mobile offline cache for task boards after incident review
+- checksum: aef1ba433d47bf8473f3bfdfbc74ea72610bb033e5b94df7d65dca9d804d6a81
