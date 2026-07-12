@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37643
-- when: 2026-07-12T10:34:05Z
+- commit_index: 37644
+- when: 2026-07-12T13:58:29Z
 - author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage
-- checksum: deb1bb7bc20929e6b515e3bed976457725cee6a711f1478ac8b924b5fdd0652d
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout for multi-tenant path
+- checksum: ddb9e4d60e50c05b3925c6d5d29b72d984877be36b1e57eb4fc3abb9d11450a9

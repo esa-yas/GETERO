@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37643 / 37897
+Progress: 37644 / 37897
 
-- `2026-07-10T09:45:15Z` — **Jonah Blake**: test: Add e2e smoke for production compose profile
 - `2026-07-10T10:00:45Z` — **Diego Alvarez**: Fix animation jank on analytics charts
 - `2026-07-10T11:49:35Z` — **Jonah Blake**: Fix mobile deep-link auth redirect
 - `2026-07-10T12:12:32Z` — **Grace Osei**: feat: Add mobile offline cache for task boards after incident review
@@ -44,3 +43,4 @@ Progress: 37643 / 37897
 - `2026-07-12T08:31:28Z` — **Riley Brooks**: Rotate example secrets and document vault usage with better error codes
 - `2026-07-12T10:17:55Z` — **Riley Brooks**: Align semantic version to 4.0.0
 - `2026-07-12T10:34:05Z` — **Riley Brooks**: security: Rotate example secrets and document vault usage
+- `2026-07-12T13:58:29Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout for multi-tenant path
