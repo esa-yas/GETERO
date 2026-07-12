@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37645 / 37897
+Progress: 37646 / 37897
 
-- `2026-07-10T11:49:35Z` — **Jonah Blake**: Fix mobile deep-link auth redirect
 - `2026-07-10T12:12:32Z` — **Grace Osei**: feat: Add mobile offline cache for task boards after incident review
 - `2026-07-10T12:28:29Z` — **Marcus Webb**: Add Flutter mobile authentication flow for multi-tenant path
 - `2026-07-10T12:47:58Z` — **Riley Brooks**: Add e2e smoke for production compose profile
@@ -44,3 +43,4 @@ Progress: 37645 / 37897
 - `2026-07-12T10:34:05Z` — **Riley Brooks**: security: Rotate example secrets and document vault usage
 - `2026-07-12T13:58:29Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-07-12T15:24:50Z` — **Jonah Blake**: Add mobile offline cache for task boards after incident review
+- `2026-07-12T16:38:49Z` — **Marcus Webb**: Upgrade Flutter SDK constraints

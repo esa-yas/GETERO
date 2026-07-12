@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37645
-- when: 2026-07-12T15:24:50Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37646
+- when: 2026-07-12T16:38:49Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: feat
-- message: Add mobile offline cache for task boards after incident review
-- checksum: aef1ba433d47bf8473f3bfdfbc74ea72610bb033e5b94df7d65dca9d804d6a81
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: eff71b14421e1ae0539105a9300f6b553d4e694ab1fa830ed05d12e083e1a964
