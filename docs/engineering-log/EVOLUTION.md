@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37674 / 37897
+Progress: 37675 / 37897
 
-- `2026-07-11T11:16:20Z` — **Grace Osei**: Fix duplicate push notification delivery
 - `2026-07-11T11:19:55Z` — **Grace Osei**: Update CODEOWNERS for mobile team after incident review
 - `2026-07-11T13:52:36Z` — **Theo Martin**: test: Add chaos suite for redis failover path
 - `2026-07-11T14:35:14Z` — **Riley Brooks**: Expand security regression pack for RBAC
@@ -44,3 +43,4 @@ Progress: 37674 / 37897
 - `2026-07-13T16:23:41Z` — **Elena Rossi**: docs: Clarify simulated timeline educational notice with better error codes
 - `2026-07-13T16:53:53Z` — **Theo Martin**: test: Expand security regression pack for RBAC across packages
 - `2026-07-13T17:15:55Z` — **Riley Brooks**: Refresh dependency audit suppressions for multi-tenant path
+- `2026-07-13T18:31:41Z` — **Riley Brooks**: perf: Improve CDN cache headers for web assets
