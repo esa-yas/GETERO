@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37676
-- when: 2026-07-13T19:03:12Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37677
+- when: 2026-07-13T19:15:40Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Bump infrastructure base images
-- checksum: 4d06c5ac4ef59436bab5e85eec8d4cfe99c2ee2b89e4441ed0856110e4d3a07a
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 8fa942aa3dba86cf82166ed860e98a5a004624e82b17c693ffc03f3989781213
