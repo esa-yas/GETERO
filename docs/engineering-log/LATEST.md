@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37672
-- when: 2026-07-13T16:23:41Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37673
+- when: 2026-07-13T16:53:53Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Clarify simulated timeline educational notice with better error codes
-- checksum: 449f794b65bf3b2dfa32f34824db0b4641b9000b2a55e2fba3495c3bce7eb121
+- kind: test
+- message: test: Expand security regression pack for RBAC across packages
+- checksum: 9a8f88daa2cbf3602684fb9a737f2e2657ff3e07f0386b37bfd9fc3eb145ea2a
