@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37670
-- when: 2026-07-13T13:32:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37671
+- when: 2026-07-13T14:08:02Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality behind feature flag
-- checksum: 933713a80ec7689512205c8ba5cfcc1ab25e3cf2c3254b93e1c867a96aa96920
+- kind: fix
+- message: Fix animation jank on analytics charts
+- checksum: dfb0974e6937bfb2f85ba9d43759942b5ac9a15b2f4ce8d465920a0e9dbf479a
