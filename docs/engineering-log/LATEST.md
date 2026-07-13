@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37650
-- when: 2026-07-13T00:43:57Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37651
+- when: 2026-07-13T02:36:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation
-- checksum: 5553674965f9545de366bdc812a6a557571fbb394eb0f8c5cf3fd8ac8bd24d47
+- kind: perf
+- message: Tune connection pools under peak load
+- checksum: 7126dbbaddd555dd8064847b2cc8e1518b7d1b9bd42eae7c7e15f6ff87de1bc8
