@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37683 / 37897
+Progress: 37684 / 37897
 
-- `2026-07-12T13:58:29Z` — **Riley Brooks**: Fix Flutter secure storage wipe on logout for multi-tenant path
 - `2026-07-12T15:24:50Z` — **Jonah Blake**: Add mobile offline cache for task boards after incident review
 - `2026-07-12T16:38:49Z` — **Marcus Webb**: Upgrade Flutter SDK constraints
 - `2026-07-12T17:22:30Z` — **Marcus Webb**: fix: Fix SCIM patch merge for nested attributes for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 37683 / 37897
 - `2026-07-13T20:02:06Z` — **Sofia Park**: feat: Add advanced SSO OIDC enterprise mappings after incident review
 - `2026-07-13T20:08:43Z` — **Riley Brooks**: feat: Add Flutter mobile authentication flow with better error codes
 - `2026-07-13T21:39:19Z` — **Riley Brooks**: fix: Fix duplicate push notification delivery in API gateway
+- `2026-07-13T22:30:17Z` — **Leo Petrov**: Add certificate PDF render pipeline hooks across packages
