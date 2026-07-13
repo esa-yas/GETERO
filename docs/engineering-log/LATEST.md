@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37649
-- when: 2026-07-12T19:57:03Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37650
+- when: 2026-07-13T00:43:57Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team after incident review
-- checksum: 3e4f6fa2e35d4bcc56143e2fc95e12d3014b79dd864137a2462ec2ff16789830
+- kind: feat
+- message: Add multi-region failover documentation
+- checksum: 5553674965f9545de366bdc812a6a557571fbb394eb0f8c5cf3fd8ac8bd24d47
