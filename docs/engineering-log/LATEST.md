@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37677
-- when: 2026-07-13T19:15:40Z
+- commit_index: 37678
+- when: 2026-07-13T19:28:13Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 8fa942aa3dba86cf82166ed860e98a5a004624e82b17c693ffc03f3989781213
+- kind: test
+- message: test: Add chaos suite for redis failover path (#2678)
+- checksum: 062366f59f8ab93ea8e1bfe6e7b78005d826245cc7ddee5d939219553bf38816
