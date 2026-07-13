@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37669
-- when: 2026-07-13T12:57:38Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37670
+- when: 2026-07-13T13:32:16Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: 6bd134410a7fe11a4e3310513f129826577a1b9ef34b231b920e4c7fbbacb2dc
+- kind: refactor
+- message: refactor: Normalize observability label cardinality behind feature flag
+- checksum: 933713a80ec7689512205c8ba5cfcc1ab25e3cf2c3254b93e1c867a96aa96920
