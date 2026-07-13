@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37675
-- when: 2026-07-13T18:31:41Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37676
+- when: 2026-07-13T19:03:12Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Improve CDN cache headers for web assets
-- checksum: 07200301ecab09d069dc293ecf814f4c564e6945caad98bf1a7e57c765e55027
+- kind: chore
+- message: chore: Bump infrastructure base images
+- checksum: 4d06c5ac4ef59436bab5e85eec8d4cfe99c2ee2b89e4441ed0856110e4d3a07a
