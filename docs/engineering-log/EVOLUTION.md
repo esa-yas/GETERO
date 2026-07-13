@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37655 / 37897
+Progress: 37656 / 37897
 
-- `2026-07-10T15:48:29Z` — **Hannah Lind**: Fix Flutter secure storage wipe on logout
 - `2026-07-10T16:03:31Z` — **Amira Hassan**: chore: Align semantic version to 4.0.0 across packages
 - `2026-07-10T16:31:42Z` — **Theo Martin**: Add mobile offline cache for task boards
 - `2026-07-10T16:33:16Z` — **Riley Brooks**: feat: Add enterprise SCIM user provisioning stub
@@ -44,3 +43,4 @@ Progress: 37655 / 37897
 - `2026-07-13T07:10:44Z` — **Sofia Park**: Fix export job memory spike on large tenants (#2653)
 - `2026-07-13T07:22:11Z` — **Amira Hassan**: feat: Add multi-region failover documentation across packages
 - `2026-07-13T08:51:36Z` — **Kai Nakamura**: Patch dependency CVE in auth crypto stack with better error codes
+- `2026-07-13T09:13:17Z` — **Kai Nakamura**: Update changelog for 4.0 mature release (#2656)
