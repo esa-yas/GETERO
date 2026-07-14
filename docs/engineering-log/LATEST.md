@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37708
-- when: 2026-07-14T19:01:36Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37709
+- when: 2026-07-14T20:28:17Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide (#2708)
-- checksum: fbaae7afa0b8e780c4bb2851b38ce435426d41f7d195dcfc039a089b3ef4f35a
+- kind: fix
+- message: fix: Fix animation jank on analytics charts with better error codes
+- checksum: 53f088b3ab57cc184d1c12de8caa0bbd0dd0b9527fe0ba6cc35d26d22cec96e1
