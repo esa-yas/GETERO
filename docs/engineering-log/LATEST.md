@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37712
-- when: 2026-07-14T22:57:58Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37713
+- when: 2026-07-14T23:23:35Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect
-- checksum: bdf353d71298a10aa494f67a64019a382c8eeb4755fd71ecb9e7c3aff30ad1c0
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: cad304c08b3a9f225b3bf4c0d4a79833af3b9e6ba047157ba11d8a33736b6724
