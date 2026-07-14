@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37693
-- when: 2026-07-14T07:52:54Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37694
+- when: 2026-07-14T07:59:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow (#2693)
-- checksum: 504ab5ff5bd9f395e2afb79163fe82eca2ec99f63a9e41a262c7a446b6b04182
+- kind: perf
+- message: Optimize large-tenant CRM export streaming
+- checksum: 10c8780d1b494449a84122e355df0fe3de24056599ac65d3f16fb55622b30343
