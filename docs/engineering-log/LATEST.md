@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37692
-- when: 2026-07-14T07:42:59Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37693
+- when: 2026-07-14T07:52:54Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: test
-- message: Add Flutter widget tests for login brand
-- checksum: 4d8a00b9ab222a2a3c2264002fab9090160de2369e69d3bd3a33589e1cbf4fba
+- kind: feat
+- message: feat: Add Flutter mobile authentication flow (#2693)
+- checksum: 504ab5ff5bd9f395e2afb79163fe82eca2ec99f63a9e41a262c7a446b6b04182
