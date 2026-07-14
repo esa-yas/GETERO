@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37711
-- when: 2026-07-14T20:43:12Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37712
+- when: 2026-07-14T22:57:58Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: feat
-- message: Add advanced SSO OIDC enterprise mappings for multi-tenant path
-- checksum: 6c88864f77cd58e6eba23b97aa98616dd60e8484396d4b250c90837e08ce98a0
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: bdf353d71298a10aa494f67a64019a382c8eeb4755fd71ecb9e7c3aff30ad1c0
