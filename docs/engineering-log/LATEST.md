@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37703
-- when: 2026-07-14T13:47:39Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37704
+- when: 2026-07-14T13:53:55Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: feat
-- message: Add session device management policies in API gateway
-- checksum: 74a7121f16a67e47661df84bbbacfd9248b34d4a66ec29bd4bfe5f2ccc0d6d03
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack behind feature flag
+- checksum: 774e842f7ee5d856a1d2328212e2975bea57f25bcac975c6c8e60d878e6cd581
