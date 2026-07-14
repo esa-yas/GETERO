@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37687
-- when: 2026-07-14T05:42:19Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37688
+- when: 2026-07-14T05:50:54Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix Flutter secure storage wipe on logout in API gateway
-- checksum: 6e5cf49a3451f331a3c068c5dcbee342c067b86ebcf825099863e1e4207f0804
+- kind: perf
+- message: perf: Tune connection pools under peak load after incident review
+- checksum: 2bab4890ab1f8a35ef68ef154162fec54f80215690489bc51ccffc0b0a882f4e
