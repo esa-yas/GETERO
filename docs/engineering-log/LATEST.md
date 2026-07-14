@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37688
-- when: 2026-07-14T05:50:54Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37689
+- when: 2026-07-14T06:55:51Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load after incident review
-- checksum: 2bab4890ab1f8a35ef68ef154162fec54f80215690489bc51ccffc0b0a882f4e
+- kind: feat
+- message: feat: Add advanced rate limit tiers per plan (#2689)
+- checksum: f105d3d03fc729365bf7320cb9644a05ec1b4ff2801c3b4152c464d48f9f92d3
