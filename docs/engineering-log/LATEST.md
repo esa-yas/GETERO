@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37686
-- when: 2026-07-14T04:39:23Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37687
+- when: 2026-07-14T05:42:19Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add Flutter widget tests for login brand with better error codes
-- checksum: b23c89524cc1f67abfdcd84571c1713343ff9175f7472a35c7d2f6b28e618237
+- kind: fix
+- message: Fix Flutter secure storage wipe on logout in API gateway
+- checksum: 6e5cf49a3451f331a3c068c5dcbee342c067b86ebcf825099863e1e4207f0804
