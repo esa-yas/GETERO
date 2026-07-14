@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37706
-- when: 2026-07-14T18:02:00Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37707
+- when: 2026-07-14T18:45:29Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response
-- checksum: f897dd2fe238079932148ffbcb1aa9370a46011ac2c1642ae59b20a7148d4eba
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: 3e30ec47b6937c5f9b969b32c5a9cba9006304b6d1dce303cd2f14c17d406759
