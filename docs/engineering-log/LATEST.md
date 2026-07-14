@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37709
-- when: 2026-07-14T20:28:17Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37710
+- when: 2026-07-14T20:42:15Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix animation jank on analytics charts with better error codes
-- checksum: 53f088b3ab57cc184d1c12de8caa0bbd0dd0b9527fe0ba6cc35d26d22cec96e1
+- kind: test
+- message: Add chaos suite for redis failover path in API gateway
+- checksum: b2271c4cbbe19b2a86c1e024be0e46ff4a2600b79d0976667aac562f7fd73dc1
