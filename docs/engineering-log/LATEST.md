@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37704
-- when: 2026-07-14T13:53:55Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37705
+- when: 2026-07-14T15:57:31Z
+- author: Hannah Lind <hannah.lind@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack behind feature flag
-- checksum: 774e842f7ee5d856a1d2328212e2975bea57f25bcac975c6c8e60d878e6cd581
+- kind: test
+- message: test: Expand security regression pack for RBAC after incident review
+- checksum: 76b97f0983c5ca53870277904eb6d61dd1b1fd219e2c5fce2678f6ab4555eea0
