@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37707
-- when: 2026-07-14T18:45:29Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37708
+- when: 2026-07-14T19:01:36Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 3e30ec47b6937c5f9b969b32c5a9cba9006304b6d1dce303cd2f14c17d406759
+- kind: docs
+- message: docs: Finalize production readiness guide (#2708)
+- checksum: fbaae7afa0b8e780c4bb2851b38ce435426d41f7d195dcfc039a089b3ef4f35a
