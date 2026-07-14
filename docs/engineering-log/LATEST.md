@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37701
-- when: 2026-07-14T11:45:47Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37702
+- when: 2026-07-14T12:27:58Z
+- author: Grace Osei <grace.osei@getero.dev>
 - era: 3
 - kind: fix
-- message: fix: Fix duplicate push notification delivery (#2701)
-- checksum: 414cc57a36e6412bff64bc23634e5510782cedc918608c84596f55add5543f19
+- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: 590a31636aca7742caf9bf08f57c731916a8e9083fcb958ae3665fd549fdbe62
