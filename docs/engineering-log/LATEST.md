@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37714
-- when: 2026-07-15T00:46:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37715
+- when: 2026-07-15T03:54:47Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
 - kind: fix
-- message: Fix duplicate push notification delivery after incident review
-- checksum: 6ac9ae831299d1dc92400807323e74b70e653e01626cd86d902c8331d66d068b
+- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
+- checksum: 945891490e7cd083fe82af0dce12c46945f2d4dce862d27448ee897018da8f5f
