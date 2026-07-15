@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37732
-- when: 2026-07-15T13:52:05Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37733
+- when: 2026-07-15T13:52:30Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: a09291e4733f4ea4b1edab6c405defb03a80502c644fb092ee68acd27022cb35
+- kind: test
+- message: test: Add e2e smoke for production compose profile
+- checksum: 0d450aaab97c58bbe6984d2d18340c5fc81783d07239d73d0ccb63441e934923
