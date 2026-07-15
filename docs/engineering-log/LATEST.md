@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37728
-- when: 2026-07-15T12:28:44Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37729
+- when: 2026-07-15T13:06:16Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add certificate PDF render pipeline hooks
-- checksum: f786df54cb500fc97b46178306c60435b7fcab05fc854853cdc825b1d8be5423
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack with better error codes
+- checksum: 7025d62bd2eacd8d09f9d70cfd3c7641f2cd706bf3400f05444ed5d6c0acbbec
