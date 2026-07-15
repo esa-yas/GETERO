@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37740
-- when: 2026-07-15T19:27:34Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37741
+- when: 2026-07-15T20:41:43Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add Flutter mobile authentication flow after incident review
-- checksum: e5b1da936c55428c2a9e142a8b6833172b3a27499909e5a27f72984867b2ac25
+- kind: chore
+- message: Upgrade Flutter SDK constraints
+- checksum: 52041d5351a31c4e0f017ef84f8c4bafb28672f1c3c54e94b9008a3aa417e4a5
