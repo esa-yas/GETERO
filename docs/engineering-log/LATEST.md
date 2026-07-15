@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37738
-- when: 2026-07-15T18:53:24Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37739
+- when: 2026-07-15T19:20:36Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load with better error codes
-- checksum: 19962dab0c03c8e028bcc8b40b6de52738a70f691e07152ffb4b75dc9e1a515f
+- kind: refactor
+- message: refactor: Refactor mobile networking interceptors in API gateway
+- checksum: 23cf57eb69ab156d53bc706456e6e685ccf940d403865d5dfe271c5fcbc0458f
