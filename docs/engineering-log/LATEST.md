@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37733
-- when: 2026-07-15T13:52:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37734
+- when: 2026-07-15T14:34:11Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile
-- checksum: 0d450aaab97c58bbe6984d2d18340c5fc81783d07239d73d0ccb63441e934923
+- kind: feat
+- message: feat: Add session device management policies across packages
+- checksum: da22167030ef06f8eb3b8917208484b941b419f94ac18dc3c979ef038c7b1b07
