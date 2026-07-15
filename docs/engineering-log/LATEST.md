@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37721
+- commit_index: 37722
 - when: 2026-07-15T09:25:36Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: abb55d37a8d15a322c5c38adbf8d1553c9a492eb14379b439092902f97b44f60
+- message: Add advanced SSO OIDC enterprise mappings
+- checksum: 8a9322c1199106511722843d06a8f7d44200746625eba843294f547154d3d898
