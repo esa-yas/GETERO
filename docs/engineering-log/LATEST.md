@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37716
-- when: 2026-07-15T03:57:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37717
+- when: 2026-07-15T06:10:58Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: perf
-- message: perf: Tune connection pools under peak load behind feature flag
-- checksum: 19c0dca239f418e4cfda5b4efd45c7d9a74ff1eb26857105320c5ac7171d8f87
+- kind: test
+- message: test: Add e2e smoke for production compose profile for multi-tenant path
+- checksum: 45c295218fee2729344f6059cfa440de17e8c9e40cdeb8257cb406b9b334de14
