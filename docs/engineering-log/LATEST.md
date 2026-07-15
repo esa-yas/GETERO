@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37723
-- when: 2026-07-15T10:49:55Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37724
+- when: 2026-07-15T11:14:27Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: perf
-- message: Tune connection pools under peak load behind feature flag
-- checksum: e48661a118441d300382e4db47c32aef097d1b699129b92d9ad90b1b6905843e
+- kind: fix
+- message: Fix duplicate push notification delivery after incident review
+- checksum: 3a5a93b95b58ca5a7ba974051119604a6bfd45221e224608e8f4809ecb939693
