@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37736
-- when: 2026-07-15T17:48:46Z
+- commit_index: 37737
+- when: 2026-07-15T18:30:09Z
 - author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
 - kind: security
-- message: security: Rotate example secrets and document vault usage behind feature flag
-- checksum: afd98b996da9a48dd92330c9b7fc0fbe7b9cc1237a76f738f17dd5de71c0f049
+- message: security: Add virus-scan hook interface for uploads behind feature flag
+- checksum: 53a1582bc0bbcf9a65f3e5f9f231ba2b375eb13bee1b8db27b3e151a6457348c
