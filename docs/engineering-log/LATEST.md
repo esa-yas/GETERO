@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37735
-- when: 2026-07-15T14:37:26Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37736
+- when: 2026-07-15T17:48:46Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide behind feature flag
-- checksum: 351196b36fbd1b630df46de117181e8b2d9d3ebf49be5146fac6ea2e452b21bb
+- kind: security
+- message: security: Rotate example secrets and document vault usage behind feature flag
+- checksum: afd98b996da9a48dd92330c9b7fc0fbe7b9cc1237a76f738f17dd5de71c0f049
