@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37715
-- when: 2026-07-15T03:54:47Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37716
+- when: 2026-07-15T03:57:50Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix mobile deep-link auth redirect for multi-tenant path
-- checksum: 945891490e7cd083fe82af0dce12c46945f2d4dce862d27448ee897018da8f5f
+- kind: perf
+- message: perf: Tune connection pools under peak load behind feature flag
+- checksum: 19c0dca239f418e4cfda5b4efd45c7d9a74ff1eb26857105320c5ac7171d8f87
