@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37746 / 37897
+Progress: 37747 / 37897
 
-- `2026-07-14T18:45:29Z` — **Jonah Blake**: test: Add e2e smoke for production compose profile
 - `2026-07-14T19:01:36Z` — **Diego Alvarez**: docs: Finalize production readiness guide (#2708)
 - `2026-07-14T20:28:17Z` — **Noah Okonkwo**: fix: Fix animation jank on analytics charts with better error codes
 - `2026-07-14T20:42:15Z` — **Grace Osei**: Add chaos suite for redis failover path in API gateway
@@ -44,3 +43,4 @@ Progress: 37746 / 37897
 - `2026-07-16T00:33:55Z` — **Jonah Blake**: Patch dependency CVE in auth crypto stack with better error codes
 - `2026-07-16T01:55:35Z` — **Diego Alvarez**: Add production readiness checklist automation after incident review
 - `2026-07-16T03:28:52Z` — **Leo Petrov**: test: Expand security regression pack for RBAC with better error codes
+- `2026-07-16T03:51:35Z` — **Kai Nakamura**: Expand security regression pack for RBAC behind feature flag
