@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37755
-- when: 2026-07-16T09:22:40Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37756
+- when: 2026-07-16T09:45:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Upgrade Flutter SDK constraints
-- checksum: 3a83f088cb7b6eb84367506efc0526823dd8e0169f8904ac39a08f96c3fe4739
+- kind: fix
+- message: fix: Fix export job memory spike on large tenants behind feature flag
+- checksum: 46c54f71d46f3838eb43067bfb594f0de648390fbdffa4ab7aa71cacd793f506
