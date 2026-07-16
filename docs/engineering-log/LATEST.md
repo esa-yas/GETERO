@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37759
-- when: 2026-07-16T11:17:52Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37760
+- when: 2026-07-16T12:00:38Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery after incident review
-- checksum: 33476aee22eb2dcc73c910600f80c101d95180fb8ad4b5abbb8a4b78e2669bdb
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile (#2760)
+- checksum: fa97e98a219c35561d11ddceb57fc9e2c8722f4767f4383dbde2db341aab0d12
