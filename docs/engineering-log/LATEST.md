@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37760
-- when: 2026-07-16T12:00:38Z
+- commit_index: 37761
+- when: 2026-07-16T12:13:21Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
 - kind: refactor
-- message: Deduplicate shared DTO packages for mobile (#2760)
-- checksum: fa97e98a219c35561d11ddceb57fc9e2c8722f4767f4383dbde2db341aab0d12
+- message: Refactor mobile networking interceptors after incident review
+- checksum: 2fe262fabe538fa0bf01757dd04601048c88584e35c3b2538ff649dd6d07f01d
