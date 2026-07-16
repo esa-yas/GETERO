@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37754
-- when: 2026-07-16T09:19:18Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37755
+- when: 2026-07-16T09:22:40Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: security
-- message: Strengthen tenant isolation integration tests behind feature flag
-- checksum: b910457a51708aeab7ba36ba8bd3300e8d2d0e68267b704ce8a59d6a5ee43372
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints
+- checksum: 3a83f088cb7b6eb84367506efc0526823dd8e0169f8904ac39a08f96c3fe4739
