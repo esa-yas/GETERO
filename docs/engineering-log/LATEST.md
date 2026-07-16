@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37765
-- when: 2026-07-16T14:15:28Z
+- commit_index: 37766
+- when: 2026-07-16T14:21:17Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: test: Add e2e smoke for production compose profile in API gateway
-- checksum: e2bdfaafac2fba8dc0c391db0457c118d05e758aff2a395fa64f870bb3499ebe
+- kind: security
+- message: Patch dependency CVE in auth crypto stack for multi-tenant path
+- checksum: 8aa726910e1b03e1745fe1aa3f1dd04d7964ba73cb6726cd0b0379c11a042074
