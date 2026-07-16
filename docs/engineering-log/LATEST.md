@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37750
-- when: 2026-07-16T07:46:08Z
+- commit_index: 37751
+- when: 2026-07-16T08:23:52Z
 - author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants across packages
-- checksum: 2f2aeffed95aca53e925fc5b733b9860619f2022a8827a077a3556863fe2b78b
+- kind: perf
+- message: perf: Improve CDN cache headers for web assets with better error codes
+- checksum: c490d8590a19501f130edfb4f14513c38b74442ca94a183e71e831dc03f9a0c9
