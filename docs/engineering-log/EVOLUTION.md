@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37762 / 37897
+Progress: 37763 / 37897
 
-- `2026-07-15T10:49:55Z` — **Priya Nair**: Tune connection pools under peak load behind feature flag
 - `2026-07-15T11:14:27Z` — **Theo Martin**: Fix duplicate push notification delivery after incident review
 - `2026-07-15T12:15:24Z` — **Kai Nakamura**: Add contract tests for SCIM endpoints (#2725)
 - `2026-07-15T12:20:24Z` — **Elena Rossi**: Add contract tests for SCIM endpoints with better error codes
@@ -44,3 +43,4 @@ Progress: 37762 / 37897
 - `2026-07-16T12:00:38Z` — **Marcus Webb**: Deduplicate shared DTO packages for mobile (#2760)
 - `2026-07-16T12:13:21Z` — **Marcus Webb**: Refactor mobile networking interceptors after incident review
 - `2026-07-16T13:12:31Z` — **Marcus Webb**: Add chaos suite for redis failover path with better error codes
+- `2026-07-16T13:38:01Z` — **Riley Brooks**: Update changelog for 4.0 mature release
