@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37771
-- when: 2026-07-16T19:02:47Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37772
+- when: 2026-07-16T22:23:07Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: refactor
-- message: Simplify release train documentation structure
-- checksum: a580a53574f2e39ef2a72970b4c3644852e65d1ff36c9cd909801d1849233cf7
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 3465a0b399474d934ec59e3149f1313a22548c921e65c7d25b53d9a17083814e
