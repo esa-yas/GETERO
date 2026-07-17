@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37779
-- when: 2026-07-17T08:59:40Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37780
+- when: 2026-07-17T09:03:17Z
+- author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation behind feature flag
-- checksum: 10f7e5b90ff083654e8eab3fb0676ca990d7d9806dc75ce596de491c9c91a12a
+- kind: docs
+- message: docs: Improve operator runbooks for incident response after incident review
+- checksum: c77fab48400d91aa107c9918d3849bf1590cafadf0b195ed9664420f6ead79e2
