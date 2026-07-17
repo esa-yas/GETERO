@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37795
-- when: 2026-07-17T13:35:00Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37796
+- when: 2026-07-17T13:39:09Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix duplicate push notification delivery in API gateway
-- checksum: bfefab1d4310be29d1d4978cf00951ebcff902e2317448c88a72ec0b1c8b6acf
+- kind: feat
+- message: feat: Add session device management policies across packages
+- checksum: ff2cb59d1bb710d1fc62f7ca92e7fcdca4902801fb265b6eb7843fa0ba950486
