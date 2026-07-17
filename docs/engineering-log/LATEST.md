@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37804
-- when: 2026-07-17T18:14:05Z
+- commit_index: 37805
+- when: 2026-07-17T18:21:46Z
 - author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path across packages
-- checksum: e9b2c70dd3f9fda5854a03b6994f4406b904c6384f308c89eb32092c5ffb09a9
+- kind: fix
+- message: fix: Fix Flutter secure storage wipe on logout
+- checksum: 808ae31024649531bd3b56415a594070594919079c8f0e057737b8f7f2f45678
