@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37791
-- when: 2026-07-17T12:33:15Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37792
+- when: 2026-07-17T12:51:51Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Normalize observability label cardinality for multi-tenant path
-- checksum: bbaeb7c5fca8f39964b6ae7d8b7beab97eef705885c8a2a0304bbb8f8c14d97d
+- kind: chore
+- message: chore: Upgrade Flutter SDK constraints after incident review
+- checksum: cd74e1b3c4fea0ea66458b76129b741584699305b2329c93d4f00097f14dc8b2

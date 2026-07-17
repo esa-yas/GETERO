@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37791 / 37897
+Progress: 37792 / 37897
 
-- `2026-07-16T09:06:49Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect
 - `2026-07-16T09:13:45Z` — **Amira Hassan**: Consolidate entitlement checks across modules
 - `2026-07-16T09:19:18Z` — **Noah Okonkwo**: Strengthen tenant isolation integration tests behind feature flag
 - `2026-07-16T09:22:40Z` — **Riley Brooks**: chore: Upgrade Flutter SDK constraints
@@ -44,3 +43,4 @@ Progress: 37791 / 37897
 - `2026-07-17T12:26:20Z` — **Theo Martin**: Normalize observability label cardinality after incident review
 - `2026-07-17T12:29:00Z` — **Riley Brooks**: Add chaos testing hooks for notification bus
 - `2026-07-17T12:33:15Z` — **Grace Osei**: refactor: Normalize observability label cardinality for multi-tenant path
+- `2026-07-17T12:51:51Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints after incident review
