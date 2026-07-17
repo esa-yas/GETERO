@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37785
-- when: 2026-07-17T11:07:23Z
-- author: Hannah Lind <hannah.lind@getero.dev>
+- commit_index: 37786
+- when: 2026-07-17T11:50:30Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix export job memory spike on large tenants
-- checksum: e11cf58eaed15e08a4b58003b15c66e3b5b776acac5b3855da5200cbc4a2aa0d
+- kind: security
+- message: Add virus-scan hook interface for uploads in API gateway
+- checksum: 0f253b293aa6f0570f93902724e9b1127ff9bdbd4aeca91b3f57cb169c1de709
