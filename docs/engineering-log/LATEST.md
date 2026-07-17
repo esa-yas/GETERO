@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37797
-- when: 2026-07-17T14:45:55Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37798
+- when: 2026-07-17T14:55:31Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards across packages
-- checksum: c3df827665b84a54c5914e9be5a3d3a1d30cafb20d502a1c3544f1a3558b8e3e
+- kind: docs
+- message: docs: Document mobile release signing process
+- checksum: fa6a6b4b046aacc1f7746bea58c4e72cb2174acb24004fa3139a4d269192713c
