@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37789 / 37897
+Progress: 37790 / 37897
 
-- `2026-07-16T07:46:08Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants across packages
 - `2026-07-16T08:23:52Z` — **Priya Nair**: perf: Improve CDN cache headers for web assets with better error codes
 - `2026-07-16T09:06:49Z` — **Amira Hassan**: fix: Fix mobile deep-link auth redirect
 - `2026-07-16T09:13:45Z` — **Amira Hassan**: Consolidate entitlement checks across modules
@@ -44,3 +43,4 @@ Progress: 37789 / 37897
 - `2026-07-17T11:52:26Z` — **Marcus Webb**: docs: Document mobile release signing process
 - `2026-07-17T11:59:15Z` — **Priya Nair**: Add e2e smoke for production compose profile after incident review
 - `2026-07-17T12:26:20Z` — **Theo Martin**: Normalize observability label cardinality after incident review
+- `2026-07-17T12:29:00Z` — **Riley Brooks**: Add chaos testing hooks for notification bus
