@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37800 / 37897
+Progress: 37801 / 37897
 
-- `2026-07-16T12:13:21Z` — **Marcus Webb**: Refactor mobile networking interceptors after incident review
 - `2026-07-16T13:12:31Z` — **Marcus Webb**: Add chaos suite for redis failover path with better error codes
 - `2026-07-16T13:38:01Z` — **Riley Brooks**: Update changelog for 4.0 mature release
 - `2026-07-16T14:11:55Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release with better error codes
@@ -44,3 +43,4 @@ Progress: 37800 / 37897
 - `2026-07-17T14:55:31Z` — **Ava Chen**: docs: Document mobile release signing process
 - `2026-07-17T15:17:31Z` — **Amira Hassan**: refactor: Refactor mobile networking interceptors
 - `2026-07-17T15:17:41Z` — **Kai Nakamura**: Fix animation jank on analytics charts across packages
+- `2026-07-17T16:00:39Z` — **Amira Hassan**: Fix mobile deep-link auth redirect (#2801)
