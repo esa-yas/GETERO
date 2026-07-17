@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37783
-- when: 2026-07-17T10:29:06Z
+- commit_index: 37784
+- when: 2026-07-17T10:40:33Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: feat
-- message: Add bulk data export jobs with audit trail
-- checksum: e02c22ceb0dde06ea360ec8b67c39307e1c27095f02a2df55b5f4bed920ad091
+- kind: perf
+- message: Shard audit log partitions by month
+- checksum: feca24a8bc8213fb739fce65ffa2c79b752c44b9a7ce056647a1032f71023871
