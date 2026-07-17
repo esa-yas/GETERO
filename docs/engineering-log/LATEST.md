@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37787
-- when: 2026-07-17T11:52:26Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37788
+- when: 2026-07-17T11:59:15Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 506444962f7ada6d4f68eb146f242077b5533c45c0caedcb25c456c3486c7a3b
+- kind: test
+- message: Add e2e smoke for production compose profile after incident review
+- checksum: 79997e28e27056178c3cfe19f9842e100870e9e51a185f8846739ddc9366815d
