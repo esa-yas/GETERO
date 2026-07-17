@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37802 / 37897
+Progress: 37803 / 37897
 
-- `2026-07-16T13:38:01Z` — **Riley Brooks**: Update changelog for 4.0 mature release
 - `2026-07-16T14:11:55Z` — **Ava Chen**: docs: Update changelog for 4.0 mature release with better error codes
 - `2026-07-16T14:15:28Z` — **Ava Chen**: test: Add e2e smoke for production compose profile in API gateway
 - `2026-07-16T14:21:17Z` — **Ava Chen**: Patch dependency CVE in auth crypto stack for multi-tenant path
@@ -44,3 +43,4 @@ Progress: 37802 / 37897
 - `2026-07-17T15:17:41Z` — **Kai Nakamura**: Fix animation jank on analytics charts across packages
 - `2026-07-17T16:00:39Z` — **Amira Hassan**: Fix mobile deep-link auth redirect (#2801)
 - `2026-07-17T17:02:59Z` — **Ava Chen**: refactor: Normalize observability label cardinality behind feature flag
+- `2026-07-17T17:30:25Z` — **Riley Brooks**: docs: Improve operator runbooks for incident response
