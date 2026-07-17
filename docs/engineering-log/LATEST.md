@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37780
-- when: 2026-07-17T09:03:17Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37781
+- when: 2026-07-17T09:20:37Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Improve operator runbooks for incident response after incident review
-- checksum: c77fab48400d91aa107c9918d3849bf1590cafadf0b195ed9664420f6ead79e2
+- kind: fix
+- message: Fix mobile deep-link auth redirect after incident review
+- checksum: 6ee2c6b25b610230f6c592223f690a4163e2575364b4d7ddfc83267991127229
