@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37796
-- when: 2026-07-17T13:39:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37797
+- when: 2026-07-17T14:45:55Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add session device management policies across packages
-- checksum: ff2cb59d1bb710d1fc62f7ca92e7fcdca4902801fb265b6eb7843fa0ba950486
+- message: feat: Add mobile offline cache for task boards across packages
+- checksum: c3df827665b84a54c5914e9be5a3d3a1d30cafb20d502a1c3544f1a3558b8e3e
