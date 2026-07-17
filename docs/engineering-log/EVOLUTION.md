@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37786 / 37897
+Progress: 37787 / 37897
 
-- `2026-07-16T03:51:35Z` — **Kai Nakamura**: Expand security regression pack for RBAC behind feature flag
 - `2026-07-16T04:42:48Z` — **Elena Rossi**: Document mobile release signing process behind feature flag
 - `2026-07-16T05:31:44Z` — **Elena Rossi**: Simplify release train documentation structure
 - `2026-07-16T07:46:08Z` — **Priya Nair**: fix: Fix export job memory spike on large tenants across packages
@@ -44,3 +43,4 @@ Progress: 37786 / 37897
 - `2026-07-17T10:40:33Z` — **Kai Nakamura**: Shard audit log partitions by month
 - `2026-07-17T11:07:23Z` — **Hannah Lind**: fix: Fix export job memory spike on large tenants
 - `2026-07-17T11:50:30Z` — **Marcus Webb**: Add virus-scan hook interface for uploads in API gateway
+- `2026-07-17T11:52:26Z` — **Marcus Webb**: docs: Document mobile release signing process
