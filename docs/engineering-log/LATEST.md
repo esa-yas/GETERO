@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37805
-- when: 2026-07-17T18:21:46Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37806
+- when: 2026-07-17T19:14:14Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix Flutter secure storage wipe on logout
-- checksum: 808ae31024649531bd3b56415a594070594919079c8f0e057737b8f7f2f45678
+- kind: refactor
+- message: Normalize observability label cardinality after incident review
+- checksum: b6dd5a4c005a5c7f7acc4870611fd3f41eb98c40dfe9956bec4c4dc2f2ca8815
