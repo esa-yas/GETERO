@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37775
-- when: 2026-07-17T03:59:24Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37776
+- when: 2026-07-17T04:00:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores (#2775)
-- checksum: 25711c7c58911ad8fcc6ae71516acbf42f5a46aea94c8277e3917948180df42e
+- kind: fix
+- message: fix: Fix mobile deep-link auth redirect
+- checksum: bd5d0b116d74781ff9e6103cd868236992185ecd0d6de0ab8394b8892134a959
