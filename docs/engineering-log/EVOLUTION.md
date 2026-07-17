@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37793 / 37897
+Progress: 37794 / 37897
 
-- `2026-07-16T09:19:18Z` — **Noah Okonkwo**: Strengthen tenant isolation integration tests behind feature flag
 - `2026-07-16T09:22:40Z` — **Riley Brooks**: chore: Upgrade Flutter SDK constraints
 - `2026-07-16T09:45:26Z` — **Sofia Park**: fix: Fix export job memory spike on large tenants behind feature flag
 - `2026-07-16T10:05:21Z` — **Ava Chen**: docs: Document mobile release signing process after incident review
@@ -44,3 +43,4 @@ Progress: 37793 / 37897
 - `2026-07-17T12:33:15Z` — **Grace Osei**: refactor: Normalize observability label cardinality for multi-tenant path
 - `2026-07-17T12:51:51Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-07-17T13:22:46Z` — **Riley Brooks**: Add enterprise SCIM user provisioning stub
+- `2026-07-17T13:29:34Z` — **Theo Martin**: Improve CDN cache headers for web assets
