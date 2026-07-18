@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37818
-- when: 2026-07-18T13:27:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37819
+- when: 2026-07-18T14:03:32Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: Add multi-region failover documentation for multi-tenant path
-- checksum: 38659f5439805570cfa05858b7fe6cec0b08a600b8378f14a02b5936cb001a42
+- kind: test
+- message: Add Flutter widget tests for login brand behind feature flag
+- checksum: 01c8ee53f013d25bafdccd4535d1e2893608747ce035c34fd4b7cbc7eec62eaf
