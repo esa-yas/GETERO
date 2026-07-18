@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37823
-- when: 2026-07-18T18:48:05Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37824
+- when: 2026-07-18T22:27:25Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: test
-- message: Add chaos suite for redis failover path
-- checksum: 88c166b9858ba0ae06eff81aa956cac1c8ec0a2c8d6d8b4fa8fad4a8561c6533
+- kind: security
+- message: Patch dependency CVE in auth crypto stack for multi-tenant path
+- checksum: cace17f375a69fd7dabdbe7b3974bf6e0d03119d429d368bffa081ff604a6e70
