@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37822
-- when: 2026-07-18T18:02:16Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37823
+- when: 2026-07-18T18:48:05Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Align semantic version to 4.0.0 for multi-tenant path
-- checksum: 0588d63f520fdb035af489133e7d8c515cf7fa54ea428c9f4a6ff7f7f8a4cdf4
+- kind: test
+- message: Add chaos suite for redis failover path
+- checksum: 88c166b9858ba0ae06eff81aa956cac1c8ec0a2c8d6d8b4fa8fad4a8561c6533
