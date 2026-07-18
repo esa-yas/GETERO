@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37808
-- when: 2026-07-17T20:40:47Z
-- author: Grace Osei <grace.osei@getero.dev>
+- commit_index: 37809
+- when: 2026-07-18T02:14:55Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Update CODEOWNERS for mobile team in API gateway
-- checksum: ed8b1f0611e297387dea34ef6be5d5171088b9174dff9ad03fa0ffe7a8e6063f
+- kind: fix
+- message: Fix duplicate push notification delivery across packages
+- checksum: 3425999f155276721761403bb4dcd1e43ec72f313d09278a60c887161ae9ec0e
