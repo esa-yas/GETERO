@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37817
-- when: 2026-07-18T13:02:39Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37818
+- when: 2026-07-18T13:27:59Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: security
-- message: security: Patch dependency CVE in auth crypto stack
-- checksum: b0c93f1dc80dd3104d726466ed04ab96a44a5ec982f4f6c94e940c4158071aa3
+- kind: feat
+- message: Add multi-region failover documentation for multi-tenant path
+- checksum: 38659f5439805570cfa05858b7fe6cec0b08a600b8378f14a02b5936cb001a42
