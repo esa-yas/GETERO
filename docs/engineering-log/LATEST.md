@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37809
-- when: 2026-07-18T02:14:55Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37810
+- when: 2026-07-18T08:55:26Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix duplicate push notification delivery across packages
-- checksum: 3425999f155276721761403bb4dcd1e43ec72f313d09278a60c887161ae9ec0e
+- kind: refactor
+- message: refactor: Consolidate entitlement checks across modules behind feature flag
+- checksum: 57d8161b68cd07a5498d18d3067cdaf5788595eaeb2f4612a95501159a3e5c70
