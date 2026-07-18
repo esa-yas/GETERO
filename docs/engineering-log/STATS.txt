@@ -1,5 +1,5 @@
-commits=37813
+commits=37814
 era=3
 year=2026
-kind=test
-hash=8f94d24833f5be96
+kind=perf
+hash=f6dc461b52401c3a
