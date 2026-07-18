@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37815
-- when: 2026-07-18T11:27:50Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37816
+- when: 2026-07-18T12:59:59Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Add virus-scan hook interface for uploads in API gateway
-- checksum: b827d50d176e90e8f6e13fece773750f716c4c34df7c6d2821e2e0e9f9992a47
+- kind: feat
+- message: feat: Add session device management policies
+- checksum: 1558357941adbe41783a5207be1e20d8304bfd29411029fda3bde90422f53e4f
