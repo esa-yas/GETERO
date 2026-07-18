@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37816
-- when: 2026-07-18T12:59:59Z
+- commit_index: 37817
+- when: 2026-07-18T13:02:39Z
 - author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add session device management policies
-- checksum: 1558357941adbe41783a5207be1e20d8304bfd29411029fda3bde90422f53e4f
+- kind: security
+- message: security: Patch dependency CVE in auth crypto stack
+- checksum: b0c93f1dc80dd3104d726466ed04ab96a44a5ec982f4f6c94e940c4158071aa3
