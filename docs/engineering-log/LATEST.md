@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37830
-- when: 2026-07-19T14:16:50Z
-- author: Ava Chen <ava.chen@getero.dev>
+- commit_index: 37831
+- when: 2026-07-19T16:21:41Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: a5b7c7a9970082cd4d6d0795128c72e2d3057e8cf5bcf3dc49773c9a1edcb08a
+- kind: docs
+- message: Improve operator runbooks for incident response across packages
+- checksum: a8ad1cd0755056c7c7197300ac406ddb98a25664d7cc0366ebe6ad4449ed3c42
