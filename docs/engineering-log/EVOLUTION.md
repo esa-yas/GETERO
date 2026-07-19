@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37831 / 37897
+Progress: 37832 / 37897
 
-- `2026-07-17T12:51:51Z` — **Noah Okonkwo**: chore: Upgrade Flutter SDK constraints after incident review
 - `2026-07-17T13:22:46Z` — **Riley Brooks**: Add enterprise SCIM user provisioning stub
 - `2026-07-17T13:29:34Z` — **Theo Martin**: Improve CDN cache headers for web assets
 - `2026-07-17T13:35:00Z` — **Amira Hassan**: fix: Fix duplicate push notification delivery in API gateway
@@ -44,3 +43,4 @@ Progress: 37831 / 37897
 - `2026-07-19T10:54:24Z` — **Marcus Webb**: Document mobile release signing process
 - `2026-07-19T14:16:50Z` — **Ava Chen**: Refresh dependency audit suppressions
 - `2026-07-19T16:21:41Z` — **Amira Hassan**: Improve operator runbooks for incident response across packages
+- `2026-07-19T17:44:24Z` — **Leo Petrov**: Fix duplicate push notification delivery

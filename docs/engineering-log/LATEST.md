@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37831
-- when: 2026-07-19T16:21:41Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37832
+- when: 2026-07-19T17:44:24Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
-- kind: docs
-- message: Improve operator runbooks for incident response across packages
-- checksum: a8ad1cd0755056c7c7197300ac406ddb98a25664d7cc0366ebe6ad4449ed3c42
+- kind: fix
+- message: Fix duplicate push notification delivery
+- checksum: addba40695d994e32798899d28d8554f1cf146cb1982bfc864c067d16676fa24
