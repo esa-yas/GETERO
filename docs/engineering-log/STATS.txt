@@ -1,5 +1,5 @@
-commits=37828
+commits=37829
 era=3
 year=2026
-kind=perf
-hash=6fcca6ad98480ead
+kind=docs
+hash=a6e250b1724b6a2d
