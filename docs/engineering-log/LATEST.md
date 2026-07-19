@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37829
-- when: 2026-07-19T10:54:24Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37830
+- when: 2026-07-19T14:16:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: docs
-- message: Document mobile release signing process
-- checksum: a6e250b1724b6a2d9277a21fb133187a424b1316e3d45f8b5ce5e790ab93255b
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: a5b7c7a9970082cd4d6d0795128c72e2d3057e8cf5bcf3dc49773c9a1edcb08a
