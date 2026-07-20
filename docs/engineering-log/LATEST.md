@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37843
-- when: 2026-07-20T11:11:37Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37844
+- when: 2026-07-20T11:29:56Z
+- author: Amira Hassan <amira.hassan@getero.dev>
 - era: 3
 - kind: feat
-- message: Add multi-region failover documentation (#2843)
-- checksum: a58ca5ab82235c89155031ab58ad5ab7bfc9b6cbcb187677c5379ea92f177bc2
+- message: Add chaos testing hooks for notification bus behind feature flag
+- checksum: bbe6a85c43b3ae9694b5495fa4f8108b521b3cde9dedf28fae2c769fa30ee8b3
