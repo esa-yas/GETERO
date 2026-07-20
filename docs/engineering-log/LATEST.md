@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37855
-- when: 2026-07-20T17:51:32Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37856
+- when: 2026-07-20T18:09:05Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add multi-region failover documentation behind feature flag
-- checksum: 58b99d85a62a0af932c78994f37686dc6ef8ac51fc99913e6889091065b9f149
+- kind: fix
+- message: fix: Fix animation jank on analytics charts (#2856)
+- checksum: 6039a6d826ec897ad1aa1475324d9199a80ceeaeaf908fe0a78da22b21dd0091
