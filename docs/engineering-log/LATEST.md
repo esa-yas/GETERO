@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37850
-- when: 2026-07-20T15:53:26Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37851
+- when: 2026-07-20T16:05:01Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: fix
-- message: Fix animation jank on analytics charts with better error codes
-- checksum: 0cb4977e816e71c3093b7e9567d1dc05008b47772881f0094a903296167e590c
+- kind: feat
+- message: feat: Add bulk data export jobs with audit trail behind feature flag
+- checksum: 5172fdc093ac46efdfaf07e5bfedb0899e94df09b73b5a84cb8258d716a21c30
