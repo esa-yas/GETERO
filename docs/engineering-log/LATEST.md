@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37838
-- when: 2026-07-20T09:01:06Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37839
+- when: 2026-07-20T09:45:59Z
+- author: Leo Petrov <leo.petrov@getero.dev>
 - era: 3
 - kind: feat
-- message: Add advanced rate limit tiers per plan
-- checksum: 605d26fa336025f9043ec7c95284f7cfc4b7e05b6bd90a077a0a6986247da4be
+- message: Add advanced SSO OIDC enterprise mappings for multi-tenant path
+- checksum: 9ba147db0912b65e45bdd2cab7141a5172e296cdbf41bed2bd68fbd4eaa06aec
