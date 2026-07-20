@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37861
-- when: 2026-07-20T20:16:32Z
+- commit_index: 37862
+- when: 2026-07-20T20:27:34Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Simplify release train documentation structure
-- checksum: 2ef6ca5bf5668465d588b680a54600eea10cc800e7a3ebc0759572a46fd7b898
+- kind: fix
+- message: fix: Fix animation jank on analytics charts in API gateway
+- checksum: d792ee15c8d3c3798669e1386478741d5b5a0546c17a4b4f3f048333902b5c25
