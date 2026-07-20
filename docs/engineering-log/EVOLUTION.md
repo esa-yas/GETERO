@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37853 / 37897
+Progress: 37854 / 37897
 
-- `2026-07-18T11:27:06Z` — **Marcus Webb**: Optimize large-tenant CRM export streaming for multi-tenant path
 - `2026-07-18T11:27:50Z` — **Diego Alvarez**: security: Add virus-scan hook interface for uploads in API gateway
 - `2026-07-18T12:59:59Z` — **Jonah Blake**: feat: Add session device management policies
 - `2026-07-18T13:02:39Z` — **Jonah Blake**: security: Patch dependency CVE in auth crypto stack
@@ -44,3 +43,4 @@ Progress: 37853 / 37897
 - `2026-07-20T16:05:01Z` — **Diego Alvarez**: feat: Add bulk data export jobs with audit trail behind feature flag
 - `2026-07-20T16:10:05Z` — **Marcus Webb**: feat: Add multi-region failover documentation
 - `2026-07-20T16:44:50Z` — **Ava Chen**: feat: Add session device management policies behind feature flag
+- `2026-07-20T17:45:15Z` — **Theo Martin**: docs: Update changelog for 4.0 mature release
