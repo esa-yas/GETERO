@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: getero-services-overview
+  namespace: getero
+  labels:
+    app.kubernetes.io/part-of: getero
+spec:
+  clusterIP: None
+  ports:
+    - name: placeholder
+      port: 1
+      targetPort: 1
+  selector: {}
+# ClusterIP services for api/web/ai are defined alongside their Deployments.
+# Add Postgres/Redis/Chroma Services when those workloads are managed in-cluster.

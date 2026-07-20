@@ -1,0 +1,74 @@
+name: CD
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Target environment
+        required: true
+        default: staging
+        type: choice
+        options: [staging, production]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-and-push:
+    name: Build & push images
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - name: api
+            file: infrastructure/docker/Dockerfile.api
+          - name: web
+            file: infrastructure/docker/Dockerfile.web
+          - name: ai
+            file: infrastructure/docker/Dockerfile.ai
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set image tag
+        id: meta
+        run: |
+          if [[ "${GITHUB_REF}" == refs/tags/* ]]; then
+            echo "tag=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          else
+            echo "tag=sha-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Log in to GHCR
+        if: github.event_name != 'pull_request'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build
+        run: |
+          docker build -f ${{ matrix.file }} \
+            -t ghcr.io/${{ github.repository_owner }}/getero-${{ matrix.name }}:${{ steps.meta.outputs.tag }} \
+            -t ghcr.io/${{ github.repository_owner }}/getero-${{ matrix.name }}:latest \
+            .
+      - name: Push
+        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/')
+        run: |
+          docker push ghcr.io/${{ github.repository_owner }}/getero-${{ matrix.name }}:${{ steps.meta.outputs.tag }}
+          docker push ghcr.io/${{ github.repository_owner }}/getero-${{ matrix.name }}:latest
+
+  deploy-stub:
+    name: Deploy stub
+    needs: [build-and-push]
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/')
+    environment: ${{ github.event.inputs.environment || 'staging' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Print deploy plan
+        run: |
+          echo "Would apply infrastructure/k8s manifests to ${{ github.event.inputs.environment || 'staging' }}"
+          echo "kubectl apply -f infrastructure/k8s/"
+          ls infrastructure/k8s

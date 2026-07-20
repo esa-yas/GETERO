@@ -1,0 +1,35 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: getero-ingress
+  namespace: getero
+  annotations:
+    kubernetes.kubernetes.io/ingress.class: nginx
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+spec:
+  tls:
+    - hosts:
+        - app.getero.example
+        - api.getero.example
+      secretName: getero-tls
+  rules:
+    - host: app.getero.example
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: getero-web
+                port:
+                  number: 80
+    - host: api.getero.example
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: getero-api
+                port:
+                  number: 80

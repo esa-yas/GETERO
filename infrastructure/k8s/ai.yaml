@@ -1,0 +1,66 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: getero-ai
+  namespace: getero
+  labels:
+    app: getero-ai
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: getero-ai
+  template:
+    metadata:
+      labels:
+        app: getero-ai
+    spec:
+      containers:
+        - name: ai
+          image: ghcr.io/getero/ai:latest
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - secretRef:
+                name: getero-secrets
+          env:
+            - name: VECTOR_STORE_BACKEND
+              value: chroma
+            - name: CHROMA_HOST
+              value: getero-chroma
+            - name: CHROMA_PORT
+              value: "8000"
+            - name: API_BASE_URL
+              value: http://getero-api
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 20
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 200m
+              memory: 512Mi
+            limits:
+              cpu: "2"
+              memory: 2Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: getero-ai
+  namespace: getero
+spec:
+  selector:
+    app: getero-ai
+  ports:
+    - name: http
+      port: 80
+      targetPort: 8000

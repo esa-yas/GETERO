@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: getero-ai
+  namespace: getero
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: getero-ai
+  template:
+    metadata:
+      labels:
+        app: getero-ai
+    spec:
+      containers:
+        - name: ai
+          image: getero/ai:4.0.0
+          ports:
+            - containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          resources:
+            requests:
+              cpu: 250m
+              memory: 1Gi
+            limits:
+              cpu: "2"
+              memory: 2Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: getero-ai
+  namespace: getero
+spec:
+  selector:
+    app: getero-ai
+  ports:
+    - port: 80
+      targetPort: 8000

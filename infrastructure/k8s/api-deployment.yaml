@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: getero-api
+  namespace: getero
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: getero-api
+  template:
+    metadata:
+      labels:
+        app: getero-api
+    spec:
+      containers:
+        - name: api
+          image: getero/api:4.0.0
+          ports:
+            - containerPort: 4000
+          envFrom:
+            - configMapRef:
+                name: getero-config
+            - secretRef:
+                name: getero-secrets
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 4000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /live
+              port: 4000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: getero-api
+  namespace: getero
+spec:
+  selector:
+    app: getero-api
+  ports:
+    - port: 80
+      targetPort: 4000
