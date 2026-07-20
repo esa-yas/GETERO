@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37854
-- when: 2026-07-20T17:45:15Z
-- author: Theo Martin <theo.martin@getero.dev>
+- commit_index: 37855
+- when: 2026-07-20T17:51:32Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Update changelog for 4.0 mature release
-- checksum: c8ade9f471a22d0ce8bc38e1b92a6a383f617e95daa9b7b079a0186fb5285b2d
+- kind: feat
+- message: feat: Add multi-region failover documentation behind feature flag
+- checksum: 58b99d85a62a0af932c78994f37686dc6ef8ac51fc99913e6889091065b9f149
