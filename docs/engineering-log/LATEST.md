@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37860
-- when: 2026-07-20T20:05:12Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37861
+- when: 2026-07-20T20:16:32Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
 - kind: refactor
-- message: Deduplicate shared DTO packages for mobile (#2860)
-- checksum: faf308a98f68d21e81e82dbcf2729d85e080d2f1f68f53fab944fa91d315f628
+- message: refactor: Simplify release train documentation structure
+- checksum: 2ef6ca5bf5668465d588b680a54600eea10cc800e7a3ebc0759572a46fd7b898
