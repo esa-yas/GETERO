@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37859
-- when: 2026-07-20T20:03:32Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37860
+- when: 2026-07-20T20:05:12Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add mobile offline cache for task boards
-- checksum: beed06ab2506535f67fcbaf53c905da88dcc5579d9a461dad0b7892cf70dcc51
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile (#2860)
+- checksum: faf308a98f68d21e81e82dbcf2729d85e080d2f1f68f53fab944fa91d315f628
