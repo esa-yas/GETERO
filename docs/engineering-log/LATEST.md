@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37852
-- when: 2026-07-20T16:10:05Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37853
+- when: 2026-07-20T16:44:50Z
+- author: Ava Chen <ava.chen@getero.dev>
 - era: 3
 - kind: feat
-- message: feat: Add multi-region failover documentation
-- checksum: d52106b96c3c8e185cd91da9dff535acec7570bbe1061003e37a291fa4ee14a1
+- message: feat: Add session device management policies behind feature flag
+- checksum: ef91aa0faacc6953348dc488ad37199e55b7cc5e89c139e544769ce8f7a32f59
