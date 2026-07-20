@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37834
-- when: 2026-07-20T04:57:50Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37835
+- when: 2026-07-20T07:05:49Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: security
-- message: security: Strengthen tenant isolation integration tests (#2834)
-- checksum: 76b1a38615c3e59328e265d9736b7414696ebbe47cc2ab576f9cbe549b4a7e74
+- kind: feat
+- message: feat: Add multi-region failover documentation
+- checksum: 9734c3874d5d898a3421e9a2af3f1e9e519dd702ad73841c5f3abd385ee0cd41
