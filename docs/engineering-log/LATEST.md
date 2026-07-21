@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37869
-- when: 2026-07-21T02:20:50Z
-- author: Leo Petrov <leo.petrov@getero.dev>
+- commit_index: 37870
+- when: 2026-07-21T03:41:21Z
+- author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
 - kind: refactor
-- message: refactor: Normalize observability label cardinality with better error codes
-- checksum: b46534768ed1791fbf36070fc75f487ddfe51fad1b8cef13beaf21a45e695a3b
+- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
+- checksum: 473701638294b7e16168b698fe5133d1558321ee9aec5c18b1c4fc5bbcdb080d
