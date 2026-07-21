@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37866 / 37897
+Progress: 37867 / 37897
 
-- `2026-07-19T09:47:07Z` — **Marcus Webb**: refactor: Deduplicate shared DTO packages for mobile after incident review
 - `2026-07-19T10:01:00Z` — **Marcus Webb**: perf: Reduce mobile startup frame cost behind feature flag
 - `2026-07-19T10:54:24Z` — **Marcus Webb**: Document mobile release signing process
 - `2026-07-19T14:16:50Z` — **Ava Chen**: Refresh dependency audit suppressions
@@ -44,3 +43,4 @@ Progress: 37866 / 37897
 - `2026-07-20T22:32:50Z` — **Priya Nair**: feat: Add customer success health scores with better error codes
 - `2026-07-21T00:21:09Z` — **Diego Alvarez**: Document mobile release signing process
 - `2026-07-21T00:48:58Z` — **Elena Rossi**: docs: Update changelog for 4.0 mature release
+- `2026-07-21T01:16:50Z` — **Elena Rossi**: Expand security regression pack for RBAC behind feature flag
