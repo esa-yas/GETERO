@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37870
-- when: 2026-07-21T03:41:21Z
+- commit_index: 37871
+- when: 2026-07-21T04:25:31Z
 - author: Kai Nakamura <kai.nakamura@getero.dev>
 - era: 3
-- kind: refactor
-- message: refactor: Deduplicate shared DTO packages for mobile with better error codes
-- checksum: 473701638294b7e16168b698fe5133d1558321ee9aec5c18b1c4fc5bbcdb080d
+- kind: docs
+- message: docs: Finalize production readiness guide (#2871)
+- checksum: d82ff7e04bc0a3bf1e04dd2d7c35936295854f0f5e60c220e7dad31e84c60cca
