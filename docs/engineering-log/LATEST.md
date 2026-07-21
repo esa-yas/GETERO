@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37873
-- when: 2026-07-21T07:20:04Z
-- author: Riley Brooks <riley.brooks@getero.dev>
+- commit_index: 37874
+- when: 2026-07-21T07:36:30Z
+- author: Noah Okonkwo <noah.okonkwo@getero.dev>
 - era: 3
-- kind: chore
-- message: chore: Refresh dependency audit suppressions
-- checksum: 0ded3e579c388a1e7a8d943968c8cac3cbd2bf412f1d0bbe81bbc6539ce98690
+- kind: fix
+- message: fix: Fix SCIM patch merge for nested attributes
+- checksum: 07d03698519f6a5c0a228555da6bfb177af49722773ba42d634378c5dc42aace
