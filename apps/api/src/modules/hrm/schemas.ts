@@ -15,7 +15,9 @@ export const createEmployeeSchema = z.object({
   hireDate: z.string().datetime().optional(),
   managerId: z.string().optional(),
 });
-export const updateEmployeeSchema = createEmployeeSchema.partial().omit({ userId: true });
+export const updateEmployeeSchema = createEmployeeSchema.partial().omit({ userId: true }).extend({
+  terminationDate: z.string().datetime().optional().nullable(),
+});
 
 export const createAttendanceSchema = z.object({
   employeeId: z.string().min(1),
@@ -25,6 +27,7 @@ export const createAttendanceSchema = z.object({
   checkOutAt: z.string().datetime().optional(),
   notes: z.string().max(1000).optional(),
 });
+export const updateAttendanceSchema = createAttendanceSchema.partial();
 
 export const createLeaveSchema = z.object({
   employeeId: z.string().min(1),
@@ -34,18 +37,29 @@ export const createLeaveSchema = z.object({
   days: z.number().positive(),
   reason: z.string().max(2000).optional(),
 });
+export const updateLeaveSchema = z.object({
+  status: z.enum(['PENDING', 'APPROVED', 'REJECTED', 'CANCELLED']).optional(),
+  reason: z.string().max(2000).optional(),
+  startDate: z.string().optional(),
+  endDate: z.string().optional(),
+  days: z.number().positive().optional(),
+});
 
 export const createReviewSchema = z.object({
   employeeId: z.string().min(1),
   reviewerId: z.string().optional(),
   periodStart: z.string(),
   periodEnd: z.string(),
-  rating: z.number().min(0).max(5).optional(),
+  status: z.enum(['DRAFT', 'IN_PROGRESS', 'COMPLETED', 'CANCELLED']).default('DRAFT'),
+  overallRating: z.number().min(0).max(5).optional(),
   summary: z.string().max(5000).optional(),
+  goals: z.array(z.unknown()).optional(),
 });
+export const updateReviewSchema = createReviewSchema.partial();
 
 export const createSkillSchema = z.object({
   name: z.string().min(1).max(100),
   category: z.string().max(100).optional(),
   description: z.string().max(1000).optional(),
 });
+export const updateSkillSchema = createSkillSchema.partial();
