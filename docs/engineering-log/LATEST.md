@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37874
-- when: 2026-07-21T07:36:30Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37875
+- when: 2026-07-21T07:57:46Z
+- author: Jonah Blake <jonah.blake@getero.dev>
 - era: 3
-- kind: fix
-- message: fix: Fix SCIM patch merge for nested attributes
-- checksum: 07d03698519f6a5c0a228555da6bfb177af49722773ba42d634378c5dc42aace
+- kind: docs
+- message: docs: Finalize production readiness guide
+- checksum: 1cd64f0a88e3d12d6bf5caedfccb38784221f5cf5de02053c05d7309848a0d0d
