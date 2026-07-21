@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37871
-- when: 2026-07-21T04:25:31Z
-- author: Kai Nakamura <kai.nakamura@getero.dev>
+- commit_index: 37872
+- when: 2026-07-21T06:16:22Z
+- author: Riley Brooks <riley.brooks@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide (#2871)
-- checksum: d82ff7e04bc0a3bf1e04dd2d7c35936295854f0f5e60c220e7dad31e84c60cca
+- kind: feat
+- message: Add production readiness checklist automation after incident review
+- checksum: c874b1b64b389affae7a713a1768eda206ba061fa57b700800ab4a7071664070
