@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37878
-- when: 2026-07-21T10:27:09Z
-- author: Noah Okonkwo <noah.okonkwo@getero.dev>
+- commit_index: 37879
+- when: 2026-07-21T11:46:20Z
+- author: Elena Rossi <elena.rossi@getero.dev>
 - era: 3
-- kind: chore
-- message: Bump infrastructure base images
-- checksum: e749f4f013a9796d31ab301d55eed249d9f0f9b24a2c37a592f21703c6940ad9
+- kind: feat
+- message: Add mobile offline cache for task boards
+- checksum: d94250f87e73765723c7c838e6e34fe34798b2b89b88bf489b4c27769fb1945b
