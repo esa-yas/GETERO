@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37875
-- when: 2026-07-21T07:57:46Z
-- author: Jonah Blake <jonah.blake@getero.dev>
+- commit_index: 37876
+- when: 2026-07-21T08:16:02Z
+- author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Finalize production readiness guide
-- checksum: 1cd64f0a88e3d12d6bf5caedfccb38784221f5cf5de02053c05d7309848a0d0d
+- kind: refactor
+- message: Refactor mobile networking interceptors after incident review
+- checksum: 85ddaa543a7bb2d7033125113998de9d2490dc1ad2a1895c0e36e2b4cea6b69d
