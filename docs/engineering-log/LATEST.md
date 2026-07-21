@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37864
-- when: 2026-07-20T22:32:50Z
-- author: Priya Nair <priya.nair@getero.dev>
+- commit_index: 37865
+- when: 2026-07-21T00:21:09Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: feat
-- message: feat: Add customer success health scores with better error codes
-- checksum: ed4cefd0aa2f9434e48384eeffc69b1b02009d1a2968a0b498fc7a7cbc0797bd
+- kind: docs
+- message: Document mobile release signing process
+- checksum: 2145232e8d3f430a10498466c1d7187632497a4105c7d25827befa8697bc1ced
