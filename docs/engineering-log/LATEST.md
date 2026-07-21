@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37885
-- when: 2026-07-21T15:53:41Z
-- author: Diego Alvarez <diego.alvarez@getero.dev>
+- commit_index: 37886
+- when: 2026-07-21T17:07:59Z
+- author: Priya Nair <priya.nair@getero.dev>
 - era: 3
 - kind: refactor
-- message: Deduplicate shared DTO packages for mobile
-- checksum: 1ac24cb74f365391157f547866c1d155e6ebe37bbb06f78b3fde04e202d1823c
+- message: refactor: Refactor mobile networking interceptors with better error codes
+- checksum: 2f09c6c00e251675aa8fd48cc2b6f6e785194b2c936550d566bbc4725d7f8741
