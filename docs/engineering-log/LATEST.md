@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37884
-- when: 2026-07-21T15:24:59Z
-- author: Amira Hassan <amira.hassan@getero.dev>
+- commit_index: 37885
+- when: 2026-07-21T15:53:41Z
+- author: Diego Alvarez <diego.alvarez@getero.dev>
 - era: 3
-- kind: perf
-- message: Reduce mobile startup frame cost behind feature flag
-- checksum: 331d8c19f0552abe04c7de7f460eff1523bb51b34406ddfb7c65babb9f9c8baf
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile
+- checksum: 1ac24cb74f365391157f547866c1d155e6ebe37bbb06f78b3fde04e202d1823c
