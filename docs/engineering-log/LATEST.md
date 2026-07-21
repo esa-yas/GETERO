@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37880
-- when: 2026-07-21T11:59:30Z
-- author: Elena Rossi <elena.rossi@getero.dev>
+- commit_index: 37881
+- when: 2026-07-21T13:01:54Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: Simplify release train documentation structure with better error codes
-- checksum: 522a3810283631c5e2b2f40edab1c385583b44082b8951605bf92f8f134ee933
+- kind: test
+- message: test: Add chaos suite for redis failover path across packages
+- checksum: b2baed5bdfb55051584f0876e01bffdeaed5e238e4cc037d504c3dd002a1462f
