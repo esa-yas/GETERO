@@ -2,7 +2,7 @@ import type { PrismaClient, Prisma } from '@getero/database';
 import { AppError } from '../../utils/errors.js';
 import { buildOffsetPage, offsetArgs } from '../../utils/pagination.js';
 import type { z } from 'zod';
-import type { createDashboardSchema, listSchema, metricsQuerySchema } from './schemas.js';
+import type { createDashboardSchema, listSchema, metricsQuerySchema, updateDashboardSchema } from './schemas.js';
 
 export class AnalyticsService {
   constructor(private readonly prisma: PrismaClient) {}
@@ -40,6 +40,32 @@ export class AnalyticsService {
     });
     if (!row) throw AppError.notFound('Dashboard not found');
     return row;
+  }
+
+  async updateDashboard(
+    organizationId: string,
+    id: string,
+    input: z.infer<typeof updateDashboardSchema>,
+  ) {
+    await this.getDashboard(organizationId, id);
+    return this.prisma.dashboard.update({
+      where: { id },
+      data: {
+        ...(input.name !== undefined ? { name: input.name } : {}),
+        ...(input.description !== undefined ? { description: input.description } : {}),
+        ...(input.layout !== undefined
+          ? { layout: input.layout as Prisma.InputJsonValue }
+          : {}),
+        ...(input.isDefault !== undefined ? { isDefault: input.isDefault } : {}),
+      },
+      include: { widgets: true },
+    });
+  }
+
+  async deleteDashboard(organizationId: string, id: string) {
+    await this.getDashboard(organizationId, id);
+    await this.prisma.dashboard.update({ where: { id }, data: { deletedAt: new Date() } });
+    return { success: true };
   }
 
   async metrics(organizationId: string, query: z.infer<typeof metricsQuerySchema>) {

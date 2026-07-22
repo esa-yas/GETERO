@@ -10,6 +10,7 @@ export const createDashboardSchema = z.object({
   layout: z.record(z.unknown()).optional(),
   isDefault: z.boolean().optional(),
 });
+export const updateDashboardSchema = createDashboardSchema.partial();
 
 export const metricsQuerySchema = z.object({
   keys: z.string().optional(),
