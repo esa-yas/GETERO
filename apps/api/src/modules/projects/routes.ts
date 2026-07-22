@@ -1,6 +1,5 @@
 import type { FastifyPluginAsync } from 'fastify';
 import type { ZodTypeProvider } from 'fastify-type-provider-zod';
-import { z } from 'zod';
 import type { PrismaClient } from '../../lib/prisma.js';
 import { authTenantPerm } from '../../utils/guards.js';
 import { ProjectsService } from './service.js';

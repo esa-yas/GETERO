@@ -10,4 +10,18 @@ export async function startServer(app: FastifyInstance, env: Env) {
     app.log.error(err);
     process.exit(1);
   }
+
+  const shutdown = async (signal: string) => {
+    app.log.info({ signal }, 'Shutting down');
+    try {
+      await app.close();
+      process.exit(0);
+    } catch (err) {
+      app.log.error({ err }, 'Error during shutdown');
+      process.exit(1);
+    }
+  };
+
+  process.once('SIGINT', () => void shutdown('SIGINT'));
+  process.once('SIGTERM', () => void shutdown('SIGTERM'));
 }

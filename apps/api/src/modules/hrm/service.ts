@@ -3,8 +3,17 @@ import { AppError } from '../../utils/errors.js';
 import { buildOffsetPage, offsetArgs } from '../../utils/pagination.js';
 import type { z } from 'zod';
 import type {
-  createAttendanceSchema, createEmployeeSchema, createLeaveSchema,
-  createReviewSchema, createSkillSchema, listSchema, updateEmployeeSchema,
+  createAttendanceSchema,
+  createEmployeeSchema,
+  createLeaveSchema,
+  createReviewSchema,
+  createSkillSchema,
+  listSchema,
+  updateAttendanceSchema,
+  updateEmployeeSchema,
+  updateLeaveSchema,
+  updateReviewSchema,
+  updateSkillSchema,
 } from './schemas.js';
 
 export class HrmService {
@@ -16,10 +25,21 @@ export class HrmService {
       organizationId,
       deletedAt: null as Date | null,
       ...(query.status ? { status: query.status as never } : {}),
+      ...(query.search
+        ? {
+            OR: [
+              { employeeNumber: { contains: query.search, mode: 'insensitive' as const } },
+              { user: { email: { contains: query.search, mode: 'insensitive' as const } } },
+            ],
+          }
+        : {}),
     };
     const [data, total] = await Promise.all([
       this.prisma.employee.findMany({
-        where, skip, take, orderBy: { createdAt: query.sortOrder },
+        where,
+        skip,
+        take,
+        orderBy: { createdAt: query.sortOrder },
         include: { user: { include: { profile: true } }, department: true },
       }),
       this.prisma.employee.count({ where }),
@@ -56,12 +76,24 @@ export class HrmService {
     return row;
   }
 
-  async updateEmployee(organizationId: string, id: string, input: z.infer<typeof updateEmployeeSchema>) {
+  async updateEmployee(
+    organizationId: string,
+    id: string,
+    input: z.infer<typeof updateEmployeeSchema>,
+  ) {
     await this.getEmployee(organizationId, id);
-    const { hireDate, ...rest } = input;
+    const { hireDate, terminationDate, ...rest } = input;
     return this.prisma.employee.update({
       where: { id },
-      data: { ...rest, ...(hireDate ? { hireDate: new Date(hireDate) } : {}) },
+      data: {
+        ...rest,
+        ...(hireDate ? { hireDate: new Date(hireDate) } : {}),
+        ...(terminationDate === null
+          ? { terminationDate: null }
+          : terminationDate
+            ? { terminationDate: new Date(terminationDate) }
+            : {}),
+      },
     });
   }
 
@@ -73,7 +105,10 @@ export class HrmService {
 
   async listAttendance(organizationId: string, query: z.infer<typeof listSchema>) {
     const { skip, take, page, limit } = offsetArgs(query);
-    const where = { organizationId };
+    const where = {
+      organizationId,
+      ...(query.status ? { status: query.status as never } : {}),
+    };
     const [data, total] = await Promise.all([
       this.prisma.attendanceRecord.findMany({ where, skip, take, orderBy: { date: 'desc' } }),
       this.prisma.attendanceRecord.count({ where }),
@@ -95,9 +130,42 @@ export class HrmService {
     });
   }
 
+  async getAttendance(organizationId: string, id: string) {
+    const row = await this.prisma.attendanceRecord.findFirst({ where: { id, organizationId } });
+    if (!row) throw AppError.notFound('Attendance record not found');
+    return row;
+  }
+
+  async updateAttendance(
+    organizationId: string,
+    id: string,
+    input: z.infer<typeof updateAttendanceSchema>,
+  ) {
+    await this.getAttendance(organizationId, id);
+    const { date, checkInAt, checkOutAt, ...rest } = input;
+    return this.prisma.attendanceRecord.update({
+      where: { id },
+      data: {
+        ...rest,
+        ...(date ? { date: new Date(date) } : {}),
+        ...(checkInAt ? { checkInAt: new Date(checkInAt) } : {}),
+        ...(checkOutAt ? { checkOutAt: new Date(checkOutAt) } : {}),
+      },
+    });
+  }
+
+  async deleteAttendance(organizationId: string, id: string) {
+    await this.getAttendance(organizationId, id);
+    await this.prisma.attendanceRecord.delete({ where: { id } });
+    return { success: true };
+  }
+
   async listLeave(organizationId: string, query: z.infer<typeof listSchema>) {
     const { skip, take, page, limit } = offsetArgs(query);
-    const where = { organizationId, ...(query.status ? { status: query.status as never } : {}) };
+    const where = {
+      organizationId,
+      ...(query.status ? { status: query.status as never } : {}),
+    };
     const [data, total] = await Promise.all([
       this.prisma.leaveRequest.findMany({ where, skip, take, orderBy: { createdAt: query.sortOrder } }),
       this.prisma.leaveRequest.count({ where }),
@@ -120,11 +188,58 @@ export class HrmService {
     });
   }
 
+  async getLeave(organizationId: string, id: string) {
+    const row = await this.prisma.leaveRequest.findFirst({ where: { id, organizationId } });
+    if (!row) throw AppError.notFound('Leave request not found');
+    return row;
+  }
+
+  async updateLeave(
+    organizationId: string,
+    id: string,
+    input: z.infer<typeof updateLeaveSchema>,
+    approverId?: string,
+  ) {
+    await this.getLeave(organizationId, id);
+    const { startDate, endDate, status, ...rest } = input;
+    return this.prisma.leaveRequest.update({
+      where: { id },
+      data: {
+        ...rest,
+        ...(startDate ? { startDate: new Date(startDate) } : {}),
+        ...(endDate ? { endDate: new Date(endDate) } : {}),
+        ...(status
+          ? {
+              status,
+              ...(status === 'APPROVED' || status === 'REJECTED'
+                ? { approverId, decidedAt: new Date() }
+                : {}),
+            }
+          : {}),
+      },
+    });
+  }
+
+  async deleteLeave(organizationId: string, id: string) {
+    await this.getLeave(organizationId, id);
+    await this.prisma.leaveRequest.delete({ where: { id } });
+    return { success: true };
+  }
+
   async listReviews(organizationId: string, query: z.infer<typeof listSchema>) {
     const { skip, take, page, limit } = offsetArgs(query);
-    const where = { organizationId, deletedAt: null as Date | null };
+    const where = {
+      organizationId,
+      deletedAt: null as Date | null,
+      ...(query.status ? { status: query.status as never } : {}),
+    };
     const [data, total] = await Promise.all([
-      this.prisma.performanceReview.findMany({ where, skip, take, orderBy: { createdAt: query.sortOrder } }),
+      this.prisma.performanceReview.findMany({
+        where,
+        skip,
+        take,
+        orderBy: { createdAt: query.sortOrder },
+      }),
       this.prisma.performanceReview.count({ where }),
     ]);
     return buildOffsetPage(data, total, page, limit);
@@ -138,21 +253,88 @@ export class HrmService {
         reviewerId: input.reviewerId,
         periodStart: new Date(input.periodStart),
         periodEnd: new Date(input.periodEnd),
-        overallRating: input.rating,
+        status: input.status,
+        overallRating: input.overallRating,
         summary: input.summary,
-        status: 'DRAFT',
+        goals: input.goals ?? undefined,
       },
     });
   }
 
-  async listSkills(organizationId: string) {
-    return this.prisma.skill.findMany({
-      where: { organizationId, deletedAt: null },
-      orderBy: { name: 'asc' },
+  async getReview(organizationId: string, id: string) {
+    const row = await this.prisma.performanceReview.findFirst({
+      where: { id, organizationId, deletedAt: null },
     });
+    if (!row) throw AppError.notFound('Review not found');
+    return row;
+  }
+
+  async updateReview(
+    organizationId: string,
+    id: string,
+    input: z.infer<typeof updateReviewSchema>,
+  ) {
+    await this.getReview(organizationId, id);
+    const { periodStart, periodEnd, ...rest } = input;
+    return this.prisma.performanceReview.update({
+      where: { id },
+      data: {
+        ...rest,
+        ...(periodStart ? { periodStart: new Date(periodStart) } : {}),
+        ...(periodEnd ? { periodEnd: new Date(periodEnd) } : {}),
+      },
+    });
+  }
+
+  async deleteReview(organizationId: string, id: string) {
+    await this.getReview(organizationId, id);
+    await this.prisma.performanceReview.update({
+      where: { id },
+      data: { deletedAt: new Date() },
+    });
+    return { success: true };
+  }
+
+  async listSkills(organizationId: string, query: z.infer<typeof listSchema>) {
+    const { skip, take, page, limit } = offsetArgs(query);
+    const where = {
+      organizationId,
+      deletedAt: null as Date | null,
+      ...(query.search
+        ? { name: { contains: query.search, mode: 'insensitive' as const } }
+        : {}),
+    };
+    const [data, total] = await Promise.all([
+      this.prisma.skill.findMany({ where, skip, take, orderBy: { name: 'asc' } }),
+      this.prisma.skill.count({ where }),
+    ]);
+    return buildOffsetPage(data, total, page, limit);
   }
 
   async createSkill(organizationId: string, input: z.infer<typeof createSkillSchema>) {
     return this.prisma.skill.create({ data: { organizationId, ...input } });
+  }
+
+  async getSkill(organizationId: string, id: string) {
+    const row = await this.prisma.skill.findFirst({
+      where: { id, organizationId, deletedAt: null },
+    });
+    if (!row) throw AppError.notFound('Skill not found');
+    return row;
+  }
+
+  async updateSkill(
+    organizationId: string,
+    id: string,
+    input: z.infer<typeof updateSkillSchema>,
+  ) {
+    await this.getSkill(organizationId, id);
+    return this.prisma.skill.update({ where: { id }, data: input });
+  }
+
+  async deleteSkill(organizationId: string, id: string) {
+    await this.getSkill(organizationId, id);
+    await this.prisma.skill.update({ where: { id }, data: { deletedAt: new Date() } });
+    return { success: true };
   }
 }

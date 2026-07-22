@@ -2,9 +2,9 @@ import fp from 'fastify-plugin';
 import rateLimit from '@fastify/rate-limit';
 import type { FastifyPluginAsync } from 'fastify';
 import type { Env } from '../config/env.js';
-import type { Redis } from '../lib/redis.js';
+import type { RedisClient } from '../lib/redis.js';
 
-const rateLimitPlugin: FastifyPluginAsync<{ env: Env; redis: Redis }> = async (app, opts) => {
+const rateLimitPlugin: FastifyPluginAsync<{ env: Env; redis: RedisClient }> = async (app, opts) => {
   await app.register(rateLimit, {
     global: true,
     max: opts.env.RATE_LIMIT_MAX,

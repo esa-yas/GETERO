@@ -1,0 +1,9 @@
+* @getero/platform
+
+/apps/web/ @getero/web
+/apps/api/ @getero/api
+/apps/ai-service/ @getero/ai
+/apps/mobile/ @getero/mobile
+/packages/database/ @getero/platform
+/infrastructure/ @getero/platform
+/.github/ @getero/platform

@@ -12,9 +12,10 @@ tiktoken>=0.8.0
 langchain-core>=0.3.0
 langchain-text-splitters>=0.3.0
 langgraph>=0.2.0
-chromadb>=0.5.0
 openai>=1.55.0
 langchain-openai>=0.2.0
 pytest>=8.3.0
 pytest-asyncio>=0.24.0
 ruff>=0.8.0
+# Optional vector backends (install when needed):
+# chromadb>=0.5.0

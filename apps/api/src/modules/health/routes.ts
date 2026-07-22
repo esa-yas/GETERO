@@ -2,12 +2,11 @@ import type { FastifyPluginAsync } from 'fastify';
 import type { ZodTypeProvider } from 'fastify-type-provider-zod';
 import { z } from 'zod';
 import type { PrismaClient } from '../../lib/prisma.js';
-import type { Redis } from '../../lib/redis.js';
-import type { RedisStore } from '../../lib/redis.js';
+import type { RedisClient, RedisStore } from '../../lib/redis.js';
 
 export interface HealthOpts {
   prisma: PrismaClient;
-  redis: Redis;
+  redis: RedisClient;
   redisStore: RedisStore;
 }
 

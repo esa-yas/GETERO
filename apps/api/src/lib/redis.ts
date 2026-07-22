@@ -1,15 +1,17 @@
-import Redis from 'ioredis';
+import { Redis } from 'ioredis';
 import type { Env } from '../config/env.js';
 import type { Logger } from './logger.js';
 
-export function createRedis(env: Env, logger: Logger): Redis {
+export type RedisClient = Redis;
+
+export function createRedis(env: Env, logger: Logger): RedisClient {
   const redis = new Redis(env.REDIS_URL, {
     maxRetriesPerRequest: 3,
     enableReadyCheck: true,
     lazyConnect: true,
   });
 
-  redis.on('error', (err) => {
+  redis.on('error', (err: Error) => {
     logger.error({ err }, 'Redis connection error');
   });
 
@@ -25,7 +27,7 @@ const SESSION_PREFIX = 'auth:session:';
 const RATE_PREFIX = 'rl:';
 
 export class RedisStore {
-  constructor(private readonly redis: Redis) {}
+  constructor(private readonly redis: RedisClient) {}
 
   async blacklistRefreshToken(jti: string, ttlSeconds: number): Promise<void> {
     await this.redis.set(`${REFRESH_PREFIX}${jti}`, '1', 'EX', Math.max(ttlSeconds, 1));
@@ -77,5 +79,3 @@ export class RedisStore {
     }
   }
 }
-
-export type { Redis };

@@ -5,7 +5,7 @@ import { PrismaClient, Prisma } from '@prisma/client';
  * Precomputed bcrypt hash (cost 10).
  */
 const ADMIN_PASSWORD_HASH =
-  '$2b$10$otdGChyjboMtoyKYv/21KuPFUPkXOcqB/CRThty19mUQq70sUFEjm';
+  '$2a$10$dtcgaqg1BNL8c1u15q4uDuizU.bgQd/1gApvkTMHUnDSw45nsgFL2';
 
 const prisma = new PrismaClient();
 

@@ -533,7 +533,6 @@ model User {
   certificates          Certificate[]
   lessonProgress        LessonProgress[]
   courseProgress        CourseProgress[]
-  trainingEnrollments   TrainingEnrollment[]
   aiConversations       AiConversation[]
   aiReports             AiReport[]
   workflowRuns          WorkflowRun[]         @relation("WorkflowRunTriggeredBy")

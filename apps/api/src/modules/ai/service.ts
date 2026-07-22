@@ -1,9 +1,14 @@
-import type { PrismaClient } from '../../lib/prisma.js';
+import type { PrismaClient, Prisma } from '@getero/database';
 import type { Env } from '../../config/env.js';
 import { AppError } from '../../utils/errors.js';
 import { buildOffsetPage, offsetArgs } from '../../utils/pagination.js';
 import type { z } from 'zod';
 import type { createConversationSchema, listQuerySchema, sendMessageSchema } from './schemas.js';
+
+function asJson(value: unknown): Prisma.InputJsonValue | undefined {
+  if (value === undefined) return undefined;
+  return value as Prisma.InputJsonValue;
+}
 
 export class AiService {
   constructor(
@@ -62,7 +67,7 @@ export class AiService {
         organizationId,
         userId,
         title: input.title ?? input.message.slice(0, 80),
-        context: input.context ?? undefined,
+        context: asJson(input.context) ?? {},
         messages: {
           create: {
             organizationId,
@@ -94,7 +99,7 @@ export class AiService {
         role: 'ASSISTANT',
         content: assistantContent,
         tokenUsage: proxied && typeof proxied === 'object' && proxied !== null && 'usage' in proxied
-          ? ((proxied as { usage: unknown }).usage as object)
+          ? asJson((proxied as { usage: unknown }).usage)
           : undefined,
       },
     });
