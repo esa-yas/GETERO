@@ -3,6 +3,14 @@ import { AppError } from '../../utils/errors.js';
 import { buildOffsetPage, offsetArgs } from '../../utils/pagination.js';
 import type { z } from 'zod';
 import type { createDashboardSchema, listSchema, metricsQuerySchema, updateDashboardSchema } from './schemas.js';
+import {
+  buildAnalyticsOverview,
+  mapDashboard,
+  mapDashboardListItem,
+  mapMetricSnapshot,
+  type AnalyticsOverviewDto,
+  type LiveCountsDto,
+} from './mappers.js';
 
 export class AnalyticsService {
   constructor(private readonly prisma: PrismaClient) {}
@@ -17,20 +25,28 @@ export class AnalyticsService {
       }),
       this.prisma.dashboard.count({ where }),
     ]);
-    return buildOffsetPage(data, total, page, limit);
+    return buildOffsetPage(
+      data.map((row) => mapDashboardListItem(row)),
+      total,
+      page,
+      limit,
+    );
   }
 
   async createDashboard(organizationId: string, userId: string, input: z.infer<typeof createDashboardSchema>) {
-    return this.prisma.dashboard.create({
-      data: {
-        organizationId,
-        userId,
-        name: input.name,
-        description: input.description,
-        layout: (input.layout ?? {}) as Prisma.InputJsonValue,
-        isDefault: input.isDefault ?? false,
-      },
-    });
+    return mapDashboard(
+      await this.prisma.dashboard.create({
+        data: {
+          organizationId,
+          userId,
+          name: input.name,
+          description: input.description,
+          layout: (input.layout ?? {}) as Prisma.InputJsonValue,
+          isDefault: input.isDefault ?? false,
+        },
+        include: { widgets: true },
+      }),
+    );
   }
 
   async getDashboard(organizationId: string, id: string) {
@@ -39,7 +55,7 @@ export class AnalyticsService {
       include: { widgets: true },
     });
     if (!row) throw AppError.notFound('Dashboard not found');
-    return row;
+    return mapDashboard(row);
   }
 
   async updateDashboard(
@@ -48,18 +64,20 @@ export class AnalyticsService {
     input: z.infer<typeof updateDashboardSchema>,
   ) {
     await this.getDashboard(organizationId, id);
-    return this.prisma.dashboard.update({
-      where: { id },
-      data: {
-        ...(input.name !== undefined ? { name: input.name } : {}),
-        ...(input.description !== undefined ? { description: input.description } : {}),
-        ...(input.layout !== undefined
-          ? { layout: input.layout as Prisma.InputJsonValue }
-          : {}),
-        ...(input.isDefault !== undefined ? { isDefault: input.isDefault } : {}),
-      },
-      include: { widgets: true },
-    });
+    return mapDashboard(
+      await this.prisma.dashboard.update({
+        where: { id },
+        data: {
+          ...(input.name !== undefined ? { name: input.name } : {}),
+          ...(input.description !== undefined ? { description: input.description } : {}),
+          ...(input.layout !== undefined
+            ? { layout: input.layout as Prisma.InputJsonValue }
+            : {}),
+          ...(input.isDefault !== undefined ? { isDefault: input.isDefault } : {}),
+        },
+        include: { widgets: true },
+      }),
+    );
   }
 
   async deleteDashboard(organizationId: string, id: string) {
@@ -68,7 +86,20 @@ export class AnalyticsService {
     return { success: true };
   }
 
+  async overview(organizationId: string, query: z.infer<typeof metricsQuerySchema>): Promise<AnalyticsOverviewDto> {
+    const { live, snapshots } = await this.fetchMetricData(organizationId, query);
+    return buildAnalyticsOverview({ live, snapshots });
+  }
+
   async metrics(organizationId: string, query: z.infer<typeof metricsQuerySchema>) {
+    const { live, snapshots } = await this.fetchMetricData(organizationId, query);
+    return {
+      live,
+      snapshots: snapshots.map(mapMetricSnapshot),
+    };
+  }
+
+  private async fetchMetricData(organizationId: string, query: z.infer<typeof metricsQuerySchema>) {
     const keys = query.keys?.split(',').map((k) => k.trim()).filter(Boolean);
     const where: Prisma.MetricSnapshotWhereInput = {
       organizationId,
@@ -99,9 +130,7 @@ export class AnalyticsService {
       this.prisma.course.count({ where: { organizationId, deletedAt: null } }),
     ]);
 
-    return {
-      live: { customers, leads, dealsWon, employees, projects, courses },
-      snapshots,
-    };
+    const live: LiveCountsDto = { customers, leads, dealsWon, employees, projects, courses };
+    return { live, snapshots };
   }
 }

@@ -23,5 +23,7 @@ const analyticsRoutes: FastifyPluginAsync<AnalyticsRoutesOpts> = async (app, opt
     async (request) => service.deleteDashboard(request.organizationId, request.params.id));
   r.get('/metrics', { schema: { tags: ['analytics'], querystring: metricsQuerySchema }, preHandler: authTenantPerm(app, 'analytics:read') },
     async (request) => service.metrics(request.organizationId, request.query));
+  r.get('/overview', { schema: { tags: ['analytics'], querystring: metricsQuerySchema, summary: 'Executive analytics overview DTO' }, preHandler: authTenantPerm(app, 'analytics:read') },
+    async (request) => service.overview(request.organizationId, request.query));
 };
 export default analyticsRoutes;

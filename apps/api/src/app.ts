@@ -34,6 +34,7 @@ import { webhooksRoutes } from './modules/webhooks/index.js';
 import { integrationsRoutes } from './modules/integrations/index.js';
 import { searchRoutes } from './modules/search/index.js';
 import { workflowsRoutes } from './modules/workflows/index.js';
+import { reportsRoutes } from './modules/reports/index.js';
 import websocketGateway from './websocket/gateway.js';
 
 export interface BuildAppOptions {
@@ -113,6 +114,7 @@ export async function buildApp(opts: BuildAppOptions) {
       await api.register(integrationsRoutes, { prefix: '/integrations', prisma });
       await api.register(searchRoutes, { prefix: '/search', prisma });
       await api.register(workflowsRoutes, { prefix: '/workflows', prisma });
+      await api.register(reportsRoutes, { prefix: '/reports', prisma });
     },
     { prefix: '/api/v1' },
   );

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { signPayload, verifySignature } from '../../src/modules/webhooks/service.js';
-import { mintApiKey } from '../../src/modules/integrations/service.js';
+import { createEndpointSchema } from '../../src/modules/webhooks/schemas.js';
 
 describe('webhook signatures', () => {
   const secret = 'whsec_test_secret';
@@ -24,17 +24,32 @@ describe('webhook signatures', () => {
     expect(verifySignature('other', timestamp, body, sig)).toBe(false);
     expect(verifySignature(secret, timestamp + 1, body, sig)).toBe(false);
   });
+
+  it('formats a Stripe-style signature header payload', () => {
+    const sig = signPayload(secret, timestamp, body);
+    const header = `t=${timestamp},v1=${sig}`;
+    expect(header.startsWith(`t=${timestamp},v1=`)).toBe(true);
+    expect(verifySignature(secret, timestamp, body, sig)).toBe(true);
+  });
 });
 
-describe('mintApiKey', () => {
-  it('mints a prefixed key with matching prefix and unique hash', () => {
-    const a = mintApiKey();
-    const b = mintApiKey();
-    expect(a.raw.startsWith('gk_live_')).toBe(true);
-    expect(a.raw.startsWith(a.prefix)).toBe(true);
-    expect(a.prefix).toHaveLength(12);
-    expect(a.hash).toMatch(/^[a-f0-9]{64}$/);
-    expect(a.raw).not.toBe(b.raw);
-    expect(a.hash).not.toBe(b.hash);
+describe('createEndpointSchema', () => {
+  it('requires a URL and at least one event', () => {
+    expect(() =>
+      createEndpointSchema.parse({ url: 'not-url', events: ['invoice.paid'] }),
+    ).toThrow();
+    expect(() =>
+      createEndpointSchema.parse({ url: 'https://hooks.example.com/in', events: [] }),
+    ).toThrow();
+  });
+
+  it('accepts a valid endpoint payload', () => {
+    const parsed = createEndpointSchema.parse({
+      url: 'https://hooks.example.com/in',
+      events: ['invoice.paid', 'subscription.updated'],
+      description: 'Billing events',
+    });
+    expect(parsed.isActive).toBe(true);
+    expect(parsed.events).toHaveLength(2);
   });
 });

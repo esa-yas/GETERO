@@ -2,6 +2,7 @@ import type { PrismaClient } from '../../lib/prisma.js';
 import { AppError } from '../../utils/errors.js';
 import { buildOffsetPage, offsetArgs } from '../../utils/pagination.js';
 import type { z } from 'zod';
+import { mapNotification, mapNotificationListItem } from './mappers.js';
 import type { listQuerySchema } from './schemas.js';
 
 export class NotificationService {
@@ -13,21 +14,25 @@ export class NotificationService {
       organizationId,
       userId,
       ...(query.unreadOnly ? { readAt: null as Date | null } : {}),
+      ...(query.status ? { status: query.status } : {}),
+      ...(query.channel ? { channel: query.channel } : {}),
     };
     const [data, total] = await Promise.all([
       this.prisma.notification.findMany({ where, skip, take, orderBy: { createdAt: query.sortOrder } }),
       this.prisma.notification.count({ where }),
     ]);
-    return buildOffsetPage(data, total, page, limit);
+    return buildOffsetPage(data.map(mapNotificationListItem), total, page, limit);
   }
 
   async markRead(organizationId: string, userId: string, id: string) {
     const row = await this.prisma.notification.findFirst({ where: { id, organizationId, userId } });
     if (!row) throw AppError.notFound('Notification not found');
-    return this.prisma.notification.update({
-      where: { id },
-      data: { readAt: new Date(), status: 'READ' },
-    });
+    return mapNotification(
+      await this.prisma.notification.update({
+        where: { id },
+        data: { readAt: new Date(), status: 'READ' },
+      }),
+    );
   }
 
   async markAllRead(organizationId: string, userId: string) {

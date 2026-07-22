@@ -1,8 +1,9 @@
-import { createHmac, randomBytes } from 'node:crypto';
+import { randomBytes } from 'node:crypto';
 import type { PrismaClient, Prisma } from '@getero/database';
 import type { z } from 'zod';
 import { AppError } from '../../utils/errors.js';
 import { buildOffsetPage, offsetArgs } from '../../utils/pagination.js';
+import { signFileUrl } from './signing.js';
 import type {
   downloadUrlSchema,
   fileListSchema,
@@ -18,9 +19,6 @@ function asJson(value: unknown): Prisma.InputJsonValue | undefined {
 function serialize<T extends { sizeBytes: bigint }>(file: T) {
   return { ...file, sizeBytes: Number(file.sizeBytes) };
 }
-
-const SIGNING_SECRET =
-  process.env.FILE_SIGNING_SECRET ?? process.env.JWT_SECRET ?? 'dev-file-signing-secret';
 
 export class FilesService {
   constructor(private readonly prisma: PrismaClient) {}
@@ -81,7 +79,7 @@ export class FilesService {
         metadata: asJson(metadata) ?? {},
       },
     });
-    const uploadUrl = this.signUrl(storageKey, 900, 'PUT');
+    const uploadUrl = signFileUrl(storageKey, 900, 'PUT');
     return { file: serialize(file), upload: { url: uploadUrl, method: 'PUT', expiresIn: 900 } };
   }
 
@@ -108,17 +106,7 @@ export class FilesService {
     input: z.infer<typeof downloadUrlSchema>,
   ) {
     const file = await this.get(organizationId, id);
-    const url = this.signUrl(file.storageKey, input.expiresInSeconds, 'GET');
+    const url = signFileUrl(file.storageKey, input.expiresInSeconds, 'GET');
     return { url, method: 'GET', expiresIn: input.expiresInSeconds };
-  }
-
-  /** Produce a signed, expiring URL string (object-store agnostic). */
-  private signUrl(storageKey: string, expiresInSeconds: number, method: string): string {
-    const expires = Math.floor(Date.now() / 1000) + expiresInSeconds;
-    const payload = `${method}:${storageKey}:${expires}`;
-    const signature = createHmac('sha256', SIGNING_SECRET).update(payload).digest('hex');
-    const base = process.env.FILE_STORAGE_BASE_URL ?? 'https://files.getero.local';
-    const params = new URLSearchParams({ expires: String(expires), signature });
-    return `${base}/${encodeURI(storageKey)}?${params.toString()}`;
   }
 }
