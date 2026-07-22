@@ -11,7 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app import __version__
-from app.api.routes import chat, embeddings, health, rag, reports, workflows
+from app.api.routes import chat, embeddings, health, insights, rag, reports, workflows
 from app.config import get_settings
 from app.logging_config import configure_logging, get_logger
 
@@ -84,6 +84,7 @@ def create_app() -> FastAPI:
     application.include_router(reports.router)
     application.include_router(workflows.router)
     application.include_router(embeddings.router)
+    application.include_router(insights.router)
 
     return application
 
