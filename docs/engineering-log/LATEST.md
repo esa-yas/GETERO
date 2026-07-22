@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37892
-- when: 2026-07-21T22:29:14Z
+- commit_index: 37893
+- when: 2026-07-22T00:09:08Z
 - author: Theo Martin <theo.martin@getero.dev>
 - era: 3
-- kind: security
-- message: security: Rotate example secrets and document vault usage across packages
-- checksum: 0058034a5048b72770192397a35b81ee89493c073be849e14afe8267b6be9548
+- kind: feat
+- message: feat: Add mobile offline cache for task boards behind feature flag
+- checksum: e38c11a88cadc3b1fb1f0368797519e6c63024a6551cca989a698fbbb4fdbb13
