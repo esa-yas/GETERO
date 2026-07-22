@@ -20,7 +20,7 @@ Clients include browser SPA/Next.js, Flutter mobile, and service-to-service call
 
 - Stateless horizontal scale for API/AI  
 - Consistent auth story across clients  
-- Works offline for educational local demos  
+- Works offline for local demos  
 
 **Negative**
 

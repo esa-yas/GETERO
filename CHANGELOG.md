@@ -5,8 +5,6 @@ All notable changes to Getero are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-> **Note:** Version milestones below align with the [simulated educational timeline](docs/architecture/SIMULATED_TIMELINE.md). Dates reflect the simulated product eras, not a live commercial release calendar.
-
 ## [4.0.0] — 2026-07 — Mature Product
 
 ### Added

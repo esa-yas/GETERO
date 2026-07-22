@@ -14,14 +14,13 @@ Use **Flutter / Dart** for `apps/mobile`:
 - Single codebase with strong UI consistency  
 - Good performance for form-heavy enterprise flows  
 - Clear separation from the Next.js web stack (avoids forcing RN into the monorepo JS graph)  
-- Educational diversity (students see TS + Python + Dart)
-
+- Strong offline-capable UX for approvals and field workflows
 ## Consequences
 
 **Positive**
 
 - Productive cross-platform UI  
-- Distinct mobile architecture module for teaching  
+- Distinct mobile architecture module in the monorepo  
 
 **Negative**
 

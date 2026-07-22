@@ -14,7 +14,7 @@ Company knowledge RAG needs approximate nearest-neighbor search over embeddings 
 - Abstract behind `VectorStore` interface in `apps/ai-service` with `memory` backend for tests.  
 - Always **tenant-scoped collections** / filters.
 
-Managed SaaS vector DBs remain optional later; not required for the educational platform core.
+Managed SaaS vector DBs remain optional later; not required for the platform core.
 
 ## Consequences
 

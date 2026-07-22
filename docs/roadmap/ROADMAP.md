@@ -1,6 +1,6 @@
 # Getero Product Roadmap
 
-Phased delivery of the Getero Enterprise Operating System. Phases map to product capability (not the simulated Git-year narrative). Epics are intentionally coarse for planning.
+Phased delivery of the Getero Enterprise Operating System. Phases map to product capability. Epics are intentionally coarse for planning.
 
 ---
 

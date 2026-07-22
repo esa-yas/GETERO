@@ -4,15 +4,9 @@
 
 Getero unifies ERP, CRM, HRM, Project Management, Business Intelligence, Learning Management, and an AI Business Assistant into a single multi-tenant platform for modern organizations.
 
----
+## Educational Notice
 
-## Educational Notice — Simulated Development History
-
-> **Important:** This repository’s Git history represents a **simulated 4-year engineering timeline** created for educational purposes. It demonstrates how a large enterprise application evolves—architecture decisions, module growth, technical debt, refactoring, security hardening, and production readiness—not a literal chronology of a single live product team. Commit dates, author patterns, and volume (~37,897 commits) are intentionally constructed to teach students realistic large-scale software evolution.
-
-The product codebase itself is a real, production-oriented architecture intended for study and extension.
-
----
+This repository is for **educational purposes**. The Git history includes a simulated multi-year engineering timeline created for learning how large enterprise platforms evolve. Commit dates, authors, and volume are synthetic teaching fixtures — not a claim about real commercial product development. The application architecture and codebase are production-oriented and intended for study and extension.
 
 ## Platform Overview
 
@@ -52,7 +46,7 @@ getero/
 │   └── config/        # Shared TS / ESLint / Tailwind configs
 ├── infrastructure/    # Docker, K8s, Terraform, monitoring
 ├── docs/              # Architecture, ADRs, roadmap, runbooks
-├── scripts/           # DevOps & educational history tooling
+├── scripts/           # DevOps & history tooling
 └── tests/             # Cross-cutting integration & e2e suites
 ```
 
@@ -128,8 +122,8 @@ Default seed admin: `admin@getero.local` / `ChangeMe!Admin1`
 | Year 3 | Enterprise | Microservices, AI, analytics, cloud, monitoring |
 | Year 4 | Mature | Enterprise hardening, mobile, automation, prod readiness |
 
-See [SIMULATED_TIMELINE.md](docs/architecture/SIMULATED_TIMELINE.md) for the educational narrative.
+See [SIMULATED_TIMELINE.md](docs/architecture/SIMULATED_TIMELINE.md) for the Year 1–4 narrative.
 
 ## License
 
-Proprietary — All rights reserved. Educational use of this repository’s structure and simulated history is permitted for learning.
+Proprietary — All rights reserved.

@@ -1,7 +1,5 @@
 # Getero Engineering Evolution Log (rolling window)
 
-> Simulated educational timeline. See README educational notice.
-
 Progress: 37897 / 37897
 
 - `2026-07-20T19:53:05Z` — **Kai Nakamura**: Add multi-region failover documentation behind feature flag

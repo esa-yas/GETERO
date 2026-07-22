@@ -2,10 +2,6 @@
 
 Thank you for contributing. Getero is structured as a pnpm monorepo with clear module boundaries.
 
-## Educational history notice
-
-This repository includes a **simulated multi-year Git history** for learning. Do not treat historical commit authorship or dates as a literal commercial product chronology. See `README.md` and `docs/architecture/SIMULATED_TIMELINE.md`.
-
 ## Development workflow
 
 1. Fork / branch from `main` using `feat/`, `fix/`, `docs/`, or `chore/` prefixes.

@@ -16,7 +16,7 @@ Use **Fastify** for `apps/api` because of:
 - Plugin architecture matching modular domains (CRM, HRM, …)  
 - Clear separation from the Next.js web app (no “API-in-frontend” trap)
 
-NestJS was rejected as heavier than needed for the educational monorepo; Express was rejected for weaker modern DX defaults.
+NestJS was rejected as heavier than needed for this monorepo; Express was rejected for weaker modern DX defaults.
 
 ## Consequences
 

@@ -1,6 +1,4 @@
-# Simulated 4-Year Educational Timeline
-
-> **Disclaimer:** This timeline is a **teaching narrative**. Commit dates, author volume, and “years” in Git history are intentionally simulated so students can study how a large enterprise platform evolves. It is not a claim about real calendar development of a commercial product.
+# Simulated 4-Year Timeline
 
 Getero’s simulated history progresses from a greenfield monorepo to a production-ready multi-tenant enterprise OS with AI.
 
@@ -78,7 +76,7 @@ Getero’s simulated history progresses from a greenfield monorepo to a producti
 
 - Operating a multi-app monorepo at scale  
 - Incident response and rollback discipline  
-- Distinguishing educational simulation from product claims  
+- Separating narrative timeline markers from live release process  
 
 ---
 
@@ -99,7 +97,7 @@ timeline
 
 ---
 
-## How Students Should Use This
+## How to Use This Timeline
 
 1. Read ADRs in chronological order (`docs/adr`).  
 2. Compare Year 1 schema assumptions with Year 4 `DATA_MODEL.md`.  
@@ -112,5 +110,5 @@ Related: [Architecture README](./README.md) · [Roadmap](../roadmap/ROADMAP.md)
 
 - Target simulated engineering commits: **37,897**
 - Repository tip includes those commits plus a small set of product-tree merge/milestone commits (~37,907 total on `main` at baseline).
-- Authors and timestamps are synthetic educational fixtures.
+- Authors and timestamps are synthetic fixtures.
 

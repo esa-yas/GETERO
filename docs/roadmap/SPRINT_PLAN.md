@@ -1,6 +1,6 @@
 # Sample Sprint Plan
 
-Two-week sprints. Examples illustrate how Getero epics break into backlog items. Velocity is illustrative for educational planning exercises.
+Two-week sprints. Examples illustrate how Getero epics break into backlog items. Velocity figures are illustrative.
 
 ---
 

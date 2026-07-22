@@ -2,8 +2,6 @@
 
 This document describes the Getero platform architecture in a C4-style narrative: context, containers, components, and key runtime flows. Getero is an **AI-powered Enterprise Operating System** combining ERP/CRM/HRM/Projects/LMS/Analytics with a multi-tenant AI assistant.
 
-> **Educational note:** The repository’s Git history simulates a 4-year engineering timeline. The architecture described here is the mature (Year 4) target state.
-
 ---
 
 ## 1. System Context (C4 Level 1)
@@ -188,7 +186,7 @@ Local development uses root `docker-compose.yml` (Postgres, Redis, API, Web, AI,
 
 ## 8. Related Documents
 
-- [SIMULATED_TIMELINE.md](./SIMULATED_TIMELINE.md) — educational Year 1–4 narrative  
+- [SIMULATED_TIMELINE.md](./SIMULATED_TIMELINE.md) — Year 1–4 narrative  
 - [MULTI_TENANCY.md](./MULTI_TENANCY.md)  
 - [DATA_MODEL.md](./DATA_MODEL.md)  
 - [../adr/README.md](../adr/README.md) — Architecture Decision Records  

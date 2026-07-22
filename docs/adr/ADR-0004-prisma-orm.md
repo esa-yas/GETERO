@@ -16,7 +16,7 @@ Use **Prisma** in `packages/database` as the system of record for OLTP schemas, 
 **Positive**
 
 - Excellent TypeScript DX  
-- Declarative migrations for educational clarity  
+- Declarative migrations with a clear schema history  
 - Central schema package shared conceptually across docs and API  
 
 **Negative**

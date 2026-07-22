@@ -6,7 +6,7 @@
 
 ## Context
 
-Getero spans web, API, AI, mobile, shared types, and infrastructure. Separate repositories would slow cross-cutting changes (auth contracts, shared Zod schemas, design system) and complicate the educational narrative of coherent evolution.
+Getero spans web, API, AI, mobile, shared types, and infrastructure. Separate repositories would slow cross-cutting changes (auth contracts, shared Zod schemas, design system) and complicate coherent evolution across modules.
 
 ## Decision
 
@@ -22,7 +22,7 @@ Use a **pnpm monorepo** (`apps/*`, `packages/*`) with:
 
 - Atomic PRs across API + web + shared types  
 - Single CI graph and consistent versioning story  
-- Easier onboarding for students exploring the full system  
+- Easier onboarding when exploring the full system  
 
 **Negative**
 
