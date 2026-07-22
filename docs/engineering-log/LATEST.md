@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37894
-- when: 2026-07-22T00:55:48Z
+- commit_index: 37895
+- when: 2026-07-22T07:06:29Z
 - author: Marcus Webb <marcus.webb@getero.dev>
 - era: 3
-- kind: docs
-- message: docs: Document mobile release signing process
-- checksum: 636aba969f33c799b28908e22e6e9822f646414e76c4767d39bb509a4cee898f
+- kind: refactor
+- message: Deduplicate shared DTO packages for mobile in API gateway
+- checksum: 89e7f79cc938ca7e62415256e134c977088eae56bd936609c69dad52008534df
