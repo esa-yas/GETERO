@@ -1,4 +1,4 @@
-import type { PrismaClient } from '../../lib/prisma.js';
+import type { PrismaClient, Prisma } from '@getero/database';
 import { AppError } from '../../utils/errors.js';
 import { buildOffsetPage, offsetArgs } from '../../utils/pagination.js';
 import type { z } from 'zod';
@@ -15,6 +15,11 @@ import type {
   updateReviewSchema,
   updateSkillSchema,
 } from './schemas.js';
+
+function asJson(value: unknown): Prisma.InputJsonValue | undefined {
+  if (value === undefined) return undefined;
+  return value as Prisma.InputJsonValue;
+}
 
 export class HrmService {
   constructor(private readonly prisma: PrismaClient) {}
@@ -256,7 +261,7 @@ export class HrmService {
         status: input.status,
         overallRating: input.overallRating,
         summary: input.summary,
-        goals: input.goals ?? undefined,
+        goals: asJson(input.goals) ?? [],
       },
     });
   }
@@ -275,13 +280,14 @@ export class HrmService {
     input: z.infer<typeof updateReviewSchema>,
   ) {
     await this.getReview(organizationId, id);
-    const { periodStart, periodEnd, ...rest } = input;
+    const { periodStart, periodEnd, goals, ...rest } = input;
     return this.prisma.performanceReview.update({
       where: { id },
       data: {
         ...rest,
         ...(periodStart ? { periodStart: new Date(periodStart) } : {}),
         ...(periodEnd ? { periodEnd: new Date(periodEnd) } : {}),
+        ...(goals !== undefined ? { goals: asJson(goals) } : {}),
       },
     });
   }
