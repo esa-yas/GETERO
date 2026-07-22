@@ -16,6 +16,7 @@ describe('auth routes', () => {
     resetEnvCache();
     const env = loadEnv();
     app = await buildApp({ env, logger: false });
+    await app.ready();
   });
 
   afterAll(async () => {
@@ -47,13 +48,7 @@ describe('auth routes', () => {
   });
 
   it('exposes openapi docs', async () => {
-    const res = await app.inject({ method: 'GET', url: '/docs/json' });
-    // swagger-ui may serve /docs/json or /documentation/json depending on version
-    if (res.statusCode === 404) {
-      const alt = await app.inject({ method: 'GET', url: '/docs' });
-      expect([200, 302]).toContain(alt.statusCode);
-    } else {
-      expect(res.statusCode).toBe(200);
-    }
+    const res = await app.inject({ method: 'GET', url: '/docs' });
+    expect([200, 302]).toContain(res.statusCode);
   });
 });

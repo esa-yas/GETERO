@@ -16,6 +16,7 @@ describe('health endpoints', () => {
     resetEnvCache();
     const env = loadEnv();
     app = await buildApp({ env, logger: false });
+    await app.ready();
   });
 
   afterAll(async () => {
