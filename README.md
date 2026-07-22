@@ -4,10 +4,6 @@
 
 Getero unifies ERP, CRM, HRM, Project Management, Business Intelligence, Learning Management, and an AI Business Assistant into a single multi-tenant platform for modern organizations.
 
-## Educational Notice
-
-This repository is for **educational purposes**. The Git history includes a simulated multi-year engineering timeline created for learning how large enterprise platforms evolve. Commit dates, authors, and volume are synthetic teaching fixtures — not a claim about real commercial product development. The application architecture and codebase are production-oriented and intended for study and extension.
-
 ## Platform Overview
 
 | Module | Capabilities |
