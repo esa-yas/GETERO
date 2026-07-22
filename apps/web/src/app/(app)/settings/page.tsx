@@ -17,6 +17,21 @@ const sections = [
     title: "Roles & permissions",
     body: "RBAC roles for CRM, HR, projects, education, and AI.",
   },
+  {
+    href: "/settings/developer",
+    title: "Developer",
+    body: "API keys, webhooks, and integration credentials.",
+  },
+  {
+    href: "/settings/audit",
+    title: "Audit log",
+    body: "Immutable record of security and data events.",
+  },
+  {
+    href: "/billing",
+    title: "Billing",
+    body: "Plan, seats, invoices, and payment method.",
+  },
 ];
 
 export default function SettingsPage() {

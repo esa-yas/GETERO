@@ -8,13 +8,18 @@ import {
   BookOpen,
   Briefcase,
   Building2,
+  CalendarDays,
   ChevronLeft,
+  CreditCard,
+  FileText,
   FolderKanban,
   LayoutDashboard,
+  Search,
   Settings,
   Sparkles,
   Users,
   UsersRound,
+  Workflow,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useUiStore } from "@/stores/ui-store";
@@ -38,18 +43,29 @@ const nav = [
     ],
   },
   {
+    label: "Workspace",
+    items: [
+      { href: "/calendar", label: "Calendar", icon: CalendarDays },
+      { href: "/files", label: "Files", icon: FileText },
+      { href: "/search", label: "Search", icon: Search },
+    ],
+  },
+  {
     label: "Intelligence",
     items: [
       { href: "/ai", label: "AI Assistant", icon: Sparkles },
       { href: "/analytics", label: "Analytics", icon: BarChart3 },
+      { href: "/reports", label: "Reports", icon: BarChart3 },
+      { href: "/workflows", label: "Workflows", icon: Workflow },
     ],
   },
   {
     label: "Admin",
     items: [
-      { href: "/settings", label: "Settings", icon: Settings },
+      { href: "/billing", label: "Billing", icon: CreditCard },
       { href: "/settings/organization", label: "Organization", icon: Building2 },
       { href: "/settings/team", label: "Team", icon: UsersRound },
+      { href: "/settings", label: "Settings", icon: Settings },
     ],
   },
 ];
