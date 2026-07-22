@@ -107,3 +107,10 @@ timeline
 4. Practice incident drills using `docs/runbooks`.  
 
 Related: [Architecture README](./README.md) · [Roadmap](../roadmap/ROADMAP.md)
+
+## Generated history metrics
+
+- Target simulated engineering commits: **37,897**
+- Repository tip includes those commits plus a small set of product-tree merge/milestone commits (~37,907 total on `main` at baseline).
+- Authors and timestamps are synthetic educational fixtures.
+

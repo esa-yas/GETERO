@@ -261,7 +261,7 @@ export class HrmService {
         status: input.status,
         overallRating: input.overallRating,
         summary: input.summary,
-        goals: asJson(input.goals) ?? [],
+        goals: asJson(input.goals ?? []),
       },
     });
   }
@@ -280,16 +280,16 @@ export class HrmService {
     input: z.infer<typeof updateReviewSchema>,
   ) {
     await this.getReview(organizationId, id);
-    const { periodStart, periodEnd, goals, ...rest } = input;
-    return this.prisma.performanceReview.update({
-      where: { id },
-      data: {
-        ...rest,
-        ...(periodStart ? { periodStart: new Date(periodStart) } : {}),
-        ...(periodEnd ? { periodEnd: new Date(periodEnd) } : {}),
-        ...(goals !== undefined ? { goals: asJson(goals) } : {}),
-      },
-    });
+    const data: Prisma.PerformanceReviewUncheckedUpdateInput = {
+      ...(input.reviewerId !== undefined ? { reviewerId: input.reviewerId } : {}),
+      ...(input.status !== undefined ? { status: input.status } : {}),
+      ...(input.overallRating !== undefined ? { overallRating: input.overallRating } : {}),
+      ...(input.summary !== undefined ? { summary: input.summary } : {}),
+      ...(input.periodStart ? { periodStart: new Date(input.periodStart) } : {}),
+      ...(input.periodEnd ? { periodEnd: new Date(input.periodEnd) } : {}),
+      ...(input.goals !== undefined ? { goals: asJson(input.goals) } : {}),
+    };
+    return this.prisma.performanceReview.update({ where: { id }, data });
   }
 
   async deleteReview(organizationId: string, id: string) {

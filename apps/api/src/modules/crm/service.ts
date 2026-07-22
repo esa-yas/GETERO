@@ -76,15 +76,18 @@ export class CrmService {
 
   async updateCustomer(organizationId: string, id: string, input: z.infer<typeof updateCustomerSchema>) {
     await this.getCustomer(organizationId, id);
-    const { website, metadata, ...rest } = input;
-    return this.prisma.customer.update({
-      where: { id },
-      data: {
-        ...rest,
-        ...(website !== undefined ? { website: website || null } : {}),
-        ...(metadata !== undefined ? { metadata: asJson(metadata) } : {}),
-      },
-    });
+    const data: Prisma.CustomerUncheckedUpdateInput = {
+      ...(input.name !== undefined ? { name: input.name } : {}),
+      ...(input.legalName !== undefined ? { legalName: input.legalName } : {}),
+      ...(input.website !== undefined ? { website: input.website || null } : {}),
+      ...(input.industry !== undefined ? { industry: input.industry } : {}),
+      ...(input.size !== undefined ? { size: input.size } : {}),
+      ...(input.status !== undefined ? { status: input.status } : {}),
+      ...(input.ownerId !== undefined ? { ownerId: input.ownerId } : {}),
+      ...(input.annualRevenue !== undefined ? { annualRevenue: input.annualRevenue } : {}),
+      ...(input.metadata !== undefined ? { metadata: asJson(input.metadata) } : {}),
+    };
+    return this.prisma.customer.update({ where: { id }, data });
   }
 
   async deleteCustomer(organizationId: string, id: string) {
@@ -136,14 +139,18 @@ export class CrmService {
 
   async updateLead(organizationId: string, id: string, input: z.infer<typeof updateLeadSchema>) {
     await this.getLead(organizationId, id);
-    const { metadata, ...rest } = input;
-    return this.prisma.lead.update({
-      where: { id },
-      data: {
-        ...rest,
-        ...(metadata !== undefined ? { metadata: asJson(metadata) } : {}),
-      },
-    });
+    const data: Prisma.LeadUncheckedUpdateInput = {
+      ...(input.title !== undefined ? { title: input.title } : {}),
+      ...(input.customerId !== undefined ? { customerId: input.customerId } : {}),
+      ...(input.contactId !== undefined ? { contactId: input.contactId } : {}),
+      ...(input.source !== undefined ? { source: input.source } : {}),
+      ...(input.status !== undefined ? { status: input.status } : {}),
+      ...(input.score !== undefined ? { score: input.score } : {}),
+      ...(input.ownerId !== undefined ? { ownerId: input.ownerId } : {}),
+      ...(input.estimatedValue !== undefined ? { estimatedValue: input.estimatedValue } : {}),
+      ...(input.metadata !== undefined ? { metadata: asJson(input.metadata) } : {}),
+    };
+    return this.prisma.lead.update({ where: { id }, data });
   }
 
   async deleteLead(organizationId: string, id: string) {
