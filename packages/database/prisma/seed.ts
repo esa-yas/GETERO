@@ -818,6 +818,164 @@ async function main() {
     },
   });
 
+  // ---------------------------------------------------------------------------
+  // Billing: plans, subscription, invoice, payment, usage
+  // ---------------------------------------------------------------------------
+  const planDefs = [
+    {
+      code: 'starter',
+      name: 'Starter',
+      interval: 'MONTHLY' as const,
+      amountCents: 4900,
+      seatLimit: 10,
+      features: { crm: true, projects: true, seats: 10 },
+    },
+    {
+      code: 'growth',
+      name: 'Growth',
+      interval: 'MONTHLY' as const,
+      amountCents: 19900,
+      seatLimit: 50,
+      features: { crm: true, hrm: true, projects: true, lms: true, seats: 50 },
+    },
+    {
+      code: 'enterprise',
+      name: 'Enterprise',
+      interval: 'YEARLY' as const,
+      amountCents: 480000,
+      seatLimit: null,
+      features: { all: true, sso: true, ai: true, priority_support: true },
+    },
+  ];
+
+  const plans = await Promise.all(
+    planDefs.map((p) =>
+      prisma.plan.upsert({
+        where: { code: p.code },
+        update: {
+          name: p.name,
+          interval: p.interval,
+          amountCents: p.amountCents,
+          seatLimit: p.seatLimit ?? undefined,
+          features: p.features,
+        },
+        create: {
+          code: p.code,
+          name: p.name,
+          interval: p.interval,
+          amountCents: p.amountCents,
+          seatLimit: p.seatLimit ?? undefined,
+          features: p.features,
+        },
+      }),
+    ),
+  );
+  const enterprisePlan = plans.find((p) => p.code === 'enterprise')!;
+
+  const now = new Date();
+  const periodEnd = new Date(now.getTime());
+  periodEnd.setFullYear(periodEnd.getFullYear() + 1);
+
+  const existingSub = await prisma.subscription.findFirst({
+    where: { organizationId: org.id },
+  });
+  const subscription =
+    existingSub ??
+    (await prisma.subscription.create({
+      data: {
+        organizationId: org.id,
+        planId: enterprisePlan.id,
+        status: 'ACTIVE',
+        quantity: 120,
+        currentPeriodStart: now,
+        currentPeriodEnd: periodEnd,
+      },
+    }));
+
+  const existingInvoice = await prisma.invoice.findUnique({
+    where: { number: 'INV-2026-0001' },
+  });
+  if (!existingInvoice) {
+    const subtotal = enterprisePlan.amountCents;
+    const tax = Math.round(subtotal * 0.08);
+    const invoice = await prisma.invoice.create({
+      data: {
+        organizationId: org.id,
+        subscriptionId: subscription.id,
+        number: 'INV-2026-0001',
+        status: 'PAID',
+        currency: 'USD',
+        subtotalCents: subtotal,
+        taxCents: tax,
+        totalCents: subtotal + tax,
+        amountPaidCents: subtotal + tax,
+        issuedAt: now,
+        paidAt: now,
+        lineItems: {
+          create: [
+            {
+              description: 'Enterprise plan (annual, 120 seats)',
+              quantity: 1,
+              unitCents: subtotal,
+              amountCents: subtotal,
+            },
+          ],
+        },
+      },
+    });
+
+    await prisma.payment.create({
+      data: {
+        organizationId: org.id,
+        invoiceId: invoice.id,
+        amountCents: invoice.totalCents,
+        currency: 'USD',
+        status: 'SUCCEEDED',
+        method: 'CARD',
+        processedAt: now,
+      },
+    });
+  }
+
+  await prisma.usageRecord.create({
+    data: {
+      organizationId: org.id,
+      subscriptionId: subscription.id,
+      metric: 'active_users',
+      quantity: 87,
+      recordedAt: now,
+    },
+  });
+
+  // ---------------------------------------------------------------------------
+  // Calendar: a couple of demo events with the admin as organizer/attendee
+  // ---------------------------------------------------------------------------
+  const eventStart = new Date(now.getTime() + 24 * 60 * 60 * 1000);
+  eventStart.setHours(10, 0, 0, 0);
+  const eventEnd = new Date(eventStart.getTime() + 60 * 60 * 1000);
+
+  const existingEvent = await prisma.calendarEvent.findFirst({
+    where: { organizationId: org.id, title: 'Quarterly Business Review' },
+  });
+  if (!existingEvent) {
+    await prisma.calendarEvent.create({
+      data: {
+        organizationId: org.id,
+        organizerId: admin.id,
+        title: 'Quarterly Business Review',
+        description: 'Review Q results across CRM, HR, and delivery.',
+        location: 'Boardroom A / Zoom',
+        startAt: eventStart,
+        endAt: eventEnd,
+        status: 'CONFIRMED',
+        visibility: 'PRIVATE',
+        attendees: {
+          create: [{ userId: admin.id, status: 'ACCEPTED' }],
+        },
+      },
+    });
+  }
+
   await prisma.activityEvent.create({
     data: {
       organizationId: org.id,
@@ -846,6 +1004,8 @@ async function main() {
   console.log(`  Admin        : admin@getero.local / ChangeMe!Admin1`);
   console.log(`  Roles        : ${roles.map((r) => r.slug).join(', ')}`);
   console.log(`  Permissions  : ${permissionRecords.length}`);
+  console.log(`  Plans        : ${plans.map((p) => p.code).join(', ')}`);
+  console.log(`  Subscription : ${subscription.status} (${subscription.quantity} seats)`);
 }
 
 main()
