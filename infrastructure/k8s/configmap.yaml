@@ -3,8 +3,84 @@ kind: ConfigMap
 metadata:
   name: getero-config
   namespace: getero
+  labels:
+    app.kubernetes.io/part-of: getero
 data:
+  # Runtime
   NODE_ENV: "production"
   LOG_LEVEL: "info"
+  APP_NAME: "Getero API"
+  APP_URL: "https://api.getero.example"
+
+  # Service mesh / internal URLs
   AI_SERVICE_URL: "http://getero-ai"
+  CHROMA_URL: "http://getero-chroma:8000"
+  REDIS_URL: "redis://getero-redis:6379"
+  DATABASE_HOST: "getero-postgres"
+  DATABASE_PORT: "5432"
+  DATABASE_NAME: "getero"
+
+  # CORS & clients
   CORS_ORIGIN: "https://app.getero.example"
+  WEB_APP_URL: "https://app.getero.example"
+
+  # Feature flags (non-secret)
+  FEATURE_AI_RAG: "true"
+  FEATURE_WEBHOOKS: "true"
+  FEATURE_WORKFLOWS: "false"
+  FEATURE_SSO: "false"
+
+  # Rate limits
+  RATE_LIMIT_GLOBAL: "1000"
+  RATE_LIMIT_AI: "60"
+  RATE_LIMIT_WINDOW_MS: "60000"
+
+  # AI defaults
+  AI_DEFAULT_MODEL: "gpt-4o-mini"
+  AI_MAX_TOKENS: "4096"
+  AI_RAG_TOP_K: "8"
+  AI_REQUEST_TIMEOUT_MS: "120000"
+
+  # File uploads
+  FILE_MAX_SIZE_MB: "25"
+  FILE_ALLOWED_MIME: "application/pdf,image/png,image/jpeg,text/csv,text/plain"
+
+  # Webhooks
+  WEBHOOK_MAX_RETRIES: "5"
+  WEBHOOK_RETRY_BACKOFF_MS: "1000"
+  WEBHOOK_DELIVERY_TIMEOUT_MS: "30000"
+
+  # Observability
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://otel-collector.observability:4317"
+  OTEL_SERVICE_NAME: "getero-api"
+  METRICS_ENABLED: "true"
+
+  # Health checks
+  HEALTH_CHECK_DB: "true"
+  HEALTH_CHECK_REDIS: "true"
+  HEALTH_CHECK_AI: "true"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: getero-web-config
+  namespace: getero
+  labels:
+    app.kubernetes.io/name: getero-web
+data:
+  NODE_ENV: "production"
+  NEXT_TELEMETRY_DISABLED: "1"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: getero-ai-config
+  namespace: getero
+  labels:
+    app.kubernetes.io/name: getero-ai
+data:
+  LOG_LEVEL: "info"
+  WORKERS: "2"
+  EMBEDDING_MODEL: "text-embedding-3-small"
+  CHUNK_SIZE: "512"
+  CHUNK_OVERLAP: "64"

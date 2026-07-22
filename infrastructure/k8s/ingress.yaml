@@ -3,10 +3,26 @@ kind: Ingress
 metadata:
   name: getero-ingress
   namespace: getero
+  labels:
+    app.kubernetes.io/part-of: getero
   annotations:
-    kubernetes.kubernetes.io/ingress.class: nginx
+    kubernetes.io/ingress.class: nginx
     cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-body-size: "25m"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "120"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "120"
+    nginx.ingress.kubernetes.io/enable-cors: "true"
+    nginx.ingress.kubernetes.io/cors-allow-origin: "https://app.getero.example"
+    nginx.ingress.kubernetes.io/cors-allow-methods: "GET, POST, PUT, PATCH, DELETE, OPTIONS"
+    nginx.ingress.kubernetes.io/cors-allow-headers: "Authorization, Content-Type, X-Organization-Id, X-Request-Id"
+    nginx.ingress.kubernetes.io/configuration-snippet: |
+      more_set_headers "X-Content-Type-Options: nosniff";
+      more_set_headers "X-Frame-Options: DENY";
+      more_set_headers "Referrer-Policy: strict-origin-when-cross-origin";
 spec:
+  ingressClassName: nginx
   tls:
     - hosts:
         - app.getero.example
@@ -26,6 +42,34 @@ spec:
     - host: api.getero.example
       http:
         paths:
+          - path: /v1/ai
+            pathType: Prefix
+            backend:
+              service:
+                name: getero-ai
+                port:
+                  number: 80
+          - path: /docs
+            pathType: Prefix
+            backend:
+              service:
+                name: getero-api
+                port:
+                  number: 80
+          - path: /health
+            pathType: Prefix
+            backend:
+              service:
+                name: getero-api
+                port:
+                  number: 80
+          - path: /ready
+            pathType: Prefix
+            backend:
+              service:
+                name: getero-api
+                port:
+                  number: 80
           - path: /
             pathType: Prefix
             backend:
@@ -33,3 +77,27 @@ spec:
                 name: getero-api
                 port:
                   number: 80
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: getero-ingress-allow
+  namespace: getero
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/part-of: getero
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: ingress-nginx
+      ports:
+        - protocol: TCP
+          port: 3000
+        - protocol: TCP
+          port: 4000
+        - protocol: TCP
+          port: 8000

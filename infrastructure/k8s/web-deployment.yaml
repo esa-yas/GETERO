@@ -3,8 +3,19 @@ kind: Deployment
 metadata:
   name: getero-web
   namespace: getero
+  labels:
+    app.kubernetes.io/name: getero-web
+    app.kubernetes.io/component: web
+    app.kubernetes.io/part-of: getero
+    app.kubernetes.io/version: "4.0.0"
 spec:
   replicas: 2
+  revisionHistoryLimit: 5
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
   selector:
     matchLabels:
       app: getero-web
@@ -12,18 +23,59 @@ spec:
     metadata:
       labels:
         app: getero-web
+        app.kubernetes.io/name: getero-web
     spec:
+      serviceAccountName: getero-web
+      terminationGracePeriodSeconds: 30
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        fsGroup: 1000
+        seccompProfile:
+          type: RuntimeDefault
+      affinity:
+        podAntiAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              podAffinityTerm:
+                labelSelector:
+                  matchLabels:
+                    app: getero-web
+                topologyKey: kubernetes.io/hostname
       containers:
         - name: web
           image: getero/web:4.0.0
+          imagePullPolicy: IfNotPresent
           ports:
-            - containerPort: 3000
+            - name: http
+              containerPort: 3000
+              protocol: TCP
+          envFrom:
+            - configMapRef:
+                name: getero-config
+            - secretRef:
+                name: getero-secrets
+          env:
+            - name: NEXT_PUBLIC_API_URL
+              value: "https://api.getero.example"
+            - name: NEXT_PUBLIC_APP_URL
+              value: "https://app.getero.example"
+            - name: NEXT_PUBLIC_AI_URL
+              value: "https://api.getero.example/ai"
           readinessProbe:
             httpGet:
               path: /
-              port: 3000
+              port: http
             initialDelaySeconds: 5
             periodSeconds: 10
+            timeoutSeconds: 3
+          livenessProbe:
+            httpGet:
+              path: /
+              port: http
+            initialDelaySeconds: 20
+            periodSeconds: 30
+            timeoutSeconds: 3
           resources:
             requests:
               cpu: 100m
@@ -31,15 +83,52 @@ spec:
             limits:
               cpu: 500m
               memory: 512Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+            - name: next-cache
+              mountPath: /app/.next/cache
+      volumes:
+        - name: tmp
+          emptyDir: {}
+        - name: next-cache
+          emptyDir: {}
 ---
 apiVersion: v1
 kind: Service
 metadata:
   name: getero-web
   namespace: getero
+  labels:
+    app: getero-web
 spec:
+  type: ClusterIP
   selector:
     app: getero-web
   ports:
-    - port: 80
-      targetPort: 3000
+    - name: http
+      port: 80
+      targetPort: http
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: getero-web
+  namespace: getero
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: getero-web
+  namespace: getero
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: getero-web
