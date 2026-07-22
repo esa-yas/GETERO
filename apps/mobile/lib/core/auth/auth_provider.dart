@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import '../network/api_client.dart';
+import '../network/endpoints.dart';
 
 class AuthState extends ChangeNotifier {
   AuthState(this._storage);
@@ -62,7 +63,7 @@ class AuthRepository {
   final AuthState _auth;
 
   Future<void> login(String email, String password) async {
-    final response = await _dio.post('/v1/auth/login', data: {
+    final response = await _dio.post(Endpoints.login, data: {
       'email': email,
       'password': password,
     });
