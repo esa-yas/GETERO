@@ -988,6 +988,362 @@ async function main() {
     },
   });
 
+  // ---------------------------------------------------------------------------
+  // Additional CRM: second customer, opportunity, deal activities, notes
+  // ---------------------------------------------------------------------------
+  const customerInitech = await prisma.customer.upsert({
+    where: { id: 'seed_customer_initech' },
+    update: { status: 'PROSPECT', ownerId: salesRep.id },
+    create: {
+      id: 'seed_customer_initech',
+      organizationId: org.id,
+      name: 'Initech',
+      legalName: 'Initech LLC',
+      website: 'https://initech.example',
+      industry: 'Technology',
+      size: '51-200',
+      status: 'PROSPECT',
+      ownerId: salesRep.id,
+      annualRevenue: new Prisma.Decimal(4200000),
+    },
+  });
+
+  const contactInitech = await prisma.contact.upsert({
+    where: { id: 'seed_contact_initech' },
+    update: {},
+    create: {
+      id: 'seed_contact_initech',
+      organizationId: org.id,
+      customerId: customerInitech.id,
+      firstName: 'Peter',
+      lastName: 'Gibbons',
+      email: 'peter@initech.example',
+      title: 'Director of IT',
+      isPrimary: true,
+    },
+  });
+
+  const discoveryStage = stages.find((s) => s.name === 'Discovery')!;
+
+  await prisma.deal.upsert({
+    where: { id: 'seed_deal_initech' },
+    update: {},
+    create: {
+      id: 'seed_deal_initech',
+      organizationId: org.id,
+      customerId: customerInitech.id,
+      contactId: contactInitech.id,
+      pipelineId: pipeline.id,
+      stageId: discoveryStage.id,
+      name: 'Initech — HR & LMS Bundle',
+      status: 'OPEN',
+      amount: new Prisma.Decimal(85000),
+      currency: 'USD',
+      ownerId: salesRep.id,
+      expectedClose: new Date('2026-11-15'),
+    },
+  });
+
+  await prisma.dealActivity.upsert({
+    where: { id: 'seed_activity_globex_call' },
+    update: {},
+    create: {
+      id: 'seed_activity_globex_call',
+      organizationId: org.id,
+      dealId: 'seed_deal_globex',
+      authorId: salesRep.id,
+      type: 'CALL',
+      subject: 'Discovery call with procurement',
+      body: 'Discussed rollout timeline and integration requirements.',
+      occurredAt: new Date(now.getTime() - 3 * 24 * 60 * 60 * 1000),
+    },
+  });
+
+  await prisma.customerNote.upsert({
+    where: { id: 'seed_note_globex' },
+    update: {},
+    create: {
+      id: 'seed_note_globex',
+      organizationId: org.id,
+      customerId: customer.id,
+      authorId: salesRep.id,
+      title: 'Expansion opportunity',
+      body: 'Globex interested in adding LMS seats for manufacturing floor supervisors.',
+    },
+  });
+
+  // ---------------------------------------------------------------------------
+  // HRM: leave requests, balances, performance review, goals
+  // ---------------------------------------------------------------------------
+  const salesEmployee = await prisma.employee.findUnique({
+    where: { userId: salesRep.id },
+  });
+
+  if (salesEmployee) {
+    await prisma.leaveBalance.upsert({
+      where: {
+        employeeId_type_year: {
+          employeeId: salesEmployee.id,
+          type: 'ANNUAL',
+          year: 2026,
+        },
+      },
+      update: { entitled: new Prisma.Decimal(20), used: new Prisma.Decimal(3) },
+      create: {
+        organizationId: org.id,
+        employeeId: salesEmployee.id,
+        type: 'ANNUAL',
+        year: 2026,
+        entitled: new Prisma.Decimal(20),
+        used: new Prisma.Decimal(3),
+        pending: new Prisma.Decimal(0),
+      },
+    });
+
+    await prisma.leaveRequest.upsert({
+      where: { id: 'seed_leave_sam_annual' },
+      update: { status: 'APPROVED', approverId: admin.id },
+      create: {
+        id: 'seed_leave_sam_annual',
+        organizationId: org.id,
+        employeeId: salesEmployee.id,
+        type: 'ANNUAL',
+        status: 'APPROVED',
+        startDate: new Date('2026-08-04'),
+        endDate: new Date('2026-08-08'),
+        days: new Prisma.Decimal(5),
+        reason: 'Family vacation',
+        approverId: admin.id,
+        decidedAt: new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000),
+      },
+    });
+
+    await prisma.employeeGoal.upsert({
+      where: { id: 'seed_goal_sam_pipeline' },
+      update: { progress: 65, status: 'IN_PROGRESS' },
+      create: {
+        id: 'seed_goal_sam_pipeline',
+        organizationId: org.id,
+        employeeId: salesEmployee.id,
+        title: 'Close $500K in new ARR',
+        description: 'Enterprise pipeline target for H2 2026',
+        status: 'IN_PROGRESS',
+        progress: 65,
+        dueDate: new Date('2026-12-31'),
+      },
+    });
+  }
+
+  await prisma.performanceReview.upsert({
+    where: { id: 'seed_review_admin_h1' },
+    update: { status: 'COMPLETED', overallRating: new Prisma.Decimal(4.5) },
+    create: {
+      id: 'seed_review_admin_h1',
+      organizationId: org.id,
+      employeeId: adminEmployee.id,
+      reviewerId: admin.id,
+      periodStart: new Date('2026-01-01'),
+      periodEnd: new Date('2026-06-30'),
+      status: 'COMPLETED',
+      overallRating: new Prisma.Decimal(4.5),
+      summary: 'Strong leadership across platform delivery and cross-functional alignment.',
+      goals: [{ title: 'Ship v4 platform', completed: true }],
+    },
+  });
+
+  const skillTypeScript = await prisma.skill.upsert({
+    where: {
+      organizationId_name: { organizationId: org.id, name: 'TypeScript' },
+    },
+    update: {},
+    create: {
+      organizationId: org.id,
+      name: 'TypeScript',
+      category: 'Engineering',
+      description: 'Type-safe application development',
+    },
+  });
+
+  await prisma.employeeSkill.upsert({
+    where: {
+      employeeId_skillId: {
+        employeeId: adminEmployee.id,
+        skillId: skillTypeScript.id,
+      },
+    },
+    update: { level: 'EXPERT' },
+    create: {
+      employeeId: adminEmployee.id,
+      skillId: skillTypeScript.id,
+      level: 'EXPERT',
+      yearsExp: new Prisma.Decimal(6),
+    },
+  });
+
+  // ---------------------------------------------------------------------------
+  // Projects: sprint, milestones, extra tasks, time entries
+  // ---------------------------------------------------------------------------
+  const sprint = await prisma.sprint.upsert({
+    where: { id: 'seed_sprint_plt4_q3' },
+    update: { status: 'ACTIVE' },
+    create: {
+      id: 'seed_sprint_plt4_q3',
+      organizationId: org.id,
+      projectId: project.id,
+      name: 'Sprint 12 — Q3 Delivery',
+      goal: 'Ship shared packages and documentation expansion',
+      status: 'ACTIVE',
+      startDate: new Date('2026-07-01'),
+      endDate: new Date('2026-07-21'),
+    },
+  });
+
+  await prisma.milestone.upsert({
+    where: { id: 'seed_milestone_schema_frozen' },
+    update: { status: 'COMPLETED', completedAt: new Date('2026-06-15') },
+    create: {
+      id: 'seed_milestone_schema_frozen',
+      organizationId: org.id,
+      projectId: project.id,
+      name: 'Schema freeze',
+      description: 'Production Prisma schema signed off',
+      status: 'COMPLETED',
+      dueDate: new Date('2026-06-15'),
+      completedAt: new Date('2026-06-15'),
+    },
+  });
+
+  const backlogCol = columns.find((c) => c.name === 'Backlog')!;
+
+  await prisma.task.upsert({
+    where: { id: 'seed_task_docs' },
+    update: { sprintId: sprint.id },
+    create: {
+      id: 'seed_task_docs',
+      organizationId: org.id,
+      projectId: project.id,
+      columnId: backlogCol.id,
+      sprintId: sprint.id,
+      title: 'Expand architecture and module documentation',
+      description: 'Author overview, AI service, and module guides',
+      status: 'TODO',
+      priority: 'MEDIUM',
+      estimateHours: new Prisma.Decimal(8),
+      position: 1,
+    },
+  });
+
+  await prisma.task.upsert({
+    where: { id: 'seed_task_shared_pkg' },
+    update: { status: 'IN_REVIEW', columnId: columns.find((c) => c.name === 'Review')!.id },
+    create: {
+      id: 'seed_task_shared_pkg',
+      organizationId: org.id,
+      projectId: project.id,
+      columnId: columns.find((c) => c.name === 'Review')!.id,
+      sprintId: sprint.id,
+      title: 'Add shared events, validators, and error codes',
+      status: 'IN_REVIEW',
+      priority: 'HIGH',
+      estimateHours: new Prisma.Decimal(12),
+      position: 0,
+    },
+  });
+
+  await prisma.timeEntry.upsert({
+    where: { id: 'seed_time_admin_schema' },
+    update: {},
+    create: {
+      id: 'seed_time_admin_schema',
+      organizationId: org.id,
+      projectId: project.id,
+      taskId: 'seed_task_schema',
+      userId: admin.id,
+      date: new Date('2026-07-18'),
+      hours: new Prisma.Decimal(6),
+      description: 'Schema review and seed data alignment',
+      billable: false,
+    },
+  });
+
+  // ---------------------------------------------------------------------------
+  // LMS: second course, assignment, notification samples
+  // ---------------------------------------------------------------------------
+  const advancedCourse = await prisma.course.upsert({
+    where: {
+      organizationId_slug: {
+        organizationId: org.id,
+        slug: 'enterprise-ai-workflows',
+      },
+    },
+    update: { status: 'PUBLISHED' },
+    create: {
+      organizationId: org.id,
+      instructorId: instructor.id,
+      title: 'Enterprise AI Workflows',
+      slug: 'enterprise-ai-workflows',
+      description: 'Design RAG pipelines, agents, and governance for enterprise AI',
+      status: 'PUBLISHED',
+      durationHours: new Prisma.Decimal(10),
+      publishedAt: new Date('2026-05-01'),
+    },
+  });
+
+  let aiModule = await prisma.courseModule.findFirst({
+    where: { courseId: advancedCourse.id, title: 'RAG Fundamentals' },
+  });
+  if (!aiModule) {
+    aiModule = await prisma.courseModule.create({
+      data: {
+        courseId: advancedCourse.id,
+        title: 'RAG Fundamentals',
+        description: 'Chunking, embeddings, and retrieval strategies',
+        position: 0,
+      },
+    });
+  }
+
+  await prisma.assignment.upsert({
+    where: { id: 'seed_assignment_rag_design' },
+    update: {},
+    create: {
+      id: 'seed_assignment_rag_design',
+      organizationId: org.id,
+      courseId: advancedCourse.id,
+      title: 'Design a tenant-scoped RAG pipeline',
+      description: 'Document chunking strategy, vector store choice, and access controls.',
+      status: 'PUBLISHED',
+      dueAt: new Date('2026-09-01'),
+      maxScore: new Prisma.Decimal(100),
+    },
+  });
+
+  await prisma.notification.create({
+    data: {
+      organizationId: org.id,
+      userId: salesRep.id,
+      channel: 'IN_APP',
+      status: 'SENT',
+      title: 'Leave request approved',
+      body: 'Your annual leave for Aug 4–8 has been approved.',
+      link: '/hrm/leave',
+      sentAt: new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000),
+    },
+  });
+
+  await prisma.notification.create({
+    data: {
+      organizationId: org.id,
+      userId: admin.id,
+      channel: 'IN_APP',
+      status: 'PENDING',
+      title: 'Deal stage changed',
+      body: 'Globex Enterprise OS Rollout moved to Proposal.',
+      link: '/crm/deals/seed_deal_globex',
+      metadata: { dealId: 'seed_deal_globex', stage: 'Proposal' },
+    },
+  });
+
   await prisma.auditLog.create({
     data: {
       organizationId: org.id,

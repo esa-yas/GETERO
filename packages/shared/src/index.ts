@@ -2,6 +2,12 @@ import { z } from "zod";
 
 export * from "./permissions.js";
 export * from "./api-types.js";
+export * from "./constants.js";
+export * from "./utils.js";
+export * from "./schemas/index.js";
+export * from "./events.js";
+export * from "./validators.js";
+export * from "./errors.js";
 
 /** Common ID branded as string for cross-app contracts. */
 export const IdSchema = z.string().min(1);
@@ -14,7 +20,7 @@ export const OrganizationSchema = z.object({
     .max(64)
     .regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(200),
-  plan: z.enum(["free", "pro", "enterprise"]).default("free"),
+  plan: z.enum(["free", "pro", "enterprise", "starter", "growth"]).default("free"),
 });
 
 export type Organization = z.infer<typeof OrganizationSchema>;
@@ -70,9 +76,12 @@ export const MODULES = [
   "lms",
   "analytics",
   "ai",
+  "billing",
+  "calendar",
+  "files",
+  "workflows",
 ] as const;
 
 export type GeteroModule = (typeof MODULES)[number];
 
-export const APP_NAME = "Getero" as const;
-export const APP_TAGLINE = "AI-powered Enterprise Operating System" as const;
+export { APP_NAME, APP_TAGLINE } from "./constants.js";
