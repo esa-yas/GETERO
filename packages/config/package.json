@@ -2,5 +2,17 @@
   "name": "@getero/config",
   "version": "4.0.0",
   "private": true,
-  "files": ["tsconfig.base.json", "eslint.base.cjs"]
+  "description": "Shared TypeScript and ESLint base configs for Getero",
+  "files": [
+    "tsconfig.base.json",
+    "eslint.base.cjs",
+    "eslint.base.mjs",
+    "prettier.base.cjs"
+  ],
+  "scripts": {
+    "build": "node -e \"console.log('@getero/config: nothing to build')\"",
+    "lint": "node -e \"console.log('@getero/config: skip lint')\"",
+    "typecheck": "node -e \"console.log('@getero/config: skip typecheck')\"",
+    "test": "node -e \"console.log('@getero/config: no tests')\""
+  }
 }

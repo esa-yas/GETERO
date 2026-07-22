@@ -36,9 +36,12 @@ cd apps/ai-service
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+# Optional Chroma client (when VECTOR_STORE_BACKEND=chroma):
+# pip install 'chromadb>=0.5.0'
 
 export JWT_SECRET=dev-secret-change-me
 export OPENAI_API_KEY=  # optional; mocks used when unset
+export VECTOR_STORE_BACKEND=memory  # or chroma / pgvector
 
 uvicorn app.main:app --reload --port 8000
 ```
