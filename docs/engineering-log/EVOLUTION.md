@@ -2,9 +2,8 @@
 
 > Simulated educational timeline. See README educational notice.
 
-Progress: 37896 / 37897
+Progress: 37897 / 37897
 
-- `2026-07-20T19:32:11Z` — **Sofia Park**: feat: Add enterprise SCIM user provisioning stub (#2857)
 - `2026-07-20T19:53:05Z` — **Kai Nakamura**: Add multi-region failover documentation behind feature flag
 - `2026-07-20T20:03:32Z` — **Amira Hassan**: feat: Add mobile offline cache for task boards
 - `2026-07-20T20:05:12Z` — **Noah Okonkwo**: Deduplicate shared DTO packages for mobile (#2860)
@@ -44,3 +43,4 @@ Progress: 37896 / 37897
 - `2026-07-22T00:55:48Z` — **Marcus Webb**: docs: Document mobile release signing process
 - `2026-07-22T07:06:29Z` — **Marcus Webb**: Deduplicate shared DTO packages for mobile in API gateway
 - `2026-07-22T07:13:58Z` — **Sofia Park**: Refresh dependency audit suppressions
+- `2026-07-22T07:25:27Z` — **Sofia Park**: Fix SCIM patch merge for nested attributes (#2897)

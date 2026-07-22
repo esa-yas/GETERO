@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37896
-- when: 2026-07-22T07:13:58Z
+- commit_index: 37897
+- when: 2026-07-22T07:25:27Z
 - author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: chore
-- message: Refresh dependency audit suppressions
-- checksum: ecc6137064d29f9daa87d5f37e9dd7f675546401c1d6c80fee48dd0b016b5646
+- kind: fix
+- message: Fix SCIM patch merge for nested attributes (#2897)
+- checksum: 87d843728e863718f16445d621ab0fc7958984a0b9dddba5390f1ed42533fe24
