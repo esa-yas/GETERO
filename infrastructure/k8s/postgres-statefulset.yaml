@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: getero-postgres
+  namespace: getero
+spec:
+  serviceName: getero-postgres
+  replicas: 1
+  selector:
+    matchLabels:
+      app: getero-postgres
+  template:
+    metadata:
+      labels:
+        app: getero-postgres
+    spec:
+      containers:
+        - name: postgres
+          image: postgres:16-alpine
+          ports:
+            - containerPort: 5432
+          envFrom:
+            - secretRef:
+                name: getero-postgres-secret
+          readinessProbe:
+            exec:
+              command: ["pg_isready", "-U", "getero", "-d", "getero"]
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            exec:
+              command: ["pg_isready", "-U", "getero", "-d", "getero"]
+            initialDelaySeconds: 30
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1Gi
+            limits:
+              cpu: "2"
+              memory: 4Gi
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/postgresql/data
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        resources:
+          requests:
+            storage: 50Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: getero-postgres
+  namespace: getero
+spec:
+  clusterIP: None
+  selector:
+    app: getero-postgres
+  ports:
+    - port: 5432
+      targetPort: 5432

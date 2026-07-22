@@ -1,0 +1,59 @@
+groups:
+  - name: getero-api
+    rules:
+      - alert: ApiHighErrorRate
+        expr: |
+          sum(rate(http_requests_total{job="getero-api",status=~"5.."}[5m]))
+            / sum(rate(http_requests_total{job="getero-api"}[5m])) > 0.05
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "API 5xx error rate above 5%"
+          runbook: "docs/runbooks/incident-response.md"
+
+      - alert: ApiHighLatencyP95
+        expr: |
+          histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket{job="getero-api"}[5m])) by (le)) > 1.5
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "API p95 latency above 1.5s"
+
+      - alert: ApiPodCrashLooping
+        expr: increase(kube_pod_container_status_restarts_total{namespace="getero",pod=~"getero-api.*"}[15m]) > 3
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "API pod restarting repeatedly"
+
+  - name: getero-data
+    rules:
+      - alert: PostgresConnectionsSaturated
+        expr: sum(pg_stat_activity_count{datname="getero"}) / max(pg_settings_max_connections) > 0.85
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Postgres connection pool above 85%"
+
+      - alert: RedisDown
+        expr: redis_up{job="getero-redis"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Redis is unreachable"
+
+  - name: getero-ai
+    rules:
+      - alert: AiServiceHighLatency
+        expr: |
+          histogram_quantile(0.95, sum(rate(ai_request_duration_seconds_bucket{job="getero-ai"}[5m])) by (le)) > 8
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "AI service p95 latency above 8s"
