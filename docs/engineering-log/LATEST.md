@@ -1,9 +1,9 @@
 # Latest simulated engineering event
 
-- commit_index: 37895
-- when: 2026-07-22T07:06:29Z
-- author: Marcus Webb <marcus.webb@getero.dev>
+- commit_index: 37896
+- when: 2026-07-22T07:13:58Z
+- author: Sofia Park <sofia.park@getero.dev>
 - era: 3
-- kind: refactor
-- message: Deduplicate shared DTO packages for mobile in API gateway
-- checksum: 89e7f79cc938ca7e62415256e134c977088eae56bd936609c69dad52008534df
+- kind: chore
+- message: Refresh dependency audit suppressions
+- checksum: ecc6137064d29f9daa87d5f37e9dd7f675546401c1d6c80fee48dd0b016b5646
