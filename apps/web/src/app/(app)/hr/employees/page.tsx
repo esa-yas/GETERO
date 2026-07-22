@@ -1,4 +1,5 @@
-import { EmployeesTable, HrSubnav } from "@/components/hr/tables";
+import { HrSubnav } from "@/components/hr/tables";
+import { EmployeesTable } from "@/components/hr/employees-table";
 import { employees } from "@/lib/mock-data";
 
 export default function EmployeesPage() {

@@ -58,14 +58,54 @@ export const customers = [
     lastContactAt: "2026-05-02",
   },
   {
-    id: "cus_05",
-    name: "Sofia Bergman",
-    company: "Polaris Retail",
-    email: "sofia@polaris.retail",
+    id: "cus_06",
+    name: "Ravi Patel",
+    company: "Meridian Aerospace",
+    email: "ravi@meridian.aero",
     status: "active" as const,
-    mrr: 21200,
+    mrr: 15600,
+    owner: "Sam Okonkwo",
+    lastContactAt: "2026-07-19",
+  },
+  {
+    id: "cus_07",
+    name: "Claire Dubois",
+    company: "Lumière Hospitality",
+    email: "claire@lumiere.co",
+    status: "prospect" as const,
+    mrr: 0,
+    owner: "Leah Kim",
+    lastContactAt: "2026-07-17",
+  },
+  {
+    id: "cus_09",
+    name: "Laura Simmons",
+    company: "Greenfield AgTech",
+    email: "laura@greenfield.ag",
+    status: "active" as const,
+    mrr: 11200,
+    owner: "Leah Kim",
+    lastContactAt: "2026-07-14",
+  },
+  {
+    id: "cus_10",
+    name: "Victor Nkosi",
+    company: "Urban Transit Co",
+    email: "victor@urbantransit.io",
+    status: "prospect" as const,
+    mrr: 0,
+    owner: "Sam Okonkwo",
+    lastContactAt: "2026-07-12",
+  },
+  {
+    id: "cus_11",
+    name: "Hannah O'Brien",
+    company: "Seaboard Insurance",
+    email: "hobrien@seaboard.ins",
+    status: "active" as const,
+    mrr: 18700,
     owner: "Priya Shah",
-    lastContactAt: "2026-07-21",
+    lastContactAt: "2026-07-11",
   },
 ];
 
@@ -75,7 +115,11 @@ export const leads = [
   { id: "lead_3", name: "Tom Hughes", company: "Kinetic Media", value: 36000, stage: "proposal" as const, owner: "Leah Kim", source: "Event" },
   { id: "lead_4", name: "Aisha Rahman", company: "Cedar Schools", value: 78000, stage: "negotiation" as const, owner: "Sam Okonkwo", source: "Outbound" },
   { id: "lead_5", name: "Ben Ortiz", company: "Lumen Robotics", value: 95000, stage: "qualified" as const, owner: "Priya Shah", source: "Referral" },
-  { id: "lead_6", name: "Grace Park", company: "Summit Foods", value: 54000, stage: "new" as const, owner: "Leah Kim", source: "Inbound" },
+  { id: "lead_7", name: "Derek Walsh", company: "Coastal Shipping", value: 67000, stage: "proposal" as const, owner: "Sam Okonkwo", source: "Inbound" },
+  { id: "lead_9", name: "Marcus Webb", company: "Greenfield AgTech", value: 88000, stage: "qualified" as const, owner: "Leah Kim", source: "Referral" },
+  { id: "lead_10", name: "Sana Mehta", company: "Urban Transit Co", value: 115000, stage: "new" as const, owner: "Sam Okonkwo", source: "Outbound" },
+  { id: "lead_11", name: "Erik Lindstrom", company: "Seaboard Insurance", value: 203000, stage: "proposal" as const, owner: "Priya Shah", source: "Partner" },
+  { id: "lead_12", name: "Priya Nair", company: "Helix Biotech", value: 76000, stage: "negotiation" as const, owner: "Leah Kim", source: "Event" },
 ];
 
 export const pipelineDeals = [
@@ -85,6 +129,9 @@ export const pipelineDeals = [
   { id: "deal_4", title: "AI pilot", company: "Northwind Labs", value: 45000, stage: "discovery" as const, probability: 25, owner: "Sam Okonkwo" },
   { id: "deal_5", title: "HR suite", company: "Brightline Health", value: 110000, stage: "negotiation" as const, probability: 65, owner: "Priya Shah" },
   { id: "deal_6", title: "Analytics pack", company: "Vertex Energy", value: 38000, stage: "closed" as const, probability: 100, owner: "Leah Kim" },
+  { id: "deal_7", title: "Field service mobile", company: "Meridian Aerospace", value: 72000, stage: "proposal" as const, probability: 50, owner: "Sam Okonkwo" },
+  { id: "deal_8", title: "Compliance training", company: "Ironclad Security", value: 28000, stage: "discovery" as const, probability: 20, owner: "Leah Kim" },
+  { id: "deal_9", title: "Guest experience platform", company: "Lumière Hospitality", value: 54000, stage: "qualified" as const, probability: 35, owner: "Priya Shah" },
 ];
 
 export const employees = [
@@ -92,21 +139,24 @@ export const employees = [
   { id: "emp_2", name: "Marcus Li", title: "Senior Engineer", department: "Engineering", email: "marcus@getero.local", status: "active" as const, startDate: "2023-01-09" },
   { id: "emp_3", name: "Helena Ruiz", title: "Sales Manager", department: "Revenue", email: "helena@getero.local", status: "on_leave" as const, startDate: "2021-08-22" },
   { id: "emp_4", name: "Daniel Cho", title: "Product Designer", department: "Design", email: "daniel@getero.local", status: "active" as const, startDate: "2024-02-01" },
-  { id: "emp_5", name: "Fatima Noor", title: "Finance Lead", department: "Finance", email: "fatima@getero.local", status: "active" as const, startDate: "2020-11-16" },
+  { id: "emp_6", name: "Isabelle Moreau", title: "Customer Success Lead", department: "Revenue", email: "isabelle@getero.local", status: "active" as const, startDate: "2023-06-12" },
+  { id: "emp_7", name: "Kenji Watanabe", title: "Data Analyst", department: "Finance", email: "kenji@getero.local", status: "active" as const, startDate: "2024-09-03" },
 ];
 
 export const leaveRequests = [
   { id: "lv_1", employee: "Helena Ruiz", type: "vacation" as const, startDate: "2026-07-20", endDate: "2026-07-31", status: "approved" as const, days: 10 },
   { id: "lv_2", employee: "Marcus Li", type: "personal" as const, startDate: "2026-08-04", endDate: "2026-08-05", status: "pending" as const, days: 2 },
   { id: "lv_3", employee: "Daniel Cho", type: "sick" as const, startDate: "2026-07-18", endDate: "2026-07-19", status: "approved" as const, days: 2 },
-  { id: "lv_4", employee: "Ava Thompson", type: "parental" as const, startDate: "2026-09-01", endDate: "2026-11-30", status: "pending" as const, days: 64 },
+  { id: "lv_5", employee: "Kenji Watanabe", type: "vacation" as const, startDate: "2026-08-11", endDate: "2026-08-15", status: "pending" as const, days: 5 },
+  { id: "lv_6", employee: "Isabelle Moreau", type: "personal" as const, startDate: "2026-07-29", endDate: "2026-07-29", status: "approved" as const, days: 1 },
 ];
 
 export const reviews = [
   { id: "rev_1", employee: "Marcus Li", reviewer: "Ava Thompson", cycle: "H1 2026", rating: 4.6, status: "complete" as const },
   { id: "rev_2", employee: "Daniel Cho", reviewer: "Ava Thompson", cycle: "H1 2026", rating: 4.2, status: "calibrated" as const },
   { id: "rev_3", employee: "Helena Ruiz", reviewer: "Fatima Noor", cycle: "H1 2026", rating: 4.8, status: "submitted" as const },
-  { id: "rev_4", employee: "Fatima Noor", reviewer: "Ava Thompson", cycle: "H1 2026", rating: 4.5, status: "draft" as const },
+  { id: "rev_5", employee: "Isabelle Moreau", reviewer: "Fatima Noor", cycle: "H1 2026", rating: 4.4, status: "submitted" as const },
+  { id: "rev_6", employee: "Kenji Watanabe", reviewer: "Fatima Noor", cycle: "H1 2026", rating: 4.1, status: "draft" as const },
 ];
 
 export const projects = [
@@ -114,14 +164,16 @@ export const projects = [
   { id: "prj_2", name: "HRIS migration", status: "at_risk" as const, progress: 42, owner: "Ava Thompson", dueDate: "2026-08-30", members: 5 },
   { id: "prj_3", name: "Learning paths v2", status: "planning" as const, progress: 18, owner: "Daniel Cho", dueDate: "2026-10-12", members: 4 },
   { id: "prj_4", name: "Revenue analytics", status: "active" as const, progress: 81, owner: "Fatima Noor", dueDate: "2026-08-08", members: 6 },
-  { id: "prj_5", name: "Mobile field app", status: "completed" as const, progress: 100, owner: "Marcus Li", dueDate: "2026-06-01", members: 7 },
+  { id: "prj_6", name: "Partner portal MVP", status: "active" as const, progress: 55, owner: "Sam Okonkwo", dueDate: "2026-09-01", members: 5 },
+  { id: "prj_7", name: "SOC 2 readiness", status: "planning" as const, progress: 12, owner: "Marcus Li", dueDate: "2026-11-20", members: 3 },
 ];
 
 export const courses = [
   { id: "crs_1", title: "Enterprise CRM mastery", category: "Revenue", durationHours: 6, enrolled: 214, completionRate: 72, level: "intermediate" as const },
   { id: "crs_2", title: "Manager coaching essentials", category: "People", durationHours: 4, enrolled: 98, completionRate: 81, level: "beginner" as const },
   { id: "crs_3", title: "Project delivery systems", category: "Operations", durationHours: 8, enrolled: 156, completionRate: 64, level: "advanced" as const },
-  { id: "crs_4", title: "AI literacy for operators", category: "AI", durationHours: 3, enrolled: 320, completionRate: 88, level: "beginner" as const },
+  { id: "crs_5", title: "Financial close fundamentals", category: "Finance", durationHours: 5, enrolled: 74, completionRate: 69, level: "intermediate" as const },
+  { id: "crs_6", title: "Security awareness 2026", category: "Compliance", durationHours: 2, enrolled: 412, completionRate: 94, level: "beginner" as const },
 ];
 
 export const revenueSeries = [
@@ -132,6 +184,7 @@ export const revenueSeries = [
   { month: "May", revenue: 548, pipeline: 760 },
   { month: "Jun", revenue: 590, pipeline: 810 },
   { month: "Jul", revenue: 620, pipeline: 860 },
+  { month: "Aug", revenue: 638, pipeline: 890 },
 ];
 
 export const headcountSeries = [
@@ -142,6 +195,7 @@ export const headcountSeries = [
   { month: "May", hires: 5, attrition: 3 },
   { month: "Jun", hires: 4, attrition: 1 },
   { month: "Jul", hires: 7, attrition: 2 },
+  { month: "Aug", hires: 3, attrition: 1 },
 ];
 
 export const moduleUsage = [
@@ -158,6 +212,21 @@ export const funnelSeries = [
   { stage: "Activated", value: 3450 },
   { stage: "Paying", value: 1280 },
   { stage: "Expansion", value: 410 },
+];
+
+export const cohortRetention = [
+  { cohort: "Jan 2026", month0: 100, month1: 88, month2: 79, month3: 74 },
+  { cohort: "Feb 2026", month0: 100, month1: 91, month2: 82, month3: 0 },
+  { cohort: "Mar 2026", month0: 100, month1: 86, month2: 0, month3: 0 },
+  { cohort: "Apr 2026", month0: 100, month1: 89, month2: 0, month3: 0 },
+];
+
+export const supportTickets = [
+  { id: "tkt_1", subject: "SSO login loop on Safari", customer: "Harbor Logistics", priority: "high" as const, status: "open" as const, assignee: "Marcus Li", openedAt: "2026-07-22" },
+  { id: "tkt_2", subject: "Invoice PDF formatting", customer: "Polaris Retail", priority: "medium" as const, status: "pending" as const, assignee: "Kenji Watanabe", openedAt: "2026-07-21" },
+  { id: "tkt_3", subject: "Workflow trigger delay", customer: "Brightline Health", priority: "low" as const, status: "resolved" as const, assignee: "Marcus Li", openedAt: "2026-07-19" },
+  { id: "tkt_4", subject: "Course video won't play", customer: "Cedar Schools", priority: "medium" as const, status: "open" as const, assignee: "Daniel Cho", openedAt: "2026-07-20" },
+  { id: "tkt_5", subject: "API rate limit clarification", customer: "Northwind Labs", priority: "low" as const, status: "pending" as const, assignee: "Marcus Li", openedAt: "2026-07-18" },
 ];
 
 // ── Billing ────────────────────────────────────────────────────────────────
@@ -192,7 +261,9 @@ export const invoices: Invoice[] = [
   { id: "inv_1046", number: "INV-2026-1046", customer: "Northwind Labs", amount: 4500, status: "draft", issuedAt: "2026-07-20", dueAt: "2026-08-03" },
   { id: "inv_1047", number: "INV-2026-1047", customer: "Lumen Robotics", amount: 15400, status: "paid", issuedAt: "2026-06-01", dueAt: "2026-06-15" },
   { id: "inv_1048", number: "INV-2026-1048", customer: "Summit Foods", amount: 9400, status: "open", issuedAt: "2026-07-12", dueAt: "2026-07-26" },
-  { id: "inv_1049", number: "INV-2026-1049", customer: "Kinetic Media", amount: 5200, status: "void", issuedAt: "2026-05-20", dueAt: "2026-06-03" },
+  { id: "inv_1050", number: "INV-2026-1050", customer: "Meridian Aerospace", amount: 15600, status: "open", issuedAt: "2026-07-18", dueAt: "2026-08-01" },
+  { id: "inv_1051", number: "INV-2026-1051", customer: "Ironclad Security", amount: 8900, status: "paid", issuedAt: "2026-07-10", dueAt: "2026-07-24" },
+  { id: "inv_1052", number: "INV-2026-1052", customer: "Lumière Hospitality", amount: 4200, status: "draft", issuedAt: "2026-07-21", dueAt: "2026-08-04" },
 ];
 
 export const plans: BillingPlan[] = [
@@ -238,7 +309,9 @@ export const calendarEvents: CalendarEvent[] = [
   { id: "evt_7", title: "Company all-hands", date: "2026-07-30", time: "10:00", durationMinutes: 60, type: "meeting", attendees: ["Everyone"], location: "Main hall" },
   { id: "evt_8", title: "Summer holiday", date: "2026-07-31", time: "00:00", durationMinutes: 1440, type: "holiday", attendees: [], location: "—" },
   { id: "evt_9", title: "Renewal reminder — Enterprise", date: "2026-08-01", time: "08:00", durationMinutes: 15, type: "reminder", attendees: ["Fatima Noor"], location: "—" },
-  { id: "evt_10", title: "Learning paths v2 kickoff", date: "2026-07-23", time: "13:00", durationMinutes: 45, type: "meeting", attendees: ["Daniel Cho", "Ava Thompson"], location: "Zoom" },
+  { id: "evt_11", title: "Meridian QBR prep", date: "2026-07-25", time: "10:00", durationMinutes: 60, type: "meeting", attendees: ["Sam Okonkwo", "Isabelle Moreau"], location: "Zoom" },
+  { id: "evt_12", title: "SOC 2 kickoff", date: "2026-07-26", time: "14:00", durationMinutes: 90, type: "meeting", attendees: ["Marcus Li", "Fatima Noor"], location: "Room 2A" },
+  { id: "evt_13", title: "Ironclad renewal call", date: "2026-07-28", time: "11:30", durationMinutes: 45, type: "meeting", attendees: ["Priya Shah"], location: "Zoom" },
 ];
 
 // ── Files ──────────────────────────────────────────────────────────────────
@@ -252,7 +325,9 @@ export const files: FileItem[] = [
   { id: "file_7", name: "HRIS export.zip", kind: "archive", size: 22_800_000, owner: "Ava Thompson", updatedAt: "2026-07-12", shared: false },
   { id: "file_8", name: "Onboarding Handbook", kind: "document", size: 890_000, owner: "Ava Thompson", updatedAt: "2026-07-10", shared: true },
   { id: "file_9", name: "Pipeline Forecast", kind: "spreadsheet", size: 720_000, owner: "Priya Shah", updatedAt: "2026-07-09", shared: true },
-  { id: "file_10", name: "Security Audit 2026.pdf", kind: "pdf", size: 2_050_000, owner: "Marcus Li", updatedAt: "2026-07-05", shared: false },
+  { id: "file_11", name: "Partner portal wireframes", kind: "document", size: 1_560_000, owner: "Daniel Cho", updatedAt: "2026-07-22", shared: true },
+  { id: "file_12", name: "Meridian SOW draft.docx", kind: "document", size: 480_000, owner: "Sam Okonkwo", updatedAt: "2026-07-21", shared: false },
+  { id: "file_13", name: "Compliance training assets", kind: "folder", size: 0, owner: "Ava Thompson", updatedAt: "2026-07-20", shared: true },
 ];
 
 // ── Workflows ────────────────────────────────────────────────────────────────
@@ -262,7 +337,7 @@ export const workflows: Workflow[] = [
   { id: "wf_3", name: "Onboarding checklist", description: "Provision accounts and assign training on new hire.", trigger: "Employee created", status: "active", runsThisMonth: 7, successRate: 100, lastRunAt: "2026-07-21 09:15" },
   { id: "wf_4", name: "Churn risk alert", description: "Notify CSM when account health drops below threshold.", trigger: "Health score < 60", status: "paused", runsThisMonth: 12, successRate: 91.6, lastRunAt: "2026-07-18 12:30" },
   { id: "wf_5", name: "Weekly exec digest", description: "Compile KPIs and send a Monday morning summary.", trigger: "Schedule · Mon 07:00", status: "active", runsThisMonth: 4, successRate: 100, lastRunAt: "2026-07-20 07:00" },
-  { id: "wf_6", name: "Deal-won Slack post", description: "Celebrate closed-won deals in #wins.", trigger: "Deal stage = closed", status: "draft", runsThisMonth: 0, successRate: 0, lastRunAt: "—" },
+  { id: "wf_7", name: "Deal stage SLA alert", description: "Notify owner when a deal sits in negotiation > 14 days.", trigger: "Deal idle", status: "active", runsThisMonth: 18, successRate: 100, lastRunAt: "2026-07-22 07:15" },
 ];
 
 export const workflowRuns: WorkflowRun[] = [
@@ -272,7 +347,7 @@ export const workflowRuns: WorkflowRun[] = [
   { id: "run_4", workflow: "Churn risk alert", status: "failed", trigger: "Health score < 60", startedAt: "2026-07-18 12:30", durationMs: 300 },
   { id: "run_5", workflow: "Onboarding checklist", status: "success", trigger: "Employee created", startedAt: "2026-07-21 09:15", durationMs: 5400 },
   { id: "run_6", workflow: "Weekly exec digest", status: "success", trigger: "Schedule", startedAt: "2026-07-20 07:00", durationMs: 3200 },
-  { id: "run_7", workflow: "Lead auto-assignment", status: "running", trigger: "New lead created", startedAt: "2026-07-22 08:59", durationMs: 0 },
+  { id: "run_8", workflow: "Deal stage SLA alert", status: "success", trigger: "Deal idle", startedAt: "2026-07-22 07:15", durationMs: 920 },
 ];
 
 // ── Admin / Audit ────────────────────────────────────────────────────────────
@@ -286,7 +361,8 @@ export const auditLog: AuditEntry[] = [
   { id: "aud_7", actor: "admin@getero.local", action: "webhook.disabled", target: "wh_2", category: "settings", ip: "203.0.113.24", status: "success", timestamp: "2026-07-21 11:03" },
   { id: "aud_8", actor: "ava@getero.local", action: "auth.login", target: "ava@getero.local", category: "auth", ip: "198.51.100.42", status: "success", timestamp: "2026-07-21 09:00" },
   { id: "aud_9", actor: "unknown", action: "auth.mfa.failed", target: "fatima@getero.local", category: "security", ip: "185.220.101.7", status: "failure", timestamp: "2026-07-20 22:47" },
-  { id: "aud_10", actor: "fatima@getero.local", action: "billing.plan.changed", target: "Enterprise", category: "billing", ip: "198.51.100.9", status: "success", timestamp: "2026-07-20 10:15" },
+  { id: "aud_11", actor: "isabelle@getero.local", action: "customer.note.added", target: "Meridian Aerospace", category: "data", ip: "198.51.100.42", status: "success", timestamp: "2026-07-22 09:18" },
+  { id: "aud_12", actor: "kenji@getero.local", action: "report.exported", target: "Overdue receivables", category: "data", ip: "203.0.113.88", status: "success", timestamp: "2026-07-21 09:22" },
 ];
 
 export const apiKeys: ApiKey[] = [
@@ -294,6 +370,8 @@ export const apiKeys: ApiKey[] = [
   { id: "key_2", name: "Analytics ETL", prefix: "sk_live_9f8e", scopes: ["read"], createdAt: "2026-03-04", lastUsedAt: "2026-07-21", status: "active" },
   { id: "key_3", name: "Zapier integration", prefix: "sk_live_3c2d", scopes: ["read", "write"], createdAt: "2026-05-19", lastUsedAt: "2026-07-19", status: "active" },
   { id: "key_4", name: "Legacy import", prefix: "sk_live_77aa", scopes: ["read", "write"], createdAt: "2025-11-01", lastUsedAt: null, status: "revoked" },
+  { id: "key_5", name: "Staging sandbox", prefix: "sk_test_4e5f", scopes: ["read"], createdAt: "2026-06-01", lastUsedAt: "2026-07-20", status: "active" },
+  { id: "key_6", name: "Mobile app client", prefix: "sk_live_m0b1", scopes: ["read", "write"], createdAt: "2026-04-15", lastUsedAt: "2026-07-22", status: "active" },
 ];
 
 export const webhooks: Webhook[] = [
@@ -301,6 +379,8 @@ export const webhooks: Webhook[] = [
   { id: "wh_2", url: "https://ops.internal/getero/invoices", events: ["invoice.paid", "invoice.overdue"], status: "disabled", lastDeliveryAt: "2026-07-19 10:00", lastStatus: "failed" },
   { id: "wh_3", url: "https://slack.hooks/getero/wins", events: ["deal.won"], status: "active", lastDeliveryAt: "2026-07-21 14:22", lastStatus: "success" },
   { id: "wh_4", url: "https://audit.vault/getero/security", events: ["auth.login.failed", "apikey.created"], status: "active", lastDeliveryAt: null, lastStatus: "pending" },
+  { id: "wh_5", url: "https://bi.internal/getero/usage", events: ["user.created", "subscription.updated"], status: "active", lastDeliveryAt: "2026-07-22 06:30", lastStatus: "success" },
+  { id: "wh_6", url: "https://legacy.crm/import", events: ["customer.updated"], status: "disabled", lastDeliveryAt: "2026-06-01 12:00", lastStatus: "failed" },
 ];
 
 // ── Notifications ────────────────────────────────────────────────────────────
@@ -311,7 +391,9 @@ export const notifications: AppNotification[] = [
   { id: "ntf_4", title: "Task assigned", body: "You were assigned 'Finalize Q3 revenue model'.", category: "task", read: true, actor: "Fatima Noor", timestamp: "2026-07-21 17:20", href: "/dashboard" },
   { id: "ntf_5", title: "Workflow failed", body: "'Churn risk alert' failed on its last run.", category: "system", read: true, actor: "System", timestamp: "2026-07-18 12:30", href: "/workflows" },
   { id: "ntf_6", title: "Deal won 🎉", body: "Vertex Energy — Analytics pack closed at $38,000.", category: "system", read: true, actor: "Leah Kim", timestamp: "2026-07-18 09:11", href: "/crm/pipeline" },
-  { id: "ntf_7", title: "Seat limit approaching", body: "You are using 218 of 250 seats on Enterprise.", category: "billing", read: true, actor: "System", timestamp: "2026-07-17 08:00", href: "/billing/plans" },
+  { id: "ntf_8", title: "Leave request pending", body: "Marcus Li requested 2 days personal leave starting Aug 4.", category: "system", read: false, actor: "Marcus Li", timestamp: "2026-07-21 11:05", href: "/hr/leave" },
+  { id: "ntf_9", title: "New lead assigned", body: "Yuki Tanaka — NeoMed Devices ($142k) routed to you.", category: "system", read: true, actor: "System", timestamp: "2026-07-20 16:40", href: "/crm/leads" },
+  { id: "ntf_10", title: "Report shared", body: "Kenji shared 'Overdue receivables' with Finance.", category: "mention", read: true, actor: "Kenji Watanabe", timestamp: "2026-07-19 09:22", href: "/reports" },
 ];
 
 // ── Reports ──────────────────────────────────────────────────────────────────
@@ -321,7 +403,8 @@ export const savedReports: SavedReport[] = [
   { id: "rep_3", name: "Module engagement", description: "Weekly active usage share by module.", module: "Product", visual: "pie", owner: "Marcus Li", updatedAt: "2026-07-19", schedule: "weekly" },
   { id: "rep_4", name: "Conversion funnel", description: "Visitor-to-expansion funnel with drop-off.", module: "Growth", visual: "bar", owner: "Priya Shah", updatedAt: "2026-07-18", schedule: "daily" },
   { id: "rep_5", name: "Overdue receivables", description: "Aging report for open and overdue invoices.", module: "Finance", visual: "table", owner: "Fatima Noor", updatedAt: "2026-07-15", schedule: "daily" },
-  { id: "rep_6", name: "Course completion", description: "Enrollment and completion by course.", module: "Education", visual: "table", owner: "Daniel Cho", updatedAt: "2026-07-11", schedule: "manual" },
+  { id: "rep_7", name: "Pipeline velocity", description: "Average days per stage and conversion rates.", module: "Revenue", visual: "bar", owner: "Sam Okonkwo", updatedAt: "2026-07-22", schedule: "weekly" },
+  { id: "rep_8", name: "Leave utilization", description: "Approved leave by type and department.", module: "People", visual: "table", owner: "Ava Thompson", updatedAt: "2026-07-17", schedule: "monthly" },
 ];
 
 // ── Dashboard extras ─────────────────────────────────────────────────────────
@@ -331,7 +414,10 @@ export const activityFeed: ActivityItem[] = [
   { id: "act_3", actor: "Ava Thompson", action: "approved leave for", target: "Helena Ruiz", module: "HR", timestamp: "1h ago" },
   { id: "act_4", actor: "Marcus Li", action: "shipped milestone on", target: "Mobile field app", module: "Projects", timestamp: "2h ago" },
   { id: "act_5", actor: "Daniel Cho", action: "published course", target: "AI literacy for operators", module: "Education", timestamp: "3h ago" },
-  { id: "act_6", actor: "Sam Okonkwo", action: "added lead", target: "Grace Park — Summit Foods", module: "CRM", timestamp: "5h ago" },
+  { id: "act_7", actor: "Fatima Noor", action: "flagged invoice", target: "INV-2026-1044 — Cedar Schools", module: "Billing", timestamp: "6h ago" },
+  { id: "act_8", actor: "Isabelle Moreau", action: "scheduled QBR with", target: "Meridian Aerospace", module: "CRM", timestamp: "8h ago" },
+  { id: "act_9", actor: "Kenji Watanabe", action: "published report", target: "Overdue receivables", module: "Analytics", timestamp: "Yesterday" },
+  { id: "act_10", actor: "System", action: "completed workflow", target: "Weekly exec digest", module: "Workflows", timestamp: "Yesterday" },
 ];
 
 export const tasks: TaskItem[] = [
@@ -340,7 +426,9 @@ export const tasks: TaskItem[] = [
   { id: "task_3", title: "Prepare board deck appendix", assignee: "Fatima Noor", due: "2026-07-25", priority: "medium", status: "todo" },
   { id: "task_4", title: "Close HRIS migration tickets", assignee: "Marcus Li", due: "2026-07-24", priority: "high", status: "in_progress" },
   { id: "task_5", title: "Publish onboarding handbook v3", assignee: "Ava Thompson", due: "2026-07-28", priority: "low", status: "done" },
-  { id: "task_6", title: "QBR follow-up: Harbor Logistics", assignee: "Sam Okonkwo", due: "2026-07-26", priority: "medium", status: "todo" },
+  { id: "task_7", title: "Renew Ironclad Security contract", assignee: "Priya Shah", due: "2026-07-30", priority: "medium", status: "todo" },
+  { id: "task_8", title: "Security awareness rollout", assignee: "Marcus Li", due: "2026-08-02", priority: "medium", status: "in_progress" },
+  { id: "task_9", title: "Partner portal design review", assignee: "Daniel Cho", due: "2026-07-27", priority: "low", status: "todo" },
 ];
 
 // ── Roles & Team (settings) ──────────────────────────────────────────────────
@@ -376,5 +464,6 @@ export const teamMembers: TeamMember[] = [
   { id: "tm_5", name: "Marcus Li", email: "marcus@getero.local", role: "member", department: "Engineering", status: "active", lastActive: "5h ago" },
   { id: "tm_6", name: "Daniel Cho", email: "daniel@getero.local", role: "member", department: "Design", status: "active", lastActive: "1d ago" },
   { id: "tm_7", name: "Leah Kim", email: "leah@getero.local", role: "member", department: "Revenue", status: "invited", lastActive: "—" },
-  { id: "tm_8", name: "Fatima Noor", email: "fatima@getero.local", role: "admin", department: "Finance", status: "active", lastActive: "45m ago" },
+  { id: "tm_9", name: "Isabelle Moreau", email: "isabelle@getero.local", role: "manager", department: "Revenue", status: "active", lastActive: "2h ago" },
+  { id: "tm_10", name: "Kenji Watanabe", email: "kenji@getero.local", role: "member", department: "Finance", status: "active", lastActive: "6h ago" },
 ];

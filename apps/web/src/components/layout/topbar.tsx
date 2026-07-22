@@ -15,6 +15,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
+import { CommandPalette } from "@/components/layout/command-palette";
 import { useAuth } from "@/hooks/use-auth";
 import { useUiStore } from "@/stores/ui-store";
 import { initials } from "@/lib/utils";
@@ -23,7 +24,7 @@ import { Sidebar } from "@/components/layout/sidebar";
 export function Topbar({ title, description }: { title?: string; description?: string }) {
   const router = useRouter();
   const { user, logout } = useAuth();
-  const { mobileNavOpen, setMobileNavOpen } = useUiStore();
+  const { mobileNavOpen, setMobileNavOpen, setCommandOpen } = useUiStore();
 
   async function handleLogout() {
     await logout();
@@ -52,10 +53,21 @@ export function Topbar({ title, description }: { title?: string; description?: s
               ) : null}
             </div>
           ) : (
-            <div className="relative hidden max-w-md md:block">
-              <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-              <Input className="h-9 pl-9" placeholder="Search modules, people, records…" />
-            </div>
+            <button
+              type="button"
+              onClick={() => setCommandOpen(true)}
+              className="relative hidden max-w-md md:block w-full text-left"
+            >
+              <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground pointer-events-none" />
+              <Input
+                readOnly
+                className="h-9 cursor-pointer pl-9 pr-16"
+                placeholder="Search modules, people, records…"
+              />
+              <kbd className="pointer-events-none absolute right-2 top-1/2 hidden -translate-y-1/2 rounded border border-border/70 bg-muted/30 px-1.5 py-0.5 text-[10px] text-muted-foreground lg:inline">
+                ⌘K
+              </kbd>
+            </button>
           )}
         </div>
 
@@ -113,6 +125,8 @@ export function Topbar({ title, description }: { title?: string; description?: s
           <Sidebar className="w-full border-0" />
         </SheetContent>
       </Sheet>
+
+      <CommandPalette />
     </>
   );
 }
