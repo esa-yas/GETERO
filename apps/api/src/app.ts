@@ -27,6 +27,13 @@ import { aiRoutes } from './modules/ai/index.js';
 import { analyticsRoutes } from './modules/analytics/index.js';
 import { notificationsRoutes } from './modules/notifications/index.js';
 import { auditRoutes } from './modules/audit/index.js';
+import { billingRoutes } from './modules/billing/index.js';
+import { calendarRoutes } from './modules/calendar/index.js';
+import { filesRoutes } from './modules/files/index.js';
+import { webhooksRoutes } from './modules/webhooks/index.js';
+import { integrationsRoutes } from './modules/integrations/index.js';
+import { searchRoutes } from './modules/search/index.js';
+import { workflowsRoutes } from './modules/workflows/index.js';
 import websocketGateway from './websocket/gateway.js';
 
 export interface BuildAppOptions {
@@ -99,6 +106,13 @@ export async function buildApp(opts: BuildAppOptions) {
       await api.register(analyticsRoutes, { prefix: '/analytics', prisma });
       await api.register(notificationsRoutes, { prefix: '/notifications', prisma });
       await api.register(auditRoutes, { prefix: '/audit', prisma });
+      await api.register(billingRoutes, { prefix: '/billing', prisma });
+      await api.register(calendarRoutes, { prefix: '/calendar', prisma });
+      await api.register(filesRoutes, { prefix: '/files', prisma });
+      await api.register(webhooksRoutes, { prefix: '/webhooks', prisma });
+      await api.register(integrationsRoutes, { prefix: '/integrations', prisma });
+      await api.register(searchRoutes, { prefix: '/search', prisma });
+      await api.register(workflowsRoutes, { prefix: '/workflows', prisma });
     },
     { prefix: '/api/v1' },
   );
